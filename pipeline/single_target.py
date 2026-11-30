@@ -395,8 +395,8 @@ def pathway_counts(approved: pd.DataFrame) -> dict[str, int]:
 ENDPOINT_SYSTEM = """You name the efficacy endpoint on which a disease's approved drugs can be compared, for a study of which diseases one drug can solve.
 
 You are given a disease and the drugs with a current FDA label for it, with their pathways. Find the endpoint that the pivotal placebo-controlled trials of those drugs share and commonly report, so that every drug's effect can be read on one scale, and say which type it is:
-- responder: the share of patients reaching a goal: a response threshold (PASI 90, ACR50, a 50% reduction in monthly migraine days), remission, or a target value (HbA1c below 7%), read as the placebo-adjusted share. weeks is the window in which the trials assess it, e.g. "12-16".
-- event: time to a first clinical event (death, hospitalisation, stroke, fracture, a kidney composite), read as a hazard ratio against placebo. weeks is "trial length".
+- responder: the share of patients reaching a goal, a good outcome: a response threshold (PASI 90, ACR50, a 50% reduction in monthly migraine days), remission, or a target value (HbA1c below 7%), read as the placebo-adjusted share. weeks is the window in which the trials assess it, e.g. "12-16".
+- event: a harmful clinical event the drugs prevent (death, hospitalisation, stroke, fracture, rejection, a flare, a kidney composite), read as a hazard ratio against placebo, also when the trials report the share of patients who had it. weeks is "trial length".
 - rate: the annualised rate of recurring episodes (attacks, relapses, exacerbations, flares), read as a rate ratio against placebo. weeks is "trial length".
 - not_comparable: there is no such shared endpoint: the trials report only mean changes on a scale with no commonly reported responder threshold; the drug classes are measured on different endpoints with none in common; the drugs treat different settings of the disease (acute episodes for some, prevention for others) with no endpoint most pathways share; or the labelled drugs treat symptoms or complications rather than the disease. endpoint and weeks are null.
 
@@ -443,11 +443,11 @@ def render_endpoint(p: dict) -> str:
 
 ENDPOINT_TOOLS = [{"type": "web_search_20260209", "name": "web_search", "max_uses": 10},
                   {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": 5}]
-ENDPOINT_TASK = llm.Task(name="disease_endpoint", prompt_version="v1", schema_version="v1", system=ENDPOINT_SYSTEM,
+ENDPOINT_TASK = llm.Task(name="disease_endpoint", prompt_version="v2", schema_version="v1", system=ENDPOINT_SYSTEM,
                          schema=ENDPOINT_SCHEMA, render=render_endpoint, subject_type="mondo_disease",
                          validate=validate_endpoint, model="claude-opus-5-5", effort="medium", max_tokens=16000,
                          tools=ENDPOINT_TOOLS)
-ENDPOINT_METHOD = "disease_endpoint@v1"
+ENDPOINT_METHOD = "disease_endpoint@v2"
 
 
 def same_patient_groups(edges: dict[str, str | None], original: set[str], rank: dict[str, tuple]) -> dict[str, str]:
@@ -810,7 +810,7 @@ Canonical pathway names: {"; ".join(pathway_names)}
 
 How to search: start with the seed trials given (find each one's publication and registration) and then search for further trials in the disease: trial registries (ClinicalTrials.gov), PubMed, journal pages, systematic reviews and network meta-analyses of combination or add-on therapy, regulatory reviews. Return up to 12 trials per disease: the largest and most cited, every head-to-head multi-pathway trial, and well-known negative or safety-stopped ones. Return none when the disease has none.
 
-Judge only from pages you retrieved; never fill an NCT id, PMID or number from memory. For each trial give nct_id (NCT followed by 8 digits) and pmid (digits) of the primary results paper as shown on a page you retrieved, null if not found; leave out a trial for which you found neither. One entry per trial: a paper reporting two trials gives two entries, each with its own NCT id. sources: URLs from your own web_search results or web_fetch calls that show the trial's design and result, copied character for character as the tool returned them (never shortened, never a URL you did not see returned); a PubMed link counts only if a search returned it or you fetched it. quote: the sentence from a source that states the primary result."""
+Judge only from pages you retrieved; never fill an NCT id, PMID or number from memory. For each trial give nct_id (NCT followed by 8 digits) and pmid (digits) of the primary results paper as shown on a page you retrieved, null if not found; leave out a trial for which you found neither. One entry per trial: a paper reporting two trials gives two entries, each with its own NCT id; studies registered under one NCT id (study A and study B of one programme) are one entry, read on their pooled or first-reported result. sources: URLs from your own web_search results or web_fetch calls that show the trial's design and result, copied character for character as the tool returned them (never shortened, never a URL you did not see returned); a PubMed link counts only if a search returned it or you fetched it. quote: the sentence from a source that states the primary result."""
 
 
 COMBO_SCHEMA = {
@@ -923,6 +923,11 @@ def combination_beats_single(rows: list[dict]) -> bool:
                for r in rows)
 
 
+# Rows a scope-new run replaces: those of every disease outside the 18 registered by hand, so a disease that has left
+# the labelled set loses its rows too.
+OUTSIDE_ORIGINALS = "mondo_id NOT IN (SELECT mondo_id FROM preclin.disease_endpoint WHERE original_set)"
+
+
 def in_scope(diseases: dict[str, Endpoint], scope: str) -> dict[str, Endpoint]:
     """The labelled diseases a writer reads: all of them, or (scope new) those outside the 18 registered by hand, whose
     stored rows then stay as they are."""
@@ -931,7 +936,7 @@ def in_scope(diseases: dict[str, Endpoint], scope: str) -> dict[str, Endpoint]:
 
 def combos(args) -> None:
     """Find and read the randomised trials of two pathways against one of each labelled disease in scope; replace
-    those diseases' rows (with scope all, the table)."""
+    the table (with scope new, the rows of every disease outside the originals)."""
     with llm.connect() as conn, conn.cursor() as cur:
         cur.execute("SELECT DISTINCT p FROM preclin.mechanism_pathway, unnest(pathways) p ORDER BY 1")
         names = [r[0] for r in cur.fetchall()]
@@ -941,7 +946,7 @@ def combos(args) -> None:
                      "seeds": SEED_TRIALS.get(mondo, [])} for mondo, e in diseases.items()}
     run_id = llm.run(task, items)
     decided = {mondo for mondo, _, _ in llm.decisions(run_id)}
-    if decided != set(items):  # the diseases' rows are replaced, so a disease without a decision would lose its rows
+    if decided != set(items):  # rows are replaced, so a disease without a decision would lose its rows
         raise SystemExit(f"no valid decision for {sorted(set(items) - decided)}; run again (decided ones are reused)")
     rows = [(mondo, trial_key(t), t["trial_name"], t["nct_id"], t["pmid"], t["year"], t["phase"],
              t["n_randomised"], t["two_pathway_arm"], t["one_pathway_arm"], t["comparator_pathways"],
@@ -955,8 +960,7 @@ def combos(args) -> None:
                           ["web search", "preclin.mechanism_pathway", "preclin.disease_endpoint"],
                           {"task": task.name, "prompt_version": task.prompt_version, "model": task.model,
                            "run": str(run_id), "diseases": args.diseases})
-        cur.execute("DELETE FROM preclin.combination_trial WHERE %s OR mondo_id = ANY(%s)",
-                    (args.diseases == "all", list(items)))
+        cur.execute(f"DELETE FROM preclin.combination_trial WHERE %s OR {OUTSIDE_ORIGINALS}", (args.diseases == "all",))
         execute_values(cur, """INSERT INTO preclin.combination_trial (mondo_id, trial_key, trial_name, nct_id, pmid,
                                  year, phase, n_randomised, two_pathway_arm, one_pathway_arm, comparator_pathways,
                                  added_pathway, design, relation, primary_endpoint, result, effect_measure, effect,
@@ -995,7 +999,7 @@ One drug is one molecule acting through at most 3 pathways: bispecifics, trispec
 
 Background care that every arm receives and that is not a drug of a specific pathway does not count as a drug: methotrexate and other conventional DMARDs, corticosteroids, aminosalicylates, thiopurines, topical therapy, stable conventional therapy, lifestyle advice, and metformin in type 2 diabetes. A drug tested on top of such background against placebo on the same background is tested alone (population naive). Any other background drug (a statin, a renin-angiotensin blocker, an SGLT2 inhibitor, a TNF blocker) is a background pathway.
 
-Sources, in order of preference: the most recent network meta-analysis that covers the drug and reports the endpoint on the estimate's own scale (for a share, the absolute share per arm or the risk difference against placebo; for an event, the hazard ratio); else pooled placebo-controlled Phase 3 trials (a pooled analysis, or the programme's Phase 3 trials pooled by patient numbers); else the largest placebo-controlled Phase 3 trial (trial). Leave out trials that enrolled only biomarker-selected patients. Systemic drugs only for a disease that also has topical treatments: leave out creams, ointments and other topical forms. Use the registered endpoint in the registered window; when no source reports it, use the closest responder threshold or time point and name it exactly in endpoint.
+Sources, in order of preference: the most recent network meta-analysis that covers the drug and reports the endpoint on the estimate's own scale (for a share, the absolute share per arm or the risk difference against placebo; for an event, the hazard ratio); else pooled placebo-controlled Phase 3 trials (a pooled analysis, or the programme's Phase 3 trials pooled by patient numbers); else the largest placebo-controlled Phase 3 trial (trial). Leave out trials that enrolled only biomarker-selected patients. Systemic drugs only for a disease that also has topical treatments: leave out creams, ointments and other topical forms. Read every estimate in patients with the disease as named: leave out trials restricted to a narrower syndrome or subtype that is a disease of its own (Dravet or Lennox-Gastaut syndrome or tuberous sclerosis within epilepsy, diabetic macular oedema within macular oedema), just as biomarker-selected trials are left out. Use the registered endpoint in the registered window; when no source reports it, use the closest responder threshold or time point and name it exactly in endpoint.
 
 Every estimate:
 - regimen: the drug, class or regimen as the source names it; drugs: the generic names of its active drugs in lower case (every member for a class); pathways: its pathways, written exactly as in the canonical list below (choose the closest canonical name; never invent one).
@@ -1007,7 +1011,7 @@ Every estimate:
 - quote: text copied from a retrieved source that states the numbers used; derivation: the arithmetic from those numbers to estimate (or "as reported").
 - sources: URLs from your own web_search results or web_fetch calls that show the numbers, copied character for character as the tool returned them; a PubMed link counts only if a search returned it or you fetched it.
 
-Judge only from pages you retrieved; never fill a number, PMID or URL from memory. Leave out an estimate you could not find on a retrieved page. Fields that do not apply to the question are null (failed_pathway, stack_position, pair_key, per_unit) or empty (background_pathways). Return at most 30 estimates.
+Judge only from pages you retrieved; never fill a number, PMID or URL from memory. Leave out an estimate you could not find on a retrieved page, and one of a drug with no human pathway (an antibiotic acting on gut bacteria). Fields that do not apply to the question are null (failed_pathway, stack_position, pair_key, per_unit) or empty (background_pathways). Return at most 30 estimates.
 
 Canonical pathway names: {"; ".join(pathway_names)}"""
 
@@ -1137,12 +1141,12 @@ def render_responses(p: dict) -> str:
 
 RESPONSE_TOOLS = [{"type": "web_search_20260209", "name": "web_search", "max_uses": 30},
                   {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": 15}]
-RESPONSE_METHOD = "mechanism_response@v3+response_subgroup@v1"
+RESPONSE_METHOD = "mechanism_response@v4+response_subgroup@v1"
 
 
 def responses_task(pathway_names: list[str]) -> llm.Task:
     names = {n.lower(): n for n in pathway_names}
-    return llm.Task(name="mechanism_response", prompt_version="v3", schema_version="v2",
+    return llm.Task(name="mechanism_response", prompt_version="v4", schema_version="v2",
                     system=responses_system(pathway_names), schema=RESPONSE_SCHEMA, render=render_responses,
                     subject_type="disease_question",
                     validate=lambda p, out: check_estimates(p["question"], out, names),
@@ -1257,7 +1261,8 @@ def subgroups(decisions: dict[str, tuple[int, dict]], disease: dict[str, str]) -
 
 def responses(args) -> None:
     """Collect the published estimates behind the labels for every labelled disease in scope, and with scope all for
-    every risk factor -> outcome pair; replace their rows (with scope all, the table)."""
+    every risk factor -> outcome pair; replace the table (with scope new, the rows of every disease outside the
+    originals)."""
     with llm.connect() as conn, conn.cursor() as cur:
         cur.execute("SELECT DISTINCT p FROM preclin.mechanism_pathway, unnest(pathways) p ORDER BY 1")
         pathway_names = [r[0] for r in cur.fetchall()]
@@ -1277,7 +1282,7 @@ def responses(args) -> None:
     items = {f"{mondo}|{q}": item(q, mondo, e) for mondo, e in diseases.items() for q in QUESTIONS[e.kind]}
     run_id = llm.run(task, items)
     decided = {key: (decision_id, out) for key, decision_id, out in llm.decisions(run_id)}
-    if missing := set(items) - set(decided):  # the diseases' rows are replaced
+    if missing := set(items) - set(decided):  # rows are replaced
         raise SystemExit(f"no valid decision for {sorted(missing)}; run again (decided ones are reused)")
 
     pair_items = {f"{risk}>{outcome}|pair": {
@@ -1305,8 +1310,8 @@ def responses(args) -> None:
                            "effort": task.effort, "questions": QUESTION_TEXT, "run": str(run_id),
                            "pair_run": str(pair_run) if pair_run else None, "diseases": args.diseases,
                            "subgroup_task": SUBGROUP_TASK.name, "subgroup_prompt": SUBGROUP_SYSTEM})
-        cur.execute("DELETE FROM preclin.mechanism_response WHERE %s OR (mondo_id = ANY(%s) AND question <> 'pair')",
-                    (args.diseases == "all", list(diseases)))
+        cur.execute(f"DELETE FROM preclin.mechanism_response WHERE %s OR ({OUTSIDE_ORIGINALS} AND question <> 'pair')",
+                    (args.diseases == "all",))
         execute_values(cur, """INSERT INTO preclin.mechanism_response (mondo_id, question, risk_factor_mondo_id,
                                  regimen, drugs, pathways, mechanism_keys, one_drug, endpoint, measure, population,
                                  failed_pathway, background_pathways, stack_position, pair_key, estimate, ci_low,
