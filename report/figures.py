@@ -27,6 +27,7 @@ from report.evidence_lines import FACTS
 from report.render import S3_ENDPOINTS, S3_MAP_ROWS, stratum_name
 from report.attribution import SUBCAUSE_LABELS
 from report.stop_causes import BREAKDOWN, SHOWN, SUBCAUSE_NAMES
+from pipeline.target_origin import ORIGIN_KIND
 from report.target_origin import CIRCULAR_ORIGINS
 
 OUT = os.path.join(frame.REPO, "report", "output")
@@ -969,12 +970,14 @@ NOT_EVIDENCE = {"phenotypic_screen": "A molecule found without a target hypothes
 
 def target_origin_share():
     """Settled target-disease pairs by what first proposed the target for the disease (report.target_origin
-    origin_counts), as bars under one heading per broad category of the evidence list, then the origin that is no
+    origin_counts), as bars under one heading per broad category of the evidence list (each origin under its kind,
+    pipeline.target_origin.ORIGIN_KIND), then the origin that is no
     evidence about the target in gray; each bar with its count and share of the settled pairs."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_counts.csv")).set_index("origin")
     n = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["origins"]
-    blocks = [(CATEGORIES[c], [(ORIGIN_NAMES[k.key], k.key, color) for k in KINDS.values()
-                               if k.category == c and k.key in ORIGIN_NAMES])
+    origin_of = {kind: origin for origin, kind in ORIGIN_KIND.items()}
+    blocks = [(CATEGORIES[c], [(ORIGIN_NAMES[origin_of[k.key]], origin_of[k.key], color) for k in KINDS.values()
+                               if k.category == c and origin_of.get(k.key) in ORIGIN_NAMES])
               for c, color in ORIGIN_CATEGORY_COLORS.items()]
     blocks.append(("Not evidence about the target", [(label, key, MUTED) for key, label in NOT_EVIDENCE.items()]))
     rows, headings, y = [], [], 0.0
