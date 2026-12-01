@@ -323,9 +323,9 @@ def universe_counts(u: pd.DataFrame) -> dict:
 
 
 def universe_by_area(u: pd.DataFrame) -> pd.DataFrame:
-    """universe_by_area.csv: per area, diseases counted once by tier and by outcome at SOLVED_AT."""
+    """universe_by_area.csv: per area, diseases counted once by tier (tier_*) and by outcome at SOLVED_AT."""
     once = u[u.outcome_50.notna()]
-    by_tier = pd.crosstab(once.area, once.tier).reindex(columns=list(TIERS), fill_value=0)
+    by_tier = pd.crosstab(once.area, once.tier).reindex(columns=list(TIERS), fill_value=0).add_prefix("tier_")
     by_outcome = pd.crosstab(once.area, once.outcome_50).reindex(columns=list(UNIVERSE_OUTCOMES), fill_value=0)
     t = by_tier.join(by_outcome)
     t.insert(0, "diseases", by_tier.sum(axis=1))

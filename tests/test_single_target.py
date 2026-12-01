@@ -2,9 +2,9 @@ import pytest
 
 from pipeline.single_target import (Endpoint, check_estimates, combination_beats_single, endpoint_row, how_solved,
                                     partner_works_alone, questions, retrieved_source, same_patient_groups,
-                                    stacked_rrr, success_regimen, tier, validate_combos, validate_conversion,
-                                    validate_endpoint, validate_merge, validate_pathway, validate_regimen,
-                                    why_not_one_drug)
+                                    stacked_rrr, success_regimen, targetless, tier, validate_combos,
+                                    validate_conversion, validate_endpoint, validate_merge, validate_pathway,
+                                    validate_regimen, why_not_one_drug)
 
 
 def test_one_drug_reaching_half_solves_the_disease():
@@ -313,8 +313,9 @@ def conversion(**kw):
 def test_a_conversion_names_its_endpoint_unless_neither_is_reported():
     validate_conversion({}, conversion())
     validate_conversion({}, conversion(endpoint_type="mean_change", endpoint="change in MADRS total"))
-    validate_conversion({}, conversion(endpoint_type="not_comparable", endpoint=None, weeks=None))
-    for bad in ({"endpoint": None}, {"endpoint_type": "not_comparable"}, {"sources": ["https://example.org/x"]}):
+    validate_conversion({}, conversion(endpoint_type="not_comparable", endpoint=None, weeks=None, sources=[]))
+    for bad in ({"endpoint": None}, {"endpoint_type": "not_comparable"}, {"sources": ["https://example.org/x"]},
+                {"sources": []}):
         with pytest.raises(ValueError):
             validate_conversion({}, conversion(**bad))
 
@@ -331,3 +332,12 @@ def test_a_converted_disease_takes_the_conversion_and_the_rest_keep_their_reason
     assert (rate[3], rate[5], rate[7], rate[12]) == ("labelled", "rate", "trial length", None)
     same = endpoint_row("M:3", "hypertensive disorder", "fewer_than_three", (3, endpoint()), "M:4", None)
     assert (same[3], same[5], same[9]) == ("same_patients", None, "M:4")
+
+
+def test_an_empty_answer_needs_a_search_unless_no_labelled_drug_has_a_pathway():
+    empty = {"estimates": [], "retrieved_urls": []}
+    with pytest.raises(ValueError):
+        check_estimates("response", empty, NAMES, targetless(["moxifloxacin (pathway not resolved)", "a (TNF)"]))
+    check_estimates("response", empty, NAMES, targetless(["moxifloxacin (pathway not resolved)"]))
+    with pytest.raises(ValueError):
+        check_estimates("response", {**answer(est()), "retrieved_urls": []}, NAMES, may_be_empty=True)

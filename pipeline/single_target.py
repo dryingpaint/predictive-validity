@@ -521,7 +521,7 @@ An earlier reading found no shared responder, event or rate endpoint across the 
 Prefer the endpoint network meta-analyses of the disease compare drugs on. Consider systemic drugs where the disease also has topical treatments, unless only topical drugs are labelled.
 
 reason: one or two sentences: which trials or network meta-analysis report the responder rate or the mean changes, or why the drugs cannot be compared.
-sources: URLs from your own web_search results or web_fetch calls that show it, copied character for character as the tool returned them. Judge from pages you retrieved, not from memory."""
+sources: URLs from your own web_search results or web_fetch calls that show it, copied character for character as the tool returned them; may be empty only for not_comparable. Judge a responder or mean_change answer from pages you retrieved, not from memory."""
 
 CONVERSION_SCHEMA = {
     "type": "object",
@@ -538,9 +538,13 @@ CONVERSION_SCHEMA = {
 
 
 def validate_conversion(_p: dict, out: dict) -> None:
+    """A conversion naming an endpoint cites retrieved sources; one keeping the disease not comparable keeps the
+    endpoint decision's reason and sources, so it may cite none."""
     retrieved = out.get("retrieved_urls", [])
-    if not out["sources"] or any(retrieved_source(s, retrieved) is None for s in out["sources"]):
-        raise ValueError("no sources, or cites sources it did not retrieve")
+    if any(retrieved_source(s, retrieved) is None for s in out["sources"]):
+        raise ValueError("cites sources it did not retrieve")
+    if not out["sources"] and out["endpoint_type"] != "not_comparable":
+        raise ValueError(f"{out['endpoint_type']} without sources")
     named = bool(out["endpoint"] and out["endpoint"].strip() and out["weeks"] and out["weeks"].strip())
     if (out["endpoint_type"] != "not_comparable") != named:
         raise ValueError(f"{out['endpoint_type']} with endpoint {out['endpoint']!r}, weeks {out['weeks']!r}")
@@ -1180,12 +1184,21 @@ def canonical_pathway(name: str, names: dict[str, str]) -> str | None:
     return names.get(name.strip().lower())
 
 
-def check_estimates(question: str, out: dict, names: dict[str, str]) -> None:
+UNRESOLVED = "pathway not resolved"  # how labelled_drugs() lists a labelled drug with no specific pathway
+
+
+def targetless(labelled: list[str]) -> bool:
+    """Whether none of a disease's labelled drugs (labelled_drugs() lines) has a resolved pathway, so that an estimate
+    decision may find nothing to estimate without searching."""
+    return bool(labelled) and all(d.endswith(f"({UNRESOLVED})") for d in labelled)
+
+
+def check_estimates(question: str, out: dict, names: dict[str, str], may_be_empty: bool = False) -> None:
     """Raise when a decision's estimates break the question's rules: sources not retrieved, a pathway not canonical,
     a measure or population the question does not take, a crossover comparison that is not one prior-failure and one
     naive row on one endpoint, or a stack whose positions are not 1..n."""
     retrieved = out.get("retrieved_urls", [])
-    if not retrieved:
+    if not retrieved and not (may_be_empty and not out["estimates"]):
         raise ValueError("no search returned anything, so no answer either way")
     measures, populations = QUESTION_ROWS[question]
     for e in out["estimates"]:
@@ -1235,6 +1248,14 @@ def check_estimates(question: str, out: dict, names: dict[str, str]) -> None:
         raise ValueError(f"stack positions {positions}")
 
 
+# Drugs the labels leave out because no human target carries their effect: they are not target-based drugs, so they
+# cannot show what the target-based paradigm solves.
+NO_TARGET = ("Leave out drugs with no specific human pathway: gut-acting antibiotics, phosphate and bile-acid "
+             "binders, osmotic and lubricant laxatives, mucosal protectants, tear substitutes and lubricants, "
+             f"nutrients and amino acids given as such. A labelled drug listed with '{UNRESOLVED}' is one "
+             "of these unless a canonical pathway carries its effect.")
+
+
 def render_responses(p: dict) -> str:
     if p["question"] == "pair":
         listed = "\n".join(f"- {s}" for s in p["risk_estimates"]) or "(none stored)"
@@ -1246,7 +1267,7 @@ def render_responses(p: dict) -> str:
     text = (f"Disease: {p['disease']} ({p['mondo_id']})\nRegistered endpoint: {p['endpoint']}\n"
             f"Window: {p['weeks']}{' weeks' if p['question'] in ('response', 'crossover') else ''}\n\n"
             f"Drugs with a current FDA label for the disease (their pathways), a starting list, not a limit:\n"
-            f"{labelled}\n\n{QUESTION_TEXT[p['question']]}")
+            f"{labelled}\n\n{QUESTION_TEXT[p['question']]}\n\n{NO_TARGET}")
     if p["question"] in ("events", "rates"):
         trials = "\n".join(f"- {t}" for t in p["add_on_trials"]) or "(none)"
         text += f"\n\nRandomised add-on and combination trials found for the disease:\n{trials}"
@@ -1263,7 +1284,8 @@ def responses_task(pathway_names: list[str]) -> llm.Task:
     return llm.Task(name="mechanism_response", prompt_version="v4", schema_version="v2",
                     system=responses_system(pathway_names), schema=RESPONSE_SCHEMA, render=render_responses,
                     subject_type="disease_question",
-                    validate=lambda p, out: check_estimates(p["question"], out, names),
+                    validate=lambda p, out: check_estimates(p["question"], out, names,
+                                                            targetless(p.get("labelled", []))),
                     model="claude-opus-5-5", effort="medium", max_tokens=48000, tools=RESPONSE_TOOLS)
 
 
@@ -1300,14 +1322,15 @@ def render_smd(p: dict) -> str:
     labelled = "\n".join(f"- {d}" for d in p["labelled"]) or "(none listed)"
     return (f"Disease: {p['disease']} ({p['mondo_id']})\nScale: {p['endpoint']}\nWindow: {p['weeks']} weeks\n\n"
             f"Drugs with a current FDA label for the disease (their pathways), a starting list, not a limit:\n"
-            f"{labelled}")
+            f"{labelled}\n\n{NO_TARGET}")
 
 
 def smd_task(pathway_names: list[str]) -> llm.Task:
     names = {n.lower(): n for n in pathway_names}
     return llm.Task(name="mean_change_effect", prompt_version="v1", schema_version="v1",
                     system=smd_system(pathway_names), schema=SMD_SCHEMA, render=render_smd,
-                    subject_type="disease_question", validate=lambda p, out: check_estimates("smd", out, names),
+                    subject_type="disease_question", validate=lambda p, out: check_estimates("smd", out, names,
+                                                                                     targetless(p["labelled"])),
                     model="claude-opus-5-5", effort="medium", max_tokens=32000, tools=RESPONSE_TOOLS)
 
 
@@ -1338,7 +1361,7 @@ def labelled_drugs(cur) -> dict[str, list[str]]:
     out: dict[str, list[str]] = {}
     for mondo, mid, name in cur.fetchall():
         ps = pathways.get(keys.get(mid, ("",))[0]) or []
-        out.setdefault(mondo, []).append(f"{name} ({', '.join(ps) or 'pathway not resolved'})")
+        out.setdefault(mondo, []).append(f"{name} ({', '.join(ps) or UNRESOLVED})")
     return out
 
 
