@@ -968,6 +968,17 @@ ORIGIN_NAMES = {"human_genetics": "Human genetics", "tumour_genetics": "Tumour g
 NOT_EVIDENCE = {"phenotypic_screen": "A molecule found without a target hypothesis came first"}
 
 
+def origin_blocks() -> list[tuple[str, list[tuple[str, str, str]]]]:
+    """The settled origins as the target-origin charts draw them: one (heading, [(label, origin, color)]) block per
+    broad category of the evidence list, each origin under its kind (pipeline.target_origin.ORIGIN_KIND), then the
+    origin that is no evidence about the target in gray."""
+    origin_of = {kind: origin for origin, kind in ORIGIN_KIND.items()}
+    blocks = [(CATEGORIES[c], [(ORIGIN_NAMES[origin_of[k.key]], origin_of[k.key], color) for k in KINDS.values()
+                               if k.category == c and origin_of.get(k.key) in ORIGIN_NAMES])
+              for c, color in ORIGIN_CATEGORY_COLORS.items()]
+    return blocks + [("Not evidence about the target", [(label, key, MUTED) for key, label in NOT_EVIDENCE.items()])]
+
+
 def target_origin_share():
     """Settled target-disease pairs by what first proposed the target for the disease (report.target_origin
     origin_counts), as bars under one heading per broad category of the evidence list (each origin under its kind,
@@ -975,13 +986,8 @@ def target_origin_share():
     evidence about the target in gray; each bar with its count and share of the settled pairs."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_counts.csv")).set_index("origin")
     n = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["origins"]
-    origin_of = {kind: origin for origin, kind in ORIGIN_KIND.items()}
-    blocks = [(CATEGORIES[c], [(ORIGIN_NAMES[origin_of[k.key]], origin_of[k.key], color) for k in KINDS.values()
-                               if k.category == c and origin_of.get(k.key) in ORIGIN_NAMES])
-              for c, color in ORIGIN_CATEGORY_COLORS.items()]
-    blocks.append(("Not evidence about the target", [(label, key, MUTED) for key, label in NOT_EVIDENCE.items()]))
     rows, headings, y = [], [], 0.0
-    for title, members in blocks:
+    for title, members in origin_blocks():
         y -= 0.6 if rows else 0
         headings.append((y, title))
         y -= 1
@@ -1007,6 +1013,53 @@ def target_origin_share():
     ax.set_xlabel("Target–disease pairs", color=INK2, fontsize=10)
     style(ax)
     save(fig, "target_origin_share")
+
+
+ORIGIN_AREA_PANELS = 12  # disease areas drawn, the largest by settled pairs; "other" and "unmapped" are not areas
+ORIGIN_AREA_COLS = 4
+
+
+def target_origin_by_area():
+    """What first proposed the target, one panel per disease area (report.target_origin origin_by_area): each settled
+    origin's share of the area's settled pairs, in the rows and colours of the share chart (origin_blocks). Pairs
+    validated at entry are their own status in origin_by_area and are not drawn. The ORIGIN_AREA_PANELS largest
+    areas, largest first; the x scale is shared so panels compare."""
+    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_by_area.csv"))
+    blocks = origin_blocks()
+    order = [(label, key, color) for _, members in blocks for label, key, color in members]
+    settled = t[t.origin.isin([k for _, k, _ in order])]
+    counts = settled.pivot_table(index="bio_area", columns="origin", values="pairs", aggfunc="sum", fill_value=0)
+    counts = counts.drop(index=["other", "unmapped"], errors="ignore")
+    totals = counts.sum(axis=1).sort_values(ascending=False).head(ORIGIN_AREA_PANELS)
+    shares = counts.loc[totals.index].div(totals, axis=0).reindex(columns=[k for _, k, _ in order], fill_value=0)
+    ys, y = [], 0.0
+    for i, (_, members) in enumerate(blocks):
+        y -= 0.6 if i else 0
+        for _ in members:
+            ys.append(y)
+            y -= 1
+    nrows = -(-len(totals) // ORIGIN_AREA_COLS)
+    fig, axes = plt.subplots(nrows, ORIGIN_AREA_COLS, figsize=(15, 4.1 * nrows), sharex=True, sharey=True)
+    right = float(shares.max().max()) * 1.3
+    for ax, area in zip(axes.flat, totals.index):
+        for yi, (_, key, color) in zip(ys, order):
+            v = shares.at[area, key]
+            ax.barh(yi, v, height=0.7, color=color)
+            if v >= 0.005:
+                ax.text(v + right * 0.02, yi, f"{v:.0%}", va="center", color=INK2, fontsize=8.5)
+        ax.set_title(f"{stratum_name(area)}  (n={totals[area]:,})", loc="left", color=INK, fontsize=11,
+                     fontweight="bold")
+        style(ax)
+        ax.set_xlim(0, right)
+        ax.xaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(xmax=1, decimals=0))
+        ax.tick_params(axis="x", labelsize=9)
+    for ax in axes.flat[len(totals):]:
+        ax.set_visible(False)
+    axes.flat[0].set_yticks(ys, [label for label, _, _ in order], fontsize=9.5, color=INK2)
+    axes.flat[0].set_ylim(ys[-1] - 0.7, 0.7)
+    fig.supxlabel("Share of the area's new target–disease pairs (not validated at entry) with a settled origin", color=INK2, fontsize=10)
+    fig.tight_layout()
+    save(fig, "target_origin_by_area")
 
 
 ROUTE_OUTCOMES = {"approved": ("Approved", "#2a78d6"), "mode_not_causal": ("Stopped: target not causal", "#eb6834")}
@@ -1092,6 +1145,8 @@ def main():
         target_origin_not_causal()
     if os.path.exists(os.path.join(OUT, "target_origin", "origin_counts.csv")):
         target_origin_share()
+    if os.path.exists(os.path.join(OUT, "target_origin", "origin_by_area.csv")):
+        target_origin_by_area()
     if os.path.exists(os.path.join(OUT, "target_origin", "route_contrasts.csv")):
         target_origin_routes()
 
