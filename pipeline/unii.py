@@ -24,7 +24,6 @@ from collections import Counter, defaultdict
 import requests
 from psycopg2.extras import execute_values
 from rdkit import Chem, RDLogger
-from rdkit.Chem.MolStandardize import rdMolStandardize
 
 from pipeline import llm
 from pipeline.drugs import moiety_key
@@ -35,6 +34,7 @@ ARCHIVE = "https://precision.fda.gov/uniisearch/archive"
 FILES = {"records": f"{ARCHIVE}/{RELEASE}/UNII_Data_{RELEASE.replace('-', '')}.zip",
          "names": f"{ARCHIVE}/latest/UNIIs.zip"}
 RDLogger.DisableLog("rdApp.*")  # GSRS SMILES that RDKit rejects are skipped, not reported one by one
+PARENT_TYPES = {"INGREDIENT SUBSTANCE", "IONIC MOIETY"}  # GSRS ingredient types a parent record may have
 COUNTER_ION = 50  # a parent found in more salts than this is a counter-ion (mesylate, citrate), not offered
 
 
@@ -46,26 +46,27 @@ def read_member(path: str, prefix: str) -> list[dict]:
 
 
 def structure(smiles: str) -> tuple[int, list[str]]:
-    """The number of components of a structure and the canonical SMILES of each one that contains
-    carbon, neutralised where protons account for its charge; (0, []) when it does not parse."""
+    """The number of components of a structure and, for each one that contains carbon, its InChIKey without the
+    protonation flag, so a component compares equal however its charges and protons are drawn (a carboxylate and its
+    acid, a quaternary cation drawn with or without its counter-anion); (0, []) when it does not parse."""
     mol = Chem.MolFromSmiles(smiles) if smiles else None
     if mol is None:
         return 0, []
-    uncharger = rdMolStandardize.Uncharger()
     parts = Chem.GetMolFrags(mol, asMols=True)
-    return len(parts), [Chem.MolToSmiles(uncharger.uncharge(p)) for p in parts
-                        if any(a.GetAtomicNum() == 6 for a in p.GetAtoms())]
+    keys = [Chem.MolToInchiKey(p) for p in parts if any(a.GetAtomicNum() == 6 for a in p.GetAtoms())]
+    return len(parts), [k[:-1] for k in keys if k]
 
 
 def parents(records: list[dict]) -> set[tuple[str, str]]:
     """(unii, parent unii): each record of several components (a salt, hydrate or solvate) and
-    every single-component ingredient substance whose structure is one of its carbon-containing
-    components, both neutralised, leaving out counter-ions."""
+    every single-component ingredient substance or ionic moiety (the record GSRS keeps for a charged active
+    moiety such as enlicitide) whose structure is one of its carbon-containing components, compared by
+    structure() keys, leaving out counter-ions."""
     structures = {r["UNII"]: structure(r["SMILES"]) for r in records}
     by_structure = defaultdict(set)
     for r in records:
         n, parts = structures[r["UNII"]]
-        if n == 1 and parts and r["INGREDIENT_TYPE"] == "INGREDIENT SUBSTANCE":
+        if n == 1 and parts and r["INGREDIENT_TYPE"] in PARENT_TYPES:
             by_structure[parts[0]].add(r["UNII"])
     pairs = {(u, p) for u, (n, parts) in structures.items() if n > 1
              for part in parts for p in by_structure.get(part, ()) if p != u}

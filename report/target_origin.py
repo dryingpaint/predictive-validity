@@ -13,6 +13,9 @@ with its program's disease, each a row of preclin.target_disease with its labell
 status that keeps it out of every origin group (entry_origin, in this order):
 - pathogen: the entity acts on a pathogen (preclin.moiety.target_kind), so it has no human target and no pair;
 - no_target: no human primary target (no single target, or unknown);
+- supporting_role: in this program the entity only supports another treatment (preclin.program_role: it protects
+  against another drug's harm, is hormone add-back, raises another drug's exposure, or prevents a complication of
+  another treatment), so it tests no hypothesis about its target in the disease;
 - validated_at_entry: a pair was already validated at entry (preclin.target_disease.validated_at_entry);
 - no_pair: its program has no disease, or none of its gene-disease pairs is in preclin.target_disease;
 - unlabelled: a pair has no labelled origin (it was first tested before 2008, or is not in the hub);
@@ -38,8 +41,9 @@ Descriptive, not registered (route_contrasts): for each route of target selectio
 pooled, the adjusted risk ratio of approval (APPROVED) and of a not-causal stop (OUTCOME) against every other settled
 origin; a program that stopped although its target was causal counts as not stopping for a non-causal target.
 
-What first proposed the target (origin_counts): every labelled pair's origin as stored, counted against the pairs a
-supported label settles (any origin but UNSETTLED), with the genetic origins (GENETIC) together.
+What first proposed the target (origin_counts): every labelled pair the latest build still finds (current)
+with its origin as stored, counted against the pairs a supported label settles (any origin but UNSETTLED), with the
+genetic origins (GENETIC) together.
 
 Writes report/output/target_origin/: by_origin.csv, tests.csv, origin_counts.csv, origin_by_area.csv,
 origin_by_period.csv, route_by_area.csv, route_by_period.csv, route_contrasts.csv and numbers.json.
@@ -77,7 +81,7 @@ NEVER_WORKED_FATES = ("worked_elsewhere_only", "worked_related", "never_worked_s
 CIRCULAR_ORIGINS = ("earlier_drug_other_disease",)
 MODES = [f"mode_{m}" for m in ENGAGED_MODES]
 # Statuses that keep an entry out of every origin group (entry_origin), in the order they are assigned
-STATUSES = ("pathogen", "no_target", "validated_at_entry", "no_pair", "unlabelled", "mixed")
+STATUSES = ("pathogen", "no_target", "supporting_role", "validated_at_entry", "no_pair", "unlabelled", "mixed")
 # The origins a pair carries when no supported label settles it (they enter the test only in its sensitivities)
 UNSETTLED = ("unclear", "disputed", "not_reached")
 # The two pilot gates' results (pipeline.target_origin gate), kept beside the run's audit
@@ -98,12 +102,14 @@ CONTRASTS = {"o1": (EXPOSED, REFERENCE),
              "observational_biomarker": (("observational_biomarker",), REFERENCE),
              "diseased_tissue": (("diseased_tissue",), REFERENCE)}
 
-ORIGINS_SQL = """SELECT h.ensembl_id, h.mondo_id, h.first_entry, h.validated_at_entry, o.origin, o.grade,
+ORIGINS_SQL = """SELECT h.ensembl_id, h.mondo_id, h.first_entry, h.validated_at_entry, h.current, o.origin, o.grade,
                         o.check_outcome, o.discovery_route, a.bio_area
                  FROM preclin.target_disease h
                  LEFT JOIN preclin.target_disease_origin o
                    ON (o.ensembl_id, o.mondo_id) = (h.ensembl_id, h.mondo_id) AND o.basis = 'labelled'
                  LEFT JOIN preclin.mondo_bio_area a ON a.mondo_id = h.mondo_id"""
+# Programs in which the entity only supports another treatment: they make no target-disease hypothesis
+SUPPORTING_SQL = "SELECT moiety_id, mondo_id FROM preclin.program_role WHERE role <> 'acts_on_disease'"
 # Labels the check failed on the source's year alone: the label as read, from its decision
 ANY_DATE_SQL = """SELECT o.ensembl_id, o.mondo_id, d.parsed_output->>'origin' AS origin,
                          d.parsed_output->>'grade' AS grade
@@ -121,9 +127,10 @@ def any_date_labels(pairs: pd.DataFrame, year_only: pd.DataFrame) -> pd.DataFram
     return pairs.assign(origin=[read.get(k, o) for k, o in zip(keys, pairs.origin)])
 
 
-def entry_origin(d: pd.DataFrame, genes: dict, pairs: pd.DataFrame) -> pd.DataFrame:
+def entry_origin(d: pd.DataFrame, genes: dict, pairs: pd.DataFrame, supporting: set = frozenset()) -> pd.DataFrame:
     """d (moiety_id, mondo_id, target_kind) with `pairs`, the keys "ensembl_id|mondo_id" of its gene-disease pairs in
-    the hub, and `origin`: the one labelled origin its pairs share, or the first status of STATUSES that applies."""
+    the hub, and `origin`: the one labelled origin its pairs share, or the first status of STATUSES that applies
+    (`supporting`: the (moiety_id, mondo_id) programs whose role is not acts_on_disease)."""
     hub = {(e, m): (v, o) for e, m, v, o in zip(pairs.ensembl_id, pairs.mondo_id, pairs.validated_at_entry,
                                                  pairs.origin)}
     keys, origin = [], []
@@ -134,6 +141,7 @@ def entry_origin(d: pd.DataFrame, genes: dict, pairs: pd.DataFrame) -> pd.DataFr
         labels = {o for _, (_, o) in found}
         origin.append("pathogen" if kind == "pathogen" else
                       "no_target" if not genes.get(moiety) else
+                      "supporting_role" if (moiety, mondo) in supporting else
                       "validated_at_entry" if any(v for _, (v, _) in found) else
                       "no_pair" if not found else
                       "unlabelled" if len(found) < len(gs) or any(pd.isna(o) for o in labels) else
@@ -294,12 +302,14 @@ def main() -> None:
     genes = t.groupby("moiety_id").ens.apply(lambda s: sorted(set(s))).to_dict()
     pairs = frame.query(ORIGINS_SQL)
     year_only = frame.query(ANY_DATE_SQL)
+    role = frame.query(SUPPORTING_SQL)
+    supporting = set(zip(role.moiety_id, role.mondo_id))
     h = engaged_modes()
     key = pd.Series(keys(d), index=d.index)
     d = history_outcomes(d, key, h)
-    e = entry_origin(d, genes, pairs)
+    e = entry_origin(d, genes, pairs, supporting)
     e = e.assign(**{APPROVED: e.approval_date.notna().astype(float)})
-    e_any = entry_origin(d, genes, any_date_labels(pairs, year_only))
+    e_any = entry_origin(d, genes, any_date_labels(pairs, year_only), supporting)
     t = contrasts(e, e_any)
     desc = descriptive_contrasts(e)
     contrasts_table({**t, **{f"descriptive_{k}": v for k, v in desc.items()}}).to_csv(
@@ -308,8 +318,9 @@ def main() -> None:
     routes.to_csv(os.path.join(OUT, "route_contrasts.csv"), index=False)
     table = by_origin(e)
     table.to_csv(os.path.join(OUT, "by_origin.csv"), index=False)
-    p = pair_frame(pairs)
-    counts, origins = origin_counts(pairs)
+    current = pairs[pairs.current]
+    p = pair_frame(current)
+    counts, origins = origin_counts(current)
     counts.to_csv(os.path.join(OUT, "origin_counts.csv"), index=False)
     for by in ("bio_area", "period"):
         shares(p, by, "origin").to_csv(os.path.join(OUT, f"origin_by_{by.replace('bio_', '')}.csv"), index=False)

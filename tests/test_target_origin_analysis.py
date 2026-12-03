@@ -179,3 +179,8 @@ def test_origin_counts_take_shares_of_the_settled_pairs_and_pool_the_genetic_ori
     assert (n["labelled"], n["settled"], n["unclear"], n["disputed"], n["not_reached"]) == (7, 4, 1, 1, 1)
     assert n["genetic_share"] == 0.5 and n["share"]["diseased_tissue"] == 0.5
     assert t.set_index("origin").settled_share.isna().to_dict()["unclear"]
+
+
+def test_an_entry_whose_drug_only_supports_another_treatment_has_no_origin_group():
+    e = entry_origin(entries([(1, "M1", "human_protein")]), GENES, PAIRS, supporting={(1, "M1")})
+    assert list(e.origin) == ["supporting_role"]
