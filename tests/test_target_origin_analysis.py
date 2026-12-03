@@ -70,7 +70,7 @@ def cohort(rate_exposed: float, rate_reference: float, n: int = 40, seed: int = 
                 rows.append({"origin": origin, "target": f"T{g}-{t}", "pairs": (f"G{g}-{t}|M{i}",),
                              "phase": 2 + (i == 2), "bio_area": "oncology" if t % 2 else "neurology",
                              "modality": "small_molecule", "era": "2008-11", "novel": 1.0,
-                             OUTCOME: float(rng.random() < rate)})
+                             "precedent": float(i == 0), OUTCOME: float(rng.random() < rate)})
     return pd.DataFrame(rows)
 
 
@@ -93,9 +93,11 @@ def test_the_unclear_sensitivities_move_unclear_entries_into_each_group():
     assert t["unclear_as_exposed"]["o1"]["exposed"]["entries"] == 360
     assert t["unclear_as_reference"]["o1"]["reference"]["entries"] == 240
     assert t["phase2"]["o1"]["exposed"]["entries"] == 160
+    # first in class: only the entries whose target had no approved drug for any disease at entry
+    assert t["first_in_class"]["o1"]["exposed"]["entries"] == 160
     table = contrasts_table(t)
     assert set(table.analysis) == {"primary", "unclear_as_exposed", "unclear_as_reference", "unsettled_as_exposed",
-                                   "unsettled_as_reference", "phase2", "any_date"}
+                                   "unsettled_as_reference", "phase2", "any_date", "first_in_class"}
 
 
 def test_each_route_is_compared_with_every_other_settled_origin_on_approval_and_not_causal_stops():
@@ -109,6 +111,16 @@ def test_each_route_is_compared_with_every_other_settled_origin_on_approval_and_
     # with no tumour genetics entries, the pooled row is human genetics alone
     assert r.loc[("human_genetics", OUTCOME)].rr == r.loc[("genetics", OUTCOME)].rr
     assert r.loc[("mouse_genetics", APPROVED)].exposed_entries == 0 and pd.isna(r.loc[("mouse_genetics", APPROVED)].rr)
+
+
+def test_an_earlier_drug_origin_enters_no_not_causal_comparison():
+    d = pd.concat([cohort(0.4, 0.1), cohort(0.9, 0.9, n=5).assign(origin="earlier_drug_other_disease")])
+    d[APPROVED] = 1.0 - d[OUTCOME]
+    r = route_contrasts(d).set_index(["route", "outcome"])
+    assert r.loc[("genetics", OUTCOME)].reference_entries == 240
+    assert r.loc[("genetics", APPROVED)].reference_entries == 300
+    assert pd.isna(r.loc[("earlier_drug_other_disease", OUTCOME)].rr)
+    assert r.loc[("earlier_drug_other_disease", APPROVED)].exposed_entries == 60
 
 
 def test_by_origin_gives_each_modes_share_and_approval():
