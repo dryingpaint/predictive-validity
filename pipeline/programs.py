@@ -12,7 +12,12 @@ A trial is in scope when it lists Early Phase 1, Phase 1, 2 or 3 (any sponsor,
 any date). Intervention names (DRUG, BIOLOGICAL, GENETIC, COMBINATION_PRODUCT)
 and condition strings are registered in preclin.drug and preclin.indication,
 keyed by their lower-case alphanumerics (norm), so pipeline.drugs and
-pipeline.indications resolve them.
+pipeline.indications resolve them. A sponsor code that trials of different lead
+sponsors write for different drugs (AV-101: VistaGen's 4-chlorokynurenine and
+Aerovate's inhaled imatinib) is registered once per drug: CODE_TASK reads each
+sponsor's use of a code written by more than one sponsor and groups the sponsors
+that mean the same drug; every group but the one with the most trials gets its own
+name, the code followed by its sponsors in brackets (preclin.drug_sponsor_split).
 """
 from __future__ import annotations
 
@@ -25,6 +30,7 @@ from datetime import date
 from psycopg2.extras import Json, execute_values
 
 from pipeline import llm
+from pipeline.drugs import is_code
 
 IN_SCOPE_PHASES = ["EARLY_PHASE1", "PHASE1", "PHASE2", "PHASE3"]
 DRUG_TYPES = {"DRUG", "BIOLOGICAL", "GENETIC", "COMBINATION_PRODUCT"}
@@ -44,21 +50,90 @@ def mondo_ancestors(cur) -> defaultdict[str, set[str]]:
     return ancestors
 
 
+CODE_SYSTEM = """Clinical trials of different lead sponsors write the same sponsor code as an intervention name. Usually they mean one drug (a licensor and a licensee, a cooperative group running a company's drug); sometimes two companies happen to use one code for different drugs.
+
+You are given, for each sponsor, how its trials describe the intervention (other names, description, trial title). Group the sponsors that mean the same drug: every sponsor in exactly one group. When the descriptions do not say which drug a sponsor means, put it with the group whose drug its trials fit; alone only when it plainly names a different substance."""
+
+CODE_SCHEMA = {
+    "type": "object",
+    "properties": {"groups": {"type": "array", "items": {
+        "type": "object",
+        "properties": {"sponsors": {"type": "array", "items": {"type": "string"}}, "drug": {"type": "string"}},
+        "required": ["sponsors", "drug"], "additionalProperties": False}}},
+    "required": ["groups"],
+    "additionalProperties": False,
+}
+
+
+def render_code(p: dict) -> str:
+    uses = "\n".join(f"- {u['sponsor']}: {u['uses']}" for u in p["sponsors"])
+    return f"Code: {p['code']}\n\nHow each sponsor's trials describe it:\n{uses}"
+
+
+def validate_code(p: dict, out: dict) -> None:
+    got = sorted(s for g in out["groups"] for s in g["sponsors"])
+    if got != sorted(u["sponsor"] for u in p["sponsors"]):
+        raise ValueError(f"groups cover {got}")
+
+
+CODE_TASK = llm.Task(name="sponsor_code_drug", prompt_version="v1", schema_version="v1", system=CODE_SYSTEM,
+                     schema=CODE_SCHEMA, render=render_code, validate=validate_code, subject_type="drug",
+                     effort="low", max_tokens=1500)
+CODE_USES = 3  # descriptions shown per sponsor
+
+
+def code_items(uses: dict[str, dict[str, list[str]]], names: dict[str, str]) -> dict[str, dict]:
+    """One item per code-shaped name written by more than one lead sponsor: each sponsor's descriptions."""
+    return {k: {"code": names[k], "sponsors": [{"sponsor": sp, "uses": " | ".join(us[:CODE_USES])}
+                                               for sp, us in sorted(by.items())]}
+            for k, by in uses.items() if is_code(k) and len(by) > 1}
+
+
+def split_names(decided: list[tuple[str, int, dict]], trials: dict[tuple[str, str], int],
+                names: dict[str, str]) -> dict[tuple[str, str], tuple[str, str, int]]:
+    """(name key, sponsor) -> (split key, display name, decision) for each sponsor outside the group with the most
+    trials of a code CODE_TASK split into several drugs."""
+    out = {}
+    for k, did, o in decided:
+        groups = sorted(o["groups"], key=lambda g: (-sum(trials.get((k, s), 0) for s in g["sponsors"]),
+                                                    sorted(g["sponsors"])))
+        for g in groups[1:]:
+            display = f"{names[k]} [{'; '.join(sorted(g['sponsors']))}]"
+            for sp in g["sponsors"]:
+                out[(k, sp)] = (norm(display), display, did)
+    return out
+
+
 def register(_args) -> None:
     with llm.connect() as conn, conn.cursor() as cur:
-        cur.execute("""SELECT nct_id, interventions, arm_groups, conditions FROM preclin.ctgov_study
-                       WHERE phases && %s::text[]""", (IN_SCOPE_PHASES,))
+        cur.execute("""SELECT nct_id, interventions, arm_groups, conditions, coalesce(lead_sponsor, '?'), brief_title
+                       FROM preclin.ctgov_study WHERE phases && %s::text[]""", (IN_SCOPE_PHASES,))
         studies = cur.fetchall()
+    uses, trials, first_name = defaultdict(lambda: defaultdict(list)), Counter(), {}
+    for nct, interventions, _, _, sponsor, title in studies:
+        for iv in interventions:
+            key = norm(iv.get("name"))
+            if iv.get("type") in DRUG_TYPES and key:
+                first_name.setdefault(key, iv["name"].strip())
+                trials[(key, sponsor)] += 1
+                desc = "; ".join(filter(None, [", ".join(iv.get("otherNames") or []), iv.get("description") or ""]))
+                uses[key][sponsor].append(f"{desc[:200]} (trial: {title or '?'})")
+    items = code_items(uses, first_name)
+    split = split_names(llm.decisions(llm.run(CODE_TASK, items)), trials, first_name) if items else {}
+    with llm.connect() as conn, conn.cursor() as cur:
         drug_names, drug_syns = defaultdict(Counter), defaultdict(set)
         cond_names = defaultdict(Counter)
         study_drugs = {}
         study_conds = set()
-        for nct, interventions, arms, conditions in studies:
+        for nct, interventions, arms, conditions, sponsor, _ in studies:
             arm_type = {a.get("label"): a.get("type") or "UNKNOWN" for a in arms}
             for iv in interventions:
                 key = norm(iv.get("name"))
                 if iv.get("type") not in DRUG_TYPES or not key:
                     continue
+                if (key, sponsor) in split:
+                    key, name, _ = split[(key, sponsor)]
+                    iv = {**iv, "name": name}
                 drug_names[key][iv["name"].strip()] += 1
                 drug_syns[key].update(o.strip() for o in iv.get("otherNames") or [] if o.strip())
                 seen = study_drugs.get((nct, key), (None, []))[1]
@@ -88,9 +163,14 @@ def register(_args) -> None:
         cur.execute("DELETE FROM preclin.ctgov_study_indication")
         execute_values(cur, "INSERT INTO preclin.ctgov_study_indication (nct_id, indication_id) VALUES %s",
                        [(nct, ind_id[k]) for nct, k in study_conds], page_size=10000)
+        cur.execute("DELETE FROM preclin.drug_sponsor_split")
+        execute_values(cur, """INSERT INTO preclin.drug_sponsor_split (normalized_name, lead_sponsor, split_name,
+                                 llm_decision_id) VALUES %s""",
+                       [(k, sp, sk, did) for (k, sp), (sk, _, did) in sorted(split.items())])
         conn.commit()
     print(f"in-scope studies={len(studies)} drug names={len(drug_names)} conditions={len(cond_names)} "
-          f"study-drug links={len(study_drugs)} study-condition links={len(study_conds)}")
+          f"study-drug links={len(study_drugs)} study-condition links={len(study_conds)} "
+          f"codes checked={len(items)} sponsor splits={len(split)}")
 
 
 ROLE_SYSTEM = """You read a clinical trial's arms and interventions and say what role each molecular entity plays in it.

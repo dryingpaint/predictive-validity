@@ -267,3 +267,20 @@ onward. So all code fixes land first, and the database is rebuilt once.
 | 6 | The six audited approvals match the auditor; rivaroxaban/PAD is dated 2018-10-11 |
 | 7 | NCT01808638 is not assessable |
 | 8 | NCT02170025 is B2; a B1 audit sample agrees |
+
+## Target audit (2026-12-02)
+
+A drug-by-drug comparison of our primary targets with the approved-target list of Halip, Avram and Oprea
+(Nat Rev Drug Discov 2026, supplement 2) and with ChEMBL mechanisms found that target calls are accurate.
+The errors came from entity identity and from what a program tests. Each is fixed at its source:
+
+| Error | Example | Fix |
+|---|---|---|
+| A combination's partner target given to a component | acetazolamide → CNR1 (IHL-42X with dronabinol); carteolol → PTGFR; berahyaluronidase alfa → PD-1 | `pipeline.targets resolve` checks every primary target a partner sharing a string or code also carries (task moiety_target_partner) and drops the partner's: 35 targets |
+| One sponsor code for two drugs | AV-101: VistaGen's 4-chlorokynurenine and Aerovate's inhaled imatinib | `pipeline.programs register` asks which sponsors writing a code mean the same drug (task sponsor_code_drug) and registers the rest under their own name (`preclin.drug_sponsor_split`): 177 codes, mostly generic arm labels |
+| A salt's parent read as its counter-ion | enlicitide decanoate → capric acid, so it never merged with enlicitide | `pipeline.unii parents` compares components by InChIKey without the protonation flag and accepts ionic-moiety records; the merge followed |
+| Duplicates no registry links | rESP and recombinant erythropoietin stimulating protein | the same-entity pass merges an unregistered named pair when one name is the other's initials and the decision agrees |
+| A program in which the drug only supports another treatment counted as a target hypothesis | famotidine, esomeprazole in NSAID combinations for arthritis; estradiol add-back; samidorphan; cedazuridine, tipiracil; trilaciclib in lung cancer | `pipeline.target_disease build` labels each program's role (task program_role, `preclin.program_role`); only acts_on_disease programs make pairs; a stored pair that no longer qualifies keeps its row with `current` false, and `report.target_origin` counts current pairs and gives such entries the status supporting_role |
+
+Left as they are, by rule: timbetasin and thymosin β4 (the registry holds them as two substances), and
+GSK2340272A / GSK2340274A (two manufacturers' H1N1 vaccines that a model alone took for one).

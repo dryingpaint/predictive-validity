@@ -567,7 +567,8 @@ def unii(_args, only: set[int] | None = None) -> None:
     """Resolve every entity (with only, those entities) to its UNII substance, merge entities that resolved to the
     same one, or to the substance an entity already holds, into a single entity named by the substance's
     nonproprietary name (nonproprietary_name), run the same-entity pass (same_entities; with --named-pairs, also
-    entities named by another's code or alias, merged when the registry or ChEMBL agrees). Merged-away entities
+    entities named by another's code or alias, merged when the registry or ChEMBL agrees, or, when neither holds a
+    UNII, when one name is the other's initials and the decision agrees). Merged-away entities
     are deleted by merge_groups; no other entity is."""
     with llm.connect() as conn, conn.cursor() as cur:
         cur.execute("""
@@ -873,6 +874,20 @@ def confirmed_same(cur, pairs: set[tuple[int, int]]) -> dict[tuple[int, int], st
 
 
 SAME_AUDIT = "report/audits/entity_merges.json"
+# A named pair neither of whose entities holds a UNII has no registry substance to confirm it: the decision's
+# agreement merges it only when one name is the other's initials (is_initialism), the one case where the names
+# themselves settle it; codes such as GSK2340272A and GSK2340274A (two manufacturers' H1N1 vaccines) stay apart
+UNREGISTERED = "named by the other's code or alias; neither has a registry substance"
+
+
+def is_initialism(a: str, b: str) -> bool:
+    """Whether one name is the initials of the other's words, case and hyphens ignored (rESP and recombinant
+    erythropoietin stimulating protein; SBG and soluble beta-glucan)."""
+    def initials(name: str) -> str:
+        return "".join(w[0] for w in re.split(r"[\s\-/]+", name.lower()) if w)
+    def letters(name: str) -> str:
+        return re.sub(r"[^a-z]", "", name.lower())
+    return any(len(letters(x)) >= 3 and " " not in x.strip() and letters(x) == initials(y) for x, y in ((a, b), (b, a)))
 
 
 def same_entities(dry_run: bool = False, named: bool = True) -> None:
@@ -926,8 +941,11 @@ def same_entities(dry_run: bool = False, named: bool = True) -> None:
     decided = llm.decisions(llm.run(SAME_TASK, items))
     named_said = {int(k.split("|")[0]): (set(out["same"]), out["rationale"])
                   for k, _, out in llm.decisions(llm.run(SAME_TASK, named_items))} if named_items else {}
-    named_merges = {(a, b): sources[(a, b)] for a, b in pairs
-                    if b in named_said.get(a, (set(), ""))[0] and (a, b) in sources}
+    said_same = {(a, b) for a, b in pairs if b in named_said.get(a, (set(), ""))[0]}
+    named_merges = {p: sources[p] for p in said_same if p in sources}
+    named_merges |= {(a, b): UNREGISTERED for a, b in said_same - set(sources)
+                     if not by_id[a]["unii"] and not by_id[b]["unii"]
+                     and is_initialism(by_id[a]["name"], by_id[b]["name"])}
     said = {int(k): set(out["same"]) for k, _, out in decided}
     named = {int(k): out["name"].strip() for k, _, out in decided if out["same"] and out["name"].strip()}
     seen = {int(k): {c["moiety_id"] for c in it["candidates"]} for k, it in items.items()}
@@ -1254,7 +1272,8 @@ def main() -> None:
     sp.set_defaults(fn=split)
     u = sub.add_parser("unii")
     u.add_argument("--named-pairs", action="store_true",
-                   help="also merge entities named by another's code or alias when the registry or ChEMBL agrees")
+                   help="also merge entities named by another's code or alias when the registry or ChEMBL agrees "
+                        "(or, neither holding a UNII, one name is the other's initials and the decision agrees)")
     u.set_defaults(fn=unii)
     sub.add_parser("modality").set_defaults(fn=modality)
     q = sub.add_parser("same")

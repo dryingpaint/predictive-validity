@@ -255,3 +255,12 @@ def test_undoing_a_unii_merge_names_the_merged_entity_and_its_substance():
     payload = {"name": "zuraprep", "codes": ["ZP-1"], "aliases": []}
     survivor, names, unii = merged_names("moiety_unii", payload, {"unii": "ND2M416302"}, alive=set())
     assert survivor is None and names == ["zuraprep", "ZP-1"] and unii == "ND2M416302"
+
+
+
+def test_one_name_spelling_the_initials_of_the_other_is_an_initialism():
+    from pipeline.drugs import is_initialism
+    assert is_initialism("rESP", "recombinant erythropoietin stimulating protein")
+    assert is_initialism("soluble beta-glucan", "SBG")
+    assert not is_initialism("GSK2340272A", "GSK2340274A")
+    assert not is_initialism("V3-OVA", "V3-MOMMO")

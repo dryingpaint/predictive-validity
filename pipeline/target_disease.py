@@ -5,7 +5,12 @@ proposed each (issue #146).
     python -m pipeline.target_disease provisional  # preclin.target_disease_origin, basis provisional
 
 A pair is a human primary target of an entity (preclin.moiety_target) and the disease of one of the entity's programs
-that entered Phase 2 or 3 with an industry trial (report.section1.phase_rows, any year). Its first entry is the
+that entered Phase 2 or 3 with an industry trial (report.section1.phase_rows, any year) in which the entity acts on
+the disease itself (ROLE_TASK, stored in preclin.program_role): a component given to protect against another drug's
+harm (famotidine in an ibuprofen combination for arthritis), as add-back, to raise another drug's exposure, or to
+prevent a complication of another treatment (trilaciclib for chemotherapy myelosuppression in lung cancer) tests no
+hypothesis about its target in that disease. A stored pair that no longer qualifies stays when it carries a labelled
+origin, with current false. Its first entry is the
 earliest such entry of any program on the target in the disease. It was validated at entry when its approval fact
 (pipeline.target_origin.approval_fact, read from the approval index the evidence chart uses) is close: an entity on the
 target was FDA-approved for the disease, or a term within MONDO Lin 0.8 of it, before that date.
@@ -35,10 +40,10 @@ FAMILY_ORIGIN = {"mendelian": "human_genetics", "burden": "human_genetics", "gwa
                  "mgi": "mouse_genetics", "expression": "diseased_tissue", "crispr": "cell_line_perturbation"}
 EARLY = date(1990, 1, 1)  # phase entries are read from this date, before which the registry holds almost nothing
 
-BUILD_METHOD = "target_disease@v2"
+BUILD_METHOD = "target_disease@v3"
 BUILD_DESCRIPTION = """Pairs: every (Ensembl gene of a human primary target in preclin.moiety_target, MONDO disease of
 a program of that entity) where the program entered Phase 2 or 3 with an industry trial (report.section1.phase_rows,
-window from 1990, skipped phases not counted). first_entry: the earliest such entry for the pair. programs: distinct
+window from 1990, skipped phases not counted) and the entity acts on the disease itself (program_role, ROLE_TASK). first_entry: the earliest such entry for the pair. programs: distinct
 programs. validated_at_entry: the pair's approval fact as of first_entry is close (pipeline.target_origin.approval_fact
 over report.section3.Evidence, the evidence chart's approval index: an entity with a primary target on the gene has an
 FDA approval for a MONDO term within Lin 0.8 of the disease dated before first_entry, an approval that predates the FDA
@@ -52,6 +57,75 @@ before the year of first_entry (ties in the order of FAMILY_ORIGIN, then the app
 next distinct one. No evidence before entry: unclear, with no year."""
 
 
+ROLE_SYSTEM = """You say what part a drug plays in its clinical development for one disease: whether the drug acts on that disease itself, or only supports another treatment given to people with the disease.
+
+- acts_on_disease: the drug is meant to treat, prevent or diagnose the disease or its symptoms through its own mechanism, alone or with other drugs (including an add-on to standard therapy, and a supportive-care disease that is itself the program's disease, such as chemotherapy-induced nausea).
+- protects_against_other_drug: it is combined with another drug to reduce that drug's harm, not to treat the disease (a proton-pump inhibitor or H2 blocker in a fixed-dose NSAID combination for arthritis; an opioid antagonist added to an antipsychotic to limit weight gain).
+- hormone_add_back: hormone added back to offset the effects of a hormone-suppressing drug (estradiol and norethindrone with a GnRH antagonist for fibroids).
+- raises_other_drug_exposure: it raises another drug's exposure or effect without acting on the disease (cobicistat, cedazuridine with decitabine, tipiracil with trifluridine).
+- prevents_treatment_complication: it protects patients with the disease from a complication of another treatment while the program's disease is the underlying disease (trilaciclib against chemotherapy myelosuppression in small-cell lung cancer; G-CSF given to cancer patients).
+- other: none of these (an imaging or delivery agent, a vehicle).
+
+Decide from the trials and, when given, the approved use; quote the text that decides it."""
+
+ROLE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "role": {"type": "string", "enum": ["acts_on_disease", "protects_against_other_drug", "hormone_add_back",
+                                            "raises_other_drug_exposure", "prevents_treatment_complication",
+                                            "other"]},
+        "quote": {"type": "string"},
+    },
+    "required": ["role", "quote"],
+    "additionalProperties": False,
+}
+
+
+def render_role(p: dict) -> str:
+    trials = "\n".join(f"- {t}" for t in p["trials"])
+    return (f"Drug: {p['drug']} (targets: {', '.join(p['targets']) or 'none listed'})\nDisease: {p['disease']}\n"
+            f"Other investigational drugs in its trials: {', '.join(p['partners']) or 'none'}\n"
+            f"Approved use for this disease: {p['approval'] or 'none'}\nTrials:\n{trials}")
+
+
+ROLE_TASK = llm.Task(name="program_role", prompt_version="v1", schema_version="v1", system=ROLE_SYSTEM,
+                     schema=ROLE_SCHEMA, render=render_role, subject_type="program", effort="low", max_tokens=1000)
+ACTS = "acts_on_disease"
+TRIALS_SHOWN = 5  # of a program's trials, most advanced phase then latest start first
+
+
+def role_items(programs: pd.DataFrame) -> dict[str, dict]:
+    """One item per (entity, disease) program: the entity, its primary targets, the disease, the other
+    investigational entities of its trials, its approved use and its trials' titles."""
+    keys = [f"{m}|{d}" for m, d in zip(programs.moiety_id, programs.mondo_id)]
+    q = frame.query("""
+        SELECT p.moiety_id, p.mondo_id, m.name, o.label, a.evidence,
+               (SELECT array_agg(t.symbol ORDER BY t.symbol) FROM preclin.moiety_target mt
+                JOIN public.targets t ON t.id = mt.target_id WHERE mt.moiety_id = p.moiety_id AND mt.is_primary),
+               (SELECT array_agg(x.title ORDER BY x.phase DESC, x.start_date DESC NULLS LAST) FROM (
+                  SELECT DISTINCT s.brief_title AS title, dt.phase, s.start_date FROM preclin.dev_program_trial dt
+                  JOIN preclin.ctgov_study s USING (nct_id) WHERE dt.program_id = p.program_id) x),
+               (SELECT array_agg(DISTINCT m2.name ORDER BY m2.name) FROM preclin.dev_program_trial dt
+                JOIN preclin.ctgov_study_moiety sm ON sm.nct_id = dt.nct_id AND sm.role = 'investigational'
+                JOIN preclin.moiety m2 ON m2.moiety_id = sm.moiety_id
+                WHERE dt.program_id = p.program_id AND sm.moiety_id <> p.moiety_id)
+        FROM preclin.dev_program p JOIN preclin.moiety m USING (moiety_id)
+        JOIN preclin.ontology_term o ON o.ontology = 'MONDO' AND o.term_id = p.mondo_id
+        LEFT JOIN preclin.dev_program_approval a ON a.program_id = p.program_id AND a.approved = 'yes'
+        WHERE (p.moiety_id::text || '|' || p.mondo_id) = ANY(%s)""", (keys,))
+    return {f"{r.moiety_id}|{r.mondo_id}": {"drug": r.name, "disease": r.label, "targets": list(r[5] or []),
+                                           "trials": list(r[6] or [])[:TRIALS_SHOWN], "partners": list(r[7] or [])[:8],
+                                           "approval": r.evidence if isinstance(r.evidence, str) else None}
+            for r in q.itertuples(index=False)}
+
+
+def roles(programs: pd.DataFrame) -> pd.DataFrame:
+    """(moiety_id, mondo_id, role, llm_decision_id) for each program, from ROLE_TASK."""
+    out = [(int(k.split("|")[0]), k.split("|")[1], o["role"], did)
+           for k, did, o in llm.decisions(llm.run(ROLE_TASK, role_items(programs)))]
+    return pd.DataFrame(out, columns=["moiety_id", "mondo_id", "role", "llm_decision_id"])
+
+
 def entries() -> pd.DataFrame:
     """program_id -> date of its first Phase 2 or Phase 3 entry, entered rather than skipped."""
     snap = frame.snapshot()
@@ -60,10 +134,13 @@ def entries() -> pd.DataFrame:
     return rows.groupby("program_id").entry.min().rename("entry").reset_index()
 
 
-def pairs() -> pd.DataFrame:
-    """One row per (ensembl_id, mondo_id): symbol, first_entry, programs, validated_at_entry."""
+def pairs(role: pd.DataFrame) -> pd.DataFrame:
+    """One row per (ensembl_id, mondo_id): symbol, first_entry, programs, validated_at_entry, from the programs
+    whose role (roles) is ACTS."""
     progs = frame.programs()[["program_id", "moiety_id", "mondo_id"]].dropna()
     e = progs.merge(entries(), on="program_id")
+    acting = role[role.role == ACTS][["moiety_id", "mondo_id"]]
+    e = e.merge(acting, on=["moiety_id", "mondo_id"])
     t = targets()[["moiety_id", "ens"]].drop_duplicates()
     d = e.merge(t, on="moiety_id")
     out = d.groupby(["ens", "mondo_id"]).agg(first_entry=("entry", "min"), programs=("program_id", "nunique")) \
@@ -117,20 +194,35 @@ def origins(hub: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(out)
 
 
+def targeted_programs() -> pd.DataFrame:
+    """(moiety_id, mondo_id) of every program with a Phase 2 or 3 entry whose entity has a human primary target."""
+    progs = frame.programs()[["program_id", "moiety_id", "mondo_id"]].dropna()
+    e = progs.merge(entries(), on="program_id")
+    e = e[e.moiety_id.isin(targets().moiety_id)]
+    return e[["moiety_id", "mondo_id"]].drop_duplicates()
+
+
 def build(_args) -> None:
-    hub = pairs()
+    role = roles(targeted_programs())
+    hub = pairs(role)
     with llm.connect() as conn, conn.cursor() as cur:
+        cur.execute("DELETE FROM preclin.program_role")
+        execute_values(cur, "INSERT INTO preclin.program_role (moiety_id, mondo_id, role, llm_decision_id) VALUES %s",
+                       [(int(r.moiety_id), r.mondo_id, r.role, int(r.llm_decision_id)) for r in role.itertuples()],
+                       page_size=5000)
         llm.record_method(cur, BUILD_METHOD, "Target-disease hypotheses that reached Phase 2", BUILD_DESCRIPTION,
                           ["preclin.dev_program", "preclin.dev_program_trial", "preclin.moiety_target",
                            "preclin.dev_program_approval", "MONDO"], {"close": CLOSE, "from": str(EARLY)})
         execute_values(cur, """INSERT INTO preclin.target_disease AS t
-                                 (ensembl_id, mondo_id, symbol, first_entry, programs, validated_at_entry, method_id)
+                                 (ensembl_id, mondo_id, symbol, first_entry, programs, validated_at_entry, current,
+                                  method_id)
                                VALUES %s
                                ON CONFLICT (ensembl_id, mondo_id) DO UPDATE SET symbol = EXCLUDED.symbol,
                                  first_entry = EXCLUDED.first_entry, programs = EXCLUDED.programs,
-                                 validated_at_entry = EXCLUDED.validated_at_entry, method_id = EXCLUDED.method_id""",
+                                 validated_at_entry = EXCLUDED.validated_at_entry, current = true,
+                                 method_id = EXCLUDED.method_id""",
                        [(r.ensembl_id, r.mondo_id, r.symbol, r.first_entry.date(), int(r.programs),
-                         bool(r.validated_at_entry), BUILD_METHOD) for r in hub.itertuples()], page_size=2000)
+                         bool(r.validated_at_entry), True, BUILD_METHOD) for r in hub.itertuples()], page_size=2000)
         # a pair that no longer qualifies goes, with its provisional origin, unless it carries a labelled one
         cur.execute("CREATE TEMP TABLE keep (ensembl_id text, mondo_id text) ON COMMIT DROP")
         execute_values(cur, "INSERT INTO keep VALUES %s", list(zip(hub.ensembl_id, hub.mondo_id)), page_size=5000)
@@ -145,6 +237,8 @@ def build(_args) -> None:
                                          WHERE (s.ensembl_id, s.mondo_id) = (t.ensembl_id, t.mondo_id))
                          AND NOT EXISTS (SELECT 1 FROM preclin.target_literature_search s
                                          WHERE (s.ensembl_id, s.mondo_id) = (t.ensembl_id, t.mondo_id))""")
+        cur.execute("""UPDATE preclin.target_disease t SET current = false
+                       WHERE NOT EXISTS (SELECT 1 FROM keep k WHERE (k.ensembl_id, k.mondo_id) = (t.ensembl_id, t.mondo_id))""")
         conn.commit()
     print(f"{len(hub):,} pairs; {int(hub.validated_at_entry.sum()):,} validated at entry", flush=True)
 

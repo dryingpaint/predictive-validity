@@ -27,3 +27,11 @@ def test_a_counter_ion_found_in_many_salts_is_no_parent():
     records = [record("MESYLIC_ACID", acid)]
     records += [record(f"SALT{i}", f"{acid}.{'C' * (i + 2)}N") for i in range(51)]
     assert parents(records) == set()
+
+
+def test_a_salt_of_a_charged_active_moiety_points_to_its_ionic_moiety_record():
+    quaternary = "C[N+](C)(C)CCCCC(=O)NCC(=O)O"
+    records = [record("ACTIVE_DECANOATE", f"{quaternary}.CCCCCCCCCC(=O)[O-]"),
+               record("ACTIVE", quaternary, kind="IONIC MOIETY"),
+               record("CAPRIC_ACID", "CCCCCCCCCC(=O)O")]
+    assert parents(records) == {("ACTIVE_DECANOATE", "ACTIVE"), ("ACTIVE_DECANOATE", "CAPRIC_ACID")}

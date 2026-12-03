@@ -13,6 +13,11 @@ the table is per entity, so each program sees all of them. Every returned
 symbol must name a human protein in public.targets, by its catalogue symbol or
 by an HGNC approved, previous or alias symbol of its gene (pipeline.hgnc), so
 TDGF1 resolves to CRIPTO and CD20 to MS4A1.
+An entity named in one intervention string or sponsor code with another entity (a fixed-dose combination,
+a co-formulation, a combination code such as IHL-42X for dronabinol and acetazolamide) can come back
+carrying its partner's target; each primary target that such a partner also carries is checked again
+(PARTNER_TASK), seeing the entity, its partners and the strings they share, and dropped when only the
+partner acts on it. An entity left without targets takes the target kind the check gives.
 Entities acting on pathogens, or without a defined molecular target, are
 recorded as such and get no target rows; entities without an industry trial,
 or whose decision failed, keep no target kind.
@@ -39,6 +44,7 @@ similarity without direction, so both kinds match.
 from __future__ import annotations
 
 import argparse
+import re
 from collections import defaultdict
 from datetime import date
 
@@ -121,6 +127,86 @@ TASK = llm.Task(name="moiety_targets", prompt_version="v2", schema_version="v1",
                 effort="medium", max_tokens=2000)
 
 
+PARTNER_SYSTEM = """A drug entity from clinical trials is named in intervention strings or sponsor codes together with other drug entities (a fixed-dose combination, a co-formulation, a combination product's code). Its molecular targets were read from all of its names and trials, so a target of a partner can have been given to it by mistake.
+
+For each listed target of the drug, say whether the drug itself binds or modulates that target to produce its effect (own), or whether only a partner in the combination acts on it (partner). Judge the drug as a substance on its own: acetazolamide inhibits carbonic anhydrases whether or not it is given with dronabinol, so CNR1 is the partner's; a hyaluronidase co-formulated with an antibody acts on hyaluronan, so the antibody's target is the partner's. A target both the drug and a partner act on is own.
+
+target_kind: the drug's own target kind if no target is own (no_single_target for an agent without a defined human protein target, such as an enzyme acting on hyaluronan; pathogen; unknown), else human_protein."""
+
+PARTNER_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "targets": {"type": "array", "items": {
+            "type": "object",
+            "properties": {"symbol": {"type": "string"}, "acts_on_it": {"type": "string", "enum": ["own", "partner"]},
+                           "reason": {"type": "string"}},
+            "required": ["symbol", "acts_on_it", "reason"], "additionalProperties": False}},
+        "target_kind": {"type": "string", "enum": ["human_protein", "pathogen", "no_single_target", "unknown"]},
+    },
+    "required": ["targets", "target_kind"],
+    "additionalProperties": False,
+}
+
+
+def render_partners(p: dict) -> str:
+    partners = "\n".join(f"- {q['name']}: {', '.join(q['targets']) or 'no human target'}" for q in p["partners"])
+    return (f"Drug: {p['name']}\nCode names: {', '.join(p['codes']) or 'none'}\nIts targets to judge: "
+            f"{', '.join(p['check'])}\nAll its targets: {', '.join(p['targets'])}\n\nNamed together with:\n{partners}"
+            f"\n\nShared strings and codes: {'; '.join(p['shared'])}")
+
+
+def validate_partners(p: dict, out: dict) -> None:
+    got = sorted(t["symbol"] for t in out["targets"])
+    if got != sorted(p["check"]):
+        raise ValueError(f"judged {got}, expected {sorted(p['check'])}")
+    if out["target_kind"] == "human_protein" and len(p["check"]) == len(p["targets"]) \
+            and all(t["acts_on_it"] == "partner" for t in out["targets"]):
+        raise ValueError("human_protein with every target the partner's")
+
+
+PARTNER_TASK = llm.Task(name="moiety_target_partner", prompt_version="v1", schema_version="v1", system=PARTNER_SYSTEM,
+                        schema=PARTNER_SCHEMA, render=render_partners, validate=validate_partners,
+                        subject_type="moiety", effort="low", max_tokens=2000)
+
+
+def partner_items(cur, primary: dict[int, set[str]], names: dict[int, tuple[str, list[str]]]) -> dict[str, dict]:
+    """One item per entity with a primary target that an entity it shares an intervention string or a sponsor code
+    with also carries as primary (partner_checks over those links), among the entities `names` holds (those the
+    target decisions cover: a partner outside them carries no target)."""
+    cur.execute("""SELECT a.moiety_id, b.moiety_id, d.display_name FROM preclin.drug_moiety a
+                   JOIN preclin.drug_moiety b ON b.drug_id = a.drug_id AND b.moiety_id <> a.moiety_id
+                   JOIN preclin.drug d ON d.drug_id = a.drug_id""")
+    shared = defaultdict(lambda: defaultdict(set))
+    for a, b, text in cur.fetchall():
+        shared[a][b].add(text)
+    holders = defaultdict(set)
+    for m, (_, codes) in names.items():
+        for c in codes:
+            holders[re.sub(r"[^a-z0-9]", "", c.lower())].add((m, c))
+    for hs in holders.values():
+        for a, ca in hs:
+            for b, _ in hs:
+                if a != b:
+                    shared[a][b].add(ca)
+    return {str(m): {"name": names[m][0], "codes": names[m][1], "check": sorted(check),
+                     "targets": sorted(primary[m]),
+                     "partners": [{"name": names[b][0], "targets": sorted(primary.get(b, ()))} for b in sorted(links)],
+                     "shared": sorted({t for ts in links.values() for t in ts})[:12]}
+            for m, links, check in partner_checks(primary, {a: {b: t for b, t in bs.items() if b in names}
+                                                    for a, bs in shared.items() if a in names})}
+
+
+def partner_checks(primary: dict[int, set[str]], shared: dict[int, dict[int, set[str]]]) \
+        -> list[tuple[int, dict[int, set[str]], set[str]]]:
+    """(entity, its partners with the strings they share, its primary targets a partner also carries as primary)."""
+    out = []
+    for m, links in shared.items():
+        check = primary.get(m, set()) & set().union(*(primary.get(b, set()) for b in links))
+        if check:
+            out.append((m, links, check))
+    return out
+
+
 def resolve(_args) -> None:
     with llm.connect() as conn, conn.cursor() as cur:
         load_symbols(cur)
@@ -154,12 +240,26 @@ def resolve(_args) -> None:
                             "strings": sorted(strings or [])[:8], "chembl": sorted(chembl[mid]),
                             "titles": titles or [], "diseases": diseases or []}
                  for mid, name, codes, modality, strings, titles, diseases in cur.fetchall()}
-    run_id = llm.run(TASK, items)
+    decided = llm.decisions(llm.run(TASK, items))
+    primary = {int(mid): {t["symbol"] for t in out["targets"] if t["primary"]} for mid, _, out in decided
+               if out["target_kind"] == "human_protein"}
+    with llm.connect() as conn, conn.cursor() as cur:
+        checks = partner_items(cur, primary, {int(k): (v["name"], v["codes"]) for k, v in items.items()})
+    dropped, kind_of = {}, {}
+    for mid, did, out in llm.decisions(llm.run(PARTNER_TASK, checks)) if checks else []:
+        dropped[int(mid)] = {t["symbol"] for t in out["targets"] if t["acts_on_it"] == "partner"}
+        kind_of[int(mid)] = (out["target_kind"], did)
     rows, kinds = [], []
-    for mid, did, out in llm.decisions(run_id):
-        kinds.append((int(mid), out["target_kind"], did))
-        if out["target_kind"] == "human_protein":
-            rows += [(int(mid), SYMBOL_TARGET[t["symbol"]], t["action"], t["primary"], did) for t in out["targets"]]
+    for mid, did, out in decided:
+        mid = int(mid)
+        own = [t for t in out["targets"] if t["symbol"] not in dropped.get(mid, set())]
+        kind = out["target_kind"]
+        if kind == "human_protein" and not any(t["primary"] for t in own):
+            kind, did = kind_of[mid]
+            own = []
+        kinds.append((mid, kind, did))
+        if kind == "human_protein":
+            rows += [(mid, SYMBOL_TARGET[t["symbol"]], t["action"], t["primary"], did) for t in own]
     with llm.connect() as conn, conn.cursor() as cur:
         cur.execute("DELETE FROM preclin.moiety_target")
         cur.execute("""UPDATE preclin.moiety SET target_kind = NULL, target_decision_id = NULL
@@ -169,7 +269,8 @@ def resolve(_args) -> None:
         execute_values(cur, """UPDATE preclin.moiety m SET target_kind = v.kind, target_decision_id = v.did
                                FROM (VALUES %s) AS v(mid, kind, did) WHERE m.moiety_id = v.mid""", kinds)
         conn.commit()
-    print(f"entities={len(items)} target rows={len(rows)}")
+    print(f"entities={len(items)} target rows={len(rows)} partner checks={len(checks)} "
+          f"partner targets dropped={sum(map(len, dropped.values()))}")
 
 
 MECHANISM_SYSTEM = """You state how germline variation in a human gene acts on a disease, from the human genetics literature. You are not told about any drug, and you answer from genetics alone.
