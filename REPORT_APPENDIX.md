@@ -100,10 +100,10 @@ The numbers each figure in the main tab draws, with the columns the figures leav
 
 | Transition | All programs (95% CI) | Developed in the US (95% CI) | BIO 2011–2020 |
 | :---- | :---- | :---- | :---- |
-| Phase 1 → Phase 2 | 57.5% (55.5–59.2), n=6,210 | 58.5% (56.0–61.0), n=3,930 | 52.0% |
-| Phase 2 → Phase 3 | 31.5% (30.1–32.9), n=6,095 | 34.0% (32.2–35.8), n=3,993 | 28.9% |
-| Phase 3 → Approval | 43.4% (40.4–46.1), n=1,998 | 57.2% (54.1–60.2), n=1,430 | 52.4% |
-| **Phase 1 → Approval (LOA)** | **7.9%** (7.1–8.7) | **11.4%** (10.2–12.6) | **7.9%** (novel drugs 6.8%) |
+| Phase 1 → Phase 2 | 57.3% (55.3–59.1), n=6,229 | 58.2% (55.4–60.9), n=3,950 | 52.0% |
+| Phase 2 → Phase 3 | 31.5% (30.0–32.9), n=6,097 | 34.0% (32.2–35.8), n=3,994 | 28.9% |
+| Phase 3 → Approval | 43.2% (40.4–46.1), n=1,994 | 57.1% (54.0–60.2), n=1,425 | 52.4% |
+| **Phase 1 → Approval (LOA)** | **7.8%** (7.0–8.6) | **11.3%** (10.0–12.6) | **7.9%** (novel drugs 6.8%) |
 
 ### Why programs stop
 
@@ -111,14 +111,14 @@ Cause of each Phase 2 and 3 stop as registered and after tracing.
 
 | Cause of the stop | As registered | After tracing: sourced | After tracing: sourced or likely |
 | :---- | :---- | :---- | :---- |
-| Efficacy or exposure (PK, dose, formulation) | 29% (1,610) | 41% (2,263) | 46% (2,508) |
-| Safety | 1% (69) | 4% (205) | 4% (216) |
-| Sponsor decision (portfolio, commercial, partner, acquisition, funding or closure) | 5% (270) | 12% (661) | 20% (1,119) |
-| Operational (enrollment, sites, supply, regulatory) | 5% (286) | 6% (322) | 6% (342) |
-| Positive readout, not yet advanced | 10% (523) | 17% (941) | 18% (973) |
-| Unknown | 50% (2,729) | 15% (820) | 1% (49) |
-| Did not actually stop | 0% (0) | 4% (224) | 4% (229) |
-| Not a development program | 0% (0) | 1% (51) | 1% (51) |
+| Efficacy or exposure (PK, dose, formulation) | 29% (1,611) | 41% (2,264) | 46% (2,506) |
+| Safety | 1% (69) | 4% (201) | 4% (212) |
+| Sponsor decision (portfolio, commercial, partner, acquisition, funding or closure) | 5% (270) | 12% (665) | 20% (1,124) |
+| Operational (enrollment, sites, supply, regulatory) | 5% (286) | 6% (323) | 6% (343) |
+| Positive readout, not yet advanced | 9% (521) | 17% (945) | 18% (979) |
+| Unknown | 50% (2,729) | 15% (818) | 1% (47) |
+| Did not actually stop | 0% (0) | 4% (220) | 4% (225) |
+| Not a development program | 0% (0) | 1% (50) | 1% (50) |
 
 ### Why drugs that engaged their target failed, by disease
 
@@ -128,11 +128,11 @@ By disease area, each failure mode as a share of the area's stops.
 
 | Disease area | Stops | Target not causal | Causal: drug fell short | Causal: wrong patients | Causal: wrong time | Unclear: trial couldn't answer | Unclear: unresolved |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| All areas | 1,061 | 61% | 5% | 5% | 0% | 6% | 22% |
-| Oncology | 318 | 58% | 8% | 11% | 0% | 3% | 19% |
-| Autoimmune | 124 | 68% | 4% | 5% | 0% | 7% | 16% |
-| Neurology | 122 | 68% | 3% | 4% | 1% | 4% | 20% |
-| Other | 118 | 85% | 1% | 1% | 0% | 6% | 8% |
+| All areas | 1,062 | 61% | 5% | 5% | 0% | 6% | 22% |
+| Oncology | 320 | 58% | 8% | 10% | 0% | 3% | 20% |
+| Autoimmune | 123 | 68% | 4% | 5% | 0% | 7% | 15% |
+| Neurology | 122 | 68% | 4% | 4% | 1% | 5% | 18% |
+| Other | 118 | 85% | 1% | 1% | 0% | 7% | 7% |
 | Respiratory | 79 | 58% | 3% | 3% | 0% | 8% | 29% |
 | Psychiatry | 61 | 56% | 3% | 2% | 0% | 15% | 25% |
 | Cardiovascular | 54 | 56% | 4% | 4% | 2% | 7% | 28% |
@@ -140,7 +140,7 @@ By disease area, each failure mode as a share of the area's stops.
 | Gastroenterology | 37 | 54% | 3% | 3% | 3% | 8% | 30% |
 | Ophthalmology | 29 | 72% | 7% | 0% | 3% | 10% | 7% |
 | Endocrine | 26 | 38% | 23% | 8% | 0% | 8% | 23% |
-| Metabolic | 19 | 53% | 0% | 5% | 0% | 0% | 42% |
+| Metabolic | 19 | 53% | 0% | 11% | 0% | 0% | 37% |
 | Allergy | 12 | 67% | 0% | 0% | 0% | 0% | 33% |
 | Urology | 10 | 80% | 0% | 10% | 0% | 10% | 0% |
 | Hematology | 9 | 67% | 22% | 0% | 0% | 0% | 11% |
@@ -149,26 +149,26 @@ Every disease with at least ten such stops, by group and then by failure mode.
 
 | Disease | Area | Stops | Target not causal | Target causal | Unclear | Causal: drug fell short | Causal: wrong patients | Causal: wrong time | Unclear: trial couldn't answer | Unclear: unresolved |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| No disease term (symptom or procedure) | Other | 43 | 95% | 0% | 5% | 0% | 0% | 0% | 2% | 2% |
-| Non-small cell lung carcinoma | Oncology | 37 | 51% | 8% | 41% | 0% | 8% | 0% | 5% | 35% |
+| No disease term (symptom or procedure) | Other | 43 | 95% | 0% | 5% | 0% | 0% | 0% | 5% | 0% |
+| Non-small cell lung carcinoma | Oncology | 37 | 51% | 11% | 38% | 0% | 11% | 0% | 3% | 35% |
 | Asthma | Respiratory | 30 | 43% | 3% | 53% | 3% | 0% | 0% | 7% | 47% |
 | Rheumatoid arthritis | Autoimmune | 29 | 59% | 10% | 31% | 7% | 3% | 0% | 3% | 28% |
 | Alzheimer disease | Neurology | 26 | 62% | 12% | 27% | 4% | 8% | 0% | 0% | 27% |
 | Colorectal cancer | Oncology | 21 | 52% | 24% | 24% | 5% | 19% | 0% | 10% | 14% |
+| Ovarian cancer | Oncology | 19 | 58% | 26% | 16% | 16% | 11% | 0% | 0% | 16% |
 | Breast cancer | Oncology | 19 | 58% | 21% | 21% | 5% | 16% | 0% | 0% | 21% |
-| Ovarian cancer | Oncology | 18 | 61% | 28% | 11% | 17% | 11% | 0% | 0% | 11% |
-| Ulcerative colitis | Autoimmune | 17 | 65% | 12% | 24% | 6% | 6% | 0% | 6% | 18% |
+| Ulcerative colitis | Autoimmune | 17 | 65% | 12% | 24% | 6% | 6% | 0% | 12% | 12% |
 | Hepatocellular carcinoma | Oncology | 16 | 56% | 38% | 6% | 19% | 19% | 0% | 0% | 6% |
 | Atopic eczema | Other | 15 | 87% | 0% | 13% | 0% | 0% | 0% | 0% | 13% |
-| Malignant pancreatic neoplasm | Oncology | 15 | 67% | 7% | 27% | 0% | 7% | 0% | 0% | 27% |
-| Prostate cancer | Oncology | 13 | 77% | 23% | 0% | 23% | 0% | 0% | 0% | 0% |
+| Malignant pancreatic neoplasm | Oncology | 15 | 67% | 0% | 33% | 0% | 0% | 0% | 0% | 33% |
+| Prostate cancer | Oncology | 13 | 69% | 23% | 8% | 23% | 0% | 0% | 0% | 8% |
 | Type 2 diabetes mellitus | Endocrine | 13 | 23% | 31% | 46% | 15% | 15% | 0% | 15% | 31% |
 | Chronic obstructive pulmonary disease | Respiratory | 13 | 69% | 8% | 23% | 0% | 8% | 0% | 8% | 15% |
 | Small cell lung carcinoma | Oncology | 13 | 69% | 8% | 23% | 0% | 8% | 0% | 0% | 23% |
 | Schizophrenia | Psychiatry | 13 | 46% | 0% | 54% | 0% | 0% | 0% | 0% | 54% |
 | Acute myeloid leukemia | Oncology | 13 | 38% | 15% | 46% | 8% | 8% | 0% | 8% | 38% |
 | Plasma cell myeloma | Oncology | 12 | 58% | 17% | 25% | 8% | 8% | 0% | 0% | 25% |
-| Major depressive disorder | Psychiatry | 12 | 42% | 17% | 42% | 8% | 8% | 0% | 8% | 33% |
+| Major depressive disorder | Psychiatry | 12 | 42% | 17% | 42% | 8% | 8% | 0% | 17% | 25% |
 | Systemic lupus erythematosus | Autoimmune | 11 | 64% | 18% | 18% | 0% | 18% | 0% | 18% | 0% |
 | Crohn disease | Autoimmune | 10 | 60% | 10% | 30% | 10% | 0% | 0% | 20% | 10% |
 | Idiopathic pulmonary fibrosis | Respiratory | 10 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
@@ -179,45 +179,45 @@ Efficacy and exposure stops by what the evidence shows about target engagement, 
 
 | What the evidence shows | Phase 2 | Phase 3 | Phase 2 and 3 | Outside oncology |
 | :---- | :---- | :---- | :---- | :---- |
-| Not engaged: exposure or engagement too low, or another drug on the target worked | 12% (201) | 10% (51) | 11% (252) | 10% (167) |
-| Engaged, no benefit: target or mechanism wrong for the disease as tested | 47% (816) | 50% (247) | 47% (1,063) | 45% (745) |
-| Trial design, population or endpoint, mechanism not in question | 6% (102) | 9% (47) | 7% (149) | 8% (128) |
-| No engagement data: no human evidence of engagement either way | 36% (625) | 30% (150) | 35% (775) | 37% (624) |
-| **Not engaged, of failures whose mechanism was tested** | **20%** (17–23) | **17%** (13–22) | **19%** (17–22) | **18%** (16–21) |
-| Programs (entities) | 1,745 (1,348) | 495 (432) | 2,240 (1,656) | 1,665 (1,308) |
+| Not engaged: exposure or engagement too low, or another drug on the target worked | 11% (200) | 10% (52) | 11% (252) | 10% (168) |
+| Engaged, no benefit: target or mechanism wrong for the disease as tested | 47% (816) | 50% (248) | 47% (1,064) | 45% (744) |
+| Trial design, population or endpoint, mechanism not in question | 6% (102) | 9% (47) | 7% (149) | 8% (129) |
+| No engagement data: no human evidence of engagement either way | 36% (626) | 30% (149) | 35% (775) | 37% (624) |
+| **Not engaged, of failures whose mechanism was tested** | **20%** (17–22) | **17%** (13–22) | **19%** (17–22) | **18%** (16–21) |
+| Programs (entities) | 1,745 (1,348) | 496 (433) | 2,241 (1,658) | 1,666 (1,310) |
 
 ### By disease area and modality
 
 | Disease area | All programs, LOA (95% CI) | Entities | Developed in the US, LOA (95% CI) | BIO 2011–2020 |
 | :---- | :---- | :---- | :---- | :---- |
-| Hematology | 24.4% (17.8–31.6) | 231 | 30.7% (21.4–40.3) | 23.9% |
-| Oncology | 13.7% (11.2–16.6) | 1,811 | 16.0% (12.5–19.7) | 5.3% |
-| Metabolic | 13.1% (8.7–18.2) | 268 | 19.8% (12.9–26.6) | 15.5% |
-| Allergy | 11.9% (6.1–18.9) | 125 | 20.7% (8.6–34.0) | 10.3% |
-| Infectious disease | 10.5% (8.1–13.1) | 641 | 19.3% (15.1–23.6) | 13.2% |
-| Autoimmune | 9.4% (6.4–12.5) | 511 | 12.0% (8.3–16.1) | 10.7% |
-| Endocrine | 8.9% (5.4–12.7) | 320 | 15.4% (9.6–21.9) | 6.6% |
-| Neurology | 8.7% (6.7–10.9) | 752 | 12.2% (9.6–15.1) | 5.9% |
-| Psychiatry | 8.0% (4.7–11.6) | 309 | 10.3% (6.2–15.0) | 7.3% |
-| Ophthalmology | 7.4% (4.7–10.6) | 320 | 7.9% (4.7–11.4) | 11.9% |
-| Respiratory | 6.6% (3.7–9.5) | 348 | 11.5% (6.8–16.7) | 7.5% |
-| Other | 6.0% (4.4–8.0) | 730 | 11.1% (8.0–14.7) | 13.0% |
-| Cardiovascular | 4.8% (2.5–7.5) | 313 | 7.9% (3.9–12.3) | 4.8% |
+| Hematology | 24.5% (18.0–31.7) | 231 | 30.7% (21.4–40.3) | 23.9% |
+| Oncology | 13.6% (11.0–16.3) | 1,810 | 15.8% (12.4–19.5) | 5.3% |
+| Metabolic | 13.5% (8.8–18.8) | 267 | 20.4% (13.4–27.6) | 15.5% |
+| Allergy | 11.4% (5.5–18.0) | 127 | 18.9% (8.5–31.5) | 10.3% |
+| Infectious disease | 10.4% (7.9–12.9) | 642 | 19.2% (14.8–23.8) | 13.2% |
+| Autoimmune | 9.5% (6.7–12.5) | 508 | 12.2% (8.3–16.1) | 10.7% |
+| Neurology | 8.8% (6.7–11.0) | 752 | 12.3% (9.6–15.2) | 5.9% |
+| Endocrine | 8.8% (5.4–12.2) | 319 | 15.2% (9.4–21.6) | 6.6% |
+| Psychiatry | 7.9% (4.8–11.2) | 309 | 10.3% (6.1–14.5) | 7.3% |
+| Ophthalmology | 7.1% (4.1–10.2) | 321 | 7.9% (4.7–11.4) | 11.9% |
+| Respiratory | 6.6% (3.8–9.4) | 347 | 11.5% (6.8–16.6) | 7.5% |
+| Other | 6.0% (4.2–8.0) | 730 | 11.0% (8.0–14.6) | 13.0% |
+| Cardiovascular | 4.7% (2.5–7.4) | 313 | 7.7% (3.8–12.0) | 4.8% |
 | Gastroenterology | 3.6% (1.7–5.8) | 315 | 8.6% (4.6–13.1) | 8.3% |
 | Urology | 3.4% (0.7–7.3) | 78 | – | 3.6% |
 
 | Modality | All programs, LOA (95% CI) | Entities | Developed in the US, LOA (95% CI) | BIO 2011–2020 |
 | :---- | :---- | :---- | :---- | :---- |
-| Monoclonal antibody | 16.1% (12.2–20.4) | 836 | 18.2% (13.4–23.0) | 12.1% |
-| Antibody–drug conjugate | 12.3% (5.7–19.5) | 148 | 12.4% (5.7–20.1) | 10.8% |
-| Protein | 9.0% (6.4–11.8) | 465 | 11.4% (7.9–15.5) | 9.4% |
-| Small molecule | 7.5% (6.6–8.4) | 4,099 | 10.7% (9.4–12.1) | 7.5% |
+| Monoclonal antibody | 16.0% (12.3–20.4) | 837 | 18.1% (13.4–22.9) | 12.1% |
+| Antibody–drug conjugate | 12.4% (6.1–19.8) | 149 | 12.4% (5.7–20.1) | 10.8% |
+| Protein | 9.1% (6.5–12.1) | 464 | 11.6% (8.0–15.7) | 9.4% |
+| Small molecule | 7.4% (6.5–8.4) | 4,100 | 10.6% (9.4–12.0) | 7.5% |
 | Gene therapy | 6.8% (2.7–11.8) | 149 | 8.1% (3.4–14.5) | 10.0% |
-| Peptide | 5.2% (2.9–8.2) | 275 | 8.0% (4.3–12.8) | 8.0% |
+| Peptide | 5.2% (2.8–8.4) | 274 | 8.0% (4.3–12.8) | 8.0% |
 | Antisense oligonucleotide | 4.0% (1.0–9.0) | 91 | 5.5% (1.5–12.4) | 5.2% |
-| Other cell therapy | 2.7% (0.9–5.2) | 270 | 5.4% (2.0–11.4) | – |
+| Other cell therapy | 2.7% (1.0–5.1) | 269 | 5.4% (2.0–11.3) | – |
 | Microbiome or live biotherapeutic | 1.0% (0.0–5.3) | 47 | – | – |
-| Other | 0.7% (0.2–1.4) | 273 | 1.8% (0.4–4.5) | – |
+| Other | 0.7% (0.2–1.4) | 274 | 1.7% (0.3–4.3) | – |
 
 ### Evidence by kind
 
@@ -226,193 +226,193 @@ Every kind of evidence on US-developed programs, section by section: the kind, t
 | Evidence | Entries with it / known | Targets | Relative success to approval (95% CI) | Advancing from Phase 2, adjusted RR | Same, biomarker enrolment held fixed | Stop, adjusted RR |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | **Human genetics** |  |  |  |  |  |  |
-| Human genetics: inherited variants link the target to the disease | 919 / 7,656 | 287 | 2.48 (1.90–3.17) | 1.80 (1.45–2.23) | 1.75 (1.41–2.18) | 0.65 (0.49–0.86) |
-| · Rare variants only | 676 / 7,656 | 210 | 2.65 (2.03–3.45) | 2.05 (1.64–2.56) | 2.00 (1.58–2.52) | 0.47 (0.32–0.69) |
-| · Common variants only (genome-wide association studies) | 195 / 7,656 | 75 | 1.73 (1.01–2.52) | 1.37 (0.89–2.10) | 1.38 (0.91–2.10) | 0.97 (0.65–1.46) |
-| · Both rare and common variants | 48 / 7,656 | 24 | Too rare to estimate | – | – | – |
-| · How strong the strongest inherited-variant evidence is (exploratory) | 516 / 7,656 | 179 | 2.95 (2.28–3.86) | 1.93 (1.50–2.48) | 1.86 (1.45–2.40) | 0.56 (0.39–0.81) |
-| · Rare inherited variants, including single-gene disease (derived) | 724 / 7,656 | 225 | 2.55 (1.95–3.29) | 1.88 (1.50–2.37) | 1.83 (1.44–2.31) | 0.55 (0.39–0.78) |
-| · Common variants (genome-wide association studies) (derived) | 243 / 7,656 | 95 | 1.60 (0.99–2.24) | 1.11 (0.71–1.73) | 1.12 (0.73–1.73) | 1.09 (0.78–1.52) |
-| · Genetics agrees with the drug's direction (derived) | 447 / 7,656 | 148 | 2.51 (1.91–3.29) | 1.82 (1.37–2.43) | 1.76 (1.31–2.36) | 0.52 (0.32–0.83) |
-| Protein genetics: variants that change the target's protein level change disease risk | 2 / 7,656 | 2 | Too rare to estimate | – | – | – |
-| · Higher protein raises risk | 2 / 7,656 | 2 | Too rare to estimate | – | – | – |
-| · Higher protein lowers risk | 0 / 7,656 | 0 | Too rare to estimate | – | – | – |
-| · Both, in different studies or diseases | 0 / 7,656 | 0 | Too rare to estimate | – | – | – |
-| · A cis-pQTL of the target's protein colocalises with a disease GWAS signal, on today's data (hindsight) | 101 / 7,656 | 36 | – | 1.02 (0.45–2.33) | 1.03 (0.44–2.43) | 1.07 (0.67–1.72) |
-| · Protein genetics agrees with the drug's direction (derived) | 2 / 7,656 | 2 | Too rare to estimate | – | – | – |
-| Tumour genetics (oncology): the gene is recurrently mutated in this cancer | 1,108 / 3,714 | 164 | 1.96 (1.13–3.43) | 1.55 (1.09–2.22) | 1.47 (1.03–2.10) | 0.84 (0.62–1.13) |
-| · Activating | 776 / 3,714 | 112 | 1.69 (0.96–2.95) | 1.41 (1.00–1.99) | 1.34 (0.95–1.89) | 0.81 (0.58–1.13) |
-| · Inactivating | 47 / 3,714 | 13 | Too rare to estimate | – | – | – |
-| · Both | 51 / 3,714 | 23 | Too rare to estimate | – | – | – |
-| · Mutated, effect unknown | 234 / 3,714 | 48 | 2.08 (0.60–3.58) | 1.88 (1.25–2.81) | 1.82 (1.24–2.68) | 0.75 (0.45–1.25) |
-| · The mutation's effect matches the drug's action (derived) | 778 / 3,714 | 111 | 1.70 (0.92–2.90) | 1.43 (1.02–2.00) | 1.32 (0.94–1.87) | 0.85 (0.61–1.20) |
-| Curated pathway: a mutation that causes the disease in people disrupts the target's pathway | 200 / 7,656 | 57 | 1.81 (0.95–2.73) | 1.25 (0.86–1.81) | 1.16 (0.80–1.69) | 0.71 (0.35–1.44) |
+| Human genetics: inherited variants link the target to the disease | 919 / 7,654 | 287 | 2.50 (1.95–3.21) | 1.79 (1.45–2.22) | 1.74 (1.40–2.17) | 0.65 (0.49–0.86) |
+| · Rare variants only | 677 / 7,654 | 211 | 2.67 (2.03–3.43) | 2.04 (1.63–2.54) | 1.98 (1.57–2.50) | 0.47 (0.32–0.69) |
+| · Common variants only (genome-wide association studies) | 194 / 7,654 | 74 | 1.76 (1.06–2.62) | 1.38 (0.90–2.12) | 1.40 (0.92–2.12) | 0.98 (0.65–1.47) |
+| · Both rare and common variants | 48 / 7,654 | 24 | Too rare to estimate | – | – | – |
+| · How strong the strongest inherited-variant evidence is (exploratory) | 516 / 7,654 | 179 | 2.96 (2.35–3.80) | 1.92 (1.49–2.47) | 1.84 (1.43–2.37) | 0.56 (0.39–0.81) |
+| · Rare inherited variants, including single-gene disease (derived) | 725 / 7,654 | 226 | 2.57 (1.97–3.34) | 1.87 (1.49–2.35) | 1.81 (1.43–2.29) | 0.55 (0.38–0.78) |
+| · Common variants (genome-wide association studies) (derived) | 242 / 7,654 | 94 | 1.62 (1.05–2.32) | 1.12 (0.72–1.74) | 1.13 (0.73–1.74) | 1.09 (0.78–1.53) |
+| · Genetics agrees with the drug's direction (derived) | 447 / 7,654 | 148 | 2.52 (1.95–3.31) | 1.80 (1.35–2.41) | 1.74 (1.30–2.33) | 0.52 (0.32–0.83) |
+| Protein genetics: variants that change the target's protein level change disease risk | 2 / 7,654 | 2 | Too rare to estimate | – | – | – |
+| · Higher protein raises risk | 2 / 7,654 | 2 | Too rare to estimate | – | – | – |
+| · Higher protein lowers risk | 0 / 7,654 | 0 | Too rare to estimate | – | – | – |
+| · Both, in different studies or diseases | 0 / 7,654 | 0 | Too rare to estimate | – | – | – |
+| · A cis-pQTL of the target's protein colocalises with a disease GWAS signal, on today's data (hindsight) | 101 / 7,654 | 36 | – | 1.01 (0.44–2.29) | 1.03 (0.44–2.39) | 1.07 (0.67–1.72) |
+| · Protein genetics agrees with the drug's direction (derived) | 2 / 7,654 | 2 | Too rare to estimate | – | – | – |
+| Tumour genetics (oncology): the gene is recurrently mutated in this cancer | 1,108 / 3,723 | 165 | 2.02 (1.16–3.45) | 1.56 (1.10–2.22) | 1.47 (1.03–2.10) | 0.83 (0.62–1.13) |
+| · Activating | 776 / 3,723 | 112 | 1.74 (1.04–2.93) | 1.42 (1.01–1.99) | 1.34 (0.95–1.89) | 0.81 (0.58–1.13) |
+| · Inactivating | 47 / 3,723 | 13 | Too rare to estimate | – | – | – |
+| · Both | 51 / 3,723 | 23 | Too rare to estimate | – | – | – |
+| · Mutated, effect unknown | 234 / 3,723 | 49 | 2.11 (0.53–3.70) | 1.88 (1.26–2.81) | 1.82 (1.24–2.68) | 0.75 (0.45–1.25) |
+| · The mutation's effect matches the drug's action (derived) | 778 / 3,723 | 111 | 1.75 (1.02–2.97) | 1.43 (1.02–2.00) | 1.33 (0.94–1.87) | 0.85 (0.60–1.20) |
+| Curated pathway: a mutation that causes the disease in people disrupts the target's pathway | 200 / 7,654 | 57 | 1.82 (0.90–2.73) | 1.23 (0.85–1.79) | 1.15 (0.79–1.66) | 0.70 (0.35–1.43) |
 | **In vitro and ex vivo** |  |  |  |  |  |  |
-| Diseased tissue: the gene's level differs in diseased tissue | 946 / 7,656 | 330 | 0.95 (0.65–1.33) | 0.93 (0.66–1.32) | 0.89 (0.63–1.24) | 1.23 (0.99–1.51) |
-| · Higher in disease (in at least one comparison) | 568 / 7,656 | 234 | 0.62 (0.33–0.95) | 0.73 (0.47–1.15) | 0.71 (0.46–1.11) | 1.44 (1.14–1.82) |
-| · Lower in disease only | 378 / 7,656 | 148 | 1.59 (0.99–2.30) | 1.23 (0.80–1.88) | 1.16 (0.76–1.75) | 0.91 (0.66–1.24) |
-| · The target's protein differs in patients' diseased tissue (exploratory) | 3,858 / 6,449 | 883 | 1.35 (1.10–1.66) | 1.09 (0.92–1.30) | 1.07 (0.90–1.27) | 0.93 (0.82–1.06) |
-| · Target more active in disease, and the drug blocks it (derived) | 436 / 7,656 | 163 | 0.68 (0.35–1.09) | 0.81 (0.49–1.33) | 0.79 (0.48–1.28) | 1.39 (1.06–1.82) |
-| Primary cells: changing the target in primary human cells or tissue changes a disease feature | 2,951 / 6,449 | 740 | 1.56 (1.30–1.89) | 1.39 (1.16–1.67) | 1.37 (1.14–1.64) | 0.73 (0.63–0.83) |
-| · Changing the target in primary human cells or tissue changes a disease feature (exploratory) | 2,951 / 6,449 | 740 | 1.56 (1.30–1.89) | 1.39 (1.16–1.67) | 1.37 (1.14–1.64) | 0.73 (0.63–0.83) |
-| Cell lines: changing the target in an established cell line changes a disease feature | 239 / 1,841 | 62 | 0.47 (0.15–1.15) | 0.53 (0.24–1.20) | 0.55 (0.24–1.23) | 0.60 (0.31–1.16) |
-| · A published experiment: changing the target in an established cell line changes a disease feature (exploratory) | 3,608 / 6,449 | 860 | 1.22 (0.97–1.54) | 0.99 (0.82–1.20) | 0.97 (0.80–1.17) | 0.83 (0.72–0.96) |
-| · A genome-wide knockout screen ranks the target for this cancer, on today's data (hindsight) | 386 / 7,656 | 100 | 1.94 (1.15–2.77) | 1.68 (1.19–2.37) | 1.57 (1.10–2.24) | 0.97 (0.69–1.36) |
-| · Cancer cells of this type need the gene to grow (dependency screens) (derived) | 239 / 1,841 | 62 | 0.47 (0.15–1.15) | 0.53 (0.24–1.20) | 0.55 (0.24–1.23) | 0.60 (0.31–1.16) |
-| · Gene-knockout screens in human cells (Project Score) (derived) | 0 / 7,656 | 0 | Too rare to estimate | – | – | – |
+| Diseased tissue: the gene's level differs in diseased tissue | 942 / 7,654 | 330 | 0.95 (0.65–1.28) | 0.94 (0.66–1.32) | 0.89 (0.63–1.24) | 1.22 (0.99–1.51) |
+| · Higher in disease (in at least one comparison) | 564 / 7,654 | 234 | 0.62 (0.34–0.97) | 0.74 (0.47–1.16) | 0.71 (0.46–1.12) | 1.44 (1.14–1.81) |
+| · Lower in disease only | 378 / 7,654 | 148 | 1.59 (0.96–2.24) | 1.23 (0.80–1.88) | 1.16 (0.76–1.75) | 0.90 (0.66–1.24) |
+| · The target's protein differs in patients' diseased tissue (exploratory) | 3,848 / 6,424 | 882 | 1.35 (1.09–1.66) | 1.09 (0.92–1.30) | 1.06 (0.90–1.26) | 0.93 (0.81–1.05) |
+| · Target more active in disease, and the drug blocks it (derived) | 436 / 7,654 | 163 | 0.68 (0.35–1.09) | 0.81 (0.49–1.33) | 0.79 (0.48–1.28) | 1.39 (1.06–1.81) |
+| Primary cells: changing the target in primary human cells or tissue changes a disease feature | 2,944 / 6,424 | 740 | 1.57 (1.29–1.87) | 1.39 (1.16–1.66) | 1.37 (1.14–1.63) | 0.72 (0.63–0.83) |
+| · Changing the target in primary human cells or tissue changes a disease feature (exploratory) | 2,944 / 6,424 | 740 | 1.57 (1.29–1.87) | 1.39 (1.16–1.66) | 1.37 (1.14–1.63) | 0.72 (0.63–0.83) |
+| Cell lines: changing the target in an established cell line changes a disease feature | 235 / 1,837 | 62 | 0.46 (0.12–1.19) | 0.53 (0.24–1.20) | 0.55 (0.24–1.23) | 0.60 (0.31–1.16) |
+| · A published experiment: changing the target in an established cell line changes a disease feature (exploratory) | 3,602 / 6,424 | 859 | 1.22 (0.98–1.53) | 0.99 (0.83–1.19) | 0.97 (0.81–1.16) | 0.82 (0.71–0.95) |
+| · A genome-wide knockout screen ranks the target for this cancer, on today's data (hindsight) | 386 / 7,654 | 100 | 1.94 (1.21–2.79) | 1.68 (1.19–2.37) | 1.57 (1.10–2.23) | 0.97 (0.69–1.36) |
+| · Cancer cells of this type need the gene to grow (dependency screens) (derived) | 235 / 1,837 | 62 | 0.46 (0.12–1.19) | 0.53 (0.24–1.20) | 0.55 (0.24–1.23) | 0.60 (0.31–1.16) |
+| · Gene-knockout screens in human cells (Project Score) (derived) | 0 / 7,654 | 0 | Too rare to estimate | – | – | – |
 | **Animals** |  |  |  |  |  |  |
-| Mouse genetics: mice with the gene altered show the disease | 1,576 / 7,656 | 469 | 1.44 (1.07–1.86) | 1.41 (1.15–1.73) | 1.39 (1.14–1.70) | 0.83 (0.69–1.00) |
-| · Closely | 923 / 7,656 | 322 | 1.47 (1.10–1.93) | 1.47 (1.19–1.81) | 1.45 (1.18–1.79) | 0.76 (0.61–0.94) |
-| · Loosely | 653 / 7,656 | 249 | 1.24 (0.86–1.70) | 1.13 (0.82–1.55) | 1.11 (0.82–1.51) | 1.00 (0.79–1.26) |
-| · A knockout or transgene of the target alters an animal model of the disease (exploratory) | 2,633 / 6,449 | 745 | 1.30 (1.04–1.66) | 1.26 (1.05–1.52) | 1.24 (1.03–1.48) | 0.87 (0.77–1.00) |
-| · Mutant mice from published studies (MGI) (derived) | 1,568 / 7,656 | 465 | 1.44 (1.08–1.87) | 1.41 (1.15–1.73) | 1.39 (1.14–1.70) | 0.83 (0.69–1.00) |
-| · Mouse knockout from a large-scale screen (IMPC) (derived) | 46 / 7,656 | 16 | Too rare to estimate | – | – | – |
-| · Mouse genetics agrees with the drug's direction (derived) | 507 / 7,656 | 186 | 1.81 (1.37–2.41) | 1.44 (1.10–1.90) | 1.43 (1.09–1.87) | 0.59 (0.43–0.80) |
-| Animal model pharmacology: a non-genetic change to the target alters a disease model | 4,782 / 9,060 | 1,542 | 0.74 (0.61–0.91) | 0.85 (0.73–1.00) | 0.85 (0.72–0.99) | 0.93 (0.84–1.05) |
-| · A published study: any agent acting on the target (the program's drugs included) alters an animal model of the disease (exploratory) | 4,773 / 6,449 | 1,057 | 1.15 (0.92–1.46) | 1.14 (0.94–1.39) | 1.12 (0.93–1.36) | 0.95 (0.83–1.08) |
-| · An agent other than the program's drugs alters an animal model of the disease (the registered L2's exposure) (exploratory) | 4,575 / 6,449 | 1,026 | 1.20 (0.98–1.49) | 1.20 (0.98–1.46) | 1.18 (0.97–1.43) | 0.88 (0.77–1.01) |
+| Mouse genetics: mice with the gene altered show the disease | 1,580 / 7,654 | 469 | 1.45 (1.12–1.88) | 1.40 (1.14–1.72) | 1.38 (1.13–1.69) | 0.83 (0.69–0.99) |
+| · Closely | 924 / 7,654 | 323 | 1.50 (1.14–1.91) | 1.45 (1.18–1.79) | 1.43 (1.16–1.77) | 0.75 (0.61–0.94) |
+| · Loosely | 656 / 7,654 | 250 | 1.23 (0.85–1.68) | 1.12 (0.82–1.54) | 1.11 (0.82–1.50) | 0.98 (0.78–1.25) |
+| · A knockout or transgene of the target alters an animal model of the disease (exploratory) | 2,629 / 6,424 | 742 | 1.31 (1.03–1.69) | 1.26 (1.05–1.52) | 1.23 (1.03–1.48) | 0.87 (0.77–1.00) |
+| · Mutant mice from published studies (MGI) (derived) | 1,572 / 7,654 | 465 | 1.45 (1.12–1.88) | 1.40 (1.14–1.71) | 1.38 (1.13–1.68) | 0.83 (0.69–0.99) |
+| · Mouse knockout from a large-scale screen (IMPC) (derived) | 46 / 7,654 | 16 | Too rare to estimate | – | – | – |
+| · Mouse genetics agrees with the drug's direction (derived) | 507 / 7,654 | 186 | 1.82 (1.36–2.36) | 1.43 (1.09–1.88) | 1.41 (1.08–1.85) | 0.59 (0.43–0.80) |
+| Animal model pharmacology: a non-genetic change to the target alters a disease model | 4,798 / 9,068 | 1,540 | 0.74 (0.61–0.91) | 0.85 (0.73–0.99) | 0.85 (0.73–0.99) | 0.94 (0.84–1.05) |
+| · A published study: any agent acting on the target (the program's drugs included) alters an animal model of the disease (exploratory) | 4,756 / 6,424 | 1,057 | 1.14 (0.93–1.45) | 1.13 (0.93–1.38) | 1.11 (0.92–1.35) | 0.95 (0.83–1.09) |
+| · An agent other than the program's drugs alters an animal model of the disease (the registered L2's exposure) (exploratory) | 4,558 / 6,424 | 1,026 | 1.20 (0.97–1.50) | 1.19 (0.98–1.45) | 1.17 (0.96–1.42) | 0.89 (0.78–1.01) |
 | **Human** |  |  |  |  |  |  |
-| Observational biomarker: the target or its product, measured in blood, another fluid or by imaging, tracks the disease | 2,755 / 6,449 | 704 | 1.53 (1.27–1.84) | 1.31 (1.09–1.58) | 1.29 (1.07–1.55) | 0.87 (0.76–0.99) |
-| · The target or its product, measured in patients' blood, another fluid or by imaging, tracks the disease (exploratory) | 2,755 / 6,449 | 704 | 1.53 (1.27–1.84) | 1.31 (1.09–1.58) | 1.29 (1.07–1.55) | 0.87 (0.76–0.99) |
-| Clinical observation: an effect seen in people implicates the target, such as a side effect | 189 / 1,961 | 61 | 1.91 (1.09–3.19) | 1.90 (1.25–2.89) | 1.98 (1.28–3.05) | 0.66 (0.44–1.00) |
+| Observational biomarker: the target or its product, measured in blood, another fluid or by imaging, tracks the disease | 2,749 / 6,424 | 703 | 1.53 (1.27–1.86) | 1.31 (1.09–1.58) | 1.28 (1.06–1.55) | 0.87 (0.76–0.99) |
+| · The target or its product, measured in patients' blood, another fluid or by imaging, tracks the disease (exploratory) | 2,749 / 6,424 | 703 | 1.53 (1.27–1.86) | 1.31 (1.09–1.58) | 1.28 (1.06–1.55) | 0.87 (0.76–0.99) |
+| Clinical observation: an effect seen in people implicates the target, such as a side effect | 188 / 1,961 | 61 | 1.96 (1.21–3.10) | 1.83 (1.20–2.80) | 1.90 (1.23–2.94) | 0.67 (0.44–1.01) |
 | · Lowering it: a drug that blocks the target | 58 / 1,961 | 33 | Too rare to estimate | – | – | – |
-| · Raising it: a drug that activates it | 125 / 1,961 | 28 | 2.07 (1.03–3.76) | 1.55 (0.92–2.59) | 1.63 (0.92–2.89) | 0.58 (0.33–1.03) |
+| · Raising it: a drug that activates it | 124 / 1,961 | 28 | 2.15 (1.12–3.82) | 1.51 (0.89–2.54) | 1.58 (0.89–2.81) | 0.58 (0.33–1.03) |
 | · Both | 4 / 1,961 | 3 | Too rare to estimate | – | – | – |
 | · A drug of unclear action | 2 / 1,961 | 2 | Too rare to estimate | – | – | – |
-| · Another drug on the target has the disease as a significant side effect, on today's FAERS (hindsight) | 296 / 7,656 | 89 | 1.34 (0.87–1.93) | 1.51 (1.02–2.22) | 1.51 (1.03–2.22) | 0.75 (0.55–1.03) |
-| · A published observation in people implicates the target, such as a side effect (exploratory) | 2,535 / 6,449 | 654 | 1.86 (1.51–2.29) | 1.60 (1.32–1.93) | 1.57 (1.30–1.91) | 0.71 (0.61–0.82) |
+| · Another drug on the target has the disease as a significant side effect, on today's FAERS (hindsight) | 294 / 7,654 | 88 | 1.38 (0.91–1.97) | 1.49 (1.01–2.20) | 1.50 (1.02–2.20) | 0.76 (0.55–1.03) |
+| · A published observation in people implicates the target, such as a side effect (exploratory) | 2,528 / 6,424 | 651 | 1.87 (1.50–2.37) | 1.59 (1.32–1.92) | 1.56 (1.29–1.89) | 0.71 (0.61–0.82) |
 | · A side effect argues for the drug's direction (derived) | 51 / 1,961 | 15 | Too rare to estimate | – | – | – |
-| Approved on the target: a drug on the target was approved before entry, for this disease or another | 4,436 / 7,656 | 614 | 1.45 (1.16–1.82) | 1.36 (1.12–1.65) | 1.35 (1.12–1.64) | 0.74 (0.64–0.86) |
-| · This disease or a very close one (Lin at least 0.8): validated at entry | 1,439 / 7,656 | 361 | 2.05 (1.68–2.53) | 1.90 (1.58–2.28) | 1.87 (1.56–2.25) | 0.61 (0.51–0.74) |
-| · A related disease (Lin 0.5 to 0.8) | 994 / 7,656 | 248 | 1.31 (0.94–1.71) | 1.21 (0.96–1.53) | 1.21 (0.96–1.53) | 0.75 (0.61–0.93) |
-| · Only unrelated diseases | 2,003 / 7,656 | 429 | 0.68 (0.53–0.85) | 0.67 (0.53–0.84) | 0.67 (0.54–0.84) | 1.17 (1.02–1.35) |
-| · A drug on the target approved for another disease (related or unrelated; the earlier_drug_other_disease origin) (derived) | 2,997 / 7,656 | 500 | 0.83 (0.66–1.04) | 0.79 (0.65–0.95) | 0.79 (0.65–0.96) | 1.03 (0.89–1.18) |
-| · A drug on the target approved for a related disease, Lin at least 0.5 (B1) (derived) | 2,433 / 7,656 | 447 | 1.98 (1.56–2.46) | 1.80 (1.52–2.13) | 1.78 (1.50–2.11) | 0.61 (0.52–0.72) |
+| Approved on the target: a drug on the target was approved before entry, for this disease or another | 4,436 / 7,654 | 614 | 1.44 (1.15–1.87) | 1.38 (1.14–1.67) | 1.37 (1.14–1.66) | 0.75 (0.65–0.87) |
+| · This disease or a very close one (Lin at least 0.8): validated at entry | 1,436 / 7,654 | 361 | 2.03 (1.68–2.47) | 1.90 (1.59–2.28) | 1.88 (1.57–2.25) | 0.61 (0.51–0.75) |
+| · A related disease (Lin 0.5 to 0.8) | 989 / 7,654 | 248 | 1.24 (0.89–1.65) | 1.17 (0.93–1.49) | 1.17 (0.93–1.49) | 0.77 (0.63–0.95) |
+| · Only unrelated diseases | 2,011 / 7,654 | 431 | 0.70 (0.54–0.90) | 0.70 (0.56–0.87) | 0.70 (0.56–0.87) | 1.17 (1.01–1.35) |
+| · A drug on the target approved for another disease (related or unrelated; the earlier_drug_other_disease origin) (derived) | 3,000 / 7,654 | 501 | 0.82 (0.65–1.02) | 0.80 (0.66–0.96) | 0.80 (0.66–0.97) | 1.04 (0.90–1.19) |
+| · A drug on the target approved for a related disease, Lin at least 0.5 (B1) (derived) | 2,425 / 7,654 | 448 | 1.91 (1.52–2.38) | 1.78 (1.51–2.11) | 1.76 (1.49–2.09) | 0.62 (0.53–0.73) |
 | **The drug** |  |  |  |  |  |  |
-| Binding to the target measured before entry | 1,708 / 6,216 | 416 | 1.41 (1.04–1.83) | 1.05 (0.81–1.34) | 1.03 (0.80–1.33) | 1.07 (0.90–1.27) |
-| · 10 nM or better | 1,063 / 6,216 | 263 | 1.95 (1.35–2.68) | 1.23 (0.93–1.62) | 1.20 (0.91–1.60) | 0.98 (0.80–1.20) |
-| · 10 to 100 nM | 371 / 6,216 | 136 | 0.63 (0.37–1.07) | 0.74 (0.49–1.13) | 0.74 (0.48–1.12) | 1.37 (1.08–1.74) |
-| · Weaker than 100 nM | 274 / 6,216 | 92 | 0.78 (0.43–1.26) | 0.89 (0.58–1.38) | 0.92 (0.59–1.43) | 0.86 (0.59–1.24) |
-| · Drug's effect measured in living cells | 371 / 6,216 | 105 | 1.18 (0.72–1.87) | 1.01 (0.68–1.49) | 1.01 (0.69–1.50) | 1.11 (0.84–1.47) |
-| · Drug binds its target strongly (100 nM or better) (derived) | 1,434 / 6,216 | 359 | 1.53 (1.09–2.06) | 1.09 (0.83–1.42) | 1.06 (0.81–1.39) | 1.11 (0.93–1.33) |
-| · Drug binds its target 10× more strongly than other proteins tested (derived) | 604 / 1,158 | 164 | 1.45 (0.79–2.58) | 0.99 (0.66–1.49) | 0.99 (0.66–1.49) | 0.96 (0.68–1.37) |
-| · The drug binds another protein within 10-fold of its target (derived) | 554 / 1,158 | 155 | 0.69 (0.39–1.27) | 1.01 (0.67–1.53) | 1.01 (0.67–1.52) | 1.04 (0.73–1.47) |
-| Pharmacokinetics or target engagement measured in healthy animals | 5,515 / 10,102 | 1,916 | 0.65 (0.54–0.77) | 0.81 (0.68–0.95) | 0.81 (0.69–0.96) | 0.93 (0.82–1.06) |
-| Drug shown to act on its target in people | 2,281 / 5,815 | 863 | 1.06 (0.89–1.29) | 1.15 (0.96–1.39) | 1.16 (0.97–1.40) | 0.97 (0.85–1.10) |
-| Molecule properties: drug-like, or suited to the brain | 4,754 / 5,645 | 1,271 | 0.99 (0.71–1.37) | 0.89 (0.68–1.17) | 0.89 (0.68–1.17) | 0.90 (0.74–1.08) |
-| · Drug-like size and chemistry | 4,754 / 5,645 | 1,271 | 0.99 (0.71–1.37) | 0.89 (0.68–1.17) | 0.89 (0.68–1.17) | 0.90 (0.74–1.08) |
-| · Chemistry suited to entering the brain | 556 / 823 | 194 | 0.90 (0.51–1.74) | 1.45 (0.79–2.67) | 1.42 (0.77–2.62) | 0.89 (0.69–1.15) |
+| Binding to the target measured before entry | 1,720 / 6,228 | 417 | 1.37 (0.99–1.79) | 1.03 (0.80–1.32) | 1.02 (0.79–1.31) | 1.07 (0.90–1.27) |
+| · 10 nM or better | 1,078 / 6,228 | 264 | 1.87 (1.27–2.60) | 1.22 (0.93–1.61) | 1.19 (0.90–1.58) | 0.98 (0.80–1.20) |
+| · 10 to 100 nM | 370 / 6,228 | 136 | 0.62 (0.37–1.04) | 0.74 (0.49–1.12) | 0.73 (0.48–1.12) | 1.37 (1.08–1.74) |
+| · Weaker than 100 nM | 272 / 6,228 | 92 | 0.80 (0.44–1.27) | 0.87 (0.57–1.33) | 0.90 (0.59–1.38) | 0.86 (0.59–1.25) |
+| · Drug's effect measured in living cells | 387 / 6,228 | 107 | 1.05 (0.62–1.75) | 1.00 (0.67–1.47) | 1.00 (0.68–1.48) | 1.12 (0.85–1.48) |
+| · Drug binds its target strongly (100 nM or better) (derived) | 1,448 / 6,228 | 360 | 1.47 (1.04–1.99) | 1.08 (0.83–1.41) | 1.06 (0.80–1.38) | 1.11 (0.93–1.33) |
+| · Drug binds its target 10× more strongly than other proteins tested (derived) | 620 / 1,171 | 165 | 1.34 (0.73–2.43) | 1.00 (0.66–1.50) | 1.00 (0.66–1.50) | 0.96 (0.68–1.36) |
+| · The drug binds another protein within 10-fold of its target (derived) | 551 / 1,171 | 156 | 0.75 (0.41–1.37) | 1.00 (0.67–1.51) | 1.00 (0.67–1.50) | 1.04 (0.73–1.46) |
+| Pharmacokinetics or target engagement measured in healthy animals | 5,529 / 10,111 | 1,914 | 0.65 (0.55–0.78) | 0.81 (0.69–0.95) | 0.82 (0.69–0.96) | 0.93 (0.82–1.05) |
+| Drug shown to act on its target in people | 2,278 / 5,809 | 866 | 1.07 (0.90–1.28) | 1.16 (0.96–1.39) | 1.16 (0.97–1.40) | 0.97 (0.85–1.10) |
+| Molecule properties: drug-like, or suited to the brain | 4,768 / 5,655 | 1,271 | 0.98 (0.73–1.37) | 0.90 (0.68–1.17) | 0.89 (0.68–1.17) | 0.89 (0.74–1.08) |
+| · Drug-like size and chemistry | 4,768 / 5,655 | 1,271 | 0.98 (0.73–1.37) | 0.90 (0.68–1.17) | 0.89 (0.68–1.17) | 0.89 (0.74–1.08) |
+| · Chemistry suited to entering the brain | 557 / 823 | 194 | 0.88 (0.50–1.74) | 1.45 (0.78–2.68) | 1.42 (0.77–2.63) | 0.89 (0.69–1.15) |
 | **Target safety risk** |  |  |  |  |  |  |
-| Any standard safety flag (aggregate): people rarely carry broken copies of the gene, mice lacking it die before weaning, or most cell types need it | 4,141 / 7,656 | 640 | 0.96 (0.70–1.32) | 1.10 (0.89–1.36) | 1.09 (0.88–1.35) | 1.03 (0.54–1.97) (safety) |
-| · People rarely carry broken copies of the gene (gnomAD LOEUF below 0.35; today's data) | 1,674 / 7,656 | 243 | 0.84 (0.58–1.18) | 0.98 (0.77–1.26) | 0.99 (0.78–1.27) | 0.61 (0.24–1.60) (safety) |
-| · Mice lacking the gene die before weaning: as embryos, at birth or as pups (today's data) | 3,836 / 7,656 | 594 | 0.96 (0.70–1.32) | 1.07 (0.87–1.32) | 1.06 (0.87–1.30) | 1.17 (0.63–2.20) (safety) |
-| · Most human cell types need the gene (DepMap common essential) | 0 / 7,656 | 0 | Too rare to estimate | – | – | – |
-| · Mutant mice show any abnormality in a vital organ system: heart and blood vessels, liver, blood, immune or nervous system (today's data) (exploratory) | 6,782 / 7,656 | 1,106 | 1.44 (0.96–2.30) | 1.13 (0.86–1.48) | 1.12 (0.86–1.47) | 2.06 (0.72–5.89) (safety) |
-| · An earlier drug on the same target stopped for safety (exploratory) | 1,193 / 6,011 | 257 | 0.84 (0.59–1.18) | 1.07 (0.85–1.33) | 1.07 (0.86–1.33) | 1.24 (0.45–3.44) (safety) |
-| · Most human cell types need the gene, on today's list (hindsight) | 692 / 7,656 | 102 | 0.42 (0.22–0.71) | 0.64 (0.42–0.98) | 0.64 (0.42–0.98) | 0.88 (0.27–2.87) (safety) |
+| Any standard safety flag (aggregate): people rarely carry broken copies of the gene, mice lacking it die before weaning, or most cell types need it | 4,154 / 7,654 | 640 | 0.97 (0.70–1.33) | 1.11 (0.90–1.36) | 1.10 (0.89–1.35) | 1.03 (0.54–1.97) (safety) |
+| · People rarely carry broken copies of the gene (gnomAD LOEUF below 0.35; today's data) | 1,693 / 7,654 | 243 | 0.83 (0.59–1.16) | 0.98 (0.77–1.26) | 0.99 (0.78–1.27) | 0.61 (0.23–1.59) (safety) |
+| · Mice lacking the gene die before weaning: as embryos, at birth or as pups (today's data) | 3,842 / 7,654 | 594 | 0.97 (0.71–1.33) | 1.08 (0.88–1.32) | 1.07 (0.87–1.31) | 1.17 (0.63–2.19) (safety) |
+| · Most human cell types need the gene (DepMap common essential) | 0 / 7,654 | 0 | Too rare to estimate | – | – | – |
+| · Mutant mice show any abnormality in a vital organ system: heart and blood vessels, liver, blood, immune or nervous system (today's data) (exploratory) | 6,782 / 7,654 | 1,104 | 1.47 (0.97–2.36) | 1.14 (0.87–1.50) | 1.13 (0.87–1.49) | 2.06 (0.72–5.88) (safety) |
+| · An earlier drug on the same target stopped for safety (exploratory) | 1,209 / 6,014 | 257 | 0.82 (0.59–1.18) | 1.06 (0.85–1.32) | 1.06 (0.85–1.32) | 1.24 (0.45–3.42) (safety) |
+| · Most human cell types need the gene, on today's list (hindsight) | 690 / 7,654 | 102 | 0.43 (0.20–0.76) | 0.64 (0.42–0.98) | 0.64 (0.42–0.98) | 0.88 (0.27–2.89) (safety) |
 | **Adjustment** |  |  |  |  |  |  |
-| Trial enrolled patients selected by a biomarker | 1,906 / 10,194 | 832 | 1.71 (1.32–2.18) | 1.25 (1.04–1.50) | – | 0.93 (0.79–1.10) |
+| Trial enrolled patients selected by a biomarker | 1,907 / 10,206 | 834 | 1.73 (1.32–2.23) | 1.26 (1.05–1.51) | – | 0.93 (0.78–1.10) |
 
 ### Relative success, all programs
 
 | Evidence line | Programs with it | LOA with / without | Relative success (95% CI) |
 | :---- | :---- | :---- | :---- |
-| Rare inherited variants, including single-gene disease | 726 | 26.7% / 9.6% | 2.79 (2.08–3.70) |
-| Human genetics: inherited variants link the target to the disease | 940 | 25.1% / 9.4% | 2.68 (2.03–3.47) |
-| Curated pathway: a mutation that causes the disease in people disrupts the target's pathway | 202 | 22.5% / 10.6% | 2.11 (1.13–3.16) |
-| Tumour genetics (oncology): the gene is recurrently mutated in this cancer | 1,203 | 22.3% / 11.5% | 1.93 (1.14–3.47) |
-| Common variants (genome-wide association studies) | 271 | 18.6% / 10.7% | 1.74 (1.12–2.51) |
-| Mouse genetics: mice with the gene altered show the disease | 1,741 | 14.5% / 9.9% | 1.46 (1.11–1.91) |
-| Diseased tissue: the gene's level differs in diseased tissue | 1,083 | 11.8% / 10.8% | 1.09 (0.73–1.48) |
+| Rare inherited variants, including single-gene disease | 726 | 26.8% / 9.5% | 2.82 (2.09–3.63) |
+| Human genetics: inherited variants link the target to the disease | 939 | 25.3% / 9.3% | 2.72 (2.06–3.52) |
+| Curated pathway: a mutation that causes the disease in people disrupts the target's pathway | 201 | 22.6% / 10.6% | 2.14 (1.14–3.16) |
+| Tumour genetics (oncology): the gene is recurrently mutated in this cancer | 1,203 | 22.4% / 11.3% | 1.98 (1.18–3.64) |
+| Common variants (genome-wide association studies) | 270 | 18.7% / 10.7% | 1.75 (1.14–2.55) |
+| Mouse genetics: mice with the gene altered show the disease | 1,744 | 14.5% / 9.9% | 1.47 (1.10–1.94) |
+| Diseased tissue: the gene's level differs in diseased tissue | 1,080 | 11.8% / 10.8% | 1.09 (0.76–1.50) |
 | **Safety risk of the target** (not specific to the disease) |  |  |  |
-| People rarely carry broken copies of the gene (gnomAD LOEUF below 0.35; today's data) | 1,859 | 9.8% / 11.2% | 0.87 (0.60–1.25) |
+| People rarely carry broken copies of the gene (gnomAD LOEUF below 0.35; today's data) | 1,879 | 9.7% / 11.2% | 0.86 (0.59–1.25) |
 | **The molecule** (assays of the drug itself, not evidence for the disease) |  |  |  |
-| 10 nM or better | 1,180 | 14.2% / 7.9% | 1.80 (1.24–2.42) |
-| Drug binds its target strongly (100 nM or better) | 1,638 | 11.8% / 8.0% | 1.48 (1.06–1.95) |
-| Binding to the target measured before entry | 1,961 | 10.7% / 8.0% | 1.33 (1.00–1.71) |
-| Drug binds its target 10× more strongly than other proteins tested | 693 | 12.7% / 9.6% | 1.33 (0.74–2.30) |
-| Drug's effect measured in living cells | 450 | 7.6% / 9.2% | 0.83 (0.52–1.31) |
+| 10 nM or better | 1,199 | 13.7% / 7.9% | 1.74 (1.17–2.39) |
+| Drug binds its target strongly (100 nM or better) | 1,656 | 11.5% / 8.0% | 1.44 (1.04–1.92) |
+| Binding to the target measured before entry | 1,977 | 10.4% / 8.0% | 1.29 (0.98–1.68) |
+| Drug binds its target 10× more strongly than other proteins tested | 717 | 11.8% / 9.5% | 1.25 (0.67–2.24) |
+| Drug's effect measured in living cells | 470 | 6.9% / 9.2% | 0.76 (0.46–1.22) |
 
 ### Genetic dose–response
 
 | Human genetic support before entry | Programs | Targets | LOA (95% CI) |
 | :---- | :---- | :---- | :---- |
-| None | 7,874 | 1,268 | 9.4% (7.6–11.5) |
-| Supported, none of it strong | 425 | 204 | 18.2% (11.4–25.4) |
-| Strong: a gene burden test, GWAS locus-to-gene at least 0.8, or a curated or multi-submitter Mendelian record | 529 | 246 | 30.2% (25.2–35.4) |
+| None | 7,872 | 1,265 | 9.3% (7.5–11.4) |
+| Supported, none of it strong | 425 | 202 | 18.5% (11.0–25.9) |
+| Strong: a gene burden test, GWAS locus-to-gene at least 0.8, or a curated or multi-submitter Mendelian record | 528 | 246 | 30.3% (24.5–35.7) |
 
 ### Relative success by disease area
 
 | Evidence line | Oncology | Immunology and inflammation | Other | Neuroscience | Cardiometabolic and endocrine | Hematology | Differs between groups, Phase 2 (p) |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| Human genetics: inherited variants link the target to the disease | 1.98 (1.14–3.30), n=329 | 1.53 (0.64–2.57), n=144 | –, n=94 | 2.66 (1.24–4.56), n=124 | 3.36 (2.09–5.74), n=167 | –, n=82 | 0.64 (6 groups) |
-| Common variants (genome-wide association studies) | –, n=72 | –, n=84 | –, n=47 | –, n=29 | –, n=39 | –, n=0 | 0.96 (4 groups) |
-| Rare inherited variants, including single-gene disease | 2.10 (1.14–3.47), n=268 | –, n=63 | –, n=56 | 2.57 (1.13–4.40), n=109 | 3.32 (2.00–5.59), n=148 | –, n=82 | 0.56 (6 groups) |
-| Tumour genetics (oncology): the gene is recurrently mutated in this cancer | 1.93 (1.14–3.47), n=1,203 | –, n=0 | –, n=0 | –, n=0 | –, n=0 | –, n=0 | – |
-| Mouse genetics: mice with the gene altered show the disease | 1.07 (0.61–1.81), n=492 | 1.59 (0.94–2.51), n=254 | 1.21 (0.53–2.47), n=191 | 1.84 (1.13–3.10), n=278 | 1.58 (0.96–2.71), n=419 | 1.58 (0.90–3.89), n=107 | 0.73 (6 groups) |
-| Diseased tissue: the gene's level differs in diseased tissue | 1.01 (0.63–1.61), n=793 | 0.45 (0.10–0.86), n=172 | –, n=35 | –, n=73 | –, n=10 | –, n=0 | 0.01 (4 groups) |
-| Drug binds its target strongly (100 nM or better) | 1.08 (0.62–1.65), n=862 | 2.27 (1.34–3.86), n=194 | 2.24 (1.12–4.10), n=210 | 0.94 (0.48–1.70), n=225 | 1.72 (0.78–3.46), n=130 | –, n=17 | 0.22 (5 groups) |
+| Human genetics: inherited variants link the target to the disease | 2.02 (1.13–3.41), n=330 | 1.54 (0.67–2.51), n=143 | –, n=94 | 2.65 (1.30–4.51), n=124 | 3.32 (2.07–5.77), n=167 | –, n=81 | 0.66 (6 groups) |
+| Common variants (genome-wide association studies) | –, n=72 | –, n=83 | –, n=47 | –, n=29 | –, n=39 | –, n=0 | 0.97 (4 groups) |
+| Rare inherited variants, including single-gene disease | 2.15 (1.15–3.61), n=269 | –, n=63 | –, n=56 | 2.56 (1.18–4.32), n=109 | 3.28 (2.01–5.56), n=148 | –, n=81 | 0.56 (6 groups) |
+| Tumour genetics (oncology): the gene is recurrently mutated in this cancer | 1.98 (1.18–3.64), n=1,203 | –, n=0 | –, n=0 | –, n=0 | –, n=0 | –, n=0 | – |
+| Mouse genetics: mice with the gene altered show the disease | 1.09 (0.63–1.79), n=497 | 1.58 (0.94–2.47), n=254 | 1.22 (0.48–2.35), n=191 | 1.87 (1.12–3.11), n=277 | 1.54 (0.97–2.67), n=418 | 1.55 (0.87–3.83), n=107 | 0.73 (6 groups) |
+| Diseased tissue: the gene's level differs in diseased tissue | 1.02 (0.62–1.62), n=790 | 0.44 (0.08–0.90), n=172 | –, n=35 | –, n=73 | –, n=10 | –, n=0 | 0.01 (4 groups) |
+| Drug binds its target strongly (100 nM or better) | 1.04 (0.61–1.63), n=879 | 2.30 (1.20–4.03), n=192 | 2.22 (1.21–4.11), n=212 | 0.92 (0.44–1.65), n=227 | 1.77 (0.78–3.55), n=129 | –, n=17 | 0.22 (5 groups) |
 
 ### What each line adds once the others are known
 
 | Evidence | Phase 1 → 2 | Phase 2 → 3 | Phase 3 → approval |
 | :---- | :---- | :---- | :---- |
-| Common variants (genome-wide association studies) | 1.06 (0.95–1.19) | 1.15 (0.89–1.48) | 1.09 (0.81–1.48) |
-| Rare inherited variants, including single-gene disease | 1.06 (0.97–1.16) | 1.50 (1.28–1.75) | 1.37 (1.14–1.64) |
-| Tumour genetics (oncology): the gene is recurrently mutated in this cancer | 1.10 (0.99–1.22) | 1.32 (1.04–1.66) | 1.10 (0.87–1.39) |
-| Mouse genetics: mice with the gene altered show the disease | 0.98 (0.92–1.04) | 1.16 (1.03–1.31) | 1.06 (0.90–1.24) |
-| Diseased tissue: the gene's level differs in diseased tissue | 0.95 (0.88–1.04) | 0.89 (0.73–1.08) | 0.86 (0.70–1.07) |
-| Curated pathway: a mutation that causes the disease in people disrupts the target's pathway | 1.10 (1.00–1.22) | 0.81 (0.59–1.10) | 1.16 (0.94–1.45) |
+| Common variants (genome-wide association studies) | 1.06 (0.95–1.18) | 1.15 (0.89–1.49) | 1.10 (0.81–1.48) |
+| Rare inherited variants, including single-gene disease | 1.06 (0.96–1.16) | 1.50 (1.28–1.75) | 1.36 (1.14–1.64) |
+| Tumour genetics (oncology): the gene is recurrently mutated in this cancer | 1.11 (1.00–1.24) | 1.32 (1.05–1.66) | 1.10 (0.87–1.40) |
+| Mouse genetics: mice with the gene altered show the disease | 0.98 (0.92–1.04) | 1.17 (1.03–1.32) | 1.06 (0.90–1.25) |
+| Diseased tissue: the gene's level differs in diseased tissue | 0.95 (0.87–1.03) | 0.89 (0.73–1.08) | 0.86 (0.70–1.07) |
+| Curated pathway: a mutation that causes the disease in people disrupts the target's pathway | 1.10 (1.00–1.22) | 0.81 (0.59–1.10) | 1.16 (0.94–1.44) |
 | **Safety risk of the target** (not specific to the disease) |  |  |  |
-| People rarely carry broken copies of the gene (gnomAD LOEUF below 0.35; today's data) | 0.90 (0.82–0.99) | 1.01 (0.85–1.19) | 0.98 (0.81–1.20) |
+| People rarely carry broken copies of the gene (gnomAD LOEUF below 0.35; today's data) | 0.89 (0.81–0.99) | 1.01 (0.86–1.20) | 0.99 (0.81–1.21) |
 | **The molecule** (assays of the drug itself, not evidence for the disease) |  |  |  |
-| Binding to the target measured before entry | 0.80 (0.62–1.02) | 0.88 (0.67–1.17) | 1.20 (0.86–1.67) |
-| Drug binds its target strongly (100 nM or better) | 1.19 (0.93–1.51) | 1.20 (0.87–1.65) | 1.09 (0.79–1.51) |
-| Drug's effect measured in living cells | 0.78 (0.59–1.03) | 0.85 (0.67–1.08) | 1.03 (0.78–1.36) |
-| Drug binds its target 10× more strongly than other proteins tested | 1.08 (0.90–1.30) | 1.14 (0.91–1.43) | 1.01 (0.78–1.30) |
+| Binding to the target measured before entry | 0.83 (0.65–1.06) | 0.88 (0.67–1.17) | 1.16 (0.84–1.61) |
+| Drug binds its target strongly (100 nM or better) | 1.16 (0.91–1.48) | 1.20 (0.87–1.64) | 1.13 (0.81–1.56) |
+| Drug's effect measured in living cells | 0.72 (0.53–0.97) | 0.85 (0.66–1.08) | 1.04 (0.79–1.37) |
+| Drug binds its target 10× more strongly than other proteins tested | 1.05 (0.87–1.26) | 1.13 (0.90–1.42) | 1.02 (0.79–1.31) |
 
 ### Does the evidence predict which programs reach approval?
 
 | Validation | Features | AUC (95% CI) | PR-AUC (base rate) | Programs (approved) |
 | :---- | :---- | :---- | :---- | :---- |
-| Held-out target sets | Area, modality, novelty, year | 0.607 (0.535–0.668) | 0.132 (0.062) | 3,017 (187) |
-| Temporal (later entrants held out) | Area, modality, novelty, year | 0.642 (0.566–0.706) | 0.130 (0.065) | 1,543 (100) |
-| Held-out target sets | … plus all evidence lines | 0.638 (0.587–0.692) | 0.149 (0.062) | 3,017 (187) |
-| Temporal (later entrants held out) | … plus all evidence lines | 0.654 (0.574–0.729) | 0.148 (0.065) | 1,543 (100) |
-| Held-out target sets | Evidence lines only | 0.566 (0.492–0.637) | 0.092 (0.062) | 3,017 (187) |
-| Temporal (later entrants held out) | Evidence lines only | 0.616 (0.552–0.690) | 0.113 (0.065) | 1,543 (100) |
+| Held-out target sets | Area, modality, novelty, year | 0.601 (0.536–0.658) | 0.126 (0.061) | 3,026 (186) |
+| Temporal (later entrants held out) | Area, modality, novelty, year | 0.642 (0.561–0.709) | 0.127 (0.064) | 1,558 (99) |
+| Held-out target sets | … plus all evidence lines | 0.634 (0.585–0.687) | 0.142 (0.061) | 3,026 (186) |
+| Temporal (later entrants held out) | … plus all evidence lines | 0.655 (0.581–0.737) | 0.145 (0.064) | 1,558 (99) |
+| Held-out target sets | Evidence lines only | 0.569 (0.506–0.641) | 0.093 (0.061) | 3,026 (186) |
+| Temporal (later entrants held out) | Evidence lines only | 0.621 (0.558–0.700) | 0.112 (0.064) | 1,558 (99) |
 
 Change in held-out AUC when each line is removed from the full model:
 
 | Evidence removed | AUC change (95% CI) |
 | :---- | :---- |
-| Human genetics: inherited variants link the target to the disease | -0.027 (-0.051 to -0.003) |
-| Rare inherited variants, including single-gene disease | -0.027 (-0.049 to -0.002) |
-| Tumour genetics (oncology): the gene is recurrently mutated in this cancer | -0.005 (-0.020 to +0.008) |
-| Mouse genetics: mice with the gene altered show the disease | +0.002 (-0.001 to +0.005) |
-| People rarely carry broken copies of the gene (gnomAD LOEUF below 0.35; today's data) | +0.005 (+0.001 to +0.009) |
-| Diseased tissue: the gene's level differs in diseased tissue | +0.005 (-0.003 to +0.017) |
+| Human genetics: inherited variants link the target to the disease | -0.025 (-0.045 to -0.002) |
+| Rare inherited variants, including single-gene disease | -0.025 (-0.045 to -0.005) |
+| Tumour genetics (oncology): the gene is recurrently mutated in this cancer | -0.008 (-0.026 to +0.010) |
+| Mouse genetics: mice with the gene altered show the disease | +0.002 (-0.001 to +0.006) |
+| Diseased tissue: the gene's level differs in diseased tissue | +0.002 (-0.006 to +0.012) |
+| People rarely carry broken copies of the gene (gnomAD LOEUF below 0.35; today's data) | +0.004 (-0.000 to +0.009) |
 
 ### Confirmatory hypotheses
 
 | Hypothesis | Measure | Estimate (95% CI) | p | Holm p | Result |
 | :---- | :---- | :---- | :---- | :---- | :---- |
 | Outside oncology: genetics for the disease vs no germline genetics on the target, advancing within 4 years of Phase 2 | risk ratio | 1.71 (1.19–2.47) | 0.004 | 0.022 | supported |
-| Same target in different diseases: genetics for the disease vs not (conditional logit) | odds ratio | 2.94 (1.98–4.36) | < 0.001 | < 0.001 | supported |
-| Direction of genetic effect vs drug action (Open Targets direction fields): discordant < undirected < concordant | risk ratio per step | 1.05 (0.79–1.39) | 0.757 | 1.000 | not supported |
-| Trials outside oncology: how the effect of genetics on missing the primary endpoint changes per step from proximal to distal endpoints (registry-posted results, FDAAA era) | ratio of risk ratios | 1.07 (0.82–1.39) | 0.621 | 1.000 | not supported |
-| Genetics for the disease lowers efficacy failure more than business or operational failure (Phases 2 and 3) | ratio of risk ratios | 1.15 (0.74–1.80) | 0.530 | 1.000 | not supported |
-| Outside oncology, the target's safety risk raises safety failure, and more than efficacy failure (Phases 1–3; intersection-union test) | risk ratio, safety failure | 0.95 (0.51–1.75) | 0.860 | 1.000 | not supported |
-| Oncology: a gene recurrently mutated in the cancer whose mutation matches the drug, advancing within 4 years of Phase 2 | risk ratio | 1.51 (1.10–2.08) | 0.011 | 0.053 | not supported |
+| Same target in different diseases: genetics for the disease vs not (conditional logit) | odds ratio | 2.93 (1.97–4.35) | < 0.001 | < 0.001 | supported |
+| Direction of genetic effect vs drug action (Open Targets direction fields): discordant < undirected < concordant | risk ratio per step | 1.04 (0.79–1.39) | 0.762 | 1.000 | not supported |
+| Trials outside oncology: how the effect of genetics on missing the primary endpoint changes per step from proximal to distal endpoints (registry-posted results, FDAAA era) | ratio of risk ratios | 1.07 (0.82–1.39) | 0.633 | 1.000 | not supported |
+| Genetics for the disease lowers efficacy failure more than business or operational failure (Phases 2 and 3) | ratio of risk ratios | 1.16 (0.74–1.80) | 0.525 | 1.000 | not supported |
+| Outside oncology, the target's safety risk raises safety failure, and more than efficacy failure (Phases 1–3; intersection-union test) | risk ratio, safety failure | 0.94 (0.51–1.73) | 0.832 | 1.000 | not supported |
+| Oncology: a gene recurrently mutated in the cancer whose mutation matches the drug, advancing within 4 years of Phase 2 | risk ratio | 1.51 (1.10–2.06) | 0.011 | 0.055 | not supported |
 
 Added by the plan amendment, on US-developed programs:
 
 | Hypothesis | Claim | Exposed entries | Risk ratio (95% CI) | p | Holm p | Result |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| N1 | Small molecules measured on the primary target and an off-target: at least 10-fold selective raises advancing from Phase 2 | 208 (113 targets) | 0.99 (0.66–1.49) | 0.950 | 1.000 | not supported |
-| N2 | Small molecules: at most one Rule-of-5 violation raises advancing | 1,943 (801 targets) | 0.89 (0.68–1.17) | 0.414 | 1.000 | not supported |
-| N2 | Neurology and psychiatry: brain-penetrant properties raise advancing | 266 (136 targets) | 1.45 (0.79–2.67) | 0.235 | 1.000 | not supported |
-| N3 | Outside oncology, small molecules: potency of 100 nM or better raises advancing, human genetics and drug-likeness held fixed | 282 (149 targets) | 1.04 (0.77–1.41) | 0.788 | 1.000 | not supported |
+| N1 | Small molecules measured on the primary target and an off-target: at least 10-fold selective raises advancing from Phase 2 | 208 (113 targets) | 1.00 (0.66–1.50) | 0.988 | 1.000 | not supported |
+| N2 | Small molecules: at most one Rule-of-5 violation raises advancing | 1,945 (802 targets) | 0.90 (0.68–1.17) | 0.425 | 1.000 | not supported |
+| N2 | Neurology and psychiatry: brain-penetrant properties raise advancing | 266 (136 targets) | 1.45 (0.78–2.68) | 0.236 | 1.000 | not supported |
+| N3 | Outside oncology, small molecules: potency of 100 nM or better raises advancing, human genetics and drug-likeness held fixed | 281 (149 targets) | 1.04 (0.77–1.41) | 0.796 | 1.000 | not supported |
 
 ### Which evidence translates: the registered screen
 
@@ -422,26 +422,26 @@ Every rule the plan registered, each against programs without it, before the rul
 
 | Evidence for the disease, known before Phase 2 | Programs (targets) | Advanced: with / without | Share of all that advanced | Risk ratio, all (95% CI) | Risk ratio, non-oncology | Risk ratio, oncology |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| Inherited variants linked to the disease | 559 (248) | 29% / 15% | 21% | 1.93 (1.58–2.36) | 1.60 (1.20–2.15) | 2.19 (1.58–3.03) |
-| Common variants, any strength of link to the gene | 150 (80) | 23% / 16% | 5% | 1.33 (0.93–1.91) | 1.42 (0.88–2.29) | 1.64 (1.00–2.70) |
-| Common variants, strongly linked to the gene | 64 (38) | 19% / 16% | 2% | 1.00 (0.61–1.64) | 1.13 (0.60–2.13) | – |
-| Common variants, moderately linked to the gene | 38 (23) | 18% / 16% | 1% | 1.04 (0.51–2.14) | 0.57 (0.08–4.09) | – |
-| Common variants, weakly linked to the gene | 48 (30) | 33% / 16% | 2% | 1.99 (1.13–3.49) | 2.22 (1.17–4.21) | – |
-| Single-gene disease or a known disease-causing variant | 441 (192) | 30% / 15% | 17% | 1.99 (1.61–2.47) | 1.70 (1.22–2.35) | 2.07 (1.45–2.96) |
-| Single-gene disease, best-established | 277 (128) | 32% / 15% | 12% | 2.27 (1.77–2.90) | 1.80 (1.24–2.59) | 2.90 (2.02–4.17) |
-| Gene recurrently mutated in this cancer | 570 (135) | 23% / 15% | 17% | 1.66 (1.25–2.22) | – | 1.59 (1.15–2.19) |
-| The mutation's effect matches the drug's action | 411 (91) | 23% / 16% | 12% | 1.60 (1.20–2.15) | – | 1.51 (1.10–2.08) |
-| Mutant mice from published studies | 982 (435) | 23% / 15% | 29% | 1.52 (1.26–1.85) | 1.55 (1.26–1.90) | 1.36 (0.88–2.13) |
-| Mutant mouse phenotype closely matches the disease | 597 (288) | 24% / 15% | 19% | 1.56 (1.30–1.88) | 1.68 (1.33–2.11) | 1.22 (0.83–1.77) |
-| The gene's RNA level differs in diseased tissue | 543 (264) | 17% / 16% | 12% | 1.03 (0.73–1.45) | 0.59 (0.35–1.00) | 1.18 (0.80–1.73) |
-| A curated pathway shows a disease mutation disrupting the target | 124 (44) | 22% / 16% | 4% | 1.20 (0.84–1.72) | – | – |
+| Inherited variants linked to the disease | 557 (247) | 29% / 15% | 21% | 1.93 (1.58–2.36) | 1.60 (1.20–2.14) | 2.18 (1.58–3.01) |
+| Common variants, any strength of link to the gene | 149 (79) | 23% / 16% | 5% | 1.34 (0.94–1.91) | 1.43 (0.89–2.31) | 1.63 (0.99–2.67) |
+| Common variants, strongly linked to the gene | 64 (38) | 19% / 16% | 2% | 1.00 (0.61–1.63) | 1.12 (0.59–2.10) | – |
+| Common variants, moderately linked to the gene | 37 (22) | 19% / 16% | 1% | 1.07 (0.52–2.18) | – | – |
+| Common variants, weakly linked to the gene | 48 (30) | 33% / 16% | 2% | 1.99 (1.13–3.49) | 2.22 (1.17–4.22) | – |
+| Single-gene disease or a known disease-causing variant | 440 (192) | 30% / 15% | 17% | 1.98 (1.60–2.46) | 1.68 (1.22–2.33) | 2.06 (1.44–2.95) |
+| Single-gene disease, best-established | 276 (128) | 33% / 15% | 12% | 2.26 (1.76–2.89) | 1.78 (1.24–2.56) | 2.88 (2.01–4.14) |
+| Gene recurrently mutated in this cancer | 570 (135) | 23% / 15% | 17% | 1.66 (1.24–2.21) | – | 1.58 (1.15–2.18) |
+| The mutation's effect matches the drug's action | 411 (91) | 23% / 16% | 12% | 1.60 (1.19–2.14) | – | 1.51 (1.10–2.06) |
+| Mutant mice from published studies | 984 (435) | 23% / 15% | 29% | 1.52 (1.26–1.84) | 1.54 (1.26–1.89) | 1.38 (0.89–2.12) |
+| Mutant mouse phenotype closely matches the disease | 598 (288) | 24% / 15% | 19% | 1.55 (1.29–1.86) | 1.67 (1.32–2.09) | 1.21 (0.83–1.76) |
+| The gene's RNA level differs in diseased tissue | 542 (265) | 17% / 16% | 12% | 1.03 (0.73–1.45) | 0.59 (0.35–1.00) | 1.17 (0.80–1.73) |
+| A curated pathway shows a disease mutation disrupting the target | 123 (44) | 22% / 16% | 4% | 1.21 (0.85–1.73) | – | – |
 | **Earlier drugs on the same target** |  |  |  |  |  |  |
-| A drug on the target already approved for a related disease | 1,393 (381) | 26% / 12% | 47% | 2.25 (1.83–2.76) | 2.08 (1.65–2.63) | 2.52 (1.50–4.23) |
-| A drug on the target already approved, any disease | 2,689 (573) | 19% / 13% | 66% | 1.52 (1.27–1.81) | 1.47 (1.17–1.85) | 1.62 (1.19–2.20) |
+| A drug on the target already approved for a related disease | 1,384 (379) | 26% / 12% | 47% | 2.21 (1.81–2.69) | 2.00 (1.59–2.51) | 2.62 (1.61–4.26) |
+| A drug on the target already approved, any disease | 2,680 (571) | 19% / 13% | 67% | 1.54 (1.29–1.84) | 1.50 (1.19–1.90) | 1.63 (1.20–2.22) |
 | **Safety risk of the target** (not specific to the disease) |  |  |  |  |  |  |
 | Most human cell types need the gene | 0 (0) | – / 16% | 0% | – | – | – |
-| People rarely carry broken copies of the gene | 911 (220) | 16% / 17% | 19% | 1.01 (0.80–1.27) | 1.21 (0.92–1.59) | 0.81 (0.55–1.18) |
-| Mice lacking the gene die before weaning | 2,277 (550) | 16% / 16% | 49% | 1.01 (0.84–1.22) | 0.89 (0.73–1.09) | 1.09 (0.73–1.62) |
+| People rarely carry broken copies of the gene | 909 (219) | 16% / 17% | 19% | 1.01 (0.80–1.27) | 1.21 (0.92–1.59) | 0.80 (0.55–1.17) |
+| Mice lacking the gene die before weaning | 2,271 (548) | 16% / 16% | 49% | 1.01 (0.84–1.23) | 0.90 (0.73–1.10) | 1.08 (0.73–1.60) |
 
 ### By endpoint
 
@@ -449,43 +449,43 @@ Every rule the plan registered, each against programs without it, before the rul
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | Target engagement | 64 | 28% | 22 | 32% / 26% | 1.00 (0.39–2.56) | – |
 | Exploratory biomarker | 278 | 68% | 29 | 72% / 67% | 1.09 (0.83–1.43) | – |
-| Regulatory surrogate (LDL-C, HbA1c, viral load…) | 1,468 | 21% | 268 | 14% / 23% | 0.97 (0.65–1.46) | 0.51 (0.26–0.99) |
-| Objective physiology (6MWD, visual acuity, weight…) | 461 | 53% | 86 | 45% / 55% | 0.99 (0.70–1.40) | 1.09 (0.77–1.53) |
+| Regulatory surrogate (LDL-C, HbA1c, viral load…) | 1,467 | 21% | 269 | 14% / 23% | 0.96 (0.64–1.44) | 0.51 (0.26–0.99) |
+| Objective physiology (6MWD, visual acuity, weight…) | 462 | 53% | 86 | 45% / 55% | 1.00 (0.70–1.41) | 1.10 (0.78–1.55) |
 | Clinician-rated scale or responder index | 1,490 | 50% | 216 | 39% / 52% | 0.82 (0.60–1.12) | 0.89 (0.67–1.17) |
-| Patient-reported outcome | 686 | 51% | 7 | 57% / 51% | – | – |
-| Disease events (relapses, exacerbations…) | 371 | 41% | 62 | 35% / 42% | 0.83 (0.56–1.23) | 0.82 (0.48–1.40) |
+| Patient-reported outcome | 685 | 51% | 7 | 57% / 51% | – | – |
+| Disease events (relapses, exacerbations…) | 371 | 41% | 62 | 35% / 42% | 0.83 (0.56–1.22) | 0.81 (0.47–1.38) |
 | Hard outcome (death, MI, stroke…) | 174 | 50% | 15 | 40% / 51% | – | – |
-| Tumour response | 180 | 63% | 35 | 60% / 63% | 0.95 (0.70–1.31) | – |
-| Progression-free survival | 604 | 57% | 117 | 54% / 58% | 1.09 (0.90–1.32) | 1.06 (0.79–1.43) |
-| Overall survival | 267 | 67% | 28 | 54% / 69% | 0.75 (0.53–1.06) | – |
+| Tumour response | 180 | 63% | 35 | 60% / 63% | 0.95 (0.70–1.29) | – |
+| Progression-free survival | 600 | 57% | 117 | 54% / 58% | 1.09 (0.91–1.32) | 1.06 (0.79–1.43) |
+| Overall survival | 266 | 67% | 28 | 54% / 69% | 0.75 (0.53–1.07) | – |
 
 ### Which kinds of evidence predict, and whether being more specific helps
 
 | Evidence before Phase 2 | Applies to | With it (targets) | Advanced: with / without | Adjusted risk ratio (95% CI) | Holm-corrected p |
 | :---- | :---- | :---- | :---- | :---- | :---- |
-| Inherited variants linked to the disease | All | 559 (248) | 29% / 15% | 1.93 (1.58–2.36) | < 0.001 |
-| Mouse genetics: knocked-out or mutant mice show the disease | All | 988 (440) | 23% / 15% | 1.52 (1.26–1.84) | < 0.001 |
-| Gene recurrently mutated in this cancer | Oncology | 563 (134) | 23% / 13% | 1.59 (1.15–2.19) | 0.018 |
+| Inherited variants linked to the disease | All | 557 (247) | 29% / 15% | 1.93 (1.58–2.36) | < 0.001 |
+| Mouse genetics: knocked-out or mutant mice show the disease | All | 990 (440) | 23% / 15% | 1.52 (1.26–1.84) | < 0.001 |
+| Gene recurrently mutated in this cancer | Oncology | 563 (134) | 23% / 13% | 1.58 (1.15–2.18) | 0.019 |
 | Gene-knockout screens in human cells | All | 0 (0) | – / 16% | too few programs (0) to test | – |
-| The gene's RNA level differs in diseased tissue | All | 543 (264) | 17% / 16% | 1.03 (0.73–1.45) | 1.000 |
-| A curated pathway shows a disease mutation disrupting the target | All | 124 (44) | 22% / 16% | 1.20 (0.84–1.72) | 0.925 |
-| Safety risk of the target | All | 2,430 (589) | 16% / 16% | 1.01 (0.83–1.23) | 1.000 |
+| The gene's RNA level differs in diseased tissue | All | 542 (265) | 17% / 16% | 1.03 (0.73–1.45) | 1.000 |
+| A curated pathway shows a disease mutation disrupting the target | All | 123 (44) | 22% / 16% | 1.21 (0.85–1.73) | 0.898 |
+| Safety risk of the target | All | 2,424 (587) | 16% / 17% | 1.01 (0.83–1.23) | 1.000 |
 | **Benchmark** (clinical precedent, not preclinical evidence) |  |  |  |  |  |
-| A drug on the target already approved for a related disease | All | 1,393 (381) | 26% / 12% | 2.25 (1.83–2.76) | – |
+| A drug on the target already approved for a related disease | All | 1,384 (379) | 26% / 12% | 2.21 (1.81–2.69) | – |
 
 | More specific version | Within programs with | Programs | Advanced: with / rest of the type | Adjusted risk ratio (95% CI) | Holm-corrected p |
 | :---- | :---- | :---- | :---- | :---- | :---- |
-| GWAS with locus-to-gene ≥ 0.8 | Inherited variants linked to the disease | 64 of 559 | 19% / 30% | 0.68 (0.39–1.20) | 1.000 |
-| Mendelian evidence in a non-hereditary disease | Inherited variants linked to the disease | 132 of 221 | 30% / 22% | 1.01 (0.49–2.09) | 1.000 |
-| Both common and rare variants | Inherited variants linked to the disease | 32 of 559 | 16% / 30% | 0.43 (0.21–0.88) | 0.214 |
-| Drug raises function or replaces the gene, hereditary disease | Inherited variants linked to the disease | 112 of 170 | 31% / 19% | 1.90 (0.89–4.05) | 0.863 |
-| Genetics agrees with the drug's direction (added after the plan) | Inherited variants linked to the disease | 280 of 559 | 30% / 28% | 1.18 (0.82–1.68) | 1.000 |
-| Broken copies of the gene protect, and the drug blocks it (added after the plan) | Inherited variants linked to the disease | 37 of 559 | 30% / 29% | too few to test | – |
-| Mutant mouse phenotype closely matches the disease | Mouse genetics: knocked-out or mutant mice show the disease | 598 of 988 | 24% / 20% | 1.19 (0.84–1.68) | 1.000 |
-| Mouse genetics points the same way as the drug (added after the plan) | Mouse genetics: knocked-out or mutant mice show the disease | 351 of 988 | 25% / 21% | 1.17 (0.89–1.55) | 1.000 |
+| GWAS with locus-to-gene ≥ 0.8 | Inherited variants linked to the disease | 64 of 557 | 19% / 30% | 0.68 (0.39–1.19) | 1.000 |
+| Mendelian evidence in a non-hereditary disease | Inherited variants linked to the disease | 132 of 220 | 30% / 23% | 1.01 (0.49–2.07) | 1.000 |
+| Both common and rare variants | Inherited variants linked to the disease | 32 of 557 | 16% / 30% | 0.43 (0.21–0.88) | 0.200 |
+| Drug raises function or replaces the gene, hereditary disease | Inherited variants linked to the disease | 112 of 169 | 31% / 19% | 1.85 (0.87–3.94) | 0.978 |
+| Genetics agrees with the drug's direction (added after the plan) | Inherited variants linked to the disease | 280 of 557 | 30% / 28% | 1.17 (0.82–1.66) | 1.000 |
+| Broken copies of the gene protect, and the drug blocks it (added after the plan) | Inherited variants linked to the disease | 37 of 557 | 30% / 29% | too few to test | – |
+| Mutant mouse phenotype closely matches the disease | Mouse genetics: knocked-out or mutant mice show the disease | 599 of 990 | 24% / 20% | 1.18 (0.84–1.65) | 1.000 |
+| Mouse genetics points the same way as the drug (added after the plan) | Mouse genetics: knocked-out or mutant mice show the disease | 351 of 990 | 25% / 21% | 1.17 (0.88–1.54) | 1.000 |
 | Driver matches the drug (activated oncogene + inhibitor) | Gene recurrently mutated in this cancer | 399 of 563 | 23% / 21% | 0.99 (0.63–1.55) | 1.000 |
-| Expression up + drug that lowers function | The gene's RNA level differs in diseased tissue | 254 of 543 | 16% / 18% | 0.98 (0.56–1.70) | 1.000 |
-| Liability + drug that lowers function | Safety risk of the target | 1,762 of 2,430 | 16% / 17% | 1.06 (0.81–1.38) | 1.000 |
+| Expression up + drug that lowers function | The gene's RNA level differs in diseased tissue | 254 of 542 | 16% / 18% | 0.97 (0.56–1.70) | 1.000 |
+| Liability + drug that lowers function | Safety risk of the target | 1,756 of 2,424 | 16% / 17% | 1.04 (0.80–1.35) | 1.000 |
 
 ## Sources in detail
 
