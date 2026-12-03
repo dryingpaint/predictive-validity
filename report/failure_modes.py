@@ -15,9 +15,10 @@ For each row of the evidence chart (report.evidence_lines.chart_rows: each kind 
 from a target or drug kind (aggregates and crosses with the drug's action), the adjusted risk ratio of each mode among
 the entries the line is known for (report.section3.estimate, covariates as in the stop-risk figure), in three cohorts
 (VARIANTS): every Phase 1-3 entry; the same without entries that stopped for a reason other than efficacy or safety,
-which competes with the modes (a cause-specific comparison); and Phase 2 entries only. The kinds about earlier drugs
-on the target are left out of the target-layer modes: the target's record that defines them is the approvals those
-kinds count.
+which competes with the modes (a cause-specific comparison); Phase 2 entries only; and entries whose target had no
+FDA-approved drug for any disease at entry (first in class), where the target record that defines the target-layer
+modes, an approval for another disease, cannot be known at entry. The kinds about earlier drugs on the target are left
+out of the target-layer modes: the target's record that defines them is the approvals those kinds count.
 Writes report/output/failure_modes/modes_<variant>.csv and numbers.json.
 """
 from __future__ import annotations
@@ -74,7 +75,8 @@ def rows(d: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(out)
 
 
-VARIANTS = {"all": lambda d: d, "cause_specific": lambda d: d[~d.competing], "phase2": lambda d: d[d.phase.eq(2)]}
+VARIANTS = {"all": lambda d: d, "cause_specific": lambda d: d[~d.competing], "phase2": lambda d: d[d.phase.eq(2)],
+            "first_in_class": lambda d: d[d.precedent.eq(0)]}
 
 
 def main() -> None:

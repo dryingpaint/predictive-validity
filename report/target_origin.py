@@ -37,9 +37,14 @@ Descriptive, not registered (descriptive_contrasts): the O1 contrasts with two o
 stop's own verdict (STRICT) and a stop whose target never worked in this disease (NEVER_WORKED). An origin of an earlier
 drug for another disease (CIRCULAR_ORIGINS) is the target's record the not-causal rule reads; it is reported alone.
 
+Circularity check, not registered (first_in_class): the registered contrasts and the route contrasts among entries
+whose target had no FDA-approved drug for any disease at entry, where the record the not-causal rule reads (an
+approval for another disease) cannot be known at entry.
+
 Descriptive, not registered (route_contrasts): for each route of target selection (ROUTES) and the genetic routes
 pooled, the adjusted risk ratio of approval (APPROVED) and of a not-causal stop (OUTCOME) against every other settled
-origin; a program that stopped although its target was causal counts as not stopping for a non-causal target.
+origin, CIRCULAR_ORIGINS left out of the not-causal comparisons; a program that stopped although its target was
+causal counts as not stopping for a non-causal target.
 
 What first proposed the target (origin_counts): every labelled pair the latest build still finds (current)
 with its origin as stored, counted against the pairs a supported label settles (any origin but UNSETTLED), with the
@@ -77,7 +82,7 @@ NEVER_WORKED = "target_never_worked_here"
 NEVER_WORKED_FATES = ("worked_elsewhere_only", "worked_related", "never_worked_single", "never_worked_tried_again")
 # An origin that is the target's record the not_causal rule reads: a drug on the target approved for another disease
 # is the worked_elsewhere_only fate before entry, so its stops are not causal largely by construction. It is reported
-# on its own and left out of any comparison against the other origins.
+# on its own, compared with the other origins on approval only, and in no group a not-causal comparison draws on.
 CIRCULAR_ORIGINS = ("earlier_drug_other_disease",)
 MODES = [f"mode_{m}" for m in ENGAGED_MODES]
 # Statuses that keep an entry out of every origin group (entry_origin), in the order they are assigned
@@ -186,7 +191,15 @@ def contrasts(d: pd.DataFrame, d_any_date: pd.DataFrame) -> dict:
         out[f"{name}_as_reference"] = {k: contrast(d, e, r + added) for k, (e, r) in CONTRASTS.items()}
     out["phase2"] = {k: contrast(d[d.phase.eq(2)], e, r) for k, (e, r) in CONTRASTS.items()}
     out["any_date"] = {k: contrast(d_any_date, e, r) for k, (e, r) in CONTRASTS.items()}
+    out["first_in_class"] = {k: contrast(first_in_class(d), e, r) for k, (e, r) in CONTRASTS.items()}
     return out
+
+
+def first_in_class(d: pd.DataFrame) -> pd.DataFrame:
+    """The entries whose target had no FDA-approved drug for any disease at entry (precedent 0). The not-causal rule
+    reads a target that worked only in other diseases; among these entries no such approval is known at entry, so no
+    origin or evidence line can carry it."""
+    return d[d.precedent.fillna(0).eq(0)]
 
 
 def descriptive_contrasts(d: pd.DataFrame) -> dict:
@@ -197,12 +210,17 @@ def descriptive_contrasts(d: pd.DataFrame) -> dict:
 def route_contrasts(d: pd.DataFrame) -> pd.DataFrame:
     """Per route of ROUTES and outcome (APPROVED, OUTCOME): the adjusted risk ratio for entries of the route against
     entries of every other settled origin (any origin but a status or UNSETTLED), with each group's entries and events.
+    For OUTCOME, CIRCULAR_ORIGINS are in no reference group and their own row is not estimated.
     d needs `origin`, APPROVED and OUTCOME."""
     settled = tuple(sorted(o for o in d.origin.unique() if o not in STATUSES and o not in UNSETTLED))
     rows = []
     for route, origins in ROUTES.items():
-        others = tuple(o for o in settled if o not in origins)
         for outcome in (APPROVED, OUTCOME):
+            if outcome == OUTCOME and set(origins) & set(CIRCULAR_ORIGINS):
+                rows.append({"route": route, "outcome": outcome})
+                continue
+            others = tuple(o for o in settled
+                           if o not in origins and (outcome == APPROVED or o not in CIRCULAR_ORIGINS))
             r = contrast(d, origins, others, outcome)
             rows.append({"route": route, "outcome": outcome, **{k: r[k] for k in ("rr", "lo", "hi", "p")},
                          **{f"{side}_{k}": r[side][k] for side in ("exposed", "reference")
@@ -316,6 +334,7 @@ def main() -> None:
         os.path.join(OUT, "tests.csv"), index=False)
     routes = route_contrasts(e)
     routes.to_csv(os.path.join(OUT, "route_contrasts.csv"), index=False)
+    routes_fic = route_contrasts(first_in_class(e))
     table = by_origin(e)
     table.to_csv(os.path.join(OUT, "by_origin.csv"), index=False)
     current = pairs[pairs.current]
@@ -351,11 +370,13 @@ def main() -> None:
                                "events": {c: int(e[c].sum()) for c in (STRICT, NEVER_WORKED)}, **desc},
          "circular_origins": {"origins": list(CIRCULAR_ORIGINS),
                               "note": "a drug on the target approved for another disease is the worked_elsewhere_only "
-                                      "fate the not_causal rule reads; reported alone, in no comparison with the other "
+                                      "fate the not_causal rule reads; reported alone, in no not-causal comparison with the other "
                                       "origins", **circular(e, key, h)},
-         "routes": {route: {o: {k: v for k, v in r.items() if k not in ("route", "outcome")}
-                            for o, r in g.set_index("outcome").to_dict("index").items()}
-                    for route, g in routes.groupby("route")},
+         **{name: {route: {o: {k: v for k, v in r.items() if k not in ("route", "outcome")}
+                                 for o, r in g.set_index("outcome").to_dict("index").items()}
+                         for route, g in t_.groupby("route")}
+            for name, t_ in (("routes", routes), ("routes_first_in_class", routes_fic))},
+         "first_in_class": {"entries": int(len(first_in_class(e))), "events": int(first_in_class(e)[OUTCOME].sum())},
          "by_origin": {r["origin"]: {k: v for k, v in r.items() if k != "origin"} for r in table.to_dict("records")}}
     with open(os.path.join(OUT, "numbers.json"), "w") as f:
         json.dump(jsonable(n), f, indent=1)

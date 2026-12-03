@@ -594,6 +594,7 @@ TARGET_ORIGIN_ANALYSES = {
                                "registered"),
     "phase2": ("Phase 2 entries only", "registered"),
     "any_date": ("Labels from sources of any date, including those dated in or after the entry year", "registered"),
+    "first_in_class": ("Targets with no approved drug for any disease at entry", "circularity check"),
     "descriptive_not_causal_by_verdict": ("Outcome: the stop's own sources call the target not causal", "descriptive"),
     "descriptive_target_never_worked_here": ("Outcome: the target never worked in this disease, whatever the failure "
                                              "mode", "descriptive")}
