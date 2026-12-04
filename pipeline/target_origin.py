@@ -702,10 +702,14 @@ INSERT_ORIGIN = """INSERT INTO preclin.target_disease_origin
 
 
 def label(args) -> None:
+    """Label the pairs of --pairs, asking again up to LABEL_PASSES times for answers that fail validation. With
+    --model, another model labels under the same prompt (for pairs the default model refuses on every pass); each
+    decision records its model, and the method's parameters the model of the latest run."""
     pairs = pair_frame(args.pairs)
     items = label_items(pairs, args.hide_provisional)
-    params = {"task": LABEL_TASK.name, "prompt_version": LABEL_TASK.prompt_version, "model": LABEL_TASK.model,
-              "effort": LABEL_TASK.effort, "tools": TOOLS, "origins": ORIGINS, "routes": ROUTES,
+    task = dataclasses.replace(LABEL_TASK, model=args.model) if getattr(args, "model", None) else LABEL_TASK
+    params = {"task": task.name, "prompt_version": task.prompt_version, "model": task.model,
+              "effort": task.effort, "tools": TOOLS, "origins": ORIGINS, "routes": ROUTES,
               "bundle": [BUNDLE_EARLIEST, BUNDLE_LATEST], "abstract_chars": ABSTRACT_CHARS,
               "hide_provisional": bool(args.hide_provisional), "passes": LABEL_PASSES, "runs": []}
     inputs = ["preclin.target_disease", "preclin.target_disease_source", "preclin.target_disease_origin",
@@ -719,7 +723,7 @@ def label(args) -> None:
     for _ in range(LABEL_PASSES):
         if not todo:
             break
-        run_id = llm.run(LABEL_TASK, todo, context=CONTEXT)
+        run_id = llm.run(task, todo, context=CONTEXT)
         params["runs"].append(str(run_id))
         new = llm.decisions(run_id)
         decided += new
@@ -2121,6 +2125,7 @@ def add_commands(sub) -> None:
     p = sub.add_parser("label", help="label the origin and discovery route of each pair from its sources")
     pairs_option(p)
     p.add_argument("--hide-provisional", action="store_true", help="do not show the model the provisional origin")
+    p.add_argument("--model", default=None, help="label with this model instead of the task's (refused pairs)")
     p.set_defaults(fn=label)
     p = sub.add_parser("check", help="check each graded label: facts in code, two checkers' judgment by agreement")
     pairs_option(p)

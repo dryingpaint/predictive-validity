@@ -196,3 +196,20 @@ def test_origin_counts_take_shares_of_the_settled_pairs_and_pool_the_genetic_ori
 def test_an_entry_whose_drug_only_supports_another_treatment_has_no_origin_group():
     e = entry_origin(entries([(1, "M1", "human_protein")]), GENES, PAIRS, supporting={(1, "M1")})
     assert list(e.origin) == ["supporting_role"]
+
+
+def test_genes_one_drug_acts_on_in_a_disease_form_one_target_with_its_earliest_settled_origin():
+    from report.target_origin import drug_groups, group_frame, grouped_labels
+    pairs = pd.DataFrame({"ensembl_id": ["G1", "G2", "G3", "G1"], "mondo_id": ["M1", "M1", "M1", "M2"],
+                          "first_entry": pd.to_datetime(["2010-01-01", "2012-01-01", "2011-01-01", "2015-01-01"]),
+                          "validated_at_entry": [False, False, False, True], "bio_area": ["a", "a", "a", "b"],
+                          "origin": ["diseased_tissue", "human_genetics", "unclear", "animal_model_pharmacology"],
+                          "origin_year": [2005, 2001, None, 2010], "grade": ["stated", "pattern", "none", "stated"],
+                          "discovery_route": ["target_screen"] * 4})
+    links = pd.DataFrame({"moiety_id": [7, 7, 8], "mondo_id": ["M1", "M1", "M2"], "ensembl_id": ["G1", "G2", "G1"]})
+    g = drug_groups(pairs, links)
+    assert list(g.group) == ["G1|M1", "G1|M1", "G3|M1", "G1|M2"]
+    f = group_frame(g).set_index("group")
+    assert f.at["G1|M1", "origin"] == "human_genetics" and f.at["G1|M1", "genes"] == 2
+    assert f.at["G3|M1", "origin"] == "unclear" and bool(f.at["G1|M2", "validated_at_entry"])
+    assert list(grouped_labels(g, f.reset_index()).origin)[:2] == ["human_genetics", "human_genetics"]

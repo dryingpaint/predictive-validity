@@ -980,7 +980,7 @@ def origin_blocks() -> list[tuple[str, list[tuple[str, str, str]]]]:
 
 
 def target_origin_share():
-    """Settled target-disease pairs by what first proposed the target for the disease (report.target_origin
+    """Settled targets (drug groups) by what first proposed the target for the disease (report.target_origin
     origin_counts), as bars under one heading per broad category of the evidence list (each origin under its kind,
     pipeline.target_origin.ORIGIN_KIND), then the origin that is no
     evidence about the target in gray; each bar with its count and share of the settled pairs."""
@@ -992,7 +992,7 @@ def target_origin_share():
         headings.append((y, title))
         y -= 1
         for label, key, color in members:
-            rows.append((y, label, int(t.pairs.get(key, 0)), color))
+            rows.append((y, label, int(t.targets.get(key, 0)), color))
             y -= 1
     fig, ax = plt.subplots(figsize=(10, 0.36 * (len(rows) + len(headings)) + 1.6))
     settled = n["settled"]
@@ -1010,25 +1010,26 @@ def target_origin_share():
     ax.set_xlim(0, max(r[2] for r in rows) * 1.22)
     ax.set_ylim(rows[-1][0] - 0.7, headings[0][0] + 0.7)
     ax.tick_params(axis="x", labelsize=10, colors=INK2)
-    ax.set_xlabel("Target–disease pairs", color=INK2, fontsize=10)
+    ax.set_xlabel("Targets (the genes one drug acts on in a disease, counted once)", color=INK2, fontsize=10)
     style(ax)
     save(fig, "target_origin_share")
 
 
-ORIGIN_AREA_PANELS = 12  # disease areas drawn, the largest by settled pairs; "other" and "unmapped" are not areas
+ORIGIN_AREA_PANELS = 12  # disease areas drawn, the largest by settled targets; "other" and "unmapped" are not areas
 ORIGIN_AREA_COLS = 4
 
 
 def target_origin_by_area():
     """What first proposed the target, one panel per disease area (report.target_origin origin_by_area): each settled
-    origin's share of the area's settled pairs, in the rows and colours of the share chart (origin_blocks). Pairs
+    origin's share of the area's settled targets (drug groups), in the rows and colours of the share chart
+    (origin_blocks). Targets
     validated at entry are their own status in origin_by_area and are not drawn. The ORIGIN_AREA_PANELS largest
     areas, largest first; the x scale is shared so panels compare."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_by_area.csv"))
     blocks = origin_blocks()
     order = [(label, key, color) for _, members in blocks for label, key, color in members]
     settled = t[t.origin.isin([k for _, k, _ in order])]
-    counts = settled.pivot_table(index="bio_area", columns="origin", values="pairs", aggfunc="sum", fill_value=0)
+    counts = settled.pivot_table(index="bio_area", columns="origin", values="targets", aggfunc="sum", fill_value=0)
     counts = counts.drop(index=["other", "unmapped"], errors="ignore")
     totals = counts.sum(axis=1).sort_values(ascending=False).head(ORIGIN_AREA_PANELS)
     shares = counts.loc[totals.index].div(totals, axis=0).reindex(columns=[k for _, k, _ in order], fill_value=0)
@@ -1057,7 +1058,7 @@ def target_origin_by_area():
         ax.set_visible(False)
     axes.flat[0].set_yticks(ys, [label for label, _, _ in order], fontsize=9.5, color=INK2)
     axes.flat[0].set_ylim(ys[-1] - 0.7, 0.7)
-    fig.supxlabel("Share of the area's new target–disease pairs (not validated at entry) with a settled origin", color=INK2, fontsize=10)
+    fig.supxlabel("Share of the area's new targets (drug groups, not validated at entry) with a settled origin", color=INK2, fontsize=10)
     fig.tight_layout()
     save(fig, "target_origin_by_area")
 
