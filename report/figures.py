@@ -1032,36 +1032,57 @@ def spread(ys: list[float], gap: float) -> list[float]:
     return out
 
 
-def target_origin_trend():
-    """Each origin's share of the settled targets first tested in each entry period (report.target_origin.trend),
-    one line per origin with at least TREND_MIN_TARGETS targets, the genetic origins in color and labelled at the end."""
-    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend.csv"))
-    periods = [p for p in t.period.unique() if p != "all"]
-    keep = t[t.period.eq("all") & t.targets.ge(TREND_MIN_TARGETS)].sort_values("share").origin.tolist()
-    fig, ax = plt.subplots(figsize=(10, 5.2))
+def origin_lines(t: pd.DataFrame, value: str, keep: list[str], ax) -> None:
+    """One line per origin of `keep` over the years of `t` (report.target_origin.trend_by_year), the genetic origins
+    in color, each labelled at its end."""
     ends = []
     for origin in keep:
-        r = t[t.origin.eq(origin) & t.period.isin(periods)].set_index("period").reindex(periods)
+        r = t[t.origin.eq(origin)].sort_values("year")
         color = TREND_HIGHLIGHT.get(origin, BAR)
-        width = 2.6 if origin in TREND_HIGHLIGHT else 1.6
-        ax.plot(range(len(periods)), r.share * 100, color=color, linewidth=width, marker="o", markersize=5,
-                zorder=3 if origin in TREND_HIGHLIGHT else 2)
-        ends.append((r.share.iloc[-1] * 100, origin, color))
-    ys = spread([y for y, _, _ in ends], 1.15)
-    for y, (_, origin, color) in zip(ys, ends):
-        ax.text(len(periods) - 1 + 0.08, y, ORIGIN_NAMES.get(origin, origin), va="center", fontsize=10,
+        ax.plot(r.year, r[value], color=color, linewidth=2.6 if origin in TREND_HIGHLIGHT else 1.6, marker="o",
+                markersize=3.5, zorder=3 if origin in TREND_HIGHLIGHT else 2)
+        ends.append((float(r[value].iloc[-1]), origin, color))
+    span = ax.get_ylim()[1] - ax.get_ylim()[0]
+    last = int(t.year.max())
+    for y, (_, origin, color) in zip(spread([y for y, _, _ in ends], span * 0.045), ends):
+        ax.text(last + 0.25, y, ORIGIN_NAMES.get(origin, origin), va="center", fontsize=10,
                 color=color if origin in TREND_HIGHLIGHT else INK2,
                 fontweight="bold" if origin in TREND_HIGHLIGHT else "normal")
-    ax.set_xticks(range(len(periods)), [p.replace("-", "–") for p in periods])
-    ax.set_xlim(-0.2, len(periods) - 1 + 0.08)
+    years = sorted(t.year.unique())
+    ax.set_xticks(years, [str(y) for y in years])
+    ax.set_xlim(years[0] - 0.3, last + 0.2)
     ax.set_ylim(0, None)
-    ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    ax.set_ylabel("Share of new targets", color=INK2, fontsize=10)
-    ax.set_xlabel("Period the target was first tested in Phase 2 or 3", color=INK2, fontsize=10)
     style(ax)
     ax.grid(axis="x", visible=False)
     ax.grid(axis="y", color=GRID, linewidth=1)
+
+
+def trend_origins(t: pd.DataFrame) -> list[str]:
+    """The origins the trend charts draw: at least TREND_MIN_TARGETS targets in the window, smallest first."""
+    total = t.groupby("origin").targets.sum()
+    return total[total.ge(TREND_MIN_TARGETS)].sort_values().index.tolist()
+
+
+def target_origin_trend():
+    """New targets per year of first Phase 2 or 3 entry, by origin (report.target_origin.trend_by_year)."""
+    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
+    fig, ax = plt.subplots(figsize=(10, 5.2))
+    origin_lines(t, "targets", trend_origins(t), ax)
+    ax.set_ylabel("New targets", color=INK2, fontsize=10)
+    ax.set_xlabel("Year the target was first tested in Phase 2 or 3", color=INK2, fontsize=10)
     save(fig, "target_origin_trend")
+
+
+def target_origin_cumulative():
+    """Targets that went on to an approved drug for the disease within the trend's follow-up, summed over the years
+    of first entry, by origin (report.target_origin.trend_by_year)."""
+    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
+    years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
+    fig, ax = plt.subplots(figsize=(10, 5.2))
+    origin_lines(t, "cumulative_approved", trend_origins(t), ax)
+    ax.set_ylabel(f"Targets approved within {years} years, summed", color=INK2, fontsize=10)
+    ax.set_xlabel("Year the target was first tested in Phase 2 or 3", color=INK2, fontsize=10)
+    save(fig, "target_origin_cumulative")
 
 
 def target_origin_yield():
@@ -1222,8 +1243,10 @@ def main():
     if os.path.exists(os.path.join(OUT, "target_origin", "route_contrasts.csv")):
         target_origin_routes()
     if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend.csv")):
-        target_origin_trend()
         target_origin_yield()
+    if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv")):
+        target_origin_trend()
+        target_origin_cumulative()
 
 
 if __name__ == "__main__":

@@ -56,7 +56,7 @@ origin but UNSETTLED), with the genetic origins (GENETIC) together. The pair cou
 routes_without_replacement).
 
 Writes report/output/target_origin/: by_origin.csv, tests.csv, origin_counts.csv, origin_by_area.csv,
-origin_by_period.csv, origin_trend.csv, route_by_area.csv, route_by_period.csv, route_contrasts.csv and numbers.json.
+origin_by_period.csv, origin_trend.csv, origin_trend_by_year.csv, route_by_area.csv, route_by_period.csv, route_contrasts.csv and numbers.json.
 """
 from __future__ import annotations
 
@@ -346,19 +346,24 @@ def grouped_labels(pairs: pd.DataFrame, groups: pd.DataFrame) -> pd.DataFrame:
     return pairs.assign(origin=pairs.group.map(g.origin), grade=pairs.group.map(g.grade))
 
 
-def trend(grouped: pd.DataFrame, groups: pd.DataFrame, ev: Evidence, snap) -> pd.DataFrame:
-    """Per entry period and settled origin of the drug groups first tested in the window and not validated at entry
-    (the period "all" pools them): the groups tried, their share of the period's settled groups, the groups whose
-    disease gained an FDA approval of a drug on any of their genes within TREND_YEARS of first entry
-    (pipeline.target_origin.approval_fact close), and that share with its Wilson 95% interval."""
+def trend_targets(grouped: pd.DataFrame, groups: pd.DataFrame, ev: Evidence, snap) -> pd.DataFrame:
+    """The drug groups first tested in the window, not validated at entry, whose origin is settled, with `year` of
+    first entry, `period` and `approved`: whether the disease gained an FDA approval of a drug on any of the group's
+    genes within TREND_YEARS of first entry (pipeline.target_origin.approval_fact close)."""
     g = pair_frame(groups)
     g = g[~g.origin.isin(UNSETTLED + ("validated_at_entry",)) & g.period.isin(ERA_LABELS)]
     members = grouped.groupby("group")[["ensembl_id", "mondo_id"]].apply(lambda x: list(zip(x.ensembl_id, x.mondo_id)))
     by = pd.to_datetime(g.first_entry) + pd.DateOffset(years=TREND_YEARS)
     if (by > pd.Timestamp(snap)).any():
         raise ValueError(f"a group's {TREND_YEARS}-year follow-up runs past the snapshot {snap}")
-    g = g.assign(approved=[any(approval_fact(ev, e, m, w) == "close" for e, m in members[k])
-                           for k, w in zip(g.group, by)])
+    return g.assign(year=pd.to_datetime(g.first_entry).dt.year,
+                    approved=[any(approval_fact(ev, e, m, w) == "close" for e, m in members[k])
+                              for k, w in zip(g.group, by)])
+
+
+def trend(g: pd.DataFrame) -> pd.DataFrame:
+    """Per entry period and origin of trend_targets (the period "all" pools them): the targets tried, their share of
+    the period's targets, those approved within TREND_YEARS, and that share with its Wilson 95% interval."""
     rows = []
     for period, p in [*g.groupby("period"), ("all", g)]:
         for origin, o in p.groupby("origin"):
@@ -367,6 +372,18 @@ def trend(grouped: pd.DataFrame, groups: pd.DataFrame, ev: Evidence, snap) -> pd
             rows.append({"period": period, "origin": origin, "targets": n, "share": n / len(p), "approved": k,
                          "approved_share": k / n, "lo": lo, "hi": hi})
     return pd.DataFrame(rows)
+
+
+def trend_by_year(g: pd.DataFrame) -> pd.DataFrame:
+    """Per year of first entry and origin of trend_targets: the targets tried and approved within TREND_YEARS that
+    year, the year's share of new targets, and both counts summed from the window's first year."""
+    c = g.groupby(["origin", "year"]).agg(targets=("group", "size"), approved=("approved", "sum"))
+    years = range(int(g.year.min()), int(g.year.max()) + 1)
+    c = c.reindex(pd.MultiIndex.from_product([sorted(g.origin.unique()), years], names=["origin", "year"]),
+                  fill_value=0).reset_index()
+    c["share"] = c.targets / c.groupby("year").targets.transform("sum")
+    return c.assign(cumulative_targets=c.groupby("origin").targets.cumsum(),
+                    cumulative_approved=c.groupby("origin").approved.cumsum())
 
 
 def origin_counts(units: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
@@ -442,8 +459,10 @@ def main() -> None:
     counts, origins = origin_counts(groups)
     _, origins_pairs = origin_counts(current)
     counts.to_csv(os.path.join(OUT, "origin_counts.csv"), index=False)
-    trends = trend(grouped[grouped.current], groups, Evidence(frame.programs()), frame.snapshot())
+    tt = trend_targets(grouped[grouped.current], groups, Evidence(frame.programs()), frame.snapshot())
+    trends = trend(tt)
     trends.to_csv(os.path.join(OUT, "origin_trend.csv"), index=False)
+    trend_by_year(tt).to_csv(os.path.join(OUT, "origin_trend_by_year.csv"), index=False)
     for by in ("bio_area", "period"):
         shares(p, by, "origin").to_csv(os.path.join(OUT, f"origin_by_{by.replace('bio_', '')}.csv"), index=False)
         shares(p, by, "discovery_route").to_csv(os.path.join(OUT, f"route_by_{by.replace('bio_', '')}.csv"),

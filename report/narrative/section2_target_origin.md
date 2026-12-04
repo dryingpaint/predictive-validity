@@ -8,9 +8,13 @@ For every target–disease pair whose first Phase 2 or 3 trial started in 2008�
 
 **Genetics' share of new targets rose, and its targets were among the most often approved.** Human genetics first proposed {{target_origin.trend.2008-11.human_genetics.share|pct0}} of the targets first tested in 2008–2011 and {{target_origin.trend.2016-19.human_genetics.share|pct0}} of those first tested in 2016–2019, while changes in diseased tissue and drug-like changes in animal disease models together held near half throughout. Within {{target_origin.trend.years|int}} years of first entry, {{target_origin.trend.all.human_genetics.approved_share|pct0}} of human-genetics targets had a drug approved for the disease, against {{target_origin.trend.all.diseased_tissue.approved_share|pct0}} of diseased-tissue targets and {{target_origin.trend.all.animal_model_pharmacology.approved_share|pct0}} of animal-model targets.
 
-![Share of new targets by what first proposed them, by period](report/output/figures/target_origin_trend.png)
+![New targets each year by what first proposed them](report/output/figures/target_origin_trend.png)
 
-*Targets (the genes one drug acts on in a disease, counted once) first tested in Phase 2 or 3 in each period, not already validated by an approved drug for the disease, whose origin is settled ({{target_origin.trend.2008-11.targets|int}}, {{target_origin.trend.2012-15.targets|int}} and {{target_origin.trend.2016-19.targets|int}}); each share is of its period's targets. Origins with fewer than 60 targets in all are left off.*
+*Targets (the genes one drug acts on in a disease, counted once) by the year they were first tested in Phase 2 or 3, not already validated by an approved drug for the disease, whose origin is settled ({{target_origin.trend.all.targets|int}} in 2008–2019). Origins with fewer than 60 targets in all are left off.*
+
+![Targets that went on to an approved drug, summed over the years they were first tested](report/output/figures/target_origin_cumulative.png)
+
+*The same targets, counting those whose disease gained an FDA-approved drug acting on the target within {{target_origin.trend.years|int}} years of first entry, summed from 2008 by the year the target was first tested ({{target_origin.trend.all.approved|int}} in all). The slope is how many validated targets each year's new targets produced.*
 
 ![Share of targets with an approved drug for the disease within six years, by what first proposed them](report/output/figures/target_origin_yield.png)
 
