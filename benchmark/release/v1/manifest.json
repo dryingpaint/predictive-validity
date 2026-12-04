@@ -1,0 +1,61 @@
+{
+ "version": "v1",
+ "snapshot": "2026-11-02",
+ "code_commit": "643b52b51bc3a1699c3f4624e5107eb7baffd765",
+ "splits": {
+  "dev": [
+   "2008-01-01",
+   "2019-12-31"
+  ],
+  "test": [
+   "2020-01-01",
+   "2022-12-31"
+  ],
+  "prospective": [
+   "2023-01-01",
+   null
+  ]
+ },
+ "advance_years": 4,
+ "approval_years": 8,
+ "pairs": {
+  "dev": 4767,
+  "test": 1432,
+  "prospective": 1329
+ },
+ "labels": {
+  "dev": {
+   "advanced": {
+    "labelled": 4146,
+    "positive": 565
+   },
+   "approved": {
+    "labelled": 4276,
+    "positive": 522
+   },
+   "not_causal": {
+    "labelled": 4767,
+    "positive": 701
+   }
+  },
+  "test": {
+   "advanced": {
+    "labelled": 1074,
+    "positive": 131
+   },
+   "approved": {
+    "labelled": 0,
+    "positive": 0
+   },
+   "not_causal": {
+    "labelled": 0,
+    "positive": 0
+   }
+  }
+ },
+ "sha256": {
+  "pairs.csv": "5b8a02eb1dfc626d09959685a9c7c8af1ffe132b1e9605bd6e1f72e4f5b50bc8",
+  "labels_dev.csv": "1470e82a0bc0d2ba28a4bd989e0cdfd9ed1784e709addcb9b06ba8a06afd3aa8",
+  "labels_test.csv": "e03189a69ccef2ef07d28937723fb8e4574e2adb87df0fa288b6a0115ceacc3c"
+ }
+}
