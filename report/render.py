@@ -600,6 +600,25 @@ TARGET_ORIGIN_ANALYSES = {
                                              "mode", "descriptive")}
 
 
+PATHOGEN_ORIGIN_NAMES = {"earlier_drug_on_target": "An earlier drug on the same molecule",
+                         "resistance_or_escape": "Resistance or escape variants", "whole_cell_screen":
+                         "A screen against the whole organism", "target_biochemistry": "The molecule's biochemistry or "
+                         "structure", "animal_infection_model": "Protection in an animal infection model",
+                         "protective_immunity": "Protective immunity in people", "pathogen_genetics":
+                         "The pathogen's genetics", "unclear": "Unclear", "not_reached": "Never answered"}
+
+
+def pathogen_origin_table() -> str:
+    """The pathogen pairs by origin (report.pathogen_origin origin_counts): pairs, share of the settled pairs and the
+    share that went on to an approval."""
+    t = pd.read_csv(os.path.join(OUT, "pathogen_origin", "origin_counts.csv"))
+    df = pd.DataFrame({"What first proposed the target": t.origin.map(PATHOGEN_ORIGIN_NAMES),
+                       "Pairs": t.pairs.map("{:,}".format),
+                       "Share of settled": [pct(s) if pd.notna(s) else "" for s in t.settled_share],
+                       "Went on to an approval": [pct(s) for s in t.worked_share]})
+    return table(df)
+
+
 def target_origin_tests_table() -> str:
     """Risk ratio (95% CI) of each target-origin contrast in each analysis, with the O1 groups' entries and events."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "tests.csv"))
@@ -633,7 +652,7 @@ TABLES = {"TRANSITIONS_TABLE": transitions_table, "SENSITIVITY_TABLE": sensitivi
           "ENGAGED_AREA_MODES_TABLE": lambda: engaged_area_table(detail=True),
           "ENGAGED_EVIDENCE_TABLE": engaged_evidence_table,
           "ENGAGED_DISEASE_TABLE": engaged_disease_table, "AMENDMENT_HYPOTHESES_TABLE": amendment_hypotheses_table,
-          "TARGET_ORIGIN_TESTS_TABLE": target_origin_tests_table}
+          "TARGET_ORIGIN_TESTS_TABLE": target_origin_tests_table, "PATHOGEN_ORIGIN_TABLE": pathogen_origin_table}
 
 
 def flatten(d, prefix=""):
@@ -664,7 +683,7 @@ TABS = [("REPORT.template.md", "REPORT.md"), ("APPENDIX.template.md", "REPORT_AP
 def main() -> None:
     numbers = dict(BIO)
     for section in ("section1", "section2", "section3", "evidence_analysis", "attribution", "stop_causes", "failure_modes",
-                    "target_origin", "quality"):
+                    "target_origin", "pathogen_origin", "quality"):
         numbers.update(flatten(json.load(open(os.path.join(OUT, section, "numbers.json"))), section + "."))
     with open(os.path.join(OUT, "numbers.json"), "w") as f:
         json.dump(numbers, f, indent=1, default=float, sort_keys=True)

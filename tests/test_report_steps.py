@@ -1,6 +1,6 @@
 import pytest
 
-from report.__main__ import name, selected
+from report.__main__ import STEPS, name, selected
 
 
 def names(steps):
@@ -9,7 +9,7 @@ def names(steps):
 
 def test_no_step_named_runs_the_whole_build():
     assert names(selected([]))[0] == "quality" and names(selected([]))[-1] == "render"
-    assert len(selected([])) == 12
+    assert selected([]) == STEPS
 
 
 def test_a_named_analysis_reruns_the_steps_that_use_it_in_build_order():
