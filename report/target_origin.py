@@ -46,9 +46,14 @@ pooled, the adjusted risk ratio of approval (APPROVED) and of a not-causal stop 
 origin, CIRCULAR_ORIGINS left out of the not-causal comparisons; a program that stopped although its target was
 causal counts as not stopping for a non-causal target.
 
-What first proposed the target (origin_counts): every labelled pair the latest build still finds (current)
-with its origin as stored, counted against the pairs a supported label settles (any origin but UNSETTLED), with the
-genetic origins (GENETIC) together.
+What first proposed the target (origin_counts): counted per target, not per gene. Within each disease, the
+genes one drug acting on the disease carries as primary targets form one drug group (drug_groups: a receptor complex,
+a multi-kinase inhibitor's kinases), which takes the earliest settled origin of its pairs (group_frame); groups are
+built from the pairs the latest build still finds (current) and counted against those a supported label settles (any
+origin but UNSETTLED), with the genetic origins (GENETIC) together. The pair counts are kept beside them
+(origins_pairs). Descriptive, not registered: the route contrasts with entries taking their drug group's origin
+(routes_drug_groups), and without entries whose drug is itself the missing gene product (REPLACEMENT;
+routes_without_replacement).
 
 Writes report/output/target_origin/: by_origin.csv, tests.csv, origin_counts.csv, origin_by_area.csv,
 origin_by_period.csv, route_by_area.csv, route_by_period.csv, route_contrasts.csv and numbers.json.
@@ -107,12 +112,24 @@ CONTRASTS = {"o1": (EXPOSED, REFERENCE),
              "observational_biomarker": (("observational_biomarker",), REFERENCE),
              "diseased_tissue": (("diseased_tissue",), REFERENCE)}
 
-ORIGINS_SQL = """SELECT h.ensembl_id, h.mondo_id, h.first_entry, h.validated_at_entry, h.current, o.origin, o.grade,
+ORIGINS_SQL = """SELECT h.ensembl_id, h.mondo_id, h.first_entry, h.validated_at_entry, h.current, o.origin, o.origin_year,
+                        o.grade,
                         o.check_outcome, o.discovery_route, a.bio_area
                  FROM preclin.target_disease h
                  LEFT JOIN preclin.target_disease_origin o
                    ON (o.ensembl_id, o.mondo_id) = (h.ensembl_id, h.mondo_id) AND o.basis = 'labelled'
                  LEFT JOIN preclin.mondo_bio_area a ON a.mondo_id = h.mondo_id"""
+# The genes each drug acting on a disease (program_role acts_on_disease) carries as primary targets: genes one drug
+# acts on together in one disease are one drug group (drug_groups)
+GROUP_LINKS_SQL = """SELECT r.moiety_id, r.mondo_id, t.ensembl_id FROM preclin.program_role r
+                     JOIN preclin.moiety_target mt ON mt.moiety_id = r.moiety_id AND mt.is_primary
+                     JOIN public.targets t ON t.id = mt.target_id
+                     WHERE r.role = 'acts_on_disease' AND t.ensembl_id IS NOT NULL"""
+# The action of a drug that is itself the missing gene product (enzyme or factor replacement, gene therapy), whose
+# genetic origin is the deficiency it replaces; the genetics route is also compared without these entries
+REPLACEMENT = "replacement"
+# Order in which an unsettled origin stands for a drug group none of whose pairs is settled
+UNSETTLED_ORDER = ("unclear", "disputed", "not_reached")
 # Programs in which the entity only supports another treatment: they make no target-disease hypothesis
 SUPPORTING_SQL = "SELECT moiety_id, mondo_id FROM preclin.program_role WHERE role <> 'acts_on_disease'"
 # Labels the check failed on the source's year alone: the label as read, from its decision
@@ -278,19 +295,68 @@ def pair_frame(pairs: pd.DataFrame) -> pd.DataFrame:
                     period=pd.cut(pd.to_datetime(p.first_entry).dt.year, ERA_BINS, labels=ERA_LABELS).astype(str))
 
 
-def origin_counts(pairs: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
-    """Labelled pairs (origin not null) by origin as stored, each with its share of the settled pairs (none for an
-    UNSETTLED origin), and the totals: labelled, settled, each unsettled origin, and the genetic origins' share."""
-    c = pairs.origin.dropna().value_counts()
+def drug_groups(pairs: pd.DataFrame, links: pd.DataFrame) -> pd.DataFrame:
+    """pairs with `group`: within each disease, the pairs linked by a drug that acts on the disease through several of
+    the genes (links: moiety_id, mondo_id, ensembl_id) form one group, keyed by its first member "ensembl_id|mondo_id";
+    a pair no such drug links is a group of its own."""
+    parent: dict[tuple[str, str], tuple[str, str]] = {}
+
+    def find(x):
+        while parent.get(x, x) != x:
+            x = parent[x]
+        return x
+    nodes = set(zip(pairs.ensembl_id, pairs.mondo_id))
+    for (_, mondo), g in links.groupby(["moiety_id", "mondo_id"]):
+        members = sorted((e, mondo) for e in set(g.ensembl_id) if (e, mondo) in nodes)
+        for m in members[1:]:
+            a, b = find(members[0]), find(m)
+            if a != b:
+                parent[max(a, b)] = min(a, b)
+    return pairs.assign(group=[f"{r[0]}|{r[1]}" for r in (find(n) for n in zip(pairs.ensembl_id, pairs.mondo_id))])
+
+
+def group_frame(pairs: pd.DataFrame) -> pd.DataFrame:
+    """One row per drug group (pairs with `group`): its disease, genes, first entry, whether any pair was validated at
+    entry, its disease area and its origin: the earliest settled origin of its labelled pairs (by origin_year, then
+    name), else the first of UNSETTLED_ORDER they hold; grade and discovery route are those of the pair chosen."""
+    rows = []
+    for key, g in pairs.groupby("group", sort=True):
+        labelled = g[g.grade.notna()]
+        settled = labelled[~labelled.origin.isin(UNSETTLED)].sort_values(["origin_year", "origin"])
+        if len(settled):
+            pick = settled.iloc[0]
+        else:
+            held = [o for o in UNSETTLED_ORDER if o in set(labelled.origin)]
+            pick = labelled[labelled.origin.eq(held[0])].iloc[0] if held else None
+        rows.append({"group": key, "mondo_id": g.mondo_id.iloc[0], "genes": len(g),
+                     "first_entry": g.first_entry.min(), "validated_at_entry": bool(g.validated_at_entry.any()),
+                     "bio_area": g.bio_area.dropna().iloc[0] if g.bio_area.notna().any() else None,
+                     "origin": None if pick is None else pick.origin, "grade": None if pick is None else pick.grade,
+                     "discovery_route": None if pick is None else pick.discovery_route})
+    return pd.DataFrame(rows)
+
+
+def grouped_labels(pairs: pd.DataFrame, groups: pd.DataFrame) -> pd.DataFrame:
+    """pairs (with `group`) carrying their drug group's origin in place of their own, so an entry whose drug acts on
+    several genes takes one origin (entry_origin)."""
+    g = groups.set_index("group")
+    return pairs.assign(origin=pairs.group.map(g.origin), grade=pairs.group.map(g.grade))
+
+
+def origin_counts(units: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
+    """Labelled units (drug groups or pairs; origin not null) by origin, each with its share of the settled units
+    (none for an UNSETTLED origin), and the totals: labelled, settled, each unsettled origin, the genetic origins'
+    share."""
+    c = units.origin.dropna().value_counts()
     settled = int(c.drop(list(UNSETTLED), errors="ignore").sum())
-    t = c.rename("pairs").rename_axis("origin").reset_index()
-    t = t.assign(settled_share=[None if o in UNSETTLED else n / settled for o, n in zip(t.origin, t.pairs)])
+    t = c.rename("targets").rename_axis("origin").reset_index()
+    t = t.assign(settled_share=[None if o in UNSETTLED else n / settled for o, n in zip(t.origin, t.targets)])
     genetic = int(c.reindex(list(GENETIC)).fillna(0).sum())
     return t, {"labelled": int(c.sum()), "settled": settled,
                **{o: int(c.get(o, 0)) for o in UNSETTLED},
                "genetic": genetic, "genetic_share": genetic / settled,
                "share": {o: float(n / settled) for o, n in c.items() if o not in UNSETTLED},
-               "pairs": {o: int(n) for o, n in c.items()}}
+               "counts": {o: int(n) for o, n in c.items()}}
 
 
 def agreement() -> dict:
@@ -304,9 +370,9 @@ def agreement() -> dict:
 
 
 def shares(p: pd.DataFrame, by: str, of: str) -> pd.DataFrame:
-    """Pairs of each value of `of` within each value of `by`, as counts and shares of the `by` group."""
-    c = p.groupby([by, of]).size().rename("pairs").reset_index()
-    return c.assign(share=c.pairs / c.groupby(by).pairs.transform("sum"))
+    """Units (drug groups) of each value of `of` within each value of `by`, as counts and shares of the `by` group."""
+    c = p.groupby([by, of]).size().rename("targets").reset_index()
+    return c.assign(share=c.targets / c.groupby(by).targets.transform("sum"))
 
 
 def main() -> None:
@@ -335,11 +401,20 @@ def main() -> None:
     routes = route_contrasts(e)
     routes.to_csv(os.path.join(OUT, "route_contrasts.csv"), index=False)
     routes_fic = route_contrasts(first_in_class(e))
+    links = frame.query(GROUP_LINKS_SQL)
+    grouped = drug_groups(pairs, links)
+    groups = group_frame(grouped[grouped.current])
+    e_grp = entry_origin(d, genes, grouped_labels(grouped, group_frame(grouped)), supporting)
+    e_grp = e_grp.assign(**{APPROVED: e_grp.approval_date.notna().astype(float)})
+    routes_grp = route_contrasts(e_grp)
+    replacing = set(targets().loc[lambda x: x.action.eq(REPLACEMENT), "moiety_id"])
+    routes_norep = route_contrasts(e[~e.moiety_id.isin(replacing)])
     table = by_origin(e)
     table.to_csv(os.path.join(OUT, "by_origin.csv"), index=False)
     current = pairs[pairs.current]
-    p = pair_frame(current)
-    counts, origins = origin_counts(current)
+    p = pair_frame(groups)
+    counts, origins = origin_counts(groups)
+    _, origins_pairs = origin_counts(current)
     counts.to_csv(os.path.join(OUT, "origin_counts.csv"), index=False)
     for by in ("bio_area", "period"):
         shares(p, by, "origin").to_csv(os.path.join(OUT, f"origin_by_{by.replace('bio_', '')}.csv"), index=False)
@@ -356,7 +431,15 @@ def main() -> None:
          "infectious_host_target": int((e.bio_area.eq("infectious_disease") & ~e.origin.isin(STATUSES)).sum()),
          "any_date": {"labels_restored": int(year_only.grade.isin(("stated", "pattern")).sum()),
                       "entries_moved": int((e.origin != e_any.origin).sum())},
-         "origins": origins, "agreement": agreement(),
+         "origins": origins, "origins_pairs": origins_pairs, "agreement": agreement(),
+         "drug_groups": {"groups": int(groups.origin.notna().sum()), "pairs": origins_pairs["labelled"],
+                         "multi_gene": int((groups.origin.notna() & groups.genes.gt(1)).sum()),
+                         "largest": int(groups.loc[groups.origin.notna(), "genes"].max()),
+                         "status": {s: int(e_grp.origin.eq(s).sum()) for s in STATUSES}},
+         "replacement": {"entities": len(replacing),
+                         "entries": int(e.moiety_id.isin(replacing).sum()),
+                         "genetic_entries": int((e.moiety_id.isin(replacing)
+                                                 & e.origin.isin(ROUTES["genetics"])).sum())},
          "pairs": {"labelled": int(len(p)), "validated_at_entry": int(p.origin.eq("validated_at_entry").sum()),
                    "origin": p.origin.value_counts().to_dict(),
                    "discovery_route": p.discovery_route.value_counts().to_dict()},
@@ -375,7 +458,8 @@ def main() -> None:
          **{name: {route: {o: {k: v for k, v in r.items() if k not in ("route", "outcome")}
                                  for o, r in g.set_index("outcome").to_dict("index").items()}
                          for route, g in t_.groupby("route")}
-            for name, t_ in (("routes", routes), ("routes_first_in_class", routes_fic))},
+            for name, t_ in (("routes", routes), ("routes_first_in_class", routes_fic),
+                             ("routes_drug_groups", routes_grp), ("routes_without_replacement", routes_norep))},
          "first_in_class": {"entries": int(len(first_in_class(e))), "events": int(first_in_class(e)[OUTCOME].sum())},
          "by_origin": {r["origin"]: {k: v for k, v in r.items() if k != "origin"} for r in table.to_dict("records")}}
     with open(os.path.join(OUT, "numbers.json"), "w") as f:
