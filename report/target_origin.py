@@ -56,7 +56,7 @@ origin but UNSETTLED), with the genetic origins (GENETIC) together. The pair cou
 routes_without_replacement).
 
 Writes report/output/target_origin/: by_origin.csv, tests.csv, origin_counts.csv, origin_by_area.csv,
-origin_by_period.csv, route_by_area.csv, route_by_period.csv, route_contrasts.csv and numbers.json.
+origin_by_period.csv, origin_trend.csv, route_by_area.csv, route_by_period.csv, route_contrasts.csv and numbers.json.
 """
 from __future__ import annotations
 
@@ -68,13 +68,13 @@ from statsmodels.stats.proportion import proportion_confint
 
 from pipeline.stops import keys
 from pipeline.target_history import targets
-from pipeline.target_origin import current_origin
+from pipeline.target_origin import approval_fact, current_origin
 from report import frame
 from report.engaged_modes import ENGAGED_MODES, engaged_modes
 from report.evidence_analysis import COVARS_23, traced_stops
 from report.evidence_lines import build, us
 from report.failure_modes import with_modes
-from report.section3 import ERA_BINS, ERA_LABELS, estimate, jsonable
+from report.section3 import ERA_BINS, ERA_LABELS, Evidence, estimate, jsonable
 
 OUT = os.path.join(frame.REPO, "report", "output", "target_origin")
 COVARS = tuple(c for c in COVARS_23 if c != "precedent")  # the registered set, plus phase for the pooled phases
@@ -130,6 +130,9 @@ GROUP_LINKS_SQL = """SELECT r.moiety_id, r.mondo_id, t.ensembl_id FROM preclin.p
 REPLACEMENT = "replacement"
 # Order in which an unsettled origin stands for a drug group none of whose pairs is settled
 UNSETTLED_ORDER = ("unclear", "disputed", "not_reached")
+# Follow-up for the trend in targets (trend): a drug group first tested by the end of the window has had it by the
+# snapshot, so every period is judged on the same horizon
+TREND_YEARS = 6
 # Programs in which the entity only supports another treatment: they make no target-disease hypothesis
 SUPPORTING_SQL = "SELECT moiety_id, mondo_id FROM preclin.program_role WHERE role <> 'acts_on_disease'"
 # Labels the check failed on the source's year alone: the label as read, from its decision
@@ -343,6 +346,29 @@ def grouped_labels(pairs: pd.DataFrame, groups: pd.DataFrame) -> pd.DataFrame:
     return pairs.assign(origin=pairs.group.map(g.origin), grade=pairs.group.map(g.grade))
 
 
+def trend(grouped: pd.DataFrame, groups: pd.DataFrame, ev: Evidence, snap) -> pd.DataFrame:
+    """Per entry period and settled origin of the drug groups first tested in the window and not validated at entry
+    (the period "all" pools them): the groups tried, their share of the period's settled groups, the groups whose
+    disease gained an FDA approval of a drug on any of their genes within TREND_YEARS of first entry
+    (pipeline.target_origin.approval_fact close), and that share with its Wilson 95% interval."""
+    g = pair_frame(groups)
+    g = g[~g.origin.isin(UNSETTLED + ("validated_at_entry",)) & g.period.isin(ERA_LABELS)]
+    members = grouped.groupby("group")[["ensembl_id", "mondo_id"]].apply(lambda x: list(zip(x.ensembl_id, x.mondo_id)))
+    by = pd.to_datetime(g.first_entry) + pd.DateOffset(years=TREND_YEARS)
+    if (by > pd.Timestamp(snap)).any():
+        raise ValueError(f"a group's {TREND_YEARS}-year follow-up runs past the snapshot {snap}")
+    g = g.assign(approved=[any(approval_fact(ev, e, m, w) == "close" for e, m in members[k])
+                           for k, w in zip(g.group, by)])
+    rows = []
+    for period, p in [*g.groupby("period"), ("all", g)]:
+        for origin, o in p.groupby("origin"):
+            k, n = int(o.approved.sum()), len(o)
+            lo, hi = proportion_confint(k, n, method="wilson")
+            rows.append({"period": period, "origin": origin, "targets": n, "share": n / len(p), "approved": k,
+                         "approved_share": k / n, "lo": lo, "hi": hi})
+    return pd.DataFrame(rows)
+
+
 def origin_counts(units: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
     """Labelled units (drug groups or pairs; origin not null) by origin, each with its share of the settled units
     (none for an UNSETTLED origin), and the totals: labelled, settled, each unsettled origin, the genetic origins'
@@ -416,6 +442,8 @@ def main() -> None:
     counts, origins = origin_counts(groups)
     _, origins_pairs = origin_counts(current)
     counts.to_csv(os.path.join(OUT, "origin_counts.csv"), index=False)
+    trends = trend(grouped[grouped.current], groups, Evidence(frame.programs()), frame.snapshot())
+    trends.to_csv(os.path.join(OUT, "origin_trend.csv"), index=False)
     for by in ("bio_area", "period"):
         shares(p, by, "origin").to_csv(os.path.join(OUT, f"origin_by_{by.replace('bio_', '')}.csv"), index=False)
         shares(p, by, "discovery_route").to_csv(os.path.join(OUT, f"route_by_{by.replace('bio_', '')}.csv"),
@@ -460,6 +488,12 @@ def main() -> None:
                          for route, g in t_.groupby("route")}
             for name, t_ in (("routes", routes), ("routes_first_in_class", routes_fic),
                              ("routes_drug_groups", routes_grp), ("routes_without_replacement", routes_norep))},
+         "trend": {"years": TREND_YEARS,
+                   **{period: {"targets": int(t_.targets.sum()), "approved": int(t_.approved.sum()),
+                               **{r["origin"]: {k: r[k] for k in ("targets", "share", "approved", "approved_share",
+                                                                    "lo", "hi")}
+                                  for r in t_.to_dict("records")}}
+                      for period, t_ in trends.groupby("period")}},
          "first_in_class": {"entries": int(len(first_in_class(e))), "events": int(first_in_class(e)[OUTCOME].sum())},
          "by_origin": {r["origin"]: {k: v for k, v in r.items() if k != "origin"} for r in table.to_dict("records")}}
     with open(os.path.join(OUT, "numbers.json"), "w") as f:

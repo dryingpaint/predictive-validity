@@ -1015,6 +1015,77 @@ def target_origin_share():
     save(fig, "target_origin_share")
 
 
+TREND_HIGHLIGHT = {"human_genetics": ACCENT, "tumour_genetics": "#7fb0ea"}
+TREND_MIN_TARGETS = 60  # origins drawn in the trend chart: at least this many targets across the window
+
+
+def origin_color(origin: str) -> str:
+    return next((c for _, members in origin_blocks() for _, key, c in members if key == origin), MUTED)
+
+
+def spread(ys: list[float], gap: float) -> list[float]:
+    """Label positions at least `gap` apart, each as near its line's end as that allows."""
+    order = sorted(range(len(ys)), key=lambda i: ys[i])
+    out = list(ys)
+    for a, b in zip(order, order[1:]):
+        out[b] = max(out[b], out[a] + gap)
+    return out
+
+
+def target_origin_trend():
+    """Each origin's share of the settled targets first tested in each entry period (report.target_origin.trend),
+    one line per origin with at least TREND_MIN_TARGETS targets, the genetic origins in color and labelled at the end."""
+    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend.csv"))
+    periods = [p for p in t.period.unique() if p != "all"]
+    keep = t[t.period.eq("all") & t.targets.ge(TREND_MIN_TARGETS)].sort_values("share").origin.tolist()
+    fig, ax = plt.subplots(figsize=(10, 5.2))
+    ends = []
+    for origin in keep:
+        r = t[t.origin.eq(origin) & t.period.isin(periods)].set_index("period").reindex(periods)
+        color = TREND_HIGHLIGHT.get(origin, BAR)
+        width = 2.6 if origin in TREND_HIGHLIGHT else 1.6
+        ax.plot(range(len(periods)), r.share * 100, color=color, linewidth=width, marker="o", markersize=5,
+                zorder=3 if origin in TREND_HIGHLIGHT else 2)
+        ends.append((r.share.iloc[-1] * 100, origin, color))
+    ys = spread([y for y, _, _ in ends], 1.15)
+    for y, (_, origin, color) in zip(ys, ends):
+        ax.text(len(periods) - 1 + 0.08, y, ORIGIN_NAMES.get(origin, origin), va="center", fontsize=10,
+                color=color if origin in TREND_HIGHLIGHT else INK2,
+                fontweight="bold" if origin in TREND_HIGHLIGHT else "normal")
+    ax.set_xticks(range(len(periods)), [p.replace("-", "–") for p in periods])
+    ax.set_xlim(-0.2, len(periods) - 1 + 0.08)
+    ax.set_ylim(0, None)
+    ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    ax.set_ylabel("Share of new targets", color=INK2, fontsize=10)
+    ax.set_xlabel("Period the target was first tested in Phase 2 or 3", color=INK2, fontsize=10)
+    style(ax)
+    ax.grid(axis="x", visible=False)
+    ax.grid(axis="y", color=GRID, linewidth=1)
+    save(fig, "target_origin_trend")
+
+
+def target_origin_yield():
+    """For each origin, the share of its targets first tested 2008-2019 whose disease gained an approved drug on the
+    target within the trend's follow-up (report.target_origin.trend, period all), with its Wilson 95% range and the
+    count; bars in the origin's category color, most often approved at the top."""
+    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend.csv"))
+    years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
+    a = t[t.period.eq("all") & t.targets.ge(TREND_MIN_TARGETS)].sort_values("approved_share")
+    fig, ax = plt.subplots(figsize=(10, 0.42 * len(a) + 1.4))
+    for i, r in enumerate(a.itertuples()):
+        ax.barh(i, r.approved_share * 100, height=0.62, color=origin_color(r.origin))
+        ax.plot([r.lo * 100, r.hi * 100], [i, i], color=INK2, linewidth=1.2)
+        ax.text(r.hi * 100 + 0.6, i, f"{r.approved_share:.0%}  ({r.approved:,} of {r.targets:,})", va="center",
+                fontsize=10, color=INK2)
+    ax.set_yticks(range(len(a)), [ORIGIN_NAMES.get(o, o) for o in a.origin], fontsize=10.5, color=INK2)
+    ax.set_xlim(0, a.hi.max() * 100 * 1.35)
+    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    ax.set_xlabel(f"Targets with an approved drug for the disease within {years} years of first entry (95% range)",
+                  color=INK2, fontsize=10)
+    style(ax)
+    save(fig, "target_origin_yield")
+
+
 ORIGIN_AREA_PANELS = 12  # disease areas drawn, the largest by settled targets; "other" and "unmapped" are not areas
 ORIGIN_AREA_COLS = 4
 
@@ -1150,6 +1221,9 @@ def main():
         target_origin_by_area()
     if os.path.exists(os.path.join(OUT, "target_origin", "route_contrasts.csv")):
         target_origin_routes()
+    if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend.csv")):
+        target_origin_trend()
+        target_origin_yield()
 
 
 if __name__ == "__main__":
