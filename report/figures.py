@@ -1032,7 +1032,7 @@ def spread(ys: list[float], gap: float) -> list[float]:
     return out
 
 
-def origin_lines(t: pd.DataFrame, value: str, keep: list[str], ax) -> None:
+def origin_lines(t: pd.DataFrame, value: str, keep: list[str], ax, names: dict | None = None) -> None:
     """One line per origin of `keep` over the years of `t` (report.target_origin.trend_by_year), the genetic origins
     in color, each labelled at its end."""
     ends = []
@@ -1045,7 +1045,7 @@ def origin_lines(t: pd.DataFrame, value: str, keep: list[str], ax) -> None:
     span = ax.get_ylim()[1] - ax.get_ylim()[0]
     last = int(t.year.max())
     for y, (_, origin, color) in zip(spread([y for y, _, _ in ends], span * 0.045), ends):
-        ax.text(last + 0.25, y, ORIGIN_NAMES.get(origin, origin), va="center", fontsize=10,
+        ax.text(last + 0.25, y, {**ORIGIN_NAMES, **(names or {})}.get(origin, origin), va="center", fontsize=10,
                 color=color if origin in TREND_HIGHLIGHT else INK2,
                 fontweight="bold" if origin in TREND_HIGHLIGHT else "normal")
     years = sorted(t.year.unique())
@@ -1105,6 +1105,72 @@ def target_origin_yield():
                   color=INK2, fontsize=10)
     style(ax)
     save(fig, "target_origin_yield")
+
+
+# Where panel a's labels sit where points crowd: origin -> (x offset in targets, y offset in points, alignment)
+SUPPLY_LABELS = {"cell_line_perturbation": (-12, 0, "right"), "observational_biomarker": (12, 1.4, "left"),
+                 "human_cell_perturbation": (12, -0.25, "left"), "mouse_genetics": (12, -0.6, "left")}
+# Shorter names for panel b's line ends
+SHORT_NAMES = {"earlier_drug_other_disease": "Approved for another disease",
+               "animal_model_pharmacology": "Animal-model pharmacology", "observational_biomarker": "Blood or imaging marker",
+               "human_cell_perturbation": "Primary human cells", "cell_line_perturbation": "Cell lines"}
+SUPPLY_OUTCOMES = {"solved_by_one_drug": ("One drug", ACCENT), "solved_by_stacking": ("Several drugs together", "#7fb0ea"),
+                   "unsolved_with_drugs": ("Neither yet", BAR)}
+
+
+def target_supply():
+    """Three panels for the outlook: (a) each origin's targets first tested 2008-2019 against the share approved
+    within the trend's follow-up (report.target_origin.trend, period all), with 95% ranges; (b) those approvals
+    summed over the years of first entry (trend_by_year); (c) the diseases with approved drugs and comparable
+    controlled evidence, by whether one drug, several together or neither yet reaches the goal for half of patients
+    (report.single_target universe, outcome_50)."""
+    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend.csv"))
+    by_year = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
+    u = pd.read_csv(os.path.join(OUT, "single_target", "universe.csv"))
+    years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
+    fig = plt.figure(figsize=(15, 9.6))
+    grid = fig.add_gridspec(2, 2, height_ratios=[1.35, 1], width_ratios=[1.2, 1], hspace=0.42, wspace=0.75)
+    a, b, c = fig.add_subplot(grid[0, :]), fig.add_subplot(grid[1, 0]), fig.add_subplot(grid[1, 1])
+
+    pts = t[t.period.eq("all") & t.targets.ge(TREND_MIN_TARGETS)]
+    for r in pts.itertuples():
+        color = origin_color(r.origin)
+        a.plot([r.targets, r.targets], [r.lo * 100, r.hi * 100], color=color, linewidth=1.2, alpha=0.6)
+        a.plot(r.targets, r.approved_share * 100, "o", markersize=11 if r.origin in TREND_HIGHLIGHT else 8,
+               color=color, markeredgecolor="white", markeredgewidth=1, zorder=3)
+        dx, dy, ha = SUPPLY_LABELS.get(r.origin, (12, 0, "left"))
+        a.text(r.targets + dx, r.approved_share * 100 + dy, {**ORIGIN_NAMES, **SHORT_NAMES}.get(r.origin, r.origin),
+               va="center", ha=ha,
+               fontsize=10, color=INK if r.origin in TREND_HIGHLIGHT else INK2,
+               fontweight="bold" if r.origin in TREND_HIGHLIGHT else "normal")
+    a.set_xlim(0, pts.targets.max() * 1.45)
+    a.set_ylim(0, pts.hi.max() * 100 * 1.08)
+    a.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    a.set_xlabel("Targets first proposed this way, first tested in Phase 2 or 3 in 2008–2019", color=INK2, fontsize=10)
+    a.set_ylabel(f"Approved for the disease\nwithin {years} years (95% range)", color=INK2, fontsize=10)
+    style(a)
+    a.grid(axis="y", color=GRID, linewidth=1)
+
+    origin_lines(by_year, "cumulative_approved", trend_origins(by_year), b, SHORT_NAMES)
+    b.set_ylabel(f"Targets approved within {years} years,\nsummed", color=INK2, fontsize=10)
+    b.set_xlabel("Year the target was first tested in Phase 2 or 3", color=INK2, fontsize=10)
+    b.set_xticks([y for y in b.get_xticks() if int(y) % 2 == 0])
+
+    counts = u.outcome_50.value_counts()
+    total = int(sum(counts.get(k, 0) for k in SUPPLY_OUTCOMES))
+    for i, (key, (label, color)) in enumerate(SUPPLY_OUTCOMES.items()):
+        k = int(counts.get(key, 0))
+        c.barh(-i, k, height=0.6, color=color)
+        c.text(k + total * 0.01, -i, f"{k:,}  ({k / total:.0%})", va="center", fontsize=10, color=INK2)
+    c.set_yticks([-i for i in range(len(SUPPLY_OUTCOMES))], [v[0] for v in SUPPLY_OUTCOMES.values()], fontsize=10.5,
+                 color=INK2)
+    c.set_xlim(0, max(counts.get(k, 0) for k in SUPPLY_OUTCOMES) * 1.35)
+    c.set_xlabel(f"Diseases with approved drugs ({total:,}) by what gets half of patients to the goal", color=INK2,
+                 fontsize=10)
+    style(c)
+    for ax, letter in ((a, "a"), (b, "b"), (c, "c")):
+        ax.text(-0.02, 1.04, letter, transform=ax.transAxes, fontsize=14, fontweight="bold", color=INK, ha="right")
+    save(fig, "target_supply")
 
 
 ORIGIN_AREA_PANELS = 12  # disease areas drawn, the largest by settled targets; "other" and "unmapped" are not areas
@@ -1247,6 +1313,8 @@ def main():
     if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv")):
         target_origin_trend()
         target_origin_cumulative()
+        if os.path.exists(os.path.join(OUT, "single_target", "universe.csv")):
+            target_supply()
 
 
 if __name__ == "__main__":
