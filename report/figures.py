@@ -1128,7 +1128,7 @@ def yield_bars(t: pd.DataFrame, ax, years: int) -> None:
     ax.set_xlim(0, a.hi.max() * 100 * 2.05)  # room inside the axes for the count labels at single-column width
     ax.set_xticks([0, 10, 20])
     ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    ax.set_xlabel(f"Approved for the disease within {years} years")
+    ax.set_xlabel(f"Approved within {years} years")
 
 
 @styled
@@ -1214,19 +1214,27 @@ FUNNEL_SHADES = [journal.LIGHT, "#a9cbe6", "#4d9bd6", journal.BLUE]  # neutral f
 @styled
 def disease_funnel():
     """Two funnels of diseases (report.disease_funnel): (a) OMIM-catalogued genetic diseases and (b) diseases drugs
-    were tried for. Each stage is a centred bar scaled to its funnel's first, with its count and share of the first;
-    a shaded band joins each stage to the next, labelled with the share of diseases lost at that step."""
+    were tried for, each bar in (b) split into its genetic diseases (blue, the tried diseases of a grouped as the
+    atlas groups them) and the rest (grey). Each stage is a centred bar scaled to its funnel's first, with its count
+    and share of the first; a shaded band joins each stage to the next, labelled with the share lost at that step."""
     t = pd.read_csv(os.path.join(OUT, "disease_funnel", "funnel.csv"))
-    fig, axes = journal.figure("double", 120 * journal.MM, nrows=2)
+    fig, axes = journal.figure("double", 125 * journal.MM, nrows=2)
     h = 0.55
     for ax, (key, letter) in zip(axes, (("genetic", "a"), ("tried", "b"))):
         f = t[t.funnel.eq(key)].reset_index(drop=True)
         top = f.diseases.iloc[0]
         widths = (f.diseases / top).tolist()
         for i, (r, w) in enumerate(zip(f.itertuples(), widths)):
-            ax.barh(-i, w, left=(1 - w) / 2, height=h, color=FUNNEL_SHADES[i])
+            left = (1 - w) / 2
+            if key == "genetic":
+                ax.barh(-i, w, left=left, height=h, color=journal.BLUE if i else journal.LIGHT)
+            else:
+                g = r.genetic / top
+                ax.barh(-i, g, left=left, height=h, color=journal.BLUE)
+                ax.barh(-i, w - g, left=left + g, height=h, color=journal.NEUTRAL)
             share = "" if i == 0 else f" ({w:.1%})" if w < 0.1 else f" ({w:.0%})"
-            ax.text(1.02, -i, f"{r.diseases:,}{share}", va="center", fontsize=journal.BASE)
+            extra = f", {r.genetic} genetic" if key == "tried" else ""
+            ax.text(1.02, -i, f"{r.diseases:,}{share}{extra}", va="center", fontsize=journal.FLOOR)
             ax.text(-0.02, -i, FUNNEL_FIRST[key] if i == 0 else r.stage, va="center", ha="right")
             if i:
                 w0, y0, y1 = widths[i - 1], -(i - 1) - h / 2, -i + h / 2
@@ -1239,6 +1247,16 @@ def disease_funnel():
         ax.set_ylim(-len(f) + 0.5, 0.5)
         ax.axis("off")
         journal.panel(ax, letter, x=-0.42, y=0.98)
+    tried = t[t.funnel.eq("tried")].iloc[0]
+    tried_genetic = t[t.funnel.eq("genetic")].iloc[1]
+    top_b = tried.diseases
+    # the genetic diseases tried in a are the blue part of b's first bar, grouped as the atlas groups them
+    a_x, b_x = 0.5, tried.genetic / top_b / 2  # b's first bar spans the full width; its genetic part starts at 0
+    con = matplotlib.patches.ConnectionPatch((a_x, -1 - h / 2), (b_x, h / 2), "data", "data", axesA=axes[0],
+                                             axesB=axes[1], color=journal.BLUE, linewidth=0.75, linestyle="--")
+    fig.add_artist(con)
+    axes[1].text(tried.genetic / top_b + 0.02, 0.62, f"the {tried_genetic.diseases} genetic diseases tried in a, grouped as "
+                 f"{tried.genetic} diseases", fontsize=journal.FLOOR, va="bottom")
     journal.save(fig, trend_values("disease_funnel"), t)
 
 

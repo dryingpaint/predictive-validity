@@ -11,7 +11,10 @@
   with an industry program by construction: with an FDA-labelled drug (any tier but no_approved_drug), judged (one
   drug, stacking or unsolved with drugs) and solved.
 
-Writes report/output/disease_funnel/funnel.csv (funnel, stage, diseases) and numbers.json.
+The diseases tried are split at each stage into genetic ones (an atlas disease that is, or holds a program on, an
+OMIM-equivalent disease: the genetic funnel's tried diseases grouped as the atlas groups them) and the rest.
+
+Writes report/output/disease_funnel/funnel.csv (funnel, stage, diseases, genetic) and numbers.json.
 """
 from __future__ import annotations
 
@@ -51,20 +54,31 @@ def genetic(u: pd.DataFrame) -> list[tuple[str, int]]:
             ("Solved", atlas.loc[atlas.atlas_id.isin(solved_atlas), "disease"].nunique())]
 
 
-def tried(u: pd.DataFrame) -> list[tuple[str, int]]:
-    return [("Any industry drug trial", len(u)), ("An FDA-approved drug", int(u.tier.ne("no_approved_drug").sum())),
-            ("Judged on comparable trials", int(u.outcome_50.isin(JUDGED).sum())),
-            ("Solved", int(u.outcome_50.isin(SOLVED).sum()))]
+def genetic_units(u: pd.DataFrame) -> set[str]:
+    """The atlas diseases of u that are, or hold a program on, a MONDO disease equivalent to an OMIM entry."""
+    omim = set(frame.query(OMIM_SQL).term_id)
+    held = frame.query(ATLAS_SQL).groupby("atlas_id").program_mondo_id.apply(set)
+    return set(u.mondo_id[u.mondo_id.isin(omim)]) | {a for a, terms in held.items() if terms & omim}
+
+
+def tried(u: pd.DataFrame) -> list[tuple[str, int, int]]:
+    """Per stage: the diseases, and those of them genetic (genetic_units)."""
+    g = u.mondo_id.isin(genetic_units(u))
+    stages = [("Any industry drug trial", u.index == u.index), ("An FDA-approved drug", u.tier.ne("no_approved_drug")),
+              ("Judged on comparable trials", u.outcome_50.isin(JUDGED)), ("Solved", u.outcome_50.isin(SOLVED))]
+    return [(name, int(m.sum()), int((m & g).sum())) for name, m in stages]
 
 
 def main() -> None:
     os.makedirs(OUT, exist_ok=True)
     u = pd.read_csv(UNIVERSE)
     u = u[u.outcome_50.notna()]
-    funnels = {"genetic": genetic(u), "tried": tried(u)}
-    rows = [{"funnel": f, "stage": s, "diseases": n} for f, stages in funnels.items() for s, n in stages]
+    funnels = {"genetic": [(s, k, k) for s, k in genetic(u)], "tried": tried(u)}
+    rows = [{"funnel": f, "stage": s, "diseases": n, "genetic": g} for f, stages in funnels.items()
+            for s, n, g in stages]
     pd.DataFrame(rows).to_csv(os.path.join(OUT, "funnel.csv"), index=False)
-    n = {f: {s.lower().replace(" ", "_").replace("-", "_"): k for s, k in stages} for f, stages in funnels.items()}
+    n = {f: {s.lower().replace(" ", "_").replace("-", "_"): {"diseases": k, "genetic": g} for s, k, g in stages}
+         for f, stages in funnels.items()}
     with open(os.path.join(OUT, "numbers.json"), "w") as f:
         json.dump(n, f, indent=1)
     print(json.dumps(n, indent=1))
