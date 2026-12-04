@@ -1173,6 +1173,32 @@ def target_supply():
     save(fig, "target_supply")
 
 
+FUNNELS = {"genetic": "Genetic diseases catalogued in OMIM", "tried": "Diseases drugs were tried for"}
+FUNNEL_COLORS = ["#c3c2b7", "#9fb9de", "#5b93dc", ACCENT]
+
+
+def disease_funnel():
+    """Two funnels of diseases (report.disease_funnel): OMIM-catalogued genetic diseases and diseases drugs were tried
+    for, each stage a centred bar scaled to its funnel's first, with its count and share of the first."""
+    t = pd.read_csv(os.path.join(OUT, "disease_funnel", "funnel.csv"))
+    fig, axes = plt.subplots(2, 1, figsize=(11, 7.4), gridspec_kw={"hspace": 0.35})
+    for ax, (key, title) in zip(axes, FUNNELS.items()):
+        f = t[t.funnel.eq(key)].reset_index(drop=True)
+        top = f.diseases.iloc[0]
+        for i, r in f.iterrows():
+            w = r.diseases / top
+            ax.barh(-i, w, left=(1 - w) / 2, height=0.72, color=FUNNEL_COLORS[i])
+            share = "" if i == 0 else f"  ({r.diseases / top:.1%})" if r.diseases / top < 0.1 else \
+                f"  ({r.diseases / top:.0%})"
+            ax.text(1.03, -i, f"{r.diseases:,}{share}", va="center", fontsize=11, color=INK)
+            ax.text(-0.03, -i, r.stage, va="center", ha="right", fontsize=10.5, color=INK2)
+        ax.set_xlim(0, 1)
+        ax.set_ylim(-len(f) + 0.5, 0.6)
+        ax.axis("off")
+        ax.set_title(title, fontsize=12, color=INK, fontweight="bold", loc="left", pad=10)
+    save(fig, "disease_funnel")
+
+
 ORIGIN_AREA_PANELS = 12  # disease areas drawn, the largest by settled targets; "other" and "unmapped" are not areas
 ORIGIN_AREA_COLS = 4
 
@@ -1310,6 +1336,8 @@ def main():
         target_origin_routes()
     if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend.csv")):
         target_origin_yield()
+    if os.path.exists(os.path.join(OUT, "disease_funnel", "funnel.csv")):
+        disease_funnel()
     if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv")):
         target_origin_trend()
         target_origin_cumulative()
