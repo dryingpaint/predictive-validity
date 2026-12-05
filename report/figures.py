@@ -1334,6 +1334,63 @@ def disease_landscape():
     journal.save(fig, trend_values("disease_landscape"), pd.DataFrame(values))
 
 
+GENETIC_ROWS = {"monogenic": "Monogenic", "mendelian_heterogeneous": "Mendelian, several genes",
+                "complex_with_monogenic_forms": "Complex, rare monogenic forms", "complex": "Complex",
+                "acquired": "Acquired"}
+MECHANISM_COLORS = {"replaces the missing product": journal.BLUE, "lowers a target": journal.VERMILION,
+                    "raises a target": journal.GREEN, "other mechanism": journal.NEUTRAL,
+                    "no human target": journal.LIGHT}
+
+
+@styled
+def genetic_cause():
+    """(a) Monogenic diseases (report.disease_landscape genetics monogenic): all, with any drug program, with an
+    FDA-approved drug, and solved; (b) for the programs on diseases of each class with a drug program, the share whose
+    drug replaces the missing product, lowers or raises a target, acts otherwise or on no human target, with each
+    class's programs."""
+    n = json.load(open(os.path.join(OUT, "disease_landscape", "numbers.json")))["genetics"]["monogenic"]
+    k = pd.read_csv(os.path.join(OUT, "disease_landscape", "drug_kinds.csv"))
+    k = k[k.by.eq("mechanism") & k.genetics.isin(GENETIC_ROWS)]
+    fig, (a, b) = journal.figure("double", 95 * journal.MM, ncols=2, gridspec_kw={"width_ratios": [1, 1.25]})
+    total = sum(n.values())
+    stages = [("All monogenic diseases", total), ("Any drug program", total - n["never_tried"]),
+              ("FDA-approved drug", n["solved_one_drug"] + n["solved_stacking"] + n["unsolved"] +
+               n["approved_not_judged"]), ("Solved", n["solved_one_drug"] + n["solved_stacking"])]
+    for i, (label, v) in enumerate(stages):
+        a.barh(-i, v, height=0.6, color=journal.LIGHT if i == 0 else journal.BLUE)
+        a.text(v + total * 0.02, -i, f"{v:,}" + ("" if i == 0 else f" ({v / total:.1%})"), va="center",
+               fontsize=journal.FLOOR)
+    a.set_yticks([-i for i in range(len(stages))], [s for s, _ in stages])
+    a.tick_params(axis="y", length=0)
+    a.spines["left"].set_visible(False)
+    a.set_xlim(0, total * 1.45)
+    a.set_xlabel("MONDO diseases")
+    rows = list(GENETIC_ROWS)
+    for i, g in enumerate(rows):
+        x = k[k.genetics.eq(g)].set_index("kind").programs
+        left = 0.0
+        for kind, color in MECHANISM_COLORS.items():
+            w = x.get(kind, 0) / x.sum()
+            b.barh(-i, w, left=left, height=0.6, color=color, linewidth=0)
+            if w >= 0.08:
+                b.text(left + w / 2, -i, f"{w:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
+                       color="white" if color in (journal.BLUE, journal.VERMILION, journal.GREEN) else journal.INK)
+            left += w
+        b.text(1.02, -i, f"{int(x.sum()):,}", va="center", fontsize=journal.FLOOR)
+    b.set_yticks([-i for i in range(len(rows))], [GENETIC_ROWS[g] for g in rows])
+    b.tick_params(axis="y", length=0)
+    b.spines["left"].set_visible(False)
+    b.set_xlim(0, 1)
+    b.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    b.set_xlabel("Share of drug programs")
+    b.legend(handles=[matplotlib.patches.Patch(color=c, label=kind[0].upper() + kind[1:])
+                      for kind, c in MECHANISM_COLORS.items()], loc="upper right", bbox_to_anchor=(1.0, -0.22),
+             ncols=2, fontsize=journal.FLOOR, handlelength=1.0)
+    journal.panel(a, "a")
+    journal.panel(b, "b")
+    journal.save(fig, trend_values("genetic_cause"), k)
+
+
 ORIGIN_AREA_PANELS = 12  # disease areas drawn, the largest by settled targets; "other" and "unmapped" are not areas
 ORIGIN_AREA_COLS = 4
 
@@ -1473,6 +1530,8 @@ def main():
         target_origin_yield()
     if os.path.exists(os.path.join(OUT, "disease_landscape", "terms.csv")):
         disease_landscape()
+    if os.path.exists(os.path.join(OUT, "disease_landscape", "drug_kinds.csv")):
+        genetic_cause()
     if os.path.exists(os.path.join(OUT, "disease_funnel", "funnel.csv")):
         disease_funnel()
     if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv")):

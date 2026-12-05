@@ -1,7 +1,7 @@
-"""Every disease in MONDO by how far drugs have got with it, whether it has a clean genetic cause, and whether one target
-or several look needed.
+"""Every disease in MONDO by how far drugs have got with it, whether it has a defined genetic cause, whether one target
+or several look needed, and which kinds of drug are tried for diseases with and without a genetic cause.
 
-    python -m report.disease_landscape     # after python -m report.single_target
+    python -m report.disease_landscape     # after python -m report.single_target and pipeline.disease_genetics
 
 Unit: a MONDO disease term (every current term under MONDO:0000001, "disease or disorder"). Parents and their
 subtypes are both terms, so a count is of terms, not of distinct clinical diseases.
@@ -18,7 +18,20 @@ Status, the first that applies (STATUSES):
   ClinicalTrials.gov, any sponsor, Early Phase 1 to Phase 3), none approved;
 - never_tried: no drug program on the term.
 
-Genetic: the term is equivalent to an OMIM entry (preclin.ontology_xref), OMIM's catalogue of Mendelian conditions.
+Genetics (GENETICS), the first that applies:
+- cancer_or_infection: a cancer or infectious disease (MONDO roots, or disease area), whose causes are somatic or a
+  pathogen, left out of the genetic question;
+- for a term with a drug program, the class pipeline.disease_genetics classify gave it: monogenic (one gene causes
+  essentially every case), mendelian_heterogeneous (Mendelian, one gene per family, different genes in different
+  families), complex_with_monogenic_forms (mostly not single-gene, with rare monogenic forms), complex (no recognised
+  monogenic form) or acquired (a non-germline cause); unclassified where no decision validated;
+- for a term with no drug program: monogenic when MONDO asserts its causal gene (preclin.mondo_causal_gene), else
+  not_classified.
+genetic: a defined genetic cause, monogenic or mendelian_heterogeneous.
+
+Drug kinds, per program on a classified term (programs.csv): its modality grouped (MODALITY_GROUP) and what its drug
+does to its primary targets (MECHANISMS): replaces the missing product (action replacement), lowers or raises a
+target, another mechanism, or no human target.
 
 Targets, for judged terms (TARGETS): one_target (solved by one drug); several_drugs (solved only by stacking);
 several_targets (unsolved, and patients who failed one drug do worse on a second: each patient seems to need more than
@@ -27,7 +40,9 @@ the first: different patients need different single targets); cant_tell (unsolve
 pathways, and the crossover and combination evidence cannot tell, or there is none); one_pathway (unsolved, with at
 most one approved pathway: there is no second pathway to switch to, so the question cannot be asked).
 
-Writes report/output/disease_landscape/: terms.csv (one row per term), counts.csv and numbers.json.
+Writes report/output/disease_landscape/: terms.csv (one row per term), counts.csv, programs.csv, drug_kinds.csv
+(programs and approvals by genetics and modality group or mechanism), genetic_drugs.csv (each disease with a defined
+genetic cause and a drug program: its programs, approvals and modality groups) and numbers.json.
 """
 from __future__ import annotations
 
@@ -36,7 +51,10 @@ import os
 
 import pandas as pd
 
+from pipeline import llm
+from pipeline.disease_genetics import APART_AREAS, APART_ROOTS, TASK
 from report import frame
+from report.section3 import DECREASE, INCREASE
 
 OUT = os.path.join(frame.REPO, "report", "output", "disease_landscape")
 UNIVERSE = os.path.join(frame.REPO, "report", "output", "single_target", "universe.csv")
@@ -49,8 +67,25 @@ TERMS_SQL = """SELECT t.term_id AS mondo_id, t.label FROM preclin.ontology_term 
                WHERE t.ontology = 'MONDO' AND NOT t.is_obsolete
                  AND EXISTS (SELECT 1 FROM preclin.ontology_ancestor a WHERE a.ontology = 'MONDO'
                              AND a.term_id = t.term_id AND a.ancestor_id = 'MONDO:0000001')"""
-OMIM_SQL = """SELECT DISTINCT term_id AS mondo_id FROM preclin.ontology_xref
-              WHERE ontology = 'MONDO' AND xref_id LIKE 'OMIM:%%' AND equivalent"""
+GENETICS = ["monogenic", "mendelian_heterogeneous", "complex_with_monogenic_forms", "complex", "acquired",
+            "unclassified", "not_classified", "cancer_or_infection"]
+DEFINED = ("monogenic", "mendelian_heterogeneous")
+CAUSAL_SQL = "SELECT DISTINCT mondo_id FROM preclin.mondo_causal_gene"
+APART_SQL = """SELECT DISTINCT term_id AS mondo_id FROM preclin.ontology_ancestor
+               WHERE ontology = 'MONDO' AND ancestor_id = ANY(%s)
+               UNION SELECT mondo_id FROM preclin.mondo_bio_area WHERE bio_area = ANY(%s)"""
+DRUGS_SQL = """SELECT p.program_id, p.mondo_id, p.moiety_id, m.modality, a.approved = 'yes' AS approved
+               FROM preclin.dev_program p JOIN preclin.moiety m USING (moiety_id)
+               LEFT JOIN preclin.dev_program_approval a USING (program_id) WHERE p.mondo_id IS NOT NULL"""
+ACTIONS_SQL = "SELECT DISTINCT moiety_id, action FROM preclin.moiety_target WHERE is_primary"
+MODALITY_GROUP = {"small_molecule": "small molecule", "monoclonal_antibody": "antibody",
+                  "multispecific_antibody": "antibody", "antibody_drug_conjugate": "antibody",
+                  "protein": "protein or peptide", "peptide": "protein or peptide", "gene_therapy": "gene therapy",
+                  "antisense_oligonucleotide": "oligonucleotide or mRNA", "sirna_rnai": "oligonucleotide or mRNA",
+                  "other_oligonucleotide": "oligonucleotide or mRNA", "mrna": "oligonucleotide or mRNA",
+                  "car_t": "cell therapy", "other_cell_therapy": "cell therapy"}
+MECHANISMS = ["replaces the missing product", "lowers a target", "raises a target", "other mechanism",
+              "no human target"]
 PROGRAMS_SQL = """SELECT p.mondo_id, bool_or(a.approved = 'yes') AS approved FROM preclin.dev_program p
                   LEFT JOIN preclin.dev_program_approval a USING (program_id)
                   WHERE p.mondo_id IS NOT NULL GROUP BY 1"""
@@ -70,13 +105,47 @@ def targets(outcome: str, why: str | None) -> str | None:
     return None
 
 
+def genetics(t: pd.DataFrame) -> pd.Series:
+    """GENETICS of each term (t: mondo_id, tried)."""
+    apart = set(frame.query(APART_SQL, (list(APART_ROOTS), list(APART_AREAS))).mondo_id)
+    classes = {k: o["class"] for k, o in zip(*llm.latest_decisions(TASK.name, TASK.prompt_version)[
+        ["key", "parsed_output"]].T.values)}
+    causal = set(frame.query(CAUSAL_SQL).mondo_id)
+    return pd.Series(["cancer_or_infection" if m in apart else classes.get(m, "unclassified") if tried else
+                      "monogenic" if m in causal else "not_classified" for m, tried in zip(t.mondo_id, t.tried)],
+                     index=t.index)
+
+
+def mechanism(actions: set[str]) -> str:
+    """MECHANISMS of a drug from the actions on its primary targets."""
+    if "replacement" in actions:
+        return "replaces the missing product"
+    if actions & DECREASE:
+        return "lowers a target"
+    if actions & INCREASE:
+        return "raises a target"
+    return "other mechanism" if actions else "no human target"
+
+
+def drugs(t: pd.DataFrame) -> pd.DataFrame:
+    """One row per program on a term of t: genetics, modality group, mechanism and whether approved."""
+    p = frame.query(DRUGS_SQL)
+    p = p[p.mondo_id.isin(t.mondo_id)]
+    acts = frame.query(ACTIONS_SQL).groupby("moiety_id").action.apply(set)
+    return p.assign(genetics=p.mondo_id.map(t.set_index("mondo_id").genetics),
+                    modality_group=p.modality.map(MODALITY_GROUP).fillna("other"),
+                    mechanism=[mechanism(acts.get(m, set())) for m in p.moiety_id],
+                    approved=p.approved.fillna(False).astype(bool))
+
+
 def terms() -> pd.DataFrame:
-    """One row per MONDO disease term: label, genetic, tried, approved, the judged outcome of its single-drug
-    disease, status and targets."""
+    """One row per MONDO disease term: label, genetics, genetic, tried, approved, the judged outcome of its
+    single-drug disease, status and targets."""
     t = frame.query(TERMS_SQL)
-    t["genetic"] = t.mondo_id.isin(set(frame.query(OMIM_SQL).mondo_id))
     progs = frame.query(PROGRAMS_SQL).set_index("mondo_id").approved
     t["tried"] = t.mondo_id.isin(progs.index)
+    t["genetics"] = genetics(t)
+    t["genetic"] = t.genetics.isin(DEFINED)
     labelled = set(frame.query(LABELLED_SQL).mondo_id)
     t["approved"] = t.mondo_id.map(progs).fillna(False).astype(bool) | t.mondo_id.isin(labelled)
     u = pd.read_csv(UNIVERSE).dropna(subset=["outcome_50"]).set_index("mondo_id")
@@ -100,8 +169,22 @@ def main() -> None:
     t.to_csv(os.path.join(OUT, "terms.csv"), index=False)
     counts = t.groupby(["status", "targets", "genetic"], dropna=False).size().rename("terms").reset_index()
     counts.to_csv(os.path.join(OUT, "counts.csv"), index=False)
+    p = drugs(t)
+    p.to_csv(os.path.join(OUT, "programs.csv"), index=False)
+    kinds = pd.concat([p.groupby(["genetics", by]).agg(programs=("program_id", "size"), approved=("approved", "sum"))
+                       .reset_index().rename(columns={by: "kind"}).assign(by=by)
+                       for by in ("modality_group", "mechanism")])
+    kinds.to_csv(os.path.join(OUT, "drug_kinds.csv"), index=False)
+    gen = p[p.genetics.isin(DEFINED)].groupby("mondo_id").agg(
+        programs=("program_id", "size"), approved_programs=("approved", "sum"),
+        modality_groups=("modality_group", lambda s: "; ".join(sorted(set(s))))).reset_index()
+    gen = gen.merge(t[["mondo_id", "label", "genetics", "status"]], on="mondo_id").sort_values("programs",
+                                                                                               ascending=False)
+    gen.to_csv(os.path.join(OUT, "genetic_drugs.csv"), index=False)
     judged = t[t.status.isin(STATUSES[:3])]
     n = {"terms": len(t), "genetic": int(t.genetic.sum()),
+         "genetics": {g: {s: int((t.genetics.eq(g) & t.status.eq(s)).sum()) for s in STATUSES}
+                      for g in GENETICS},
          "status": {s: {"terms": int(t.status.eq(s).sum()), "genetic": int((t.status.eq(s) & t.genetic).sum())}
                     for s in STATUSES},
          "tried": int(t.tried.sum()), "approved": int(t.status.isin(STATUSES[:4]).sum()),
