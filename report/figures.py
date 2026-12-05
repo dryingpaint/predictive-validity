@@ -22,6 +22,7 @@ import pandas as pd
 from statsmodels.stats.proportion import proportion_confint
 
 from report import bio, frame
+from report import style as journal
 from report.evidence_lines import CATEGORIES, KINDS
 from report.evidence_lines import FACTS
 from report.render import S3_ENDPOINTS, S3_MAP_ROWS, stratum_name
@@ -1015,6 +1016,324 @@ def target_origin_share():
     save(fig, "target_origin_share")
 
 
+# The trend, outlook and funnel figures are drawn in the journal style of report.style (issue #213)
+TREND_MIN_TARGETS = 60  # origins drawn in the trend charts: at least this many targets across the window
+# Okabe-Ito colour of each broad category of the evidence list (pipeline.target_origin.ORIGIN_KIND)
+ORIGIN_CATEGORY_OKABE = {"human_genetics": journal.BLUE, "in_vitro": journal.ORANGE, "animals": journal.GREEN,
+                         "human": journal.PURPLE}
+# Names short enough for 8 pt labels at column width
+SHORT_NAMES = {"human_genetics": "Human genetics", "tumour_genetics": "Tumour genetics",
+               "diseased_tissue": "Diseased tissue", "human_cell_perturbation": "Primary human cells",
+               "cell_line_perturbation": "Cell lines", "mouse_genetics": "Mouse genetics",
+               "animal_model_pharmacology": "Animal-model pharmacology",
+               "observational_biomarker": "Blood or imaging marker", "clinical_observation": "Clinical observation",
+               "earlier_drug_other_disease": "Approved for another disease"}
+
+
+def styled(fn):
+    """Draw fn's figure under report.style's theme, leaving the other figures' settings untouched."""
+    def run():
+        with plt.rc_context(journal.RC):
+            fn()
+    run.__doc__ = fn.__doc__
+    return run
+
+
+def origin_okabe(origin: str) -> str:
+    """The origin's category colour (ORIGIN_CATEGORY_OKABE); neutral for an origin that is no evidence."""
+    origin_of = {kind: o for o, kind in ORIGIN_KIND.items()}
+    for c, color in ORIGIN_CATEGORY_OKABE.items():
+        if any(k.category == c and origin_of.get(k.key) == origin for k in KINDS.values()):
+            return color
+    return journal.NEUTRAL
+
+
+def spread(ys: list[float], gap: float) -> list[float]:
+    """Label positions at least `gap` apart, each as near its own value as that allows: pushed apart upwards, then
+    the whole run shifted back down by its mean displacement."""
+    order = sorted(range(len(ys)), key=lambda i: ys[i])
+    out = list(ys)
+    for a, b in zip(order, order[1:]):
+        out[b] = max(out[b], out[a] + gap)
+    shift = sum(o - y for o, y in zip(out, ys)) / len(ys)
+    lowest = min(ys) - out[order[0]]
+    return [o - min(shift, -lowest if lowest < 0 else shift) for o in out]
+
+
+def trend_origins(t: pd.DataFrame) -> list[str]:
+    """The origins the trend charts draw: at least TREND_MIN_TARGETS targets in the window, smallest first."""
+    total = t.groupby("origin").targets.sum()
+    return total[total.ge(TREND_MIN_TARGETS)].sort_values().index.tolist()
+
+
+def origin_lines(t: pd.DataFrame, value: str, ax, label_gap: float) -> None:
+    """One line per origin of trend_origins over the years of `t` (report.target_origin.trend_by_year): human
+    genetics in blue, the rest in neutral grey, each labelled in black at its end."""
+    ends = []
+    for origin in trend_origins(t):
+        r = t[t.origin.eq(origin)].sort_values("year")
+        lead = origin == "human_genetics"
+        ax.plot(r.year, r[value], color=journal.BLUE if lead else journal.NEUTRAL, linewidth=1.75 if lead else 1.0,
+                marker="o", markersize=2.5, zorder=3 if lead else 2)
+        ends.append((float(r[value].iloc[-1]), origin))
+    last = int(t.year.max())
+    for y, (_, origin) in zip(spread([y for y, _ in ends], label_gap), ends):
+        ax.text(last + 0.35, y, SHORT_NAMES.get(origin, origin), va="center", fontsize=journal.FLOOR,
+                fontweight="bold" if origin == "human_genetics" else "normal")
+    years = sorted(t.year.unique())
+    ax.set_xticks(years[::2], [str(y) for y in years[::2]])
+    ax.set_xlim(years[0] - 0.3, last + 0.2)
+    ax.set_ylim(0, None)
+    ax.set_xlabel("Year the target was first tested in Phase 2 or 3")
+
+
+def trend_values(name: str) -> str:
+    return os.path.join(FIG, name)
+
+
+@styled
+def target_origin_trend():
+    """New targets per year of first Phase 2 or 3 entry, by origin (report.target_origin.trend_by_year)."""
+    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
+    fig, ax = journal.figure("double", 75 * journal.MM)
+    origin_lines(t, "targets", ax, 4.2)
+    ax.set_ylabel("New targets")
+    journal.save(fig, trend_values("target_origin_trend"), t[["origin", "year", "targets"]])
+
+
+@styled
+def target_origin_cumulative():
+    """Targets that went on to an approved drug for the disease within the trend's follow-up, summed over the years
+    of first entry, by origin (report.target_origin.trend_by_year)."""
+    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
+    years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
+    fig, ax = journal.figure("double", 75 * journal.MM)
+    origin_lines(t, "cumulative_approved", ax, 2.6)
+    ax.set_ylabel(f"Targets approved within {years} years, summed")
+    journal.save(fig, trend_values("target_origin_cumulative"), t[["origin", "year", "cumulative_approved"]])
+
+
+def yield_bars(t: pd.DataFrame, ax, years: int) -> None:
+    """Per origin with at least TREND_MIN_TARGETS targets, the share approved within `years` (period all), with its
+    95% range and count; bars in the origin's category colour, most often approved at the top."""
+    a = t[t.period.eq("all") & t.targets.ge(TREND_MIN_TARGETS)].sort_values("approved_share")
+    for i, r in enumerate(a.itertuples()):
+        ax.barh(i, r.approved_share * 100, height=0.65, color=origin_okabe(r.origin))
+        ax.plot([r.lo * 100, r.hi * 100], [i, i], color=journal.INK, linewidth=0.75)
+        ax.text(r.hi * 100 + 0.6, i, f"{r.approved_share:.0%} ({r.approved} of {r.targets})", va="center",
+                fontsize=journal.FLOOR)
+    ax.set_yticks(range(len(a)), [SHORT_NAMES.get(o, o) for o in a.origin])
+    ax.tick_params(axis="y", length=0)
+    ax.spines["left"].set_visible(False)
+    ax.set_xlim(0, a.hi.max() * 100 * 2.05)  # room inside the axes for the count labels at single-column width
+    ax.set_xticks([0, 10, 20])
+    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    ax.set_xlabel(f"Approved within {years} years")
+
+
+@styled
+def target_origin_yield():
+    """target_origin's yield bars alone (yield_bars)."""
+    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend.csv"))
+    years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
+    fig, ax = journal.figure("single", 80 * journal.MM)
+    yield_bars(t, ax, years)
+    journal.save(fig, trend_values("target_origin_yield"),
+               t[t.period.eq("all")][["origin", "targets", "approved", "approved_share", "lo", "hi"]])
+
+
+# Where panel a's labels sit where points crowd: origin -> (x offset in targets, y offset in points, alignment)
+SUPPLY_LABELS = {"cell_line_perturbation": (-14, 0, "right"), "observational_biomarker": (30, 5.2, "left"),
+                 "human_cell_perturbation": (14, -0.2, "left"), "mouse_genetics": (14, -0.9, "left"),
+                 "clinical_observation": (14, -0.4, "left"), "human_genetics": (14, 0.6, "left")}
+SUPPLY_OUTCOMES = {"solved_by_one_drug": ("One drug", journal.BLUE), "solved_by_stacking": ("Several drugs", journal.SKY),
+                   "unsolved_with_drugs": ("Neither yet", journal.NEUTRAL)}
+
+
+@styled
+def target_supply():
+    """Three panels for the outlook: (a) each origin's targets first tested 2008-2019 against the share approved
+    within the trend's follow-up (report.target_origin.trend, period all), with 95% ranges; (b) those approvals
+    summed over the years of first entry (trend_by_year); (c) the diseases with approved drugs and comparable
+    controlled evidence, by whether one drug, several together or neither yet reaches the goal for half of patients
+    (report.single_target universe, outcome_50)."""
+    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend.csv"))
+    by_year = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
+    u = pd.read_csv(os.path.join(OUT, "single_target", "universe.csv"))
+    years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
+    fig = plt.figure(figsize=(journal.DOUBLE, 150 * journal.MM), layout="constrained")
+    grid = fig.add_gridspec(2, 2, height_ratios=[1.25, 1], width_ratios=[1.25, 1])
+    a, b, c = fig.add_subplot(grid[0, :]), fig.add_subplot(grid[1, 0]), fig.add_subplot(grid[1, 1])
+
+    pts = t[t.period.eq("all") & t.targets.ge(TREND_MIN_TARGETS)]
+    for r in pts.itertuples():
+        color = origin_okabe(r.origin)
+        a.plot([r.targets, r.targets], [r.lo * 100, r.hi * 100], color=color, linewidth=0.75)
+        a.plot(r.targets, r.approved_share * 100, "o", markersize=6 if r.origin == "human_genetics" else 4.5,
+               color=color, markeredgecolor="white", markeredgewidth=0.5, zorder=3)
+        dx, dy, ha = SUPPLY_LABELS.get(r.origin, (14, 0, "left"))
+        if abs(dy) > 2:  # a label moved clear of the crowd points back to its dot
+            a.plot([r.targets, r.targets + dx - 2], [r.approved_share * 100, r.approved_share * 100 + dy - 0.4],
+                   color=journal.INK, linewidth=0.5)
+        a.text(r.targets + dx, r.approved_share * 100 + dy, SHORT_NAMES.get(r.origin, r.origin), va="center", ha=ha,
+               fontsize=journal.FLOOR, fontweight="bold" if r.origin == "human_genetics" else "normal")
+    a.set_xlim(0, pts.targets.max() * 1.3)
+    a.set_ylim(0, pts.hi.max() * 100 * 1.05)
+    a.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    a.set_xlabel("Targets first proposed this way, first tested in Phase 2 or 3 in 2008–2019")
+    a.set_ylabel(f"Approved within {years} years")
+
+    origin_lines(by_year, "cumulative_approved", b, 3.4)
+    b.set_ylabel(f"Approved within {years} years, summed")
+
+    counts = u.outcome_50.value_counts()
+    total = int(sum(counts.get(k, 0) for k in SUPPLY_OUTCOMES))
+    for i, (key, (label, color)) in enumerate(SUPPLY_OUTCOMES.items()):
+        k = int(counts.get(key, 0))
+        c.barh(-i, k, height=0.6, color=color)
+        c.text(k + total * 0.015, -i, f"{k} ({k / total:.0%})", va="center", fontsize=journal.FLOOR)
+    c.set_yticks([-i for i in range(len(SUPPLY_OUTCOMES))], [v[0] for v in SUPPLY_OUTCOMES.values()])
+    c.tick_params(axis="y", length=0)
+    c.spines["left"].set_visible(False)
+    c.set_xlim(0, max(counts.get(k, 0) for k in SUPPLY_OUTCOMES) * 1.35)
+    c.set_xlabel(f"Diseases with approved drugs ({total})")
+    for ax, letter in ((a, "a"), (b, "b"), (c, "c")):
+        journal.panel(ax, letter)
+    values = pd.concat([pts[["origin", "targets", "approved_share", "lo", "hi"]].assign(panel="a"),
+                        by_year[["origin", "year", "cumulative_approved"]].assign(panel="b"),
+                        pd.DataFrame({"outcome": list(SUPPLY_OUTCOMES), "diseases": [int(counts.get(k, 0))
+                                                                                   for k in SUPPLY_OUTCOMES],
+                                      "panel": "c"})])
+    journal.save(fig, trend_values("target_supply"), values)
+
+
+FUNNEL_FIRST = {"genetic": "Genetic diseases in OMIM", "tried": "Diseases with an industry drug trial"}
+FUNNEL_SHADES = [journal.LIGHT, "#a9cbe6", "#4d9bd6", journal.BLUE]  # neutral first, then deepening blue to solved
+
+
+@styled
+def disease_funnel():
+    """Two funnels of diseases (report.disease_funnel): (a) OMIM-catalogued genetic diseases and (b) diseases drugs
+    were tried for, each bar in (b) split into its genetic diseases (blue, the tried diseases of a grouped as the
+    atlas groups them) and the rest (grey). Each stage is a centred bar scaled to its funnel's first, with its count
+    and share of the first; a shaded band joins each stage to the next, labelled with the share lost at that step."""
+    t = pd.read_csv(os.path.join(OUT, "disease_funnel", "funnel.csv"))
+    fig, axes = journal.figure("double", 125 * journal.MM, nrows=2)
+    h = 0.55
+    for ax, (key, letter) in zip(axes, (("genetic", "a"), ("tried", "b"))):
+        f = t[t.funnel.eq(key)].reset_index(drop=True)
+        top = f.diseases.iloc[0]
+        widths = (f.diseases / top).tolist()
+        for i, (r, w) in enumerate(zip(f.itertuples(), widths)):
+            left = (1 - w) / 2
+            if key == "genetic":
+                ax.barh(-i, w, left=left, height=h, color=journal.BLUE if i else journal.LIGHT)
+            else:
+                g = r.genetic / top
+                ax.barh(-i, g, left=left, height=h, color=journal.BLUE)
+                ax.barh(-i, w - g, left=left + g, height=h, color=journal.NEUTRAL)
+            share = "" if i == 0 else f" ({w:.1%})" if w < 0.1 else f" ({w:.0%})"
+            extra = f", {r.genetic} genetic" if key == "tried" else ""
+            ax.text(1.02, -i, f"{r.diseases:,}{share}{extra}", va="center", fontsize=journal.FLOOR)
+            ax.text(-0.02, -i, FUNNEL_FIRST[key] if i == 0 else r.stage, va="center", ha="right")
+            if i:
+                w0, y0, y1 = widths[i - 1], -(i - 1) - h / 2, -i + h / 2
+                ax.fill([(1 - w0) / 2, (1 + w0) / 2, (1 + w) / 2, (1 - w) / 2], [y0, y0, y1, y1],
+                        color=journal.LIGHT, linewidth=0, zorder=0)
+                lost = 1 - f.diseases.iloc[i] / f.diseases.iloc[i - 1]
+                ax.text(0.5 + max(w0, w) / 2 + 0.015, (y0 + y1) / 2, f"−{lost:.0%}", va="center",
+                        fontsize=journal.FLOOR)
+        ax.set_xlim(0, 1)
+        ax.set_ylim(-len(f) + 0.5, 0.5)
+        ax.axis("off")
+        journal.panel(ax, letter, x=-0.42, y=0.98)
+    tried = t[t.funnel.eq("tried")].iloc[0]
+    tried_genetic = t[t.funnel.eq("genetic")].iloc[1]
+    top_b = tried.diseases
+    # the genetic diseases tried in a are the blue part of b's first bar, grouped as the atlas groups them
+    a_x, b_x = 0.5, tried.genetic / top_b / 2  # b's first bar spans the full width; its genetic part starts at 0
+    con = matplotlib.patches.ConnectionPatch((a_x, -1 - h / 2), (b_x, h / 2), "data", "data", axesA=axes[0],
+                                             axesB=axes[1], color=journal.BLUE, linewidth=0.75, linestyle="--")
+    fig.add_artist(con)
+    axes[1].text(tried.genetic / top_b + 0.02, 0.62, f"the {tried_genetic.diseases} genetic diseases tried in a, grouped as "
+                 f"{tried.genetic} diseases", fontsize=journal.FLOOR, va="bottom")
+    journal.save(fig, trend_values("disease_funnel"), t)
+
+
+# Rows of the disease landscape: the row's name, then its segments (label, statuses or targets, colour); the first
+# segment of each row but the last is the part the next row zooms into
+LANDSCAPE_ROWS = [
+    ("All diseases in MONDO", [("Drug tried", "tried", journal.BLUE), ("Never tried", "never_tried", journal.LIGHT)]),
+    ("Drug tried", [("FDA-approved drug", "approved", journal.BLUE),
+                    ("None approved", "tried_not_approved", journal.LIGHT)]),
+    ("FDA-approved drug", [("Judged on comparable trials", "judged", journal.BLUE),
+                           ("Not judged", "approved_not_judged", journal.LIGHT)]),
+    ("Judged", [("Solved: one drug", "one_target", journal.BLUE), ("Solved: several drugs", "several_drugs", journal.SKY),
+                ("Unsolved: different patients", "different_patients", journal.ORANGE),
+                ("Unsolved: several targets", "several_targets", journal.VERMILION),
+                ("Unsolved: can't tell", "cant_tell", journal.NEUTRAL),
+                ("Unsolved: one approved pathway", "one_pathway", journal.LIGHT)])]
+
+
+LABEL_WIDTH = 0.0072  # share of the landscape's width one 8 pt character takes at double-column width
+
+
+def landscape_segment(t: pd.DataFrame, key: str) -> pd.DataFrame:
+    """The terms of report.disease_landscape a LANDSCAPE_ROWS segment holds."""
+    judged = t.status.isin(["solved_one_drug", "solved_stacking", "unsolved"])
+    sets = {"tried": t.status.ne("never_tried"), "approved": judged | t.status.eq("approved_not_judged"),
+            "judged": judged}
+    return t[sets[key]] if key in sets else t[t.status.eq(key)] if key in set(t.status) else t[t.targets.eq(key)]
+
+
+@styled
+def disease_landscape():
+    """Every MONDO disease term (report.disease_landscape) in four rows, each the share of the row above's first
+    segment: tried or not; approved or not; judged or not; and, of the judged, solved by one drug, by several drugs, or
+    unsolved by why. The hatched part of each segment is its terms with a clean genetic cause (equivalent to an OMIM
+    entry); a shaded band carries each row's first segment down to the next row. Segments too narrow to hold their
+    label are named above the bar, each beside a square of its colour."""
+    t = pd.read_csv(os.path.join(OUT, "disease_landscape", "terms.csv"))
+    fig, ax = journal.figure("double", 120 * journal.MM)
+    h, gap = 0.42, 1.0
+    dark = (journal.BLUE, journal.VERMILION)
+    values = []
+    for i, (name, segs) in enumerate(LANDSCAPE_ROWS):
+        y = -i * gap
+        parts = [(label, landscape_segment(t, key), color) for label, key, color in segs]
+        total = sum(len(p) for _, p, _ in parts)
+        ax.text(-0.015, y, f"{name}\n{total:,}", ha="right", va="center", fontsize=journal.BASE,
+                fontweight="bold")
+        x, small = 0.0, []
+        for j, (label, p, color) in enumerate(parts):
+            w, g = len(p) / total, p.genetic.sum() / total
+            ax.barh(y, w, left=x, height=h, color=color, linewidth=0)
+            ax.barh(y, g, left=x, height=h, color="none", hatch="////", linewidth=0,
+                    edgecolor="white" if color in dark else "#7a7a7a")
+            text = f"{label}  {len(p):,} ({w:.0%})" if w >= 0.005 else f"{label}  {len(p):,} (<1%)"
+            if w - g > LABEL_WIDTH * len(text) + 0.016:  # the label fits inside the bar beside the hatching
+                ax.text(x + g + 0.008, y, text, va="center", fontsize=journal.FLOOR,
+                        color="white" if color in dark else journal.INK)
+            else:
+                small.append((text, color))
+            values.append({"row": name, "segment": label, "terms": len(p), "genetic": int(p.genetic.sum())})
+            if j == 0 and i < len(LANDSCAPE_ROWS) - 1:
+                y0, y1 = y - h / 2, y - gap + h / 2
+                ax.fill([x, x + w, 1, 0], [y0, y0, y1, y1], color=journal.LIGHT, linewidth=0, zorder=0, alpha=0.6)
+            x += w
+        for k, (text, color) in enumerate(small):  # narrow segments named above the bar, two to a line, colour-keyed
+            tx, ty = 0.42 * (k % 2), y + h / 2 + 0.11 + 0.16 * (k // 2)
+            ax.add_patch(matplotlib.patches.Rectangle((tx, ty - 0.05), 0.012, 0.1, color=color, linewidth=0))
+            ax.text(tx + 0.018, ty, text, va="center", fontsize=journal.FLOOR)
+    key = matplotlib.patches.Patch(facecolor=journal.NEUTRAL, hatch="////", edgecolor="#7a7a7a", linewidth=0,
+                                   label="Hatched: clean genetic cause (equivalent to an OMIM entry)")
+    ax.legend(handles=[key], loc="upper left", bbox_to_anchor=(0, -0.02), handlelength=1.6, fontsize=journal.FLOOR)
+    ax.set_xlim(0, 1)
+    ax.set_ylim(-(len(LANDSCAPE_ROWS) - 1) * gap - 0.35, 0.75)
+    ax.axis("off")
+    journal.save(fig, trend_values("disease_landscape"), pd.DataFrame(values))
+
+
 ORIGIN_AREA_PANELS = 12  # disease areas drawn, the largest by settled targets; "other" and "unmapped" are not areas
 ORIGIN_AREA_COLS = 4
 
@@ -1150,6 +1469,17 @@ def main():
         target_origin_by_area()
     if os.path.exists(os.path.join(OUT, "target_origin", "route_contrasts.csv")):
         target_origin_routes()
+    if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend.csv")):
+        target_origin_yield()
+    if os.path.exists(os.path.join(OUT, "disease_landscape", "terms.csv")):
+        disease_landscape()
+    if os.path.exists(os.path.join(OUT, "disease_funnel", "funnel.csv")):
+        disease_funnel()
+    if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv")):
+        target_origin_trend()
+        target_origin_cumulative()
+        if os.path.exists(os.path.join(OUT, "single_target", "universe.csv")):
+            target_supply()
 
 
 if __name__ == "__main__":

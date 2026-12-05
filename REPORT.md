@@ -187,6 +187,20 @@ For every target–disease pair whose first Phase 2 or 3 trial started in 2008�
 
 *Targets first tested in Phase 2 or 3 in 2008–2019 whose origin a cited source dated before entry settles (2,778 of 3,258); each share is of those 2,778. Of the rest, 462 are unclear, 12 are disputed between the two checkers and 6 could not be labelled.*
 
+**Genetics' share of new targets rose, and its targets were among the most often approved.** Human genetics first proposed 4% of the targets first tested in 2008–2011 and 7% of those first tested in 2016–2019, while changes in diseased tissue and drug-like changes in animal disease models together held near half throughout. Within 6 years of first entry, 17% of human-genetics targets had a drug approved for the disease, against 7% of diseased-tissue targets and 4% of animal-model targets.
+
+![New targets each year by what first proposed them](report/output/figures/target_origin_trend.png)
+
+*Targets (the genes one drug acts on in a disease, counted once) by the year they were first tested in Phase 2 or 3, not already validated by an approved drug for the disease, whose origin is settled (2,454 in 2008–2019). Origins with fewer than 60 targets in all are left off.*
+
+![Targets that went on to an approved drug, summed over the years they were first tested](report/output/figures/target_origin_cumulative.png)
+
+*The same targets, counting those whose disease gained an FDA-approved drug acting on the target within 6 years of first entry, summed from 2008 by the year the target was first tested (183 in all). The slope is how many validated targets each year's new targets produced.*
+
+![Share of targets with an approved drug for the disease within six years, by what first proposed them](report/output/figures/target_origin_yield.png)
+
+*The same targets, 2008–2019 pooled: the share whose disease gained an FDA-approved drug acting on the target within 6 years of the target's first Phase 2 or 3 entry, with its 95% range. Every target has had the full 6 years.*
+
 **Few targets were first proposed by genetics.** Genetics of any kind, inherited human variants, the tumour's own mutations or mouse genetics, first proposed 14% of settled targets. Most targets came from a change seen in diseased tissue (24%), a drug-like change in an animal model of the disease (22%) or an earlier drug on the target approved for another disease (11%), followed by clinical observation (8%) and work in primary human cells (7%).
 
 **Targets first proposed by a biomarker or a tissue change may stop more often as "not causal", but this was not confirmed.** One test was registered before it was run: entries whose target was first proposed by an observational biomarker or a diseased-tissue change stop because the target was not causal more often than entries whose target was first proposed by human genetics. They did so 1.49 times as often per entry (15% against 6%), the direction registered, but the 95% interval (0.74–2.97) includes 1: human genetics first proposed few targets, and only 11 of its 174 entries stopped this way. No registered sensitivity analysis changes the conclusion (appendix).
