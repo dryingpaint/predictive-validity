@@ -1391,6 +1391,106 @@ def genetic_cause():
     journal.save(fig, trend_values("genetic_cause"), k)
 
 
+# The classes of the disease map, in the order the outlook figure draws them: (genetics, row name, bottleneck, need)
+DIRECTIONS = [
+    ("mendelian_gene_unknown", "Mendelian, gene unknown", "The cause is not known",
+     "Genome and long-read sequencing of families; patient RNA sequencing; case matching across centres"),
+    ("monogenic", "Monogenic", "Modality, delivery and very small markets, not the target",
+     "Platform therapies reused across diseases (gene replacement, editing, antisense); shared natural history"),
+    ("mendelian_heterogeneous", "Mendelian, several genes", "Each gene is a small market",
+     "Gene-agnostic or platform approaches; genetic diagnosis to match patients to therapies"),
+    ("complex_with_monogenic_forms", "Complex, rare monogenic forms", "The target for the common form is unclear",
+     "Carry targets from the monogenic forms to genetically matched patients"),
+    ("complex", "Complex", "Which target drives the disease",
+     "Human causal evidence at scale (biobank sequencing, protein genetics, human perturbation); patient stratification"),
+    ("acquired", "Acquired", "Targets come from the course of injury",
+     "Mechanism read from patients; clinical observation"),
+]
+MAP_STATUS = [("Never tried", ("never_tried",), journal.LIGHT), ("Tried, none approved", ("tried_not_approved",),
+              journal.NEUTRAL), ("FDA-approved drug", ("approved_not_judged", "unsolved"), journal.SKY),
+              ("Solved", ("solved_one_drug", "solved_stacking"), journal.BLUE)]
+
+
+def origin_scatter(ax, t: pd.DataFrame, years: int) -> pd.DataFrame:
+    """Each origin's targets first tested 2008-2019 against the share approved within `years`, with 95% ranges
+    (report.target_origin.trend, period all); returns the points drawn."""
+    pts = t[t.period.eq("all") & t.targets.ge(TREND_MIN_TARGETS)]
+    for r in pts.itertuples():
+        color = origin_okabe(r.origin)
+        ax.plot([r.targets, r.targets], [r.lo * 100, r.hi * 100], color=color, linewidth=0.75)
+        ax.plot(r.targets, r.approved_share * 100, "o", markersize=5 if r.origin == "human_genetics" else 4,
+                color=color, markeredgecolor="white", markeredgewidth=0.5, zorder=3)
+        dx, dy, ha = SUPPLY_LABELS.get(r.origin, (14, 0, "left"))
+        if abs(dy) > 2:
+            ax.plot([r.targets, r.targets + dx - 2], [r.approved_share * 100, r.approved_share * 100 + dy - 0.4],
+                    color=journal.INK, linewidth=0.5)
+        ax.text(r.targets + dx, r.approved_share * 100 + dy, SHORT_NAMES.get(r.origin, r.origin), va="center", ha=ha,
+                fontsize=journal.FLOOR, fontweight="bold" if r.origin == "human_genetics" else "normal")
+    ax.set_xlim(0, pts.targets.max() * 1.45)
+    ax.set_ylim(0, pts.hi.max() * 100 * 1.05)
+    ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    ax.set_xlabel("Targets first proposed this way (2008–2019)")
+    ax.set_ylabel(f"Approved within {years} years")
+    return pts
+
+
+@styled
+def future_directions():
+    """The disease map. (a) Every human disease outside cancer and infection with a genetic class
+    (report.disease_landscape), one bar per class split by how far drugs have got, with its diseases and the share
+    ever tried; (b) what the drugs tried for each class do (drug_kinds, mechanism), with the programs at right."""
+    t = pd.read_csv(os.path.join(OUT, "disease_landscape", "terms.csv"))
+    k = pd.read_csv(os.path.join(OUT, "disease_landscape", "drug_kinds.csv"))
+    fig, (a, c) = journal.figure("double", 150 * journal.MM, nrows=2, gridspec_kw={"height_ratios": [1, 1]})
+    rows = [g for g, *_ in DIRECTIONS]
+    names = {g: n for g, n, *_ in DIRECTIONS}
+    values = []
+    top = max(int(t.genetics.eq(g).sum()) for g in rows)
+    for i, g in enumerate(rows):
+        s_ = t[t.genetics.eq(g)].status
+        left = 0
+        for label, statuses, color in MAP_STATUS:
+            v = int(s_.isin(statuses).sum())
+            a.barh(-i, v, left=left, height=0.62, color=color, linewidth=0)
+            values.append({"panel": "a", "genetics": g, "status": label, "diseases": v})
+            left += v
+        tried = int(s_.ne("never_tried").sum())
+        share = f"{tried / left:.0%}" if tried / left >= 0.005 else "<1%"
+        a.text(left + top * 0.01, -i, f"{left:,} ({tried:,} tried, {share})", va="center",
+               fontsize=journal.FLOOR)
+    a.set_yticks([-i for i in range(len(rows))], [names[g] for g in rows])
+    a.tick_params(axis="y", length=0)
+    a.spines["left"].set_visible(False)
+    a.set_xlim(0, top * 1.3)
+    a.set_xlabel("Human diseases (MONDO)")
+    a.legend(handles=[matplotlib.patches.Patch(color=col, label=lab) for lab, _, col in MAP_STATUS],
+             loc="upper left", bbox_to_anchor=(0, -0.2), ncols=4, fontsize=journal.FLOOR, handlelength=1.0)
+    mech = k[k.by.eq("mechanism") & k.genetics.isin(rows)]
+    for i, g in enumerate(rows):
+        x = mech[mech.genetics.eq(g)].set_index("kind").programs
+        left = 0.0
+        for kind, color in MECHANISM_COLORS.items():
+            w = x.get(kind, 0) / x.sum() if x.sum() else 0
+            c.barh(-i, w, left=left, height=0.62, color=color, linewidth=0)
+            if w >= 0.07:
+                c.text(left + w / 2, -i, f"{w:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
+                       color="white" if color in (journal.BLUE, journal.VERMILION, journal.GREEN) else journal.INK)
+            left += w
+        c.text(1.01, -i, f"{int(x.sum()):,}", va="center", fontsize=journal.FLOOR)
+    c.set_yticks([-i for i in range(len(rows))], [names[g] for g in rows])
+    c.tick_params(axis="y", length=0)
+    c.spines["left"].set_visible(False)
+    c.set_xlim(0, 1)
+    c.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    c.set_xlabel("Share of drug programs (programs at right)")
+    c.legend(handles=[matplotlib.patches.Patch(color=col, label=kind[0].upper() + kind[1:])
+                      for kind, col in MECHANISM_COLORS.items()], loc="upper left", bbox_to_anchor=(0, -0.2),
+             ncols=3, fontsize=journal.FLOOR, handlelength=1.0)
+    journal.panel(a, "a")
+    journal.panel(c, "b")
+    journal.save(fig, trend_values("future_directions"), pd.concat([pd.DataFrame(values), mech.assign(panel="b")]))
+
+
 ORIGIN_AREA_PANELS = 12  # disease areas drawn, the largest by settled targets; "other" and "unmapped" are not areas
 ORIGIN_AREA_COLS = 4
 
@@ -1532,6 +1632,8 @@ def main():
         disease_landscape()
     if os.path.exists(os.path.join(OUT, "disease_landscape", "drug_kinds.csv")):
         genetic_cause()
+        if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend.csv")):
+            future_directions()
     if os.path.exists(os.path.join(OUT, "disease_funnel", "funnel.csv")):
         disease_funnel()
     if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv")):

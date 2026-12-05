@@ -3,8 +3,9 @@ or several look needed, and which kinds of drug are tried for diseases with and 
 
     python -m report.disease_landscape     # after python -m report.single_target and pipeline.disease_genetics
 
-Unit: a MONDO disease term (every current term under MONDO:0000001, "disease or disorder"). Parents and their
-subtypes are both terms, so a count is of terms, not of distinct clinical diseases.
+Unit: a human MONDO disease term (every current term under MONDO:0000001, "disease or disorder", outside its
+non-human animal branch, NON_HUMAN_ROOT). Parents and their subtypes are both terms, so a count is of terms, not of
+distinct clinical diseases; grouping terms (genetics grouping) are categories and are counted apart.
 
 Status, the first that applies (STATUSES):
 - solved_one_drug / solved_stacking / unsolved: the term is, or is a program disease grouped under, a disease of
@@ -21,12 +22,13 @@ Status, the first that applies (STATUSES):
 Genetics (GENETICS), the first that applies:
 - cancer_or_infection: a cancer or infectious disease (MONDO roots, or disease area), whose causes are somatic or a
   pathogen, left out of the genetic question;
-- for a term with a drug program, the class pipeline.disease_genetics classify gave it: monogenic (one gene causes
-  essentially every case), mendelian_heterogeneous (Mendelian, one gene per family, different genes in different
-  families), complex_with_monogenic_forms (mostly not single-gene, with rare monogenic forms), complex (no recognised
-  monogenic form) or acquired (a non-germline cause); unclassified where no decision validated;
-- for a term with no drug program: monogenic when MONDO asserts its causal gene (preclin.mondo_causal_gene), else
-  not_classified.
+- the class pipeline.disease_genetics classify gave it: monogenic (one gene causes essentially every case),
+  mendelian_heterogeneous (Mendelian, one gene per family, different genes in different families),
+  mendelian_gene_unknown (Mendelian, no causal gene identified), complex_with_monogenic_forms (mostly not
+  single-gene, with rare monogenic forms), complex (no recognised monogenic form), acquired (a non-germline cause) or
+  grouping (a category of several diseases);
+- without a validated decision: monogenic when MONDO asserts its causal gene (preclin.mondo_causal_gene), else
+  unclassified.
 genetic: a defined genetic cause, monogenic or mendelian_heterogeneous.
 
 Drug kinds, per program on a classified term (programs.csv): its modality grouped (MODALITY_GROUP) and what its drug
@@ -52,7 +54,7 @@ import os
 import pandas as pd
 
 from pipeline import llm
-from pipeline.disease_genetics import APART_AREAS, APART_ROOTS, TASK
+from pipeline.disease_genetics import APART_AREAS, APART_ROOTS, NON_HUMAN_ROOT, TASK
 from report import frame
 from report.section3 import DECREASE, INCREASE
 
@@ -66,9 +68,11 @@ OUTCOME_STATUS = {"solved_by_one_drug": "solved_one_drug", "solved_by_stacking":
 TERMS_SQL = """SELECT t.term_id AS mondo_id, t.label FROM preclin.ontology_term t
                WHERE t.ontology = 'MONDO' AND NOT t.is_obsolete
                  AND EXISTS (SELECT 1 FROM preclin.ontology_ancestor a WHERE a.ontology = 'MONDO'
-                             AND a.term_id = t.term_id AND a.ancestor_id = 'MONDO:0000001')"""
-GENETICS = ["monogenic", "mendelian_heterogeneous", "complex_with_monogenic_forms", "complex", "acquired",
-            "unclassified", "not_classified", "cancer_or_infection"]
+                             AND a.term_id = t.term_id AND a.ancestor_id = 'MONDO:0000001')
+                 AND NOT EXISTS (SELECT 1 FROM preclin.ontology_ancestor a WHERE a.ontology = 'MONDO'
+                                 AND a.term_id = t.term_id AND a.ancestor_id = %s)"""
+GENETICS = ["monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown", "complex_with_monogenic_forms", "complex",
+            "acquired", "grouping", "unclassified", "cancer_or_infection"]
 DEFINED = ("monogenic", "mendelian_heterogeneous")
 CAUSAL_SQL = "SELECT DISTINCT mondo_id FROM preclin.mondo_causal_gene"
 APART_SQL = """SELECT DISTINCT term_id AS mondo_id FROM preclin.ontology_ancestor
@@ -108,12 +112,11 @@ def targets(outcome: str, why: str | None) -> str | None:
 def genetics(t: pd.DataFrame) -> pd.Series:
     """GENETICS of each term (t: mondo_id, tried)."""
     apart = set(frame.query(APART_SQL, (list(APART_ROOTS), list(APART_AREAS))).mondo_id)
-    classes = {k: o["class"] for k, o in zip(*llm.latest_decisions(TASK.name, TASK.prompt_version)[
-        ["key", "parsed_output"]].T.values)}
+    d = llm.latest_decisions(TASK.name, TASK.prompt_version)
+    classes = {k: o["class"] for k, o in zip(d.key, d.parsed_output)}
     causal = set(frame.query(CAUSAL_SQL).mondo_id)
-    return pd.Series(["cancer_or_infection" if m in apart else classes.get(m, "unclassified") if tried else
-                      "monogenic" if m in causal else "not_classified" for m, tried in zip(t.mondo_id, t.tried)],
-                     index=t.index)
+    return pd.Series(["cancer_or_infection" if m in apart else classes[m] if m in classes else
+                      "monogenic" if m in causal else "unclassified" for m in t.mondo_id], index=t.index)
 
 
 def mechanism(actions: set[str]) -> str:
@@ -141,7 +144,7 @@ def drugs(t: pd.DataFrame) -> pd.DataFrame:
 def terms() -> pd.DataFrame:
     """One row per MONDO disease term: label, genetics, genetic, tried, approved, the judged outcome of its
     single-drug disease, status and targets."""
-    t = frame.query(TERMS_SQL)
+    t = frame.query(TERMS_SQL, (NON_HUMAN_ROOT,))
     progs = frame.query(PROGRAMS_SQL).set_index("mondo_id").approved
     t["tried"] = t.mondo_id.isin(progs.index)
     t["genetics"] = genetics(t)

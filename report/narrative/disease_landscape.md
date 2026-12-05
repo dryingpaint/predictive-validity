@@ -2,24 +2,24 @@
 
 ![Every disease in MONDO by how far drugs have got with it](report/output/figures/disease_landscape.png)
 
-*Every disease term in MONDO (31,582). Each row is the first segment of the row above: drugs were tried for 2,672; 1,075 of those have an FDA-approved drug; 207 of those can be judged on comparable controlled trials. Of the judged, one drug solves 71 and several drugs together solve 6; 130 are unsolved. Hatching marks the terms with a defined genetic cause. Built by `python -m report.disease_landscape` on the single-drug results widened under #198's 2026-12-04 amendment.*
+*Every human disease term in MONDO (23,264; its 8,318 non-human animal diseases are left out). Each row is the first segment of the row above: drugs were tried for 2,672; 1,075 of those have an FDA-approved drug; 207 of those can be judged on comparable controlled trials. Of the judged, one drug solves 71 and several drugs together solve 6; 130 are unsolved. Hatching marks the terms with a defined genetic cause. Built by `python -m report.disease_landscape` on the single-drug results widened under #198's 2026-12-04 amendment.*
 
-| Status | Terms | With a defined genetic cause |
+| Status | Human disease terms | With a defined genetic cause |
 |:--|--:|--:|
-| Solved by one drug | 71 | 20 (28%) |
+| Solved by one drug | 71 | 19 |
 | Solved only by several drugs together | 6 | 0 |
 | Unsolved: different patients need different targets | 8 | 0 |
 | Unsolved: each patient needs several targets | 1 | 0 |
-| Unsolved: can't tell | 54 | 3 |
-| Unsolved: one approved pathway (the question can't be asked) | 67 | 22 |
-| FDA-approved drug, not judged | 868 | 137 |
-| Drug tried, none approved | 1,597 | 374 |
-| Never tried | 28,910 | 5,572 |
-| **All MONDO disease terms** | **31,582** | **6,128** |
+| Unsolved: can't tell | 54 | 2 |
+| Unsolved: one approved pathway (the question can't be asked) | 67 | 20 |
+| FDA-approved drug, not judged | 868 | 86 |
+| Drug tried, none approved | 1,597 | 277 |
+| Never tried | 20,592 | 8,337 |
+| **All human MONDO disease terms** | **23,264** | **8,741** |
 
 ### Definitions
 
-**Disease.** A term in MONDO, the Monarch Initiative's disease ontology, under "disease or disorder" (MONDO:0000001), excluding obsolete terms. MONDO records which term in every other disease vocabulary (MeSH, OMIM, Orphanet, ICD, DOID) means exactly the same thing. A parent and its subtypes are separate terms, so counts are of terms, not of distinct clinical diseases.
+**Disease.** A term in MONDO, the Monarch Initiative's disease ontology, under "disease or disorder" (MONDO:0000001), excluding obsolete terms and MONDO's non-human animal diseases. MONDO records which term in every other disease vocabulary (MeSH, OMIM, Orphanet, ICD, DOID) means exactly the same thing. A parent and its subtypes are separate terms, so counts are of terms, not of distinct clinical diseases.
 
 **Drug tried.** A drug development program exists for the term: at least one interventional drug or biologic trial on ClinicalTrials.gov (any sponsor, Early Phase 1 to Phase 3, any year), with the trial's condition mapped to this MONDO term and grouped into one indication per drug.
 
@@ -49,7 +49,7 @@
 
 ### Caveats
 
-- **Judgements cover only 207 of 31,582 terms.** They are diseases companies chose to develop drugs for, so the one-drug share (34% of judged) can't be extended to untried diseases.
+- **Judgements cover only 207 of 23,264 human disease terms.** They are diseases companies chose to develop drugs for, so the one-drug share (34% of judged) can't be extended to untried diseases.
 - **Why one drug falls short is answered for only 9 of the 130 unsolved terms.** The widening of 2026-12-04 asked the question of every disease with two or more approved pathways (adding 20 two-pathway diseases and 23 mean-change diseases). It moved 3 diseases to different patients; the rest have no published comparison in patients who failed a first drug. That evidence gap, not the rule, is what limits the answer.
 - **Older indications add little.** Of the 50 diseases drugged before the atlas window, 31 have no current FDA label for the disease, 7 have no controlled trials, 4 can't be compared, and 8 are judged.
-- **Most diseases with a defined genetic cause never reach a drug trial.** 5,572 of 6,128 (91%), and 5,572 of the 5,826 monogenic ones (96%).
+- **Most diseases with a defined genetic cause never reach a drug trial.** 8,337 of 8,741 (95%), and 7,125 of the 7,372 monogenic ones (97%).
