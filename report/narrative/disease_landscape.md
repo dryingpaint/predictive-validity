@@ -4,18 +4,18 @@
 
 *Every disease term in MONDO (31,582). Each row is the first segment of the row above: drugs were tried for 2,672; 1,075 of those have an FDA-approved drug; 207 of those can be judged on comparable controlled trials. Of the judged, one drug solves 71 and several drugs together solve 6; 130 are unsolved. Hatching marks the terms with a clean genetic cause. Built by `python -m report.disease_landscape` on the single-drug results widened under #198's 2026-12-04 amendment.*
 
-| Status | Terms | With a clean genetic cause |
+| Status | Terms | With a defined genetic cause |
 |:--|--:|--:|
 | Solved by one drug | 71 | 20 (28%) |
-| Solved only by several drugs together | 6 | 1 |
-| Unsolved: different patients need different targets | 8 | 1 |
+| Solved only by several drugs together | 6 | 0 |
+| Unsolved: different patients need different targets | 8 | 0 |
 | Unsolved: each patient needs several targets | 1 | 0 |
-| Unsolved: can't tell | 54 | 8 (15%) |
-| Unsolved: one approved pathway (the question can't be asked) | 67 | 10 (15%) |
-| FDA-approved drug, not judged | 868 | 100 (12%) |
-| Drug tried, none approved | 1,597 | 237 (15%) |
-| Never tried | 28,910 | 8,981 (31%) |
-| **All MONDO disease terms** | **31,582** | **9,358 (30%)** |
+| Unsolved: can't tell | 54 | 3 |
+| Unsolved: one approved pathway (the question can't be asked) | 67 | 22 |
+| FDA-approved drug, not judged | 868 | 137 |
+| Drug tried, none approved | 1,597 | 374 |
+| Never tried | 28,910 | 5,572 |
+| **All MONDO disease terms** | **31,582** | **6,128** |
 
 ### Definitions
 
@@ -43,7 +43,7 @@
 
 **One approved pathway.** Unsolved, and every approved drug acts through the same pathway (or none resolves to one), so no drug on a second pathway exists to test in patients who failed the first.
 
-**Clean genetic cause.** The term is equivalent to an entry in OMIM, the catalogue of Mendelian (single-gene) conditions. Most OMIM conditions have a known causal gene. A minority are phenotypes or susceptibilities whose gene is not yet known, so this flag is an upper bound on "known molecular cause". Common diseases with many contributing genes (depression, heart failure) are not in OMIM and are not flagged.
+**Defined genetic cause.** The disease is *monogenic*: one gene causes essentially every case (cystic fibrosis, sickle cell disease, Duchenne muscular dystrophy). Or it is *Mendelian with several genes*: inherited one gene per family, with different genes in different families (retinitis pigmentosa, familial hypercholesterolaemia). For a disease drugs were tried for, an LLM classified it, shown the causal genes MONDO's curators assert for it and its subtypes. The other classes are complex with rare monogenic forms (Parkinson disease, Alzheimer disease), complex, and acquired. For a disease never tried, monogenic means MONDO asserts its causal gene (5,993 human diseases have one in the 2026-12-01 release); others are not classified.
 
 **Never tried.** No drug program on the term. These include diseases too rare to develop drugs for, subtypes whose trials are registered under a parent term, and grouping terms that are not themselves indications.
 
@@ -52,4 +52,4 @@
 - **Judgements cover only 207 of 31,582 terms.** They are diseases companies chose to develop drugs for, so the one-drug share (34% of judged) can't be extended to untried diseases.
 - **Why one drug falls short is answered for only 9 of the 130 unsolved terms.** The widening of 2026-12-04 asked the question of every disease with two or more approved pathways (adding 20 two-pathway diseases and 23 mean-change diseases). It moved 3 diseases to different patients; the rest have no published comparison in patients who failed a first drug. That evidence gap, not the rule, is what limits the answer.
 - **Older indications add little.** Of the 50 diseases drugged before the atlas window, 31 have no current FDA label for the disease, 7 have no controlled trials, 4 can't be compared, and 8 are judged.
-- **Genetic diseases are over-represented among the never tried** (31%, against 11–16% at the later stages). Most single-gene diseases never reach a drug trial.
+- **Most diseases with a defined genetic cause never reach a drug trial.** 5,572 of 6,128 (91%), and 5,572 of the 5,826 monogenic ones (96%).

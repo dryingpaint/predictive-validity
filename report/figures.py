@@ -1290,8 +1290,8 @@ def landscape_segment(t: pd.DataFrame, key: str) -> pd.DataFrame:
 def disease_landscape():
     """Every MONDO disease term (report.disease_landscape) in four rows, each the share of the row above's first
     segment: tried or not; approved or not; judged or not; and, of the judged, solved by one drug, by several drugs, or
-    unsolved by why. The hatched part of each segment is its terms with a clean genetic cause (equivalent to an OMIM
-    entry); a shaded band carries each row's first segment down to the next row. Segments too narrow to hold their
+    unsolved by why. The hatched part of each segment is its terms with a defined genetic cause (genetic: monogenic
+    or mendelian_heterogeneous); a shaded band carries each row's first segment down to the next row. Segments too narrow to hold their
     label are named above the bar, each beside a square of its colour."""
     t = pd.read_csv(os.path.join(OUT, "disease_landscape", "terms.csv"))
     fig, ax = journal.figure("double", 120 * journal.MM)
@@ -1326,7 +1326,7 @@ def disease_landscape():
             ax.add_patch(matplotlib.patches.Rectangle((tx, ty - 0.05), 0.012, 0.1, color=color, linewidth=0))
             ax.text(tx + 0.018, ty, text, va="center", fontsize=journal.FLOOR)
     key = matplotlib.patches.Patch(facecolor=journal.NEUTRAL, hatch="////", edgecolor="#7a7a7a", linewidth=0,
-                                   label="Hatched: clean genetic cause (equivalent to an OMIM entry)")
+                                   label="Hatched: defined genetic cause (monogenic, or Mendelian with several genes)")
     ax.legend(handles=[key], loc="upper left", bbox_to_anchor=(0, -0.02), handlelength=1.6, fontsize=journal.FLOOR)
     ax.set_xlim(0, 1)
     ax.set_ylim(-(len(LANDSCAPE_ROWS) - 1) * gap - 0.35, 0.75)
