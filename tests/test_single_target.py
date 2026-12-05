@@ -33,26 +33,26 @@ def test_stacked_risk_reduction_multiplies_the_add_on_hazard_ratios():
 
 
 def test_effect_that_survives_a_switch_means_different_patients():
-    assert why_not_one_drug("responder", "three_or_more", [0.8, 0.9, 0.6], combination_beats_single=False) == "different_patients"
+    assert why_not_one_drug("responder", 3, [0.8, 0.9, 0.6], combination_beats_single=False) == "different_patients"
 
 
 def test_several_targets_needs_both_lost_effect_and_a_winning_combination():
-    assert why_not_one_drug("responder", "three_or_more", [0.3, 0.4], combination_beats_single=True) == "several_targets"
-    assert why_not_one_drug("responder", "three_or_more", [0.3, 0.4], combination_beats_single=False) == "cant_tell"
+    assert why_not_one_drug("responder", 3, [0.3, 0.4], combination_beats_single=True) == "several_targets"
+    assert why_not_one_drug("responder", 3, [0.3, 0.4], combination_beats_single=False) == "cant_tell"
 
 
 def test_a_winning_combination_without_crossover_data_cannot_tell():
-    assert why_not_one_drug("responder", "three_or_more", [], combination_beats_single=True) == "cant_tell"
+    assert why_not_one_drug("responder", 3, [], combination_beats_single=True) == "cant_tell"
 
 
 @pytest.mark.parametrize("kind", ["event", "rate"])
 def test_an_event_or_rate_disease_cannot_tell_whatever_it_is_given(kind):
-    assert why_not_one_drug(kind, "three_or_more", [0.9, 0.95], combination_beats_single=False) == "cant_tell"
-    assert why_not_one_drug(kind, "three_or_more", [0.2], combination_beats_single=True) == "cant_tell"
+    assert why_not_one_drug(kind, 3, [0.9, 0.95], combination_beats_single=False) == "cant_tell"
+    assert why_not_one_drug(kind, 3, [0.2], combination_beats_single=True) == "cant_tell"
 
 
 def test_retained_effect_between_the_thresholds_cannot_tell():
-    assert why_not_one_drug("responder", "three_or_more", [0.6], combination_beats_single=True) == "cant_tell"
+    assert why_not_one_drug("responder", 3, [0.6], combination_beats_single=True) == "cant_tell"
 
 
 def test_a_specific_mechanism_names_one_to_three_pathways():
@@ -282,22 +282,25 @@ def test_mean_changes_without_estimated_shares_cannot_be_compared_and_axis_two_i
     assert how_solved("mean_change", [], stack=None) == "cant_compare"
     assert how_solved("mean_change", [0.55], stack=None) == "solved_by_one_drug"
     assert how_solved("mean_change", [0.2], stack=None) == "unsolved"
-    assert why_not_one_drug("mean_change", "three_or_more", [0.9], combination_beats_single=False) == "not_assessed"
+    # Axis 2 of a mean_change disease reads standardised mean differences in patients who failed an earlier pathway
+    assert why_not_one_drug("mean_change", 3, [0.9], combination_beats_single=False) == "different_patients"
+    assert why_not_one_drug("mean_change", 2, [], combination_beats_single=False) == "cant_tell"
 
 
-def test_fewer_than_three_pathways_reads_axis_one_only():
+def test_one_approved_pathway_reads_axis_one_only_and_two_read_both():
     assert how_solved("responder", [0.6], stack=None) == "solved_by_one_drug"
-    assert why_not_one_drug("responder", "fewer_than_three", [0.9, 0.9], combination_beats_single=True) == \
-        "not_assessed"
+    assert why_not_one_drug("responder", 1, [0.9, 0.9], combination_beats_single=True) == "not_assessed"
+    assert why_not_one_drug("responder", 2, [0.9], combination_beats_single=False) == "different_patients"
 
 
-def test_crossover_is_asked_only_with_three_or_more_pathways():
-    def e(kind, t):
-        return Endpoint("d", kind, "x", "12", False, t)
-    assert questions(e("responder", "three_or_more")) == ("response", "crossover")
-    assert questions(e("responder", "fewer_than_three")) == ("response",)
-    assert questions(e("rate", "fewer_than_three")) == ("rates",)
-    assert questions(e("mean_change", "three_or_more")) == ("smd", "mcid")
+def test_crossover_is_asked_from_two_approved_pathways():
+    def e(kind, pathways):
+        return Endpoint("d", kind, "x", "12", False, "fewer_than_three", pathways)
+    assert questions(e("responder", 2)) == ("response", "crossover")
+    assert questions(e("responder", 1)) == ("response",)
+    assert questions(e("rate", 1)) == ("rates",)
+    assert questions(e("mean_change", 3)) == ("smd", "mcid", "smd_crossover")
+    assert questions(e("mean_change", 1)) == ("smd", "mcid")
 
 
 def test_a_standardised_mean_difference_may_be_negative_but_not_implausible():
