@@ -23,8 +23,9 @@ Genetic: the term is equivalent to an OMIM entry (preclin.ontology_xref), OMIM's
 Targets, for judged terms (TARGETS): one_target (solved by one drug); several_drugs (solved only by stacking);
 several_targets (unsolved, and patients who failed one drug do worse on a second: each patient seems to need more than
 one target); different_patients (unsolved, and a second-pathway drug keeps most of its effect in patients who failed
-the first: different patients need different single targets); cant_tell (unsolved, and the crossover evidence cannot
-tell, or there is none: fewer than three approved pathways, or mean-change endpoints only).
+the first: different patients need different single targets); cant_tell (unsolved, with at least two approved
+pathways, and the crossover and combination evidence cannot tell, or there is none); one_pathway (unsolved, with at
+most one approved pathway: there is no second pathway to switch to, so the question cannot be asked).
 
 Writes report/output/disease_landscape/: terms.csv (one row per term), counts.csv and numbers.json.
 """
@@ -41,7 +42,7 @@ OUT = os.path.join(frame.REPO, "report", "output", "disease_landscape")
 UNIVERSE = os.path.join(frame.REPO, "report", "output", "single_target", "universe.csv")
 STATUSES = ["solved_one_drug", "solved_stacking", "unsolved", "approved_not_judged", "tried_not_approved",
             "never_tried"]
-TARGETS = ["one_target", "several_drugs", "different_patients", "several_targets", "cant_tell"]
+TARGETS = ["one_target", "several_drugs", "different_patients", "several_targets", "cant_tell", "one_pathway"]
 OUTCOME_STATUS = {"solved_by_one_drug": "solved_one_drug", "solved_by_stacking": "solved_stacking",
                   "unsolved_with_drugs": "unsolved"}
 TERMS_SQL = """SELECT t.term_id AS mondo_id, t.label FROM preclin.ontology_term t
@@ -64,7 +65,8 @@ def targets(outcome: str, why: str | None) -> str | None:
     if outcome == "solved_by_stacking":
         return "several_drugs"
     if outcome == "unsolved_with_drugs":
-        return why if why in ("different_patients", "several_targets") else "cant_tell"
+        return {"different_patients": "different_patients", "several_targets": "several_targets",
+                "not_assessed": "one_pathway"}.get(why, "cant_tell")
     return None
 
 

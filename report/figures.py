@@ -1271,7 +1271,11 @@ LANDSCAPE_ROWS = [
     ("Judged", [("Solved: one drug", "one_target", journal.BLUE), ("Solved: several drugs", "several_drugs", journal.SKY),
                 ("Unsolved: different patients", "different_patients", journal.ORANGE),
                 ("Unsolved: several targets", "several_targets", journal.VERMILION),
-                ("Unsolved: can't tell", "cant_tell", journal.NEUTRAL)])]
+                ("Unsolved: can't tell", "cant_tell", journal.NEUTRAL),
+                ("Unsolved: one approved pathway", "one_pathway", journal.LIGHT)])]
+
+
+LABEL_WIDTH = 0.0072  # share of the landscape's width one 8 pt character takes at double-column width
 
 
 def landscape_segment(t: pd.DataFrame, key: str) -> pd.DataFrame:
@@ -1307,7 +1311,7 @@ def disease_landscape():
             ax.barh(y, g, left=x, height=h, color="none", hatch="////", linewidth=0,
                     edgecolor="white" if color in dark else "#7a7a7a")
             text = f"{label}  {len(p):,} ({w:.0%})" if w >= 0.005 else f"{label}  {len(p):,} (<1%)"
-            if w - g > 0.22:
+            if w - g > LABEL_WIDTH * len(text) + 0.016:  # the label fits inside the bar beside the hatching
                 ax.text(x + g + 0.008, y, text, va="center", fontsize=journal.FLOOR,
                         color="white" if color in dark else journal.INK)
             else:
