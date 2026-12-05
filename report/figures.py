@@ -1260,6 +1260,76 @@ def disease_funnel():
     journal.save(fig, trend_values("disease_funnel"), t)
 
 
+# Rows of the disease landscape: the row's name, then its segments (label, statuses or targets, colour); the first
+# segment of each row but the last is the part the next row zooms into
+LANDSCAPE_ROWS = [
+    ("All diseases in MONDO", [("Drug tried", "tried", journal.BLUE), ("Never tried", "never_tried", journal.LIGHT)]),
+    ("Drug tried", [("FDA-approved drug", "approved", journal.BLUE),
+                    ("None approved", "tried_not_approved", journal.LIGHT)]),
+    ("FDA-approved drug", [("Judged on comparable trials", "judged", journal.BLUE),
+                           ("Not judged", "approved_not_judged", journal.LIGHT)]),
+    ("Judged", [("Solved: one drug", "one_target", journal.BLUE), ("Solved: several drugs", "several_drugs", journal.SKY),
+                ("Unsolved: different patients", "different_patients", journal.ORANGE),
+                ("Unsolved: several targets", "several_targets", journal.VERMILION),
+                ("Unsolved: can't tell", "cant_tell", journal.NEUTRAL)])]
+
+
+def landscape_segment(t: pd.DataFrame, key: str) -> pd.DataFrame:
+    """The terms of report.disease_landscape a LANDSCAPE_ROWS segment holds."""
+    judged = t.status.isin(["solved_one_drug", "solved_stacking", "unsolved"])
+    sets = {"tried": t.status.ne("never_tried"), "approved": judged | t.status.eq("approved_not_judged"),
+            "judged": judged}
+    return t[sets[key]] if key in sets else t[t.status.eq(key)] if key in set(t.status) else t[t.targets.eq(key)]
+
+
+@styled
+def disease_landscape():
+    """Every MONDO disease term (report.disease_landscape) in four rows, each the share of the row above's first
+    segment: tried or not; approved or not; judged or not; and, of the judged, solved by one drug, by several drugs, or
+    unsolved by why. The hatched part of each segment is its terms with a clean genetic cause (equivalent to an OMIM
+    entry); a shaded band carries each row's first segment down to the next row. Segments too narrow to hold their
+    label are named above the bar, each beside a square of its colour."""
+    t = pd.read_csv(os.path.join(OUT, "disease_landscape", "terms.csv"))
+    fig, ax = journal.figure("double", 120 * journal.MM)
+    h, gap = 0.42, 1.0
+    dark = (journal.BLUE, journal.VERMILION)
+    values = []
+    for i, (name, segs) in enumerate(LANDSCAPE_ROWS):
+        y = -i * gap
+        parts = [(label, landscape_segment(t, key), color) for label, key, color in segs]
+        total = sum(len(p) for _, p, _ in parts)
+        ax.text(-0.015, y, f"{name}\n{total:,}", ha="right", va="center", fontsize=journal.BASE,
+                fontweight="bold")
+        x, small = 0.0, []
+        for j, (label, p, color) in enumerate(parts):
+            w, g = len(p) / total, p.genetic.sum() / total
+            ax.barh(y, w, left=x, height=h, color=color, linewidth=0)
+            ax.barh(y, g, left=x, height=h, color="none", hatch="////", linewidth=0,
+                    edgecolor="white" if color in dark else "#7a7a7a")
+            text = f"{label}  {len(p):,} ({w:.0%})" if w >= 0.005 else f"{label}  {len(p):,} (<1%)"
+            if w - g > 0.22:
+                ax.text(x + g + 0.008, y, text, va="center", fontsize=journal.FLOOR,
+                        color="white" if color in dark else journal.INK)
+            else:
+                small.append((text, color))
+            values.append({"row": name, "segment": label, "terms": len(p), "genetic": int(p.genetic.sum())})
+            if j == 0 and i < len(LANDSCAPE_ROWS) - 1:
+                y0, y1 = y - h / 2, y - gap + h / 2
+                ax.fill([x, x + w, 1, 0], [y0, y0, y1, y1], color=journal.LIGHT, linewidth=0, zorder=0, alpha=0.6)
+            x += w
+        for k, (text, color) in enumerate(small):  # narrow segments named above the bar, two to a line, colour-keyed
+            tx, ty = 0.42 * (k % 2), y + h / 2 + 0.11 + 0.16 * (k // 2)
+            ax.add_patch(matplotlib.patches.Rectangle((tx, ty - 0.05), 0.012, 0.1, color=color, linewidth=0))
+            ax.text(tx + 0.018, ty, text, va="center", fontsize=journal.FLOOR)
+    key = matplotlib.patches.Patch(facecolor=journal.NEUTRAL, hatch="////", edgecolor="#7a7a7a", linewidth=0,
+                                   label="Hatched: clean genetic cause (equivalent to an OMIM entry)")
+    ax.legend(handles=[key], loc="upper left", bbox_to_anchor=(0, -0.02), handlelength=1.6, fontsize=journal.FLOOR)
+    ax.set_xlim(0, 1)
+    ax.set_ylim(-(len(LANDSCAPE_ROWS) - 1) * gap - 0.35, 0.75)
+    ax.axis("off")
+    journal.save(fig, trend_values("disease_landscape"), pd.DataFrame(values))
+
+
 ORIGIN_AREA_PANELS = 12  # disease areas drawn, the largest by settled targets; "other" and "unmapped" are not areas
 ORIGIN_AREA_COLS = 4
 
@@ -1397,6 +1467,8 @@ def main():
         target_origin_routes()
     if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend.csv")):
         target_origin_yield()
+    if os.path.exists(os.path.join(OUT, "disease_landscape", "terms.csv")):
+        disease_landscape()
     if os.path.exists(os.path.join(OUT, "disease_funnel", "funnel.csv")):
         disease_funnel()
     if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv")):
