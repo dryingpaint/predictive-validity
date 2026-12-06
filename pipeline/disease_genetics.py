@@ -5,6 +5,9 @@ for, its genetic architecture.
     python -m pipeline.disease_genetics curated    # OMIM, HPO and Orphanet -> preclin.curated_disease_genetics
     python -m pipeline.disease_genetics check      # a blind second reading (Opus, web search) of a seeded sample,
                                                    #   agreement per class -> report/audits/disease_genetics_check.json
+    python -m pipeline.disease_genetics check-model   # the same blind reading of a seeded sample of the distinct
+                                                      #   diseases only the model classified (report.disease_landscape)
+                                                      #   -> report/audits/disease_genetics_check_model.json
     python -m pipeline.disease_genetics check-orphan  # FDA orphan approvals mapped to MONDO, against the approvals
                                                       #   the landscape counts -> report/audits/orphan_approvals_check.json
     python -m pipeline.disease_genetics check-registries  # a seeded sample of never-tried monogenic diseases searched
@@ -385,17 +388,23 @@ def check_registries(_args) -> None:
 
 # Distinct diseases per class in the expert's sample, more where the classification is least certain
 REVIEW_PER_CLASS = {"mendelian_gene_unknown": 20, "mendelian_heterogeneous": 20, "complex": 15,
-                    "complex_with_monogenic_forms": 15, "acquired": 15, "monogenic": 15}
+                    "complex_with_monogenic_forms": 15, "acquired": 15, "monogenic": 15, "chromosomal": 5}
+REVIEW_MODEL_ONLY = {"acquired": 15, "complex": 10}  # added diseases only the model classified
 REVIEW_OUT = os.path.join(frame.REPO, "report", "audits", "disease_genetics_review.csv")
 
 
 def review_sheet(_args) -> None:
-    """A seeded, stratified sample of distinct diseases (report.disease_landscape terms.csv) with what decided each
-    class: the curated records, the model's class and reason, and blank columns for an expert's class and note."""
+    """A seeded, stratified sample of distinct diseases (report.disease_landscape terms.csv; REVIEW_PER_CLASS, then
+    REVIEW_MODEL_ONLY more that only the model classified) with what decided each class: the curated records, the
+    model's class and reason, and blank columns for an expert's class and note."""
     t = pd.read_csv(os.path.join(frame.REPO, "report", "output", "disease_landscape", "terms.csv"))
     t = t[t.distinct]
     sample = pd.concat([t[t.genetics.eq(c)].sample(min(n, int(t.genetics.eq(c).sum())), random_state=CHECK_SEED)
                         for c, n in REVIEW_PER_CLASS.items()])
+    rest = t[t.basis.eq("model") & ~t.mondo_id.isin(sample.mondo_id)]
+    sample = pd.concat([sample, *(rest[rest.genetics.eq(c)].sample(min(n, int(rest.genetics.eq(c).sum())),
+                                                                    random_state=CHECK_SEED)
+                                  for c, n in REVIEW_MODEL_ONLY.items())])
     ids = list(sample.mondo_id)
     cur = frame.query("""SELECT mondo_id, string_agg(source_id || ' ' || status ||
                                 CASE WHEN cardinality(genes) > 0 THEN ' (' || array_to_string(genes, ', ') || ')'
@@ -464,6 +473,38 @@ def agreement(first: dict[str, str], second: dict[str, str]) -> dict:
             "kappa": float(cohen_kappa_score(a, b)), "per_class": per}
 
 
+# Distinct diseases per final class in the model-only audit: mostly acquired and complex, where no curated source
+# reaches
+MODEL_CHECK_PER_CLASS = {"acquired": 40, "complex": 30, "mendelian_gene_unknown": 20, "complex_with_monogenic_forms": 10,
+                         "monogenic": 10, "mendelian_heterogeneous": 10}
+MODEL_CHECK_OUT = os.path.join(frame.REPO, "report", "audits", "disease_genetics_check_model.json")
+
+
+def landscape_terms() -> pd.DataFrame:
+    return pd.read_csv(os.path.join(frame.REPO, "report", "output", "disease_landscape", "terms.csv"))
+
+
+def check_model(_args) -> None:
+    """The blind second reading (CHECK_TASK) of a seeded sample of distinct diseases whose final class only the model
+    gave (basis model), with agreement against that final class for this group on its own."""
+    t = landscape_terms()
+    pool = t[t.distinct & t.basis.eq("model")]
+    sample = pd.concat([pool[pool.genetics.eq(c)].sample(min(n, int(pool.genetics.eq(c).sum())),
+                                                         random_state=CHECK_SEED)
+                        for c, n in MODEL_CHECK_PER_CLASS.items()])
+    it = items()
+    keys = [k for k in sample.mondo_id if k in it]
+    run_id = llm.run(CHECK_TASK, {k: it[k] for k in keys})
+    second = {k: o["class"] for k, _, o in llm.decisions(run_id)}
+    final = dict(zip(sample.mondo_id, sample.genetics))
+    out = {"task": CHECK_TASK.name, "run": str(run_id), "seed": CHECK_SEED, "pool": int(len(pool)),
+           "per_class": MODEL_CHECK_PER_CLASS, **agreement({k: final[k] for k in second}, second)}
+    with open(MODEL_CHECK_OUT, "w") as f:
+        json.dump(out, f, indent=1)
+    print(json.dumps({k: out[k] for k in ("pool", "n", "agreement", "kappa")}),
+          {c: (v["n"], round(v["confirmed"], 2), v["instead"]) for c, v in out["per_class"].items() if v["n"]})
+
+
 def check_run(_args) -> None:
     it = items()
     first = {k: o for k, o in zip(*[llm.latest_decisions(TASK.name, TASK.prompt_version)[c]
@@ -488,6 +529,7 @@ def main() -> None:
     sub.add_parser("classify").set_defaults(fn=classify)
     sub.add_parser("check").set_defaults(fn=check_run)
     sub.add_parser("check-orphan").set_defaults(fn=check_orphan)
+    sub.add_parser("check-model").set_defaults(fn=check_model)
     sub.add_parser("check-registries").set_defaults(fn=check_registries)
     sub.add_parser("review-sheet").set_defaults(fn=review_sheet)
     args = ap.parse_args()

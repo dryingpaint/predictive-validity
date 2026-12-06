@@ -1,0 +1,66 @@
+{
+ "task": "disease_genetic_cause_check",
+ "run": "6f0655e7-4196-40a3-a8cb-117e133a1223",
+ "seed": 20261205,
+ "pool": 3788,
+ "per_class": {
+  "monogenic": {
+   "n": 10,
+   "confirmed": 0.7,
+   "instead": {
+    "complex_with_monogenic_forms": 1,
+    "mendelian_gene_unknown": 1,
+    "complex": 1
+   }
+  },
+  "mendelian_heterogeneous": {
+   "n": 10,
+   "confirmed": 0.8,
+   "instead": {
+    "complex_with_monogenic_forms": 2
+   }
+  },
+  "mendelian_gene_unknown": {
+   "n": 20,
+   "confirmed": 0.5,
+   "instead": {
+    "complex": 4,
+    "grouping": 1,
+    "acquired": 1,
+    "complex_with_monogenic_forms": 2,
+    "monogenic": 2
+   }
+  },
+  "complex_with_monogenic_forms": {
+   "n": 10,
+   "confirmed": 1.0,
+   "instead": {}
+  },
+  "complex": {
+   "n": 30,
+   "confirmed": 0.6666666666666666,
+   "instead": {
+    "complex_with_monogenic_forms": 8,
+    "grouping": 2
+   }
+  },
+  "acquired": {
+   "n": 40,
+   "confirmed": 0.7,
+   "instead": {
+    "grouping": 5,
+    "complex": 5,
+    "complex_with_monogenic_forms": 1,
+    "mendelian_gene_unknown": 1
+   }
+  },
+  "grouping": {
+   "n": 0,
+   "confirmed": 0.0,
+   "instead": {}
+  }
+ },
+ "n": 120,
+ "agreement": 0.6916666666666667,
+ "kappa": 0.6201881950384944
+}

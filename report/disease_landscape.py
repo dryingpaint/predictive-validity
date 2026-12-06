@@ -44,6 +44,9 @@ pathways, and the crossover and combination evidence cannot tell, or there is no
 most one approved pathway: there is no second pathway to switch to, so the question cannot be asked).
 
 Grouping: a term MONDO marks as a disease grouping (GROUPING_SUBSETS) is a grouping whatever else is known of it.
+Chromosomal: any other term under MONDO's chromosomal disorder or sex chromosome disorder of sex development
+(CHROMOSOMAL_ROOTS), an aneuploidy, deletion or duplication of many genes at once, is chromosomal before any genetic
+rule applies; like a Mendelian disease, it folds only into an Orphanet-level disorder.
 Distinct diseases (distinct): a term that does not fold into an ancestor Orphanet places at the level of a single
 disorder, or for a common class into an ancestor of its own class, so subtypes fold into the disease they belong to; its family_status is the furthest status it or any subtype of its class reached.
 
@@ -76,8 +79,11 @@ TERMS_SQL = """SELECT t.term_id AS mondo_id, t.label FROM preclin.ontology_term 
                              AND a.term_id = t.term_id AND a.ancestor_id = 'MONDO:0000001')
                  AND NOT EXISTS (SELECT 1 FROM preclin.ontology_ancestor a WHERE a.ontology = 'MONDO'
                                  AND a.term_id = t.term_id AND a.ancestor_id = %s)"""
-GENETICS = ["monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown", "complex_with_monogenic_forms", "complex",
-            "acquired", "grouping", "unclassified", "cancer_or_infection"]
+GENETICS = ["chromosomal", "monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown",
+            "complex_with_monogenic_forms", "complex", "acquired", "grouping", "unclassified", "cancer_or_infection"]
+# MONDO's chromosomal disorder (aneuploidies, deletions, duplications) and sex chromosome disorder of sex development,
+# which holds Turner syndrome outside the first
+CHROMOSOMAL_ROOTS = ("MONDO:0019040", "MONDO:0017975")
 DEFINED = ("monogenic", "mendelian_heterogeneous")
 CAUSAL_SQL = "SELECT DISTINCT mondo_id FROM preclin.mondo_causal_gene"
 APART_SQL = """SELECT DISTINCT term_id AS mondo_id FROM preclin.ontology_ancestor
@@ -120,6 +126,8 @@ MENDELIAN = ("monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown")
 
 
 COMMON = ("complex", "complex_with_monogenic_forms", "acquired")
+CHROMOSOMAL_SQL = """SELECT term_id AS mondo_id FROM preclin.ontology_ancestor
+                     WHERE ontology = 'MONDO' AND ancestor_id = ANY(%s)"""
 SUBSET_SQL = "SELECT mondo_id, subset FROM preclin.mondo_subset WHERE subset = ANY(%s)"
 GROUPING_SUBSETS = ("disease_grouping", "ordo_group_of_disorders")  # MONDO's marks of a category of diseases
 DISORDER_SUBSET = "ordo_disorder"  # Orphanet's level of a single disorder, into which its subtypes fold
@@ -156,6 +164,7 @@ def genetics(t: pd.DataFrame) -> pd.DataFrame:
     (model)."""
     apart = set(frame.query(APART_SQL, (list(APART_ROOTS), list(APART_AREAS))).mondo_id)
     groupings = set(frame.query(SUBSET_SQL, (list(GROUPING_SUBSETS),)).mondo_id)
+    chromosomal = set(frame.query(CHROMOSOMAL_SQL, (list(CHROMOSOMAL_ROOTS),)).mondo_id)
     d = llm.latest_decisions(TASK.name, TASK.prompt_version)
     model = {k: o["class"] for k, o in zip(d.key, d.parsed_output)}
     c = frame.query(CURATED_SQL)
@@ -174,6 +183,9 @@ def genetics(t: pd.DataFrame) -> pd.DataFrame:
         if m in groupings:
             out.append(("grouping", "curated"))
             continue
+        if m in chromosomal:
+            out.append(("chromosomal", "curated"))
+            continue
         cur = curated_class(statuses.get(m, set()), genes.get(m, set()), subtype.get(m, set()), model.get(m))
         out.append((cur, "curated") if cur else (model.get(m, "unclassified"), "model" if m in model else "none"))
     return pd.DataFrame(out, columns=["genetics", "basis"], index=t.index)
@@ -181,8 +193,8 @@ def genetics(t: pd.DataFrame) -> pd.DataFrame:
 
 STATUS_RANK = {"never_tried": 0, "tried_not_approved": 1, "approved_not_judged": 2, "unsolved": 2,
                "solved_stacking": 3, "solved_one_drug": 3}
-COUNTED = ("monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown", "complex_with_monogenic_forms", "complex",
-           "acquired")
+COUNTED = ("chromosomal", "monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown",
+           "complex_with_monogenic_forms", "complex", "acquired")
 
 
 def distinct(t: pd.DataFrame) -> pd.DataFrame:

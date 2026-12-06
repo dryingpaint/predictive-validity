@@ -1334,7 +1334,7 @@ def disease_landscape():
     journal.save(fig, trend_values("disease_landscape"), pd.DataFrame(values))
 
 
-GENETIC_ROWS = {"monogenic": "Monogenic", "mendelian_heterogeneous": "Mendelian, several genes",
+GENETIC_ROWS = {"chromosomal": "Chromosomal", "monogenic": "Monogenic", "mendelian_heterogeneous": "Mendelian, several genes",
                 "complex_with_monogenic_forms": "Complex, rare monogenic forms", "complex": "Complex",
                 "acquired": "Acquired"}
 MECHANISM_COLORS = {"replaces the missing product": journal.BLUE, "acts on a target": journal.VERMILION,
@@ -1399,6 +1399,8 @@ def genetic_cause():
 
 # The classes of the disease map, in the order the outlook figure draws them: (genetics, row name, bottleneck, need)
 DIRECTIONS = [
+    ("chromosomal", "Chromosomal", "Many genes change dose at once",
+     "Diagnosis and screening; treatment of the dosage effects; gene-dosage approaches"),
     ("mendelian_gene_unknown", "Mendelian, gene unknown", "The cause is not known",
      "Genome and long-read sequencing of families; patient RNA sequencing; case matching across centres"),
     ("monogenic", "Monogenic", "Modality, delivery and very small markets, not the target",
