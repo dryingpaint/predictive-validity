@@ -1,0 +1,69 @@
+{
+ "task": "disease_genetic_cause_check",
+ "model": "claude-opus-5-5",
+ "run": "7d03a490-30d5-429e-afe8-321424788b03",
+ "seed": 20261205,
+ "per_class": {
+  "monogenic": {
+   "n": 25,
+   "confirmed": 1.0,
+   "instead": {}
+  },
+  "mendelian_heterogeneous": {
+   "n": 25,
+   "confirmed": 0.68,
+   "instead": {
+    "mendelian_gene_unknown": 1,
+    "complex_with_monogenic_forms": 3,
+    "grouping": 2,
+    "monogenic": 2
+   }
+  },
+  "mendelian_gene_unknown": {
+   "n": 25,
+   "confirmed": 0.52,
+   "instead": {
+    "complex": 3,
+    "monogenic": 8,
+    "grouping": 1
+   }
+  },
+  "complex_with_monogenic_forms": {
+   "n": 25,
+   "confirmed": 0.92,
+   "instead": {
+    "monogenic": 1,
+    "grouping": 1
+   }
+  },
+  "complex": {
+   "n": 25,
+   "confirmed": 0.6,
+   "instead": {
+    "acquired": 2,
+    "complex_with_monogenic_forms": 6,
+    "mendelian_gene_unknown": 2
+   }
+  },
+  "acquired": {
+   "n": 25,
+   "confirmed": 0.76,
+   "instead": {
+    "complex_with_monogenic_forms": 2,
+    "complex": 2,
+    "monogenic": 1,
+    "grouping": 1
+   }
+  },
+  "grouping": {
+   "n": 25,
+   "confirmed": 0.96,
+   "instead": {
+    "complex_with_monogenic_forms": 1
+   }
+  }
+ },
+ "n": 175,
+ "agreement": 0.7771428571428571,
+ "kappa": 0.74
+}

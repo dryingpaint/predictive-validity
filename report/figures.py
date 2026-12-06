@@ -1337,9 +1337,13 @@ def disease_landscape():
 GENETIC_ROWS = {"monogenic": "Monogenic", "mendelian_heterogeneous": "Mendelian, several genes",
                 "complex_with_monogenic_forms": "Complex, rare monogenic forms", "complex": "Complex",
                 "acquired": "Acquired"}
-MECHANISM_COLORS = {"replaces the missing product": journal.BLUE, "lowers a target": journal.VERMILION,
-                    "raises a target": journal.GREEN, "other mechanism": journal.NEUTRAL,
+MECHANISM_COLORS = {"replaces the missing product": journal.BLUE, "acts on a target": journal.VERMILION,
                     "no human target": journal.LIGHT}
+# report.disease_landscape MECHANISMS folded into MECHANISM_COLORS: lowering, raising or otherwise acting on a target
+# are one group, since the proposal turns on replacing a missing product against acting on a target
+MECHANISM_GROUP = {"replaces the missing product": "replaces the missing product", "lowers a target": "acts on a target",
+                   "raises a target": "acts on a target", "other mechanism": "acts on a target",
+                   "no human target": "no human target"}
 
 
 @styled
@@ -1351,6 +1355,8 @@ def genetic_cause():
     n = json.load(open(os.path.join(OUT, "disease_landscape", "numbers.json")))["genetics"]["monogenic"]
     k = pd.read_csv(os.path.join(OUT, "disease_landscape", "drug_kinds.csv"))
     k = k[k.by.eq("mechanism") & k.genetics.isin(GENETIC_ROWS)]
+    k = k.assign(kind=k.kind.map(MECHANISM_GROUP)).groupby(["genetics", "kind"], as_index=False)[["programs",
+                                                                                                "approved"]].sum()
     fig, (a, b) = journal.figure("double", 95 * journal.MM, ncols=2, gridspec_kw={"width_ratios": [1, 1.25]})
     total = sum(n.values())
     stages = [("All monogenic diseases", total), ("Any drug program", total - n["never_tried"]),
@@ -1466,6 +1472,8 @@ def future_directions():
     a.legend(handles=[matplotlib.patches.Patch(color=col, label=lab) for lab, _, col in MAP_STATUS],
              loc="upper left", bbox_to_anchor=(0, -0.2), ncols=4, fontsize=journal.FLOOR, handlelength=1.0)
     mech = k[k.by.eq("mechanism") & k.genetics.isin(rows)]
+    mech = mech.assign(kind=mech.kind.map(MECHANISM_GROUP)).groupby(["genetics", "kind"], as_index=False)[
+        ["programs", "approved"]].sum()
     for i, g in enumerate(rows):
         x = mech[mech.genetics.eq(g)].set_index("kind").programs
         left = 0.0

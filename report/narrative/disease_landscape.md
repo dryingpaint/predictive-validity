@@ -47,6 +47,8 @@
 
 **Never tried.** No drug program on the term. These include diseases too rare to develop drugs for, subtypes whose trials are registered under a parent term, and grouping terms that are not themselves indications.
 
+**Check of the genetic classification.** A blind second reading by a different model with web search, of 25 seeded diseases per class (175), agreed on 78% (Cohen's kappa 0.74). It confirmed every monogenic call, 96% of grouping terms and 92% of complex diseases with monogenic forms, but only 52% of Mendelian diseases with an unknown gene: for 8 of 25 it found an identified causal gene. The count of Mendelian diseases with an unknown gene (3,677) is therefore an overestimate, and about 1,900 is the better estimate. Recorded in report/audits/disease_genetics_check.json.
+
 ### Caveats
 
 - **Judgements cover only 207 of 23,264 human disease terms.** They are diseases companies chose to develop drugs for, so the one-drug share (34% of judged) can't be extended to untried diseases.

@@ -2,6 +2,8 @@
 for, its genetic architecture.
 
     python -m pipeline.disease_genetics genes      # MONDO release -> preclin.mondo_causal_gene
+    python -m pipeline.disease_genetics check      # a blind second reading (Opus, web search) of a seeded sample,
+                                                   #   agreement per class -> report/audits/disease_genetics_check.json
     python -m pipeline.disease_genetics classify   # LLM: genetic architecture of every MONDO disease (task
                                                    #   disease_genetic_cause; decisions only, read by
                                                    #   report.disease_landscape)
@@ -17,6 +19,9 @@ MONDO asserts for it and its subtypes.
 from __future__ import annotations
 
 import argparse
+import json
+import os
+import random
 import re
 import urllib.request
 from collections import Counter
@@ -82,6 +87,16 @@ TASK = llm.Task(name="disease_genetic_cause", prompt_version="v2", schema_versio
                 render=render, subject_type="mondo_disease", validate=check, model="claude-sonnet-5", effort="low",
                 max_tokens=1500)
 METHOD = "disease_genetic_cause@v2"
+# The blind second reading: a stronger model that may search the web, shown the same item but not the first answer
+CHECK_TASK = llm.Task(name="disease_genetic_cause_check", prompt_version="v1", schema_version="v1",
+                      system=SYSTEM + "\n\nSearch the web (OMIM, Orphanet, GeneReviews, PubMed) when unsure, "
+                                      "especially whether a causal gene has been identified.",
+                      schema=SCHEMA, render=render, subject_type="mondo_disease", validate=check,
+                      model="claude-opus-5-5", effort="medium", max_tokens=12000,
+                      tools=[{"type": "web_search_20260209", "name": "web_search", "max_uses": 5}])
+CHECK_PER_CLASS = 25
+CHECK_SEED = 20261205
+CHECK_OUT = os.path.join(frame.REPO, "report", "audits", "disease_genetics_check.json")
 GENES_METHOD = "mondo_causal_gene@v1"
 
 DISEASES_SQL = """SELECT o.term_id AS mondo_id, o.label, left(o.definition, 600) AS definition
@@ -161,11 +176,50 @@ def classify(_args) -> None:
     print(f"items={len(it)} decided={len(decided)} classes={dict(Counter(o['class'] for _, _, o in decided))}")
 
 
+def check_sample(decided: dict[str, dict]) -> list[str]:
+    """CHECK_PER_CLASS diseases of each class of the first reading (decided: key -> output), seeded."""
+    rng = random.Random(CHECK_SEED)
+    by = {}
+    for k, o in sorted(decided.items()):
+        by.setdefault(o["class"], []).append(k)
+    return sorted(k for c in CLASSES for k in rng.sample(by.get(c, []), min(CHECK_PER_CLASS, len(by.get(c, [])))))
+
+
+def agreement(first: dict[str, str], second: dict[str, str]) -> dict:
+    """Overall agreement and Cohen's kappa of two readings (key -> class) over their shared keys, and per class of the
+    first reading the share the second confirmed and what it said instead."""
+    from sklearn.metrics import cohen_kappa_score
+    keys = sorted(set(first) & set(second))
+    a, b = [first[k] for k in keys], [second[k] for k in keys]
+    per = {c: {"n": sum(x == c for x in a),
+               "confirmed": sum(x == c and y == c for x, y in zip(a, b)) / max(1, sum(x == c for x in a)),
+               "instead": dict(Counter(y for x, y in zip(a, b) if x == c and y != c))} for c in CLASSES}
+    return {"n": len(keys), "agreement": sum(x == y for x, y in zip(a, b)) / len(keys),
+            "kappa": float(cohen_kappa_score(a, b)), "per_class": per}
+
+
+def check_run(_args) -> None:
+    it = items()
+    first = {k: o for k, o in zip(*[llm.latest_decisions(TASK.name, TASK.prompt_version)[c]
+                                   for c in ("key", "parsed_output")]) if k in it}
+    keys = check_sample(first)
+    run_id = llm.run(CHECK_TASK, {k: it[k] for k in keys})
+    second = {k: o["class"] for k, _, o in llm.decisions(run_id)}
+    out = {"task": CHECK_TASK.name, "model": CHECK_TASK.model, "run": str(run_id), "seed": CHECK_SEED,
+           "per_class": CHECK_PER_CLASS, **agreement({k: first[k]["class"] for k in keys}, second)}
+    os.makedirs(os.path.dirname(CHECK_OUT), exist_ok=True)
+    with open(CHECK_OUT, "w") as f:
+        json.dump(out, f, indent=1)
+    print(json.dumps({k: out[k] for k in ("n", "agreement", "kappa")}),
+          {c: round(v["confirmed"], 2) for c, v in out["per_class"].items()})
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(required=True)
     sub.add_parser("genes").set_defaults(fn=genes)
     sub.add_parser("classify").set_defaults(fn=classify)
+    sub.add_parser("check").set_defaults(fn=check_run)
     args = ap.parse_args()
     args.fn(args)
 
