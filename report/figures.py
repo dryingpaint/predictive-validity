@@ -1313,7 +1313,7 @@ def disease_landscape():
             text = f"{label}  {len(p):,} ({w:.0%})" if w >= 0.005 else f"{label}  {len(p):,} (<1%)"
             if w - g > LABEL_WIDTH * len(text) + 0.016:  # the label fits inside the bar beside the hatching
                 ax.text(x + g + 0.008, y, text, va="center", fontsize=journal.FLOOR,
-                        color="white" if color in dark else journal.INK)
+                        color=journal.INK)
             else:
                 small.append((text, color))
             values.append({"row": name, "segment": label, "terms": len(p), "genetic": int(p.genetic.sum())})
@@ -1380,7 +1380,7 @@ def genetic_cause():
             b.barh(-i, w, left=left, height=0.6, color=color, linewidth=0)
             if w >= 0.08:
                 b.text(left + w / 2, -i, f"{w:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
-                       color="white" if color in (journal.BLUE, journal.VERMILION, journal.GREEN) else journal.INK)
+                       color=journal.INK)
             left += w
         b.text(1.02, -i, f"{int(x.sum()):,}", va="center", fontsize=journal.FLOOR)
     b.set_yticks([-i for i in range(len(rows))], [GENETIC_ROWS[g] for g in rows])
@@ -1491,7 +1491,7 @@ def future_directions():
             c.barh(-i, w, left=left, height=0.62, color=color, linewidth=0)
             if w >= 0.07:
                 c.text(left + w / 2, -i, f"{w:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
-                       color="white" if color in (journal.BLUE, journal.VERMILION, journal.GREEN) else journal.INK)
+                       color=journal.INK)
             left += w
         c.text(1.01, -i, f"{int(x.sum()):,}", va="center", fontsize=journal.FLOOR)
     c.set_yticks([-i for i in range(len(rows))], [names[g] for g in rows])
