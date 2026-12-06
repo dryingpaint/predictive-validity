@@ -1,9 +1,16 @@
 """Whether a disease has a defined genetic cause: MONDO's curated causal genes, and for every disease drugs were tried
 for, its genetic architecture.
 
-    python -m pipeline.disease_genetics genes      # MONDO release -> preclin.mondo_causal_gene
+    python -m pipeline.disease_genetics genes      # MONDO release -> preclin.mondo_causal_gene, preclin.mondo_subset
+    python -m pipeline.disease_genetics curated    # OMIM, HPO and Orphanet -> preclin.curated_disease_genetics
     python -m pipeline.disease_genetics check      # a blind second reading (Opus, web search) of a seeded sample,
                                                    #   agreement per class -> report/audits/disease_genetics_check.json
+    python -m pipeline.disease_genetics check-orphan  # FDA orphan approvals mapped to MONDO, against the approvals
+                                                      #   the landscape counts -> report/audits/orphan_approvals_check.json
+    python -m pipeline.disease_genetics check-registries  # a seeded sample of never-tried monogenic diseases searched
+                                                          #   in every trial registry -> report/audits/registry_check.json
+    python -m pipeline.disease_genetics review-sheet  # a stratified sample for an expert's check ->
+                                                      #   report/audits/disease_genetics_review.csv
     python -m pipeline.disease_genetics classify   # LLM: genetic architecture of every MONDO disease (task
                                                    #   disease_genetic_cause; decisions only, read by
                                                    #   report.disease_landscape)
@@ -24,14 +31,31 @@ import os
 import random
 import re
 import urllib.request
-from collections import Counter
+import xml.etree.ElementTree as ET
+from collections import Counter, defaultdict
 
+import pandas as pd
 from psycopg2.extras import execute_values
 
 from pipeline import llm
 from report import frame
 
 MONDO_URL = "http://purl.obolibrary.org/obo/mondo.obo"
+# Curated sources of whether a disease's causal gene is known
+MIM2GENE_URL = "https://omim.org/static/omim/data/mim2gene.txt"
+HPO_GENES_URL = "http://purl.obolibrary.org/obo/hp/hpoa/genes_to_disease.txt"
+ORPHA_GENES_URL = "https://www.orphadata.com/data/xml/en_product6.xml"
+ORPHA_INHERITANCE_URL = "https://www.orphadata.com/data/xml/en_product9_ages.xml"
+# OMIM entry types (mim2gene, OMIM FAQ 1.3): phenotype is a # entry, molecular basis known; predominantly phenotypes
+# is a % entry or one without a prefix, Mendelian or suspected Mendelian with no gene identified
+OMIM_STATUS = {"phenotype": "gene_known", "predominantly phenotypes": "gene_unknown"}
+ORPHA_CAUSAL = ("Disease-causing germline mutation(s) in", "Disease-causing germline mutation(s) (loss of function) in",
+                "Disease-causing germline mutation(s) (gain of function) in")
+ORPHA_SUSCEPTIBILITY = ("Major susceptibility factor in",)
+MENDELIAN_INHERITANCE = ("Autosomal recessive", "Autosomal dominant", "X-linked recessive", "X-linked dominant",
+                         "Mitochondrial inheritance", "Semi-dominant", "Y-linked")
+XREFS_SQL = """SELECT term_id AS mondo_id, xref_id FROM preclin.ontology_xref
+               WHERE ontology = 'MONDO' AND equivalent AND (xref_id LIKE 'OMIM:%%' OR xref_id LIKE 'Orphanet:%%')"""
 RELATION = "has_material_basis_in_germline_mutation_in"
 GENE = re.compile(r"identifiers\.org/hgnc/(\d+)(?:\s*\{source=\"([^\"]+)\"\})?\s*!\s*(\S+)")
 # MONDO roots whose diseases are left out of classify: their causes are somatic (cancer) or a pathogen (infection);
@@ -114,39 +138,281 @@ ASSERTED_SQL = """SELECT x.term_id = g.mondo_id AS own, x.term_id, g.symbol
                   WHERE x.term_id = ANY(%s)"""
 
 
-def parse_obo(text: str) -> tuple[str, list[tuple[str, str, str, str | None]]]:
-    """The release (data-version) and (mondo_id, HGNC id, symbol, source) of every non-obsolete MONDO term's
-    has_material_basis_in_germline_mutation_in relationship."""
+def parse_obo(text: str) -> tuple[str, list[tuple[str, str, str, str | None]], list[tuple[str, str]]]:
+    """The release (data-version), the (mondo_id, HGNC id, symbol, source) of every non-obsolete MONDO term's
+    has_material_basis_in_germline_mutation_in relationship, and the (mondo_id, subset) of its subset lines."""
     release = next(line.split(": ", 1)[1].strip() for line in text.splitlines() if line.startswith("data-version:"))
-    rows, term, obsolete = [], None, False
+    rows, subsets, term, obsolete = [], [], None, False
     pending: list[tuple[str, str, str, str | None]] = []
+    pending_subsets: list[tuple[str, str]] = []
     for line in text.splitlines() + ["[Term]"]:
         if line.startswith("[Term]") or line.startswith("[Typedef]"):
             if term and not obsolete:
                 rows += pending
-            term, obsolete, pending = None, False, []
+                subsets += pending_subsets
+            term, obsolete, pending, pending_subsets = None, False, [], []
         elif line.startswith("id: "):
             term = line[4:].strip()
         elif line.startswith("is_obsolete: true"):
             obsolete = True
+        elif term and term.startswith("MONDO:") and line.startswith("subset: "):
+            pending_subsets.append((term, line.split()[1]))
         elif term and term.startswith("MONDO:") and line.startswith(f"relationship: {RELATION} "):
             m = GENE.search(line)
             if m:
                 pending.append((term, f"HGNC:{m.group(1)}", m.group(3), m.group(2)))
-    return release, sorted(set(rows))
+    return release, sorted(set(rows)), sorted(set(subsets))
 
 
 def genes(_args) -> None:
     with urllib.request.urlopen(MONDO_URL, timeout=600) as r:
-        release, rows = parse_obo(r.read().decode())
+        release, rows, subsets = parse_obo(r.read().decode())
     with llm.connect() as conn, conn.cursor() as cur:
         llm.record_method(cur, GENES_METHOD, "MONDO causal genes", __doc__, [MONDO_URL], {"relation": RELATION,
                                                                                         "release": release})
         cur.execute("DELETE FROM preclin.mondo_causal_gene")
         execute_values(cur, """INSERT INTO preclin.mondo_causal_gene (mondo_id, hgnc_id, symbol, source, mondo_release)
                                VALUES %s""", [(*r, release) for r in rows], page_size=5000)
+        cur.execute("DELETE FROM preclin.mondo_subset")
+        execute_values(cur, "INSERT INTO preclin.mondo_subset (mondo_id, subset, mondo_release) VALUES %s",
+                       [(*r, release) for r in subsets], page_size=10000)
         conn.commit()
-    print(f"release={release} rows={len(rows)} diseases={len({r[0] for r in rows})}")
+    print(f"release={release} rows={len(rows)} diseases={len({r[0] for r in rows})} subsets={len(subsets)}")
+
+
+def fetch(url: str) -> str:
+    with urllib.request.urlopen(url, timeout=600) as r:
+        return r.read().decode()
+
+
+def omim_entries(mim2gene: str, hpo_genes: str) -> dict[str, tuple[str, list[str]]]:
+    """OMIM:<n> -> (status, genes) for every phenotype entry: OMIM_STATUS from its mim2gene type, and for a phenotype
+    entry with only POLYGENIC HPO associations, susceptibility; genes are its MENDELIAN HPO genes (none for a phenotype
+    entry HPO links no Mendelian gene to, which report.disease_landscape reads with the model's class)."""
+    mendelian, polygenic = defaultdict(set), set()
+    for line in hpo_genes.splitlines()[1:]:
+        _, symbol, kind, disease, *_ = line.split("\t")
+        if kind == "MENDELIAN":
+            mendelian[disease].add(symbol)
+        elif kind == "POLYGENIC":
+            polygenic.add(disease)
+    out = {}
+    for line in mim2gene.splitlines():
+        if line.startswith("#") or not line.strip():
+            continue
+        number, kind = line.split("\t")[:2]
+        if kind not in OMIM_STATUS:
+            continue
+        key = f"OMIM:{number}"
+        status = OMIM_STATUS[kind]
+        if status == "gene_known" and key in polygenic and key not in mendelian:
+            status = "susceptibility"
+        out[key] = (status, sorted(mendelian.get(key, ())))
+    return out
+
+
+def orphanet_entries(genes_xml: str, inheritance_xml: str) -> dict[str, tuple[str, list[str], list[str]]]:
+    """Orphanet:<code> -> (status, genes, inheritance): causal germline genes assessed (gene_known), else a major
+    susceptibility factor (susceptibility), else a Mendelian inheritance with no causal gene (gene_unknown)."""
+    inheritance = {}
+    for d in ET.fromstring(inheritance_xml).iter("Disorder"):
+        inheritance[d.findtext("OrphaCode")] = sorted({t.findtext("Name") for t in d.iter("TypeOfInheritance")})
+    causal, susceptible = defaultdict(set), set()
+    for d in ET.fromstring(genes_xml).iter("Disorder"):
+        code = d.findtext("OrphaCode")
+        for a in d.iter("DisorderGeneAssociation"):
+            kind = a.findtext("DisorderGeneAssociationType/Name")
+            if a.findtext("DisorderGeneAssociationStatus/Name") != "Assessed":
+                continue
+            if kind in ORPHA_CAUSAL:
+                causal[code].add(a.findtext("Gene/Symbol"))
+            elif kind in ORPHA_SUSCEPTIBILITY:
+                susceptible.add(code)
+    out = {}
+    for code in set(inheritance) | set(causal) | susceptible:
+        inh = inheritance.get(code, [])
+        if causal.get(code):
+            out[f"Orphanet:{code}"] = ("gene_known", sorted(causal[code]), inh)
+        elif code in susceptible:
+            out[f"Orphanet:{code}"] = ("susceptibility", [], inh)
+        elif set(inh) & set(MENDELIAN_INHERITANCE):
+            out[f"Orphanet:{code}"] = ("gene_unknown", [], inh)
+    return out
+
+
+def curated(_args) -> None:
+    mim2gene, hpo, orpha_genes, orpha_inh = (fetch(u) for u in (MIM2GENE_URL, HPO_GENES_URL, ORPHA_GENES_URL,
+                                                                ORPHA_INHERITANCE_URL))
+    generated = next((line.split(": ", 1)[1] for line in mim2gene.splitlines() if line.startswith("# Generated")), "")
+    orpha_date = re.search(r'date="([^"]+)"', orpha_genes[:500]).group(1)
+    release = f"mim2gene {generated}; HPO genes_to_disease; Orphanet {orpha_date}"
+    omim, orpha = omim_entries(mim2gene, hpo), orphanet_entries(orpha_genes, orpha_inh)
+    xrefs = frame.query(XREFS_SQL)
+    rows = []
+    for m, x in zip(xrefs.mondo_id, xrefs.xref_id):
+        if x in omim:
+            rows.append((m, "omim", x, omim[x][0], omim[x][1], [], release))
+        elif x in orpha:
+            rows.append((m, "orphanet", x, orpha[x][0], orpha[x][1], orpha[x][2], release))
+    with llm.connect() as conn, conn.cursor() as cur:
+        llm.record_method(cur, "curated_disease_genetics@v1", "Curated genetic status of each MONDO disease", __doc__,
+                          [MIM2GENE_URL, HPO_GENES_URL, ORPHA_GENES_URL, ORPHA_INHERITANCE_URL],
+                          {"release": release, "orphanet_causal": list(ORPHA_CAUSAL)})
+        cur.execute("DELETE FROM preclin.curated_disease_genetics")
+        execute_values(cur, """INSERT INTO preclin.curated_disease_genetics
+                                 (mondo_id, source, source_id, status, genes, inheritance, release) VALUES %s
+                               ON CONFLICT DO NOTHING""", rows, page_size=5000)
+        conn.commit()
+    print(f"release={release} rows={len(rows)} diseases={len({r[0] for r in rows})} "
+          f"by status={dict(Counter((r[1], r[3]) for r in rows))}")
+
+
+ORPHAN_URL = "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/OOPD_Results.cfm"
+ORPHAN_FORM = {"Product_name": "", "sponsor_name": "", "Designation": "", "Designation_Start_Date": "01/01/1983",
+               "Search_param": "EXCSTART", "Output_Format": "Excel", "Sort_order": "GENERIC_NAME",
+               "RecordsPerPage": "25", "newSearch": "Run Search"}
+ORPHAN_OUT = os.path.join(frame.REPO, "report", "audits", "orphan_approvals_check.json")
+APPROVED_SQL = """SELECT DISTINCT p.mondo_id FROM preclin.dev_program p JOIN preclin.dev_program_approval a
+                  USING (program_id) WHERE a.approved = 'yes'
+                  UNION SELECT mondo_id FROM preclin.label_indication"""
+
+
+def orphan_approvals() -> pd.DataFrame:
+    """Every FDA orphan designation with a marketing approval (the Orphan Drug Designations and Approvals database,
+    searched by approval date): generic name, designation, approved labelled indication and approval date."""
+    import urllib.parse
+    from io import StringIO
+    form = {**ORPHAN_FORM, "Designation_End_Date": pd.Timestamp.today().strftime("%m/%d/%Y")}
+    req = urllib.request.Request(ORPHAN_URL, data=urllib.parse.urlencode(form).encode(),
+                                 headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=600) as r:
+        t = pd.read_html(StringIO(r.read().decode()))[0]
+    t.columns = [str(c).strip() for c in t.columns]
+    return t[["Generic Name", "Orphan Designation", "Approved Labeled Indication", "Marketing Approval Date"]]
+
+
+def check_orphan(_args) -> None:
+    """Map each approved orphan designation to MONDO with the trial-condition mapper (pipeline.indications: the
+    same candidate retrieval, prompt and task), and report how many of the diseases they treat, outside cancer and
+    infection, the landscape already counts as having an approved drug."""
+    from pipeline.indications import TASK as MAP_TASK
+    from pipeline.indications import MondoIndex
+    o = orphan_approvals().drop_duplicates(["Orphan Designation"]).reset_index(drop=True)
+    with llm.connect() as conn, conn.cursor() as cur:
+        index = MondoIndex(cur)
+    names = list(o["Orphan Designation"].astype(str))
+    no_trials = {"n": 0, "first_year": None, "last_year": None, "median_year": None, "titles": []}
+    items = {f"orphan:{i}": {"name": n, "variants": [str(v)] if isinstance(v, str) else [], "trials": no_trials,
+                             "candidates": c}
+             for i, (n, v, c) in enumerate(zip(names, o["Approved Labeled Indication"], index.search(names)))}
+    mapped = {k: d["mondo_id"] for k, _, d in llm.decisions(llm.run(MAP_TASK, items)) if d["mondo_id"]}
+    o["mondo_id"] = [mapped.get(f"orphan:{i}") for i in range(len(o))]
+    apart = set(frame.query("""SELECT DISTINCT term_id AS mondo_id FROM preclin.ontology_ancestor
+                               WHERE ontology = 'MONDO' AND ancestor_id = ANY(%s)
+                               UNION SELECT mondo_id FROM preclin.mondo_bio_area WHERE bio_area = ANY(%s)""",
+                            (list(APART_ROOTS), list(APART_AREAS))).mondo_id)
+    ours = set(frame.query(APPROVED_SQL).mondo_id)
+    diseases = sorted({m for m in o.mondo_id.dropna() if m not in apart})
+    missed = [m for m in diseases if m not in ours]
+    labels = frame.query("SELECT term_id, label FROM preclin.ontology_term WHERE term_id = ANY(%s)",
+                         (missed,)).set_index("term_id").label
+    out = {"designations_approved": int(len(o)), "mapped": int(o.mondo_id.notna().sum()),
+           "diseases_outside_cancer_and_infection": len(diseases), "counted_approved": len(diseases) - len(missed),
+           "missed": len(missed), "missed_share": len(missed) / max(1, len(diseases)),
+           "missed_diseases": {m: labels.get(m) for m in missed}}
+    os.makedirs(os.path.dirname(ORPHAN_OUT), exist_ok=True)
+    with open(ORPHAN_OUT, "w") as f:
+        json.dump(out, f, indent=1)
+    print(json.dumps({k: v for k, v in out.items() if k != "missed_diseases"}))
+
+
+REGISTRY_SYSTEM = """You check whether any interventional drug or biologic trial has ever been registered for a rare disease, in any public trial registry.
+
+Search ClinicalTrials.gov, the EU Clinical Trials Register and CTIS, ISRCTN, ANZCTR, ChiCTR, JRCT, CTRI, DRKS and the WHO ICTRP portal, under the disease's name and its common synonyms. Count only an interventional trial of a drug, biologic, gene or cell therapy, or antisense or other nucleic-acid therapy, whose condition is this disease (or a group of diseases in which it is named). Natural-history, observational, diagnostic, dietary-only, device and surgical studies do not count.
+
+trials: each trial found, with its registry and identifier exactly as the registry shows it, and the URL you retrieved it from; at most five. found is true when trials is not empty. Judge only from pages you retrieved."""
+REGISTRY_SCHEMA = {"type": "object",
+                   "properties": {"found": {"type": "boolean"},
+                                  "trials": {"type": "array", "items": {
+                                      "type": "object", "additionalProperties": False,
+                                      "required": ["registry", "identifier", "url"],
+                                      "properties": {"registry": {"type": "string"}, "identifier": {"type": "string"},
+                                                     "url": {"type": "string"}}}}},
+                   "required": ["found", "trials"], "additionalProperties": False}
+
+
+def check_registry(_p: dict, out: dict) -> None:
+    if out["found"] != bool(out["trials"]):
+        raise ValueError("found disagrees with trials")
+    retrieved = set(out.get("retrieved_urls", []))
+    if any(t["url"] not in retrieved for t in out["trials"]):
+        raise ValueError("a trial URL was not retrieved")
+
+
+REGISTRY_TASK = llm.Task(name="disease_registry_check", prompt_version="v1", schema_version="v1",
+                         system=REGISTRY_SYSTEM, schema=REGISTRY_SCHEMA,
+                         render=lambda p: f"Disease: {p['disease']} ({p['mondo_id']})",
+                         subject_type="mondo_disease", validate=check_registry, model="claude-opus-5-5",
+                         effort="medium", max_tokens=12000,
+                         tools=[{"type": "web_search_20260209", "name": "web_search", "max_uses": 8},
+                                {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": 8}])
+REGISTRY_SAMPLE = 150
+REGISTRY_OUT = os.path.join(frame.REPO, "report", "audits", "registry_check.json")
+
+
+def check_registries(_args) -> None:
+    """Search every registry for a seeded sample of distinct monogenic diseases the landscape counts as never tried
+    (report.disease_landscape terms.csv), and report the share with a registered drug trial and where it is."""
+    t = pd.read_csv(os.path.join(frame.REPO, "report", "output", "disease_landscape", "terms.csv"))
+    pool = t[t.distinct & t.genetics.eq("monogenic") & t.family_status.eq("never_tried")]
+    sample = pool.sample(min(REGISTRY_SAMPLE, len(pool)), random_state=CHECK_SEED)
+    run_id = llm.run(REGISTRY_TASK, {m: {"mondo_id": m, "disease": label}
+                                     for m, label in zip(sample.mondo_id, sample.label)})
+    decided = {k: o for k, _, o in llm.decisions(run_id)}
+    found = {k: o for k, o in decided.items() if o["found"]}
+    where = Counter(tr["registry"] for o in found.values() for tr in o["trials"])
+    ctgov_only_elsewhere = sum(all("clinicaltrials.gov" not in tr["url"].lower() for tr in o["trials"])
+                               for o in found.values())
+    out = {"task": REGISTRY_TASK.name, "run": str(run_id), "seed": CHECK_SEED, "pool": int(len(pool)),
+           "sampled": int(len(sample)), "decided": len(decided), "with_trial": len(found),
+           "with_trial_share": len(found) / max(1, len(decided)), "only_outside_clinicaltrials_gov":
+               ctgov_only_elsewhere, "registries": dict(where),
+           "found": {k: [f"{tr['registry']} {tr['identifier']}" for tr in o["trials"]] for k, o in found.items()}}
+    with open(REGISTRY_OUT, "w") as f:
+        json.dump(out, f, indent=1)
+    print(json.dumps({k: v for k, v in out.items() if k != "found"}))
+
+
+# Distinct diseases per class in the expert's sample, more where the classification is least certain
+REVIEW_PER_CLASS = {"mendelian_gene_unknown": 20, "mendelian_heterogeneous": 20, "complex": 15,
+                    "complex_with_monogenic_forms": 15, "acquired": 15, "monogenic": 15}
+REVIEW_OUT = os.path.join(frame.REPO, "report", "audits", "disease_genetics_review.csv")
+
+
+def review_sheet(_args) -> None:
+    """A seeded, stratified sample of distinct diseases (report.disease_landscape terms.csv) with what decided each
+    class: the curated records, the model's class and reason, and blank columns for an expert's class and note."""
+    t = pd.read_csv(os.path.join(frame.REPO, "report", "output", "disease_landscape", "terms.csv"))
+    t = t[t.distinct]
+    sample = pd.concat([t[t.genetics.eq(c)].sample(min(n, int(t.genetics.eq(c).sum())), random_state=CHECK_SEED)
+                        for c, n in REVIEW_PER_CLASS.items()])
+    ids = list(sample.mondo_id)
+    cur = frame.query("""SELECT mondo_id, string_agg(source_id || ' ' || status ||
+                                CASE WHEN cardinality(genes) > 0 THEN ' (' || array_to_string(genes, ', ') || ')'
+                                     ELSE '' END, '; ') AS curated
+                         FROM preclin.curated_disease_genetics WHERE mondo_id = ANY(%s) GROUP BY 1""", (ids,))
+    defs = frame.query("SELECT term_id AS mondo_id, left(definition, 400) AS definition FROM preclin.ontology_term "
+                       "WHERE ontology = 'MONDO' AND term_id = ANY(%s)", (ids,))
+    d = llm.latest_decisions(TASK.name, TASK.prompt_version)
+    d = d[d.key.isin(ids)]
+    model = pd.DataFrame({"mondo_id": d.key, "model_class": d.parsed_output.map(lambda o: o["class"]),
+                          "model_genes": d.parsed_output.map(lambda o: ", ".join(o["genes"])),
+                          "model_reason": d.parsed_output.map(lambda o: o["reason"])})
+    out = (sample[["mondo_id", "label", "genetics", "basis"]].rename(columns={"label": "disease", "genetics": "class"})
+           .merge(defs, on="mondo_id", how="left").merge(cur, on="mondo_id", how="left")
+           .merge(model, on="mondo_id", how="left").assign(expert_class="", expert_note=""))
+    out.to_csv(REVIEW_OUT, index=False)
+    print(f"{len(out)} diseases -> {REVIEW_OUT}")
 
 
 def items() -> dict[str, dict]:
@@ -218,8 +484,12 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(required=True)
     sub.add_parser("genes").set_defaults(fn=genes)
+    sub.add_parser("curated").set_defaults(fn=curated)
     sub.add_parser("classify").set_defaults(fn=classify)
     sub.add_parser("check").set_defaults(fn=check_run)
+    sub.add_parser("check-orphan").set_defaults(fn=check_orphan)
+    sub.add_parser("check-registries").set_defaults(fn=check_registries)
+    sub.add_parser("review-sheet").set_defaults(fn=review_sheet)
     args = ap.parse_args()
     args.fn(args)
 

@@ -27,8 +27,9 @@ Genetics (GENETICS), the first that applies:
   mendelian_gene_unknown (Mendelian, no causal gene identified), complex_with_monogenic_forms (mostly not
   single-gene, with rare monogenic forms), complex (no recognised monogenic form), acquired (a non-germline cause) or
   grouping (a category of several diseases);
-- without a validated decision: monogenic when MONDO asserts its causal gene (preclin.mondo_causal_gene), else
-  unclassified.
+- curated sources take precedence over it (basis curated, curated_class): OMIM, the Human Phenotype Ontology and
+  Orphanet (preclin.curated_disease_genetics) and MONDO's causal genes (preclin.mondo_causal_gene) decide whether a
+  disease's causal gene is known, unknown, or it is a susceptibility; the model decides the rest (basis model).
 genetic: a defined genetic cause, monogenic or mendelian_heterogeneous.
 
 Drug kinds, per program on a classified term (programs.csv): its modality grouped (MODALITY_GROUP) and what its drug
@@ -41,6 +42,10 @@ one target); different_patients (unsolved, and a second-pathway drug keeps most 
 the first: different patients need different single targets); cant_tell (unsolved, with at least two approved
 pathways, and the crossover and combination evidence cannot tell, or there is none); one_pathway (unsolved, with at
 most one approved pathway: there is no second pathway to switch to, so the question cannot be asked).
+
+Grouping: a term MONDO marks as a disease grouping (GROUPING_SUBSETS) is a grouping whatever else is known of it.
+Distinct diseases (distinct): a term that does not fold into an ancestor Orphanet places at the level of a single
+disorder, or for a common class into an ancestor of its own class, so subtypes fold into the disease they belong to; its family_status is the furthest status it or any subtype of its class reached.
 
 Writes report/output/disease_landscape/: terms.csv (one row per term), counts.csv, programs.csv, drug_kinds.csv
 (programs and approvals by genetics and modality group or mechanism), genetic_drugs.csv (each disease with a defined
@@ -109,14 +114,97 @@ def targets(outcome: str, why: str | None) -> str | None:
     return None
 
 
-def genetics(t: pd.DataFrame) -> pd.Series:
-    """GENETICS of each term (t: mondo_id, tried)."""
+CURATED_SQL = """SELECT mondo_id, status, genes FROM preclin.curated_disease_genetics
+                 UNION ALL SELECT mondo_id, 'gene_known', ARRAY[symbol] FROM preclin.mondo_causal_gene"""
+MENDELIAN = ("monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown")
+
+
+COMMON = ("complex", "complex_with_monogenic_forms", "acquired")
+SUBSET_SQL = "SELECT mondo_id, subset FROM preclin.mondo_subset WHERE subset = ANY(%s)"
+GROUPING_SUBSETS = ("disease_grouping", "ordo_group_of_disorders")  # MONDO's marks of a category of diseases
+DISORDER_SUBSET = "ordo_disorder"  # Orphanet's level of a single disorder, into which its subtypes fold
+DESCENDANTS_SQL = "SELECT ancestor_id AS mondo_id, term_id AS descendant FROM preclin.ontology_ancestor WHERE ontology = 'MONDO'"
+
+
+def curated_class(statuses: set[str], genes: set[str], subtype_genes: set[str], model: str | None) -> str | None:
+    """The class curated sources give a disease, or None where they say nothing. statuses and genes: the disease's
+    own curated records (CURATED_SQL); subtype_genes: the known genes of its MONDO subtypes. A known gene, its own
+    or its subtypes', makes it monogenic, or mendelian_heterogeneous with several genes (unless the model reads a
+    common disease with rare monogenic forms or a grouping term). A record of a Mendelian form with the gene unknown
+    makes it mendelian_gene_unknown, unless the model reads a common or acquired disease: the record is then of a
+    rare familial form, not of the disease. A susceptibility alone makes it complex unless the model reads it as
+    another common or acquired class."""
+    known = genes if "gene_known" in statuses else subtype_genes
+    if known or "gene_known" in statuses:
+        if model in COMMON:
+            # a curated gene is a rare monogenic form of a common or acquired disease; a molecular-basis record with
+            # no gene leaves the model's class
+            return "complex_with_monogenic_forms" if known else model
+        if len(known) <= 1:
+            return "monogenic"
+        return model if model in ("complex_with_monogenic_forms", "grouping") else "mendelian_heterogeneous"
+    if "gene_unknown" in statuses:
+        return model if model in COMMON + ("grouping",) else "mendelian_gene_unknown"
+    if "susceptibility" in statuses:
+        return model if model in COMMON else "complex"
+    return None
+
+
+def genetics(t: pd.DataFrame) -> pd.DataFrame:
+    """GENETICS of each term (t: mondo_id) and its basis: curated where OMIM, HPO, Orphanet or MONDO's causal genes
+    say anything about it or its subtypes (curated_class), else the class pipeline.disease_genetics classify gave it
+    (model)."""
     apart = set(frame.query(APART_SQL, (list(APART_ROOTS), list(APART_AREAS))).mondo_id)
+    groupings = set(frame.query(SUBSET_SQL, (list(GROUPING_SUBSETS),)).mondo_id)
     d = llm.latest_decisions(TASK.name, TASK.prompt_version)
-    classes = {k: o["class"] for k, o in zip(d.key, d.parsed_output)}
-    causal = set(frame.query(CAUSAL_SQL).mondo_id)
-    return pd.Series(["cancer_or_infection" if m in apart else classes[m] if m in classes else
-                      "monogenic" if m in causal else "unclassified" for m in t.mondo_id], index=t.index)
+    model = {k: o["class"] for k, o in zip(d.key, d.parsed_output)}
+    c = frame.query(CURATED_SQL)
+    statuses = c.groupby("mondo_id").status.apply(set)
+    known = c[c.status.eq("gene_known")]
+    genes = known.groupby("mondo_id").genes.apply(lambda g: {x for gs in g for x in gs})
+    desc = frame.query(DESCENDANTS_SQL)
+    desc = desc[desc.descendant.isin(genes.index)]
+    subtype = desc.assign(g=desc.descendant.map(genes)).groupby("mondo_id").g.apply(
+        lambda gs: set().union(*gs))
+    out = []
+    for m in t.mondo_id:
+        if m in apart:
+            out.append(("cancer_or_infection", "apart"))
+            continue
+        if m in groupings:
+            out.append(("grouping", "curated"))
+            continue
+        cur = curated_class(statuses.get(m, set()), genes.get(m, set()), subtype.get(m, set()), model.get(m))
+        out.append((cur, "curated") if cur else (model.get(m, "unclassified"), "model" if m in model else "none"))
+    return pd.DataFrame(out, columns=["genetics", "basis"], index=t.index)
+
+
+STATUS_RANK = {"never_tried": 0, "tried_not_approved": 1, "approved_not_judged": 2, "unsolved": 2,
+               "solved_stacking": 3, "solved_one_drug": 3}
+COUNTED = ("monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown", "complex_with_monogenic_forms", "complex",
+           "acquired")
+
+
+def distinct(t: pd.DataFrame) -> pd.DataFrame:
+    """t with distinct and family_status. A term of a COUNTED class folds into each MONDO ancestor of a counted class
+    that Orphanet places at the level of a single disorder (DISORDER_SUBSET), and a term of a common class (complex,
+    complex with monogenic forms, acquired) also into ancestors of its own class; a term that folds into none is a
+    distinct disease. family_status is the furthest status (STATUS_RANK) the term or any term folded into it reached,
+    so a disease whose subtype has an approved drug counts as approved."""
+    cls = t.set_index("mondo_id").genetics
+    ids = set(t.loc[t.genetics.isin(COUNTED), "mondo_id"])
+    disorders = set(frame.query(SUBSET_SQL, ([DISORDER_SUBSET],)).mondo_id) & ids
+    anc = frame.query(DESCENDANTS_SQL).rename(columns={"mondo_id": "ancestor", "descendant": "term"})
+    anc = anc[anc.term.isin(ids) & anc.ancestor.isin(ids)]
+    tc, ac = anc.term.map(cls), anc.ancestor.map(cls)
+    anc = anc[anc.ancestor.isin(disorders) | (tc.eq(ac) & tc.isin(COMMON))]
+    rank = t.set_index("mondo_id").status.map(STATUS_RANK)
+    best = rank.copy()
+    reached = anc.assign(r=anc.term.map(rank)).groupby("ancestor").r.max()
+    best.loc[reached.index] = pd.concat([best.loc[reached.index], reached], axis=1).max(axis=1)
+    by_rank = {0: "never_tried", 1: "tried_not_approved", 2: "approved", 3: "solved"}
+    return t.assign(distinct=t.mondo_id.isin(ids - set(anc.term)),
+                    family_status=t.mondo_id.map(best).map(by_rank))
 
 
 def mechanism(actions: set[str]) -> str:
@@ -147,7 +235,7 @@ def terms() -> pd.DataFrame:
     t = frame.query(TERMS_SQL, (NON_HUMAN_ROOT,))
     progs = frame.query(PROGRAMS_SQL).set_index("mondo_id").approved
     t["tried"] = t.mondo_id.isin(progs.index)
-    t["genetics"] = genetics(t)
+    t[["genetics", "basis"]] = genetics(t)
     t["genetic"] = t.genetics.isin(DEFINED)
     labelled = set(frame.query(LABELLED_SQL).mondo_id)
     t["approved"] = t.mondo_id.map(progs).fillna(False).astype(bool) | t.mondo_id.isin(labelled)
@@ -163,7 +251,7 @@ def terms() -> pd.DataFrame:
                    "tried_not_approved" if tr else "never_tried"
                    for o, a, tr in zip(t.outcome, t.approved, t.tried)]
     t["tried"] = t.tried | t.status.ne("never_tried")
-    return t
+    return distinct(t)
 
 
 def main() -> None:
