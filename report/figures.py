@@ -1019,7 +1019,7 @@ def target_origin_share():
 # The trend, outlook and funnel figures are drawn in the journal style of report.style (issue #213)
 TREND_MIN_TARGETS = 60  # origins drawn in the trend charts: at least this many targets across the window
 # Okabe-Ito colour of each broad category of the evidence list (pipeline.target_origin.ORIGIN_KIND)
-ORIGIN_CATEGORY_OKABE = {"human_genetics": journal.BLUE, "in_vitro": journal.ORANGE, "animals": journal.GREEN,
+ORIGIN_CATEGORY_OKABE = {"human_genetics": journal.BLACK, "in_vitro": journal.ORANGE, "animals": journal.GREEN,
                          "human": journal.PURPLE}
 # Names short enough for 8 pt labels at column width
 SHORT_NAMES = {"human_genetics": "Human genetics", "tumour_genetics": "Tumour genetics",
@@ -1068,12 +1068,12 @@ def trend_origins(t: pd.DataFrame) -> list[str]:
 
 def origin_lines(t: pd.DataFrame, value: str, ax, label_gap: float) -> None:
     """One line per origin of trend_origins over the years of `t` (report.target_origin.trend_by_year): human
-    genetics in blue, the rest in neutral grey, each labelled in black at its end."""
+    genetics in black, the rest in neutral grey, each labelled in black at its end."""
     ends = []
     for origin in trend_origins(t):
         r = t[t.origin.eq(origin)].sort_values("year")
         lead = origin == "human_genetics"
-        ax.plot(r.year, r[value], color=journal.BLUE if lead else journal.NEUTRAL, linewidth=1.75 if lead else 1.0,
+        ax.plot(r.year, r[value], color=journal.BLACK if lead else journal.NEUTRAL, linewidth=1.75 if lead else 1.0,
                 marker="o", markersize=2.5, zorder=3 if lead else 2)
         ends.append((float(r[value].iloc[-1]), origin))
     last = int(t.year.max())
@@ -1091,35 +1091,16 @@ def trend_values(name: str) -> str:
     return os.path.join(FIG, name)
 
 
-@styled
-def target_origin_trend():
-    """New targets per year of first Phase 2 or 3 entry, by origin (report.target_origin.trend_by_year)."""
-    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
-    fig, ax = journal.figure("double", 75 * journal.MM)
-    origin_lines(t, "targets", ax, 4.2)
-    ax.set_ylabel("New targets")
-    journal.save(fig, trend_values("target_origin_trend"), t[["origin", "year", "targets"]])
-
-
-@styled
-def target_origin_cumulative():
-    """Targets that went on to an approved drug for the disease within the trend's follow-up, summed over the years
-    of first entry, by origin (report.target_origin.trend_by_year)."""
-    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
-    years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
-    fig, ax = journal.figure("double", 75 * journal.MM)
-    origin_lines(t, "cumulative_approved", ax, 2.6)
-    ax.set_ylabel(f"Targets approved within {years} years, summed")
-    journal.save(fig, trend_values("target_origin_cumulative"), t[["origin", "year", "cumulative_approved"]])
-
-
 def yield_bars(t: pd.DataFrame, ax, years: int) -> None:
     """Per origin with at least TREND_MIN_TARGETS targets, the share approved within `years` (period all), with its
     95% range and count; bars in the origin's category colour, most often approved at the top."""
     a = t[t.period.eq("all") & t.targets.ge(TREND_MIN_TARGETS)].sort_values("approved_share")
     for i, r in enumerate(a.itertuples()):
-        ax.barh(i, r.approved_share * 100, height=0.65, color=origin_okabe(r.origin))
-        ax.plot([r.lo * 100, r.hi * 100], [i, i], color=journal.INK, linewidth=0.75)
+        color, share = origin_okabe(r.origin), r.approved_share * 100
+        ax.barh(i, share, height=0.65, color=color)
+        inside = "white" if color == journal.BLACK else journal.INK  # the range stays visible across a black bar
+        ax.plot([r.lo * 100, min(r.hi * 100, share)], [i, i], color=inside, linewidth=0.75)
+        ax.plot([share, r.hi * 100], [i, i], color=journal.INK, linewidth=0.75)
         ax.text(r.hi * 100 + 0.6, i, f"{r.approved_share:.0%} ({r.approved} of {r.targets})", va="center",
                 fontsize=journal.FLOOR)
     ax.set_yticks(range(len(a)), [SHORT_NAMES.get(o, o) for o in a.origin])
@@ -1133,13 +1114,22 @@ def yield_bars(t: pd.DataFrame, ax, years: int) -> None:
 
 @styled
 def target_origin_yield():
-    """target_origin's yield bars alone (yield_bars)."""
+    """Two panels: (a) each origin's share of targets approved within the trend's follow-up (yield_bars); (b) those
+    approvals summed over the years of first entry (report.target_origin.trend_by_year)."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend.csv"))
+    by_year = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
     years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
-    fig, ax = journal.figure("single", 80 * journal.MM)
-    yield_bars(t, ax, years)
-    journal.save(fig, trend_values("target_origin_yield"),
-               t[t.period.eq("all")][["origin", "targets", "approved", "approved_share", "lo", "hi"]])
+    fig, (a, b) = journal.figure("double", 80 * journal.MM, ncols=2, width_ratios=[1, 1.15])
+    yield_bars(t, a, years)
+    origin_lines(by_year, "cumulative_approved", b, 2.6)
+    b.set_ylabel(f"Targets approved within {years} years, summed")
+    b.set_xticks(sorted(by_year.year.unique())[::4])
+    journal.panel(a, "a", x=-0.75)
+    journal.panel(b, "b", x=-0.15)
+    values = pd.concat([t[t.period.eq("all")][["origin", "targets", "approved", "approved_share", "lo", "hi"]]
+                        .assign(panel="a"),
+                        by_year[["origin", "year", "cumulative_approved"]].assign(panel="b")], ignore_index=True)
+    journal.save(fig, trend_values("target_origin_yield"), values)
 
 
 # Where panel a's labels sit where points crowd: origin -> (x offset in targets, y offset in points, alignment)
@@ -1643,8 +1633,6 @@ def main():
         target_origin_by_area()
     if os.path.exists(os.path.join(OUT, "target_origin", "route_contrasts.csv")):
         target_origin_routes()
-    if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend.csv")):
-        target_origin_yield()
     if os.path.exists(os.path.join(OUT, "disease_landscape", "terms.csv")):
         disease_landscape()
     if os.path.exists(os.path.join(OUT, "disease_landscape", "drug_kinds.csv")):
@@ -1654,8 +1642,7 @@ def main():
     if os.path.exists(os.path.join(OUT, "disease_funnel", "funnel.csv")):
         disease_funnel()
     if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv")):
-        target_origin_trend()
-        target_origin_cumulative()
+        target_origin_yield()
         if os.path.exists(os.path.join(OUT, "single_target", "universe.csv")):
             target_supply()
 
