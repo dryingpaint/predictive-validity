@@ -1,0 +1,742 @@
+{
+ "task": "china_registry_match",
+ "run": "5d6c637a-6053-47ba-91c1-02f3459fee92",
+ "seed": 20261206,
+ "years": [
+  2020,
+  2021,
+  2022
+ ],
+ "sample": 150,
+ "late_days": 90,
+ "drug_kind": {
+  "novel": 85,
+  "approved_elsewhere": 50,
+  "tcm": 9,
+  "biosimilar_or_generic": 6
+ },
+ "groups": {
+  "all": {
+   "twin_on_ctgov": {
+    "n": 150,
+    "k": 115,
+    "share": 0.767,
+    "ci95": [
+     0.693,
+     0.827
+    ]
+   },
+   "program_on_ctgov": {
+    "n": 150,
+    "k": 128,
+    "share": 0.853,
+    "ci95": [
+     0.788,
+     0.901
+    ]
+   },
+   "program_in_ours": {
+    "n": 150,
+    "k": 117,
+    "share": 0.78,
+    "ci95": [
+     0.707,
+     0.839
+    ]
+   },
+   "late_of_visible": {
+    "n": 117,
+    "k": 3,
+    "share": 0.026,
+    "ci95": [
+     0.009,
+     0.073
+    ]
+   },
+   "median_lag_days_of_late": 473.5
+  },
+  "applicant_china": {
+   "twin_on_ctgov": {
+    "n": 114,
+    "k": 79,
+    "share": 0.693,
+    "ci95": [
+     0.603,
+     0.77
+    ]
+   },
+   "program_on_ctgov": {
+    "n": 114,
+    "k": 92,
+    "share": 0.807,
+    "ci95": [
+     0.725,
+     0.869
+    ]
+   },
+   "program_in_ours": {
+    "n": 114,
+    "k": 81,
+    "share": 0.711,
+    "ci95": [
+     0.621,
+     0.786
+    ]
+   },
+   "late_of_visible": {
+    "n": 81,
+    "k": 2,
+    "share": 0.025,
+    "ci95": [
+     0.007,
+     0.086
+    ]
+   },
+   "median_lag_days_of_late": 473.5
+  },
+  "applicant_foreign": {
+   "twin_on_ctgov": {
+    "n": 36,
+    "k": 36,
+    "share": 1.0,
+    "ci95": [
+     0.904,
+     1.0
+    ]
+   },
+   "program_on_ctgov": {
+    "n": 36,
+    "k": 36,
+    "share": 1.0,
+    "ci95": [
+     0.904,
+     1.0
+    ]
+   },
+   "program_in_ours": {
+    "n": 36,
+    "k": 36,
+    "share": 1.0,
+    "ci95": [
+     0.904,
+     1.0
+    ]
+   },
+   "late_of_visible": {
+    "n": 36,
+    "k": 1,
+    "share": 0.028,
+    "ci95": [
+     0.005,
+     0.142
+    ]
+   },
+   "median_lag_days_of_late": NaN
+  },
+  "domestic_trial": {
+   "twin_on_ctgov": {
+    "n": 117,
+    "k": 83,
+    "share": 0.709,
+    "ci95": [
+     0.622,
+     0.784
+    ]
+   },
+   "program_on_ctgov": {
+    "n": 117,
+    "k": 95,
+    "share": 0.812,
+    "ci95": [
+     0.732,
+     0.872
+    ]
+   },
+   "program_in_ours": {
+    "n": 117,
+    "k": 85,
+    "share": 0.726,
+    "ci95": [
+     0.639,
+     0.799
+    ]
+   },
+   "late_of_visible": {
+    "n": 85,
+    "k": 3,
+    "share": 0.035,
+    "ci95": [
+     0.012,
+     0.099
+    ]
+   },
+   "median_lag_days_of_late": 473.5
+  },
+  "international_trial": {
+   "twin_on_ctgov": {
+    "n": 33,
+    "k": 32,
+    "share": 0.97,
+    "ci95": [
+     0.847,
+     0.995
+    ]
+   },
+   "program_on_ctgov": {
+    "n": 33,
+    "k": 33,
+    "share": 1.0,
+    "ci95": [
+     0.896,
+     1.0
+    ]
+   },
+   "program_in_ours": {
+    "n": 33,
+    "k": 32,
+    "share": 0.97,
+    "ci95": [
+     0.847,
+     0.995
+    ]
+   },
+   "late_of_visible": {
+    "n": 32,
+    "k": 0,
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.107
+    ]
+   },
+   "median_lag_days_of_late": null
+  },
+  "novel_drug": {
+   "twin_on_ctgov": {
+    "n": 85,
+    "k": 71,
+    "share": 0.835,
+    "ci95": [
+     0.742,
+     0.899
+    ]
+   },
+   "program_on_ctgov": {
+    "n": 85,
+    "k": 79,
+    "share": 0.929,
+    "ci95": [
+     0.854,
+     0.967
+    ]
+   },
+   "program_in_ours": {
+    "n": 85,
+    "k": 73,
+    "share": 0.859,
+    "ci95": [
+     0.769,
+     0.917
+    ]
+   },
+   "late_of_visible": {
+    "n": 73,
+    "k": 3,
+    "share": 0.041,
+    "ci95": [
+     0.014,
+     0.114
+    ]
+   },
+   "median_lag_days_of_late": 473.5
+  },
+  "novel_drug_china_applicant": {
+   "twin_on_ctgov": {
+    "n": 70,
+    "k": 56,
+    "share": 0.8,
+    "ci95": [
+     0.692,
+     0.877
+    ]
+   },
+   "program_on_ctgov": {
+    "n": 70,
+    "k": 64,
+    "share": 0.914,
+    "ci95": [
+     0.825,
+     0.96
+    ]
+   },
+   "program_in_ours": {
+    "n": 70,
+    "k": 58,
+    "share": 0.829,
+    "ci95": [
+     0.724,
+     0.899
+    ]
+   },
+   "late_of_visible": {
+    "n": 58,
+    "k": 2,
+    "share": 0.034,
+    "ci95": [
+     0.01,
+     0.117
+    ]
+   },
+   "median_lag_days_of_late": 473.5
+  },
+  "year_2020": {
+   "twin_on_ctgov": {
+    "n": 48,
+    "k": 35,
+    "share": 0.729,
+    "ci95": [
+     0.59,
+     0.834
+    ]
+   },
+   "program_on_ctgov": {
+    "n": 48,
+    "k": 40,
+    "share": 0.833,
+    "ci95": [
+     0.704,
+     0.913
+    ]
+   },
+   "program_in_ours": {
+    "n": 48,
+    "k": 38,
+    "share": 0.792,
+    "ci95": [
+     0.657,
+     0.883
+    ]
+   },
+   "late_of_visible": {
+    "n": 38,
+    "k": 2,
+    "share": 0.053,
+    "ci95": [
+     0.015,
+     0.173
+    ]
+   },
+   "median_lag_days_of_late": 111.0
+  },
+  "year_2021": {
+   "twin_on_ctgov": {
+    "n": 54,
+    "k": 44,
+    "share": 0.815,
+    "ci95": [
+     0.692,
+     0.896
+    ]
+   },
+   "program_on_ctgov": {
+    "n": 54,
+    "k": 47,
+    "share": 0.87,
+    "ci95": [
+     0.756,
+     0.936
+    ]
+   },
+   "program_in_ours": {
+    "n": 54,
+    "k": 39,
+    "share": 0.722,
+    "ci95": [
+     0.591,
+     0.824
+    ]
+   },
+   "late_of_visible": {
+    "n": 39,
+    "k": 1,
+    "share": 0.026,
+    "ci95": [
+     0.005,
+     0.132
+    ]
+   },
+   "median_lag_days_of_late": 836.0
+  },
+  "year_2022": {
+   "twin_on_ctgov": {
+    "n": 48,
+    "k": 36,
+    "share": 0.75,
+    "ci95": [
+     0.612,
+     0.851
+    ]
+   },
+   "program_on_ctgov": {
+    "n": 48,
+    "k": 41,
+    "share": 0.854,
+    "ci95": [
+     0.728,
+     0.928
+    ]
+   },
+   "program_in_ours": {
+    "n": 48,
+    "k": 40,
+    "share": 0.833,
+    "ci95": [
+     0.704,
+     0.913
+    ]
+   },
+   "late_of_visible": {
+    "n": 40,
+    "k": 0,
+    "share": 0.0,
+    "ci95": [
+     -0.0,
+     0.088
+    ]
+   },
+   "median_lag_days_of_late": null
+  }
+ },
+ "where_by_kind": {
+  "approved_elsewhere|china": {
+   "cde_only": 5,
+   "ctgov_not_our_programs": 3,
+   "our_programs": 21
+  },
+  "approved_elsewhere|foreign": {
+   "cde_only": 0,
+   "ctgov_not_our_programs": 0,
+   "our_programs": 21
+  },
+  "biosimilar_or_generic|china": {
+   "cde_only": 3,
+   "ctgov_not_our_programs": 1,
+   "our_programs": 2
+  },
+  "novel|china": {
+   "cde_only": 6,
+   "ctgov_not_our_programs": 6,
+   "our_programs": 58
+  },
+  "novel|foreign": {
+   "cde_only": 0,
+   "ctgov_not_our_programs": 0,
+   "our_programs": 15
+  },
+  "tcm|china": {
+   "cde_only": 8,
+   "ctgov_not_our_programs": 1,
+   "our_programs": 0
+  }
+ },
+ "not_visible": [
+  {
+   "reg_no": "CTR20211976",
+   "drug_en": "SHR1459 (BTK inhibitor, also known as TG-1701)",
+   "indication_en": "Primary membranous nephropathy",
+   "drug_kind": "novel",
+   "applicant_china": true,
+   "where": "ctgov_not_our_programs",
+   "twin_nct": "NCT05136456"
+  },
+  {
+   "reg_no": "CTR20200966",
+   "drug_en": "Tanreqing Oral Liquid",
+   "indication_en": "Moderate-to-severe common cold (wind-heat invading the lung syndrome)",
+   "drug_kind": "tcm",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20200182",
+   "drug_en": "Phentolamine mesylate (OraVerse-type injection)",
+   "indication_en": "Reversal of soft-tissue (lip and tongue) local anesthesia after dental procedures using a local anesthetic with a vasoconstrictor",
+   "drug_kind": "approved_elsewhere",
+   "applicant_china": true,
+   "where": "ctgov_not_our_programs",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20200756",
+   "drug_en": "Dexketoprofen sustained-release patch (25 mg/70 cm2)",
+   "indication_en": "Knee osteoarthritis pain",
+   "drug_kind": "approved_elsewhere",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20222770",
+   "drug_en": "Amoxicillin sodium and clavulanate potassium for injection (7:1)",
+   "indication_en": "Acute uncomplicated pyelonephritis",
+   "drug_kind": "approved_elsewhere",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20210477",
+   "drug_en": "Yangxue Qingnao Pills (Yangxue Qingnao Wan, YXQNW)",
+   "indication_en": "Mild to moderate Alzheimer's disease",
+   "drug_kind": "tcm",
+   "applicant_china": true,
+   "where": "ctgov_not_our_programs",
+   "twin_nct": "NCT04780399"
+  },
+  {
+   "reg_no": "CTR20201077",
+   "drug_en": "Freeze-dried Group ACYW135 Meningococcal Conjugate Vaccine (MCV4)",
+   "indication_en": "Prevention of invasive meningococcal disease caused by Neisseria meningitidis serogroups A, C, Y and W135, including epidemic cerebrospinal meningitis and septicemia",
+   "drug_kind": "novel",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20201569",
+   "drug_en": "Acetaminophen (paracetamol) injection",
+   "indication_en": "Postoperative pain (adjunct to morphine analgesia); mild-to-moderate pain and fever",
+   "drug_kind": "approved_elsewhere",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20211312",
+   "drug_en": "Supaglutide (efsubaglutide alfa, YN011)",
+   "indication_en": "Type 2 diabetes mellitus inadequately controlled on metformin",
+   "drug_kind": "novel",
+   "applicant_china": true,
+   "where": "ctgov_not_our_programs",
+   "twin_nct": "NCT04998032"
+  },
+  {
+   "reg_no": "CTR20223049",
+   "drug_en": "TQC3403 (umeclidinium bromide and vilanterol trifenatate inhalation powder)",
+   "indication_en": "Chronic obstructive pulmonary disease (COPD), maintenance treatment",
+   "drug_kind": "biosimilar_or_generic",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20201558",
+   "drug_en": "Tianagliflozin",
+   "indication_en": "Type 2 diabetes mellitus",
+   "drug_kind": "novel",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20212043",
+   "drug_en": "Beclomethasone dipropionate inhalation aerosol (HFA pMDI; generic of Qvar)",
+   "indication_en": "Bronchial asthma (adults)",
+   "drug_kind": "biosimilar_or_generic",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20222921",
+   "drug_en": "Butaselen (BS1801)",
+   "indication_en": "Fibrosing interstitial lung disease (F-ILD)",
+   "drug_kind": "novel",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20201657",
+   "drug_en": "ACT001 (dimethylaminomicheliolide, DMAMCL)",
+   "indication_en": "Brain metastases from solid tumors (e.g., non-small cell lung cancer, breast cancer, hepatocellular carcinoma, melanoma), treated together with radiotherapy",
+   "drug_kind": "novel",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20200407",
+   "drug_en": "MW032 (denosumab biosimilar, recombinant fully human anti-RANKL monoclonal antibody)",
+   "indication_en": "Prevention of skeletal-related events in patients with bone metastases from solid tumors",
+   "drug_kind": "biosimilar_or_generic",
+   "applicant_china": true,
+   "where": "ctgov_not_our_programs",
+   "twin_nct": "NCT04812509"
+  },
+  {
+   "reg_no": "CTR20211936",
+   "drug_en": "6MW3211 (anti-CD47/PD-L1 bispecific antibody)",
+   "indication_en": "Advanced malignant neoplasms (solid tumors and lymphoma)",
+   "drug_kind": "novel",
+   "applicant_china": true,
+   "where": "ctgov_not_our_programs",
+   "twin_nct": "NCT05048160"
+  },
+  {
+   "reg_no": "CTR20212375",
+   "drug_en": "IMM2902",
+   "indication_en": "HER2-expressing advanced solid tumors",
+   "drug_kind": "novel",
+   "applicant_china": true,
+   "where": "ctgov_not_our_programs",
+   "twin_nct": "NCT05805956"
+  },
+  {
+   "reg_no": "CTR20200531",
+   "drug_en": "RX108",
+   "indication_en": "Recurrent or metastatic squamous cell carcinoma of the head and neck (SCCHN)",
+   "drug_kind": "novel",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20213082",
+   "drug_en": "Shenqi Pingheng Capsule",
+   "indication_en": "Non-proliferative diabetic retinopathy (TCM syndrome: qi and yin deficiency with collateral blood stasis)",
+   "drug_kind": "tcm",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20220096",
+   "drug_en": "Qinghouyan Lozenges (Qing Hou Yan Han Pian)",
+   "indication_en": "Acute pharyngitis (lung-heat and yin-deficiency syndrome)",
+   "drug_kind": "tcm",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20210216",
+   "drug_en": "Compound Rongzhu Granules (Fufang Rongzhu Keli)",
+   "indication_en": "Functional constipation in the elderly (spleen-kidney yang deficiency syndrome)",
+   "drug_kind": "tcm",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20200406",
+   "drug_en": "Amitriptyline oxalate tablets",
+   "indication_en": "Chronic prostatitis/chronic pelvic pain syndrome (CP/CPPS)",
+   "drug_kind": "approved_elsewhere",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20212004",
+   "drug_en": "Toripalimab (JS001)",
+   "indication_en": "Hepatocellular carcinoma (adjuvant therapy after radical resection, high risk of recurrence)",
+   "drug_kind": "approved_elsewhere",
+   "applicant_china": true,
+   "where": "ctgov_not_our_programs",
+   "twin_nct": "NCT03859128"
+  },
+  {
+   "reg_no": "CTR20213024",
+   "drug_en": "18F-Alfatide (18F-AlF-NOTA-PRGD2)",
+   "indication_en": "Diagnosis of lymph node metastasis in non-small cell lung cancer (PET-CT imaging)",
+   "drug_kind": "novel",
+   "applicant_china": true,
+   "where": "ctgov_not_our_programs",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20211296",
+   "drug_en": "Danzhi Qing'e Tablet (Danzhi Qing'e Pian)",
+   "indication_en": "Female menopausal syndrome (kidney deficiency syndrome)",
+   "drug_kind": "tcm",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20213088",
+   "drug_en": "Compound lisinopril tablets (fixed-dose combination containing lisinopril)",
+   "indication_en": "Mild-to-moderate essential hypertension",
+   "drug_kind": "approved_elsewhere",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20222962",
+   "drug_en": "Semaglutide biosimilar (Livzon)",
+   "indication_en": "Type 2 diabetes mellitus",
+   "drug_kind": "biosimilar_or_generic",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20212835",
+   "drug_en": "Capsule of alkaloids from the leaf of Alstonia scholaris (CALAS; Alstonia scholaris leaf total alkaloids capsule)",
+   "indication_en": "Post-infectious cough (wind-heat stagnating in the lung syndrome)",
+   "drug_kind": "tcm",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20220546",
+   "drug_en": "Vaginal Quadruple Lactobacillus Live Capsules (four-strain live Lactobacillus vaginal capsule)",
+   "indication_en": "Bacterial vaginosis",
+   "drug_kind": "novel",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20210087",
+   "drug_en": "Bailing Tongfengxiao Granules",
+   "indication_en": "Acute gouty arthritis (damp-heat and blood stasis syndrome)",
+   "drug_kind": "tcm",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20222475",
+   "drug_en": "Jimu Granules (Loropetalum chinense granules)",
+   "indication_en": "Chronic non-atrophic gastritis with erosion",
+   "drug_kind": "tcm",
+   "applicant_china": true,
+   "where": "cde_only",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20221102",
+   "drug_en": "ET-26 (methoxyethyl etomidate hydrochloride, ET-26-HCl)",
+   "indication_en": "Induction of general anesthesia in adults undergoing elective surgery",
+   "drug_kind": "novel",
+   "applicant_china": true,
+   "where": "ctgov_not_our_programs",
+   "twin_nct": NaN
+  },
+  {
+   "reg_no": "CTR20210217",
+   "drug_en": "Sodium Fluoride F-18 Injection (18F-NaF)",
+   "indication_en": "Bone metastases of malignant tumors (PET bone imaging)",
+   "drug_kind": "approved_elsewhere",
+   "applicant_china": true,
+   "where": "ctgov_not_our_programs",
+   "twin_nct": "NCT05614518"
+  }
+ ],
+ "built": "2026-12-06"
+}
