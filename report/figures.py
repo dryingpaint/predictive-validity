@@ -1414,6 +1414,7 @@ DIRECTIONS = [
     ("acquired", "Acquired", "Targets come from the course of injury",
      "Mechanism read from patients; clinical observation"),
 ]
+MIN_MECHANISM_PROGRAMS = 100  # classes with fewer drug programs are left out of the mechanism panel
 MAP_STATUS = [("Never tried", ("never_tried",), journal.LIGHT), ("Tried, none approved", ("tried_not_approved",),
               journal.NEUTRAL), ("FDA-approved drug", ("approved",), journal.SKY), ("Solved", ("solved",), journal.BLUE)]
 
@@ -1476,6 +1477,8 @@ def future_directions():
     mech = k[k.by.eq("mechanism") & k.genetics.isin(rows)]
     mech = mech.assign(kind=mech.kind.map(MECHANISM_GROUP)).groupby(["genetics", "kind"], as_index=False)[
         ["programs", "approved"]].sum()
+    shown = mech.groupby("genetics").programs.sum()
+    rows = [g for g in rows if shown.get(g, 0) >= MIN_MECHANISM_PROGRAMS]
     for i, g in enumerate(rows):
         x = mech[mech.genetics.eq(g)].set_index("kind").programs
         left = 0.0
