@@ -1413,6 +1413,10 @@ DIRECTIONS = [
      "Human causal evidence at scale (biobank sequencing, protein genetics, human perturbation); patient stratification"),
     ("acquired", "Acquired", "Targets come from the course of injury",
      "Mechanism read from patients; clinical observation"),
+    ("cancer", "Cancer", "Resistance and heterogeneity of the tumour",
+     "Combinations matched to the tumour's genetics"),
+    ("infectious", "Infectious disease", "Resistance and the economics of antimicrobials",
+     "New antimicrobial classes, vaccines and incentives"),
 ]
 MIN_MECHANISM_PROGRAMS = 100  # classes with fewer drug programs are left out of the mechanism panel
 MAP_STATUS = [("Never tried", ("never_tried",), journal.LIGHT), ("Tried, none approved", ("tried_not_approved",),
