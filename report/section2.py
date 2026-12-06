@@ -129,6 +129,32 @@ def relative_success(rows: pd.DataFrame, feature: str) -> dict:
             "rs_lo": float(lo), "rs_hi": float(hi)}
 
 
+def pair_rows(rows: pd.DataFrame, feature: str) -> pd.DataFrame:
+    """Phase rows of target-indication pairs (primary-target set x disease) counted as Minikel et al. 2024 count
+    them, for relative_success: a pair's highest phase is the furthest any of its programs got, it is in a phase's
+    cohort when one of its programs entered that phase or an earlier one, it advanced when it got further, and a pair
+    still in the phase counts as not advancing. A pair has the line when any of its programs had it."""
+    r = rows.assign(pair=rows.target + "|" + rows.mondo_id,
+                    reach=np.where(rows.event == "advanced", rows.phase + 1, rows.phase))
+    top = r.groupby("pair").agg(reach=("reach", "max"), low=("phase", "min"), target=("target", "first"),
+                                **{feature: (feature, "max")}).reset_index()
+    return pd.concat([top[(top.low <= ph) & (top.reach >= ph)].assign(
+        phase=ph, event=lambda p: np.where(p.reach > ph, "advanced", "suspended")) for ph in (1, 2, 3)],
+        ignore_index=True).rename(columns={"pair": "program_id"})
+
+
+def by_pair(rows: pd.DataFrame) -> dict:
+    """Relative success of human genetics on target-indication pairs (pair_rows), as of entry and known by 2026, and
+    the programs per pair with and without it, which is what separates the pair estimate from the program one."""
+    per_pair = rows.assign(pair=rows.target + "|" + rows.mondo_id).groupby("pair") \
+        .agg(programs=("program_id", "nunique"), supported=(GENETICS, "max"))
+    return {"rs": relative_success(pair_rows(rows, GENETICS), GENETICS),
+            "rs_untimed": relative_success(pair_rows(rows, "g3_untimed"), "g3_untimed"),
+            "n_pairs": len(per_pair),
+            "programs_per_pair_with": float(per_pair[per_pair.supported > 0].programs.mean()),
+            "programs_per_pair_without": float(per_pair[per_pair.supported == 0].programs.mean())}
+
+
 def strength(rows: pd.DataFrame) -> pd.DataFrame:
     """LOA by the strength of human genetic support (STRENGTH_BANDS); 95% intervals resample targets."""
     band = rows[STRENGTH]
@@ -378,6 +404,7 @@ def main() -> None:
                "n_targets": n_genes(data.target),
                "evidence_coverage_ph1": {f: float((data[data.phase == 1][f] > 0).mean()) for f in FEATURES},
                "rs": keyed(rs, "feature"), "rs_untimed": keyed(untimed, "feature"),
+               "pairs": by_pair(scoped(data, GENETICS)),
                "adjusted_rr": keyed(adj, "feature", "phase"), "joint_rr": keyed(joint, "feature", "phase"),
                "dose": keyed(dose, "band"), "prediction": keyed(metrics, "split", "features"),
                "ablation": keyed(ablation, "feature"), "n_prediction": int(len(cohort)),
