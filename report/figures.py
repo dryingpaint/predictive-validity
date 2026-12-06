@@ -1334,7 +1334,7 @@ def disease_landscape():
     journal.save(fig, trend_values("disease_landscape"), pd.DataFrame(values))
 
 
-GENETIC_ROWS = {"monogenic": "Monogenic", "mendelian_heterogeneous": "Mendelian, several genes",
+GENETIC_ROWS = {"chromosomal": "Chromosomal", "monogenic": "Monogenic", "mendelian_heterogeneous": "Mendelian, several genes",
                 "complex_with_monogenic_forms": "Complex, rare monogenic forms", "complex": "Complex",
                 "acquired": "Acquired"}
 MECHANISM_COLORS = {"replaces the missing product": journal.BLUE, "acts on a target": journal.VERMILION,
@@ -1399,6 +1399,8 @@ def genetic_cause():
 
 # The classes of the disease map, in the order the outlook figure draws them: (genetics, row name, bottleneck, need)
 DIRECTIONS = [
+    ("chromosomal", "Chromosomal", "Many genes change dose at once",
+     "Diagnosis and screening; treatment of the dosage effects; gene-dosage approaches"),
     ("mendelian_gene_unknown", "Mendelian, gene unknown", "The cause is not known",
      "Genome and long-read sequencing of families; patient RNA sequencing; case matching across centres"),
     ("monogenic", "Monogenic", "Modality, delivery and very small markets, not the target",
@@ -1412,9 +1414,9 @@ DIRECTIONS = [
     ("acquired", "Acquired", "Targets come from the course of injury",
      "Mechanism read from patients; clinical observation"),
 ]
+MIN_MECHANISM_PROGRAMS = 100  # classes with fewer drug programs are left out of the mechanism panel
 MAP_STATUS = [("Never tried", ("never_tried",), journal.LIGHT), ("Tried, none approved", ("tried_not_approved",),
-              journal.NEUTRAL), ("FDA-approved drug", ("approved_not_judged", "unsolved"), journal.SKY),
-              ("Solved", ("solved_one_drug", "solved_stacking"), journal.BLUE)]
+              journal.NEUTRAL), ("FDA-approved drug", ("approved",), journal.SKY), ("Solved", ("solved",), journal.BLUE)]
 
 
 def origin_scatter(ax, t: pd.DataFrame, years: int) -> pd.DataFrame:
@@ -1442,18 +1444,19 @@ def origin_scatter(ax, t: pd.DataFrame, years: int) -> pd.DataFrame:
 
 @styled
 def future_directions():
-    """The disease map. (a) Every human disease outside cancer and infection with a genetic class
-    (report.disease_landscape), one bar per class split by how far drugs have got, with its diseases and the share
-    ever tried; (b) what the drugs tried for each class do (drug_kinds, mechanism), with the programs at right."""
+    """The disease map. (a) Every distinct human disease outside cancer and infection with a genetic class
+    (report.disease_landscape, distinct), one bar per class split by how far drugs have got with it or any of its
+    subtypes (family_status), with its diseases and the share ever tried; (b) what the drugs tried for each class do (drug_kinds, mechanism), with the programs at right."""
     t = pd.read_csv(os.path.join(OUT, "disease_landscape", "terms.csv"))
     k = pd.read_csv(os.path.join(OUT, "disease_landscape", "drug_kinds.csv"))
     fig, (a, c) = journal.figure("double", 150 * journal.MM, nrows=2, gridspec_kw={"height_ratios": [1, 1]})
     rows = [g for g, *_ in DIRECTIONS]
     names = {g: n for g, n, *_ in DIRECTIONS}
     values = []
-    top = max(int(t.genetics.eq(g).sum()) for g in rows)
+    top = max(int((t.genetics.eq(g) & t.distinct).sum()) for g in rows)
+    t = t[t.distinct]
     for i, g in enumerate(rows):
-        s_ = t[t.genetics.eq(g)].status
+        s_ = t[t.genetics.eq(g)].family_status
         left = 0
         for label, statuses, color in MAP_STATUS:
             v = int(s_.isin(statuses).sum())
@@ -1468,12 +1471,14 @@ def future_directions():
     a.tick_params(axis="y", length=0)
     a.spines["left"].set_visible(False)
     a.set_xlim(0, top * 1.3)
-    a.set_xlabel("Human diseases (MONDO)")
+    a.set_xlabel("Distinct human diseases (MONDO, subtypes folded into their disease)")
     a.legend(handles=[matplotlib.patches.Patch(color=col, label=lab) for lab, _, col in MAP_STATUS],
              loc="upper left", bbox_to_anchor=(0, -0.2), ncols=4, fontsize=journal.FLOOR, handlelength=1.0)
     mech = k[k.by.eq("mechanism") & k.genetics.isin(rows)]
     mech = mech.assign(kind=mech.kind.map(MECHANISM_GROUP)).groupby(["genetics", "kind"], as_index=False)[
         ["programs", "approved"]].sum()
+    shown = mech.groupby("genetics").programs.sum()
+    rows = [g for g in rows if shown.get(g, 0) >= MIN_MECHANISM_PROGRAMS]
     for i, g in enumerate(rows):
         x = mech[mech.genetics.eq(g)].set_index("kind").programs
         left = 0.0
