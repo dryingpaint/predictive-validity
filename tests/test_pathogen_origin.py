@@ -1,7 +1,7 @@
 import pandas as pd
 import pytest
 
-from pipeline.pathogen_origin import canonical_names, outcome, pathogen_pairs, target_key, validate_label
+from pipeline.pathogen_origin import canonical_names, outcome, pathogen_molecules, target_key, validate_label
 
 
 def test_an_organisms_spellings_of_one_molecule_share_a_key():
@@ -11,16 +11,15 @@ def test_an_organisms_spellings_of_one_molecule_share_a_key():
     assert keys == {"hiv 1 | envelope glycoprotein gp120"}
 
 
-def test_a_pair_is_validated_at_entry_only_by_an_approval_before_its_first_entry():
+def test_a_molecule_is_established_only_by_an_approval_before_its_first_entry_for_any_disease():
     programs = pd.DataFrame({"target_key": ["k", "k", "j"], "organism": ["o"] * 3, "molecule": ["m"] * 3,
-                             "program_id": [1, 2, 3], "moiety_id": [10, 11, 12], "mondo_id": ["D", "D", "D"],
-                             "approved": ["yes", "no", "yes"],
-                             "first_approval_date": pd.to_datetime(["2009-01-01", None, "2015-01-01"]),
-                             "date_basis": ["dated", "none", "dated"]})
-    entry = pd.DataFrame({"program_id": [1, 2, 3], "entry": pd.to_datetime(["2006-01-01", "2012-01-01", "2010-01-01"])})
-    p = pathogen_pairs(programs, entry).set_index("target_key")
-    assert p.at["k", "programs"] == 2 and p.at["k", "first_entry"] == pd.Timestamp("2006-01-01")
-    assert not p.at["k", "validated_at_entry"] and not p.at["j", "validated_at_entry"]
+                             "program_id": [1, 2, 3], "moiety_id": [10, 11, 12], "mondo_id": ["D", "E", "D"]})
+    entry = pd.DataFrame({"program_id": [1, 2, 3], "entry": pd.to_datetime(["2012-01-01", "2006-01-01", "2010-01-01"])})
+    approvals = pd.DataFrame({"target_key": ["k", "j"], "first_fda_approval": pd.to_datetime(["2001-05-01", "2015-01-01"])})
+    m = pathogen_molecules(programs, entry, approvals).set_index("target_key")
+    assert m.at["k", "programs"] == 2 and m.at["k", "first_entry"] == pd.Timestamp("2006-01-01")
+    assert m.at["k", "first_mondo_id"] == "E" and m.at["k", "first_moiety_id"] == 11
+    assert m.at["k", "established_at_entry"] and not m.at["j", "established_at_entry"]
 
 
 def test_a_check_supports_a_label_only_when_every_field_holds():
@@ -39,10 +38,9 @@ def test_a_label_may_cite_only_retrieved_sources_dated_before_the_cutoff():
         validate_label({"cutoff_year": 2010}, {**good, "retrieved_urls": []})
 
 
-def test_an_earlier_approval_on_the_target_validates_a_later_pair_even_when_its_program_never_entered():
-    programs = pd.DataFrame({"target_key": ["k", "k"], "organism": ["o"] * 2, "molecule": ["m"] * 2,
-                             "program_id": [1, 2], "moiety_id": [10, 11], "mondo_id": ["D", "D"],
-                             "approved": ["yes", "no"], "first_approval_date": pd.to_datetime([None, None]),
-                             "date_basis": ["before_letters", "none"]})
-    entry = pd.DataFrame({"program_id": [2], "entry": pd.to_datetime(["2012-01-01"])})
-    assert bool(pathogen_pairs(programs, entry).validated_at_entry.iloc[0])
+def test_a_molecule_no_approved_drug_acted_on_is_not_established():
+    programs = pd.DataFrame({"target_key": ["k"], "organism": ["o"], "molecule": ["m"], "program_id": [1],
+                             "moiety_id": [10], "mondo_id": ["D"]})
+    entry = pd.DataFrame({"program_id": [1], "entry": pd.to_datetime(["2012-01-01"])})
+    empty = pd.DataFrame({"target_key": pd.Series(dtype=str), "first_fda_approval": pd.Series(dtype="datetime64[ns]")})
+    assert not bool(pathogen_molecules(programs, entry, empty).established_at_entry.iloc[0])
