@@ -1492,8 +1492,9 @@ def future_directions():
 
 @styled
 def burden_map():
-    """The disease map weighted by burden (report.disease_burden). (a) Each class's DALYs, split by how far drugs have
-    got with its distinct diseases (status.csv, MAP_STATUS); (b) what the drugs tried for each class act on, each
+    """The disease map weighted by burden (report.disease_burden). (a) The DALYs of all classes together, then of each
+    class, as shares by how far drugs have got with its distinct diseases (status.csv, MAP_STATUS), each distinct
+    disease carrying its estimated share of its WHO cause; (b) what the drugs tried for each class act on, each
     program weighted by the DALYs it carries (roles.csv, ROLE_COLORS). Classes in the outlook figure's order, disease
     groupings last in (b)."""
     st = pd.read_csv(os.path.join(OUT, "disease_burden", "status.csv"))
@@ -1501,20 +1502,26 @@ def burden_map():
     names = {g: n for g, n, *_ in DIRECTIONS} | {"grouping": "Disease groupings"}
     fig, (a, b) = journal.figure("double", 150 * journal.MM, nrows=2)
     rows = [g for g, *_ in DIRECTIONS]
-    top = st[st.genetics.isin(rows)].groupby("genetics").dalys.sum().max() / 1e6
-    for i, g in enumerate(rows):
-        x = st[st.genetics.eq(g)].set_index("family_status").dalys / 1e6
-        left = 0.0
+    shown = st[st.genetics.isin(rows)]
+    bars = [("All diseases", shown.groupby("family_status").dalys.sum() / 1e6, 0.0)]
+    bars += [(names[g], shown[shown.genetics.eq(g)].set_index("family_status").dalys / 1e6, -1.4 - i)
+             for i, g in enumerate(rows)]
+    for label, x, y in bars:
+        total, left = float(x.sum()), 0.0
         for _, statuses, color in MAP_STATUS:
-            v = float(x.reindex(list(statuses)).fillna(0).sum())
-            a.barh(-i, v, left=left, height=0.62, color=color, linewidth=0)
-            left += v
-        tried = left - float(x.get("never_tried", 0))
-        a.text(left + top * 0.01, -i, f"{left:,.0f} ({tried / left:.0%} in tried diseases)" if left else "0",
-               va="center", fontsize=journal.FLOOR)
-    a.set_yticks([-i for i in range(len(rows))], [names[g] for g in rows])
-    a.set_xlim(0, top * 1.35)
-    a.set_xlabel("DALYs, millions (2021): each distinct disease's estimated share of its WHO cause")
+            w = float(x.reindex(list(statuses)).fillna(0).sum()) / total
+            a.barh(y, w, left=left, height=0.62, color=color, linewidth=0)
+            if w >= 0.07:
+                a.text(left + w / 2, y, f"{w:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
+                       color=journal.INK)
+            left += w
+        a.text(1.01, y, f"{total:,.0f}", va="center", fontsize=journal.FLOOR)
+    a.set_yticks([y for *_, y in bars], [label for label, *_ in bars])
+    a.get_yticklabels()[0].set_fontweight("bold")
+    a.axhline(-0.7, color=journal.NEUTRAL, linewidth=0.5)
+    a.set_xlim(0, 1)
+    a.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    a.set_xlabel("Share of DALYs, by how far drugs have got (DALYs at right, millions, 2021)")
     a.legend(handles=[matplotlib.patches.Patch(color=col, label=lab) for lab, _, col in MAP_STATUS],
              loc="upper left", bbox_to_anchor=(0, -0.2), ncols=4, fontsize=journal.FLOOR, handlelength=1.0)
     rows = [g for g in [*rows, "grouping"] if g in r.index and r.loc[g, "dalys"] >= 1e6]
