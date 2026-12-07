@@ -170,6 +170,6 @@ def draw_families(rates: pd.DataFrame, out: str) -> None:
     ax_b = fig.add_axes([0.72, 0.12, 0.19, 0.78])
     forest(ax_a, rates[rates.q == "efficacy"], "a  Efficacy: what a model's yes was worth", "Share of positive efficacy predictions the trial confirmed")
     forest(ax_b, rates[rates.q == "safety"], "b  Safety: how often the safety picture held", "Share of safety predictions that held in patients")
-    fig.text(0.5, 0.012, "Rates follow the classes each family served (family_rates_by_outcome.csv splits them). Intervals: 95 % cluster bootstrap over tiles. "
+    fig.text(0.5, 0.012, "Rates follow the classes each family served. Intervals: 95 % cluster bootstrap over tiles. "
              "Nothing here is a sensitivity.", fontsize=5, color=MUTED, ha="center", va="bottom")
     save(fig, out)
