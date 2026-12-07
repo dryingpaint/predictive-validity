@@ -1896,11 +1896,23 @@ ATLAS_EFFICACY = [("yes_held", "Said it would work, and it did", journal.BLUE),
                   ("contra", "Prediction failed in patients", journal.VERMILION),
                   ("retro", "Model published after the patient result", journal.NEUTRAL),
                   ("untested", "Never compared", journal.LIGHT)]
-# Model families drawn in panel b: at least this many compared efficacy tracks whose model said yes
-MIN_FAMILY_TRACKS = 8
-# Families whose systems are human: people, their cells or their genes
-HUMAN_FAMILIES = {"target_lof_genetics", "patient_material_ex_vivo", "donor_primary_human",
-                  "pharmacological_challenge_human", "allergen_challenge_human", "pharmacogenetic_stratification"}
+# Each atlas model family (analyses/model-system-atlas/lessons/families.py) under the kind of the evidence list it is
+# (pipeline.evidence_kinds), so panel b reads in the categories of the target-origin charts; a xenograft is a drug-like
+# change in an animal disease model; families with no kind on the list (drug exposure and toxicology) pool apart
+ATLAS_KIND = {"target_lof_genetics": "human_genetics", "pharmacogenetic_stratification": "human_genetics",
+              "pharmacological_challenge_human": "clinical_observation", "allergen_challenge_human": "clinical_observation",
+              "cross_indication": "clinical_observation", "expression_classifier": "diseased_tissue",
+              "patient_material_ex_vivo": "human_cell_perturbation", "donor_primary_human": "human_cell_perturbation",
+              "cell_line_assay": "cell_line_perturbation", "biochemical_assay": "cell_line_perturbation",
+              "target_knockout": "mouse_genetics", "humanised_mouse": "mouse_genetics",
+              **{f: "animal_model_pharmacology" for f in (
+                  "inflammatory_disease_model", "genetic_disease_model", "metabolic_disease_model", "xenograft_cell_line",
+                  "xenograft_pdx", "behaviour_cns_model", "syngeneic_tumour", "infected_or_chimeric_liver",
+                  "nonrodent_disease_model", "organ_pharmacology_animal", "gemm_tumour")},
+              **{f: "drug_properties" for f in ("tox_repeat_dose", "qsp_mechanistic", "pkpd_occupancy_animal",
+                                                "poppk_exposure_response")}}
+# Kinds drawn in panel b: at least this many compared efficacy tracks whose model said yes
+MIN_KIND_TRACKS = 8
 
 
 def efficacy_headlines() -> pd.DataFrame:
@@ -1922,16 +1934,16 @@ def efficacy_headlines() -> pd.DataFrame:
 def model_efficacy():
     """What the efficacy predictions of preclinical models were worth (the model-system atlas, analyses/model-system-
     atlas/lessons). (a) The efficacy headline of each disease-mechanism tile (efficacy_headlines), all tiles and by
-    whether the class has an FDA-approved drug for the disease; (b) per model family with at least MIN_FAMILY_TRACKS
-    compared efficacy tracks whose model said the drug would work (family_rates_by_outcome.csv, classes with and
-    without an approved drug pooled), the share that held in patients, with its Wilson 95% interval; human systems
-    marked in blue."""
+    whether the class has an FDA-approved drug for the disease; (b) per kind of the evidence list (ATLAS_KIND, under
+    the headings of FRAMEWORK_GROUPS) with at least MIN_KIND_TRACKS compared efficacy tracks whose model said the drug
+    would work (family_rates_by_outcome.csv, classes with and without an approved drug pooled), the share that held
+    in patients, with its Wilson 95% interval."""
     e = efficacy_headlines()
     f = pd.read_csv(os.path.join(ATLAS, "family_rates_by_outcome.csv"))
-    f = f[f.q.eq("efficacy")].groupby(["family", "label"], as_index=False)[["matched", "contra"]].sum()
-    f = f.assign(n=f.matched + f.contra)
-    f = f[f.n.ge(MIN_FAMILY_TRACKS)].assign(share=lambda x: x.matched / x.n).sort_values("share")
-    fig, (a, b) = journal.figure("double", 155 * journal.MM, nrows=2, height_ratios=[0.6, 1.4])
+    f = f[f.q.eq("efficacy")].assign(kind=lambda x: x.family.map(ATLAS_KIND))
+    k = f.groupby("kind")[["matched", "contra"]].sum().assign(n=lambda x: x.matched + x.contra)
+    k = k[k.n.ge(MIN_KIND_TRACKS)]
+    fig, (a, b) = journal.figure("double", 150 * journal.MM, nrows=2, height_ratios=[0.6, 1.3])
     values = []
     rows = [("All pairs", e), ("FDA-approved drug in the class", e[e.approved]),
             ("No FDA-approved drug yet", e[~e.approved])]
@@ -1955,19 +1967,34 @@ def model_efficacy():
     a.set_xlabel("Disease-mechanism pairs (number at right)")
     a.legend(handles=[matplotlib.patches.Patch(color=c, label=l) for _, l, c in ATLAS_EFFICACY], loc="upper left",
              bbox_to_anchor=(0, -0.42), ncols=2, fontsize=journal.FLOOR, frameon=False, handlelength=1.0)
-    for i, r in enumerate(f.itertuples()):
-        lo, hi = proportion_confint(r.matched, r.n, method="wilson")
-        color = journal.BLUE if r.family in HUMAN_FAMILIES else journal.INK
-        b.plot([lo, hi], [i, i], color=color, linewidth=1.0)
-        b.plot(r.share, i, "o", markersize=4, color=color)
-        b.text(1.03, i, f"{r.matched} of {r.n}", va="center", fontsize=journal.FLOOR)
-        values.append({"panel": "b", "family": r.family, "matched": r.matched, "tracks": r.n, "lo": lo, "hi": hi})
-    b.set_yticks(range(len(f)), list(f.label))
-    b.legend(handles=[matplotlib.lines.Line2D([], [], color=journal.BLUE, marker="o", markersize=4, linewidth=1.0,
-                                              label="People, their cells or their genes"),
-                      matplotlib.lines.Line2D([], [], color=journal.INK, marker="o", markersize=4, linewidth=1.0,
-                                              label="Animals or cell lines")],
-             loc="lower right", fontsize=journal.FLOOR, frameon=False)
+    groups = [*FRAMEWORK_GROUPS, ("Not on the evidence list", ("drug_properties",))]
+    names = {**SHORT_NAMES, "drug_properties": "Exposure, toxicology or modelling"}
+    y, ticks, labels, bold = 0.0, [], [], []
+    for title, kinds in groups:
+        shown = [x for x in kinds if x in k.index]
+        if not shown:
+            continue
+        ticks.append(y)
+        labels.append(title)
+        bold.append(True)
+        y -= 1
+        for kind in shown:
+            r = k.loc[kind]
+            lo, hi = proportion_confint(r.matched, r.n, method="wilson")
+            b.plot([lo, hi], [y, y], color=journal.INK, linewidth=1.0)
+            b.plot(r.matched / r.n, y, "o", markersize=4, color=journal.INK)
+            b.text(1.03, y, f"{int(r.matched)} of {int(r.n)}", va="center", fontsize=journal.FLOOR)
+            ticks.append(y)
+            labels.append(names.get(kind, kind))
+            bold.append(False)
+            values.append({"panel": "b", "kind": kind, "matched": int(r.matched), "tracks": int(r.n), "lo": lo,
+                           "hi": hi})
+            y -= 1
+        y -= 0.3
+    b.set_yticks(ticks, labels)
+    for tick, b_ in zip(b.get_yticklabels(), bold):
+        tick.set_fontweight("bold" if b_ else "normal")
+    b.set_ylim(y + 0.6, 0.6)
     b.tick_params(axis="y", length=0)
     b.spines["left"].set_visible(False)
     b.set_xlim(0, 1)
