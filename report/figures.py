@@ -2110,7 +2110,7 @@ def main():
             future_directions()
     if os.path.exists(os.path.join(ATLAS, "engagement_vs_efficacy.csv")):
         model_efficacy()
-    if os.path.exists(os.path.join(OUT, "disease_burden", "status.csv")) and os.path.exists(
+    if os.path.exists(os.path.join(OUT, "target_origin", "route_contrasts.csv")) and os.path.exists(
             os.path.join(OUT, "single_target", "universe.csv")):
         evidence_framework()
     if os.path.exists(os.path.join(OUT, "disease_funnel", "funnel.csv")):
