@@ -59,7 +59,8 @@ route_contrasts_by_area.csv), for strata with at least MIN_STRATUM_ENTRIES entri
 empty when it has too few exposed targets or no events in an arm.
 
 Writes report/output/target_origin/: by_origin.csv, tests.csv, origin_counts.csv, origin_by_area.csv,
-origin_by_period.csv, origin_trend.csv, origin_trend_by_year.csv, route_by_area.csv, route_by_period.csv, route_contrasts.csv,
+origin_by_period.csv, origin_trend.csv, origin_trend_by_year.csv, trend_targets.csv (the drug groups behind the
+trend, one row each with disease, origin, year and approval), route_by_area.csv, route_by_period.csv, route_contrasts.csv,
 route_contrasts_by_class.csv, route_contrasts_by_area.csv and numbers.json.
 """
 from __future__ import annotations
@@ -479,6 +480,7 @@ def main() -> None:
     _, origins_pairs = origin_counts(current)
     counts.to_csv(os.path.join(OUT, "origin_counts.csv"), index=False)
     tt = trend_targets(grouped[grouped.current], groups, Evidence(frame.programs()), frame.snapshot())
+    tt[["group", "mondo_id", "origin", "year", "approved"]].to_csv(os.path.join(OUT, "trend_targets.csv"), index=False)
     trends = trend(tt)
     trends.to_csv(os.path.join(OUT, "origin_trend.csv"), index=False)
     trend_by_year(tt).to_csv(os.path.join(OUT, "origin_trend_by_year.csv"), index=False)

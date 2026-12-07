@@ -13,7 +13,14 @@ share of its cause's DALYs (pipeline.disease_burden shares: the diseases a model
 take their estimated share, the rest an even part of what is left), and each class's DALYs are split by how far drugs
 have got with its diseases (family_status).
 
-Writes report/output/disease_burden/: status.csv (per genetics class and family_status: distinct diseases and
+Burden by how targets were chosen (origins.csv): each drug group of the target-origin trend
+(report.target_origin trend_targets.csv: targets first tested 2008-2019, with their origin and whether an approval
+followed within the trend's years) is placed on its distinct disease (the disease itself when distinct, else the
+smallest distinct disease above it), and per origin the DALYs of the distinct diseases its targets were tested in are
+summed, each disease once, with those where one of its targets led to an approval apart.
+
+Writes report/output/disease_burden/: origins.csv (per origin: distinct diseases and their DALYs, tested and with an
+approval), status.csv (per genetics class and family_status: distinct diseases and
 DALYs), roles.csv (per genetics class: DALYs carried, programs weighted, the
 DALY-weighted share of each target role, and the unweighted share for comparison), causes.csv (per GHE cause: DALYs,
 programs, the classes of its programs) and numbers.json.
@@ -27,9 +34,10 @@ import pandas as pd
 
 from pipeline.disease_burden import NONE, causes, cause_of, shares
 from report import frame
-from report.disease_landscape import OUT as LANDSCAPE, TARGET_ROLES
+from report.disease_landscape import DESCENDANTS_SQL, OUT as LANDSCAPE, TARGET_ROLES
 
 OUT = os.path.join(frame.REPO, "report", "output", "disease_burden")
+TREND_TARGETS = os.path.join(frame.REPO, "report", "output", "target_origin", "trend_targets.csv")
 ROLES = list(TARGET_ROLES.values())
 
 
@@ -57,6 +65,29 @@ def by_status(t: pd.DataFrame, c: pd.DataFrame) -> pd.DataFrame:
             .reset_index())
 
 
+def distinct_of(ids: set[str], distinct: set[str], descendants: pd.DataFrame) -> dict[str, str]:
+    """Each MONDO id in ids mapped to itself when distinct, else to the distinct ancestor with the fewest descendants
+    (descendants: mondo_id, descendant); ids under no distinct disease are left out."""
+    size = descendants.groupby("mondo_id").size()
+    anc = descendants[descendants.descendant.isin(ids - distinct) & descendants.mondo_id.isin(distinct)]
+    anc = anc.assign(size=anc.mondo_id.map(size)).sort_values("size")
+    return {**anc.drop_duplicates("descendant").set_index("descendant").mondo_id.to_dict(),
+            **{m: m for m in ids & distinct}}
+
+
+def by_origin(targets: pd.DataFrame, dalys: pd.Series) -> pd.DataFrame:
+    """targets (origin, disease, approved) and each distinct disease's DALYs: per origin, the distinct diseases its
+    targets were tested in and with an approval, and the DALYs of each, every disease counted once per origin."""
+    t = targets.dropna(subset=["disease"]).assign(dalys=lambda x: x.disease.map(dalys).fillna(0.0))
+    rows = []
+    for origin, g in t.groupby("origin"):
+        tested = g.drop_duplicates("disease")
+        won = g[g.approved.astype(bool)].drop_duplicates("disease")
+        rows.append({"origin": origin, "targets": len(g), "diseases": len(tested), "dalys": tested.dalys.sum(),
+                     "diseases_approved": len(won), "dalys_approved": won.dalys.sum()})
+    return pd.DataFrame(rows).sort_values("dalys", ascending=False)
+
+
 def main() -> None:
     os.makedirs(OUT, exist_ok=True)
     c = causes()
@@ -67,6 +98,12 @@ def main() -> None:
     t["code"] = t.code.fillna(NONE).astype(int)
     status = by_status(t, c)
     status.to_csv(os.path.join(OUT, "status.csv"), index=False)
+    dalys = t[t.code.ne(NONE)].merge(c[["code", "dalys"]], on="code").pipe(
+        lambda x: pd.Series((x.dalys * x.share).to_numpy(), index=x.mondo_id))
+    tt = pd.read_csv(TREND_TARGETS)
+    to_distinct = distinct_of(set(tt.mondo_id), set(t.mondo_id), frame.query(DESCENDANTS_SQL))
+    origins = by_origin(tt.assign(disease=tt.mondo_id.map(to_distinct)), dalys)
+    origins.to_csv(os.path.join(OUT, "origins.csv"), index=False)
     roles = weighted(p, c)
     roles.to_csv(os.path.join(OUT, "roles.csv"), index=False)
     reached = p[p.code.ne(NONE)].groupby("code").agg(programs=("program_id", "size"),
@@ -85,6 +122,8 @@ def main() -> None:
         json.dump(n, f, indent=1)
     print(status.pivot_table(index="genetics", columns="family_status", values="dalys", fill_value=0)
           .div(1e6).round(1).to_string())
+    print(origins.assign(dalys=origins.dalys / 1e6, dalys_approved=origins.dalys_approved / 1e6).round(1)
+          .to_string(index=False))
     print(roles.round(3).to_string(index=False))
     print(json.dumps({k: v for k, v in n.items() if k != "untouched_by_group"}, indent=1))
     print(untouched.sort_values("dalys", ascending=False).head(15)[["cause", "dalys"]].to_string(index=False))

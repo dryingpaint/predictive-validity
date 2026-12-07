@@ -73,3 +73,18 @@ def test_named_diseases_take_their_share_and_the_rest_is_spread_evenly(monkeypat
     s = disease_burden.shares().set_index("mondo_id").share
 
     assert s.round(6).to_dict() == {"common": 0.9, "rare1": 0.05, "rare2": 0.05, "alone": 1.0}
+
+
+def test_each_disease_counts_once_per_origin_and_approved_diseases_apart():
+    from report.disease_burden import by_origin, distinct_of
+    descendants = pd.DataFrame({"mondo_id": ["P", "P", "G"], "descendant": ["S", "P", "P"]})
+    to_distinct = distinct_of({"S", "P", "X"}, {"P"}, descendants)
+    assert to_distinct == {"S": "P", "P": "P"}
+    targets = pd.DataFrame({"origin": ["genetics", "genetics", "genetics", "tissue"],
+                            "disease": ["P", "P", "Q", None], "approved": [True, False, False, True]})
+
+    r = by_origin(targets, pd.Series({"P": 10.0, "Q": 5.0})).set_index("origin")
+
+    assert r.loc["genetics", ["targets", "diseases", "dalys", "diseases_approved", "dalys_approved"]].tolist() == \
+        [3, 2, 15.0, 1, 10.0]
+    assert "tissue" not in r.index

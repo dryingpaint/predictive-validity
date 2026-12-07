@@ -1492,15 +1492,20 @@ def future_directions():
 
 @styled
 def burden_map():
-    """The disease map weighted by burden (report.disease_burden). (a) The DALYs of all classes together, then of each
-    class, as shares by how far drugs have got with its distinct diseases (status.csv, MAP_STATUS), each distinct
-    disease carrying its estimated share of its WHO cause; (b) what the drugs tried for each class act on, each
-    program weighted by the DALYs it carries (roles.csv, ROLE_COLORS). Classes in the outlook figure's order, disease
-    groupings last in (b)."""
+    """The disease map weighted by burden, and how targets were chosen. (a) The DALYs of all classes together, then of
+    each class, as shares by how far drugs have got with its distinct diseases (report.disease_burden status.csv,
+    MAP_STATUS), each distinct disease carrying its estimated share of its WHO cause; (b) per origin, the DALYs of the
+    distinct diseases its targets first tested 2008-2019 were tested in, the part where one led to an approval within
+    the trend's years darker (origins.csv); (c) those targets summed over the years of first entry, by origin
+    (report.target_origin origin_trend_by_year, origin_lines)."""
     st = pd.read_csv(os.path.join(OUT, "disease_burden", "status.csv"))
-    r = pd.read_csv(os.path.join(OUT, "disease_burden", "roles.csv")).set_index("genetics")
+    o = pd.read_csv(os.path.join(OUT, "disease_burden", "origins.csv"))
+    by_year = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
+    years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
     names = {g: n for g, n, *_ in DIRECTIONS} | {"grouping": "Disease groupings"}
-    fig, (a, b) = journal.figure("double", 150 * journal.MM, nrows=2)
+    fig = plt.figure(figsize=(journal.DOUBLE, 175 * journal.MM), layout="constrained")
+    grid = fig.add_gridspec(2, 2, height_ratios=[1.15, 1], width_ratios=[1, 1.1])
+    a, b, c = fig.add_subplot(grid[0, :]), fig.add_subplot(grid[1, 0]), fig.add_subplot(grid[1, 1])
     rows = [g for g, *_ in DIRECTIONS]
     shown = st[st.genetics.isin(rows)]
     bars = [("All diseases", shown.groupby("family_status").dalys.sum() / 1e6, 0.0)]
@@ -1524,30 +1529,33 @@ def burden_map():
     a.set_xlabel("Share of DALYs, by how far drugs have got (DALYs at right, millions, 2021)")
     a.legend(handles=[matplotlib.patches.Patch(color=col, label=lab) for lab, _, col in MAP_STATUS],
              loc="upper left", bbox_to_anchor=(0, -0.2), ncols=4, fontsize=journal.FLOOR, handlelength=1.0)
-    rows = [g for g in [*rows, "grouping"] if g in r.index and r.loc[g, "dalys"] >= 1e6]
-    for i, g in enumerate(rows):
-        left = 0.0
-        for kind, color in ROLE_COLORS.items():
-            w = r.loc[g, kind]
-            b.barh(-i, w, left=left, height=0.62, color=color, linewidth=0)
-            if w >= 0.07:
-                b.text(left + w / 2, -i, f"{w:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
-                       color=journal.INK)
-            left += w
-        b.text(1.01, -i, f"{r.loc[g, 'dalys'] / 1e6:,.0f}", va="center", fontsize=journal.FLOOR)
-    b.set_yticks([-i for i in range(len(rows))], [names[g] for g in rows])
-    b.set_xlim(0, 1)
-    b.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
-    b.set_xlabel("Share of drug programs, weighted by DALYs (DALYs carried at right, millions)")
-    b.legend(handles=[matplotlib.patches.Patch(color=col, label=kind[0].upper() + kind[1:])
-                      for kind, col in ROLE_COLORS.items()], loc="upper left", bbox_to_anchor=(0, -0.2),
-             ncols=5, fontsize=journal.FLOOR, handlelength=1.0)
+    o = o[o.origin.isin(trend_origins(by_year))].sort_values("dalys")
+    for i, r in enumerate(o.itertuples()):
+        color = origin_okabe(r.origin)
+        b.barh(i, r.dalys / 1e6, height=0.62, color=color, alpha=0.35, linewidth=0)
+        b.barh(i, r.dalys_approved / 1e6, height=0.62, color=color, linewidth=0)
+        b.text(r.dalys / 1e6 + o.dalys.max() / 1e6 * 0.02, i, f"{r.dalys / 1e6:,.0f} ({r.diseases})", va="center",
+               fontsize=journal.FLOOR)
+    b.set_yticks(range(len(o)), [SHORT_NAMES.get(x, x) for x in o.origin])
+    for tick, origin in zip(b.get_yticklabels(), o.origin):
+        tick.set_fontweight("bold" if origin == "human_genetics" else "normal")
+    b.set_xlim(0, o.dalys.max() / 1e6 * 1.35)
+    b.set_xlabel("DALYs of diseases tested, millions (diseases)")
+    b.legend(handles=[matplotlib.patches.Patch(color=journal.NEUTRAL, alpha=0.35, label="Tested"),
+                      matplotlib.patches.Patch(color=journal.NEUTRAL, label=f"Approved within {years} years")],
+             loc="upper left", bbox_to_anchor=(0, -0.16), ncols=2, fontsize=journal.FLOOR, frameon=False,
+             handlelength=1.0)
+    origin_lines(by_year, "cumulative_targets", c, 34)
+    c.set_xticks(sorted(by_year.year.unique())[::4])
+    c.set_xlabel("Year first tested in Phase 2 or 3")
+    c.set_ylabel("Targets, summed")
     for ax in (a, b):
         ax.tick_params(axis="y", length=0)
         ax.spines["left"].set_visible(False)
-    journal.panel(a, "a")
-    journal.panel(b, "b")
-    journal.save(fig, trend_values("burden_map"), pd.concat([st.assign(panel="a"), r.reset_index().assign(panel="b")]))
+    for ax, letter in ((a, "a"), (b, "b"), (c, "c")):
+        journal.panel(ax, letter)
+    journal.save(fig, trend_values("burden_map"), pd.concat([st.assign(panel="a"), o.assign(panel="b"),
+                                                            by_year.assign(panel="c")]))
 
 
 ORIGIN_AREA_PANELS = 12  # disease areas drawn, the largest by settled targets; "other" and "unmapped" are not areas
