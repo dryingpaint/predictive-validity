@@ -30,3 +30,19 @@ def test_programs_take_recorded_kinds_then_the_reading_then_unknown(monkeypatch)
     assert p.target_role.to_dict() == {1: "disease target", 2: "pathogen", 3: "no single target",
                                        4: "general target", 5: "unknown", 6: "general target"}
     assert p.approved.tolist() == [True, False, False, False, False, False]
+
+
+def test_burden_counts_each_cause_once_shared_among_its_programs():
+    from report.disease_burden import weighted
+    c = pd.DataFrame({"code": [1, 2], "dalys": [300.0, 100.0]})
+    p = pd.DataFrame({"genetics": ["complex", "complex", "complex", "monogenic", "complex"],
+                      "target_role": ["disease target", "general target", "general target", "disease target",
+                                      "general target"],
+                      "code": [1, 1, 1, 2, 0]})
+
+    r = weighted(p, c).set_index("genetics")
+
+    assert r.loc["complex", "dalys"] == 300.0 and r.loc["monogenic", "dalys"] == 100.0
+    assert r.loc["complex", "programs"] == 3  # the program on no GHE cause carries no weight
+    assert abs(r.loc["complex", "disease target"] - 1 / 3) < 1e-9
+    assert r.loc["monogenic", "disease target"] == 1.0
