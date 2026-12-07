@@ -111,7 +111,7 @@ ROUTES = {"genetics": ("human_genetics", "tumour_genetics"),
                                "cell_line_perturbation", "mouse_genetics", "animal_model_pharmacology",
                                "observational_biomarker", "clinical_observation", "earlier_drug_other_disease")}}
 APPROVED = "approved"
-MIN_STRATUM_ENTRIES = 200  # entries below which a stratum's route contrasts are not fitted
+MIN_STRATUM_ENTRIES = 50  # entries below which a stratum's route contrasts are not fitted
 LANDSCAPE_TERMS = os.path.join(frame.REPO, "report", "output", "disease_landscape", "terms.csv")
 # Registered contrasts: name -> (exposed origins, reference origins)
 CONTRASTS = {"o1": (EXPOSED, REFERENCE),

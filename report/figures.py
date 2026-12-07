@@ -1680,15 +1680,17 @@ def target_origin_routes_by_stratum():
         for stratum, g in t.groupby("stratum"):
             if stratum in ("unmapped", "other") or g.rr.isna().all():
                 continue
-            label = STRATUM_NAMES.get(stratum, stratum)
+            label = stratum_name(stratum)
             routes_forest(g, f"target_origin_routes_{kind}_{stratum}",
                           f"{label}: {int(g.stratum_entries.iloc[0]):,} Phase 2–3 entries")
 
 
-STRATUM_NAMES = {**{g: n for g, n, *_ in DIRECTIONS}, "grouping": "Disease groupings",
-                 **{a: a.replace("_", " ").capitalize() for a in ("oncology", "neurology", "autoimmune", "other",
-                                                                   "infectious_disease", "ophthalmology", "unmapped",
-                                                                   "psychiatry", "respiratory")}}
+STRATUM_NAMES = {**{g: n for g, n, *_ in DIRECTIONS}, "grouping": "Disease groupings"}
+
+
+def stratum_name(stratum: str) -> str:
+    """A disease class by its outlook-figure name, a disease area by its own name in sentence case."""
+    return STRATUM_NAMES.get(stratum, stratum.replace("_", " ").capitalize())
 STRATUM_ROUTE = "genetics"
 
 
@@ -1709,7 +1711,7 @@ def target_origin_routes_strata():
         rows.append((y, title, None))
         y -= 1
         for stratum, g in sorted(t.groupby("stratum"), key=lambda x: -x[1].stratum_entries.iloc[0]):
-            rows.append((y, STRATUM_NAMES.get(stratum, stratum), g.set_index("outcome")))
+            rows.append((y, stratum_name(stratum), g.set_index("outcome")))
             y -= 1
         y -= 0.4
     fig, ax = journal.figure("double", (0.36 * len(rows) + 1.3) * 25.4 * journal.MM)
