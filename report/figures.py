@@ -1604,23 +1604,35 @@ ROUTE_LIM = (0.25, 4)
 
 def target_origin_routes():
     """For each route of target selection and the genetic routes pooled (report.target_origin.route_contrasts), the
-    adjusted risk ratio of approval and of a not-causal stop against every other settled origin: two marks per row,
-    rows by approval, the pooled genetics row shaded at the top. A filled dot is a 95% range clear of 1; a range past
-    the axis ends in an arrowhead."""
-    t = pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts.csv"))
+    adjusted risk ratio of approval and of a not-causal stop against every other settled origin (routes_forest)."""
+    routes_forest(pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts.csv")), "target_origin_routes")
+
+
+def routes_forest(t: pd.DataFrame, stem: str, title: str | None = None) -> None:
+    """Two marks per route (ROUTE_OUTCOMES) with each ratio and range written at right, rows by approval, the pooled
+    genetics row shaded at the top. A filled dot is a 95% range clear of 1; a range past the axis ends in an
+    arrowhead. Routes with no estimate for either outcome are left out and named in the footnote; the pooled row is
+    drawn only when both genetic routes are."""
     rr = t.pivot(index="route", columns="outcome", values="rr")
-    order = ["genetics", *rr.drop("genetics").approved.sort_values(ascending=False).index]
-    entries = t[t.outcome.eq("approved")].set_index("route").exposed_entries
+    shown = rr.dropna(how="all").index
+    if "genetics" in shown and not {"human_genetics", "tumour_genetics"} <= set(shown):
+        shown = shown.drop("genetics")  # pooled over one estimable route it only repeats that route
+    missing = [r for r in rr.index if r not in shown and r != "genetics"]
+    order = [r for r in ["genetics", *rr.loc[shown].drop("genetics", errors="ignore").approved
+                         .sort_values(ascending=False, na_position="last").index] if r in shown]
+    names = {"genetics": "Genetics, human or tumour (pooled)", **ORIGIN_NAMES}
     lim = tuple(np.log2(ROUTE_LIM))
-    fig, ax = plt.subplots(figsize=(10, 0.46 * len(order) + 1.9))
-    ax.axhspan(-0.5, 0.5, color=GRID, alpha=0.6, linewidth=0)
+    fig, ax = plt.subplots(figsize=(10, 0.46 * len(order) + 1.9 + (0.4 if title else 0)))
+    if "genetics" in order:
+        ax.axhspan(-0.5, 0.5, color=GRID, alpha=0.6, linewidth=0)
     for i, route in enumerate(order):
         y = -i
         for j, (outcome, (_, color)) in enumerate(ROUTE_OUTCOMES.items()):
             r = t[t.route.eq(route) & t.outcome.eq(outcome)].iloc[0]
-            if pd.isna(r.rr):
-                continue
             yo = y + (0.14 if j == 0 else -0.14)
+            if pd.isna(r.rr):
+                ax.text(lim[1] + 0.12, yo, "not estimable", va="center", color=INK2, fontsize=9.5)
+                continue
             ax.plot([np.log2(max(r.lo, ROUTE_LIM[0])), np.log2(min(r.hi, ROUTE_LIM[1]))], [yo, yo], color=color,
                     linewidth=2, solid_capstyle="round")
             for end, beyond, mark in ((lim[0], r.lo < ROUTE_LIM[0], "<"), (lim[1], r.hi > ROUTE_LIM[1], ">")):
@@ -1628,28 +1640,49 @@ def target_origin_routes():
                     ax.plot(end, yo, mark, markersize=6, color=color, clip_on=False)
             ax.plot(np.log2(r.rr), yo, "o", markersize=7, color=color, markeredgewidth=1.5,
                     markerfacecolor=color if r.lo > 1 or r.hi < 1 else "white", markeredgecolor=color)
-        ax.text(lim[1] + 0.12, y, f"n={entries[route]:,.0f}", va="center", color=INK2, fontsize=10)
-    names = {"genetics": "Genetics, human or tumour (pooled)", **ORIGIN_NAMES}
+            ax.text(lim[1] + 0.12, yo, f"{r.rr:.2f}× ({r.lo:.2f}–{r.hi:.2f})", va="center", color=INK2, fontsize=9.5)
     ax.set_yticks([-i for i in range(len(order))], [names[r] for r in order], color=INK2, fontsize=10.5)
-    ax.get_yticklabels()[0].set_color(INK)
-    ax.get_yticklabels()[0].set_fontweight("bold")
+    if order and order[0] == "genetics":
+        ax.get_yticklabels()[0].set_color(INK)
+        ax.get_yticklabels()[0].set_fontweight("bold")
     ax.axvline(0, color=INK2, linewidth=1)
     ticks = [0.25, 0.5, 1, 2, 4]
     ax.set_xticks(np.log2(ticks), [f"{x:g}×" for x in ticks])
     ax.tick_params(axis="x", labelsize=10)
     ax.set_xlim(*lim)
     ax.set_ylim(-len(order) + 0.4, 1.1)
-    ax.set_xlabel("Adjusted risk ratio against programs whose target came by any other route (95% range)",
-                  color=INK2, fontsize=10)
+    ax.set_xlabel("Relative to targets chosen any other way (adjusted risk ratio, 95% range)", color=INK2,
+                  fontsize=10)
     style(ax)
     for j, (label, color) in enumerate(ROUTE_OUTCOMES.values()):
         x = lim[0] + j * 1.3
         ax.plot(x + 0.05, 0.85, "o", markersize=7, color=color)
         ax.text(x + 0.18, 0.85, label, va="center", color=INK, fontsize=10)
-    ax.text(0, -0.13, "Programs that stopped although the target was causal count as not stopping for a non-causal "
-            "target. Filled: the 95% range excludes 1.", transform=ax.transAxes, color=INK2, fontsize=9, va="top")
-    save(fig, "target_origin_routes")
+    if title:
+        ax.set_title(title, loc="left", color=INK, fontsize=12, fontweight="bold", pad=14)
+    note = ("Programs that stopped although the target was causal count as not stopping for a non-causal target. "
+            "Filled: the 95% range excludes 1.")
+    if missing:
+        note += " Too few targets to estimate: " + ", ".join(names[r] for r in missing) + "."
+    ax.text(0, -0.13 - 0.4 / fig.get_figheight(), note, transform=ax.transAxes, color=INK2, fontsize=9, va="top",
+            wrap=True)
+    save(fig, stem)
 
+
+ROUTE_STRATA = (("route_contrasts_by_class.csv", "class"), ("route_contrasts_by_area.csv", "area"))
+
+
+def target_origin_routes_by_stratum():
+    """routes_forest within each disease class and disease area (report.target_origin route_contrasts_by_class,
+    route_contrasts_by_area) with at least one route estimable, titled with the stratum and its entries."""
+    for name, kind in ROUTE_STRATA:
+        t = pd.read_csv(os.path.join(OUT, "target_origin", name))
+        for stratum, g in t.groupby("stratum"):
+            if stratum in ("unmapped", "other") or g.rr.isna().all():
+                continue
+            label = STRATUM_NAMES.get(stratum, stratum)
+            routes_forest(g, f"target_origin_routes_{kind}_{stratum}",
+                          f"{label}: {int(g.stratum_entries.iloc[0]):,} Phase 2–3 entries")
 
 
 STRATUM_NAMES = {**{g: n for g, n, *_ in DIRECTIONS}, "grouping": "Disease groupings",
@@ -1757,6 +1790,7 @@ def main():
         target_origin_routes()
     if os.path.exists(os.path.join(OUT, "target_origin", "route_contrasts_by_class.csv")):
         target_origin_routes_strata()
+        target_origin_routes_by_stratum()
     if os.path.exists(os.path.join(OUT, "disease_landscape", "terms.csv")):
         disease_landscape()
     if os.path.exists(os.path.join(OUT, "disease_landscape", "drug_kinds.csv")):
