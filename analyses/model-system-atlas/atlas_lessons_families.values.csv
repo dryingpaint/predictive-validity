@@ -1,12 +1,12 @@
 family,matched,tracks,pairs,share,lo,hi,panel
 target_lof_genetics,8,10,9,0.8,0.5,1.0,a
+humanised_mouse,4,6,5,0.667,0.25,1.0,a
 syngeneic_tumour,6,10,8,0.6,0.25,0.909,a
-humanised_mouse,3,5,4,0.6,0.143,1.0,a
 cell_line_assay,16,28,18,0.571,0.28,0.811,a
-metabolic_disease_model,11,22,13,0.5,0.25,0.737,a
+metabolic_disease_model,12,23,14,0.522,0.292,0.762,a
+patient_material_ex_vivo,10,20,17,0.5,0.235,0.737,a
 cross_indication,3,6,5,0.5,0.0,0.875,a
 pharmacogenetic_stratification,2,4,4,0.5,0.0,1.0,a
-patient_material_ex_vivo,9,19,16,0.474,0.188,0.722,a
 tox_repeat_dose,4,9,6,0.444,0.111,0.8,a
 xenograft_cell_line,17,42,26,0.405,0.25,0.579,a
 infected_or_chimeric_liver,2,6,4,0.333,0.0,0.857,a

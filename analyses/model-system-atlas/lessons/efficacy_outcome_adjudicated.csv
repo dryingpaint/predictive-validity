@@ -1,0 +1,65 @@
+slug,outcome_1,outcome_2,outcome,adjudication
+acute-lymphoblastic-leukemia-cd19-directed-depleters,definitive,definitive,definitive,
+allergic-rhinitis-allergen-immunotherapy,definitive,definitive,definitive,
+breast-cancer-parp1-2-inhibitors,definitive,definitive,definitive,
+breast-cancer-pi3k-pan-inhibitors,definitive,stopped_other,definitive,"R1 kept: the question is the class, and R2 judged the matched drug only (checked; HBV bepirovirsen B-Well 1/2 confirmed by web search)"
+chronic-hepatitis-b-virus-infection-hbv-rna-antisense-sirna,definitive,pending,definitive,"R1 kept: the question is the class, and R2 judged the matched drug only (checked; HBV bepirovirsen B-Well 1/2 confirmed by web search)"
+chronic-lymphocytic-leukemia-small-lymphocytic-lymphoma-cd19-directed-depleters,definitive,definitive,definitive,
+colorectal-cancer-vegfr-multikinase-inhibitors,definitive,definitive,definitive,
+crohn-disease-anti-il23a-antibodies,definitive,definitive,definitive,
+cystic-fibrosis-cftr-correctors,definitive,definitive,definitive,
+diabetic-kidney-disease-nr3c2-antagonists,definitive,definitive,definitive,
+diabetic-macular-edema-anti-vegfa-antibodies,definitive,definitive,definitive,
+diffuse-large-b-cell-lymphoma-cd19-directed-depleters,definitive,definitive,definitive,
+duchenne-muscular-dystrophy-dmd,surrogate_only,surrogate_only,surrogate_only,
+exocrine-pancreatic-insufficiency-pnlip-replacement-gene-therapy,definitive,stopped_other,stopped_other,"R2 kept: R1 credited porcine pancrelipase, approved before the readout and outside the class; the bacterial lipase was dropped without a definitive trial"
+extranodal-nasal-nk-t-cell-lymphoma-anti-pdcd1-antibodies,pending,pending,pending,
+follicular-lymphoma-cd19-directed-depleters,definitive,definitive,definitive,
+follicular-lymphoma-pik3cd-inhibitors,definitive,stopped_other,definitive,"R1 kept: the question is the class, and R2 judged the matched drug only (checked; HBV bepirovirsen B-Well 1/2 confirmed by web search)"
+gastric-cancer-anti-erbb2-antibodies,definitive,definitive,definitive,
+gastric-cancer-parp1-2-inhibitors,surrogate_only,surrogate_only,surrogate_only,
+gastrointestinal-stromal-tumor-hsp90aa1-hsp90ab1-inhibitors,definitive,stopped_other,definitive,"R1 kept: the question is the class, and R2 judged the matched drug only (checked; HBV bepirovirsen B-Well 1/2 confirmed by web search)"
+hemophilia-a-f8-replacement-gene-therapy,definitive,definitive,definitive,
+hepatitis-c-virus-infection-hcv-ns5a-inhibitors,definitive,definitive,definitive,
+hepatitis-c-virus-infection-hcv-ns5b-non-nucleoside-inhibitors,definitive,definitive,definitive,
+hepatitis-c-virus-infection-hcv-ns5b-nucleotide-inhibitors,definitive,definitive,definitive,
+hepatocellular-carcinoma-anti-cd274-antibodies,definitive,definitive,definitive,
+hepatocellular-carcinoma-anti-pdcd1-antibodies,definitive,definitive,definitive,
+hepatocellular-carcinoma-vegfr-multikinase-inhibitors,definitive,definitive,definitive,
+hiv-infectious-disease-hiv-integrase-insti-inhibitors,definitive,definitive,definitive,
+hiv-infectious-disease-hiv-maturation-gag-inhibitors,stopped_other,stopped_other,stopped_other,
+hodgkins-lymphoma-anti-pdcd1-antibodies,definitive,definitive,definitive,
+huntington-disease-htt-antisense-sirna,pending,pending,pending,
+hyperlipidemia-cetp-inhibitors,definitive,surrogate_only,definitive,"R1 kept: the question is the class, and R2 judged the matched drug only (checked; HBV bepirovirsen B-Well 1/2 confirmed by web search)"
+hypopituitarism-ghr-agonists,definitive,definitive,definitive,
+interstitial-cystitis-anti-ngf-antibodies,stopped_other,stopped_other,stopped_other,
+large-b-cell-lymphoma-cd19-directed-depleters,definitive,definitive,definitive,
+malignant-pancreatic-neoplasm-map2k1-2-inhibitors,surrogate_only,surrogate_only,surrogate_only,
+mantle-cell-lymphoma-btk-inhibitors,definitive,definitive,definitive,
+mantle-cell-lymphoma-cd19-directed-depleters,definitive,definitive,definitive,
+melanoma-braf-inhibitors,,,definitive,new yes after direction adjudication: vemurafenib FDA 2011 (BRIM-3)
+metabolic-dysfunction-associated-steatohepatitis-fgf21-analogue-fgfr1c-klb-agonists,pending,pending,pending,
+migraine-disorder-anti-calca-calcb-cgrp-ligand-antibodies,definitive,definitive,definitive,
+myelofibrosis-jak2-inhibitors,definitive,definitive,definitive,
+non-small-cell-lung-carcinoma-alk-inhibitors,definitive,definitive,definitive,
+non-small-cell-lung-carcinoma-anti-pdcd1-antibodies,,,definitive,new yes after direction adjudication: toripalimab CHOICE-01 Phase 3 met PFS; NMPA approval
+non-small-cell-lung-carcinoma-egfr-inhibitors,definitive,definitive,definitive,
+non-small-cell-lung-carcinoma-met-inhibitors,definitive,definitive,definitive,
+non-small-cell-lung-carcinoma-pan-her-inhibitors,definitive,definitive,definitive,
+non-small-cell-lung-carcinoma-vegfr-multikinase-inhibitors,definitive,stopped_other,stopped_other,"R2 kept: the matched readout and model concern RET-fusion NSCLC, never tested in a definitive trial; R1 credited anti-angiogenic approvals in unselected NSCLC"
+osteoarthritis-mapk14-inhibitors,stopped_other,stopped_other,stopped_other,
+osteoarthritis-ntrk1-inhibitors,stopped_other,stopped_other,stopped_other,
+osteoporosis-anti-sost-antibodies,definitive,definitive,definitive,
+plasma-cell-myeloma-tnfrsf17-directed-depleters,definitive,definitive,definitive,
+primary-erythermalgia-scn9a-blockers,stopped_other,stopped_other,stopped_other,
+prostate-cancer-parp1-2-inhibitors,definitive,definitive,definitive,
+psoriasis-anti-il23a-antibodies,definitive,definitive,definitive,
+recessive-dystrophic-epidermolysis-bullosa-col7a1-replacement-gene-therapy,definitive,definitive,definitive,
+retinitis-pigmentosa-rpgr-replacement-gene-therapy,definitive,definitive,definitive,
+rheumatoid-arthritis-anti-csf2-antibodies,definitive,definitive,definitive,
+small-cell-lung-carcinoma-anti-pdcd1-antibodies,definitive,surrogate_only,definitive,"R1 kept: the question is the class, and R2 judged the matched drug only (checked; HBV bepirovirsen B-Well 1/2 confirmed by web search)"
+type-1-diabetes-mellitus-slc5a2-inhibitors,definitive,definitive,definitive,
+type-2-diabetes-mellitus-ccr2-antagonists,,,stopped_other,"new yes after direction adjudication: modest PoC, sponsor stopped, no definitive trial"
+type-2-diabetes-mellitus-gcgr-antagonists,stopped_other,stopped_other,stopped_other,
+type-2-diabetes-mellitus-gcgr-glp1r-agonists,definitive,definitive,definitive,
+type-2-diabetes-mellitus-gck-activators,definitive,pending,definitive,"R1 kept: the question is the class, and R2 judged the matched drug only (checked; HBV bepirovirsen B-Well 1/2 confirmed by web search)"

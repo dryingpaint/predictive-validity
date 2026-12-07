@@ -13,28 +13,28 @@ dose,patient_material_ex_vivo,1,1,1,0,1.0,1.0,1.0,False,0.882,0.794,0.956,"Patie
 dose,xenograft_pdx,7,4,6,1,0.857,0.4,1.0,True,0.882,0.794,0.956,Patient-derived xenograft,True
 dose,pkpd_occupancy_animal,7,7,5,2,0.714,0.286,1.0,True,0.882,0.794,0.956,"PK, occupancy or PET in animals",True
 dose,tox_repeat_dose,17,16,12,5,0.706,0.5,0.882,True,0.882,0.794,0.956,Toxicology in standard species,True
-efficacy,target_lof_genetics,3,3,3,0,1.0,1.0,1.0,False,0.627,0.5,0.742,Target loss-of-function carriers,True
-efficacy,biochemical_assay,1,1,1,0,1.0,1.0,1.0,False,0.627,0.5,0.742,"Biochemical, binding or transporter assay",True
-efficacy,cross_indication,2,1,2,0,1.0,1.0,1.0,False,0.627,0.5,0.742,Cross-indication import,True
-efficacy,gemm_tumour,1,1,1,0,1.0,1.0,1.0,False,0.627,0.5,0.742,Engineered mouse tumour (GEMM),True
-efficacy,humanised_mouse,1,1,1,0,1.0,1.0,1.0,False,0.627,0.5,0.742,Humanised or knock-in mouse,True
-efficacy,nonrodent_disease_model,1,1,1,0,1.0,1.0,1.0,False,0.627,0.5,0.742,Non-rodent disease or pharmacology model,True
-efficacy,pkpd_occupancy_animal,1,1,1,0,1.0,1.0,1.0,False,0.627,0.5,0.742,"PK, occupancy or PET in animals",True
-efficacy,qsp_mechanistic,4,1,4,0,1.0,1.0,1.0,False,0.627,0.5,0.742,QSP or mechanistic disease model,True
-efficacy,tox_repeat_dose,1,1,1,0,1.0,1.0,1.0,False,0.627,0.5,0.742,Toxicology in standard species,True
-efficacy,patient_material_ex_vivo,10,8,9,1,0.9,0.625,1.0,True,0.627,0.5,0.742,"Patient-derived cells, organoids or tissue",True
-efficacy,metabolic_disease_model,7,6,5,2,0.714,0.429,1.0,True,0.627,0.5,0.742,"Rodent metabolic, renal or endocrine model",True
-efficacy,syngeneic_tumour,7,5,5,2,0.714,0.25,1.0,True,0.627,0.5,0.742,Syngeneic mouse tumour,True
-efficacy,cell_line_assay,21,12,14,7,0.667,0.333,0.941,True,0.627,0.5,0.742,"Cell line, replicon or cell panel",True
-efficacy,pharmacogenetic_stratification,3,3,2,1,0.667,0.0,1.0,False,0.627,0.5,0.742,Pharmacogenetic stratification,True
-efficacy,xenograft_cell_line,23,15,15,8,0.652,0.455,0.833,True,0.627,0.5,0.742,Cell-line xenograft,True
-efficacy,inflammatory_disease_model,5,3,3,2,0.6,0.0,1.0,False,0.627,0.5,0.742,Induced inflammatory or joint disease model,True
-efficacy,xenograft_pdx,16,8,5,11,0.312,0.0,0.643,True,0.627,0.5,0.742,Patient-derived xenograft,True
-efficacy,genetic_disease_model,6,5,1,5,0.167,0.0,0.375,True,0.627,0.5,0.742,Transgenic or genetic disease model,True
-efficacy,infected_or_chimeric_liver,2,2,0,2,0.0,0.0,0.0,False,0.627,0.5,0.742,Infected or human-liver-chimeric animal,True
-efficacy,donor_primary_human,1,1,0,1,0.0,0.0,0.0,False,0.627,0.5,0.742,"Donor primary human cells, blood or tissue",True
-efficacy,organ_pharmacology_animal,1,1,0,1,0.0,0.0,0.0,False,0.627,0.5,0.742,Organ-level evoked pharmacology,True
-efficacy,poppk_exposure_response,1,1,0,1,0.0,0.0,0.0,False,0.627,0.5,0.742,Population PK / exposure-response from clinical data,True
+efficacy,target_lof_genetics,3,3,3,0,1.0,1.0,1.0,False,0.63,0.504,0.744,Target loss-of-function carriers,True
+efficacy,biochemical_assay,1,1,1,0,1.0,1.0,1.0,False,0.63,0.504,0.744,"Biochemical, binding or transporter assay",True
+efficacy,cross_indication,2,1,2,0,1.0,1.0,1.0,False,0.63,0.504,0.744,Cross-indication import,True
+efficacy,gemm_tumour,1,1,1,0,1.0,1.0,1.0,False,0.63,0.504,0.744,Engineered mouse tumour (GEMM),True
+efficacy,humanised_mouse,1,1,1,0,1.0,1.0,1.0,False,0.63,0.504,0.744,Humanised or knock-in mouse,True
+efficacy,nonrodent_disease_model,1,1,1,0,1.0,1.0,1.0,False,0.63,0.504,0.744,Non-rodent disease or pharmacology model,True
+efficacy,pkpd_occupancy_animal,1,1,1,0,1.0,1.0,1.0,False,0.63,0.504,0.744,"PK, occupancy or PET in animals",True
+efficacy,qsp_mechanistic,4,1,4,0,1.0,1.0,1.0,False,0.63,0.504,0.744,QSP or mechanistic disease model,True
+efficacy,tox_repeat_dose,1,1,1,0,1.0,1.0,1.0,False,0.63,0.504,0.744,Toxicology in standard species,True
+efficacy,patient_material_ex_vivo,11,9,10,1,0.909,0.667,1.0,True,0.63,0.504,0.744,"Patient-derived cells, organoids or tissue",True
+efficacy,metabolic_disease_model,7,6,5,2,0.714,0.429,1.0,True,0.63,0.504,0.744,"Rodent metabolic, renal or endocrine model",True
+efficacy,syngeneic_tumour,7,5,5,2,0.714,0.25,1.0,True,0.63,0.504,0.744,Syngeneic mouse tumour,True
+efficacy,cell_line_assay,21,12,14,7,0.667,0.333,0.941,True,0.63,0.504,0.744,"Cell line, replicon or cell panel",True
+efficacy,pharmacogenetic_stratification,3,3,2,1,0.667,0.0,1.0,False,0.63,0.504,0.744,Pharmacogenetic stratification,True
+efficacy,xenograft_cell_line,23,15,15,8,0.652,0.455,0.833,True,0.63,0.504,0.744,Cell-line xenograft,True
+efficacy,inflammatory_disease_model,5,3,3,2,0.6,0.0,1.0,False,0.63,0.504,0.744,Induced inflammatory or joint disease model,True
+efficacy,xenograft_pdx,16,8,5,11,0.312,0.0,0.643,True,0.63,0.504,0.744,Patient-derived xenograft,True
+efficacy,genetic_disease_model,6,5,1,5,0.167,0.0,0.375,True,0.63,0.504,0.744,Transgenic or genetic disease model,True
+efficacy,infected_or_chimeric_liver,2,2,0,2,0.0,0.0,0.0,False,0.63,0.504,0.744,Infected or human-liver-chimeric animal,True
+efficacy,donor_primary_human,1,1,0,1,0.0,0.0,0.0,False,0.63,0.504,0.744,"Donor primary human cells, blood or tissue",True
+efficacy,organ_pharmacology_animal,1,1,0,1,0.0,0.0,0.0,False,0.63,0.504,0.744,Organ-level evoked pharmacology,True
+efficacy,poppk_exposure_response,1,1,0,1,0.0,0.0,0.0,False,0.63,0.504,0.744,Population PK / exposure-response from clinical data,True
 engagement,metabolic_disease_model,5,5,5,0,1.0,1.0,1.0,True,0.911,0.823,0.982,"Rodent metabolic, renal or endocrine model",True
 engagement,donor_primary_human,4,4,4,0,1.0,1.0,1.0,True,0.911,0.823,0.982,"Donor primary human cells, blood or tissue",True
 engagement,syngeneic_tumour,4,3,4,0,1.0,1.0,1.0,False,0.911,0.823,0.982,Syngeneic mouse tumour,True
@@ -89,32 +89,32 @@ dose,pbpk_translational,4,4,3,1,0.75,0.25,1.0,True,0.875,0.792,0.945,PBPK or tra
 dose,allergen_challenge_human,4,3,3,1,0.75,0.0,1.0,False,0.875,0.792,0.945,Allergen challenge in people,False
 dose,inflammatory_disease_model,6,5,4,2,0.667,0.2,1.0,True,0.875,0.792,0.945,Induced inflammatory or joint disease model,False
 dose,metabolic_disease_model,4,2,2,2,0.5,0.0,0.667,False,0.875,0.792,0.945,"Rodent metabolic, renal or endocrine model",False
-efficacy,expression_classifier,3,2,3,0,1.0,1.0,1.0,False,0.201,0.133,0.284,Expression or structure classifier,False
-efficacy,gemm_tumour,2,1,2,0,1.0,1.0,1.0,False,0.201,0.133,0.284,Engineered mouse tumour (GEMM),False
-efficacy,poppk_exposure_response,1,1,1,0,1.0,1.0,1.0,False,0.201,0.133,0.284,Population PK / exposure-response from clinical data,False
-efficacy,target_lof_genetics,7,6,5,2,0.714,0.333,1.0,True,0.201,0.133,0.284,Target loss-of-function carriers,False
-efficacy,nonrodent_disease_model,3,2,2,1,0.667,0.5,1.0,False,0.201,0.133,0.284,Non-rodent disease or pharmacology model,False
-efficacy,humanised_mouse,4,3,2,2,0.5,0.0,1.0,False,0.201,0.133,0.284,Humanised or knock-in mouse,False
-efficacy,infected_or_chimeric_liver,4,2,2,2,0.5,0.0,1.0,False,0.201,0.133,0.284,Infected or human-liver-chimeric animal,False
-efficacy,metabolic_disease_model,15,7,6,9,0.4,0.071,0.706,True,0.201,0.133,0.284,"Rodent metabolic, renal or endocrine model",False
-efficacy,tox_repeat_dose,8,5,3,5,0.375,0.0,0.75,True,0.201,0.133,0.284,Toxicology in standard species,False
-efficacy,syngeneic_tumour,3,3,1,2,0.333,0.0,1.0,False,0.201,0.133,0.284,Syngeneic mouse tumour,False
-efficacy,cell_line_assay,7,6,2,5,0.286,0.0,0.667,True,0.201,0.133,0.284,"Cell line, replicon or cell panel",False
-efficacy,cross_indication,4,4,1,3,0.25,0.0,0.75,True,0.201,0.133,0.284,Cross-indication import,False
-efficacy,xenograft_pdx,4,4,1,3,0.25,0.0,0.75,True,0.201,0.133,0.284,Patient-derived xenograft,False
-efficacy,donor_primary_human,4,3,1,3,0.25,0.0,0.5,False,0.201,0.133,0.284,"Donor primary human cells, blood or tissue",False
-efficacy,pharmacological_challenge_human,6,5,1,5,0.167,0.0,0.6,True,0.201,0.133,0.284,Pharmacological challenge in people,False
-efficacy,inflammatory_disease_model,54,19,6,48,0.111,0.033,0.22,True,0.201,0.133,0.284,Induced inflammatory or joint disease model,False
-efficacy,xenograft_cell_line,19,11,2,17,0.105,0.0,0.25,True,0.201,0.133,0.284,Cell-line xenograft,False
-efficacy,allergen_challenge_human,10,6,1,9,0.1,0.0,0.231,True,0.201,0.133,0.284,Allergen challenge in people,False
-efficacy,target_knockout,11,8,1,10,0.091,0.0,0.333,True,0.201,0.133,0.284,Target knockout or mutant animal,False
-efficacy,genetic_disease_model,16,8,0,16,0.0,0.0,0.0,True,0.201,0.133,0.284,Transgenic or genetic disease model,False
-efficacy,patient_material_ex_vivo,9,8,0,9,0.0,0.0,0.0,True,0.201,0.133,0.284,"Patient-derived cells, organoids or tissue",False
-efficacy,behaviour_cns_model,15,5,0,15,0.0,0.0,0.0,True,0.201,0.133,0.284,"Rodent behaviour, cognition or pain model",False
-efficacy,organ_pharmacology_animal,2,2,0,2,0.0,0.0,0.0,False,0.201,0.133,0.284,Organ-level evoked pharmacology,False
-efficacy,biochemical_assay,1,1,0,1,0.0,0.0,0.0,False,0.201,0.133,0.284,"Biochemical, binding or transporter assay",False
-efficacy,pharmacogenetic_stratification,1,1,0,1,0.0,0.0,0.0,False,0.201,0.133,0.284,Pharmacogenetic stratification,False
-efficacy,pkpd_occupancy_animal,1,1,0,1,0.0,0.0,0.0,False,0.201,0.133,0.284,"PK, occupancy or PET in animals",False
+efficacy,expression_classifier,3,2,3,0,1.0,1.0,1.0,False,0.208,0.139,0.291,Expression or structure classifier,False
+efficacy,gemm_tumour,2,1,2,0,1.0,1.0,1.0,False,0.208,0.139,0.291,Engineered mouse tumour (GEMM),False
+efficacy,poppk_exposure_response,1,1,1,0,1.0,1.0,1.0,False,0.208,0.139,0.291,Population PK / exposure-response from clinical data,False
+efficacy,target_lof_genetics,7,6,5,2,0.714,0.333,1.0,True,0.208,0.139,0.291,Target loss-of-function carriers,False
+efficacy,nonrodent_disease_model,3,2,2,1,0.667,0.5,1.0,False,0.208,0.139,0.291,Non-rodent disease or pharmacology model,False
+efficacy,humanised_mouse,5,4,3,2,0.6,0.143,1.0,True,0.208,0.139,0.291,Humanised or knock-in mouse,False
+efficacy,infected_or_chimeric_liver,4,2,2,2,0.5,0.0,1.0,False,0.208,0.139,0.291,Infected or human-liver-chimeric animal,False
+efficacy,metabolic_disease_model,16,8,7,9,0.438,0.118,0.733,True,0.208,0.139,0.291,"Rodent metabolic, renal or endocrine model",False
+efficacy,tox_repeat_dose,8,5,3,5,0.375,0.0,0.75,True,0.208,0.139,0.291,Toxicology in standard species,False
+efficacy,syngeneic_tumour,3,3,1,2,0.333,0.0,1.0,False,0.208,0.139,0.291,Syngeneic mouse tumour,False
+efficacy,cell_line_assay,7,6,2,5,0.286,0.0,0.667,True,0.208,0.139,0.291,"Cell line, replicon or cell panel",False
+efficacy,cross_indication,4,4,1,3,0.25,0.0,0.75,True,0.208,0.139,0.291,Cross-indication import,False
+efficacy,xenograft_pdx,4,4,1,3,0.25,0.0,0.75,True,0.208,0.139,0.291,Patient-derived xenograft,False
+efficacy,donor_primary_human,4,3,1,3,0.25,0.0,0.5,False,0.208,0.139,0.291,"Donor primary human cells, blood or tissue",False
+efficacy,pharmacological_challenge_human,6,5,1,5,0.167,0.0,0.6,True,0.208,0.139,0.291,Pharmacological challenge in people,False
+efficacy,inflammatory_disease_model,54,19,6,48,0.111,0.033,0.22,True,0.208,0.139,0.291,Induced inflammatory or joint disease model,False
+efficacy,xenograft_cell_line,19,11,2,17,0.105,0.0,0.25,True,0.208,0.139,0.291,Cell-line xenograft,False
+efficacy,allergen_challenge_human,10,6,1,9,0.1,0.0,0.231,True,0.208,0.139,0.291,Allergen challenge in people,False
+efficacy,target_knockout,11,8,1,10,0.091,0.0,0.333,True,0.208,0.139,0.291,Target knockout or mutant animal,False
+efficacy,genetic_disease_model,16,8,0,16,0.0,0.0,0.0,True,0.208,0.139,0.291,Transgenic or genetic disease model,False
+efficacy,patient_material_ex_vivo,9,8,0,9,0.0,0.0,0.0,True,0.208,0.139,0.291,"Patient-derived cells, organoids or tissue",False
+efficacy,behaviour_cns_model,15,5,0,15,0.0,0.0,0.0,True,0.208,0.139,0.291,"Rodent behaviour, cognition or pain model",False
+efficacy,organ_pharmacology_animal,2,2,0,2,0.0,0.0,0.0,False,0.208,0.139,0.291,Organ-level evoked pharmacology,False
+efficacy,biochemical_assay,1,1,0,1,0.0,0.0,0.0,False,0.208,0.139,0.291,"Biochemical, binding or transporter assay",False
+efficacy,pharmacogenetic_stratification,1,1,0,1,0.0,0.0,0.0,False,0.208,0.139,0.291,Pharmacogenetic stratification,False
+efficacy,pkpd_occupancy_animal,1,1,0,1,0.0,0.0,0.0,False,0.208,0.139,0.291,"PK, occupancy or PET in animals",False
 engagement,xenograft_cell_line,7,7,7,0,1.0,1.0,1.0,True,0.787,0.68,0.882,Cell-line xenograft,False
 engagement,metabolic_disease_model,7,5,7,0,1.0,1.0,1.0,True,0.787,0.68,0.882,"Rodent metabolic, renal or endocrine model",False
 engagement,allergen_challenge_human,7,4,7,0,1.0,1.0,1.0,True,0.787,0.68,0.882,Allergen challenge in people,False
