@@ -1890,12 +1890,17 @@ def evidence_framework():
 
 ATLAS = os.path.join(frame.REPO, "analyses", "model-system-atlas", "lessons")
 GLANCE = os.path.join(frame.REPO, "analyses", "model-system-atlas", "glance.csv")
-# The efficacy headline of an atlas tile with the direction its headline model pointed: (key, label, colour)
-ATLAS_EFFICACY = [("yes_held", "Said it would work, and it did", journal.BLUE),
-                  ("no_held", "Said it would not work, and it did not", journal.SKY),
-                  ("contra", "Prediction failed in patients", journal.VERMILION),
+# The efficacy headline of an atlas tile, read with the direction its headline model pointed and, for a matched yes,
+# what the class's definitive efficacy evidence then showed (lessons/direction.py): (key, label, colour)
+ATLAS_EFFICACY = [("yes_definitive", "Said it would work; definitive efficacy confirmed", journal.BLUE),
+                  ("yes_early", "Said it would work; early readout agreed, class later stopped or still pending",
+                   journal.SKY),
+                  ("no_held", "Said it would not work, and it did not", journal.PURPLE),
+                  ("contra", "Prediction failed, including early readouts a definitive trial reversed",
+                   journal.VERMILION),
                   ("retro", "Model published after the patient result", journal.NEUTRAL),
                   ("untested", "Never compared", journal.LIGHT)]
+ATLAS_BOOT, ATLAS_SEED = 2000, 20261206  # resamples of disease-mechanism pairs for panel b's intervals
 # Each atlas model family (analyses/model-system-atlas/lessons/families.py) under the kind of the evidence list it is
 # (pipeline.evidence_kinds), so panel b reads in the categories of the target-origin charts; a xenograft is a drug-like
 # change in an animal disease model; families with no kind on the list (drug exposure and toxicology) pool apart
@@ -1917,17 +1922,37 @@ MIN_KIND_TRACKS = 8
 
 def efficacy_headlines() -> pd.DataFrame:
     """Each atlas tile's efficacy headline (glance.csv) with whether its class has an FDA-approved drug for the disease
-    (lessons engagement_vs_efficacy) and, for a matched headline, the direction its model pointed (lessons
-    efficacy_direction, direction.py): kind is one of ATLAS_EFFICACY, a matched headline whose direction is unclear
-    counted with yes."""
+    (lessons engagement_vs_efficacy) and its kind of ATLAS_EFFICACY: a matched headline whose model said no is no_held;
+    one whose model said yes takes what the class's definitive efficacy evidence showed (lessons efficacy_outcome,
+    direction.py outcome), a definitive trial that failed counting as a failed prediction."""
     g = pd.read_csv(GLANCE, keep_default_na=False)
     g = g[g.question.eq("efficacy")].drop_duplicates("slug")[["slug", "status", "modality", "track_id"]]
     d = pd.read_csv(os.path.join(ATLAS, "efficacy_direction.csv"), keep_default_na=False)
     d = d.drop_duplicates(["slug", "track_id"]).set_index(["slug", "track_id"]).direction
+    later = pd.read_csv(os.path.join(ATLAS, "efficacy_outcome.csv")).set_index("slug").outcome
     approved = pd.read_csv(os.path.join(ATLAS, "engagement_vs_efficacy.csv")).set_index("slug").approved
-    kind = ["no_held" if s == "same" and d.get((slug, k)) == "no" else "yes_held" if s == "same" else s
+    yes = {"definitive": "yes_definitive", "surrogate_only": "contra", "stopped_other": "yes_early",
+           "pending": "yes_early"}
+    kind = ["no_held" if s == "same" and d.get((slug, k)) == "no" else yes[later[slug]] if s == "same" else s
             for slug, s, k in zip(g.slug, g.status, g.track_id)]
     return g.assign(kind=kind, approved=g.slug.map(approved))
+
+
+def kind_rates(seed: int = ATLAS_SEED) -> pd.DataFrame:
+    """Per evidence-list kind (ATLAS_KIND), the compared efficacy tracks whose model said the drug would work
+    (lessons families.csv) and how many held, with a 95% interval from resampling disease-mechanism pairs."""
+    f = pd.read_csv(os.path.join(ATLAS, "families.csv"))
+    f = f[f.question.eq("efficacy") & f.final.isin(["same", "contra"]) & f.pred.eq("yes")]
+    f = f.assign(kind=f.family.map(ATLAS_KIND), held=f.final.eq("same"))
+    rng = np.random.default_rng(seed)
+    rows = []
+    for kind, g in f.groupby("kind"):
+        by = g.groupby("slug").held.agg(["sum", "size"])
+        draws = rng.integers(0, len(by), size=(ATLAS_BOOT, len(by)))
+        share = by["sum"].to_numpy()[draws].sum(axis=1) / by["size"].to_numpy()[draws].sum(axis=1)
+        rows.append({"kind": kind, "matched": int(g.held.sum()), "n": len(g), "pairs": len(by),
+                     "lo": float(np.quantile(share, 0.025)), "hi": float(np.quantile(share, 0.975))})
+    return pd.DataFrame(rows).set_index("kind")
 
 
 @styled
@@ -1939,11 +1964,9 @@ def model_efficacy():
     would work (family_rates_by_outcome.csv, classes with and without an approved drug pooled), the share that held
     in patients, with its Wilson 95% interval."""
     e = efficacy_headlines()
-    f = pd.read_csv(os.path.join(ATLAS, "family_rates_by_outcome.csv"))
-    f = f[f.q.eq("efficacy")].assign(kind=lambda x: x.family.map(ATLAS_KIND))
-    k = f.groupby("kind")[["matched", "contra"]].sum().assign(n=lambda x: x.matched + x.contra)
-    k = k[k.n.ge(MIN_KIND_TRACKS)]
-    fig, (a, b) = journal.figure("double", 150 * journal.MM, nrows=2, height_ratios=[0.6, 1.3])
+    k = kind_rates()
+    k = k[k.n.ge(MIN_KIND_TRACKS) & k.index.isin([x for _, kinds in FRAMEWORK_GROUPS for x in kinds])]
+    fig, (a, b) = journal.figure("double", 160 * journal.MM, nrows=2, height_ratios=[0.6, 1.15])
     values = []
     rows = [("All pairs", e), ("FDA-approved drug in the class", e[e.approved]),
             ("No FDA-approved drug yet", e[~e.approved])]
@@ -1966,9 +1989,8 @@ def model_efficacy():
     a.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
     a.set_xlabel("Disease-mechanism pairs (number at right)")
     a.legend(handles=[matplotlib.patches.Patch(color=c, label=l) for _, l, c in ATLAS_EFFICACY], loc="upper left",
-             bbox_to_anchor=(0, -0.42), ncols=2, fontsize=journal.FLOOR, frameon=False, handlelength=1.0)
-    groups = [*FRAMEWORK_GROUPS, ("Not on the evidence list", ("drug_properties",))]
-    names = {**SHORT_NAMES, "drug_properties": "Exposure, toxicology or modelling"}
+             bbox_to_anchor=(0, -0.42), ncols=1, fontsize=journal.FLOOR, frameon=False, handlelength=1.0)
+    groups, names = FRAMEWORK_GROUPS, SHORT_NAMES
     y, ticks, labels, bold = 0.0, [], [], []
     for title, kinds in groups:
         shown = [x for x in kinds if x in k.index]
@@ -1980,7 +2002,7 @@ def model_efficacy():
         y -= 1
         for kind in shown:
             r = k.loc[kind]
-            lo, hi = proportion_confint(r.matched, r.n, method="wilson")
+            lo, hi = r.lo, r.hi
             b.plot([lo, hi], [y, y], color=journal.INK, linewidth=1.0)
             b.plot(r.matched / r.n, y, "o", markersize=4, color=journal.INK)
             b.text(1.03, y, f"{int(r.matched)} of {int(r.n)}", va="center", fontsize=journal.FLOOR)
