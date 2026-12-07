@@ -423,6 +423,14 @@ def shares(p: pd.DataFrame, by: str, of: str) -> pd.DataFrame:
     return c.assign(share=c.targets / c.groupby(by).targets.transform("sum"))
 
 
+def by_area(p: pd.DataFrame) -> dict:
+    """Per disease area, the settled targets not validated at entry (pair_frame rows) and each settled origin's share
+    of them, as figures.target_origin_by_area draws them."""
+    s = p[~p.origin.isin([*UNSETTLED, "validated_at_entry"])]
+    return {area: {"targets": int(len(g)), **g.origin.value_counts(normalize=True).to_dict()}
+            for area, g in s.groupby("bio_area")}
+
+
 def china(current: pd.DataFrame, grouped: pd.DataFrame) -> dict:
     """What China's drug-trial registry (pipeline.cde) adds to the labelled pairs of the window: pairs a CDE
     registration enters, pairs only CDE registrations enter (no development program), and drug groups all of whose
@@ -504,6 +512,7 @@ def main() -> None:
                          "genetic_entries": int((e.moiety_id.isin(replacing)
                                                  & e.origin.isin(ROUTES["genetics"])).sum())},
          "china": china(current, grouped[grouped.current]),
+         "by_area": by_area(p),
          "pairs": {"labelled": int(len(p)), "validated_at_entry": int(p.origin.eq("validated_at_entry").sum()),
                    "origin": p.origin.value_counts().to_dict(),
                    "discovery_route": p.discovery_route.value_counts().to_dict()},

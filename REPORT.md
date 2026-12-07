@@ -181,7 +181,7 @@ Patient selection does not explain the results: holding biomarker-selected enrol
 
 ### What first proposed the target
 
-For every target–disease pair whose first Phase 2 or 3 trial started in 2008–2019, an LLM searched the literature published before that trial for what first linked the target to the disease, and two further checks confirmed each answer against its cited source (appendix). A target is counted once per disease however many genes its drugs act on together: the subunits of the GABA-A receptor are one target, not sixteen. The 5,480 labelled gene–disease pairs make 3,446 targets, and a cited source dated before entry settles the origin of 2,907 of them.
+For every target–disease pair whose first Phase 2 or 3 trial started in 2008–2019, on ClinicalTrials.gov or, from 2013, on China's drug-trial registry (184 targets were tested only there), an LLM searched the literature published before that trial for what first linked the target to the disease, and two further checks confirmed each answer against its cited source (appendix). A target is counted once per disease however many genes its drugs act on together: the subunits of the GABA-A receptor are one target, not sixteen. The 5,480 labelled gene–disease pairs make 3,446 targets, and a cited source dated before entry settles the origin of 2,907 of them.
 
 ![What first proposed the target for the disease, before its first Phase 2 or 3 trial](report/output/figures/target_origin_share.png)
 
@@ -202,6 +202,12 @@ For every target–disease pair whose first Phase 2 or 3 trial started in 2008�
 *The same targets, 2008–2019 pooled: the share whose disease gained an FDA-approved drug acting on the target within 6 years of the target's first Phase 2 or 3 entry, with its 95% range. Every target has had the full 6 years.*
 
 **Few targets were first proposed by genetics.** Genetics of any kind, inherited human variants, the tumour's own mutations or mouse genetics, first proposed 14% of settled targets. Most targets came from a change seen in diseased tissue (24%), a drug-like change in an animal model of the disease (22%) or an earlier drug on the target approved for another disease (11%), followed by clinical observation (8%) and work in primary human cells (7%).
+
+**Where targets come from depends on the disease area.** In oncology a change in tumour tissue first proposed 43% of new targets. In most other areas a drug-like change in an animal disease model was the most common origin, 36% of targets in neurology and 31% in cardiovascular disease. Human genetics first proposed about a fifth of targets only in hematology (24%) and metabolic disease (21%), and almost none in oncology, where the tumour's own mutations take its place.
+
+![What first proposed the target, by disease area](report/output/figures/target_origin_by_area.png)
+
+*The twelve largest disease areas. Each bar is an origin's share of the area's new targets (genes one drug acts on in a disease, counted once) first tested in Phase 2 or 3 in 2008–2019, with a settled origin and not already validated by an approved drug for the disease; n is the area's count. Rows and colours as in the first chart; the scale is shared.*
 
 **Targets first proposed by a biomarker or a tissue change may stop more often as "not causal", but this was not confirmed.** One test was registered before it was run: entries whose target was first proposed by an observational biomarker or a diseased-tissue change stop because the target was not causal more often than entries whose target was first proposed by human genetics. They did so 1.49 times as often per entry (15% against 6%), the direction registered, but the 95% interval (0.74–2.97) includes 1: human genetics first proposed few targets, and only 11 of its 174 entries stopped this way. No registered sensitivity analysis changes the conclusion (appendix).
 
