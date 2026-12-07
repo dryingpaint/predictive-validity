@@ -313,6 +313,12 @@ def pair_frame(pairs: pd.DataFrame) -> pd.DataFrame:
                     period=pd.cut(pd.to_datetime(p.first_entry).dt.year, ERA_BINS, labels=ERA_LABELS).astype(str))
 
 
+def in_window(units: pd.DataFrame) -> pd.Series:
+    """Whether each unit (pair or drug group) first entered Phase 2 or 3 in one of the ERA_LABELS periods; a unit
+    labelled when its first entry was in the window can move out of it as registry dates are corrected."""
+    return pd.cut(pd.to_datetime(units.first_entry).dt.year, ERA_BINS, labels=ERA_LABELS).notna()
+
+
 def drug_groups(pairs: pd.DataFrame, links: pd.DataFrame) -> pd.DataFrame:
     """pairs with `group`: within each disease, the pairs linked by a drug that acts on the disease through several of
     the genes (links: moiety_id, mondo_id, ensembl_id) form one group, keyed by its first member "ensembl_id|mondo_id";
@@ -476,8 +482,8 @@ def main() -> None:
     table.to_csv(os.path.join(OUT, "by_origin.csv"), index=False)
     current = pairs[pairs.current]
     p = pair_frame(groups)
-    counts, origins = origin_counts(groups)
-    _, origins_pairs = origin_counts(current)
+    counts, origins = origin_counts(groups[in_window(groups)])
+    _, origins_pairs = origin_counts(current[in_window(current)])
     counts.to_csv(os.path.join(OUT, "origin_counts.csv"), index=False)
     tt = trend_targets(grouped[grouped.current], groups, Evidence(frame.programs()), frame.snapshot())
     tt[["group", "mondo_id", "origin", "year", "approved"]].to_csv(os.path.join(OUT, "trend_targets.csv"), index=False)

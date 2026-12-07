@@ -1026,11 +1026,12 @@ def origin_blocks() -> list[tuple[str, list[tuple[str, str, str]]]]:
     return blocks + [("Not evidence about the target", [(label, key, MUTED) for key, label in NOT_EVIDENCE.items()])]
 
 
+@styled
 def target_origin_share():
     """Settled targets (drug groups) by what first proposed the target for the disease (report.target_origin
     origin_counts), as bars under one heading per broad category of the evidence list (each origin under its kind,
-    pipeline.target_origin.ORIGIN_KIND), then the origin that is no
-    evidence about the target in gray; each bar with its count and share of the settled pairs."""
+    pipeline.target_origin.ORIGIN_KIND) in its category's Okabe-Ito colour (origin_okabe), then the origin that is no
+    evidence about the target in neutral grey; each bar with its count and share of the settled pairs."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_counts.csv")).set_index("origin")
     n = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["origins"]
     rows, headings, y = [], [], 0.0
@@ -1038,28 +1039,26 @@ def target_origin_share():
         y -= 0.6 if rows else 0
         headings.append((y, title))
         y -= 1
-        for label, key, color in members:
-            rows.append((y, label, int(t.targets.get(key, 0)), color))
+        for label, key, _ in members:
+            rows.append((y, label, int(t.targets.get(key, 0)), origin_okabe(key)))
             y -= 1
-    fig, ax = plt.subplots(figsize=(10, 0.36 * (len(rows) + len(headings)) + 1.6))
+    fig, ax = journal.figure("double", (len(rows) + len(headings)) * 5.2 * journal.MM + 18 * journal.MM)
     settled = n["settled"]
     for yi, label, k, color in rows:
-        ax.barh(yi, k, height=0.62, color=color)
+        ax.barh(yi, k, height=0.62, color=color, linewidth=0)
         share = k / settled
         ax.text(k + settled * 0.003, yi, f"{k:,}  ({share:.0%})" if share >= 0.005 else f"{k:,}  (<1%)",
-                va="center", color=INK2, fontsize=10)
-        ax.text(-0.02, yi, label, transform=ax.get_yaxis_transform(), ha="right", va="center", color=INK2,
-                fontsize=10.5)
+                va="center", fontsize=journal.FLOOR)
+        ax.text(-0.02, yi, label, transform=ax.get_yaxis_transform(), ha="right", va="center")
     for yh, title in headings:
-        ax.text(-0.02, yh, title, transform=ax.get_yaxis_transform(), ha="right", va="center", color=INK,
-                fontsize=10.5, fontweight="bold")
+        ax.text(-0.02, yh, title, transform=ax.get_yaxis_transform(), ha="right", va="center", fontweight="bold")
     ax.set_yticks([])
     ax.set_xlim(0, max(r[2] for r in rows) * 1.22)
     ax.set_ylim(rows[-1][0] - 0.7, headings[0][0] + 0.7)
-    ax.tick_params(axis="x", labelsize=10, colors=INK2)
-    ax.set_xlabel("Targets (the genes one drug acts on in a disease, counted once)", color=INK2, fontsize=10)
-    style(ax)
-    save(fig, "target_origin_share")
+    ax.spines["left"].set_visible(False)
+    ax.set_xlabel("Targets (the genes one drug acts on in a disease, counted once)")
+    journal.save(fig, trend_values("target_origin_share"),
+                 pd.DataFrame([{"origin": label, "targets": k, "share": k / settled} for _, label, k, _ in rows]))
 
 
 # The trend, outlook and funnel figures are drawn in the journal style of report.style (issue #213)
