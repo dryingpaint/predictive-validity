@@ -1887,6 +1887,78 @@ def evidence_framework():
     journal.save(fig, trend_values("evidence_framework"), pd.DataFrame(values))
 
 
+
+ATLAS = os.path.join(frame.REPO, "analyses", "model-system-atlas", "lessons")
+# The atlas's efficacy headline statuses, in drawing order: (status, label, colour)
+ATLAS_EFFICACY = [("same", "Prediction held in patients", journal.BLUE),
+                  ("contra", "Prediction failed in patients", journal.VERMILION),
+                  ("retro", "Model published after the patient result", journal.NEUTRAL),
+                  ("untested", "Never compared", journal.LIGHT)]
+# Model families drawn in panel b: at least this many compared efficacy tracks
+MIN_FAMILY_TRACKS = 8
+# Families whose systems are human: people, their cells or their genes
+HUMAN_FAMILIES = {"target_lof_genetics", "patient_material_ex_vivo", "donor_primary_human",
+                  "pharmacological_challenge_human", "allergen_challenge_human", "pharmacogenetic_stratification"}
+
+
+@styled
+def model_efficacy():
+    """What the efficacy predictions of preclinical models were worth (the model-system atlas, analyses/model-system-
+    atlas/lessons). (a) The efficacy headline of each disease-mechanism tile (engagement_vs_efficacy.csv), all tiles
+    and by whether the class was later approved; (b) per model family with at least MIN_FAMILY_TRACKS compared
+    efficacy tracks (family_rates_by_outcome.csv, approved and never-approved classes pooled), the share of positive
+    predictions that held in patients, with its Wilson 95% interval; human systems marked in blue."""
+    e = pd.read_csv(os.path.join(ATLAS, "engagement_vs_efficacy.csv"))
+    f = pd.read_csv(os.path.join(ATLAS, "family_rates_by_outcome.csv"))
+    f = f[f.q.eq("efficacy")].groupby(["family", "label"], as_index=False)[["matched", "contra"]].sum()
+    f = f.assign(n=f.matched + f.contra)
+    f = f[f.n.ge(MIN_FAMILY_TRACKS)].assign(share=lambda x: x.matched / x.n).sort_values("share")
+    fig, (a, b) = journal.figure("double", 150 * journal.MM, nrows=2, height_ratios=[0.6, 1.4])
+    values = []
+    rows = [("All pairs", e), ("Class later approved", e[e.approved]), ("Class never approved", e[~e.approved])]
+    for i, (label, x) in enumerate(rows):
+        left = 0.0
+        for status, _, color in ATLAS_EFFICACY:
+            w = float(x.efficacy.eq(status).mean())
+            a.barh(-i, w, left=left, height=0.6, color=color, linewidth=0)
+            if w >= 0.08:
+                a.text(left + w / 2, -i, f"{w:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
+                       color=journal.INK)
+            left += w
+            values.append({"panel": "a", "group": label, "status": status, "tiles": int(x.efficacy.eq(status).sum())})
+        a.text(1.02, -i, f"{len(x)}", va="center", fontsize=journal.FLOOR)
+    a.set_yticks([-i for i in range(len(rows))], [label for label, _ in rows])
+    a.get_yticklabels()[0].set_fontweight("bold")
+    a.tick_params(axis="y", length=0)
+    a.spines["left"].set_visible(False)
+    a.set_xlim(0, 1)
+    a.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    a.set_xlabel("Disease-mechanism pairs (number at right)")
+    a.legend(handles=[matplotlib.patches.Patch(color=c, label=l) for _, l, c in ATLAS_EFFICACY], loc="upper left",
+             bbox_to_anchor=(0, -0.42), ncols=2, fontsize=journal.FLOOR, frameon=False, handlelength=1.0)
+    for i, r in enumerate(f.itertuples()):
+        lo, hi = proportion_confint(r.matched, r.n, method="wilson")
+        color = journal.BLUE if r.family in HUMAN_FAMILIES else journal.INK
+        b.plot([lo, hi], [i, i], color=color, linewidth=1.0)
+        b.plot(r.share, i, "o", markersize=4, color=color)
+        b.text(1.03, i, f"{r.matched} of {r.n}", va="center", fontsize=journal.FLOOR)
+        values.append({"panel": "b", "family": r.family, "matched": r.matched, "tracks": r.n, "lo": lo, "hi": hi})
+    b.set_yticks(range(len(f)), list(f.label))
+    b.legend(handles=[matplotlib.lines.Line2D([], [], color=journal.BLUE, marker="o", markersize=4, linewidth=1.0,
+                                              label="People, their cells or their genes"),
+                      matplotlib.lines.Line2D([], [], color=journal.INK, marker="o", markersize=4, linewidth=1.0,
+                                              label="Animals or cell lines")],
+             loc="lower right", fontsize=journal.FLOOR, frameon=False)
+    b.tick_params(axis="y", length=0)
+    b.spines["left"].set_visible(False)
+    b.set_xlim(0, 1)
+    b.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    b.set_xlabel("Positive efficacy predictions that held in patients")
+    journal.panel(a, "a")
+    journal.panel(b, "b")
+    journal.save(fig, trend_values("model_efficacy"), pd.DataFrame(values))
+
+
 def main():
     history()
     loa_bars("loa_by_area.csv", "Likelihood of approval by disease area", "loa_by_area", bio.AREA_LOA)
@@ -1930,6 +2002,8 @@ def main():
         genetic_cause()
         if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend.csv")):
             future_directions()
+    if os.path.exists(os.path.join(ATLAS, "engagement_vs_efficacy.csv")):
+        model_efficacy()
     if os.path.exists(os.path.join(OUT, "disease_burden", "status.csv")):
         burden_map()
         if os.path.exists(os.path.join(OUT, "failure_modes", "numbers.json")):
