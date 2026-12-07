@@ -17,6 +17,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.patches
 import matplotlib.ticker
+import matplotlib.transforms
 import numpy as np
 import pandas as pd
 from statsmodels.stats.proportion import proportion_confint
@@ -532,59 +533,78 @@ FAILURE_AXIS = {"efficacy_safety": "efficacy and safety stops", "safety": "safet
                 "no_benefit": "efficacy stops where the drug engaged its target without benefit"}
 
 
+RATIO_LIM_JOURNAL = (0.25, 4)  # evidence_translates, as Fig. 4a
 # Target-literature rows shown by count alone: published clinical observations, whose precision against the adjudicated
 # set (0.28, on 7 confirmed pairs) is too low and too uncertain for an observed or corrected estimate to mean anything.
 COUNTS_ONLY = {"tl_clinical"}
 
 
+@styled
 def evidence_translates(failure: str = "all"):
     """Relative success to approval from any phase for each kind of evidence and the values of its chart fact
     (report.evidence_lines.chart_rows), on US-developed programs, under one failure definition (every stop, or only
-    the stops of FAILURE_AXIS with the rest censored), under one heading per broad category; marks are
-    coloured by whether the kind is about the target or the drug; a filled dot is a 95% interval clear of 1. Only rows
-    with an estimate are drawn; every line tried is in the appendix table. An interval that runs past the axis ends
-    in an arrowhead at its edge. A #154 target-literature row (‡) draws its estimate corrected for the search's
-    coverage and precision (report.evidence_analysis.corrected), and its label gives the coverage; a row in
-    COUNTS_ONLY shows its count and no estimate."""
+    the stops of FAILURE_AXIS with the rest censored), under one heading per broad category, drawn as Fig. 4a is: blue
+    a 95% range above 1, vermilion below 1, black across it, filled when clear of 1. Only rows with an estimate are
+    drawn; every line tried is in the appendix table. A range that runs past the axis ends in an arrowhead at its edge.
+    A #154 target-literature row (‡) draws its estimate corrected for the search's coverage and precision
+    (report.evidence_analysis.corrected), and its label gives the coverage; a row in COUNTS_ONLY shows its count and
+    no estimate."""
     lines = pd.read_csv(os.path.join(OUT, "evidence_analysis", "chart.csv"))
     lines = lines[lines.failure.eq(failure) & (lines.estimated.eq(True) | lines.column.isin(COUNTS_ONLY))].reset_index(drop=True)
-    ys, y, prev = [], 0.0, None
-    for i, r in enumerate(lines.itertuples()):
+    labels = [textwrap.fill(r.label + (" ‡" if r.column in COUNTS_ONLY or ("rs_corr" in lines.columns and
+                                                                          pd.notna(r.rs_corr)) else ""), 62,
+                            initial_indent="   " if r.level == "value" else "",
+                            subsequent_indent="   " if r.level == "value" else "")
+              for r in lines.itertuples()]
+    ys, y, prev, last_lines = [], 0.0, None, 1
+    for i, (r, label) in enumerate(zip(lines.itertuples(), labels)):
+        lines_here = label.count("\n") + 1
         if i:
-            y -= 2.8 if r.category != prev else 1 if r.level == "value" else 1.5
-        prev = r.category
+            y -= (2.6 if r.category != prev else 0.55) + 0.5 * (last_lines + lines_here)
+        prev, last_lines = r.category, lines_here
         ys.append(y)
-    fig, ax = plt.subplots(figsize=(10, 0.4 * len(ys) + 3.4))
+    height = (abs(ys[-1]) + 4) * 3.4 * journal.MM
+    fig = plt.figure(figsize=(journal.DOUBLE, height))
+    ax = fig.add_axes([0.5, 0.9 * journal.MM * 12 / height, 0.32, 1 - 22 * journal.MM / height])
     has_corr = "rs_corr" in lines.columns
+    lim = np.log2(RATIO_LIM_JOURNAL)
+    values = []
     for yi, r in zip(ys, lines.itertuples()):
         if r.column in COUNTS_ONLY:
-            ax.text(RATIO_LIM[1] + 0.85, yi, f"n={r.exposed:,.0f}", va="center", color=INK2, fontsize=10)
-        elif has_corr and pd.notna(r.rs_corr):
-            ratio_interval(ax, yi, r.rs_corr, r.rs_corr_lo, r.rs_corr_hi, r.exposed, about_color(r.category, r.about))
-        else:
-            ratio_interval(ax, yi, r.rs_rs, r.rs_rs_lo, r.rs_rs_hi, r.exposed, about_color(r.category, r.about))
-    ratio_axis(ax, "How often programs with the evidence reached approval, relative to those without (95% range)"
-               + (f"\ncounting only {FAILURE_AXIS[failure]} as failures" if failure != "all" else ""))
-    style(ax)
-    labels = [("      " if r.level == "value" else "") + r.label
-              + (" ‡ (count only: too few confirmed pairs to correct)" if r.column in COUNTS_ONLY
-                 else f" ‡ (found for {r.coverage:.0%} of pairs)" if has_corr and pd.notna(r.rs_corr) else "")
-              for r in lines.itertuples()]
-    ax.set_yticks(ys, labels, color=INK, fontsize=10.5)
-    for t, r in zip(ax.get_yticklabels(), lines.itertuples()):
-        t.set_horizontalalignment("left")
-        t.set_color(INK if r.level != "value" else INK2)
-        t.set_fontweight("bold" if r.level != "value" else "normal")
-    pad = label_pad(fig, ax)
-    ax.tick_params(axis="y", pad=pad)
-    label_x = -pad / 72 / (fig.get_figwidth() * ax.get_position().width)  # the labels' left edge, in axes
+            ax.text(lim[1] + 0.08, yi, f"n = {r.exposed:,.0f}, count only", va="center", fontsize=journal.FLOOR)
+            continue
+        corr = has_corr and pd.notna(r.rs_corr)
+        rr, lo, hi = (r.rs_corr, r.rs_corr_lo, r.rs_corr_hi) if corr else (r.rs_rs, r.rs_rs_lo, r.rs_rs_hi)
+        color = journal.BLUE if lo > 1 else journal.VERMILION if hi < 1 else journal.INK
+        a, b = max(np.log2(lo), lim[0]), min(np.log2(hi), lim[1])
+        ax.plot([a, b], [yi, yi], color=color, linewidth=1.0)
+        for edge, past, mark in ((lim[0], np.log2(lo) < lim[0], "<"), (lim[1], np.log2(hi) > lim[1], ">")):
+            if past:
+                ax.plot(edge, yi, mark, color=color, markersize=3.5)
+        ax.plot(np.log2(rr), yi, "o", markersize=4, color=color, markerfacecolor=color if lo > 1 or hi < 1 else "white",
+                markeredgewidth=0.9)
+        ax.text(lim[1] + 0.08, yi, f"{rr:.2f}× ({lo:.2f}–{hi:.2f})", va="center", fontsize=journal.FLOOR)
+        values.append({"row": r.column, "label": r.label, "rr": rr, "lo": lo, "hi": hi, "corrected": corr,
+                       "exposed": r.exposed})
+    ax.set_yticks([])
+    ax.spines["left"].set_visible(False)
+    rows = matplotlib.transforms.blended_transform_factory(fig.transFigure, ax.transData)
+    for yi, r, label in zip(ys, lines.itertuples(), labels):
+        ax.text(0.01, yi, label, transform=rows, va="center", fontsize=journal.FLOOR, linespacing=1.1,
+                fontweight="normal" if r.level == "value" else "bold")
     for category, title in CATEGORIES.items():
         first = next((yi for yi, r in zip(ys, lines.itertuples()) if r.category == category), None)
         if first is not None:
-            ax.text(label_x, first + 1.2, title, transform=ax.get_yaxis_transform(), color=INK, fontsize=11.5,
-                    fontweight="bold")
-    ax.set_ylim(ys[-1] - 0.7, ys[0] + 1.9)
-    save(fig, "evidence_translates" + (f"_{failure}" if failure != "all" else ""))
+            ax.text(0.01, first + 1.6, title, transform=rows, fontweight="bold", fontsize=journal.BASE)
+    ax.axvline(0, color=journal.INK, linewidth=0.75)
+    xt = [0.25, 0.5, 1, 2, 4]
+    ax.set_xticks(np.log2(xt), [f"{x:g}×" for x in xt])
+    ax.set_xlim(*lim)
+    ax.set_ylim(ys[-1] - 1.2, ys[0] + 2.4)
+    ax.set_xlabel("Approval with the evidence against without it"
+                  + (f", counting only {FAILURE_AXIS[failure]} as failures" if failure != "all" else ""))
+    journal.save(fig, trend_values("evidence_translates" + (f"_{failure}" if failure != "all" else "")),
+                 pd.DataFrame(values))
 
 
 # Evidence lines whose stops are what an outcome's label was read from: published human engagement is the evidence the
