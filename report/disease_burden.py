@@ -38,7 +38,7 @@ import pandas as pd
 from pipeline.opentargets import GERMLINE_DATASOURCES
 from pipeline.disease_burden import NONE, causes, cause_of, shares
 from report import frame
-from report.disease_landscape import DESCENDANTS_SQL, OUT as LANDSCAPE, TARGET_ROLES
+from report.disease_landscape import COUNTED, DESCENDANTS_SQL, OUT as LANDSCAPE, TARGET_ROLES
 
 OUT = os.path.join(frame.REPO, "report", "output", "disease_burden")
 TREND_TARGETS = os.path.join(frame.REPO, "report", "output", "target_origin", "trend_targets.csv")
@@ -47,10 +47,11 @@ TREND_TARGETS = os.path.join(frame.REPO, "report", "output", "target_origin", "t
 # with the disease classes it counts in (None for all) and the least Open Targets score a record needs: somatic drivers
 # count for cancers only. human_genetics_strong keeps the genetic records scored at least STRONG_SCORE: every curated
 # Mendelian gene-disease link (scored 1), and the fine-mapped GWAS genes, gene-burden results and ClinVar calls their
-# sources are confident in.
+# sources are confident in, outside infectious disease, whose targets lie in the pathogen's genome.
 STRONG_SCORE = 0.5
+NOT_INFECTIOUS = tuple(c for c in COUNTED if c != "infectious")
 REACH = {"human_genetics": ("ot", GERMLINE_DATASOURCES, None, 0.0),
-         "human_genetics_strong": ("ot", GERMLINE_DATASOURCES, None, STRONG_SCORE),
+         "human_genetics_strong": ("ot", GERMLINE_DATASOURCES, NOT_INFECTIOUS, STRONG_SCORE),
          "tumour_genetics": ("ot", ("cancer_gene_census", "intogen", "eva_somatic"), ("cancer",), 0.0),
          "mouse_genetics": ("ot", ("impc",), None, 0.0),
          "animal_model_pharmacology": ("models", (), None, 0.0)}
@@ -152,6 +153,9 @@ def main() -> None:
     total = float(c.dalys.sum())
     untouched = per_cause[per_cause.programs.eq(0)]
     n = {"dalys_total": total, "dalys_reached": float(per_cause[per_cause.programs.gt(0)].dalys.sum()),
+         "dalys_placed": float(dalys.sum()),
+         "dalys_placed_outside_infection": float(dalys[t.set_index("mondo_id").genetics.reindex(dalys.index)
+                                                       .ne("infectious")].sum()),
          "programs": len(p), "programs_no_cause": int(p.code.eq(NONE).sum()),
          "distinct_no_cause": int(t.code.eq(NONE).sum()), "distinct": len(t),
          "causes": len(c), "causes_reached": int(per_cause.programs.gt(0).sum()),

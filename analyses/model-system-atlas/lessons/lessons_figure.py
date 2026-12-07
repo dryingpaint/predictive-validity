@@ -1,4 +1,4 @@
-"""The lessons figures in the atlas style (183 mm, Helvetica 5-7 pt, the Capable palette).
+"""The lessons figures in the journal style of report.style (183 mm, Helvetica 9 pt, 8 pt floor, Okabe-Ito).
 
 atlas_lessons.*          a  tiles whose engagement headline matched, by efficacy headline: by class outcome, by the engagement
                             readout's tier and by area, each with the contradicted share and its Wilson 95 % interval
@@ -6,7 +6,8 @@ atlas_lessons.*          a  tiles whose engagement headline matched, by efficacy
                             silent on the harm, said there would be none, false alarm
 atlas_lessons_families.* the family forests (efficacy yes-PPV and safety held), supplementary
 
-Called by lessons.py figure; draws from the CSVs beside it."""
+Called by lessons.py figure; draws from the CSVs beside it. The caption carries each panel's message, so the figures
+have no titles."""
 from __future__ import annotations
 
 import os
@@ -17,44 +18,44 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import pandas as pd  # noqa: E402
-from matplotlib.patches import Rectangle  # noqa: E402
+from matplotlib.patches import Patch  # noqa: E402
+
+from report import style as journal  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 from families import FAMILIES  # noqa: E402
-from glance_nature import INK, MUTED, RC, RULE, STATUS  # noqa: E402
 
-MATCHED, CONTRA, RETRO, UNTESTED = STATUS["same"][0], STATUS["contra"][0], STATUS["retro"][0], STATUS["untested"][0]
-HARM_LABEL = {"immune": "Immune-mediated", "liver": "Liver", "cardiovascular": "Cardiovascular", "metabolic_endocrine_bone": "Metabolic, endocrine, bone",
-              "haematological": "Haematological", "gastrointestinal": "Gastrointestinal", "cns": "CNS", "skin": "Skin", "ocular": "Ocular",
+HARM_LABEL = {"immune": "Immune-mediated", "liver": "Liver", "cardiovascular": "Cardiovascular",
+              "metabolic_endocrine_bone": "Metabolic, endocrine, bone", "haematological": "Haematological",
+              "gastrointestinal": "Gastrointestinal", "cns": "CNS", "skin": "Skin", "ocular": "Ocular",
               "respiratory": "Respiratory", "renal": "Renal", "musculoskeletal": "Musculoskeletal", "other": "Other"}
-TYPE_STYLE = {"silent": (CONTRA, None, "Silent on the harm"), "stated_safe": (CONTRA, "////", "Said there would be no harm"),
-              "false_alarm": (RETRO, None, "False alarm")}
-EFF_STYLE = {"matched": (MATCHED, "Efficacy matched"), "contradicted": (CONTRA, "Efficacy contradicted"), "not_compared": (UNTESTED, "Efficacy never compared")}
-GROUP_LABEL = {"outcome": "By class outcome", "tier": "By the engagement readout", "area": "By disease area (3 tiles or more)"}
+TYPE_STYLE = {"silent": (journal.VERMILION, None, "Silent on the harm"),
+              "stated_safe": (journal.VERMILION, "////", "Said there would be no harm"),
+              "false_alarm": (journal.ORANGE, None, "False alarm")}
+EFF_STYLE = {"matched": (journal.BLUE, "Efficacy held"), "contradicted": (journal.VERMILION, "Efficacy failed"),
+             "not_compared": (journal.LIGHT, "Efficacy never compared")}
+GROUP_LABEL = {"outcome": "Class outcome", "tier": "Engagement readout", "area": "Disease area"}
 
 
-def clean(ax) -> None:
-    for side in ("top", "right", "left"):
-        ax.spines[side].set_visible(False)
-    ax.spines["bottom"].set_linewidth(0.5)
-    ax.spines["bottom"].set_color(MUTED)
-    ax.tick_params(axis="x", labelsize=5.5, width=0.5, length=2, colors=MUTED, labelcolor=INK)
-    ax.set_yticks([])
+def axes(ax) -> None:
+    ax.spines["left"].set_visible(False)
+    ax.tick_params(axis="y", length=0)
 
 
-def legend(ax, handles, labels, x: float) -> None:
-    ax.legend(handles, labels, fontsize=5, frameon=False, loc="upper left", bbox_to_anchor=(x, -0.14), ncol=3, handlelength=1.2,
-              handletextpad=0.4, columnspacing=1.0, borderaxespad=0)
+def bold_ticks(ax, ticks: list[float], labels: list[str], bold: list[bool]) -> None:
+    ax.set_yticks(ticks, labels)
+    for tick, b in zip(ax.get_yticklabels(), bold):
+        tick.set_fontweight("bold" if b else "normal")
 
 
-def engagement_panel(ax, es: pd.DataFrame, n_tiles: int) -> None:
-    """One 100 % stacked bar per row of the engagement summary, grouped, the contradicted share and its interval at the right."""
-    y = 0.0
+def engagement_panel(ax, es: pd.DataFrame, n_tiles: int) -> pd.DataFrame:
+    """One 100 % stacked bar per row of the engagement summary, grouped, the failed share and its interval at the right."""
+    y, ticks, labels, bold, values = 0.0, [], [], [], []
     for group in ["outcome", "tier", "area"]:
-        ax.text(-0.02, y - 0.05, GROUP_LABEL[group], fontsize=5, color=MUTED, ha="right", va="center", style="italic")
-        y -= 0.8
+        ticks.append(y), labels.append(GROUP_LABEL[group]), bold.append(True)
+        y -= 1
         for r in es[es.group == group].itertuples():
             x = 0.0
             for key, (color, _) in EFF_STYLE.items():
@@ -62,72 +63,68 @@ def engagement_panel(ax, es: pd.DataFrame, n_tiles: int) -> None:
                 if not n:
                     continue
                 w = n / r.n
-                ax.add_patch(Rectangle((x, y - 0.36), w, 0.72, facecolor=color, edgecolor="white", linewidth=0.5))
-                if w > 0.07:
-                    ax.text(x + w / 2, y, str(n), fontsize=5, ha="center", va="center", color=INK if key == "not_compared" else "white")
+                ax.barh(y, w, left=x, height=0.7, color=color, edgecolor="white", linewidth=0.5)
+                if w > 0.08:
+                    ax.text(x + w / 2, y, str(n), fontsize=journal.FLOOR, ha="center", va="center",
+                            color=journal.INK if key == "not_compared" else "white")
                 x += w
-            ax.text(-0.02, y, r.label, fontsize=5.5, ha="right", va="center", color=INK)
-            ax.text(1.03, y, f"{r.contradicted}/{r.n} · {100 * r.share:.0f} % ({100 * r.lo:.0f}–{100 * r.hi:.0f})", fontsize=5, ha="left", va="center", color=MUTED)
-            y -= 1.0
+            ax.text(1.03, y, f"{r.contradicted} of {r.n}  {100 * r.share:.0f}% ({100 * r.lo:.0f}–{100 * r.hi:.0f})",
+                    fontsize=journal.FLOOR, ha="left", va="center")
+            ticks.append(y), labels.append(r.label), bold.append(False)
+            values.append({"panel": "a", "group": group, "label": r.label, "n": r.n, "matched": r.matched,
+                           "contradicted": r.contradicted, "not_compared": r.not_compared, "lo": r.lo, "hi": r.hi})
+            y -= 1
         y -= 0.3
-    ax.set_xlim(-0.02, 1.02)
-    ax.set_ylim(y + 0.6, 0.5)
-    ax.set_xticks([0, 0.5, 1])
-    ax.set_xticklabels(["0", "50 %", "100 %"])
+    bold_ticks(ax, ticks, labels, bold)
+    ax.text(1.03, 0.0, "Efficacy failed (95% CI)", fontsize=journal.FLOOR, ha="left", va="center", fontweight="bold")
+    ax.set_xlim(0, 1)
+    ax.set_ylim(y + 0.6, 0.6)
+    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
     n_held = int(es[es.group == "outcome"].n.sum())
-    ax.set_xlabel(f"Tiles whose engagement headline matched ({n_held} of {n_tiles})", fontsize=6, labelpad=2)
-    ax.set_title("a  Target reached, disease still unpredicted", fontsize=7, loc="left", pad=6)
-    ax.text(1.03, 0.45, "contradicted (Wilson 95 %)", fontsize=5, color=MUTED, ha="left", va="center", style="italic")
-    legend(ax, [Rectangle((0, 0), 1, 1, facecolor=c, edgecolor="white", linewidth=0.5) for c, _ in EFF_STYLE.values()], [l for _, l in EFF_STYLE.values()], -0.5)
-    clean(ax)
+    ax.set_xlabel(f"Pairs whose engagement prediction held ({n_held} of {n_tiles})")
+    ax.legend(handles=[Patch(facecolor=c, label=l) for c, l in EFF_STYLE.values()], loc="upper left",
+              bbox_to_anchor=(0, -0.09), ncols=3, fontsize=journal.FLOOR, handlelength=1.0)
+    axes(ax)
+    return pd.DataFrame(values)
 
 
-def safety_panel(ax, u: pd.DataFrame, n_systems: int, n_tracks: int) -> None:
+def safety_panel(ax, u: pd.DataFrame, n_systems: int, n_tracks: int) -> pd.DataFrame:
     """Stacked counts per harm class from the unique (system, harm, type) rows."""
     counts = u.harm.value_counts()
-    y = 0.0
     by_type = pd.crosstab(u.harm, u.type)
-    for harm in counts.index:
+    values = []
+    for i, harm in enumerate(counts.index):
         left = 0
         for key, (color, hatch, _) in TYPE_STYLE.items():
             n = int(by_type.loc[harm].get(key, 0))
             if n:
-                ax.add_patch(Rectangle((left, y - 0.36), n, 0.72, facecolor=color, edgecolor="white", linewidth=0.5, hatch=hatch))
+                ax.barh(-i, n, left=left, height=0.7, color=color, edgecolor="white", linewidth=0.5, hatch=hatch)
                 left += n
-        ax.text(-0.3, y, HARM_LABEL[harm], fontsize=5.5, ha="right", va="center", color=INK)
-        ax.text(left + 0.3, y, str(left), fontsize=5, ha="left", va="center", color=MUTED)
-        y -= 1.0
-    ax.set_xlim(-0.3, counts.max() + 1.5)
-    ax.set_ylim(y + 0.4, 0.5)
-    ax.set_xticks(range(0, int(counts.max()) + 1, 4))
-    ax.set_xlabel(f"Safety contradictions: {n_systems} model systems ({n_tracks} tracks), by harm", fontsize=6, labelpad=2)
-    ax.set_title("b  What the safety models missed", fontsize=7, loc="left", pad=6)
-    legend(ax, [Rectangle((0, 0), 1, 1, facecolor=c, hatch=hch, edgecolor="white", linewidth=0.5) for c, hch, _ in TYPE_STYLE.values()],
-           [l for _, _, l in TYPE_STYLE.values()], -0.52)
-    clean(ax)
-
-
-def save(fig, out: str) -> None:
-    for ext in ("png", "pdf", "svg"):
-        fig.savefig(f"{out}.{ext}", dpi=300 if ext == "png" else None)
-    plt.close(fig)
-    print(f"wrote {out}.png/.pdf/.svg")
+            values.append({"panel": "b", "harm": harm, "type": key, "n": n})
+        ax.text(left + 0.4, -i, str(left), fontsize=journal.FLOOR, ha="left", va="center")
+    ax.set_yticks([-i for i in range(len(counts))], [HARM_LABEL[h] for h in counts.index])
+    ax.set_ylim(-len(counts) + 0.4, 0.6)
+    ax.set_xlim(0, counts.max() + 3)
+    ax.set_xlabel(f"Safety predictions that failed: {n_systems} model systems ({n_tracks} predictions)")
+    ax.legend(handles=[Patch(facecolor=c, hatch=h, edgecolor="white", label=l) for c, h, l in TYPE_STYLE.values()],
+              loc="lower right", ncols=1, fontsize=journal.FLOOR, handlelength=1.0)
+    axes(ax)
+    return pd.DataFrame(values)
 
 
 def draw(es: pd.DataFrame, n_tiles: int, u: pd.DataFrame, n_tracks: int, out: str) -> None:
-    plt.rcParams.update(RC)
-    fig = plt.figure(figsize=(7.2, 4.1))
-    ax_a = fig.add_axes([0.20, 0.17, 0.235, 0.70])
-    ax_b = fig.add_axes([0.72, 0.17, 0.24, 0.70])
-    engagement_panel(ax_a, es, n_tiles)
-    safety_panel(ax_b, u, u.model_id.nunique(), n_tracks)
-    fig.text(0.5, 0.012, "Every tile reached Phase 2: a model that said no and was believed is not here. Nothing here is a sensitivity. "
-             "Statuses are the atlas's adjudicated statuses.", fontsize=5, color=MUTED, ha="center", va="bottom")
-    save(fig, out)
+    with plt.rc_context(journal.RC):
+        fig, (a, b) = journal.figure("double", 175 * journal.MM, nrows=2, height_ratios=[1.45, 1])
+        va = engagement_panel(a, es, n_tiles)
+        vb = safety_panel(b, u, u.model_id.nunique(), n_tracks)
+        journal.panel(a, "a")
+        journal.panel(b, "b")
+        journal.save(fig, out, pd.concat([va, vb]))
+    print(f"wrote {out}.png/.pdf/.svg")
 
 
-def forest(ax, r: pd.DataFrame, title: str, xlabel: str) -> None:
-    """Dot and interval per family, ranked families first, the rest below a rule; matched/compared and n tiles at the right."""
+def forest(ax, r: pd.DataFrame, xlabel: str) -> pd.DataFrame:
+    """Dot and interval per family, ranked families first, the rest below a rule; held of compared and pairs at right."""
     ranked = r[r.rankable].sort_values(["ppv", "n_tiles"], ascending=[False, False])
     rest = r[~r.rankable].sort_values(["n_tiles", "ppv"], ascending=[False, False])
     rows = pd.concat([ranked, rest]).reset_index(drop=True)
@@ -139,37 +136,42 @@ def forest(ax, r: pd.DataFrame, title: str, xlabel: str) -> None:
         ys.append(y)
         y -= 1.0
     pooled = r.pooled.iloc[0]
-    ax.axvline(pooled, color=CONTRA, lw=0.6, ls=(0, (3, 2)), zorder=1)
-    ax.text(pooled, 1.05, f"all {pooled:.2f}", fontsize=5, color=CONTRA, ha="center", va="bottom")
+    ax.axvline(pooled, color=journal.INK, lw=0.75, ls=(0, (3, 2)), zorder=1)
+    ax.text(pooled, 0.9, f"All families {pooled:.0%}", fontsize=journal.FLOOR, ha="center", va="bottom")
+    values = []
     for (_, row), yy in zip(rows.iterrows(), ys):
         if row.rankable:
-            ax.plot([row.lo, row.hi], [yy, yy], color=MUTED, lw=0.7, solid_capstyle="butt", zorder=2)
-            ax.plot(row.ppv, yy, "o", ms=3.2, color=INK, zorder=3)
+            ax.plot([row.lo, row.hi], [yy, yy], color=journal.INK, lw=1.0, solid_capstyle="butt", zorder=2)
+            ax.plot(row.ppv, yy, "o", ms=4, color=journal.INK, zorder=3, clip_on=False)
         else:
-            ax.plot(row.ppv, yy, "o", ms=3.0, markerfacecolor="white", markeredgecolor=INK, markeredgewidth=0.6, zorder=3)
-        ax.text(-0.05, yy, FAMILIES[row.family][1], fontsize=5.5, ha="right", va="center", color=INK)
-        ax.text(1.05, yy, f"{row.matched}/{row.n_tracks} · {row.n_tiles} tiles", fontsize=5, ha="left", va="center", color=MUTED)
+            ax.plot(row.ppv, yy, "o", ms=4, markerfacecolor="white", markeredgecolor=journal.INK,
+                    markeredgewidth=0.75, zorder=3, clip_on=False)
+        ax.text(1.03, yy, f"{row.matched} of {row.n_tracks}  ({row.n_tiles} pair{'s' if row.n_tiles != 1 else ''})", fontsize=journal.FLOOR,
+                ha="left", va="center")
+        values.append({"family": row.family, "matched": row.matched, "tracks": row.n_tracks, "pairs": row.n_tiles,
+                       "share": row.ppv, "lo": row.lo if row.rankable else None, "hi": row.hi if row.rankable else None})
+    ax.set_yticks(ys, [FAMILIES[f][1] for f in rows.family])
     if n_rank < len(rows):
         yr = ys[n_rank] + 0.85
-        ax.plot([-0.02, 1.02], [yr, yr], color=RULE, lw=0.5, clip_on=False)
-        ax.text(1.05, yr, "fewer than 4 tiles", fontsize=5, color=MUTED, ha="left", va="center", style="italic")
-    ax.set_xlim(-0.02, 1.02)
-    ax.set_ylim(min(ys) - 0.7, 1.7)
-    ax.set_xticks([0, 0.25, 0.5, 0.75, 1])
-    ax.set_xticklabels(["0", "", "0.5", "", "1"])
-    ax.set_xlabel(xlabel, fontsize=6, labelpad=2)
-    ax.set_title(title, fontsize=7, loc="left", pad=6)
-    clean(ax)
+        ax.axhline(yr, color=journal.NEUTRAL, lw=0.5)
+        ax.text(1.03, yr, "Fewer than 4 pairs", fontsize=journal.FLOOR, ha="left", va="center", style="italic")
+    ax.set_xlim(0, 1)
+    ax.set_ylim(min(ys) - 0.7, 1.9)
+    ax.spines["bottom"].set_bounds(0, 1)
+    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    ax.set_xlabel(xlabel)
+    axes(ax)
+    return pd.DataFrame(values)
 
 
 def draw_families(rates: pd.DataFrame, out: str) -> None:
     """Supplementary: the family forests. A family's rate follows the classes it served; the by-outcome CSV is the control."""
-    plt.rcParams.update(RC)
-    fig = plt.figure(figsize=(7.2, 4.4))
-    ax_a = fig.add_axes([0.20, 0.12, 0.19, 0.78])
-    ax_b = fig.add_axes([0.72, 0.12, 0.19, 0.78])
-    forest(ax_a, rates[rates.q == "efficacy"], "a  Efficacy: what a model's yes was worth", "Share of positive efficacy predictions the trial confirmed")
-    forest(ax_b, rates[rates.q == "safety"], "b  Safety: how often the safety picture held", "Share of safety predictions that held in patients")
-    fig.text(0.5, 0.012, "Rates follow the classes each family served. Intervals: 95 % cluster bootstrap over tiles. "
-             "Nothing here is a sensitivity.", fontsize=5, color=MUTED, ha="center", va="bottom")
-    save(fig, out)
+    eff, saf = rates[rates.q == "efficacy"], rates[rates.q == "safety"]
+    with plt.rc_context(journal.RC):
+        fig, (a, b) = journal.figure("double", 240 * journal.MM, nrows=2, height_ratios=[len(eff) + 3, len(saf) + 3])
+        va = forest(a, eff, "Predictions that the drug would work that held in patients")
+        vb = forest(b, saf, "Safety predictions that held in patients")
+        journal.panel(a, "a")
+        journal.panel(b, "b")
+        journal.save(fig, out, pd.concat([va.assign(panel="a"), vb.assign(panel="b")]))
+    print(f"wrote {out}.png/.pdf/.svg")
