@@ -1840,8 +1840,8 @@ FRAMEWORK_GROUPS = [("Tests causation in people", ("human_genetics", "tumour_gen
 # report.single_target why_not_one_drug for a disease no drug brings to the goal: (key, label, colour)
 NOT_ONE_DRUG = [("different_patients", "Different patients need different targets", journal.ORANGE),
                 ("several_targets", "Each patient needs several targets", journal.PURPLE),
-                ("cant_tell", "Two or more pathways, evidence can't tell", journal.LIGHT),
-                ("not_assessed", "One approved pathway, question can't be asked", journal.LIGHT)]
+                ("cant_tell", "Several kinds of drug approved, no data comparing them", journal.NEUTRAL),
+                ("not_assessed", "Only one kind of drug approved, nothing to compare", journal.LIGHT)]
 
 
 @styled
@@ -1850,13 +1850,11 @@ def evidence_framework():
     chosen any other way (report.target_origin route_contrasts), grouped by what the evidence tests (FRAMEWORK_GROUPS);
     (b) the diseases with approved drugs and comparable controlled evidence, by whether one drug, several together or
     neither yet brings half of patients to the treatment goal (report.single_target universe outcome_50), the last
-    split by why one drug does not (why_not_one_drug, NOT_ONE_DRUG), the reasons in italics and bracketed."""
+    followed by one bar of the diseases no drug brings to the goal, split by why (why_not_one_drug, NOT_ONE_DRUG)."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts.csv"))
     t = t[t.outcome.eq("approved")].set_index("route")
     u = pd.read_csv(os.path.join(OUT, "single_target", "universe.csv"))
-    fig = plt.figure(figsize=(journal.DOUBLE, 165 * journal.MM), layout="constrained")
-    grid = fig.add_gridspec(2, 2, height_ratios=[2.3, 1.3], width_ratios=[1.35, 1])
-    a, b = fig.add_subplot(grid[0, :]), fig.add_subplot(grid[1, 0])
+    fig, (a, b) = journal.figure("double", 175 * journal.MM, nrows=2, height_ratios=[2.3, 1.15])
     values = []
 
     lim = np.log2(ROUTE_LIM)
@@ -1895,25 +1893,36 @@ def evidence_framework():
     counts = u.outcome_50.value_counts()
     judged = int(sum(counts.get(k, 0) for k in SUPPLY_OUTCOMES))
     unsolved = u[u.outcome_50.eq("unsolved_with_drugs")].why_not_one_drug.value_counts()
-    bars = [("One drug reaches the goal", int(counts.get("solved_by_one_drug", 0)), journal.BLUE, False),
-            ("Only a combination reaches the goal", int(counts.get("solved_by_stacking", 0)), journal.SKY, False),
-            ("No drug reaches the goal", int(counts.get("unsolved_with_drugs", 0)), journal.NEUTRAL, True),
-            *[(label, int(unsolved.get(key, 0)), color, None) for key, label, color in NOT_ONE_DRUG]]
-    for i, (label, k, color, _) in enumerate(bars):
+    bars = [("One drug reaches the goal", int(counts.get("solved_by_one_drug", 0)), journal.BLUE),
+            ("Only a combination reaches the goal", int(counts.get("solved_by_stacking", 0)), journal.SKY),
+            ("No drug reaches the goal", int(counts.get("unsolved_with_drugs", 0)), "#595959")]
+    for i, (label, k, color) in enumerate(bars):
         b.barh(-i, k, height=0.6, color=color, linewidth=0)
         b.text(k + judged * 0.015, -i, f"{k} ({k / judged:.0%})", va="center", fontsize=journal.FLOOR)
-        values.append({"panel": "b", "group": label.strip(), "diseases": k})
-    b.set_yticks([-i for i in range(len(bars))], [label for label, *_ in bars])
-    for tick, (*_, head) in zip(b.get_yticklabels(), bars):
-        tick.set_fontweight("bold" if head else "normal")
-        tick.set_fontstyle("italic" if head is None else "normal")
-    sub = [-i for i, (*_, head) in enumerate(bars) if head is None]  # the reasons, bracketed under their total
-    b.plot([-0.012, -0.012], [min(sub) - 0.3, max(sub) + 0.3], color=journal.INK, linewidth=0.75, clip_on=False,
-           transform=b.get_yaxis_transform())
+        values.append({"panel": "b", "group": label, "diseases": k})
+    # why no drug reaches the goal: one bar of the same diseases, split by why_not_one_drug (NOT_ONE_DRUG)
+    y, left, n = -len(bars) - 0.7, 0.0, bars[-1][1]
+    for key, label, color in NOT_ONE_DRUG:
+        k = int(unsolved.get(key, 0))
+        b.barh(y, k, left=left, height=0.6, color=color, linewidth=0.5, edgecolor="white")
+        if k >= 20:
+            b.text(left + k / 2, y, str(k), ha="center", va="center", fontsize=journal.FLOOR)
+        values.append({"panel": "b", "group": label, "diseases": k})
+        left += k
+    found = {key: int(unsolved.get(key, 0)) for key, *_ in NOT_ONE_DRUG}
+    b.text(n + judged * 0.015, y, f"different patients {found['different_patients']}, "
+           f"several targets {found['several_targets']}", va="center", fontsize=journal.FLOOR)
+    b.plot([0, 0], [-len(bars) + 1 - 0.3, y - 0.3], color=journal.INK, linewidth=0.5)
+    b.plot([n, n], [-len(bars) + 1 - 0.3, y + 0.3], color=journal.NEUTRAL, linewidth=0.5, linestyle=":")
+    b.set_yticks([*(-i for i in range(len(bars))), y], [*(label for label, *_ in bars), f"Why no drug reaches it ({n})"])
+    b.get_yticklabels()[-1].set_fontstyle("italic")
     b.tick_params(axis="y", length=0)
     b.spines["left"].set_visible(False)
-    b.set_xlim(0, max(k for _, k, *_ in bars) * 1.4)
-    b.set_xlabel(f"Diseases with approved drugs ({judged}); goal: half of patients respond beyond placebo")
+    b.set_xlim(0, 160)
+    b.set_xlabel(f"Diseases with approved drugs ({judged})")
+    b.legend(handles=[matplotlib.patches.Patch(color=color, label=label) for _, label, color in NOT_ONE_DRUG],
+             loc="upper left", bbox_to_anchor=(0, -0.32), ncols=1, fontsize=journal.FLOOR, frameon=False,
+             handlelength=1.0)
     for ax, letter in ((a, "a"), (b, "b")):
         journal.panel(ax, letter)
     journal.save(fig, trend_values("evidence_framework"), pd.DataFrame(values))
