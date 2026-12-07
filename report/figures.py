@@ -1490,6 +1490,45 @@ def future_directions():
     journal.save(fig, trend_values("future_directions"), pd.concat([pd.DataFrame(values), mech.assign(panel="b")]))
 
 
+@styled
+def burden_roles():
+    """The target-role panel weighted by disease burden (report.disease_burden roles.csv): for each class, (a) the
+    DALYs its drug programs carry split by what the drugs act on, (b) the same as shares; classes in the outlook
+    figure's order, with disease groupings last."""
+    r = pd.read_csv(os.path.join(OUT, "disease_burden", "roles.csv")).set_index("genetics")
+    names = {g: n for g, n, *_ in DIRECTIONS} | {"grouping": "Disease groupings"}
+    rows = [g for g in [*(g for g, *_ in DIRECTIONS), "grouping"] if g in r.index and r.loc[g, "dalys"] >= 1e6]
+    fig, (a, b) = journal.figure("double", 95 * journal.MM, ncols=2, width_ratios=[1, 1], sharey=True)
+    top = r.loc[rows, "dalys"].max() / 1e6
+    for i, g in enumerate(rows):
+        total, left_a, left_b = r.loc[g, "dalys"] / 1e6, 0.0, 0.0
+        for kind, color in ROLE_COLORS.items():
+            share = r.loc[g, kind]
+            a.barh(-i, share * total, left=left_a, height=0.62, color=color, linewidth=0)
+            b.barh(-i, share, left=left_b, height=0.62, color=color, linewidth=0)
+            if share >= 0.08:
+                b.text(left_b + share / 2, -i, f"{share:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
+                       color=journal.INK)
+            left_a += share * total
+            left_b += share
+        a.text(total + top * 0.015, -i, f"{total:,.0f}", va="center", fontsize=journal.FLOOR)
+    a.set_yticks([-i for i in range(len(rows))], [names[g] for g in rows])
+    for ax in (a, b):
+        ax.tick_params(axis="y", length=0)
+        ax.spines["left"].set_visible(False)
+    a.set_xlim(0, top * 1.2)
+    a.set_xlabel("DALYs of the diseases tried, millions (2021)")
+    b.set_xlim(0, 1)
+    b.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    b.set_xlabel("Share, weighted by DALYs")
+    fig.legend(handles=[matplotlib.patches.Patch(color=col, label=kind[0].upper() + kind[1:])
+                        for kind, col in ROLE_COLORS.items()], loc="outside lower center", ncols=5,
+               fontsize=journal.FLOOR, handlelength=1.0, frameon=False)
+    journal.panel(a, "a", x=-0.68)
+    journal.panel(b, "b", x=-0.04)
+    journal.save(fig, trend_values("burden_roles"), r.loc[rows].reset_index())
+
+
 ORIGIN_AREA_PANELS = 12  # disease areas drawn, the largest by settled targets; "other" and "unmapped" are not areas
 ORIGIN_AREA_COLS = 4
 
@@ -1631,6 +1670,8 @@ def main():
         genetic_cause()
         if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend.csv")):
             future_directions()
+    if os.path.exists(os.path.join(OUT, "disease_burden", "roles.csv")):
+        burden_roles()
     if os.path.exists(os.path.join(OUT, "disease_funnel", "funnel.csv")):
         disease_funnel()
     if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv")):
