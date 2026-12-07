@@ -17,7 +17,10 @@ Burden by how targets were chosen (origins.csv): each drug group of the target-o
 (report.target_origin trend_targets.csv: targets first tested 2008-2019, with their origin and whether an approval
 followed within the trend's years) is placed on its distinct disease (the disease itself when distinct, else the
 smallest distinct disease above it), and per origin the DALYs of the distinct diseases its targets were tested in are
-summed, each disease once, with those where one of its targets led to an approval apart.
+summed, each disease once, with those where one of its targets led to an approval apart. Beside them, the DALYs the
+origin could address: the distinct diseases for which that kind of evidence already exists for at least one target
+(REACH: Open Targets evidence by data source, and the animal disease models of the literature screen), each disease
+counted once; an origin with no disease-wide record of its evidence has none.
 
 Writes report/output/disease_burden/: origins.csv (per origin: distinct diseases and their DALYs, tested and with an
 approval), status.csv (per genetics class and family_status: distinct diseases and
@@ -32,12 +35,22 @@ import os
 
 import pandas as pd
 
+from pipeline.opentargets import GERMLINE_DATASOURCES
 from pipeline.disease_burden import NONE, causes, cause_of, shares
 from report import frame
 from report.disease_landscape import DESCENDANTS_SQL, OUT as LANDSCAPE, TARGET_ROLES
 
 OUT = os.path.join(frame.REPO, "report", "output", "disease_burden")
 TREND_TARGETS = os.path.join(frame.REPO, "report", "output", "target_origin", "trend_targets.csv")
+# Where each origin's kind of evidence is recorded disease by disease: Open Targets data sources (ot_evidence, loaded
+# by pipeline.opentargets, ClinVar to its pathogenic calls), or the animal disease models of the literature screen;
+# with the disease classes it counts in (None for all): somatic drivers count for cancers only
+REACH = {"human_genetics": ("ot", GERMLINE_DATASOURCES, None),
+         "tumour_genetics": ("ot", ("cancer_gene_census", "intogen", "eva_somatic"), ("cancer",)),
+         "mouse_genetics": ("ot", ("impc",), None),
+         "animal_model_pharmacology": ("models", (), None)}
+OT_DISEASES_SQL = "SELECT DISTINCT disease_id AS mondo_id FROM preclin.ot_evidence WHERE datasource = ANY(%s)"
+MODEL_DISEASES_SQL = "SELECT DISTINCT mondo_id FROM preclin.literature_model_disease WHERE mondo_id IS NOT NULL"
 ROLES = list(TARGET_ROLES.values())
 
 
@@ -88,6 +101,20 @@ def by_origin(targets: pd.DataFrame, dalys: pd.Series) -> pd.DataFrame:
     return pd.DataFrame(rows).sort_values("dalys", ascending=False)
 
 
+def reach(genetics: pd.Series, descendants: pd.DataFrame, dalys: pd.Series) -> dict[str, dict]:
+    """Per origin of REACH, the distinct diseases (genetics: distinct disease -> class) its kind of evidence exists
+    for, in the classes it counts in (a subtype's evidence counts for the distinct disease it folds into), and their
+    DALYs. An origin's reach is an upper bound: one record of the evidence for one target is enough."""
+    out = {}
+    for origin, (where, sources, classes) in REACH.items():
+        ids = set(frame.query(OT_DISEASES_SQL, (list(sources),)).mondo_id if where == "ot"
+                  else frame.query(MODEL_DISEASES_SQL).mondo_id)
+        reached = {d for d in distinct_of(ids, set(genetics.index), descendants).values()
+                   if classes is None or genetics[d] in classes}
+        out[origin] = {"diseases_could": len(reached), "dalys_could": float(dalys.reindex(list(reached)).fillna(0).sum())}
+    return out
+
+
 def main() -> None:
     os.makedirs(OUT, exist_ok=True)
     c = causes()
@@ -101,8 +128,11 @@ def main() -> None:
     dalys = t[t.code.ne(NONE)].merge(c[["code", "dalys"]], on="code").pipe(
         lambda x: pd.Series((x.dalys * x.share).to_numpy(), index=x.mondo_id))
     tt = pd.read_csv(TREND_TARGETS)
-    to_distinct = distinct_of(set(tt.mondo_id), set(t.mondo_id), frame.query(DESCENDANTS_SQL))
+    descendants = frame.query(DESCENDANTS_SQL)
+    to_distinct = distinct_of(set(tt.mondo_id), set(t.mondo_id), descendants)
     origins = by_origin(tt.assign(disease=tt.mondo_id.map(to_distinct)), dalys)
+    could = pd.DataFrame.from_dict(reach(t.set_index("mondo_id").genetics, descendants, dalys), orient="index")
+    origins = origins.merge(could, left_on="origin", right_index=True, how="left")
     origins.to_csv(os.path.join(OUT, "origins.csv"), index=False)
     roles = weighted(p, c)
     roles.to_csv(os.path.join(OUT, "roles.csv"), index=False)
@@ -122,7 +152,8 @@ def main() -> None:
         json.dump(n, f, indent=1)
     print(status.pivot_table(index="genetics", columns="family_status", values="dalys", fill_value=0)
           .div(1e6).round(1).to_string())
-    print(origins.assign(dalys=origins.dalys / 1e6, dalys_approved=origins.dalys_approved / 1e6).round(1)
+    print(origins.assign(dalys=origins.dalys / 1e6, dalys_approved=origins.dalys_approved / 1e6,
+                         dalys_could=origins.dalys_could / 1e6).round(1)
           .to_string(index=False))
     print(roles.round(3).to_string(index=False))
     print(json.dumps({k: v for k, v in n.items() if k != "untouched_by_group"}, indent=1))

@@ -1495,17 +1495,15 @@ def burden_map():
     """The disease map weighted by burden, and how targets were chosen. (a) The DALYs of all classes together, then of
     each class, as shares by how far drugs have got with its distinct diseases (report.disease_burden status.csv,
     MAP_STATUS), each distinct disease carrying its estimated share of its WHO cause; (b) per origin, the DALYs of the
-    distinct diseases its targets first tested 2008-2019 were tested in, the part where one led to an approval within
-    the trend's years darker (origins.csv); (c) those targets summed over the years of first entry, by origin
+    distinct diseases its kind of evidence exists for (could address, where measured), of those its targets first
+    tested 2008-2019 were tested in, and of those where one led to an approval within the trend's years (origins.csv); (c) those targets summed over the years of first entry, by origin
     (report.target_origin origin_trend_by_year, origin_lines)."""
     st = pd.read_csv(os.path.join(OUT, "disease_burden", "status.csv"))
     o = pd.read_csv(os.path.join(OUT, "disease_burden", "origins.csv"))
     by_year = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
     years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
     names = {g: n for g, n, *_ in DIRECTIONS} | {"grouping": "Disease groupings"}
-    fig = plt.figure(figsize=(journal.DOUBLE, 175 * journal.MM), layout="constrained")
-    grid = fig.add_gridspec(2, 2, height_ratios=[1.15, 1], width_ratios=[1, 1.1])
-    a, b, c = fig.add_subplot(grid[0, :]), fig.add_subplot(grid[1, 0]), fig.add_subplot(grid[1, 1])
+    fig, (a, b, c) = journal.figure("double", 230 * journal.MM, nrows=3, height_ratios=[1.15, 1, 0.9])
     rows = [g for g, *_ in DIRECTIONS]
     shown = st[st.genetics.isin(rows)]
     bars = [("All diseases", shown.groupby("family_status").dalys.sum() / 1e6, 0.0)]
@@ -1529,24 +1527,29 @@ def burden_map():
     a.set_xlabel("Share of DALYs, by how far drugs have got (DALYs at right, millions, 2021)")
     a.legend(handles=[matplotlib.patches.Patch(color=col, label=lab) for lab, _, col in MAP_STATUS],
              loc="upper left", bbox_to_anchor=(0, -0.2), ncols=4, fontsize=journal.FLOOR, handlelength=1.0)
-    o = o[o.origin.isin(trend_origins(by_year))].sort_values("dalys")
+    o = o[o.origin.isin(trend_origins(by_year))].sort_values(["dalys_could", "dalys"], na_position="first")
+    top = float(o[["dalys", "dalys_could"]].max().max()) / 1e6
     for i, r in enumerate(o.itertuples()):
         color = origin_okabe(r.origin)
-        b.barh(i, r.dalys / 1e6, height=0.62, color=color, alpha=0.35, linewidth=0)
+        could = r.dalys_could / 1e6 if pd.notna(r.dalys_could) else None
+        if could is not None:
+            b.barh(i, could, height=0.62, color=color, alpha=0.18, linewidth=0)
+        b.barh(i, r.dalys / 1e6, height=0.62, color=color, alpha=0.45, linewidth=0)
         b.barh(i, r.dalys_approved / 1e6, height=0.62, color=color, linewidth=0)
-        b.text(r.dalys / 1e6 + o.dalys.max() / 1e6 * 0.02, i, f"{r.dalys / 1e6:,.0f} ({r.diseases})", va="center",
-               fontsize=journal.FLOOR)
+        end = max(could or 0, r.dalys / 1e6)
+        label = (f"tested {r.dalys / 1e6:,.0f} of {could:,.0f} it could address" if could is not None
+                 else f"tested {r.dalys / 1e6:,.0f}; what it could address is not measured")
+        b.text(end + top * 0.015, i, label, va="center", fontsize=journal.FLOOR)
     b.set_yticks(range(len(o)), [SHORT_NAMES.get(x, x) for x in o.origin])
-    for tick, origin in zip(b.get_yticklabels(), o.origin):
-        tick.set_fontweight("bold" if origin == "human_genetics" else "normal")
-    b.set_xlim(0, o.dalys.max() / 1e6 * 1.35)
-    b.set_xlabel("DALYs of diseases tested, millions (diseases)")
-    b.legend(handles=[matplotlib.patches.Patch(color=journal.NEUTRAL, alpha=0.35, label="Tested"),
+    b.set_xlim(0, top * 1.6)
+    b.set_xlabel("DALYs, millions (2021)")
+    b.legend(handles=[matplotlib.patches.Patch(color=journal.NEUTRAL, alpha=0.18, label="Could address"),
+                      matplotlib.patches.Patch(color=journal.NEUTRAL, alpha=0.45, label="Tested"),
                       matplotlib.patches.Patch(color=journal.NEUTRAL, label=f"Approved within {years} years")],
-             loc="upper left", bbox_to_anchor=(0, -0.16), ncols=2, fontsize=journal.FLOOR, frameon=False,
+             loc="upper left", bbox_to_anchor=(0, -0.16), ncols=3, fontsize=journal.FLOOR, frameon=False,
              handlelength=1.0)
     origin_lines(by_year, "cumulative_targets", c, 34)
-    c.set_xticks(sorted(by_year.year.unique())[::4])
+    c.set_xticks(sorted(by_year.year.unique())[::2])
     c.set_xlabel("Year first tested in Phase 2 or 3")
     c.set_ylabel("Targets, summed")
     for ax in (a, b):
