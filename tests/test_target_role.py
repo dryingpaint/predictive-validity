@@ -46,3 +46,30 @@ def test_burden_counts_each_cause_once_shared_among_its_programs():
     assert r.loc["complex", "programs"] == 3  # the program on no GHE cause carries no weight
     assert abs(r.loc["complex", "disease target"] - 1 / 3) < 1e-9
     assert r.loc["monogenic", "disease target"] == 1.0
+
+
+def test_map_burden_gives_each_disease_its_share_of_its_cause():
+    from report.disease_burden import by_status
+    c = pd.DataFrame({"code": [1], "dalys": [100.0]})
+    t = pd.DataFrame({"mondo_id": ["A", "B", "C", "D"], "genetics": ["monogenic", "monogenic", "complex", "complex"],
+                      "family_status": ["never_tried", "approved", "approved", "approved"], "code": [1, 1, 1, 0],
+                      "share": [0.05, 0.05, 0.9, None]})
+
+    s = by_status(t, c).set_index(["genetics", "family_status"])
+
+    assert s.dalys.round(6).to_dict() == {("complex", "approved"): 90.0, ("monogenic", "approved"): 5.0,
+                                          ("monogenic", "never_tried"): 5.0}
+
+
+def test_named_diseases_take_their_share_and_the_rest_is_spread_evenly(monkeypatch):
+    from pipeline import disease_burden
+    monkeypatch.setattr(disease_burden, "causes", lambda: pd.DataFrame({"code": [1, 2], "dalys": [100, 10]}))
+    monkeypatch.setattr(disease_burden, "distinct_under", lambda _c: pd.DataFrame(
+        {"mondo_id": ["common", "rare1", "rare2", "alone"], "label": ["", "", "", ""], "code": [1, 1, 1, 2]}))
+    decided = pd.DataFrame({"key": ["1"], "parsed_output": [{"shares": [{"mondo_id": "common", "percent": 90}],
+                                                              "rest_percent": 10, "reason": ""}]})
+    monkeypatch.setattr(disease_burden.llm, "latest_decisions", lambda *_: decided)
+
+    s = disease_burden.shares().set_index("mondo_id").share
+
+    assert s.round(6).to_dict() == {"common": 0.9, "rare1": 0.05, "rare2": 0.05, "alone": 1.0}

@@ -147,20 +147,22 @@ DESCENDANTS_SQL = "SELECT ancestor_id AS mondo_id, term_id AS descendant FROM pr
 def curated_class(statuses: set[str], genes: set[str], subtype_genes: set[str], model: str | None) -> str | None:
     """The class curated sources give a disease, or None where they say nothing. statuses and genes: the disease's
     own curated records (CURATED_SQL); subtype_genes: the known genes of its MONDO subtypes. A known gene, its own
-    or its subtypes', makes it monogenic, or mendelian_heterogeneous with several genes (unless the model reads a
-    common disease with rare monogenic forms or a grouping term). A record of a Mendelian form with the gene unknown
+    or its subtypes', makes it monogenic, or mendelian_heterogeneous with several genes, unless the model reads a
+    grouping term (it stays a grouping) or a common disease (its genes are rare monogenic forms). A record of a Mendelian form with the gene unknown
     makes it mendelian_gene_unknown, unless the model reads a common or acquired disease: the record is then of a
     rare familial form, not of the disease. A susceptibility alone makes it complex unless the model reads it as
     another common or acquired class."""
     known = genes if "gene_known" in statuses else subtype_genes
     if known or "gene_known" in statuses:
+        if model == "grouping":
+            return "grouping"  # a category whose members have causal genes is still a category
         if model in COMMON:
             # a curated gene is a rare monogenic form of a common or acquired disease; a molecular-basis record with
             # no gene leaves the model's class
             return "complex_with_monogenic_forms" if known else model
         if len(known) <= 1:
             return "monogenic"
-        return model if model in ("complex_with_monogenic_forms", "grouping") else "mendelian_heterogeneous"
+        return model if model == "complex_with_monogenic_forms" else "mendelian_heterogeneous"
     if "gene_unknown" in statuses:
         return model if model in COMMON + ("grouping",) else "mendelian_gene_unknown"
     if "susceptibility" in statuses:
@@ -216,7 +218,8 @@ COUNTED = ("chromosomal", "monogenic", "mendelian_heterogeneous", "mendelian_gen
 def distinct(t: pd.DataFrame) -> pd.DataFrame:
     """t with distinct and family_status. A term of a COUNTED class folds into each MONDO ancestor of a counted class
     that Orphanet places at the level of a single disorder (DISORDER_SUBSET), and a term of a common class (complex,
-    complex with monogenic forms, acquired) also into ancestors of its own class; a term that folds into none is a
+    complex with monogenic forms, acquired) into ancestors of its own class only, Orphanet disorder or not, so a common
+    disease never folds into a rare Mendelian entry above it; a term that folds into none is a
     distinct disease. family_status is the furthest status (STATUS_RANK) the term or any term folded into it reached,
     so a disease whose subtype has an approved drug counts as approved."""
     cls = t.set_index("mondo_id").genetics
@@ -225,7 +228,8 @@ def distinct(t: pd.DataFrame) -> pd.DataFrame:
     anc = frame.query(DESCENDANTS_SQL).rename(columns={"mondo_id": "ancestor", "descendant": "term"})
     anc = anc[anc.term.isin(ids) & anc.ancestor.isin(ids)]
     tc, ac = anc.term.map(cls), anc.ancestor.map(cls)
-    anc = anc[anc.ancestor.isin(disorders) | (tc.eq(ac) & tc.isin(COMMON))]
+    common = tc.isin(COMMON)
+    anc = anc[(anc.ancestor.isin(disorders) & (~common | tc.eq(ac))) | (common & tc.eq(ac))]
     rank = t.set_index("mondo_id").status.map(STATUS_RANK)
     best = rank.copy()
     reached = anc.assign(r=anc.term.map(rank)).groupby("ancestor").r.max()
