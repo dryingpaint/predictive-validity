@@ -1032,9 +1032,9 @@ SHORT_NAMES = {"human_genetics": "Human genetics", "tumour_genetics": "Tumour ge
 
 def styled(fn):
     """Draw fn's figure under report.style's theme, leaving the other figures' settings untouched."""
-    def run():
+    def run(*args, **kwargs):
         with plt.rc_context(journal.RC):
-            fn()
+            fn(*args, **kwargs)
     run.__doc__ = fn.__doc__
     return run
 
@@ -1696,6 +1696,69 @@ def target_origin_routes_by_stratum():
                           f"{label}: {int(g.stratum_entries.iloc[0]):,} Phase 2–3 entries")
 
 
+GRID_COLS = 3
+
+
+@styled
+def target_origin_routes_grid(name: str, kind: str):
+    """routes_forest within each stratum of `name` (report.target_origin route_contrasts_by_class or _by_area) as one
+    figure of small panels, GRID_COLS across, every panel with the same rows on a shared axis and the
+    origin names in the first column: the adjusted risk ratio of approval (blue) and of a not-causal stop
+    (vermilion), filled where the 95% range excludes 1, an arrowhead where it runs past the axis. Strata with no
+    estimable route are left out."""
+    # rows, top to bottom: the pooled genetic routes, then the origins in the order and groups of FRAMEWORK_GROUPS
+    GRID_ROUTES = ["genetics", *(o for _, origins in FRAMEWORK_GROUPS for o in origins)]
+    t = pd.read_csv(os.path.join(OUT, "target_origin", name))
+    strata = [(st, g) for st, g in sorted(t.groupby("stratum"), key=lambda x: -x[1].stratum_entries.iloc[0])
+              if st not in ("unmapped", "other") and g.rr.notna().any()]
+    rows = int(np.ceil(len(strata) / GRID_COLS))
+    fig, axes = journal.figure("double", (rows * 58 + 14) * journal.MM, nrows=rows, ncols=GRID_COLS, sharex=True,
+                               sharey=True, squeeze=False)
+    lim = np.log2(ROUTE_LIM)
+    names = {"genetics": "Genetics, pooled", **SHORT_NAMES}
+    colors = {"approved": journal.BLUE, "mode_not_causal": journal.VERMILION}
+    for i, ax in enumerate(axes.flat):
+        if i >= len(strata):
+            ax.set_visible(False)
+            continue
+        stratum, g = strata[i]
+        g = g.set_index(["route", "outcome"])
+        for y, route in enumerate(GRID_ROUTES):
+            for j, (outcome, color) in enumerate(colors.items()):
+                if (route, outcome) not in g.index or pd.isna(g.loc[(route, outcome), "rr"]):
+                    continue
+                r = g.loc[(route, outcome)]
+                yo = -y + (0.16 if j == 0 else -0.16)
+                ax.plot([np.log2(max(r.lo, ROUTE_LIM[0])), np.log2(min(r.hi, ROUTE_LIM[1]))], [yo, yo],
+                        color=color, linewidth=0.75)
+                for end, beyond, mark in ((lim[0], r.lo < ROUTE_LIM[0], "<"), (lim[1], r.hi > ROUTE_LIM[1], ">")):
+                    if beyond:
+                        ax.plot(end, yo, mark, markersize=2.5, color=color, clip_on=False)
+                ax.plot(np.log2(r.rr), yo, "o", markersize=3, color=color, markeredgewidth=0.75,
+                        markerfacecolor=color if (r.lo > 1 or r.hi < 1) else "white")
+        ax.axvline(0, color=journal.INK, linewidth=0.5)
+        ax.axhspan(-0.5, 0.5, color=journal.LIGHT, linewidth=0, zorder=0)
+        short = {"complex_with_monogenic_forms": "Complex, monogenic forms"}.get(stratum, stratum_name(stratum))
+        ax.set_title(f"{short} ({int(g.stratum_entries.iloc[0]):,})", loc="left",
+                     fontsize=journal.FLOOR, fontweight="bold", pad=3)
+        ax.tick_params(axis="y", length=0)
+        ax.spines["left"].set_visible(False)
+        journal.panel(ax, "abcdefghijklmnop"[i], x=-0.04, y=1.1)
+    ticks = [0.25, 0.5, 1, 2, 4]
+    for ax in axes.flat:
+        ax.tick_params(axis="x", labelbottom=True)
+        ax.set_xlim(*lim)
+        ax.set_xticks(np.log2(ticks), [f"{x:g}" for x in ticks])
+        ax.set_ylim(-len(GRID_ROUTES) + 0.5, 0.6)
+        ax.set_yticks([-y for y in range(len(GRID_ROUTES))], [names[r] for r in GRID_ROUTES])
+    fig.supxlabel("Adjusted risk ratio against targets chosen any other way, within the stratum (entries in brackets)",
+                  fontsize=journal.BASE)
+    fig.legend(handles=[matplotlib.lines.Line2D([], [], color=c, marker="o", markersize=3, linewidth=0.75, label=l)
+                        for l, c in (("Approved", journal.BLUE), ("Stopped: target not causal", journal.VERMILION))],
+               loc="outside upper center", ncols=2, fontsize=journal.FLOOR, frameon=False)
+    journal.save(fig, trend_values(f"target_origin_routes_{kind}_grid"), t)
+
+
 STRATUM_NAMES = {**{g: n for g, n, *_ in DIRECTIONS}, "grouping": "Disease groupings"}
 
 
@@ -2041,6 +2104,8 @@ def main():
     if os.path.exists(os.path.join(OUT, "target_origin", "route_contrasts_by_class.csv")):
         target_origin_routes_strata()
         target_origin_routes_by_stratum()
+        for name, kind in ROUTE_STRATA:
+            target_origin_routes_grid(name, kind)
     if os.path.exists(os.path.join(OUT, "disease_landscape", "terms.csv")):
         disease_landscape()
     if os.path.exists(os.path.join(OUT, "disease_landscape", "drug_kinds.csv")):
