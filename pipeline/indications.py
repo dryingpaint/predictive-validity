@@ -1,7 +1,7 @@
 """Map every condition string (preclin.indication) to the MONDO term for its core disease.
 
     python -m pipeline.indications map     # LLM choice among MONDO candidates -> indication.mondo_id
-    python -m pipeline.indications areas   # BIO 2021 disease area of every program disease
+    python -m pipeline.indications areas   # BIO 2021 disease area of every program and CDE registration disease
 
 Condition strings enter preclin.indication through pipeline.programs register.
 
@@ -173,19 +173,11 @@ BROADER_TASK = llm.Task(name="indication_mondo_broader", prompt_version="v3", sc
                         validate=validate_broader, subject_type="indication", effort="medium", max_tokens=3000)
 
 
-def map_indications(_args) -> None:
-    with llm.connect() as conn, conn.cursor() as cur:
-        index = MondoIndex(cur)
-        cur.execute("SELECT indication_id, display_name, coalesce(ct_gov_conditions, '{}') FROM preclin.indication")
-        rows = cur.fetchall()
-        cur.execute("""SELECT si.indication_id, s.start_date, s.brief_title FROM preclin.ctgov_study_indication si
-                       JOIN preclin.ctgov_study s USING (nct_id)""")
-        trials = defaultdict(list)
-        for iid, start, title in cur.fetchall():
-            trials[iid].append((start, title))
-    items = {str(r[0]): {"name": r[1], "variants": [v for v in r[2] if v != r[1]],
-                         "trials": trial_context(trials[r[0]]), "candidates": c}
-             for r, c in zip(rows, index.search([r[1] for r in rows]))}
+def map_names(index: MondoIndex, items: dict[str, dict]) -> dict[str, tuple[int, dict, str | None]]:
+    """MONDO term of each condition item (name, variants, trials, candidates): key -> (deciding llm_decision_id,
+    decision with mondo_id, match exact or broader or None). TASK first; a disease it leaves unmapped with retry names
+    is asked again with candidates for those names; one still unmapped gets BROADER_TASK over its candidates and their
+    parents and grandparents."""
     final = {k: (did, d) for k, did, d in llm.decisions(llm.run(TASK, items))}
 
     retry = {k: d for k, (_, d) in final.items() if not d["mondo_id"] and d["kind"] == "disease" and d["retry_queries"]}
@@ -213,9 +205,25 @@ def map_indications(_args) -> None:
         for k, did, d in llm.decisions(llm.run(BROADER_TASK, broader_items)):
             if d["mondo_id"]:
                 final[k], match[k] = (did, {**final[k][1], "mondo_id": d["mondo_id"]}), d["match"]
+    return {k: (did, d, match.get(k)) for k, (did, d) in final.items()}
 
+
+def map_indications(_args) -> None:
+    with llm.connect() as conn, conn.cursor() as cur:
+        index = MondoIndex(cur)
+        cur.execute("SELECT indication_id, display_name, coalesce(ct_gov_conditions, '{}') FROM preclin.indication")
+        rows = cur.fetchall()
+        cur.execute("""SELECT si.indication_id, s.start_date, s.brief_title FROM preclin.ctgov_study_indication si
+                       JOIN preclin.ctgov_study s USING (nct_id)""")
+        trials = defaultdict(list)
+        for iid, start, title in cur.fetchall():
+            trials[iid].append((start, title))
+    items = {str(r[0]): {"name": r[1], "variants": [v for v in r[2] if v != r[1]],
+                         "trials": trial_context(trials[r[0]]), "candidates": c}
+             for r, c in zip(rows, index.search([r[1] for r in rows]))}
+    mapped = map_names(index, items)
     updates = [(int(k), d["mondo_id"], index.terms[d["mondo_id"]]["label"] if d["mondo_id"] else None,
-                match.get(k), d["kind"], did) for k, (did, d) in final.items()]
+                m, d["kind"], did) for k, (did, d, m) in mapped.items()]
     with llm.connect() as conn, conn.cursor() as cur:
         execute_values(cur, """UPDATE preclin.indication i SET mondo_id = u.mondo_id,
                  mondo_label = u.mondo_label, mondo_match = u.match, indication_kind = u.kind,
@@ -223,9 +231,8 @@ def map_indications(_args) -> None:
                FROM (VALUES %s) AS u(iid, mondo_id, mondo_label, match, kind, did)
                WHERE i.indication_id = u.iid""", updates, page_size=5000)
         conn.commit()
-    print(f"indications={len(rows)} decided={len(final)} mapped={sum(1 for u in updates if u[1])} "
-          f"retried={len(retry)} broader_pass={len(broader_items)} "
-          f"broader={sum(1 for v in match.values() if v == 'broader')}")
+    print(f"indications={len(rows)} decided={len(mapped)} mapped={sum(1 for u in updates if u[1])} "
+          f"broader={sum(1 for u in updates if u[3] == 'broader')}")
 
 
 BIO_AREAS = ["allergy", "autoimmune", "cardiovascular", "endocrine", "gastroenterology", "hematology",
@@ -275,7 +282,8 @@ def areas(_args) -> None:
                     JOIN preclin.ontology_term a ON a.term_id = x.ancestor_id
                     WHERE x.term_id = t.term_id AND x.distance <= 4)
             FROM preclin.ontology_term t
-            WHERE t.term_id IN (SELECT DISTINCT mondo_id FROM preclin.dev_program WHERE mondo_id IS NOT NULL)""")
+            WHERE t.term_id IN (SELECT mondo_id FROM preclin.dev_program WHERE mondo_id IS NOT NULL
+                                UNION SELECT mondo_id FROM preclin.cde_trial_resolution WHERE mondo_id IS NOT NULL)""")
         items = {tid: {"mondo_id": tid, "label": label, "definition": (definition or "")[:400],
                        "ancestors": anc or ""} for tid, label, definition, anc in cur.fetchall()}
     run_id = llm.run(AREA_TASK, items)

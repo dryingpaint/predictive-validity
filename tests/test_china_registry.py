@@ -4,7 +4,8 @@ from __future__ import annotations
 
 import pytest
 
-from pipeline.china_registry import cells, check_match, phase23, screen
+from pipeline.cde import phase23, screen
+from pipeline.china_registry import cells, check_match
 
 DETAIL = """| 登记号 | CTR20211234 | 试验状态 | 已完成 |
 | 申请人联系人 | 耿伸 | 首次公示信息日期 | 2021-05-31 |

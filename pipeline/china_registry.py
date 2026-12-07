@@ -38,6 +38,7 @@ from bs4 import BeautifulSoup
 from dotenv import load_dotenv
 
 from pipeline import llm, throttle
+from pipeline.cde import phase23, screen
 from report import frame
 
 load_dotenv(os.path.join(frame.REPO, ".env"))
@@ -59,9 +60,6 @@ PAGES = os.path.join(OUT, "pages")
 SAMPLE_CSV = os.path.join(frame.REPO, "report", "audits", "china_registry_sample.csv")
 RESULT = os.path.join(frame.REPO, "report", "audits", "china_registry.json")
 
-BE = re.compile(r"生物等效|\bBE\b|一致性评价")
-PHASE1_ONLY = re.compile(r"(?<![IⅠⅡⅢ1-3/])(I|Ⅰ|1)[ab]?\s*期")
-PHASE23 = re.compile(r"(II|Ⅱ|III|Ⅲ|2|3)\s*[ab]?\s*期")
 CODE = re.compile(r"\b[A-Z]{1,6}-?[0-9]{2,}[A-Za-z0-9-]*\b")
 
 
@@ -139,17 +137,6 @@ def detail(detail_id: str) -> dict:
             "first_consent": first_date(c.get("第一例受试者签署知情同意书日期")),
             "first_enrolled": first_date(c.get("第一例受试者入组日期")),
             "status": c.get("试验状态"), "purpose": purpose.group(1).strip()[:1500] if purpose else None}
-
-
-def screen(title: str) -> str:
-    """Why a list title is skipped before its detail page is read ("" when it is read)."""
-    if BE.search(title):
-        return "bioequivalence"
-    return "phase 1 title" if PHASE1_ONLY.search(title) and not PHASE23.search(title) else ""
-
-
-def phase23(phase: str | None) -> bool:
-    return bool(phase) and bool(re.search(r"II|Ⅱ|III|Ⅲ", phase)) and not re.search(r"IV|Ⅳ", phase)
 
 
 def sample(_args) -> None:

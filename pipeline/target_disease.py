@@ -5,13 +5,14 @@ proposed each (issue #146).
     python -m pipeline.target_disease provisional  # preclin.target_disease_origin, basis provisional
 
 A pair is a human primary target of an entity (preclin.moiety_target) and the disease of one of the entity's programs
-that entered Phase 2 or 3 with an industry trial (report.section1.phase_rows, any year) in which the entity acts on
+that entered Phase 2 or 3 with an industry trial (report.section1.phase_rows, any year), or of an industry Phase 2 or
+3 registration on China's drug-trial registry (pipeline.cde entries), in which the drug acts on
 the disease itself (ROLE_TASK, stored in preclin.program_role): a component given to protect against another drug's
 harm (famotidine in an ibuprofen combination for arthritis), as add-back, to raise another drug's exposure, or to
 prevent a complication of another treatment (trilaciclib for chemotherapy myelosuppression in lung cancer) tests no
 hypothesis about its target in that disease. A stored pair that no longer qualifies stays when it carries a labelled
 origin, with current false. Its first entry is the
-earliest such entry of any program on the target in the disease. It was validated at entry when its approval fact
+earliest such entry of any program or CDE registration on the target in the disease. It was validated at entry when its approval fact
 (pipeline.target_origin.approval_fact, read from the approval index the evidence chart uses) is close: an entity on the
 target was FDA-approved for the disease, or a term within MONDO Lin 0.8 of it, before that date.
 
@@ -28,7 +29,7 @@ from datetime import date
 import pandas as pd
 from psycopg2.extras import execute_values
 
-from pipeline import llm, target_origin
+from pipeline import cde, llm, target_origin
 from pipeline.target_history import targets
 from report import frame
 from report.section1 import phase_rows
@@ -40,11 +41,13 @@ FAMILY_ORIGIN = {"mendelian": "human_genetics", "burden": "human_genetics", "gwa
                  "mgi": "mouse_genetics", "expression": "diseased_tissue", "crispr": "cell_line_perturbation"}
 EARLY = date(1990, 1, 1)  # phase entries are read from this date, before which the registry holds almost nothing
 
-BUILD_METHOD = "target_disease@v3"
+BUILD_METHOD = "target_disease@v4"
 BUILD_DESCRIPTION = """Pairs: every (Ensembl gene of a human primary target in preclin.moiety_target, MONDO disease of
 a program of that entity) where the program entered Phase 2 or 3 with an industry trial (report.section1.phase_rows,
-window from 1990, skipped phases not counted) and the entity acts on the disease itself (program_role, ROLE_TASK). first_entry: the earliest such entry for the pair. programs: distinct
-programs. validated_at_entry: the pair's approval fact as of first_entry is close (pipeline.target_origin.approval_fact
+window from 1990, skipped phases not counted) and the entity acts on the disease itself (program_role, ROLE_TASK), and
+every (gene, disease) a CDE registration enters (pipeline.cde entries: an industry Phase 2 or 3 trial in China of a drug
+acting on the disease through a primary target on the gene). first_entry: the earliest such entry for the pair.
+programs: distinct programs; cde_trials: distinct CDE registrations. validated_at_entry: the pair's approval fact as of first_entry is close (pipeline.target_origin.approval_fact
 over report.section3.Evidence, the evidence chart's approval index: an entity with a primary target on the gene has an
 FDA approval for a MONDO term within Lin 0.8 of the disease dated before first_entry, an approval that predates the FDA
 letters being dated at the entity's first FDA approval)."""
@@ -142,10 +145,13 @@ def pairs(role: pd.DataFrame) -> pd.DataFrame:
     acting = role[role.role == ACTS][["moiety_id", "mondo_id"]]
     e = e.merge(acting, on=["moiety_id", "mondo_id"])
     t = targets()[["moiety_id", "ens"]].drop_duplicates()
-    d = e.merge(t, on="moiety_id")
-    out = d.groupby(["ens", "mondo_id"]).agg(first_entry=("entry", "min"), programs=("program_id", "nunique")) \
-        .reset_index().rename(columns={"ens": "ensembl_id"})
-    out["first_entry"] = pd.to_datetime(out.first_entry)
+    d = e.merge(t, on="moiety_id").rename(columns={"ens": "ensembl_id"})
+    c = cde.entries()
+    both = pd.concat([d[["ensembl_id", "mondo_id", "entry", "program_id"]].assign(reg_no=None),
+                      c[["ensembl_id", "mondo_id", "entry", "reg_no"]].assign(program_id=None)])
+    both["entry"] = pd.to_datetime(both.entry)
+    out = both.groupby(["ensembl_id", "mondo_id"]).agg(first_entry=("entry", "min"), programs=("program_id", "nunique"),
+                                                       cde_trials=("reg_no", "nunique")).reset_index()
     ev = Evidence(frame.programs())
     out["validated_at_entry"] = [target_origin.approval_fact(ev, g, d_, first) == "close"
                                  for g, d_, first in zip(out.ensembl_id, out.mondo_id, out.first_entry)]
@@ -212,17 +218,19 @@ def build(_args) -> None:
                        page_size=5000)
         llm.record_method(cur, BUILD_METHOD, "Target-disease hypotheses that reached Phase 2", BUILD_DESCRIPTION,
                           ["preclin.dev_program", "preclin.dev_program_trial", "preclin.moiety_target",
-                           "preclin.dev_program_approval", "MONDO"], {"close": CLOSE, "from": str(EARLY)})
+                           "preclin.cde_trial_resolution", "preclin.dev_program_approval", "MONDO"], {"close": CLOSE, "from": str(EARLY)})
         execute_values(cur, """INSERT INTO preclin.target_disease AS t
-                                 (ensembl_id, mondo_id, symbol, first_entry, programs, validated_at_entry, current,
-                                  method_id)
+                                 (ensembl_id, mondo_id, symbol, first_entry, programs, cde_trials,
+                                  validated_at_entry, current, method_id)
                                VALUES %s
                                ON CONFLICT (ensembl_id, mondo_id) DO UPDATE SET symbol = EXCLUDED.symbol,
                                  first_entry = EXCLUDED.first_entry, programs = EXCLUDED.programs,
+                                 cde_trials = EXCLUDED.cde_trials,
                                  validated_at_entry = EXCLUDED.validated_at_entry, current = true,
                                  method_id = EXCLUDED.method_id""",
                        [(r.ensembl_id, r.mondo_id, r.symbol, r.first_entry.date(), int(r.programs),
-                         bool(r.validated_at_entry), True, BUILD_METHOD) for r in hub.itertuples()], page_size=2000)
+                         int(r.cde_trials), bool(r.validated_at_entry), True, BUILD_METHOD) for r in hub.itertuples()],
+                       page_size=2000)
         # a pair that no longer qualifies goes, with its provisional origin, unless it carries a labelled one
         cur.execute("CREATE TEMP TABLE keep (ensembl_id text, mondo_id text) ON COMMIT DROP")
         execute_values(cur, "INSERT INTO keep VALUES %s", list(zip(hub.ensembl_id, hub.mondo_id)), page_size=5000)
