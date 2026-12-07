@@ -44,12 +44,18 @@ OUT = os.path.join(frame.REPO, "report", "output", "disease_burden")
 TREND_TARGETS = os.path.join(frame.REPO, "report", "output", "target_origin", "trend_targets.csv")
 # Where each origin's kind of evidence is recorded disease by disease: Open Targets data sources (ot_evidence, loaded
 # by pipeline.opentargets, ClinVar to its pathogenic calls), or the animal disease models of the literature screen;
-# with the disease classes it counts in (None for all): somatic drivers count for cancers only
-REACH = {"human_genetics": ("ot", GERMLINE_DATASOURCES, None),
-         "tumour_genetics": ("ot", ("cancer_gene_census", "intogen", "eva_somatic"), ("cancer",)),
-         "mouse_genetics": ("ot", ("impc",), None),
-         "animal_model_pharmacology": ("models", (), None)}
-OT_DISEASES_SQL = "SELECT DISTINCT disease_id AS mondo_id FROM preclin.ot_evidence WHERE datasource = ANY(%s)"
+# with the disease classes it counts in (None for all) and the least Open Targets score a record needs: somatic drivers
+# count for cancers only. human_genetics_strong keeps the genetic records scored at least STRONG_SCORE: every curated
+# Mendelian gene-disease link (scored 1), and the fine-mapped GWAS genes, gene-burden results and ClinVar calls their
+# sources are confident in.
+STRONG_SCORE = 0.5
+REACH = {"human_genetics": ("ot", GERMLINE_DATASOURCES, None, 0.0),
+         "human_genetics_strong": ("ot", GERMLINE_DATASOURCES, None, STRONG_SCORE),
+         "tumour_genetics": ("ot", ("cancer_gene_census", "intogen", "eva_somatic"), ("cancer",), 0.0),
+         "mouse_genetics": ("ot", ("impc",), None, 0.0),
+         "animal_model_pharmacology": ("models", (), None, 0.0)}
+OT_DISEASES_SQL = """SELECT DISTINCT disease_id AS mondo_id FROM preclin.ot_evidence
+                     WHERE datasource = ANY(%s) AND score >= %s"""
 MODEL_DISEASES_SQL = "SELECT DISTINCT mondo_id FROM preclin.literature_model_disease WHERE mondo_id IS NOT NULL"
 ROLES = list(TARGET_ROLES.values())
 
@@ -106,8 +112,8 @@ def reach(genetics: pd.Series, descendants: pd.DataFrame, dalys: pd.Series) -> d
     for, in the classes it counts in (a subtype's evidence counts for the distinct disease it folds into), and their
     DALYs. An origin's reach is an upper bound: one record of the evidence for one target is enough."""
     out = {}
-    for origin, (where, sources, classes) in REACH.items():
-        ids = set(frame.query(OT_DISEASES_SQL, (list(sources),)).mondo_id if where == "ot"
+    for origin, (where, sources, classes, least) in REACH.items():
+        ids = set(frame.query(OT_DISEASES_SQL, (list(sources), least)).mondo_id if where == "ot"
                   else frame.query(MODEL_DISEASES_SQL).mondo_id)
         reached = {d for d in distinct_of(ids, set(genetics.index), descendants).values()
                    if classes is None or genetics[d] in classes}
@@ -133,6 +139,9 @@ def main() -> None:
     origins = by_origin(tt.assign(disease=tt.mondo_id.map(to_distinct)), dalys)
     could = pd.DataFrame.from_dict(reach(t.set_index("mondo_id").genetics, descendants, dalys), orient="index")
     origins = origins.merge(could, left_on="origin", right_index=True, how="left")
+    strong = could.loc["human_genetics_strong"]
+    origins.loc[origins.origin.eq("human_genetics"), ["diseases_strong", "dalys_strong"]] = (
+        strong.diseases_could, strong.dalys_could)
     origins.to_csv(os.path.join(OUT, "origins.csv"), index=False)
     roles = weighted(p, c)
     roles.to_csv(os.path.join(OUT, "roles.csv"), index=False)

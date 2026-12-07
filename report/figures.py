@@ -1767,6 +1767,126 @@ def target_origin_routes_strata():
                  pd.concat([t.assign(block=title) for title, t in blocks]))
 
 
+
+# The origins of the evidence-framework figure, grouped by what the evidence tests about the target-disease link
+FRAMEWORK_GROUPS = [("Tests causation in people", ("human_genetics", "tumour_genetics", "clinical_observation")),
+                    ("Shows association in patients", ("diseased_tissue", "observational_biomarker")),
+                    ("Perturbs the target outside the patient", ("human_cell_perturbation", "cell_line_perturbation")),
+                    ("Tests it in another species", ("mouse_genetics", "animal_model_pharmacology")),
+                    ("Borrows a drug from another disease", ("earlier_drug_other_disease",))]
+# report.failure_modes events of the efficacy stops: (key, label), drawn largest first
+EFFICACY_MODES = [("mode_not_causal", "Target not causal"), ("stop_not_reached", "Drug did not reach the target"),
+                  ("mode_trial_could_not_answer", "Trial could not answer"), ("mode_wrong_patients", "Wrong patients"),
+                  ("mode_drug_fell_short", "Drug fell short"), ("mode_wrong_time", "Wrong time"),
+                  ("mode_unresolved", "Unresolved")]
+
+
+@styled
+def evidence_framework():
+    """What makes target evidence predictive. (a) The adjusted risk ratio of approval for each origin against targets
+    chosen any other way (report.target_origin route_contrasts), grouped by what the evidence tests (FRAMEWORK_GROUPS);
+    (b) why programs stopped for efficacy (report.failure_modes events, EFFICACY_MODES); (c) the diseases with
+    approved drugs and comparable controlled evidence, by whether one drug, several together or neither yet reaches
+    the goal for half of patients (report.single_target universe outcome_50); (d) the burden human genetic evidence
+    reaches against the burden its targets were tested on (report.disease_burden origins, status)."""
+    t = pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts.csv"))
+    t = t[t.outcome.eq("approved")].set_index("route")
+    modes = json.load(open(os.path.join(OUT, "failure_modes", "numbers.json")))["events"]
+    u = pd.read_csv(os.path.join(OUT, "single_target", "universe.csv"))
+    o = pd.read_csv(os.path.join(OUT, "disease_burden", "origins.csv")).set_index("origin")
+    st = pd.read_csv(os.path.join(OUT, "disease_burden", "status.csv"))
+    years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
+    fig = plt.figure(figsize=(journal.DOUBLE, 235 * journal.MM), layout="constrained")
+    grid = fig.add_gridspec(3, 2, height_ratios=[1.45, 1, 0.75], width_ratios=[1.25, 1])
+    a, b = fig.add_subplot(grid[0, :]), fig.add_subplot(grid[1, 0])
+    c, d = fig.add_subplot(grid[1, 1]), fig.add_subplot(grid[2, :])
+    values = []
+
+    lim = np.log2(ROUTE_LIM)
+    y, ticks, labels, bold = 0.0, [], [], []
+    for title, origins in FRAMEWORK_GROUPS:
+        ticks.append(y)
+        labels.append(title)
+        bold.append(True)
+        y -= 1
+        for origin in origins:
+            r = t.loc[origin]
+            clear = r.lo > 1 or r.hi < 1
+            color = journal.BLUE if r.lo > 1 else journal.VERMILION if r.hi < 1 else journal.INK
+            a.plot([np.log2(r.lo), np.log2(r.hi)], [y, y], color=color, linewidth=1.0)
+            a.plot(np.log2(r.rr), y, "o", markersize=4, color=color, markerfacecolor=color if clear else "white",
+                   markeredgewidth=0.9)
+            a.text(lim[1] + 0.08, y, f"{r.rr:.2f}× ({r.lo:.2f}–{r.hi:.2f})", va="center", fontsize=journal.FLOOR)
+            ticks.append(y)
+            labels.append(SHORT_NAMES.get(origin, origin))
+            bold.append(False)
+            values.append({"panel": "a", "origin": origin, "rr": r.rr, "lo": r.lo, "hi": r.hi})
+            y -= 1
+        y -= 0.3
+    a.set_yticks(ticks, labels)
+    for tick, b_ in zip(a.get_yticklabels(), bold):
+        tick.set_fontweight("bold" if b_ else "normal")
+    a.tick_params(axis="y", length=0)
+    a.spines["left"].set_visible(False)
+    a.axvline(0, color=journal.INK, linewidth=0.75)
+    xt = [0.25, 0.5, 1, 2, 4]
+    a.set_xticks(np.log2(xt), [f"{x:g}×" for x in xt])
+    a.set_xlim(*lim)
+    a.set_ylim(y + 0.6, 0.6)
+    a.set_xlabel("Approval against targets chosen any other way")
+
+    total = sum(modes[k] for k, _ in EFFICACY_MODES)
+    for i, (key, label) in enumerate(EFFICACY_MODES):
+        n = modes[key]
+        color = journal.VERMILION if key == "mode_not_causal" else journal.LIGHT if key == "mode_unresolved" \
+            else journal.NEUTRAL
+        b.barh(-i, n / total, height=0.62, color=color, linewidth=0)
+        b.text(n / total + 0.01, -i, f"{n / total:.0%} ({n})" if n / total >= 0.005 else f"<1% ({n})", va="center",
+               fontsize=journal.FLOOR)
+        values.append({"panel": "b", "mode": key, "programs": n, "share": n / total})
+    b.set_yticks([-i for i in range(len(EFFICACY_MODES))], [label for _, label in EFFICACY_MODES])
+    b.tick_params(axis="y", length=0)
+    b.spines["left"].set_visible(False)
+    b.set_xlim(0, 0.68)
+    b.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    b.set_xlabel(f"Share of {total:,} programs stopped for efficacy")
+
+    counts = u.outcome_50.value_counts()
+    judged = int(sum(counts.get(k, 0) for k in SUPPLY_OUTCOMES))
+    for i, (key, (label, color)) in enumerate(SUPPLY_OUTCOMES.items()):
+        k = int(counts.get(key, 0))
+        c.barh(-i, k, height=0.6, color=color, linewidth=0)
+        c.text(k + judged * 0.015, -i, f"{k} ({k / judged:.0%})", va="center", fontsize=journal.FLOOR)
+        values.append({"panel": "c", "outcome": key, "diseases": k})
+    c.set_yticks([-i for i in range(len(SUPPLY_OUTCOMES))],
+                 ["One drug reaches the goal", "Several drugs together", "Neither yet"])
+    c.tick_params(axis="y", length=0)
+    c.spines["left"].set_visible(False)
+    c.set_xlim(0, max(counts.get(k, 0) for k in SUPPLY_OUTCOMES) * 1.45)
+    c.set_xlabel(f"Diseases with approved drugs ({judged})")
+
+    g = o.loc["human_genetics"]
+    stages = [("All disease burden", float(st.dalys.sum()) / 1e6, journal.LIGHT),
+              ("Any human genetic evidence", g.dalys_could / 1e6, journal.SKY),
+              ("Strong human genetic evidence", g.dalys_strong / 1e6, journal.BLUE),
+              ("Tested with targets from genetics", g.dalys / 1e6, journal.INK),
+              (f"Approved within {years} years", g.dalys_approved / 1e6, journal.INK)]
+    top = stages[0][1]
+    for i, (label, v, color) in enumerate(stages):
+        d.barh(-i, v, height=0.6, color=color, linewidth=0)
+        share = "" if i == 0 else f" ({v / top:.0%})" if v / top >= 0.005 else " (<1%)"
+        d.text(v + top * 0.01, -i, f"{v:,.0f}{share}", va="center", fontsize=journal.FLOOR)
+        values.append({"panel": "d", "stage": label, "dalys_millions": v})
+    d.set_yticks([-i for i in range(len(stages))], [label for label, *_ in stages])
+    d.tick_params(axis="y", length=0)
+    d.spines["left"].set_visible(False)
+    d.set_xlim(0, top * 1.15)
+    d.set_xlabel("DALYs, millions (2021)")
+    for ax, letter in ((a, "a"), (b, "b"), (c, "c"), (d, "d")):
+        journal.panel(ax, letter)
+    journal.save(fig, trend_values("evidence_framework"), pd.DataFrame(values))
+
+
 def main():
     history()
     loa_bars("loa_by_area.csv", "Likelihood of approval by disease area", "loa_by_area", bio.AREA_LOA)
@@ -1812,6 +1932,8 @@ def main():
             future_directions()
     if os.path.exists(os.path.join(OUT, "disease_burden", "status.csv")):
         burden_map()
+        if os.path.exists(os.path.join(OUT, "failure_modes", "numbers.json")):
+            evidence_framework()
     if os.path.exists(os.path.join(OUT, "disease_funnel", "funnel.csv")):
         disease_funnel()
     if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv")):
