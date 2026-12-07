@@ -1651,6 +1651,76 @@ def target_origin_routes():
     save(fig, "target_origin_routes")
 
 
+
+STRATUM_NAMES = {**{g: n for g, n, *_ in DIRECTIONS}, "grouping": "Disease groupings",
+                 **{a: a.replace("_", " ").capitalize() for a in ("oncology", "neurology", "autoimmune", "other",
+                                                                   "infectious_disease", "ophthalmology", "unmapped",
+                                                                   "psychiatry", "respiratory")}}
+STRATUM_ROUTE = "genetics"
+
+
+@styled
+def target_origin_routes_strata():
+    """The pooled genetics row of target_origin_routes within each disease class (route_contrasts_by_class.csv) and
+    each disease area (route_contrasts_by_area.csv): the adjusted risk ratio of approval and of a not-causal stop for
+    entries whose target came from human or tumour genetics against every other settled origin, in the stratum. A
+    filled mark's 95% range excludes 1; a stratum without an estimate (too few genetic targets or no events in an arm)
+    is named with its genetic entries."""
+    blocks = [("By disease class", pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts_by_class.csv"))),
+              ("By disease area", pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts_by_area.csv")))]
+    colors = {"approved": journal.BLUE, "mode_not_causal": journal.VERMILION}
+    lim = np.log2(ROUTE_LIM)
+    rows, y = [], 0.0
+    for title, t in blocks:
+        t = t[t.route.eq(STRATUM_ROUTE) & ~t.stratum.isin(["unmapped", "other"])]
+        rows.append((y, title, None))
+        y -= 1
+        for stratum, g in sorted(t.groupby("stratum"), key=lambda x: -x[1].stratum_entries.iloc[0]):
+            rows.append((y, STRATUM_NAMES.get(stratum, stratum), g.set_index("outcome")))
+            y -= 1
+        y -= 0.4
+    fig, ax = journal.figure("double", (0.36 * len(rows) + 1.3) * 25.4 * journal.MM)
+    for yi, label, g in rows:
+        if g is None:
+            continue
+        n = int(g.exposed_entries.iloc[0]) if g.exposed_entries.notna().any() else 0
+        if g.rr.isna().all():
+            ax.text(lim[0] + 0.05, yi, f"too few genetic targets to estimate ({n} entr{'y' if n == 1 else 'ies'})", va="center",
+                    fontsize=journal.FLOOR)
+        for j, (outcome, color) in enumerate(colors.items()):
+            r = g.loc[outcome]
+            if pd.isna(r.rr):
+                continue
+            yo = yi + (0.15 if j == 0 else -0.15)
+            ax.plot([np.log2(max(r.lo, ROUTE_LIM[0])), np.log2(min(r.hi, ROUTE_LIM[1]))], [yo, yo], color=color,
+                    linewidth=1.0)
+            for end, beyond, mark in ((lim[0], r.lo < ROUTE_LIM[0], "<"), (lim[1], r.hi > ROUTE_LIM[1], ">")):
+                if beyond:
+                    ax.plot(end, yo, mark, markersize=3.5, color=color, clip_on=False)
+            clear = r.lo > 1 or r.hi < 1
+            ax.plot(np.log2(r.rr), yo, "o", markersize=4, color=color, markeredgewidth=0.9,
+                    markerfacecolor=color if clear else "white")
+        if g.rr.notna().any():
+            ax.text(lim[1] + 0.1, yi, f"n={n}", va="center", fontsize=journal.FLOOR)
+    ax.set_yticks([yi for yi, *_ in rows], [label for _, label, _ in rows])
+    for tick, (_, _, g) in zip(ax.get_yticklabels(), rows):
+        if g is None:
+            tick.set_fontweight("bold")
+    ax.tick_params(axis="y", length=0)
+    ax.spines["left"].set_visible(False)
+    ax.axvline(0, color=journal.INK, linewidth=0.75)
+    ticks = [0.25, 0.5, 1, 2, 4]
+    ax.set_xticks(np.log2(ticks), [f"{x:g}×" for x in ticks])
+    ax.set_xlim(*lim)
+    ax.set_ylim(rows[-1][0] - 0.6, 0.6)
+    ax.set_xlabel("Genetic origin against any other origin, within the stratum (adjusted risk ratio, 95% range)")
+    ax.legend(handles=[matplotlib.lines.Line2D([], [], color=c, marker="o", markersize=4, linewidth=1.0, label=l)
+                       for l, c in (("Approved", journal.BLUE), ("Stopped: target not causal", journal.VERMILION))],
+              loc="upper right", fontsize=journal.FLOOR, frameon=False)
+    journal.save(fig, trend_values("target_origin_routes_strata"),
+                 pd.concat([t.assign(block=title) for title, t in blocks]))
+
+
 def main():
     history()
     loa_bars("loa_by_area.csv", "Likelihood of approval by disease area", "loa_by_area", bio.AREA_LOA)
@@ -1685,6 +1755,8 @@ def main():
         target_origin_by_area()
     if os.path.exists(os.path.join(OUT, "target_origin", "route_contrasts.csv")):
         target_origin_routes()
+    if os.path.exists(os.path.join(OUT, "target_origin", "route_contrasts_by_class.csv")):
+        target_origin_routes_strata()
     if os.path.exists(os.path.join(OUT, "disease_landscape", "terms.csv")):
         disease_landscape()
     if os.path.exists(os.path.join(OUT, "disease_landscape", "drug_kinds.csv")):

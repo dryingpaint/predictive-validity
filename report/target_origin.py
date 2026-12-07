@@ -53,10 +53,14 @@ built from the pairs the latest build still finds (current) and counted against 
 origin but UNSETTLED), with the genetic origins (GENETIC) together. The pair counts are kept beside them
 (origins_pairs). Descriptive, not registered: the route contrasts with entries taking their drug group's origin
 (routes_drug_groups), and without entries whose drug is itself the missing gene product (REPLACEMENT;
-routes_without_replacement).
+routes_without_replacement). The route contrasts are also fitted within each disease class of the disease map
+(report.disease_landscape genetics; route_contrasts_by_class.csv) and within each disease area (bio_area;
+route_contrasts_by_area.csv), for strata with at least MIN_STRATUM_ENTRIES entries; estimate leaves a stratum's ratio
+empty when it has too few exposed targets or no events in an arm.
 
 Writes report/output/target_origin/: by_origin.csv, tests.csv, origin_counts.csv, origin_by_area.csv,
-origin_by_period.csv, origin_trend.csv, origin_trend_by_year.csv, route_by_area.csv, route_by_period.csv, route_contrasts.csv and numbers.json.
+origin_by_period.csv, origin_trend.csv, origin_trend_by_year.csv, route_by_area.csv, route_by_period.csv, route_contrasts.csv,
+route_contrasts_by_class.csv, route_contrasts_by_area.csv and numbers.json.
 """
 from __future__ import annotations
 
@@ -107,6 +111,8 @@ ROUTES = {"genetics": ("human_genetics", "tumour_genetics"),
                                "cell_line_perturbation", "mouse_genetics", "animal_model_pharmacology",
                                "observational_biomarker", "clinical_observation", "earlier_drug_other_disease")}}
 APPROVED = "approved"
+MIN_STRATUM_ENTRIES = 200  # entries below which a stratum's route contrasts are not fitted
+LANDSCAPE_TERMS = os.path.join(frame.REPO, "report", "output", "disease_landscape", "terms.csv")
 # Registered contrasts: name -> (exposed origins, reference origins)
 CONTRASTS = {"o1": (EXPOSED, REFERENCE),
              "observational_biomarker": (("observational_biomarker",), REFERENCE),
@@ -246,6 +252,14 @@ def route_contrasts(d: pd.DataFrame) -> pd.DataFrame:
                          **{f"{side}_{k}": r[side][k] for side in ("exposed", "reference")
                             for k in ("entries", "events", "rate")}})
     return pd.DataFrame(rows)
+
+
+def route_contrasts_by(d: pd.DataFrame, by: str) -> pd.DataFrame:
+    """route_contrasts within each value of column `by` with at least MIN_STRATUM_ENTRIES entries, with the stratum
+    and its entries."""
+    sizes = d[by].value_counts()
+    return pd.concat([route_contrasts(d[d[by].eq(s)]).assign(stratum=s, stratum_entries=int(n))
+                      for s, n in sizes.items() if n >= MIN_STRATUM_ENTRIES], ignore_index=True)
 
 
 def circular(d: pd.DataFrame, key: pd.Series, h: pd.DataFrame) -> dict:
@@ -443,6 +457,11 @@ def main() -> None:
         os.path.join(OUT, "tests.csv"), index=False)
     routes = route_contrasts(e)
     routes.to_csv(os.path.join(OUT, "route_contrasts.csv"), index=False)
+    route_contrasts_by(e, "bio_area").to_csv(os.path.join(OUT, "route_contrasts_by_area.csv"), index=False)
+    if os.path.exists(LANDSCAPE_TERMS):
+        cls = pd.read_csv(LANDSCAPE_TERMS, usecols=["mondo_id", "genetics"]).set_index("mondo_id").genetics
+        route_contrasts_by(e.assign(genetics=e.mondo_id.map(cls)), "genetics").to_csv(
+            os.path.join(OUT, "route_contrasts_by_class.csv"), index=False)
     routes_fic = route_contrasts(first_in_class(e))
     links = frame.query(GROUP_LINKS_SQL)
     grouped = drug_groups(pairs, links)
