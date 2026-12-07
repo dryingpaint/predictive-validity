@@ -24,8 +24,8 @@ def test_a_figure_change_redraws_only_the_figures_and_a_render_change_redraws_th
 
 def test_an_early_step_reruns_everything_downstream():
     assert names(selected(["section1"])) == ["section1", "section2", "section3", "evidence_analysis", "attribution",
-                                             "stop_causes", "failure_modes", "target_origin", "methods", "figures",
-                                             "render"]
+                                             "stop_causes", "failure_modes", "target_origin", "infectious_targets",
+                                             "methods", "figures", "render"]
 
 
 def test_the_target_origin_step_redraws_its_figures_and_rewrites_the_text():

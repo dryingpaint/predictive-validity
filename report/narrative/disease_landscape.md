@@ -47,7 +47,30 @@
 
 **Never tried.** No drug program on the term. These include diseases too rare to develop drugs for, subtypes whose trials are registered under a parent term, and grouping terms that are not themselves indications.
 
-**Check of the genetic classification.** A blind second reading by a different model with web search, of 25 seeded diseases per class (175), agreed on 78% (Cohen's kappa 0.74). It confirmed every monogenic call, 96% of grouping terms and 92% of complex diseases with monogenic forms, but only 52% of Mendelian diseases with an unknown gene: for 8 of 25 it found an identified causal gene. The count of Mendelian diseases with an unknown gene (3,677) is therefore an overestimate, and about 1,900 is the better estimate. Recorded in report/audits/disease_genetics_check.json.
+### Genetic classes, distinct diseases
+
+| Class | Distinct diseases | Curated basis | Ever tried | FDA-approved drug | Solved |
+|:--|--:|--:|--:|--:|--:|
+| Chromosomal | 378 | 378 | 9 (2%) | 2 | 0 |
+| Monogenic | 5,574 | 5,413 | 197 (4%) | 62 | 11 |
+| Mendelian, several genes | 1,001 | 919 | 131 (13%) | 44 | 5 |
+| Mendelian, gene unknown | 2,014 | 1,243 | 9 (<1%) | 3 | 0 |
+| Complex with rare monogenic forms | 285 | 218 | 136 (48%) | 68 | 15 |
+| Complex | 468 | 128 | 170 (36%) | 86 | 17 |
+| Acquired | 2,542 | 175 | 401 (16%) | 157 | 19 |
+| **All** | **12,262** | **8,474** | **1,053** | **422** | **67** |
+
+*Distinct human diseases outside cancer, infectious disease and MONDO's disease groupings: a subtype folds into the disease Orphanet treats as a single disorder above it (and a common disease into an ancestor of its own class), and each disease takes the furthest stage it or any subtype reached. Curated basis: OMIM, the Human Phenotype Ontology, Orphanet or MONDO's causal genes decided its class; for the rest, a language model did.*
+
+**Sources and checks.**
+- **Curated sources.** OMIM's mim2gene (8,690 phenotype entries with a known molecular basis, 1,746 with the gene unknown or only suspected), the Human Phenotype Ontology's gene–disease associations (Mendelian or polygenic), Orphanet's disease-causing genes and inheritance, and MONDO's causal-gene assertions (5,993 human diseases). They decide every disease they cover, with three exceptions where the model's reading of the disease as common or acquired stands: a curated gene then marks a rare monogenic form (complex with rare monogenic forms), and an OMIM molecular-basis entry with no Mendelian gene, or a record of a Mendelian form with no gene, leaves the model's class, since such records often describe a common disease's association loci or a rare familial form.
+
+**Chromosomal disorders.** Every disease under MONDO's chromosomal disorder or sex chromosome disorder of sex development (aneuploidies, deletions and duplications, including Down, Turner and Klinefelter syndromes and 22q11.2 deletion) is chromosomal before any genetic rule applies, since many genes change dose at once and most arise anew rather than being inherited in a Mendelian pattern. Before this class existed, 128 of these distinct diseases sat among the monogenic, 63 among the acquired and 35 among the Mendelian classes.
+- **Second reading.** A different model with web search, blind to the first answer, classified 175 seeded diseases (25 per first-reading class). Against the final classes it agreed on 76% (Cohen's kappa 0.72); 78% where the class is curated, 73% where it is the model's, and 86% for monogenic diseases. It was weakest on Mendelian diseases with an unknown gene (56%) and complex diseases (59%). Recorded in report/audits/disease_genetics_check.json.
+- **Model-only audit.** The same blind reading of 120 seeded distinct diseases whose class only the model gave (40 acquired, 30 complex, 20 Mendelian with gene unknown, 10 each of the rest) agreed on 69% (kappa 0.62), and on 76% when neighbouring classes are merged (Mendelian with a known gene, Mendelian with gene unknown, complex with or without monogenic forms, acquired, grouping). Most disagreements were between complex and complex with monogenic forms (8 of 30 complex) and between acquired and grouping or complex (10 of 40 acquired). Recorded in report/audits/disease_genetics_check_model.json.
+- **Approvals.** Of 286 diseases outside cancer and infection with an FDA orphan approval, the landscape counted 218 as approved at the same MONDO term; 56 more are counted at a parent or subtype, and 12 (4%) are missed, mostly antidotes for poisonings approved before trial registration. Recorded in report/audits/orphan_approvals_check.json.
+- **Other registries.** Of 149 seeded monogenic diseases counted as never tried, a search of every public trial registry found a registered drug trial for 16 (11%), 4 of them only outside ClinicalTrials.gov; the rest were trials of a parent or related disease name our mapping placed elsewhere. Recorded in report/audits/registry_check.json.
+- **Expert review.** report/audits/disease_genetics_review.csv holds 130 seeded diseases for a clinical geneticist to classify: more from the less certain classes, five chromosomal, and 25 more (15 acquired, 10 complex) that only the model classified.
 
 ### Caveats
 

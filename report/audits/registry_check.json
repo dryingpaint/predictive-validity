@@ -1,0 +1,76 @@
+{
+ "task": "disease_registry_check",
+ "run": "7beb0afc-8b6d-435c-ad17-0e96a960f863",
+ "seed": 20261205,
+ "pool": 5499,
+ "sampled": 150,
+ "decided": 149,
+ "with_trial": 16,
+ "with_trial_share": 0.10738255033557047,
+ "only_outside_clinicaltrials_gov": 4,
+ "registries": {
+  "jRCT": 1,
+  "ClinicalTrials.gov": 23,
+  "EU Clinical Trials Register": 2
+ },
+ "found": {
+  "MONDO:0007296": [
+   "jRCT jRCT2011250017"
+  ],
+  "MONDO:0008195": [
+   "ClinicalTrials.gov NCT02251457",
+   "ClinicalTrials.gov NCT02336477",
+   "ClinicalTrials.gov NCT00832000",
+   "ClinicalTrials.gov NCT05639257",
+   "ClinicalTrials.gov NCT05017155"
+  ],
+  "MONDO:0008215": [
+   "ClinicalTrials.gov NCT06816498"
+  ],
+  "MONDO:0008303": [
+   "ClinicalTrials.gov NCT00094328",
+   "ClinicalTrials.gov NCT00001202"
+  ],
+  "MONDO:0009478": [
+   "ClinicalTrials.gov NCT01176006"
+  ],
+  "MONDO:0010713": [
+   "ClinicalTrials.gov NCT04893811"
+  ],
+  "MONDO:0011445": [
+   "ClinicalTrials.gov NCT04768166",
+   "EU Clinical Trials Register 2019-002827-14"
+  ],
+  "MONDO:0011842": [
+   "ClinicalTrials.gov NCT04408625",
+   "ClinicalTrials.gov NCT04374136"
+  ],
+  "MONDO:0012791": [
+   "ClinicalTrials.gov NCT04802707"
+  ],
+  "MONDO:0014526": [
+   "ClinicalTrials.gov NCT03642860"
+  ],
+  "MONDO:0017812": [
+   "ClinicalTrials.gov NCT04589650",
+   "ClinicalTrials.gov NCT03094832"
+  ],
+  "MONDO:0021392": [
+   "ClinicalTrials.gov NCT00033319",
+   "ClinicalTrials.gov NCT00118365"
+  ],
+  "MONDO:0030527": [
+   "ClinicalTrials.gov NCT03453632",
+   "EU Clinical Trials Register 2017-002332-16"
+  ],
+  "MONDO:0030749": [
+   "ClinicalTrials.gov NCT03526159"
+  ],
+  "MONDO:0100474": [
+   "ClinicalTrials.gov NCT03173547"
+  ],
+  "MONDO:0700240": [
+   "ClinicalTrials.gov NCT07185256"
+  ]
+ }
+}

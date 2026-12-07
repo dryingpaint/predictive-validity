@@ -574,21 +574,20 @@ Sources that encode clinical outcomes or literature co-mention (ChEMBL clinical 
 
 ### What first proposed pathogen targets
 
-Drugs and vaccines that act on a microbe or virus have no human target, so the target-origin analysis above leaves them out. They were labelled the same way with an origin list for pathogens. A model named the pathogen molecules each such entity acts on: 1,913 entities act through named molecules (an enzyme, a protein an antibody binds, a vaccine antigen), and 358 act on the organism as a whole (inactivated, live or whole-cell vaccines, phages, microbiome products) and have no target. Each pathogen molecule and the disease of a program on it that first entered Phase 2 or 3 in 2008–2019, and was not already approved for that disease, is one pair: 374 pairs across 63 organisms. A model with web search named what first proposed each, citing only sources dated before entry, and a second model checked the quote, the year and the category; a label it did not support became unclear. Pairs the labelling model refused to answer on every pass, more often vaccines and biochemistry cases, were labelled by a second model (Claude Sonnet 5) under the same prompt and check. 299 pairs have a settled origin, 72 are unclear and 3 were never answered.
+Drugs and vaccines that act on a microbe or virus have no human target, so the target-origin analysis above leaves them out. A model named the pathogen molecules each such entity acts on (an enzyme, a protein an antibody binds, a vaccine antigen); others act on the organism as a whole (inactivated, live or whole-cell vaccines, phages, microbiome products) and have no target. The unit is the molecule, since in infection the disease is the organism the molecule belongs to: 192 pathogen molecules of infectious-disease programs were first tested in Phase 2 or 3 in 2008–2019. 19 already had an FDA-approved drug acting on them, which is recorded as their origin. A model with web search named what first proposed each of the others, citing only sources dated before its first trial, and a second model checked the quote, the year and the category; a label it did not support became unclear. Molecules the labelling model refused on every pass, mostly viral ones, were labelled by a second model (Claude Sonnet 5) under the same prompt and check. 159 molecules have a settled origin, 31 are unclear and 2 were never answered. These are counts of what proposed the targets, not a test; target selection in infectious disease, including how these molecules fared, is analysed on [its own page](https://claude.ai/artifact/QStFsf2thnkB4xSRSRCsTz).
 
-An earlier drug on the same molecule first proposed most of them (65% of settled pairs): new antivirals and antibiotics on targets that had already worked, such as further hepatitis C polymerase and HIV reverse transcriptase inhibitors. Screens against the whole organism (9%) and resistance to earlier drugs (7%) came next, then the molecule's biochemistry or structure (6%), protection in animal infection models (6%) and protective immunity in people (6%); the pathogen's own genetics proposed few (2%). Only 13 pairs are vaccines: most vaccine antigens were first tested before 2008 or were already approved, and the COVID-19 vaccines entered after 2019. 83 of the 374 pairs went on to an approval. These are counts of what proposed the targets, not a test.
-
-| What first proposed the target | Pairs | Share of settled | Went on to an approval |
+| What first proposed the molecule | Molecules | Share of settled | Went on to an approval |
 | :---- | :---- | :---- | :---- |
-| An earlier drug on the same molecule | 193 | 64.5% | 22.3% |
-| Unclear | 72 |  | 18.1% |
-| A screen against the whole organism | 26 | 8.7% | 19.2% |
-| Resistance or escape variants | 22 | 7.4% | 59.1% |
-| Protection in an animal infection model | 17 | 5.7% | 5.9% |
-| Protective immunity in people | 17 | 5.7% | 11.8% |
-| The molecule's biochemistry or structure | 17 | 5.7% | 29.4% |
-| The pathogen's genetics | 7 | 2.3% | 14.3% |
-| Never answered | 3 |  | 0.0% |
+| Protective immunity in people | 43 | 27.0% | 14.0% |
+| Protection in an animal infection model | 40 | 25.2% | 7.5% |
+| Unclear | 31 |  | 32.3% |
+| An FDA-approved drug already acted on it | 19 | 11.9% | 15.8% |
+| The molecule's biochemistry or structure | 14 | 8.8% | 28.6% |
+| A screen against the whole organism | 14 | 8.8% | 21.4% |
+| A drug on the same molecule in another organism or market | 13 | 8.2% | 30.8% |
+| Resistance or escape variants | 11 | 6.9% | 72.7% |
+| The pathogen's genetics | 5 | 3.1% | 0.0% |
+| Never answered | 2 |  | 0.0% |
 
 
 ### Can the evidence pick individual programs?
