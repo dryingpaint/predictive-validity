@@ -1787,19 +1787,14 @@ def evidence_framework():
     chosen any other way (report.target_origin route_contrasts), grouped by what the evidence tests (FRAMEWORK_GROUPS);
     (b) why programs stopped for efficacy (report.failure_modes events, EFFICACY_MODES); (c) the diseases with
     approved drugs and comparable controlled evidence, by whether one drug, several together or neither yet reaches
-    the goal for half of patients (report.single_target universe outcome_50); (d) the burden human genetic evidence
-    reaches against the burden its targets were tested on (report.disease_burden origins, status)."""
+    the goal for half of patients (report.single_target universe outcome_50)."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts.csv"))
     t = t[t.outcome.eq("approved")].set_index("route")
     modes = json.load(open(os.path.join(OUT, "failure_modes", "numbers.json")))["events"]
     u = pd.read_csv(os.path.join(OUT, "single_target", "universe.csv"))
-    o = pd.read_csv(os.path.join(OUT, "disease_burden", "origins.csv")).set_index("origin")
-    st = pd.read_csv(os.path.join(OUT, "disease_burden", "status.csv"))
-    years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
-    fig = plt.figure(figsize=(journal.DOUBLE, 235 * journal.MM), layout="constrained")
-    grid = fig.add_gridspec(3, 2, height_ratios=[1.45, 1, 0.75], width_ratios=[1.25, 1])
-    a, b = fig.add_subplot(grid[0, :]), fig.add_subplot(grid[1, 0])
-    c, d = fig.add_subplot(grid[1, 1]), fig.add_subplot(grid[2, :])
+    fig = plt.figure(figsize=(journal.DOUBLE, 175 * journal.MM), layout="constrained")
+    grid = fig.add_gridspec(2, 2, height_ratios=[1.45, 1], width_ratios=[1.25, 1])
+    a, b, c = fig.add_subplot(grid[0, :]), fig.add_subplot(grid[1, 0]), fig.add_subplot(grid[1, 1])
     values = []
 
     lim = np.log2(ROUTE_LIM)
@@ -1865,24 +1860,7 @@ def evidence_framework():
     c.set_xlim(0, max(counts.get(k, 0) for k in SUPPLY_OUTCOMES) * 1.45)
     c.set_xlabel(f"Diseases with approved drugs ({judged})")
 
-    g = o.loc["human_genetics"]
-    stages = [("All disease burden", float(st.dalys.sum()) / 1e6, journal.LIGHT),
-              ("Any human genetic evidence", g.dalys_could / 1e6, journal.SKY),
-              ("Strong human genetic evidence", g.dalys_strong / 1e6, journal.BLUE),
-              ("Tested with targets from genetics", g.dalys / 1e6, journal.INK),
-              (f"Approved within {years} years", g.dalys_approved / 1e6, journal.INK)]
-    top = stages[0][1]
-    for i, (label, v, color) in enumerate(stages):
-        d.barh(-i, v, height=0.6, color=color, linewidth=0)
-        share = "" if i == 0 else f" ({v / top:.0%})" if v / top >= 0.005 else " (<1%)"
-        d.text(v + top * 0.01, -i, f"{v:,.0f}{share}", va="center", fontsize=journal.FLOOR)
-        values.append({"panel": "d", "stage": label, "dalys_millions": v})
-    d.set_yticks([-i for i in range(len(stages))], [label for label, *_ in stages])
-    d.tick_params(axis="y", length=0)
-    d.spines["left"].set_visible(False)
-    d.set_xlim(0, top * 1.15)
-    d.set_xlabel("DALYs, millions (2021)")
-    for ax, letter in ((a, "a"), (b, "b"), (c, "c"), (d, "d")):
+    for ax, letter in ((a, "a"), (b, "b"), (c, "c")):
         journal.panel(ax, letter)
     journal.save(fig, trend_values("evidence_framework"), pd.DataFrame(values))
 
