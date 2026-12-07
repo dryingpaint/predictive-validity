@@ -1896,8 +1896,8 @@ def evidence_framework():
     judged = int(sum(counts.get(k, 0) for k in SUPPLY_OUTCOMES))
     unsolved = u[u.outcome_50.eq("unsolved_with_drugs")].why_not_one_drug.value_counts()
     bars = [("One drug reaches the goal", int(counts.get("solved_by_one_drug", 0)), journal.BLUE, False),
-            ("Several drugs together", int(counts.get("solved_by_stacking", 0)), journal.SKY, False),
-            ("Treated, but under half reach it", int(counts.get("unsolved_with_drugs", 0)), journal.NEUTRAL, True),
+            ("Only a combination reaches the goal", int(counts.get("solved_by_stacking", 0)), journal.SKY, False),
+            ("No drug reaches the goal", int(counts.get("unsolved_with_drugs", 0)), journal.NEUTRAL, True),
             *[(label, int(unsolved.get(key, 0)), color, None) for key, label, color in NOT_ONE_DRUG]]
     for i, (label, k, color, _) in enumerate(bars):
         b.barh(-i, k, height=0.6, color=color, linewidth=0)
@@ -1913,7 +1913,7 @@ def evidence_framework():
     b.tick_params(axis="y", length=0)
     b.spines["left"].set_visible(False)
     b.set_xlim(0, max(k for _, k, *_ in bars) * 1.4)
-    b.set_xlabel(f"Diseases with approved drugs and comparable trials ({judged})")
+    b.set_xlabel(f"Diseases with approved drugs ({judged}); goal: half of patients respond beyond placebo")
     for ax, letter in ((a, "a"), (b, "b")):
         journal.panel(ax, letter)
     journal.save(fig, trend_values("evidence_framework"), pd.DataFrame(values))
