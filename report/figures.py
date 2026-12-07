@@ -1889,43 +1889,62 @@ def evidence_framework():
 
 
 ATLAS = os.path.join(frame.REPO, "analyses", "model-system-atlas", "lessons")
-# The atlas's efficacy headline statuses, in drawing order: (status, label, colour)
-ATLAS_EFFICACY = [("same", "Prediction held in patients", journal.BLUE),
+GLANCE = os.path.join(frame.REPO, "analyses", "model-system-atlas", "glance.csv")
+# The efficacy headline of an atlas tile with the direction its headline model pointed: (key, label, colour)
+ATLAS_EFFICACY = [("yes_held", "Said it would work, and it did", journal.BLUE),
+                  ("no_held", "Said it would not work, and it did not", journal.SKY),
                   ("contra", "Prediction failed in patients", journal.VERMILION),
                   ("retro", "Model published after the patient result", journal.NEUTRAL),
                   ("untested", "Never compared", journal.LIGHT)]
-# Model families drawn in panel b: at least this many compared efficacy tracks
+# Model families drawn in panel b: at least this many compared efficacy tracks whose model said yes
 MIN_FAMILY_TRACKS = 8
 # Families whose systems are human: people, their cells or their genes
 HUMAN_FAMILIES = {"target_lof_genetics", "patient_material_ex_vivo", "donor_primary_human",
                   "pharmacological_challenge_human", "allergen_challenge_human", "pharmacogenetic_stratification"}
 
 
+def efficacy_headlines() -> pd.DataFrame:
+    """Each atlas tile's efficacy headline (glance.csv) with whether its class has an FDA-approved drug for the disease
+    (lessons engagement_vs_efficacy) and, for a matched headline, the direction its model pointed (lessons
+    efficacy_direction, direction.py): kind is one of ATLAS_EFFICACY, a matched headline whose direction is unclear
+    counted with yes."""
+    g = pd.read_csv(GLANCE, keep_default_na=False)
+    g = g[g.question.eq("efficacy")].drop_duplicates("slug")[["slug", "status", "modality", "track_id"]]
+    d = pd.read_csv(os.path.join(ATLAS, "efficacy_direction.csv"), keep_default_na=False)
+    d = d.drop_duplicates(["slug", "track_id"]).set_index(["slug", "track_id"]).direction
+    approved = pd.read_csv(os.path.join(ATLAS, "engagement_vs_efficacy.csv")).set_index("slug").approved
+    kind = ["no_held" if s == "same" and d.get((slug, k)) == "no" else "yes_held" if s == "same" else s
+            for slug, s, k in zip(g.slug, g.status, g.track_id)]
+    return g.assign(kind=kind, approved=g.slug.map(approved))
+
+
 @styled
 def model_efficacy():
     """What the efficacy predictions of preclinical models were worth (the model-system atlas, analyses/model-system-
-    atlas/lessons). (a) The efficacy headline of each disease-mechanism tile (engagement_vs_efficacy.csv), all tiles
-    and by whether the class was later approved; (b) per model family with at least MIN_FAMILY_TRACKS compared
-    efficacy tracks (family_rates_by_outcome.csv, approved and never-approved classes pooled), the share of positive
-    predictions that held in patients, with its Wilson 95% interval; human systems marked in blue."""
-    e = pd.read_csv(os.path.join(ATLAS, "engagement_vs_efficacy.csv"))
+    atlas/lessons). (a) The efficacy headline of each disease-mechanism tile (efficacy_headlines), all tiles and by
+    whether the class has an FDA-approved drug for the disease; (b) per model family with at least MIN_FAMILY_TRACKS
+    compared efficacy tracks whose model said the drug would work (family_rates_by_outcome.csv, classes with and
+    without an approved drug pooled), the share that held in patients, with its Wilson 95% interval; human systems
+    marked in blue."""
+    e = efficacy_headlines()
     f = pd.read_csv(os.path.join(ATLAS, "family_rates_by_outcome.csv"))
     f = f[f.q.eq("efficacy")].groupby(["family", "label"], as_index=False)[["matched", "contra"]].sum()
     f = f.assign(n=f.matched + f.contra)
     f = f[f.n.ge(MIN_FAMILY_TRACKS)].assign(share=lambda x: x.matched / x.n).sort_values("share")
-    fig, (a, b) = journal.figure("double", 150 * journal.MM, nrows=2, height_ratios=[0.6, 1.4])
+    fig, (a, b) = journal.figure("double", 155 * journal.MM, nrows=2, height_ratios=[0.6, 1.4])
     values = []
-    rows = [("All pairs", e), ("Class later approved", e[e.approved]), ("Class never approved", e[~e.approved])]
+    rows = [("All pairs", e), ("FDA-approved drug in the class", e[e.approved]),
+            ("No FDA-approved drug yet", e[~e.approved])]
     for i, (label, x) in enumerate(rows):
         left = 0.0
-        for status, _, color in ATLAS_EFFICACY:
-            w = float(x.efficacy.eq(status).mean())
+        for kind, _, color in ATLAS_EFFICACY:
+            w = float(x.kind.eq(kind).mean())
             a.barh(-i, w, left=left, height=0.6, color=color, linewidth=0)
-            if w >= 0.08:
+            if w >= 0.07:
                 a.text(left + w / 2, -i, f"{w:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
                        color=journal.INK)
             left += w
-            values.append({"panel": "a", "group": label, "status": status, "tiles": int(x.efficacy.eq(status).sum())})
+            values.append({"panel": "a", "group": label, "kind": kind, "tiles": int(x.kind.eq(kind).sum())})
         a.text(1.02, -i, f"{len(x)}", va="center", fontsize=journal.FLOOR)
     a.set_yticks([-i for i in range(len(rows))], [label for label, _ in rows])
     a.get_yticklabels()[0].set_fontweight("bold")
@@ -1953,11 +1972,10 @@ def model_efficacy():
     b.spines["left"].set_visible(False)
     b.set_xlim(0, 1)
     b.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
-    b.set_xlabel("Positive efficacy predictions that held in patients")
+    b.set_xlabel("Predictions that the drug would work that held in patients")
     journal.panel(a, "a")
     journal.panel(b, "b")
     journal.save(fig, trend_values("model_efficacy"), pd.DataFrame(values))
-
 
 def main():
     history()
