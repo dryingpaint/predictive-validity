@@ -1837,27 +1837,26 @@ FRAMEWORK_GROUPS = [("Tests causation in people", ("human_genetics", "tumour_gen
                     ("Perturbs the target outside the patient", ("human_cell_perturbation", "cell_line_perturbation")),
                     ("Tests it in another species", ("mouse_genetics", "animal_model_pharmacology")),
                     ("Borrows a drug from another disease", ("earlier_drug_other_disease",))]
-# report.failure_modes events of the efficacy stops: (key, label), drawn largest first
-EFFICACY_MODES = [("mode_not_causal", "Target not causal"), ("stop_not_reached", "Drug did not reach the target"),
-                  ("mode_trial_could_not_answer", "Trial could not answer"), ("mode_wrong_patients", "Wrong patients"),
-                  ("mode_drug_fell_short", "Drug fell short"), ("mode_wrong_time", "Wrong time"),
-                  ("mode_unresolved", "Unresolved")]
+# report.single_target why_not_one_drug for a disease no drug brings to the goal: (key, label, colour)
+NOT_ONE_DRUG = [("different_patients", "Different patients need different targets", journal.ORANGE),
+                ("several_targets", "Each patient needs several targets", journal.PURPLE),
+                ("cant_tell", "Two or more pathways, evidence can't tell", journal.LIGHT),
+                ("not_assessed", "One approved pathway, question can't be asked", journal.LIGHT)]
 
 
 @styled
 def evidence_framework():
     """What makes target evidence predictive. (a) The adjusted risk ratio of approval for each origin against targets
     chosen any other way (report.target_origin route_contrasts), grouped by what the evidence tests (FRAMEWORK_GROUPS);
-    (b) why programs stopped for efficacy (report.failure_modes events, EFFICACY_MODES); (c) the diseases with
-    approved drugs and comparable controlled evidence, by whether one drug, several together or neither yet reaches
-    the goal for half of patients (report.single_target universe outcome_50)."""
+    (b) the diseases with approved drugs and comparable controlled evidence, by whether one drug, several together or
+    neither yet brings half of patients to the treatment goal (report.single_target universe outcome_50), the last
+    split by why one drug does not (why_not_one_drug, NOT_ONE_DRUG), the reasons in italics and bracketed."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts.csv"))
     t = t[t.outcome.eq("approved")].set_index("route")
-    modes = json.load(open(os.path.join(OUT, "failure_modes", "numbers.json")))["events"]
     u = pd.read_csv(os.path.join(OUT, "single_target", "universe.csv"))
-    fig = plt.figure(figsize=(journal.DOUBLE, 175 * journal.MM), layout="constrained")
-    grid = fig.add_gridspec(2, 2, height_ratios=[1.45, 1], width_ratios=[1.25, 1])
-    a, b, c = fig.add_subplot(grid[0, :]), fig.add_subplot(grid[1, 0]), fig.add_subplot(grid[1, 1])
+    fig = plt.figure(figsize=(journal.DOUBLE, 165 * journal.MM), layout="constrained")
+    grid = fig.add_gridspec(2, 2, height_ratios=[2.3, 1.3], width_ratios=[1.35, 1])
+    a, b = fig.add_subplot(grid[0, :]), fig.add_subplot(grid[1, 0])
     values = []
 
     lim = np.log2(ROUTE_LIM)
@@ -1893,40 +1892,31 @@ def evidence_framework():
     a.set_ylim(y + 0.6, 0.6)
     a.set_xlabel("Approval against targets chosen any other way")
 
-    total = sum(modes[k] for k, _ in EFFICACY_MODES)
-    for i, (key, label) in enumerate(EFFICACY_MODES):
-        n = modes[key]
-        color = journal.VERMILION if key == "mode_not_causal" else journal.LIGHT if key == "mode_unresolved" \
-            else journal.NEUTRAL
-        b.barh(-i, n / total, height=0.62, color=color, linewidth=0)
-        b.text(n / total + 0.01, -i, f"{n / total:.0%} ({n})" if n / total >= 0.005 else f"<1% ({n})", va="center",
-               fontsize=journal.FLOOR)
-        values.append({"panel": "b", "mode": key, "programs": n, "share": n / total})
-    b.set_yticks([-i for i in range(len(EFFICACY_MODES))], [label for _, label in EFFICACY_MODES])
-    b.tick_params(axis="y", length=0)
-    b.spines["left"].set_visible(False)
-    b.set_xlim(0, 0.68)
-    b.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
-    b.set_xlabel(f"Share of {total:,} programs stopped for efficacy")
-
     counts = u.outcome_50.value_counts()
     judged = int(sum(counts.get(k, 0) for k in SUPPLY_OUTCOMES))
-    for i, (key, (label, color)) in enumerate(SUPPLY_OUTCOMES.items()):
-        k = int(counts.get(key, 0))
-        c.barh(-i, k, height=0.6, color=color, linewidth=0)
-        c.text(k + judged * 0.015, -i, f"{k} ({k / judged:.0%})", va="center", fontsize=journal.FLOOR)
-        values.append({"panel": "c", "outcome": key, "diseases": k})
-    c.set_yticks([-i for i in range(len(SUPPLY_OUTCOMES))],
-                 ["One drug reaches the goal", "Several drugs together", "Neither yet"])
-    c.tick_params(axis="y", length=0)
-    c.spines["left"].set_visible(False)
-    c.set_xlim(0, max(counts.get(k, 0) for k in SUPPLY_OUTCOMES) * 1.45)
-    c.set_xlabel(f"Diseases with approved drugs ({judged})")
-
-    for ax, letter in ((a, "a"), (b, "b"), (c, "c")):
+    unsolved = u[u.outcome_50.eq("unsolved_with_drugs")].why_not_one_drug.value_counts()
+    bars = [("One drug reaches the goal", int(counts.get("solved_by_one_drug", 0)), journal.BLUE, False),
+            ("Several drugs together", int(counts.get("solved_by_stacking", 0)), journal.SKY, False),
+            ("Treated, but under half reach it", int(counts.get("unsolved_with_drugs", 0)), journal.NEUTRAL, True),
+            *[(label, int(unsolved.get(key, 0)), color, None) for key, label, color in NOT_ONE_DRUG]]
+    for i, (label, k, color, _) in enumerate(bars):
+        b.barh(-i, k, height=0.6, color=color, linewidth=0)
+        b.text(k + judged * 0.015, -i, f"{k} ({k / judged:.0%})", va="center", fontsize=journal.FLOOR)
+        values.append({"panel": "b", "group": label.strip(), "diseases": k})
+    b.set_yticks([-i for i in range(len(bars))], [label for label, *_ in bars])
+    for tick, (*_, head) in zip(b.get_yticklabels(), bars):
+        tick.set_fontweight("bold" if head else "normal")
+        tick.set_fontstyle("italic" if head is None else "normal")
+    sub = [-i for i, (*_, head) in enumerate(bars) if head is None]  # the reasons, bracketed under their total
+    b.plot([-0.012, -0.012], [min(sub) - 0.3, max(sub) + 0.3], color=journal.INK, linewidth=0.75, clip_on=False,
+           transform=b.get_yaxis_transform())
+    b.tick_params(axis="y", length=0)
+    b.spines["left"].set_visible(False)
+    b.set_xlim(0, max(k for _, k, *_ in bars) * 1.4)
+    b.set_xlabel(f"Diseases with approved drugs and comparable trials ({judged})")
+    for ax, letter in ((a, "a"), (b, "b")):
         journal.panel(ax, letter)
     journal.save(fig, trend_values("evidence_framework"), pd.DataFrame(values))
-
 
 
 ATLAS = os.path.join(frame.REPO, "analyses", "model-system-atlas", "lessons")
