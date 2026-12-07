@@ -40,7 +40,16 @@ OUT = {k: os.path.join(HERE, f"{k}.csv") for k in ["families", "family_rates", "
                                                     "engagement_summary", "safety_misses"]}
 ROBUST = os.path.join(HERE, "robustness.md")
 DIRECTION = os.path.join(HERE, "efficacy_direction.csv")  # direction.py: which way each compared efficacy track pointed
+# For each class without an FDA-approved member, whether any regulator approved a member (web-checked)
+ANY_APPROVAL = os.path.join(HERE, "class_any_approval.csv")
 INPUTS = {k: os.path.join(HERE, f"{k}.csv") for k in ["overrides", "safety_types", "safety_types_coder1", "safety_types_coder2"]}
+
+
+def class_approved(slug: pd.Series, furthest_phase: pd.Series) -> pd.Series:
+    """Whether the class has a member approved for the disease by any regulator: FDA approval (furthest phase 4), or
+    another regulator's approval of a member (ANY_APPROVAL)."""
+    elsewhere = pd.read_csv(ANY_APPROVAL).set_index("slug").member_approved
+    return furthest_phase.eq(4) | slug.map(elsewhere).fillna(False).astype(bool)
 
 
 # ---------------------------------------------------------------- the track table
@@ -67,7 +76,7 @@ def tracks(e: pd.DataFrame, tiles: pd.DataFrame) -> pd.DataFrame:
         pd.MultiIndex.from_frame(last[key])).to_numpy()
     last["compared"] = last.final.isin(COMPARED)
     last["matched"] = last.final.isin(MATCHED)
-    last["approved"] = last.furthest_phase == 4
+    last["approved"] = class_approved(last.slug, last.furthest_phase)
     last["pred"] = [prediction(q, s) for q, s in zip(last.question, last.final)]
     if os.path.exists(DIRECTION):  # efficacy tracks take the direction direction.py read from their entry
         d = pd.read_csv(DIRECTION, keep_default_na=False).set_index(["slug", "modality", "track_id"]).direction
@@ -263,7 +272,7 @@ def headline_table(t: pd.DataFrame, e: pd.DataFrame | None = None, tiles: pd.Dat
     cells = glance.cells(e, tiles)
     wide = cells.pivot(index="slug", columns="question", values="status")
     out = tiles.set_index("slug")[["area", "furthest_phase"]].join(wide).reset_index()
-    out["approved"] = out.furthest_phase == 4
+    out["approved"] = class_approved(out.slug, out.furthest_phase)
     key = ["slug", "modality", "track_id"]
     eng = cells[cells.question == "engagement"][key].merge(t[t.question == "engagement"][key + ["readout_tier", "family"]], on=key)
     eng = eng.set_index("slug").rename(columns={"readout_tier": "engagement_tier", "family": "engagement_family"})

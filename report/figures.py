@@ -1958,7 +1958,7 @@ MIN_KIND_TRACKS = 8
 
 
 def efficacy_headlines() -> pd.DataFrame:
-    """Each atlas tile's efficacy headline (glance.csv) with whether its class has an FDA-approved drug for the disease
+    """Each atlas tile's efficacy headline (glance.csv) with whether a member of its class is approved for the disease by any regulator
     (lessons engagement_vs_efficacy) and its kind of ATLAS_EFFICACY: a matched headline whose model said no is no_held;
     one whose model said yes takes what the class's definitive efficacy evidence showed (lessons efficacy_outcome,
     direction.py outcome), a definitive trial that failed counting as a failed prediction."""
@@ -1996,7 +1996,7 @@ def kind_rates(seed: int = ATLAS_SEED) -> pd.DataFrame:
 def model_efficacy():
     """What the efficacy predictions of preclinical models were worth (the model-system atlas, analyses/model-system-
     atlas/lessons). (a) The efficacy headline of each disease-mechanism tile (efficacy_headlines), all tiles and by
-    whether the class has an FDA-approved drug for the disease; (b) per kind of the evidence list (ATLAS_KIND, under
+    whether a member of the class is approved for the disease by any regulator; (b) per kind of the evidence list (ATLAS_KIND, under
     the headings of FRAMEWORK_GROUPS) with at least MIN_KIND_TRACKS compared efficacy tracks whose model said the drug
     would work (family_rates_by_outcome.csv, classes with and without an approved drug pooled), the share that held
     in patients, with its Wilson 95% interval."""
@@ -2005,8 +2005,8 @@ def model_efficacy():
     k = k[k.n.ge(MIN_KIND_TRACKS) & k.index.isin([x for _, kinds in FRAMEWORK_GROUPS for x in kinds])]
     fig, (a, b) = journal.figure("double", 160 * journal.MM, nrows=2, height_ratios=[0.6, 1.15])
     values = []
-    rows = [("All pairs", e), ("FDA-approved drug in the class", e[e.approved]),
-            ("No FDA-approved drug yet", e[~e.approved])]
+    rows = [("All pairs", e), ("Approved drug in the class", e[e.approved]),
+            ("No approved drug yet", e[~e.approved])]
     for i, (label, x) in enumerate(rows):
         left = 0.0
         for kind, _, color in ATLAS_EFFICACY:
