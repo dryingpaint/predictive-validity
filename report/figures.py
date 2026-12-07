@@ -1327,26 +1327,20 @@ def disease_landscape():
 GENETIC_ROWS = {"chromosomal": "Chromosomal", "monogenic": "Monogenic", "mendelian_heterogeneous": "Mendelian, several genes",
                 "complex_with_monogenic_forms": "Complex, rare monogenic forms", "complex": "Complex",
                 "acquired": "Acquired"}
-MECHANISM_COLORS = {"replaces the missing product": journal.BLUE, "acts on a target": journal.VERMILION,
-                    "no human target": journal.LIGHT}
-# report.disease_landscape MECHANISMS folded into MECHANISM_COLORS: lowering, raising or otherwise acting on a target
-# are one group, since the proposal turns on replacing a missing product against acting on a target
-MECHANISM_GROUP = {"replaces the missing product": "replaces the missing product", "lowers a target": "acts on a target",
-                   "raises a target": "acts on a target", "other mechanism": "acts on a target",
-                   "no human target": "no human target"}
+# report.disease_landscape TARGET_ROLES: what each program's drug acts on in its disease
+ROLE_COLORS = {"disease target": journal.VERMILION, "general target": journal.ORANGE,
+               "no single target": journal.PURPLE, "pathogen": journal.GREEN, "unknown": journal.LIGHT}
 
 
 @styled
 def genetic_cause():
     """(a) Monogenic diseases (report.disease_landscape genetics monogenic): all, with any drug program, with an
     FDA-approved drug, and solved; (b) for the programs on diseases of each class with a drug program, the share whose
-    drug replaces the missing product, lowers or raises a target, acts otherwise or on no human target, with each
-    class's programs."""
+    drug acts on a target in the disease's cause, a general target, no single target, a pathogen or is unknown
+    (ROLE_COLORS), with each class's programs."""
     n = json.load(open(os.path.join(OUT, "disease_landscape", "numbers.json")))["genetics"]["monogenic"]
     k = pd.read_csv(os.path.join(OUT, "disease_landscape", "drug_kinds.csv"))
-    k = k[k.by.eq("mechanism") & k.genetics.isin(GENETIC_ROWS)]
-    k = k.assign(kind=k.kind.map(MECHANISM_GROUP)).groupby(["genetics", "kind"], as_index=False)[["programs",
-                                                                                                "approved"]].sum()
+    k = k[k.by.eq("target_role") & k.genetics.isin(GENETIC_ROWS)]
     fig, (a, b) = journal.figure("double", 95 * journal.MM, ncols=2, gridspec_kw={"width_ratios": [1, 1.25]})
     total = sum(n.values())
     stages = [("All monogenic diseases", total), ("Any drug program", total - n["never_tried"]),
@@ -1365,7 +1359,7 @@ def genetic_cause():
     for i, g in enumerate(rows):
         x = k[k.genetics.eq(g)].set_index("kind").programs
         left = 0.0
-        for kind, color in MECHANISM_COLORS.items():
+        for kind, color in ROLE_COLORS.items():
             w = x.get(kind, 0) / x.sum()
             b.barh(-i, w, left=left, height=0.6, color=color, linewidth=0)
             if w >= 0.08:
@@ -1380,7 +1374,7 @@ def genetic_cause():
     b.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
     b.set_xlabel("Share of drug programs")
     b.legend(handles=[matplotlib.patches.Patch(color=c, label=kind[0].upper() + kind[1:])
-                      for kind, c in MECHANISM_COLORS.items()], loc="upper right", bbox_to_anchor=(1.0, -0.22),
+                      for kind, c in ROLE_COLORS.items()], loc="upper right", bbox_to_anchor=(1.0, -0.22),
              ncols=2, fontsize=journal.FLOOR, handlelength=1.0)
     journal.panel(a, "a")
     journal.panel(b, "b")
@@ -1408,7 +1402,7 @@ DIRECTIONS = [
     ("infectious", "Infectious disease", "Resistance and the economics of antimicrobials",
      "New antimicrobial classes, vaccines and incentives"),
 ]
-MIN_MECHANISM_PROGRAMS = 100  # classes with fewer drug programs are left out of the mechanism panel
+MIN_ROLE_PROGRAMS = 100  # classes with fewer drug programs are left out of the target-role panel
 MAP_STATUS = [("Never tried", ("never_tried",), journal.LIGHT), ("Tried, none approved", ("tried_not_approved",),
               journal.NEUTRAL), ("FDA-approved drug", ("approved",), journal.SKY), ("Solved", ("solved",), journal.BLUE)]
 
@@ -1440,7 +1434,7 @@ def origin_scatter(ax, t: pd.DataFrame, years: int) -> pd.DataFrame:
 def future_directions():
     """The disease map. (a) Every distinct human disease outside cancer and infection with a genetic class
     (report.disease_landscape, distinct), one bar per class split by how far drugs have got with it or any of its
-    subtypes (family_status), with its diseases and the share ever tried; (b) what the drugs tried for each class do (drug_kinds, mechanism), with the programs at right."""
+    subtypes (family_status), with its diseases and the share ever tried; (b) what the drugs tried for each class do (drug_kinds, target_role), with the programs at right."""
     t = pd.read_csv(os.path.join(OUT, "disease_landscape", "terms.csv"))
     k = pd.read_csv(os.path.join(OUT, "disease_landscape", "drug_kinds.csv"))
     fig, (a, c) = journal.figure("double", 150 * journal.MM, nrows=2, gridspec_kw={"height_ratios": [1, 1]})
@@ -1468,15 +1462,13 @@ def future_directions():
     a.set_xlabel("Distinct human diseases (MONDO, subtypes folded into their disease)")
     a.legend(handles=[matplotlib.patches.Patch(color=col, label=lab) for lab, _, col in MAP_STATUS],
              loc="upper left", bbox_to_anchor=(0, -0.2), ncols=4, fontsize=journal.FLOOR, handlelength=1.0)
-    mech = k[k.by.eq("mechanism") & k.genetics.isin(rows)]
-    mech = mech.assign(kind=mech.kind.map(MECHANISM_GROUP)).groupby(["genetics", "kind"], as_index=False)[
-        ["programs", "approved"]].sum()
+    mech = k[k.by.eq("target_role") & k.genetics.isin(rows)]
     shown = mech.groupby("genetics").programs.sum()
-    rows = [g for g in rows if shown.get(g, 0) >= MIN_MECHANISM_PROGRAMS]
+    rows = [g for g in rows if shown.get(g, 0) >= MIN_ROLE_PROGRAMS]
     for i, g in enumerate(rows):
         x = mech[mech.genetics.eq(g)].set_index("kind").programs
         left = 0.0
-        for kind, color in MECHANISM_COLORS.items():
+        for kind, color in ROLE_COLORS.items():
             w = x.get(kind, 0) / x.sum() if x.sum() else 0
             c.barh(-i, w, left=left, height=0.62, color=color, linewidth=0)
             if w >= 0.07:
@@ -1491,8 +1483,8 @@ def future_directions():
     c.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
     c.set_xlabel("Share of drug programs (programs at right)")
     c.legend(handles=[matplotlib.patches.Patch(color=col, label=kind[0].upper() + kind[1:])
-                      for kind, col in MECHANISM_COLORS.items()], loc="upper left", bbox_to_anchor=(0, -0.2),
-             ncols=3, fontsize=journal.FLOOR, handlelength=1.0)
+                      for kind, col in ROLE_COLORS.items()], loc="upper left", bbox_to_anchor=(0, -0.2),
+             ncols=5, fontsize=journal.FLOOR, handlelength=1.0)
     journal.panel(a, "a")
     journal.panel(c, "b")
     journal.save(fig, trend_values("future_directions"), pd.concat([pd.DataFrame(values), mech.assign(panel="b")]))

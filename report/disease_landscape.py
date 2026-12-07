@@ -38,8 +38,9 @@ Genetics (GENETICS), the first that applies:
 genetic: a defined genetic cause, monogenic or mendelian_heterogeneous.
 
 Drug kinds, per program on a classified term (programs.csv): its modality grouped (MODALITY_GROUP) and what its drug
-does to its primary targets (MECHANISMS): replaces the missing product (action replacement), lowers or raises a
-target, another mechanism, or no human target.
+acts on in its disease (TARGET_ROLES, pipeline.target_role): a target in the disease's cause, a general target, no
+single target, a pathogen, or unknown. A drug recorded as acting on a pathogen or on no single target keeps that
+record; the rest take the model's reading of the drug-disease pair, and a pair it has not read is unknown.
 
 Targets, for judged terms (TARGETS): one_target (solved by one drug); several_drugs (solved only by stacking);
 several_targets (unsolved, and patients who failed one drug do worse on a second: each patient seems to need more than
@@ -56,7 +57,7 @@ Distinct diseases (distinct): a term that does not fold into an ancestor Orphane
 disorder, or for a common class into an ancestor of its own class, so subtypes fold into the disease they belong to; its family_status is the furthest status it or any subtype of its class reached.
 
 Writes report/output/disease_landscape/: terms.csv (one row per term), counts.csv, programs.csv, drug_kinds.csv
-(programs and approvals by genetics and modality group or mechanism), genetic_drugs.csv (each disease with a defined
+(programs and approvals by genetics and modality group or target role), genetic_drugs.csv (each disease with a defined
 genetic cause and a drug program: its programs, approvals and modality groups) and numbers.json.
 """
 from __future__ import annotations
@@ -66,10 +67,10 @@ import os
 
 import pandas as pd
 
-from pipeline import llm
+from pipeline import llm, target_role
 from pipeline.disease_genetics import NON_HUMAN_ROOT, TASK
 from report import frame
-from report.section3 import DECREASE, INCREASE
+
 
 OUT = os.path.join(frame.REPO, "report", "output", "disease_landscape")
 UNIVERSE = os.path.join(frame.REPO, "report", "output", "single_target", "universe.csv")
@@ -98,18 +99,18 @@ APART_SQL = """SELECT DISTINCT term_id AS mondo_id FROM preclin.ontology_ancesto
 # MONDO's autosomal dominant, autosomal recessive, X-linked and Y-linked diseases and its hereditary neoplastic
 # syndromes: a cancer under any of them is an inherited predisposition syndrome
 INHERITED_ROOTS = ("MONDO:0000426", "MONDO:0006025", "MONDO:0000425", "MONDO:0000428", "MONDO:0015356")
-DRUGS_SQL = """SELECT p.program_id, p.mondo_id, p.moiety_id, m.modality, a.approved = 'yes' AS approved
+DRUGS_SQL = """SELECT p.program_id, p.mondo_id, p.moiety_id, m.modality, m.target_kind, a.approved = 'yes' AS approved
                FROM preclin.dev_program p JOIN preclin.moiety m USING (moiety_id)
                LEFT JOIN preclin.dev_program_approval a USING (program_id) WHERE p.mondo_id IS NOT NULL"""
-ACTIONS_SQL = "SELECT DISTINCT moiety_id, action FROM preclin.moiety_target WHERE is_primary"
 MODALITY_GROUP = {"small_molecule": "small molecule", "monoclonal_antibody": "antibody",
                   "multispecific_antibody": "antibody", "antibody_drug_conjugate": "antibody",
                   "protein": "protein or peptide", "peptide": "protein or peptide", "gene_therapy": "gene therapy",
                   "antisense_oligonucleotide": "oligonucleotide or mRNA", "sirna_rnai": "oligonucleotide or mRNA",
                   "other_oligonucleotide": "oligonucleotide or mRNA", "mrna": "oligonucleotide or mRNA",
                   "car_t": "cell therapy", "other_cell_therapy": "cell therapy"}
-MECHANISMS = ["replaces the missing product", "lowers a target", "raises a target", "other mechanism",
-              "no human target"]
+TARGET_ROLES = {"disease_target": "disease target", "general_target": "general target",
+                "no_single_target": "no single target", "pathogen": "pathogen", "unknown": "unknown"}
+RECORDED_ROLES = ("pathogen", "no_single_target")  # moiety target kinds kept as recorded
 PROGRAMS_SQL = """SELECT p.mondo_id, bool_or(a.approved = 'yes') AS approved FROM preclin.dev_program p
                   LEFT JOIN preclin.dev_program_approval a USING (program_id)
                   WHERE p.mondo_id IS NOT NULL GROUP BY 1"""
@@ -234,26 +235,18 @@ def distinct(t: pd.DataFrame) -> pd.DataFrame:
                     family_status=t.mondo_id.map(best).map(by_rank))
 
 
-def mechanism(actions: set[str]) -> str:
-    """MECHANISMS of a drug from the actions on its primary targets."""
-    if "replacement" in actions:
-        return "replaces the missing product"
-    if actions & DECREASE:
-        return "lowers a target"
-    if actions & INCREASE:
-        return "raises a target"
-    return "other mechanism" if actions else "no human target"
-
-
 def drugs(t: pd.DataFrame) -> pd.DataFrame:
-    """One row per program on a term of t: genetics, modality group, mechanism and whether approved."""
+    """One row per program on a term of t: genetics, modality group, target role and whether approved."""
     p = frame.query(DRUGS_SQL)
     p = p[p.mondo_id.isin(t.mondo_id)]
-    acts = frame.query(ACTIONS_SQL).groupby("moiety_id").action.apply(set)
-    return p.assign(genetics=p.mondo_id.map(t.set_index("mondo_id").genetics),
-                    modality_group=p.modality.map(MODALITY_GROUP).fillna("other"),
-                    mechanism=[mechanism(acts.get(m, set())) for m in p.moiety_id],
-                    approved=p.approved.fillna(False).astype(bool))
+    read = target_role.roles().set_index(["moiety_id", "mondo_id"]).role
+    role = [kind if kind in RECORDED_ROLES else read.get((m, d), "unknown")
+            for kind, m, d in zip(p.target_kind, p.moiety_id, p.mondo_id)]
+    return p.drop(columns="target_kind").assign(
+        genetics=p.mondo_id.map(t.set_index("mondo_id").genetics),
+        modality_group=p.modality.map(MODALITY_GROUP).fillna("other"),
+        target_role=pd.Series(role, index=p.index).map(TARGET_ROLES),
+        approved=p.approved.fillna(False).astype(bool))
 
 
 def terms() -> pd.DataFrame:
@@ -291,7 +284,7 @@ def main() -> None:
     p.to_csv(os.path.join(OUT, "programs.csv"), index=False)
     kinds = pd.concat([p.groupby(["genetics", by]).agg(programs=("program_id", "size"), approved=("approved", "sum"))
                        .reset_index().rename(columns={by: "kind"}).assign(by=by)
-                       for by in ("modality_group", "mechanism")])
+                       for by in ("modality_group", "target_role")])
     kinds.to_csv(os.path.join(OUT, "drug_kinds.csv"), index=False)
     gen = p[p.genetics.isin(DEFINED)].groupby("mondo_id").agg(
         programs=("program_id", "size"), approved_programs=("approved", "sum"),
