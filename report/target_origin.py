@@ -119,19 +119,24 @@ CONTRASTS = {"o1": (EXPOSED, REFERENCE),
              "observational_biomarker": (("observational_biomarker",), REFERENCE),
              "diseased_tissue": (("diseased_tissue",), REFERENCE)}
 
-ORIGINS_SQL = """SELECT h.ensembl_id, h.mondo_id, h.first_entry, h.validated_at_entry, h.current, o.origin, o.origin_year,
+ORIGINS_SQL = """SELECT h.ensembl_id, h.mondo_id, h.first_entry, h.validated_at_entry, h.current, h.programs,
+                        h.cde_trials, o.origin, o.origin_year,
                         o.grade,
                         o.check_outcome, o.discovery_route, a.bio_area
                  FROM preclin.target_disease h
                  LEFT JOIN preclin.target_disease_origin o
                    ON (o.ensembl_id, o.mondo_id) = (h.ensembl_id, h.mondo_id) AND o.basis = 'labelled'
                  LEFT JOIN preclin.mondo_bio_area a ON a.mondo_id = h.mondo_id"""
-# The genes each drug acting on a disease (program_role acts_on_disease) carries as primary targets: genes one drug
-# acts on together in one disease are one drug group (drug_groups)
-GROUP_LINKS_SQL = """SELECT r.moiety_id, r.mondo_id, t.ensembl_id FROM preclin.program_role r
+# The genes each drug acting on a disease (program_role acts_on_disease, or a CDE registration's drug acting on its
+# disease) carries as primary targets: genes one drug acts on together in one disease are one drug group (drug_groups)
+GROUP_LINKS_SQL = """SELECT r.moiety_id::text AS moiety_id, r.mondo_id, t.ensembl_id FROM preclin.program_role r
                      JOIN preclin.moiety_target mt ON mt.moiety_id = r.moiety_id AND mt.is_primary
                      JOIN public.targets t ON t.id = mt.target_id
-                     WHERE r.role = 'acts_on_disease' AND t.ensembl_id IS NOT NULL"""
+                     WHERE r.role = 'acts_on_disease' AND t.ensembl_id IS NOT NULL
+                     UNION
+                     SELECT coalesce(c.moiety_id::text, 'cde:' || lower(c.drug_en)), c.mondo_id, unnest(c.ensembl_ids)
+                     FROM preclin.cde_trial_resolution c
+                     WHERE c.industry AND c.role = 'acts_on_disease' AND c.mondo_id IS NOT NULL"""
 # The action of a drug that is itself the missing gene product (enzyme or factor replacement, gene therapy), whose
 # genetic origin is the deficiency it replaces; the genetics route is also compared without these entries
 REPLACEMENT = "replacement"
@@ -439,6 +444,25 @@ def shares(p: pd.DataFrame, by: str, of: str) -> pd.DataFrame:
     return c.assign(share=c.targets / c.groupby(by).targets.transform("sum"))
 
 
+def by_area(p: pd.DataFrame) -> dict:
+    """Per disease area, the settled targets not validated at entry (pair_frame rows) and each settled origin's share
+    of them, as figures.target_origin_by_area draws them."""
+    s = p[~p.origin.isin([*UNSETTLED, "validated_at_entry"])]
+    return {area: {"targets": int(len(g)), **g.origin.value_counts(normalize=True).to_dict()}
+            for area, g in s.groupby("bio_area")}
+
+
+def china(current: pd.DataFrame, grouped: pd.DataFrame) -> dict:
+    """What China's drug-trial registry (pipeline.cde) adds to the labelled pairs of the window: pairs a CDE
+    registration enters, pairs only CDE registrations enter (no development program), and drug groups all of whose
+    pairs only CDE registrations enter."""
+    lab = current[current.grade.notna()]
+    g = grouped[grouped.grade.notna()]
+    only = g.groupby("group").programs.max().eq(0)
+    return {"pairs_entered": int(lab.cde_trials.gt(0).sum()), "pairs_only": int(lab.programs.eq(0).sum()),
+            "groups_only": int(only.sum()), "groups": int(len(only))}
+
+
 def main() -> None:
     os.makedirs(OUT, exist_ok=True)
     d = us(build())
@@ -513,6 +537,8 @@ def main() -> None:
                          "entries": int(e.moiety_id.isin(replacing).sum()),
                          "genetic_entries": int((e.moiety_id.isin(replacing)
                                                  & e.origin.isin(ROUTES["genetics"])).sum())},
+         "china": china(current, grouped[grouped.current]),
+         "by_area": by_area(p),
          "pairs": {"labelled": int(len(p)), "validated_at_entry": int(p.origin.eq("validated_at_entry").sum()),
                    "origin": p.origin.value_counts().to_dict(),
                    "discovery_route": p.discovery_route.value_counts().to_dict()},

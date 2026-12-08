@@ -44,6 +44,8 @@ sources:
 	$(RUN) pipeline.chembl load
 	$(RUN) pipeline.depmap load
 	$(RUN) pipeline.ontology load
+	$(RUN) pipeline.cde fetch
+	$(RUN) pipeline.cde load
 
 # Identity: trial links, conditions -> MONDO, interventions -> molecular entities, FDA products -> entities,
 # entities -> UNII substances (merging entities that are the same substance).
@@ -66,14 +68,16 @@ programs:
 	$(RUN) pipeline.programs indications
 	$(RUN) pipeline.programs build
 
-# Labels on programs: approval, modality, disease area, trial outcomes, targets, then endpoints, which
-# are classed knowing the targets of each trial's investigational drugs (resolve reads modality).
+# Labels on programs: approval, modality, trial outcomes, targets, the drug, targets and disease of each CDE
+# registration (which reads the entities' targets), disease areas of program and CDE diseases, then endpoints,
+# which are classed knowing the targets of each trial's investigational drugs (resolve reads modality).
 labels:
 	$(RUN) pipeline.approvals judge
 	$(RUN) pipeline.drugs modality
-	$(RUN) pipeline.indications areas
 	$(RUN) pipeline.outcomes classify
 	$(RUN) pipeline.targets resolve
+	$(RUN) pipeline.cde resolve
+	$(RUN) pipeline.indications areas
 	$(RUN) pipeline.outcomes endpoints
 	$(RUN) pipeline.outcomes biomarkers
 

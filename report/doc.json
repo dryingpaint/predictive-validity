@@ -7,7 +7,7 @@
   "REPORT.md": {
    "name": "Predictive Validity Report",
    "node": "1e3b2f56-9d69",
-   "rev": 421,
+   "rev": 425,
    "sections": {
     "Predictive Validity in Drug Development": "965f1731527f1e6e",
     "Predictive Validity in Drug Development > Introduction": "3458a6e501cc3b2c",
@@ -20,7 +20,7 @@
     "Predictive Validity in Drug Development > Predictive power of preclinical evidence > Evidence and design": "141961f6b5f7c999",
     "Predictive Validity in Drug Development > Predictive power of preclinical evidence > Which evidence predicts": "ca6195f43a8a8cbf",
     "Predictive Validity in Drug Development > Predictive power of preclinical evidence > Which failure each kind of evidence prevents": "b05bca208cdefb61",
-    "Predictive Validity in Drug Development > Predictive power of preclinical evidence > What first proposed the target": "8268837e760355cc",
+    "Predictive Validity in Drug Development > Predictive power of preclinical evidence > What first proposed the target": "b6503d62197f4bea",
     "Predictive Validity in Drug Development > Predictive power of preclinical evidence > What predicts safety failures": "61d9433e08a363ea",
     "Predictive Validity in Drug Development > Predictive power of preclinical evidence > What programs enter on": "a03789a40f9e9ec4",
     "Predictive Validity in Drug Development > Predictive power of preclinical evidence > Does stronger or more specific evidence help?": "bee475a6dcb10f21",
@@ -38,8 +38,8 @@
     "Predictive Validity in Drug Development > Appendix > How each label was made, and how good it is": "98673d7f8439a6e1",
     "Predictive Validity in Drug Development > Appendix > How stops were traced and efficacy failures classified": "0e504b1c1ccbf071",
     "Predictive Validity in Drug Development > Appendix > How the evidence is scored and modelled": "db05efc28cc24ba4",
-    "Predictive Validity in Drug Development > Appendix > How target origins were labelled and tested": "82f7be263ce19d18",
-    "Predictive Validity in Drug Development > Appendix > What first proposed pathogen targets": "006145ce87388b60",
+    "Predictive Validity in Drug Development > Appendix > How target origins were labelled and tested": "8eb102afb263105c",
+    "Predictive Validity in Drug Development > Appendix > What first proposed pathogen targets": "1172f6a48dc7bff0",
     "Predictive Validity in Drug Development > Appendix > Can the evidence pick individual programs?": "705228a23db08f09",
     "Predictive Validity in Drug Development > Appendix > Design of the Phase 2 analysis": "2746504b625f4916",
     "Predictive Validity in Drug Development > Appendix > By endpoint": "6ae80af12b25bee3",
@@ -176,14 +176,14 @@
    "published": "blob/92a574f9-b053"
   },
   "report/output/figures/target_origin_share.png": {
-   "hash": "0faefc8b213a9be2",
-   "blob": "blob/4544687b-00d9",
-   "published": "blob/4544687b-00d9"
+   "hash": "639a81d9642f333e",
+   "blob": "blob/ed41a955-1ef1",
+   "published": "blob/ed41a955-1ef1"
   },
   "report/output/figures/target_origin_not_causal.png": {
-   "hash": "fcd2af762550be01",
-   "blob": "blob/a983e28f-79c1",
-   "published": "blob/a983e28f-79c1"
+   "hash": "d75929b4decd58d9",
+   "blob": "blob/e687a57d-2b58",
+   "published": "blob/e687a57d-2b58"
   },
   "report/output/figures/genetic_strength.png": {
    "hash": "3c26444c2e516b52",
@@ -191,24 +191,29 @@
    "published": "blob/3b1812ff-9de3"
   },
   "report/output/figures/target_origin_routes.png": {
-   "hash": "e0bb0ebfb464b172",
-   "blob": "blob/c89be99f-fb38",
-   "published": "blob/c89be99f-fb38"
+   "hash": "7901c61e57ef5bf2",
+   "blob": "blob/4b034a19-8a2c",
+   "published": "blob/4b034a19-8a2c"
   },
   "report/output/figures/target_origin_trend.png": {
-   "hash": "3cea5f1cc76f6db6",
-   "blob": "blob/efb0991e-f4a2",
-   "published": "blob/efb0991e-f4a2"
+   "hash": "2785ecaf3bcc4e59",
+   "blob": "blob/266188d8-c65b",
+   "published": "blob/266188d8-c65b"
   },
   "report/output/figures/target_origin_cumulative.png": {
-   "hash": "48ca5df56d921f8f",
-   "blob": "blob/019a8f7e-b674",
-   "published": "blob/019a8f7e-b674"
+   "hash": "68f8f0005d274090",
+   "blob": "blob/bae493c2-287b",
+   "published": "blob/bae493c2-287b"
   },
   "report/output/figures/target_origin_yield.png": {
-   "hash": "83577efb256d6479",
-   "blob": "blob/4cc52207-a1b9",
-   "published": "blob/4cc52207-a1b9"
+   "hash": "1d5e731474016cd2",
+   "blob": "blob/7bf27607-17d3",
+   "published": "blob/7bf27607-17d3"
+  },
+  "report/output/figures/target_origin_by_area.png": {
+   "hash": "77ba28efbd663a25",
+   "blob": "blob/e0438680-0d5f",
+   "published": "blob/e0438680-0d5f"
   }
  }
 }
