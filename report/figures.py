@@ -731,27 +731,28 @@ def stop_ratios(blocks: list, lines: dict, name: str) -> None:
 # The stop drill-down's segments: (key, label, colour, hatched); the first segment of each bar is the next bar's whole.
 # Blue is the part carried down (and, in the last bar, the stops whose target was not causal); grey shades are the
 # other known answers, darkest first; a pale hatched segment is a stop whose answer is not known.
-DRILL_GREYS = ("#5f5e5a", "#8f8e88", "#b6b5ae", "#d4d3cd")
-DRILL_PALE = "#ecebe6"
+# The drill-down in the colours of the paper's Fig. 1b: efficacy in shades of orange, darkest where the target is not
+# causal, unresolved efficacy pale and hatched; the other causes in their family colours.
+DRILL_ORANGES = ("#a63603", "#e6550d", "#fd8d3c", "#fdd0a2")
 DRILL = [
     ("shown", "All Phase 2–3 stops", [
-        ("efficacy", "Efficacy", journal.BLUE, False), ("sponsor_decision", "Sponsor decision", DRILL_GREYS[0], False),
-        ("positive_not_advanced", "Positive result, not taken forward", DRILL_GREYS[1], False),
-        ("operational", "Operational", DRILL_GREYS[2], False), ("safety", "Safety", DRILL_GREYS[3], False),
-        ("unknown", "Unknown", DRILL_PALE, True)]),
+        ("efficacy", "Efficacy", DRILL_ORANGES[1], False), ("sponsor_decision", "Sponsor decision", journal.BLUE, False),
+        ("positive_not_advanced", "Positive result, not taken forward", journal.SKY, False),
+        ("operational", "Operational", "#8c8c8c", False), ("safety", "Safety", journal.PURPLE, False),
+        ("unknown", "Unknown", journal.LIGHT, True)]),
     ("efficacy", "Stopped for efficacy", [
-        ("engaged_no_benefit", "Engaged the target, no benefit", journal.BLUE, False),
-        ("not_engaged", "Never engaged", DRILL_GREYS[0], False),
-        ("trial_design", "Trial couldn't answer", DRILL_GREYS[2], False),
-        ("no_engagement_data", "Engagement never measured", DRILL_PALE, True),
-        ("not_examined", "Not examined", DRILL_GREYS[3], False)]),
+        ("engaged_no_benefit", "Engaged the target, no benefit", DRILL_ORANGES[0], False),
+        ("not_engaged", "Never engaged", DRILL_ORANGES[1], False),
+        ("trial_design", "Trial couldn't answer", DRILL_ORANGES[2], False),
+        ("no_engagement_data", "Engagement never measured", DRILL_ORANGES[3], True),
+        ("not_examined", "Not examined", journal.LIGHT, False)]),
     ("engaged", "Engaged the target, no benefit", [
-        ("not_causal", "The target goes along with the disease but does not cause it", journal.BLUE, False),
-        ("wrong_patients", "Causal, wrong patients", DRILL_GREYS[0], False),
-        ("drug_fell_short", "Causal, the drug fell short", DRILL_GREYS[1], False),
-        ("wrong_time", "Causal, wrong time", DRILL_GREYS[2], False),
-        ("trial_could_not_answer", "Trial couldn't answer", DRILL_GREYS[3], False),
-        ("unresolved", "Unclear", DRILL_PALE, True)]),
+        ("not_causal", "The target goes along with the disease but does not cause it", DRILL_ORANGES[0], False),
+        ("wrong_patients", "Causal, wrong patients", DRILL_ORANGES[2], False),
+        ("drug_fell_short", "Causal, the drug fell short", DRILL_ORANGES[1], False),
+        ("wrong_time", "Causal, wrong time", DRILL_ORANGES[2], False),
+        ("trial_could_not_answer", "Trial couldn't answer", DRILL_ORANGES[3], False),
+        ("unresolved", "Unclear", DRILL_ORANGES[3], True)]),
 ]
 
 
@@ -848,7 +849,7 @@ def drill_panel(ax, of_all: frozenset = frozenset()) -> pd.DataFrame:
             bottom, top = y - height / 2, -(i + 1) * gap + height / 2 + 0.45
             drop = bottom - lane if outside else bottom
             ax.add_patch(matplotlib.patches.Polygon([(0, bottom), (drilled, bottom), (drilled, drop), (1, top), (0, top)],
-                                                    closed=True, color=journal.BLUE, alpha=0.08, linewidth=0))
+                                                    closed=True, color=DRILL_ORANGES[1], alpha=0.08, linewidth=0))
     return pd.DataFrame([{"bar": key, "segment": k, "n": n[key][k]["n"]} for key, _, segments in DRILL
                          for k, *_ in segments])
 
