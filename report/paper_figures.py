@@ -729,6 +729,28 @@ def remaining_panel(a, b) -> pd.DataFrame:
     return pd.DataFrame(values)
 
 
+def table1() -> None:
+    """Table 1: every group of BOTTLENECKS and each of its classes, by distinct diseases, the share ever tested, DALYs and
+    their share of all burden, and the shares of the group's burden never tested and with an approved drug (the
+    sources of remaining_panel), written as source data."""
+    t = pd.read_csv(os.path.join(OUT, "disease_landscape", "terms.csv"))
+    counts = t[t.distinct].groupby(["genetics", "family_status"]).size().rename("diseases").reset_index()
+    st = pd.read_csv(os.path.join(OUT, "disease_burden", "status.csv")).drop(columns="diseases")
+    st = st.merge(counts, on=["genetics", "family_status"], how="outer").fillna(0)
+    total = st.dalys.sum()
+    rows = []
+    for name, _, gs in BOTTLENECKS:
+        for label, classes in ((name, gs), *((g, (g,)) for g in gs if len(gs) > 1)):
+            by = st[st.genetics.isin(classes)].groupby("family_status")[["diseases", "dalys"]].sum()
+            d, y = by.diseases.sum(), by.dalys.sum()
+            rows.append({"group": name, "row": label, "diseases": int(d),
+                         "tested": int(d - by.diseases.get("never_tried", 0)),
+                         "dalys_million": y / 1e6, "share_of_burden": y / total,
+                         "burden_never_tested": by.dalys.get("never_tried", 0) / y,
+                         "burden_with_approved_drug": (by.dalys.get("approved", 0) + by.dalys.get("solved", 0)) / y})
+    pd.DataFrame(rows).to_csv(os.path.join(PAPER, "table1.values.csv"), index=False)
+
+
 @styled
 def fig4():
     """Diseases that approved drugs treat but do not solve (figures.not_one_drug_panel), for the wrong-patients reason
@@ -783,7 +805,7 @@ def supplementary_map():
 
 def main():
     for draw in (fig1, fig2, fig3, fig4, fig5, extended_entry, extended_six_year, extended_atlas,
-                 extended_burden_route, extended_target_role, supplementary_map, supplementary_phases):
+                 extended_burden_route, extended_target_role, supplementary_map, supplementary_phases, table1):
         draw()
 
 
