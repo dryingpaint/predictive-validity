@@ -14,6 +14,9 @@ Phase 1 to approval,0.0780219913828559,0.0698307920156272,0.0863416656621893,a,,
 ,,,,b,efficacy,trial_design,149.0
 ,,,,b,efficacy,no_engagement_data,774.0
 ,,,,b,efficacy,not_examined,269.0
-,,,,b,engaged_groups,not_causal,652.0
-,,,,b,engaged_groups,causal,115.0
-,,,,b,engaged_groups,unclear,295.0
+,,,,b,engaged,not_causal,652.0
+,,,,b,engaged,wrong_patients,56.0
+,,,,b,engaged,drug_fell_short,55.0
+,,,,b,engaged,wrong_time,4.0
+,,,,b,engaged,trial_could_not_answer,63.0
+,,,,b,engaged,unresolved,232.0

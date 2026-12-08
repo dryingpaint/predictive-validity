@@ -691,10 +691,13 @@ DRILL = [
         ("trial_design", "Trial couldn't answer", DRILL_GREYS[2], False),
         ("no_engagement_data", "Engagement never measured", DRILL_PALE, True),
         ("not_examined", "Not examined", DRILL_GREYS[3], False)]),
-    ("engaged_groups", "Engaged the target, no benefit", [
-        ("not_causal", "Target not causal for the disease", journal.BLUE, False),
-        ("causal", "Target causal", DRILL_GREYS[0], False),
-        ("unclear", "Unclear", DRILL_PALE, True)]),
+    ("engaged", "Engaged the target, no benefit", [
+        ("not_causal", "The target goes along with the disease but does not cause it", journal.BLUE, False),
+        ("wrong_patients", "Causal, wrong patients", DRILL_GREYS[0], False),
+        ("drug_fell_short", "Causal, the drug fell short", DRILL_GREYS[1], False),
+        ("wrong_time", "Causal, wrong time", DRILL_GREYS[2], False),
+        ("trial_could_not_answer", "Trial couldn't answer", DRILL_GREYS[3], False),
+        ("unresolved", "Unclear", DRILL_PALE, True)]),
 ]
 
 
@@ -763,7 +766,8 @@ def drill_panel(ax, of_all: frozenset = frozenset()) -> pd.DataFrame:
                             outside.append((x + w / 2, whole))
                 ax.text(x + pad, y - 0.02, wrapped, color=ink, fontsize=journal.FLOOR, va="top", linespacing=1.05, bbox=box)
             else:
-                outside.append((x + w / 2, f"{label} {w:.0%}" + (f", {whole}" if whole else "")))
+                share_text = "<1%" if 0 < w < 0.005 else f"{w:.0%}"
+                outside.append((x + w / 2, f"{label} {share_text}" + (f", {whole}" if whole else "")))
             share.remove()
             if j == 0:
                 drilled = w

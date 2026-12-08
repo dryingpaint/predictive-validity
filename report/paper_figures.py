@@ -85,7 +85,7 @@ def phase_panel(ax) -> pd.DataFrame:
 
 
 # The stop-drilldown segments whose share of all stops Fig. 1b carries: the scientific causes of an efficacy stop
-OF_ALL = frozenset({("engaged_groups", "not_causal"), ("engaged_groups", "causal"), ("efficacy", "not_engaged")})
+OF_ALL = frozenset({("engaged", "not_causal"), ("efficacy", "not_engaged")})
 
 
 @styled
