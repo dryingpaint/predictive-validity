@@ -775,6 +775,54 @@ def table1() -> None:
     pd.DataFrame(rows).to_csv(os.path.join(PAPER, "table1.values.csv"), index=False)
 
 
+# Therapy types shown in Extended Data Fig. 6, with at least this many programs started 2008-2019
+MIN_THERAPY_PROGRAMS = 10
+PHASE_SHADES = [("Phase 1", journal.LIGHT), ("Phase 2", journal.NEUTRAL), ("Phase 3", journal.SKY),
+                ("Approved", journal.BLUE)]
+
+
+@styled
+def extended_therapy_types():
+    """Extended Data: in inherited disease, (a) the share of industry programs started 2008-2019 that reached FDA
+    approval, by therapy type, with Wilson 95% intervals, and (b) programs started from 2020 by the furthest phase
+    reached (report.therapy_types by_type.csv), on the same rows."""
+    t = pd.read_csv(os.path.join(OUT, "therapy_types", "by_type.csv"))
+    old = t[t.period.eq("2008-2019") & t.programs.ge(MIN_THERAPY_PROGRAMS) & t.therapy.ne("Other")]
+    old = old.sort_values("approved_share", ascending=False)
+    new = t[t.period.eq("2020-2026")].set_index("therapy")
+    fig, (a, b) = plt.subplots(1, 2, figsize=(journal.DOUBLE, 62 * journal.MM), sharey=True,
+                               gridspec_kw={"wspace": 0.35})
+    values = []
+    for i, r in enumerate(old.itertuples()):
+        a.plot([r.lo, r.hi], [-i, -i], color=journal.INK, linewidth=0.9)
+        a.plot(r.approved_share, -i, "o", color=journal.INK, markersize=4)
+        a.text(1.02, -i, f"{r.approved} of {r.programs}", va="center", fontsize=journal.FLOOR,
+               transform=a.get_yaxis_transform())
+        n = new.loc[r.therapy] if r.therapy in new.index else None
+        counts = [0, 0, 0, 0] if n is None else [n.phase1, n.phase2, n.phase3 - n.approved, n.approved]
+        left = 0
+        for (label, color), c in zip(PHASE_SHADES, counts):
+            b.barh(-i, c, left=left, height=0.62, color=color, linewidth=0)
+            left += c
+        b.text(left + 2, -i, f"{left:,.0f}", va="center", fontsize=journal.FLOOR)
+        values.append({"therapy": r.therapy, "programs_2008_2019": r.programs, "approved": r.approved,
+                       "share": r.approved_share, "lo": r.lo, "hi": r.hi, "programs_since_2020": left,
+                       **{f"since_2020_{lab.lower().replace(' ', '_')}": c for (lab, _), c in zip(PHASE_SHADES, counts)}})
+    a.set_yticks([-i for i in range(len(old))], list(old.therapy))
+    a.set_xlim(0, 1)
+    a.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    a.set_xlabel("Programs started 2008-2019 that reached\nFDA approval (95% interval)")
+    b.set_xlabel("Programs started since 2020,\nby furthest phase reached")
+    for ax, letter in ((a, "a"), (b, "b")):
+        bare_y(ax)
+        ax.text(-0.02, 1.04, letter, transform=ax.transAxes, fontsize=journal.PANEL, fontweight="bold", ha="right")
+    b.set_xlim(0, max(values, key=lambda v: v["programs_since_2020"])["programs_since_2020"] * 1.15)
+    b.legend(handles=[matplotlib.patches.Patch(color=c, label=lab) for lab, c in PHASE_SHADES], loc="upper left",
+             bbox_to_anchor=(0, -0.42), ncols=4, fontsize=journal.FLOOR, handlelength=1.0, frameon=False)
+    fig.subplots_adjust(left=0.2, right=0.95, top=0.92, bottom=0.36)
+    journal.save(fig, os.path.join(PAPER, "extended_therapy_types"), pd.DataFrame(values))
+
+
 @styled
 def fig4():
     """Diseases that approved drugs treat but do not solve (figures.not_one_drug_panel), for the wrong-patients reason
@@ -829,7 +877,8 @@ def supplementary_map():
 
 def main():
     for draw in (fig1, fig2, fig3, fig4, fig5, extended_entry, extended_six_year, extended_atlas,
-                 extended_burden_route, extended_target_role, supplementary_map, supplementary_phases, table1):
+                 extended_burden_route, extended_target_role, supplementary_map, supplementary_phases, table1,
+                 extended_therapy_types):
         draw()
 
 
