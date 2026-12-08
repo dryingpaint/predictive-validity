@@ -32,7 +32,7 @@ from psycopg2.extras import execute_values
 
 from pipeline import llm
 from pipeline.stops import (CAUSE, CODE_CAUSE, CODE_SAFETY, INFERENCE_TASK, INFERENCE_VERSION, PHASES, REGISTRY_CAUSE,
-                            RELATED_DISEASE, SUBCAUSES, UNSTATED, SameTarget, detail, fate, inferred_causes, keys,
+                            RELATED_DISEASE, SUBCAUSES, UNSTATED, SameTarget, borrow_engagement, detail, fate, inferred_causes, keys,
                             labels, pillar_code, settled, stops, subcause)
 from report import frame
 from report.disease_match import Mondo
@@ -385,7 +385,7 @@ def validate_run(_args) -> None:
     print(f"sample={len(items)} decided={len(llm.decisions(run_id))} run={run_id}")
 
 
-ASSEMBLE_METHOD = "stop_cause_assembly@v5"
+ASSEMBLE_METHOD = "stop_cause_assembly@v6"
 DESCRIBE_METHOD = "stop_description@v3"
 ASSEMBLE_DESCRIPTION = f"""Why every stop Section 1 counts happened, one row per (entity, disease, phase) in
 preclin.stop. A stated registry reason is kept and mapped to a cause ({'; '.join(f'{k} -> {CAUSE[v]}' for k, v in
@@ -398,9 +398,11 @@ where no source states it, with the model's likely cause as the guess. If infere
 the cause is unknown with no guess. Where {DESCRIBE_METHOD}'s reading of a stop's own text says development of the
 drug in the disease went on or it was approved there, the cause is not_stopped; where it says no one was developing
 the drug for the disease and the cause is positive_not_advanced, it is not_a_program; neither has a subcause.
-Subcause: for an efficacy stop, why efficacy failed from its label (F9 coded by
-its pillars; not_attributed without a label); for a stop the label settles as safety, {'; '.join(f'{c} -> {s}' for c, s in CODE_SAFETY.items())}; for
-safety, sponsor decision, operational and positive-readout stops, the {DESCRIBE_METHOD} subcause; for an unknown
+Subcause: for an efficacy stop, and for an unknown stop whose guess is efficacy and that has a label, why efficacy
+failed from its label (F9 coded by its pillars; a label with no human engagement data takes engaged_no_benefit, detail
+engagement_shown_in_other_trial, where another label shows the same drug engaged its target; not_attributed without
+a label); for a stop the label settles as safety, {'; '.join(f'{c} -> {s}' for c, s in CODE_SAFETY.items())}; for
+safety, sponsor decision, operational and positive-readout stops, the {DESCRIBE_METHOD} subcause; for any other unknown
 cause, what the drug and sponsor did next
 (preclin.stop_signal). Explanation: the label's rationale where it gives the subcause, else the source quote or the
 model's basis (in {DESCRIBE_METHOD}'s plain wording where it used failure codes), else what the trial that
@@ -430,13 +432,13 @@ def stop_row(reason: str, settle: str | None, inferred: dict | None, label: dict
         cause = CAUSE[o["cause"]] if o else "unknown"
     guess = CAUSE[o["likely_cause"]] if o and cause == "unknown" else "unknown"
     sub = det = None
-    if cause == "efficacy":
+    if cause == "efficacy" or (guess == "efficacy" and label is not None):
         sub, det = (label["subcause"], label["detail"]) if label else ("not_attributed", None)
     elif cause == "safety" and settle == "safety":
         sub = CODE_SAFETY[label["primary_code"]]
     elif cause == "unknown":
         sub = fate
-    explains = label is not None and (cause == "efficacy" or settle in CODE_CAUSE.values())
+    explains = label is not None and (cause == "efficacy" or guess == "efficacy" or settle in CODE_CAUSE.values())
     explanation = first_text(label["quote"], label["rationale"]) if explains else \
         first_text(o["quote"], o["likely_basis"], o["rationale"]) if o else None
     from_trial = explanation is None and first_text(trial["stated"]) is not None
@@ -462,8 +464,8 @@ def stop_rows() -> list[tuple]:
     dec = inferred_causes().set_index("key")
     lab = labels()
     how = settled(modes, lab)
-    lab = lab.assign(subcause=subcause(pillar_code(lab), lab.engagement),
-                     detail=detail(pillar_code(lab), lab.dose_limited)).set_index("key")
+    lab = borrow_engagement(lab.assign(subcause=subcause(pillar_code(lab), lab.engagement),
+                                       detail=detail(pillar_code(lab), lab.dose_limited))).set_index("key")
     fates = fate(load_signals().set_index("key"))
     stated = frame.query("""SELECT s.nct_id, coalesce(nullif(trim(s.why_stopped), ''), o.evidence) AS stated
                             FROM preclin.ctgov_study s LEFT JOIN preclin.trial_outcome o USING (nct_id)

@@ -106,12 +106,16 @@ def inferred_causes() -> pd.DataFrame:
 
 def cohort(modes: pd.DataFrame) -> pd.DataFrame:
     """Stops for efficacy or exposure, with their index trial and origin: registry_efficacy and registry_pk from
-    Section 1's reason, traced_efficacy and traced_pk where any other reason was traced there with a source."""
+    Section 1's reason, traced_efficacy and traced_pk where any other reason was traced there with a source, and
+    guessed_efficacy and guessed_pk where inference found no source but named efficacy or exposure the likely cause."""
     dec = inferred_causes()
-    traced = {k: o["cause"] for k, o in zip(dec.key, dec.parsed_output) if o["cause"] in EFFICACY_CAUSES}
+    traced = {k: f"traced_{ORIGINS[o['cause']]}" for k, o in zip(dec.key, dec.parsed_output)
+              if o["cause"] in EFFICACY_CAUSES}
+    traced |= {k: f"guessed_{ORIGINS[o['likely_cause']]}" for k, o in zip(dec.key, dec.parsed_output)
+               if o["cause"] == "unknown" and o.get("likely_cause") in EFFICACY_CAUSES}
     registry = modes.reason.isin(EFFICACY_REASONS) | modes.reason.eq(PK_REASON)
     out = modes[registry | modes.key.isin(set(traced))].copy()
-    out["origin"] = [f"registry_{ORIGINS[REGISTRY_CAUSE[r]]}" if reg else f"traced_{ORIGINS[traced[k]]}"
+    out["origin"] = [f"registry_{ORIGINS[REGISTRY_CAUSE[r]]}" if reg else traced[k]
                      for r, k, reg in zip(out.reason, out.key, registry[out.index])]
     return out
 
@@ -155,6 +159,17 @@ def detail(code: pd.Series, dose_limited: pd.Series) -> pd.Series:
     """The finer reason under subcause(): F1a is split by whether tolerability capped the dose."""
     f1a = np.where(dose_limited.astype(bool), "dose_capped", "exposure_or_engagement_too_low")
     return code.map(DETAIL).where(code.ne("F1a"), pd.Series(f1a, index=code.index))
+
+
+def borrow_engagement(lab: pd.DataFrame) -> pd.DataFrame:
+    """lab (with subcause and detail) where a stop with no human engagement data takes engagement from the same drug:
+    when another of its labelled stops shows the drug engaged its target in people (engagement adequate, not
+    inferred), the stop is engaged_no_benefit with detail engagement_shown_in_other_trial."""
+    moiety = lab.key.str.split("|").str[0]
+    shown = set(moiety[lab.engagement.eq("adequate")])
+    borrow = lab.subcause.eq("no_engagement_data") & moiety.isin(shown)
+    return lab.assign(subcause=lab.subcause.mask(borrow, "engaged_no_benefit"),
+                      detail=lab.detail.mask(borrow, "engagement_shown_in_other_trial"))
 
 
 FATES = ["sponsor_went_quiet", "drug_approved_elsewhere", "drug_continued_elsewhere", "drug_dropped"]
