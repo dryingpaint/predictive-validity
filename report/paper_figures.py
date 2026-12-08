@@ -361,13 +361,19 @@ def family_names() -> dict[str, str]:
     return {f: names[1] for f, names in module.FAMILIES.items()}
 
 
+OTHER_FAMILY = "other"  # a kind's families with fewer than figures.MIN_KIND_TRACKS compared predictions, pooled
+
+
 def family_rates(seed: int = figures.ATLAS_SEED) -> pd.DataFrame:
     """Per atlas model family (lessons families.csv) under its kind (figures.ATLAS_KIND), the compared efficacy
     predictions that the drug would work and how many held, with a 95% interval from resampling disease-mechanism
-    pairs, as figures.kind_rates does per kind."""
+    pairs, as figures.kind_rates does per kind. A kind's families with fewer than figures.MIN_KIND_TRACKS such
+    predictions are pooled as OTHER_FAMILY, so a kind's families sum to the kind."""
     f = pd.read_csv(os.path.join(figures.ATLAS, "families.csv"))
     f = f[f.question.eq("efficacy") & f.final.isin(["same", "contra"]) & f.pred.eq("yes")]
     f = f.assign(kind=f.family.map(figures.ATLAS_KIND), held=f.final.eq("same"))
+    small = f.groupby(["kind", "family"]).family.transform("size").lt(figures.MIN_KIND_TRACKS)
+    f = f.assign(family=f.family.where(~small, OTHER_FAMILY))
     rng = np.random.default_rng(seed)
     rows = []
     for (kind, family), g in f.groupby(["kind", "family"]):
@@ -381,13 +387,13 @@ def family_rates(seed: int = figures.ATLAS_SEED) -> pd.DataFrame:
 
 def model_family_column(ax) -> pd.DataFrame:
     """Each kind of Fig. 2 with at least figures.MIN_KIND_TRACKS compared predictions that the drug would work, in
-    Fig. 2's order and colours: its pooled share that held in patients (figures.kind_rates, bold), then each of its
-    model families with at least MIN_KIND_TRACKS such predictions (family_rates), each with its 95% interval."""
+    Fig. 2's order and colours: the share that held across all its models (figures.kind_rates, bold), then the same
+    predictions split by model family (family_rates), smaller families pooled as "Other models" so the rows beneath a
+    kind sum to it, each with its 95% interval."""
     kinds = figures.kind_rates()
     kinds = kinds[kinds.n.ge(figures.MIN_KIND_TRACKS)]
     fams = family_rates()
-    fams = fams[fams.n.ge(figures.MIN_KIND_TRACKS)]
-    names = family_names()
+    names = {**family_names(), OTHER_FAMILY: "Other models"}
     group_of = {o: title for title, origins in ORIGIN_ROWS for o in origins}
     lines, y = [], 0.0
     for title, origins in ORIGIN_ROWS:
@@ -397,7 +403,10 @@ def model_family_column(ax) -> pd.DataFrame:
             r = kinds.loc[kind]
             lines.append((y, ROW_NAMES.get(kind, kind), r.matched, r.n, r.lo, r.hi, GROUP_COLORS[title], True, kind))
             y -= 1
-            for fr in fams[fams.kind.eq(kind)].sort_values("n", ascending=False).itertuples():
+            members = fams[fams.kind.eq(kind)]
+            members = members.assign(last=members.family.eq(OTHER_FAMILY)).sort_values(["last", "n"],
+                                                                                      ascending=[True, False])
+            for fr in members.itertuples():
                 lines.append((y, names.get(fr.family, fr.family), fr.matched, fr.n, fr.lo, fr.hi,
                               GROUP_COLORS[title], False, fr.family))
                 y -= 1
