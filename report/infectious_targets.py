@@ -18,8 +18,9 @@ Risk ratios of advancing come from a modified Poisson model with errors clustere
 pathogen, modality, entity novelty and entry period. Stops are the report's traced Phase 2 and 3 stops in the window
 (report.stop_causes). The molecules are preclin.pathogen_molecule first entered in the window with their checked
 origins (preclin.pathogen_molecule_origin); a molecule worked when any infectious-disease program on it was later
-FDA-approved for its disease. Origins are compared among molecules new at entry (origin_contrasts): each settled
-origin against every other, crude and adjusted for vaccine and kind of pathogen (modified Poisson, robust errors).
+FDA-approved for its disease. Origins are compared among drug groups new at entry (drug_groups: the molecules one
+drug was first tested on together count once, as human targets are counted by drug group): each settled origin
+against every other, crude and adjusted for vaccine and kind of pathogen (modified Poisson, robust errors).
 
 Writes report/output/infectious_targets/: numbers.json and one CSV per table.
 """
@@ -55,7 +56,7 @@ PATHOGEN_SQL = """SELECT pt.moiety_id, pt.target_key, o.kind
                   WHERE pt.is_primary"""
 MOLECULE_SQL = """SELECT t.target_key, t.organism, t.molecule, t.first_entry, t.established_at_entry, t.programs,
                          o.kind, mo.origin, mo.grade, mo.origin_year, mo.quote, mo.sources, mo.check_outcome,
-                         m.name AS first_entity
+                         m.name AS first_entity, t.first_moiety_id
                   FROM preclin.pathogen_molecule t
                   JOIN preclin.pathogen_organism o ON o.organism_key = split_part(t.target_key, ' | ', 1)
                   JOIN preclin.moiety m ON m.moiety_id = t.first_moiety_id
@@ -268,18 +269,32 @@ def origin_table(m: pd.DataFrame) -> pd.DataFrame:
 ORIGIN_COVARIATES = "vaccine + C(pathogen)"  # pathogen: virus, bacterium or other (fungus, parasite, other)
 
 
-def origin_contrasts(m: pd.DataFrame) -> pd.DataFrame:
-    """Per origin of the molecules new at entry (no approved drug on them yet) with a settled origin: the share that
-    worked with its Wilson interval, and the risk ratio of working against new molecules of every other settled
-    origin, crude and adjusted for vaccine and kind of pathogen (modified Poisson, robust errors) where it has at least
-    five molecules and one that worked; the counterpart of Fig. 2b for pathogen targets."""
+def drug_groups(m: pd.DataFrame) -> pd.DataFrame:
+    """The molecules new at entry with a settled origin, one row per drug group: the molecules first entered by the same
+    drug, which one program tests together (avibactam's three beta-lactamases are one group), as human targets are
+    grouped by drug in report.target_origin. A group takes the earliest settled origin of its molecules (by origin
+    year, then name), worked when any of its molecules did, is a vaccine when any is, and takes its first molecule's
+    kind of pathogen."""
     x = m[~m.established_at_entry & m.origin.notna() & ~m.origin.isin(UNSETTLED)]
+    x = x.sort_values(["first_moiety_id", "origin_year", "origin"])
+    return x.groupby("first_moiety_id").agg(origin=("origin", "first"), molecules=("target_key", "size"),
+                                            worked=("worked", "any"), vaccine=("vaccine", "any"),
+                                            kind=("kind", "first")).reset_index()
+
+
+def origin_contrasts(m: pd.DataFrame) -> pd.DataFrame:
+    """Per settled origin of the drug groups new at entry (drug_groups): its groups and molecules, the share of groups
+    that worked with its Wilson interval, and the risk ratio of working against the groups of every other settled
+    origin, crude and adjusted for vaccine and kind of pathogen (modified Poisson, robust errors) where it has at least
+    five groups and one that worked; the counterpart of Fig. 2b for pathogen targets."""
+    x = drug_groups(m)
     x = x.assign(y=x.worked.astype(float), vaccine=x.vaccine.astype(float),
                  pathogen=x.kind.where(x.kind.isin(("virus", "bacterium")), "other"))
     out = []
     for o, g in x.groupby("origin"):
         rest = x[x.origin.ne(o)]
-        row = {"origin": o, **{f"worked_{k}": v for k, v in share_ci(int(g.worked.sum()), len(g)).items()},
+        row = {"origin": o, "molecules": int(g.molecules.sum()),
+               **{f"worked_{k}": v for k, v in share_ci(int(g.worked.sum()), len(g)).items()},
                "others_worked": int(rest.worked.sum()), "others": int(len(rest))}
         if len(g) >= 5 and g.worked.any():
             for name, formula in (("crude", "y ~ flag"), ("adjusted", f"y ~ flag + {ORIGIN_COVARIATES}")):
