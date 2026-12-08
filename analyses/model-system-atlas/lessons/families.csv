@@ -134,7 +134,7 @@ breast-cancer-pik3ca-inhibitors,efficacy,,double-pik3ca-cis-mutant-isogenic-cell
 chronic-hepatitis-b-virus-infection-hbsag-release-nap-inhibitors,engagement,,hepg2215-hbsag-secretion,ex_vivo,cell_line_assay,rule,retro,yes,HepG2.2.15 HBsAg-secretion assay (with UNC7938 endosomal release)
 chronic-hepatitis-b-virus-infection-hbv-rna-antisense-sirna,safety,,hbv-hepg2215-offtarget-rnaseq,ex_vivo,cell_line_assay,rule,retro,safety,"HepG2.2.15 HBV-transfected hepatoma cells, transcriptome-wide off-target (RNA-seq) profiling"
 chronic-myeloid-leukemia-abl1-inhibitors,dose,,baf3-bcr-abl-mutagenesis-screen,ex_vivo,cell_line_assay,rule,same,yes,Ba/F3 BCR-ABL cell-based mutagenesis screen
-chronic-myeloid-leukemia-abl1-inhibitors,efficacy,,baf3-bcr-abl-mutagenesis-screen,ex_vivo,cell_line_assay,rule,same,yes,Ba/F3 BCR-ABL cell-based mutagenesis screen
+chronic-myeloid-leukemia-abl1-inhibitors,efficacy,,baf3-bcr-abl-mutagenesis-screen,ex_vivo,cell_line_assay,rule,same,no,Ba/F3 BCR-ABL cell-based mutagenesis screen
 chronic-myeloid-leukemia-abl1-inhibitors,efficacy,,baf3-bcr-abl1-compound-mutant-panel,ex_vivo,cell_line_assay,rule,retro,yes,Ba/F3 cells engineered with clinically reported BCR-ABL1 compound mutants (in vitro IC50 profiling)
 cystic-fibrosis-cftr-correctors,efficacy,,frt-cftr-variant,ex_vivo,cell_line_assay,rule,same,yes,Fischer rat thyroid cells expressing CFTR variants (Ussing chamber)
 cystic-fibrosis-cftr-correctors,efficacy,,frt-cftr-variant,ex_vivo,cell_line_assay,rule,retro,yes,Fischer rat thyroid cells expressing CFTR variants (Ussing chamber)
@@ -343,7 +343,7 @@ breast-cancer-parp1-2-inhibitors,safety,,brca1-gemm-k14cre-azd2281,animal,gemm_t
 hepatocellular-carcinoma-anti-cd274-antibodies,efficacy,,hcc-mouse-anti-pdl1-surrogate,animal,gemm_tumour,rule,untested,yes,Transgenic c-myc/OVA multifocal mouse HCC dosed with rat anti-mouse PD-L1 (B7-H1) antibody in combination with anti-CD137 and anti-OX40
 hepatocellular-carcinoma-vegfr-multikinase-inhibitors,efficacy,,hcc-multidriver-transposon-mouse-tki-screen,animal,gemm_tumour,rule,same,yes,Mouse HCC with diverse genetic drivers (hydrodynamic transposon delivery) screened for lenvatinib vs sorafenib susceptibility
 malignant-pancreatic-neoplasm-map2k1-2-inhibitors,efficacy,,kras-gemm-kpc,animal,gemm_tumour,rule,retro,yes,"KRAS-driven GEMM (KPC-type), sibling MEK inhibitor"
-non-small-cell-lung-carcinoma-hsp90aa1-hsp90ab1-inhibitors,efficacy,,kras-p53-lung-gemm,animal,gemm_tumour,rule,same,yes,"Kras G12D; p53-deficient autochthonous lung adenocarcinoma GEMM (IPI-504 with or without rapamycin, MRI tumour volume)"
+non-small-cell-lung-carcinoma-hsp90aa1-hsp90ab1-inhibitors,efficacy,,kras-p53-lung-gemm,animal,gemm_tumour,rule,same,no,"Kras G12D; p53-deficient autochthonous lung adenocarcinoma GEMM (IPI-504 with or without rapamycin, MRI tumour volume)"
 prostate-cancer-ezh2-inhibitors,efficacy,,rb1-trp53-plasticity-gemm,animal,gemm_tumour,rule,untested,yes,Pten/Rb1/Trp53-deficient mouse prostate tumours (lineage plasticity)
 small-cell-lung-carcinoma-anti-pdcd1-antibodies,efficacy,,sclc-rpm-msh2-gemm,animal,gemm_tumour,rule,retro,yes,"Rb1/Trp53/Msh2 (RPM) mismatch-repair-deficient autochthonous SCLC GEMM with high tumour mutational burden, dosed at MRI-confirmed tumour manifestation with the anti-mouse PD-1 antibody RMP1-14 alone or with cisplatin/etoposide, against the Rb1/Trp53 (RP) parental strain"
 alzheimer-disease-anti-app-antibodies,dose,,happ-ps1-mabt,animal,genetic_disease_model,override,untested,yes,hAPP(V717I)/PS1 mice and microglia assays with crenezumab
@@ -372,7 +372,7 @@ alzheimer-disease-bace1-inhibitors,efficacy,,pdapp-mouse,animal,genetic_disease_
 alzheimer-disease-bace1-inhibitors,engagement,,pdapp-mouse-beagle-csf-abeta,animal,genetic_disease_model,rule,retro,yes,PDAPP mice and cannulated beagle dogs (brain/CSF Aβ)
 alzheimer-disease-hrh3-antagonists,efficacy,,thy-tau22-mouse,animal,genetic_disease_model,rule,untested,yes,"THY-Tau22 tau-transgenic mouse, 6-month SAR110894 (disease modification)"
 atopic-eczema-anti-il33-antibodies,efficacy,,stat6vt-il33-deficient-mouse,animal,genetic_disease_model,rule,untested,yes,Stat6VT spontaneous-AD mice with IL-33 deficiency (DaSilva-Arnold 2018)
-atopic-eczema-anti-il33-antibodies,efficacy,,stat6vt-il33-deficient-mouse,animal,genetic_disease_model,rule,contra,yes,Stat6VT spontaneous-AD mice with IL-33 deficiency (DaSilva-Arnold 2018)
+atopic-eczema-anti-il33-antibodies,efficacy,,stat6vt-il33-deficient-mouse,animal,genetic_disease_model,rule,contra,no,Stat6VT spontaneous-AD mice with IL-33 deficiency (DaSilva-Arnold 2018)
 atopic-eczema-hrh4-antagonists,efficacy,,h4-ncnga-chronic-dermatitis,animal,genetic_disease_model,rule,contra,yes,"NC/Nga mouse chronic picryl-chloride dermatitis, therapeutic JNJ 7777120 (alone and with olopatadine)"
 atopic-eczema-hrh4-antagonists,efficacy,,h4-ncnga-chronic-dermatitis,animal,genetic_disease_model,rule,contra,yes,"NC/Nga mouse chronic picryl-chloride dermatitis, therapeutic JNJ 7777120 (alone and with olopatadine)"
 chronic-lymphocytic-leukemia-small-lymphocytic-lymphoma-cd19-directed-depleters,efficacy,,medi551-hucd19-cd20-tg-mouse,animal,genetic_disease_model,rule,contra,yes,Human CD19/CD20 transgenic mice (MEDI-551 vs rituximab)
@@ -516,7 +516,7 @@ chronic-hepatitis-b-virus-infection-tlr7-agonists,safety,,hbv-chimpanzee-texas,a
 chronic-hepatitis-b-virus-infection-tlr7-agonists,safety,,whv-woodchuck-cornell,animal,infected_or_chimeric_liver,rule,contra,safety,WHV-infected woodchucks
 chronic-obstructive-pulmonary-disease-mapk14-inhibitors,safety,,bct197-mouse-influenza-infection,animal,infected_or_chimeric_liver,rule,retro,safety,Mouse H1N1 influenza infection model dosed with BCT197 (acumapimod) at clinically relevant exposure (Novartis)
 hemophilia-b-f9-replacement-gene-therapy,engagement,,hemb-nhp-aavs3-fix-flt180a,animal,infected_or_chimeric_liver,rule,retro,yes,"Rhesus macaques given AAVS3-hFIX vectors (FLT180a capsid), with human hepatocyte and FRG humanized-liver mouse transduction"
-hepatitis-c-virus-infection-hcv-ns3-4a-protease-inhibitors,efficacy,,hcv-human-hepatocyte-chimeric-mouse,animal,infected_or_chimeric_liver,rule,same,yes,Human hepatocyte chimeric mouse (uPA/SCID) infected with patient HCV genotype 1b
+hepatitis-c-virus-infection-hcv-ns3-4a-protease-inhibitors,efficacy,,hcv-human-hepatocyte-chimeric-mouse,animal,infected_or_chimeric_liver,rule,same,no,Human hepatocyte chimeric mouse (uPA/SCID) infected with patient HCV genotype 1b
 hepatitis-c-virus-infection-hcv-ns3-4a-protease-inhibitors,engagement,,hcv-chimpanzee,animal,infected_or_chimeric_liver,rule,retro,yes,Chronically HCV-infected chimpanzee (genotype 1a/1b)
 hepatitis-c-virus-infection-hcv-ns5a-inhibitors,efficacy,,hcv-chimeric-upa-scid-mouse,animal,infected_or_chimeric_liver,rule,retro,yes,"Human-liver chimeric uPA/SCID mouse infected with HCV genotype 1b, 2a or 2b"
 hepatitis-c-virus-infection-hcv-ns5a-inhibitors,efficacy,,hcv-tk-nog-humanized-liver-mouse,animal,infected_or_chimeric_liver,rule,retro,yes,"TK-NOG human-liver chimeric mouse (CIEA, Osaka) inoculated with patient-derived HCV from DAA-failure patients"
@@ -568,10 +568,10 @@ atopic-eczema-anti-il33-antibodies,efficacy,,anti-il33-mab-dncb-mouse-ad,animal,
 atopic-eczema-anti-il33-antibodies,engagement,,anti-il33-mab-dncb-mouse-ad,animal,inflammatory_disease_model,rule,untested,yes,Anti-mouse-IL-33 antibody in DNCB-induced AD mice (Peng 2018)
 atopic-eczema-anti-il33-antibodies,engagement,,anti-il33-mab-dncb-mouse-ad,animal,inflammatory_disease_model,rule,contra,yes,Anti-mouse-IL-33 antibody in DNCB-induced AD mice (Peng 2018)
 atopic-eczema-hrh4-antagonists,dose,,h4-mouse-th2-dermatitis,animal,inflammatory_disease_model,rule,untested,yes,"Mouse FITC Th2 dermatitis, H4R antagonists"
-atopic-eczema-hrh4-antagonists,efficacy,,h4-dog-hdm-atopic-dermatitis,animal,inflammatory_disease_model,rule,same,yes,"Dog acute atopic dermatitis (Df house-dust-mite-sensitised atopic Maltese-beagles), topical/oral JNJ 7777120 and JNJ 28307474"
-atopic-eczema-hrh4-antagonists,efficacy,,h4-dog-hdm-atopic-dermatitis,animal,inflammatory_disease_model,rule,same,yes,"Dog acute atopic dermatitis (Df house-dust-mite-sensitised atopic Maltese-beagles), topical/oral JNJ 7777120 and JNJ 28307474"
+atopic-eczema-hrh4-antagonists,efficacy,,h4-dog-hdm-atopic-dermatitis,animal,inflammatory_disease_model,rule,same,no,"Dog acute atopic dermatitis (Df house-dust-mite-sensitised atopic Maltese-beagles), topical/oral JNJ 7777120 and JNJ 28307474"
+atopic-eczema-hrh4-antagonists,efficacy,,h4-dog-hdm-atopic-dermatitis,animal,inflammatory_disease_model,rule,same,no,"Dog acute atopic dermatitis (Df house-dust-mite-sensitised atopic Maltese-beagles), topical/oral JNJ 7777120 and JNJ 28307474"
 atopic-eczema-hrh4-antagonists,efficacy,,h4-mouse-hapten-contact-dermatitis,animal,inflammatory_disease_model,rule,contra,yes,"Mouse DNCB (Th1) / TDI (Th2) hapten contact dermatitis, ear swelling and scratching, JNJ 7777120"
-atopic-eczema-hrh4-antagonists,efficacy,,h4-mouse-hapten-contact-dermatitis,animal,inflammatory_disease_model,rule,same,yes,"Mouse DNCB (Th1) / TDI (Th2) hapten contact dermatitis, ear swelling and scratching, JNJ 7777120"
+atopic-eczema-hrh4-antagonists,efficacy,,h4-mouse-hapten-contact-dermatitis,animal,inflammatory_disease_model,rule,same,no,"Mouse DNCB (Th1) / TDI (Th2) hapten contact dermatitis, ear swelling and scratching, JNJ 7777120"
 atopic-eczema-hrh4-antagonists,efficacy,,h4-mouse-mc903-dermatitis,animal,inflammatory_disease_model,rule,contra,yes,"Mouse MC903 (calcipotriol) dermatitis, adriforant"
 atopic-eczema-hrh4-antagonists,efficacy,,h4-mouse-th2-dermatitis,animal,inflammatory_disease_model,rule,contra,yes,"Mouse FITC Th2 dermatitis, H4R antagonists"
 atopic-eczema-hrh4-antagonists,efficacy,,h4-mouse-th2-dermatitis,animal,inflammatory_disease_model,rule,contra,yes,"Mouse FITC Th2 dermatitis, H4R antagonists"
@@ -694,7 +694,7 @@ diabetic-kidney-disease-nr3c2-antagonists,efficacy,,docasalt-unx-rat,animal,meta
 diabetic-kidney-disease-nr3c2-antagonists,efficacy,,kkay-hs-diabetic-mouse,animal,metabolic_disease_model,rule,retro,yes,High-salt KK-Ay type 2 diabetic mouse
 diabetic-kidney-disease-nr3c2-antagonists,efficacy,,mwf-rat,animal,metabolic_disease_model,rule,retro,yes,Munich Wistar Frömter rat (spontaneous non-diabetic albuminuric CKD)
 diabetic-kidney-disease-nr3c2-antagonists,efficacy,,mwf-stz-hfhs-t1d-rat,animal,metabolic_disease_model,rule,untested,yes,Streptozotocin + high-fat/high-sucrose type 1 diabetic Munich Wistar Frömter rat
-diabetic-kidney-disease-nr3c2-antagonists,efficacy,,zsf1-rat,animal,metabolic_disease_model,rule,contra,yes,ZSF1 obese hypertensive type 2 diabetic rat
+diabetic-kidney-disease-nr3c2-antagonists,efficacy,,zsf1-rat,animal,metabolic_disease_model,rule,contra,no,ZSF1 obese hypertensive type 2 diabetic rat
 diabetic-kidney-disease-nr3c2-antagonists,engagement,,rat-mr-agonist-natriuresis,animal,metabolic_disease_model,rule,same,yes,Rat urinary Na+/K+ natriuresis under MR-agonist challenge
 diabetic-kidney-disease-nr3c2-antagonists,safety,,dahl-ss-rat,animal,metabolic_disease_model,rule,contra,safety,Dahl salt-sensitive hypertensive rat
 diabetic-kidney-disease-nr3c2-antagonists,safety,,dahl-ss-rat,animal,metabolic_disease_model,rule,contra,safety,Dahl salt-sensitive hypertensive rat
@@ -743,7 +743,7 @@ metabolic-dysfunction-associated-steatohepatitis-nr1h4-agonists,engagement,,rode
 metabolic-dysfunction-associated-steatohepatitis-nr1h4-agonists,safety,,hfd-mouse-alt-chol-screen,animal,metabolic_disease_model,rule,retro,safety,High-fat-diet mouse ALT/cholesterol screen (Px-102-calibrated)
 metabolic-dysfunction-associated-steatohepatitis-nr1h4-agonists,safety,,stam-amln-mouse-tropifexor,animal,metabolic_disease_model,rule,contra,safety,STAM and AMLN-diet NASH mice (tropifexor)
 myelofibrosis-jak2-inhibitors,dose,,jak2v617f-bmt-mouse,animal,metabolic_disease_model,rule,untested,yes,JAK2V617F retroviral bone-marrow transplant mouse
-myelofibrosis-jak2-inhibitors,efficacy,,jak2v617f-bmt-mouse,animal,metabolic_disease_model,rule,contra,yes,JAK2V617F retroviral bone-marrow transplant mouse
+myelofibrosis-jak2-inhibitors,efficacy,,jak2v617f-bmt-mouse,animal,metabolic_disease_model,rule,contra,no,JAK2V617F retroviral bone-marrow transplant mouse
 myelofibrosis-jak2-inhibitors,efficacy,,jak2v617f-bmt-mouse,animal,metabolic_disease_model,rule,same,yes,JAK2V617F retroviral bone-marrow transplant mouse
 myelofibrosis-jak2-inhibitors,efficacy,,jak2v617f-bmt-mouse,animal,metabolic_disease_model,rule,untested,yes,JAK2V617F retroviral bone-marrow transplant mouse
 myelofibrosis-jak2-inhibitors,engagement,,jak2v617f-bmt-mouse,animal,metabolic_disease_model,rule,same,yes,JAK2V617F retroviral bone-marrow transplant mouse
@@ -991,9 +991,9 @@ allergic-rhinitis-allergen-immunotherapy,safety,protein,patient-blood-dc-pbmc,ex
 alzheimer-disease-anti-app-antibodies,safety,,caa-fibril-binding-human,ex_vivo,patient_material_ex_vivo,rule,retro,safety,Antibody binding to CAA Aβ fibrils isolated from human leptomeningeal tissue
 alzheimer-disease-anti-app-antibodies,safety,,caa-fibril-binding-human,ex_vivo,patient_material_ex_vivo,rule,retro,safety,Antibody binding to CAA Aβ fibrils isolated from human leptomeningeal tissue
 alzheimer-disease-anti-mapt-antibodies,efficacy,,ad-lysate-immunodepletion-gosuranemab,ex_vivo,patient_material_ex_vivo,rule,contra,yes,"Gosuranemab immunodepletion of AD/PSP brain homogenate, mouse ISF and patient CSF (biosensor cells, primary neurons)"
-alzheimer-disease-anti-mapt-antibodies,efficacy,,ad-tau-seeding-assay,ex_vivo,patient_material_ex_vivo,rule,same,yes,Human AD-brain PHF-tau seeding assay (HEK293 P301S-tau biosensor cells)
-alzheimer-disease-anti-mapt-antibodies,efficacy,,ad-tau-seeding-assay,ex_vivo,patient_material_ex_vivo,rule,same,yes,Human AD-brain PHF-tau seeding assay (HEK293 P301S-tau biosensor cells)
-alzheimer-disease-anti-mapt-antibodies,efficacy,,ad-tau-seeding-assay,ex_vivo,patient_material_ex_vivo,rule,same,yes,Human AD-brain PHF-tau seeding assay (HEK293 P301S-tau biosensor cells)
+alzheimer-disease-anti-mapt-antibodies,efficacy,,ad-tau-seeding-assay,ex_vivo,patient_material_ex_vivo,rule,same,no,Human AD-brain PHF-tau seeding assay (HEK293 P301S-tau biosensor cells)
+alzheimer-disease-anti-mapt-antibodies,efficacy,,ad-tau-seeding-assay,ex_vivo,patient_material_ex_vivo,rule,same,no,Human AD-brain PHF-tau seeding assay (HEK293 P301S-tau biosensor cells)
+alzheimer-disease-anti-mapt-antibodies,efficacy,,ad-tau-seeding-assay,ex_vivo,patient_material_ex_vivo,rule,same,no,Human AD-brain PHF-tau seeding assay (HEK293 P301S-tau biosensor cells)
 alzheimer-disease-anti-mapt-antibodies,engagement,,ad-lysate-immunodepletion-gosuranemab,ex_vivo,patient_material_ex_vivo,rule,same,yes,"Gosuranemab immunodepletion of AD/PSP brain homogenate, mouse ISF and patient CSF (biosensor cells, primary neurons)"
 alzheimer-disease-anti-mapt-antibodies,engagement,,etau-ad-neuron-media-htau-mice,ex_vivo,patient_material_ex_vivo,rule,contra,yes,AD-patient-derived cortical-neuron eTau in human neurons and two human-tau transgenic mouse lines
 asthma-anti-il13-antibodies,efficacy,,hbe-il13-signature,ex_vivo,patient_material_ex_vivo,rule,untested,yes,IL-13-stimulated bronchial epithelial cells and patient brushings (periostin signature)
@@ -1043,9 +1043,9 @@ follicular-lymphoma-ms4a1-directed-depleters,efficacy,,bnhl-lymph-node-ex-vivo,e
 follicular-lymphoma-pik3cd-inhibitors,dose,,pik3cd-ex-vivo-b-cells,ex_vivo,patient_material_ex_vivo,rule,same,yes,Patient B-cell tumour samples and B-cell lines ex vivo
 follicular-lymphoma-pik3cd-inhibitors,efficacy,,pik3cd-ex-vivo-b-cells,ex_vivo,patient_material_ex_vivo,rule,same,yes,Patient B-cell tumour samples and B-cell lines ex vivo
 follicular-lymphoma-pik3cd-inhibitors,engagement,,pik3cd-ex-vivo-b-cells,ex_vivo,patient_material_ex_vivo,rule,same,yes,Patient B-cell tumour samples and B-cell lines ex vivo
-hepatitis-c-virus-infection-hcv-ns5a-inhibitors,efficacy,,hcv-replicon-ns5a-ras,ex_vivo,patient_material_ex_vivo,rule,same,yes,HCV replicon NS5A resistance phenotyping (Huh-7 replicons carrying replicon-selected or patient-derived NS5A substitutions; EC50 fold-shift per variant)
-hepatitis-c-virus-infection-hcv-ns5a-inhibitors,efficacy,,hcv-replicon-ns5a-ras,ex_vivo,patient_material_ex_vivo,rule,same,yes,HCV replicon NS5A resistance phenotyping (Huh-7 replicons carrying replicon-selected or patient-derived NS5A substitutions; EC50 fold-shift per variant)
-hepatitis-c-virus-infection-hcv-ns5a-inhibitors,efficacy,,hcv-replicon-ns5a-ras,ex_vivo,patient_material_ex_vivo,rule,same,yes,HCV replicon NS5A resistance phenotyping (Huh-7 replicons carrying replicon-selected or patient-derived NS5A substitutions; EC50 fold-shift per variant)
+hepatitis-c-virus-infection-hcv-ns5a-inhibitors,efficacy,,hcv-replicon-ns5a-ras,ex_vivo,patient_material_ex_vivo,rule,same,no,HCV replicon NS5A resistance phenotyping (Huh-7 replicons carrying replicon-selected or patient-derived NS5A substitutions; EC50 fold-shift per variant)
+hepatitis-c-virus-infection-hcv-ns5a-inhibitors,efficacy,,hcv-replicon-ns5a-ras,ex_vivo,patient_material_ex_vivo,rule,same,no,HCV replicon NS5A resistance phenotyping (Huh-7 replicons carrying replicon-selected or patient-derived NS5A substitutions; EC50 fold-shift per variant)
+hepatitis-c-virus-infection-hcv-ns5a-inhibitors,efficacy,,hcv-replicon-ns5a-ras,ex_vivo,patient_material_ex_vivo,rule,same,no,HCV replicon NS5A resistance phenotyping (Huh-7 replicons carrying replicon-selected or patient-derived NS5A substitutions; EC50 fold-shift per variant)
 hepatitis-c-virus-infection-hcv-ns5a-inhibitors,engagement,,hcv-replicon-ns5a-ras,ex_vivo,patient_material_ex_vivo,rule,same,yes,HCV replicon NS5A resistance phenotyping (Huh-7 replicons carrying replicon-selected or patient-derived NS5A substitutions; EC50 fold-shift per variant)
 hepatocellular-carcinoma-kdr-vegfr-inhibitors,efficacy,,hcc-patient-derived-primary-cell-lines,ex_vivo,patient_material_ex_vivo,rule,untested,yes,"Patient-derived primary-like HCC cell lines generated by orthotopic transplantation, in vitro drug screen"
 hepatocellular-carcinoma-vegfr-multikinase-inhibitors,efficacy,,hcc-patient-derived-organoid-biobank,ex_vivo,patient_material_ex_vivo,rule,untested,yes,Patient-derived primary liver cancer organoids / organoid biobanks (ex vivo drug sensitivity)
@@ -1136,11 +1136,11 @@ prostate-cancer-parp1-2-inhibitors,dose,,olaparib-pbpk-ddi-model,in_silico,pbpk_
 type-2-diabetes-mellitus-hsd11b1-inhibitors,dose,,bms-823778-pbpk,in_silico,pbpk_translational,rule,retro,yes,"PBPK model of BMS-823778 built on in-vitro metabolism and healthy-volunteer PK, simulating CYP2C19/UGT1A4 genotypes and DDI"
 type-2-diabetes-mellitus-slc5a2-inhibitors,dose,,enavogliflozin-rat-pkpd-translation,in_silico,pbpk_translational,rule,retro,yes,"Mechanistic population PK/PD model of enavogliflozin (DWP16001) in ZDF and normal rats, scaled by allometry and in-vitro IC50 ratios to predict efficacious human doses"
 type-2-diabetes-mellitus-slc5a2-inhibitors,dose,,ertugliflozin-rat-allometry-pk,in_silico,pbpk_translational,rule,same,yes,"Single-species allometric scaling of rat pharmacokinetics to predict human clearance, volume and bioavailability (ertugliflozin, PF-04971729)"
-acute-coronary-syndrome-apoa1-replacement-gene-therapy,efficacy,,apoa1-genetic-copenhagen,human_genetic,pharmacogenetic_stratification,rule,same,yes,"Common APOA1 variants raising apoA-I (Copenhagen City Heart Study), IHD/MI risk"
+acute-coronary-syndrome-apoa1-replacement-gene-therapy,efficacy,,apoa1-genetic-copenhagen,human_genetic,pharmacogenetic_stratification,rule,same,no,"Common APOA1 variants raising apoA-I (Copenhagen City Heart Study), IHD/MI risk"
 acute-coronary-syndrome-apoa1-replacement-gene-therapy,efficacy,,apoa1-milano-carriers,human_genetic,pharmacogenetic_stratification,rule,contra,yes,"ApoA-I Milano carriers (Limone sul Garda kindred), carotid IMT"
 acute-myeloid-leukemia-cd33-directed-depleters,efficacy,,cd33-rs12459419-splice-genotype,human_genetic,pharmacogenetic_stratification,rule,untested,yes,CD33 rs12459419 splice-site genotype (human genetic predictor of CD33 V-domain antibody benefit)
 acute-myeloid-leukemia-cd33-directed-depleters,efficacy,,cd33-rs12459419-splice-genotype,human_genetic,pharmacogenetic_stratification,rule,untested,yes,CD33 rs12459419 splice-site genotype (human genetic predictor of CD33 V-domain antibody benefit)
-chronic-obstructive-pulmonary-disease-adrb2-agonists,efficacy,,adrb2-genotype-pharmacogenetics,human_genetic,pharmacogenetic_stratification,rule,contra,yes,"ADRB2 coding-variant genotype (Arg16Gly, Gln27Glu, Thr164Ile) as a predictor of trough-FEV1 response to vilanterol 25 ug, pooled across 17 COPD trials of UMEC/VI (GSK)"
+chronic-obstructive-pulmonary-disease-adrb2-agonists,efficacy,,adrb2-genotype-pharmacogenetics,human_genetic,pharmacogenetic_stratification,rule,contra,no,"ADRB2 coding-variant genotype (Arg16Gly, Gln27Glu, Thr164Ile) as a predictor of trough-FEV1 response to vilanterol 25 ug, pooled across 17 COPD trials of UMEC/VI (GSK)"
 dry-eye-syndrome-anti-tnf-antibodies,efficacy,,tnfr1-rs1800693-genotype,human_genetic,pharmacogenetic_stratification,rule,untested,yes,TNFR1 rs1800693 genotype responder analysis (licaminlimab Phase 2)
 hodgkins-lymphoma-anti-cd274-antibodies,efficacy,,chl-9p24-pdl1-genetics,human_genetic,pharmacogenetic_stratification,rule,untested,yes,"9p24.1/PD-L1 genetics of Reed-Sternberg cells (patient biopsies, FISH)"
 hodgkins-lymphoma-anti-pdcd1-antibodies,efficacy,,chl-9p24-fish-biopsy,ex_vivo,pharmacogenetic_stratification,override,same,yes,9p24.1 FISH on cHL diagnostic biopsies
@@ -1158,11 +1158,11 @@ chronic-obstructive-pulmonary-disease-mapk14-inhibitors,efficacy,,human-inhaled-
 chronic-obstructive-pulmonary-disease-mapk14-inhibitors,efficacy,,human-inhaled-lps-challenge,human_challenge,pharmacological_challenge_human,rule,contra,yes,"Healthy-volunteer inhaled-LPS sputum neutrophilia challenge (PH-797804, PF-03715455, AZD7624)"
 schizophrenia-pde10a-inhibitors,efficacy,,tak063-ketamine-challenge-healthy-human,human_challenge,pharmacological_challenge_human,rule,contra,yes,Healthy-volunteer ketamine challenge (fMRI BOLD/EEG)
 schizophrenia-slc6a9-inhibitors,dose,,human-vep-ltp-neuroplasticity,human_challenge,pharmacological_challenge_human,rule,same,yes,Human visual-evoked-potential LTP (EEG neuroplasticity) in schizophrenia patients
-schizophrenia-slc6a9-inhibitors,efficacy,,human-ketamine-challenge-fmri-wm,human_challenge,pharmacological_challenge_human,rule,same,yes,Human ketamine-challenge working-memory fMRI in healthy volunteers
+schizophrenia-slc6a9-inhibitors,efficacy,,human-ketamine-challenge-fmri-wm,human_challenge,pharmacological_challenge_human,rule,same,no,Human ketamine-challenge working-memory fMRI in healthy volunteers
 schizophrenia-slc6a9-inhibitors,efficacy,,human-vep-ltp-neuroplasticity,human_challenge,pharmacological_challenge_human,rule,contra,yes,Human visual-evoked-potential LTP (EEG neuroplasticity) in schizophrenia patients
 type-2-diabetes-mellitus-gcgr-glp1r-agonists,efficacy,,human-glp1-glucagon-coinfusion,human_challenge,pharmacological_challenge_human,rule,same,yes,Human GLP-1 + glucagon co-infusion challenge (overweight volunteers without diabetes)
 type-2-diabetes-mellitus-gcgr-glp1r-agonists,engagement,,human-glp1-glucagon-coinfusion,human_challenge,pharmacological_challenge_human,rule,same,yes,Human GLP-1 + glucagon co-infusion challenge (overweight volunteers without diabetes)
-type-2-diabetes-mellitus-glp1r-agonists,efficacy,,glp1r-gly168ser-clamp,human_challenge,pharmacological_challenge_human,rule,same,yes,"GLP1R Gly168Ser genotype, GLP-1 infusion clamp in healthy volunteers"
+type-2-diabetes-mellitus-glp1r-agonists,efficacy,,glp1r-gly168ser-clamp,human_challenge,pharmacological_challenge_human,rule,same,no,"GLP1R Gly168Ser genotype, GLP-1 infusion clamp in healthy volunteers"
 acute-coronary-syndrome-apoa1-replacement-gene-therapy,dose,,rabbit-csl112-efflux,animal,pkpd_occupancy_animal,rule,untested,yes,Rabbits infused with CSL112 (plasma efflux PD)
 acute-coronary-syndrome-apoa1-replacement-gene-therapy,efficacy,,rabbit-carotid-apoa1-milano,animal,pkpd_occupancy_animal,rule,contra,yes,"Rabbits with perivascular-injury carotid plaques infused with apoA-I Milano/phospholipid (IVUS, MRI)"
 acute-coronary-syndrome-apoa1-replacement-gene-therapy,efficacy,,rabbit-csl112-efflux,animal,pkpd_occupancy_animal,rule,untested,yes,Rabbits infused with CSL112 (plasma efflux PD)
@@ -1817,8 +1817,8 @@ breast-cancer-anti-igf1r-antibodies,dose,,tamr-mcf7-igf1r-loss,animal,xenograft_
 breast-cancer-anti-igf1r-antibodies,efficacy,,mcf7-ac1-aromatase-xenograft,animal,xenograft_cell_line,rule,retro,yes,"MCF-7/AC-1 aromatase-expressing xenografts under letrozole (dalotuzumab, ridaforolimus)"
 breast-cancer-anti-igf1r-antibodies,efficacy,,mcf7-er-pos-xenograft,animal,xenograft_cell_line,rule,contra,yes,"ER+ MCF-7 breast xenografts in nude mice (IMC-A12, h7C10)"
 breast-cancer-anti-igf1r-antibodies,efficacy,,mcf7-er-pos-xenograft,animal,xenograft_cell_line,rule,contra,yes,"ER+ MCF-7 breast xenografts in nude mice (IMC-A12, h7C10)"
-breast-cancer-anti-igf1r-antibodies,efficacy,,tamr-mcf7-igf1r-loss,animal,xenograft_cell_line,rule,same,yes,Tamoxifen-resistant MCF-7L cells and tamoxifen-treated xenografts (dalotuzumab)
-breast-cancer-anti-igf1r-antibodies,efficacy,,tamr-mcf7-igf1r-loss,animal,xenograft_cell_line,rule,same,yes,Tamoxifen-resistant MCF-7L cells and tamoxifen-treated xenografts (dalotuzumab)
+breast-cancer-anti-igf1r-antibodies,efficacy,,tamr-mcf7-igf1r-loss,animal,xenograft_cell_line,rule,same,no,Tamoxifen-resistant MCF-7L cells and tamoxifen-treated xenografts (dalotuzumab)
+breast-cancer-anti-igf1r-antibodies,efficacy,,tamr-mcf7-igf1r-loss,animal,xenograft_cell_line,rule,same,no,Tamoxifen-resistant MCF-7L cells and tamoxifen-treated xenografts (dalotuzumab)
 breast-cancer-anti-igf1r-antibodies,engagement,,mcf7-ac1-aromatase-xenograft,animal,xenograft_cell_line,rule,untested,yes,"MCF-7/AC-1 aromatase-expressing xenografts under letrozole (dalotuzumab, ridaforolimus)"
 breast-cancer-anti-igf1r-antibodies,engagement,,mcf7-er-pos-xenograft,animal,xenograft_cell_line,rule,same,yes,"ER+ MCF-7 breast xenografts in nude mice (IMC-A12, h7C10)"
 breast-cancer-anti-igf1r-antibodies,engagement,,tamr-mcf7-igf1r-loss,animal,xenograft_cell_line,rule,untested,yes,Tamoxifen-resistant MCF-7L cells and tamoxifen-treated xenografts (dalotuzumab)
@@ -2020,7 +2020,7 @@ plasma-cell-myeloma-tnfrsf17-directed-depleters,efficacy,,bcma-myeloma-xenograft
 plasma-cell-myeloma-tnfrsf17-directed-depleters,engagement,,bcma-myeloma-xenograft-nsg-cart,animal,xenograft_cell_line,rule,same,yes,"BCMA+ human myeloma xenografts in immunodeficient (NSG) mice, CAR-T"
 plasma-cell-myeloma-tnfrsf17-directed-depleters,safety,,bcma-myeloma-xenograft-nsg-cart,animal,xenograft_cell_line,rule,untested,safety,"BCMA+ human myeloma xenografts in immunodeficient (NSG) mice, CAR-T"
 prostate-cancer-ar-antagonists,dose,,lncap-ar-castrate-xenograft-mouse,animal,xenograft_cell_line,rule,same,yes,LNCaP/AR castrate xenografts
-prostate-cancer-ar-antagonists,efficacy,,arn509-resistant-cell-lines-f876l,animal,xenograft_cell_line,rule,same,yes,ARN-509/enzalutamide-resistant cell lines and AR F876L xenografts
+prostate-cancer-ar-antagonists,efficacy,,arn509-resistant-cell-lines-f876l,animal,xenograft_cell_line,rule,same,no,ARN-509/enzalutamide-resistant cell lines and AR F876L xenografts
 prostate-cancer-ar-antagonists,efficacy,,gt0918-crpc-xenograft-mouse,animal,xenograft_cell_line,rule,retro,yes,"Castration-resistant xenografts (pruxelutamide/proxalutamide, GT0918)"
 prostate-cancer-ar-antagonists,efficacy,,lncap-ar-castrate-xenograft-mouse,animal,xenograft_cell_line,rule,retro,yes,LNCaP/AR castrate xenografts
 prostate-cancer-ar-antagonists,efficacy,,vcap-crpc-xenograft-mouse,animal,xenograft_cell_line,rule,retro,yes,VCaP xenografts in castrated mice (darolutamide)
@@ -2096,7 +2096,7 @@ breast-cancer-esr1-degrader,safety,,er-pos-wt-breast-xenograft,animal,xenograft_
 breast-cancer-pi3k-pan-inhibitors,efficacy,,novartis-pdx-encyclopedia-pct,animal,xenograft_pdx,rule,untested,yes,"Novartis PDX Encyclopedia 1x1x1 'PDX clinical trial' (~1,000 PDXs, six indications; buparlisib-treated PDXs stratified by PAM50 luminal A, PIK3CA and MAP3K1 status)"
 breast-cancer-pik3ca-inhibitors,dose,,er-pos-pik3ca-mut-er-feedback-xenograft,animal,xenograft_pdx,rule,untested,yes,"ER+ PIK3CA-mutant breast lines, xenografts and PDX under PI3Kα inhibition (ER-feedback model)"
 breast-cancer-pik3ca-inhibitors,efficacy,,er-pos-pik3ca-mut-er-feedback-xenograft,animal,xenograft_pdx,rule,same,yes,"ER+ PIK3CA-mutant breast lines, xenografts and PDX under PI3Kα inhibition (ER-feedback model)"
-breast-cancer-pik3ca-inhibitors,efficacy,,pten-null-metastasis-pdx-juric,animal,xenograft_pdx,rule,same,yes,"Patient-derived xenograft of the index patient's PTEN-null, BYL719-refractory lung metastasis, with PTEN-knockdown isogenic PIK3CA-mutant cell lines"
+breast-cancer-pik3ca-inhibitors,efficacy,,pten-null-metastasis-pdx-juric,animal,xenograft_pdx,rule,same,no,"Patient-derived xenograft of the index patient's PTEN-null, BYL719-refractory lung metastasis, with PTEN-knockdown isogenic PIK3CA-mutant cell lines"
 breast-cancer-pik3ca-inhibitors,engagement,,er-pos-pik3ca-mut-er-feedback-xenograft,animal,xenograft_pdx,rule,same,yes,"ER+ PIK3CA-mutant breast lines, xenografts and PDX under PI3Kα inhibition (ER-feedback model)"
 breast-cancer-pik3ca-inhibitors,safety,,er-pos-pik3ca-mut-er-feedback-xenograft,animal,xenograft_pdx,rule,untested,safety,"ER+ PIK3CA-mutant breast lines, xenografts and PDX under PI3Kα inhibition (ER-feedback model)"
 colorectal-cancer-anti-egfr-antibodies,efficacy,,crc-pdx-sym004-retro,animal,xenograft_pdx,rule,retro,yes,Patient-derived CRC xenografts with RAS/BRAF mutations (Sym004)

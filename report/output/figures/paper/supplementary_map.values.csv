@@ -1,0 +1,70 @@
+genetics,status,diseases,panel,family_status,dalys
+chromosomal,Never tried,367,a,,
+chromosomal,"Tried, none approved",7,a,,
+chromosomal,FDA-approved drug,2,a,,
+chromosomal,Solved,0,a,,
+mendelian_gene_unknown,Never tried,2000,a,,
+mendelian_gene_unknown,"Tried, none approved",6,a,,
+mendelian_gene_unknown,FDA-approved drug,3,a,,
+mendelian_gene_unknown,Solved,0,a,,
+monogenic,Never tried,5295,a,,
+monogenic,"Tried, none approved",127,a,,
+monogenic,FDA-approved drug,49,a,,
+monogenic,Solved,11,a,,
+mendelian_heterogeneous,Never tried,872,a,,
+mendelian_heterogeneous,"Tried, none approved",92,a,,
+mendelian_heterogeneous,FDA-approved drug,38,a,,
+mendelian_heterogeneous,Solved,5,a,,
+complex_with_monogenic_forms,Never tried,153,a,,
+complex_with_monogenic_forms,"Tried, none approved",69,a,,
+complex_with_monogenic_forms,FDA-approved drug,54,a,,
+complex_with_monogenic_forms,Solved,16,a,,
+complex,Never tried,322,a,,
+complex,"Tried, none approved",90,a,,
+complex,FDA-approved drug,73,a,,
+complex,Solved,17,a,,
+acquired,Never tried,2193,a,,
+acquired,"Tried, none approved",252,a,,
+acquired,FDA-approved drug,139,a,,
+acquired,Solved,19,a,,
+cancer,Never tried,1189,a,,
+cancer,"Tried, none approved",339,a,,
+cancer,FDA-approved drug,204,a,,
+cancer,Solved,0,a,,
+infectious,Never tried,611,a,,
+infectious,"Tried, none approved",110,a,,
+infectious,FDA-approved drug,147,a,,
+infectious,Solved,1,a,,
+acquired,,101,b,approved,199328639.2449576
+acquired,,1815,b,never_tried,287401560.404758
+acquired,,14,b,solved,34269991.325568624
+acquired,,208,b,tried_not_approved,160300811.27060452
+cancer,,166,b,approved,107943384.09602618
+cancer,,1133,b,never_tried,44938483.93974062
+cancer,,276,b,tried_not_approved,95238815.63443492
+chromosomal,,2,b,approved,399035.88
+chromosomal,,358,b,never_tried,1534977.0113661434
+chromosomal,,7,b,tried_not_approved,2504010.9284914862
+complex,,65,b,approved,311634474.219744
+complex,,294,b,never_tried,61224564.1957474
+complex,,15,b,solved,92766494.27580254
+complex,,80,b,tried_not_approved,148409639.45443967
+complex_with_monogenic_forms,,47,b,approved,92336773.30281104
+complex_with_monogenic_forms,,140,b,never_tried,18188675.93108021
+complex_with_monogenic_forms,,10,b,solved,163283740.03322986
+complex_with_monogenic_forms,,62,b,tried_not_approved,36268827.55617019
+infectious,,132,b,approved,557006297.9608867
+infectious,,544,b,never_tried,70352405.05511242
+infectious,,1,b,solved,1982006.62
+infectious,,97,b,tried_not_approved,119541776.8502097
+mendelian_gene_unknown,,2,b,approved,66659.17683250415
+mendelian_gene_unknown,,1630,b,never_tried,16687084.6525954
+mendelian_gene_unknown,,4,b,tried_not_approved,52151.266233612274
+mendelian_heterogeneous,,34,b,approved,8915771.222635554
+mendelian_heterogeneous,,799,b,never_tried,14878273.106670631
+mendelian_heterogeneous,,4,b,solved,12040.263394422313
+mendelian_heterogeneous,,85,b,tried_not_approved,5229609.48997706
+monogenic,,46,b,approved,3464084.3859206373
+monogenic,,4755,b,never_tried,44053871.08226137
+monogenic,,10,b,solved,5090009.6973699555
+monogenic,,116,b,tried_not_approved,2402319.464926994

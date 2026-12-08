@@ -51,19 +51,23 @@
 
 | Class | Distinct diseases | Curated basis | Ever tried | FDA-approved drug | Solved |
 |:--|--:|--:|--:|--:|--:|
-| Chromosomal | 378 | 378 | 9 (2%) | 2 | 0 |
-| Monogenic | 5,574 | 5,413 | 197 (4%) | 62 | 11 |
-| Mendelian, several genes | 1,001 | 919 | 131 (13%) | 44 | 5 |
-| Mendelian, gene unknown | 2,014 | 1,243 | 9 (<1%) | 3 | 0 |
-| Complex with rare monogenic forms | 285 | 218 | 136 (48%) | 68 | 15 |
-| Complex | 468 | 128 | 170 (36%) | 86 | 17 |
-| Acquired | 2,542 | 175 | 401 (16%) | 157 | 19 |
-| **All** | **12,262** | **8,474** | **1,053** | **422** | **67** |
+| Chromosomal | 376 | 376 | 9 (2%) | 2 | 0 |
+| Monogenic | 5,555 | 5,397 | 204 (4%) | 66 | 11 |
+| Mendelian, several genes | 1,007 | 926 | 136 (14%) | 45 | 5 |
+| Mendelian, gene unknown | 2,007 | 1,237 | 9 (<1%) | 3 | 0 |
+| Complex with rare monogenic forms | 266 | 216 | 137 (52%) | 68 | 15 |
+| Complex | 464 | 126 | 170 (37%) | 86 | 17 |
+| Acquired | 2,419 | 170 | 405 (17%) | 157 | 19 |
+| Cancer | 1,731 | 1,731 | 543 (31%) | 204 | not judged |
+| Infectious disease | 868 | 868 | 258 (30%) | 148 | not judged |
+| **All** | **14,693** | **11,047** | **1,871** | **779** | **67** |
 
-*Distinct human diseases outside cancer, infectious disease and MONDO's disease groupings: a subtype folds into the disease Orphanet treats as a single disorder above it (and a common disease into an ancestor of its own class), and each disease takes the furthest stage it or any subtype reached. Curated basis: OMIM, the Human Phenotype Ontology, Orphanet or MONDO's causal genes decided its class; for the rest, a language model did.*
+*Distinct human diseases outside MONDO's disease groupings: a subtype folds into the disease Orphanet treats as a single disorder above it (and a common disease into an ancestor of its own class), and each disease takes the furthest stage it or any subtype reached. Curated basis: OMIM, the Human Phenotype Ontology, Orphanet or MONDO's causal genes decided its class; for the rest, a language model did.*
 
 **Sources and checks.**
 - **Curated sources.** OMIM's mim2gene (8,690 phenotype entries with a known molecular basis, 1,746 with the gene unknown or only suspected), the Human Phenotype Ontology's gene–disease associations (Mendelian or polygenic), Orphanet's disease-causing genes and inheritance, and MONDO's causal-gene assertions (5,993 human diseases). They decide every disease they cover, with three exceptions where the model's reading of the disease as common or acquired stands: a curated gene then marks a rare monogenic form (complex with rare monogenic forms), and an OMIM molecular-basis entry with no Mendelian gene, or a record of a Mendelian form with no gene, leaves the model's class, since such records often describe a common disease's association loci or a rare familial form.
+
+**Where the cause lies.** The classes sort diseases by where the cause lies. The germline classes (chromosomal, the Mendelian classes, complex) hold causes in the patient's inherited genome; cancer holds causes in the tumour's somatic genome, infectious disease in the pathogen's genome, and acquired in injury, toxins and other environmental causes. Cancers and infections are classed by MONDO's branches for them, or by disease area. A cancer that MONDO places under a Mendelian inheritance pattern or among its hereditary neoplastic syndromes (Lynch syndrome, multiple endocrine neoplasia type 2) is an inherited predisposition and takes the genetic rules instead. Whether a cancer or infection is solved was not judged.
 
 **Chromosomal disorders.** Every disease under MONDO's chromosomal disorder or sex chromosome disorder of sex development (aneuploidies, deletions and duplications, including Down, Turner and Klinefelter syndromes and 22q11.2 deletion) is chromosomal before any genetic rule applies, since many genes change dose at once and most arise anew rather than being inherited in a Mendelian pattern. Before this class existed, 128 of these distinct diseases sat among the monogenic, 63 among the acquired and 35 among the Mendelian classes.
 - **Second reading.** A different model with web search, blind to the first answer, classified 175 seeded diseases (25 per first-reading class). Against the final classes it agreed on 76% (Cohen's kappa 0.72); 78% where the class is curated, 73% where it is the model's, and 86% for monogenic diseases. It was weakest on Mendelian diseases with an unknown gene (56%) and complex diseases (59%). Recorded in report/audits/disease_genetics_check.json.

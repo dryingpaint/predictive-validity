@@ -1,0 +1,54 @@
+panel,group,label,n,matched,contradicted,not_compared,lo,hi,harm,type
+a,outcome,Class approved,43,34.0,4.0,5.0,0.037,0.216,,
+a,outcome,Class never approved,35,14.0,17.0,4.0,0.33,0.644,,
+a,tier,"Direct (occupancy, free target)",21,11.0,8.0,2.0,0.208,0.591,,
+a,tier,Proximal (the target's product),27,18.0,5.0,4.0,0.082,0.367,,
+a,tier,Downstream biomarker,28,19.0,6.0,3.0,0.102,0.395,,
+a,area,Oncology,33,22.0,9.0,2.0,0.151,0.442,,
+a,area,Other,7,5.0,1.0,1.0,0.026,0.513,,
+a,area,Autoimmune,6,3.0,2.0,1.0,0.097,0.7,,
+a,area,Endocrine,5,4.0,1.0,0.0,0.036,0.624,,
+a,area,Neurology,5,3.0,2.0,0.0,0.118,0.769,,
+a,area,Infectious disease,4,3.0,1.0,0.0,0.046,0.699,,
+a,area,Respiratory,4,1.0,2.0,1.0,0.15,0.85,,
+a,area,Allergy,3,1.0,2.0,0.0,0.208,0.939,,
+a,area,Metabolic,3,0.0,0.0,3.0,0.0,0.561,,
+b,,,9,,,,,,cardiovascular,silent
+b,,,12,,,,,,cardiovascular,stated_safe
+b,,,2,,,,,,cardiovascular,false_alarm
+b,,,3,,,,,,metabolic_endocrine_bone,silent
+b,,,13,,,,,,metabolic_endocrine_bone,stated_safe
+b,,,4,,,,,,metabolic_endocrine_bone,false_alarm
+b,,,10,,,,,,immune,silent
+b,,,4,,,,,,immune,stated_safe
+b,,,0,,,,,,immune,false_alarm
+b,,,6,,,,,,haematological,silent
+b,,,6,,,,,,haematological,stated_safe
+b,,,2,,,,,,haematological,false_alarm
+b,,,7,,,,,,cns,silent
+b,,,5,,,,,,cns,stated_safe
+b,,,1,,,,,,cns,false_alarm
+b,,,4,,,,,,gastrointestinal,silent
+b,,,6,,,,,,gastrointestinal,stated_safe
+b,,,2,,,,,,gastrointestinal,false_alarm
+b,,,7,,,,,,liver,silent
+b,,,4,,,,,,liver,stated_safe
+b,,,0,,,,,,liver,false_alarm
+b,,,3,,,,,,skin,silent
+b,,,3,,,,,,skin,stated_safe
+b,,,3,,,,,,skin,false_alarm
+b,,,2,,,,,,other,silent
+b,,,3,,,,,,other,stated_safe
+b,,,4,,,,,,other,false_alarm
+b,,,3,,,,,,ocular,silent
+b,,,1,,,,,,ocular,stated_safe
+b,,,2,,,,,,ocular,false_alarm
+b,,,2,,,,,,respiratory,silent
+b,,,0,,,,,,respiratory,stated_safe
+b,,,1,,,,,,respiratory,false_alarm
+b,,,0,,,,,,renal,silent
+b,,,2,,,,,,renal,stated_safe
+b,,,1,,,,,,renal,false_alarm
+b,,,1,,,,,,musculoskeletal,silent
+b,,,0,,,,,,musculoskeletal,stated_safe
+b,,,1,,,,,,musculoskeletal,false_alarm

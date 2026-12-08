@@ -17,6 +17,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.patches
 import matplotlib.ticker
+import matplotlib.transforms
 import numpy as np
 import pandas as pd
 from statsmodels.stats.proportion import proportion_confint
@@ -54,6 +55,15 @@ def save(fig, name):
         for ext in ("png", "svg", "pdf"):
             fig.savefig(os.path.join(FIG, f"{name}.{ext}"), dpi=200, bbox_inches="tight", metadata=stamp[ext])
     plt.close(fig)
+
+
+def styled(fn):
+    """Draw fn's figure under report.style's theme, leaving the other figures' settings untouched."""
+    def run(*args, **kwargs):
+        with plt.rc_context(journal.RC):
+            fn(*args, **kwargs)
+    run.__doc__ = fn.__doc__
+    return run
 
 
 EFFICACY = "#d62828"
@@ -149,6 +159,60 @@ LIKELY_ONLY = "cause_likely"  # a stop whose cause is the model's likely cause h
 LIGHT = "#d9d7d1"
 
 
+CLASS_ROWS = {"complex": "Complex", "complex_with_monogenic_forms": "Complex, rare monogenic forms",
+              "acquired": "Acquired", "monogenic": "Monogenic", "mendelian_heterogeneous": "Mendelian, several genes",
+              "cancer": "Cancer", "infectious": "Infectious disease"}  # classes shown with at least MIN_CLASS_STOPS
+MIN_CLASS_STOPS = 50
+MODE_COLORS = {  # report.engaged_modes.ENGAGED_MODES, in stacking order; not causal in the efficacy color
+    "not_causal": EFFICACY, "wrong_patients": "#f4a261", "drug_fell_short": "#e9c46a", "wrong_time": "#8d99ae",
+    "trial_could_not_answer": "#c9c6bd", "unresolved": "#e8e6e0"}
+MODE_NAMES = {"not_causal": "Target not causal", "wrong_patients": "Causal, wrong patients",
+              "drug_fell_short": "Causal, drug fell short", "wrong_time": "Causal, wrong time",
+              "trial_could_not_answer": "Trial couldn't answer", "unresolved": "Unclear"}
+
+
+def stop_causes_by_class():
+    """Why Phase 2 and 3 programs stop, by disease class (report.stop_causes by_class.csv, preclin.disease_class): all
+    stops by cause (left) and the stops where the drug engaged its target without benefit by failure mode (right), one
+    row per class with at least MIN_CLASS_STOPS stops, all classes first."""
+    n = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))
+    t = pd.read_csv(os.path.join(OUT, "stop_causes", "by_class.csv"))
+    drill = n["drilldown"]
+    rows = [("All", drill["stops"], {c: drill["shown"][c]["share"] for c in SHOWN_COLORS},
+             drill["engaged"]["stops"], {m: drill["engaged"][m]["share"] for m in MODE_COLORS})]
+    for c, name in CLASS_ROWS.items():
+        x = t[t["class"].eq(c)]
+        if x.empty or x.stops.iloc[0] < MIN_CLASS_STOPS:
+            continue
+        cause = x[x.bar.eq("cause")].set_index("level").share
+        mode = x[x.bar.eq("mode")].set_index("level")
+        rows.append((name, int(x.stops.iloc[0]), cause.to_dict(), int(mode.n.sum()), mode.share.fillna(0).to_dict()))
+    with plt.rc_context(RC):
+        fig, axes = plt.subplots(1, 2, figsize=(13, 1.2 + 0.62 * len(rows)), gridspec_kw={"wspace": 0.12})
+        fig.text(0.03, 0.98, "Why Phase 2 and 3 programs stop, by disease class", fontsize=15,
+                 fontweight="demibold", color=INK, va="top")
+        for ax, title in zip(axes, ("All stops, by cause", "Engaged the target without benefit, by why")):
+            ax.set_xlim(0, 1)
+            ax.set_ylim(-0.6, len(rows) - 0.4)
+            ax.axis("off")
+            ax.set_title(title, loc="left", fontsize=10.5, color=INK2, fontweight="demibold")
+        for i, (name, stops, cause, engaged, mode) in enumerate(rows):
+            y = len(rows) - 1 - i
+            stacked(axes[0], y, [(float(cause.get(c) or 0), col, c == "unknown") for c, col in SHOWN_COLORS.items()])
+            stacked(axes[1], y, [(float(mode.get(m) or 0), col, m == "unresolved") for m, col in MODE_COLORS.items()])
+            axes[0].text(-0.02, y + 0.03, name, ha="right", va="bottom", fontsize=9.5, color=INK, fontweight="demibold")
+            axes[0].text(-0.02, y - 0.02, f"{stops:,} stops", ha="right", va="top", fontsize=7.5, color=MUTED)
+            axes[1].text(-0.015, y, f"{engaged:,}", ha="right", va="center", fontsize=8, color=MUTED)
+        for ax, colors, names in ((axes[0], SHOWN_COLORS, SHOWN), (axes[1], MODE_COLORS, MODE_NAMES)):
+            ax.legend(handles=[matplotlib.patches.Patch(facecolor=col, edgecolor="white",
+                                                        hatch="////" if k in ("unknown", "unresolved") else None,
+                                                        label=names[k]) for k, col in colors.items()],
+                      frameon=False, fontsize=8, loc="upper left", handlelength=1.0, handleheight=1.0, ncol=2,
+                      labelcolor=INK2, bbox_to_anchor=(-0.02, 0.0))
+        fig.subplots_adjust(left=0.17, right=0.98, top=1 - 0.75 / fig.get_figheight(), bottom=0.16)
+        save(fig, "stop_causes_by_class")
+
+
 def stop_causes_by_phase():
     """Why Phase 1, 2 and 3 programs stop: each phase's stops by cause (sourced or likely), then each cause's stops by
     subcause in one panel per phase (for efficacy, what the evidence shows about target engagement), solid where the
@@ -224,23 +288,36 @@ def stop_causes_by_phase():
         save(fig, "stop_causes_by_phase")
 
 
-def loa_bars(csv, title, name, ref):
-    df = pd.read_csv(os.path.join(OUT, "section1", csv)).dropna(subset=["loa"]).sort_values("loa")
-    fig, ax = plt.subplots(figsize=(6.2, 0.38 * len(df) + 1))
-    y = np.arange(len(df))
-    top = df.loa.idxmax()
-    ax.barh(y, df.loa * 100, height=0.6, color=[ACCENT if i == top else BAR for i in df.index])
-    ax.errorbar(df.loa * 100, y, xerr=[(df.loa - df.loa_lo) * 100, (df.loa_hi - df.loa) * 100],
-                fmt="none", ecolor=INK2, elinewidth=1, capsize=0)
-    for yi, (lab, v, hi) in enumerate(zip(df.label, df.loa, df.loa_hi)):
-        if lab in ref:
-            ax.plot([ref[lab]] * 2, [yi - 0.35, yi + 0.35], color=INK, linewidth=2)
-        ax.text(max(hi * 100, ref.get(lab, 0)) + 0.6, yi, f"{v:.1%}", va="center", color=INK2, fontsize=8)
-    ax.set_yticks(y, [stratum_name(l) for l in df.label], color=INK)
-    ax.set_xlabel("Likelihood of FDA approval from Phase 1 (%), 95% CI; tick = BIO 2011–2020", color=INK2, fontsize=8)
-    style(ax)
-    ax.set_title(title, loc="left", color=INK, fontsize=11)
-    save(fig, name)
+@styled
+def approval_likelihood():
+    """Likelihood of FDA approval from Phase 1 by disease area (a) and by modality (b), with 95% intervals; a black
+    tick is BIO's estimate for 2011 to 2020 (report.bio). The highest stratum of each panel is blue."""
+    fig, axes = journal.figure("double", 105 * journal.MM, ncols=2)
+    values = []
+    for ax, csv, ref, letter in zip(axes, ("loa_by_area.csv", "loa_by_modality.csv"), (bio.AREA_LOA, bio.MODALITY_LOA),
+                                    "ab"):
+        df = pd.read_csv(os.path.join(OUT, "section1", csv)).dropna(subset=["loa"]).sort_values("loa")
+        y = np.arange(len(df))
+        top = df.loa.idxmax()
+        ax.barh(y, df.loa * 100, height=0.62, linewidth=0,
+                color=[journal.BLUE if i == top else journal.NEUTRAL for i in df.index])
+        ax.errorbar(df.loa * 100, y, xerr=[(df.loa - df.loa_lo) * 100, (df.loa_hi - df.loa) * 100], fmt="none",
+                    ecolor=journal.INK, elinewidth=0.75, capsize=0)
+        for yi, r in zip(y, df.itertuples()):
+            if r.label in ref:
+                ax.plot([ref[r.label]] * 2, [yi - 0.38, yi + 0.38], color=journal.INK, linewidth=1.5)
+            ax.text(max(r.loa_hi * 100, ref.get(r.label, 0)) + 1.0, yi, f"{r.loa:.1%}", va="center",
+                    fontsize=journal.FLOOR)
+            values.append({"panel": letter, "stratum": r.label, "loa": r.loa, "lo": r.loa_lo, "hi": r.loa_hi,
+                           "bio": ref.get(r.label)})
+        ax.set_yticks(y, [stratum_name(l) for l in df.label])
+        ax.tick_params(axis="y", length=0)
+        ax.spines["left"].set_visible(False)
+        ax.set_xlim(0, 36)
+        ax.set_ylim(-0.6, len(df) - 0.4)
+        ax.set_xlabel("Approval from Phase 1 (%)")
+        journal.panel(ax, letter, x=-0.02)
+    journal.save(fig, trend_values("approval_likelihood"), pd.DataFrame(values))
 
 
 BY_AREA_LINES = {"g3": "Human genetics", "mouse_genetics": "Mouse genetics"}
@@ -255,7 +332,7 @@ def genetics_by_area():
     labels = [*groups, "All areas"]
     y = np.arange(len(labels))
     fig, axes = plt.subplots(1, len(BY_AREA_LINES), figsize=(10, 0.42 * len(labels) + 1.2), sharey=True,
-                             gridspec_kw={"wspace": 0.08})
+                             gridspec_kw={"wspace": 0.12})
     for ax, (feature, title) in zip(axes, BY_AREA_LINES.items()):
         d = df[df.feature.eq(feature)].set_index("group_label").reindex(groups)
         p = pooled.loc[feature]
@@ -444,7 +521,7 @@ def s3_specificity():
     n = json.load(open(os.path.join(OUT, "section3", "numbers.json")))
     names = {"g0": "None (G0)", "g1": "Unrelated diseases only (G1)", "g2": "Related disease only (G2)",
              "g3": "The program's disease (G3)"}
-    fig, axes = plt.subplots(1, 2, figsize=(11, 3.4), sharex=True, gridspec_kw={"wspace": 0.08})
+    fig, axes = plt.subplots(1, 2, figsize=(11, 3.4), sharex=True, gridspec_kw={"wspace": 0.12})
     for ax, lv, title in zip(axes, (n["h1"], n["levels_onc"]), ("Non-oncology", "Oncology")):
         rows = [(k, lv[k]["ppv"], lv[k]["n"], lv[k].get("rr")) for k in ("g0", "g1", "g2", "g3")]
         y = np.arange(len(rows))[::-1]
@@ -510,59 +587,78 @@ FAILURE_AXIS = {"efficacy_safety": "efficacy and safety stops", "safety": "safet
                 "no_benefit": "efficacy stops where the drug engaged its target without benefit"}
 
 
+RATIO_LIM_JOURNAL = (0.25, 4)  # evidence_translates, as Fig. 4a
 # Target-literature rows shown by count alone: published clinical observations, whose precision against the adjudicated
 # set (0.28, on 7 confirmed pairs) is too low and too uncertain for an observed or corrected estimate to mean anything.
 COUNTS_ONLY = {"tl_clinical"}
 
 
+@styled
 def evidence_translates(failure: str = "all"):
     """Relative success to approval from any phase for each kind of evidence and the values of its chart fact
     (report.evidence_lines.chart_rows), on US-developed programs, under one failure definition (every stop, or only
-    the stops of FAILURE_AXIS with the rest censored), under one heading per broad category; marks are
-    coloured by whether the kind is about the target or the drug; a filled dot is a 95% interval clear of 1. Only rows
-    with an estimate are drawn; every line tried is in the appendix table. An interval that runs past the axis ends
-    in an arrowhead at its edge. A #154 target-literature row (‡) draws its estimate corrected for the search's
-    coverage and precision (report.evidence_analysis.corrected), and its label gives the coverage; a row in
-    COUNTS_ONLY shows its count and no estimate."""
+    the stops of FAILURE_AXIS with the rest censored), under one heading per broad category, drawn as Fig. 4a is: blue
+    a 95% range above 1, vermilion below 1, black across it, filled when clear of 1. Only rows with an estimate are
+    drawn; every line tried is in the appendix table. A range that runs past the axis ends in an arrowhead at its edge.
+    A #154 target-literature row (‡) draws its estimate corrected for the search's coverage and precision
+    (report.evidence_analysis.corrected), and its label gives the coverage; a row in COUNTS_ONLY shows its count and
+    no estimate."""
     lines = pd.read_csv(os.path.join(OUT, "evidence_analysis", "chart.csv"))
     lines = lines[lines.failure.eq(failure) & (lines.estimated.eq(True) | lines.column.isin(COUNTS_ONLY))].reset_index(drop=True)
-    ys, y, prev = [], 0.0, None
-    for i, r in enumerate(lines.itertuples()):
+    labels = [textwrap.fill(r.label + (" ‡" if r.column in COUNTS_ONLY or ("rs_corr" in lines.columns and
+                                                                          pd.notna(r.rs_corr)) else ""), 62,
+                            initial_indent="   " if r.level == "value" else "",
+                            subsequent_indent="   " if r.level == "value" else "")
+              for r in lines.itertuples()]
+    ys, y, prev, last_lines = [], 0.0, None, 1
+    for i, (r, label) in enumerate(zip(lines.itertuples(), labels)):
+        lines_here = label.count("\n") + 1
         if i:
-            y -= 2.8 if r.category != prev else 1 if r.level == "value" else 1.5
-        prev = r.category
+            y -= (2.6 if r.category != prev else 0.55) + 0.5 * (last_lines + lines_here)
+        prev, last_lines = r.category, lines_here
         ys.append(y)
-    fig, ax = plt.subplots(figsize=(10, 0.4 * len(ys) + 3.4))
+    height = (abs(ys[-1]) + 4) * 3.4 * journal.MM
+    fig = plt.figure(figsize=(journal.DOUBLE, height))
+    ax = fig.add_axes([0.5, 0.9 * journal.MM * 12 / height, 0.32, 1 - 22 * journal.MM / height])
     has_corr = "rs_corr" in lines.columns
+    lim = np.log2(RATIO_LIM_JOURNAL)
+    values = []
     for yi, r in zip(ys, lines.itertuples()):
         if r.column in COUNTS_ONLY:
-            ax.text(RATIO_LIM[1] + 0.85, yi, f"n={r.exposed:,.0f}", va="center", color=INK2, fontsize=10)
-        elif has_corr and pd.notna(r.rs_corr):
-            ratio_interval(ax, yi, r.rs_corr, r.rs_corr_lo, r.rs_corr_hi, r.exposed, about_color(r.category, r.about))
-        else:
-            ratio_interval(ax, yi, r.rs_rs, r.rs_rs_lo, r.rs_rs_hi, r.exposed, about_color(r.category, r.about))
-    ratio_axis(ax, "How often programs with the evidence reached approval, relative to those without (95% range)"
-               + (f"\ncounting only {FAILURE_AXIS[failure]} as failures" if failure != "all" else ""))
-    style(ax)
-    labels = [("      " if r.level == "value" else "") + r.label
-              + (" ‡ (count only: too few confirmed pairs to correct)" if r.column in COUNTS_ONLY
-                 else f" ‡ (found for {r.coverage:.0%} of pairs)" if has_corr and pd.notna(r.rs_corr) else "")
-              for r in lines.itertuples()]
-    ax.set_yticks(ys, labels, color=INK, fontsize=10.5)
-    for t, r in zip(ax.get_yticklabels(), lines.itertuples()):
-        t.set_horizontalalignment("left")
-        t.set_color(INK if r.level != "value" else INK2)
-        t.set_fontweight("bold" if r.level != "value" else "normal")
-    pad = label_pad(fig, ax)
-    ax.tick_params(axis="y", pad=pad)
-    label_x = -pad / 72 / (fig.get_figwidth() * ax.get_position().width)  # the labels' left edge, in axes
+            ax.text(lim[1] + 0.08, yi, f"n = {r.exposed:,.0f}, count only", va="center", fontsize=journal.FLOOR)
+            continue
+        corr = has_corr and pd.notna(r.rs_corr)
+        rr, lo, hi = (r.rs_corr, r.rs_corr_lo, r.rs_corr_hi) if corr else (r.rs_rs, r.rs_rs_lo, r.rs_rs_hi)
+        color = journal.BLUE if lo > 1 else journal.VERMILION if hi < 1 else journal.INK
+        a, b = max(np.log2(lo), lim[0]), min(np.log2(hi), lim[1])
+        ax.plot([a, b], [yi, yi], color=color, linewidth=1.0)
+        for edge, past, mark in ((lim[0], np.log2(lo) < lim[0], "<"), (lim[1], np.log2(hi) > lim[1], ">")):
+            if past:
+                ax.plot(edge, yi, mark, color=color, markersize=3.5)
+        ax.plot(np.log2(rr), yi, "o", markersize=4, color=color, markerfacecolor=color if lo > 1 or hi < 1 else "white",
+                markeredgewidth=0.9)
+        ax.text(lim[1] + 0.08, yi, f"{rr:.2f}× ({lo:.2f}–{hi:.2f})", va="center", fontsize=journal.FLOOR)
+        values.append({"row": r.column, "label": r.label, "rr": rr, "lo": lo, "hi": hi, "corrected": corr,
+                       "exposed": r.exposed})
+    ax.set_yticks([])
+    ax.spines["left"].set_visible(False)
+    rows = matplotlib.transforms.blended_transform_factory(fig.transFigure, ax.transData)
+    for yi, r, label in zip(ys, lines.itertuples(), labels):
+        ax.text(0.01, yi, label, transform=rows, va="center", fontsize=journal.FLOOR, linespacing=1.1,
+                fontweight="normal" if r.level == "value" else "bold")
     for category, title in CATEGORIES.items():
         first = next((yi for yi, r in zip(ys, lines.itertuples()) if r.category == category), None)
         if first is not None:
-            ax.text(label_x, first + 1.2, title, transform=ax.get_yaxis_transform(), color=INK, fontsize=11.5,
-                    fontweight="bold")
-    ax.set_ylim(ys[-1] - 0.7, ys[0] + 1.9)
-    save(fig, "evidence_translates" + (f"_{failure}" if failure != "all" else ""))
+            ax.text(0.01, first + 1.6, title, transform=rows, fontweight="bold", fontsize=journal.BASE)
+    ax.axvline(0, color=journal.INK, linewidth=0.75)
+    xt = [0.25, 0.5, 1, 2, 4]
+    ax.set_xticks(np.log2(xt), [f"{x:g}×" for x in xt])
+    ax.set_xlim(*lim)
+    ax.set_ylim(ys[-1] - 1.2, ys[0] + 2.4)
+    ax.set_xlabel("Approval with the evidence against without it"
+                  + (f", counting only {FAILURE_AXIS[failure]} as failures" if failure != "all" else ""))
+    journal.save(fig, trend_values("evidence_translates" + (f"_{failure}" if failure != "all" else "")),
+                 pd.DataFrame(values))
 
 
 # Evidence lines whose stops are what an outcome's label was read from: published human engagement is the evidence the
@@ -639,20 +735,23 @@ DRILL_GREYS = ("#5f5e5a", "#8f8e88", "#b6b5ae", "#d4d3cd")
 DRILL_PALE = "#ecebe6"
 DRILL = [
     ("shown", "All Phase 2–3 stops", [
-        ("efficacy", "Efficacy", ACCENT, False), ("sponsor_decision", "Sponsor decision", DRILL_GREYS[0], False),
+        ("efficacy", "Efficacy", journal.BLUE, False), ("sponsor_decision", "Sponsor decision", DRILL_GREYS[0], False),
         ("positive_not_advanced", "Positive result, not taken forward", DRILL_GREYS[1], False),
         ("operational", "Operational", DRILL_GREYS[2], False), ("safety", "Safety", DRILL_GREYS[3], False),
         ("unknown", "Unknown", DRILL_PALE, True)]),
     ("efficacy", "Stopped for efficacy", [
-        ("engaged_no_benefit", "Engaged the target, no benefit", ACCENT, False),
+        ("engaged_no_benefit", "Engaged the target, no benefit", journal.BLUE, False),
         ("not_engaged", "Never engaged", DRILL_GREYS[0], False),
         ("trial_design", "Trial couldn't answer", DRILL_GREYS[2], False),
         ("no_engagement_data", "Engagement never measured", DRILL_PALE, True),
         ("not_examined", "Not examined", DRILL_GREYS[3], False)]),
-    ("engaged_groups", "Engaged the target, no benefit", [
-        ("not_causal", "Target not causal for the disease", ACCENT, False),
-        ("causal", "Target causal", DRILL_GREYS[0], False),
-        ("unclear", "Unclear", DRILL_PALE, True)]),
+    ("engaged", "Engaged the target, no benefit", [
+        ("not_causal", "The target goes along with the disease but does not cause it", journal.BLUE, False),
+        ("wrong_patients", "Causal, wrong patients", DRILL_GREYS[0], False),
+        ("drug_fell_short", "Causal, the drug fell short", DRILL_GREYS[1], False),
+        ("wrong_time", "Causal, wrong time", DRILL_GREYS[2], False),
+        ("trial_could_not_answer", "Trial couldn't answer", DRILL_GREYS[3], False),
+        ("unresolved", "Unclear", DRILL_PALE, True)]),
 ]
 
 
@@ -670,13 +769,14 @@ def fit_label(ax, renderer, text: str, width_px: float, max_lines: int = 3, **kw
     return None
 
 
-def why_stop():
+def drill_panel(ax, of_all: frozenset = frozenset()) -> pd.DataFrame:
     """Phase 2–3 stops among 2008–2019 entries broken down three times (report.stop_causes.drilldown): by cause, the
     efficacy stops by what the evidence shows about engagement, and the engaged-without-benefit stops by top-level group
     (report.engaged_modes.GROUPS: blue, the target not causal). A segment too narrow for its label is named in a lane under its bar, which the funnel to
-    the next bar leaves clear."""
+    the next bar leaves clear. Each (bar, segment) in of_all also carries its share of all stops with a Wilson 95%
+    interval, beside its own share where that fits and otherwise under its label."""
     n = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))["drilldown"]
-    fig, ax = plt.subplots(figsize=(12, 6.2))
+    fig = ax.figure
     height, lane, gap, pad = 0.8, 0.42, 1.95, 0.008
     ax.set_xlim(-0.01, 1.01)
     ax.set_ylim(-(len(DRILL) - 1) * gap - height / 2 - lane, height / 2 + 0.45)
@@ -687,22 +787,41 @@ def why_stop():
         part = n[key]
         total = n["stops"] if key == "shown" else n[key]["stops"]
         y, x, outside = -i * gap, 0.0, []
-        ax.text(0, y + height / 2 + 0.08, f"{title}  ({total:,})", color=INK, fontsize=11, fontweight="bold",
+        ax.text(0, y + height / 2 + 0.08, f"{title}  ({total:,})", color=journal.INK, fontsize=journal.BASE, fontweight="bold",
                 va="bottom")
         for j, (k, label, color, hatched) in enumerate(segments):
             w = part[k]["n"] / total
             ax.barh(y, w - 0.003, left=x, height=height, color=color, hatch="////" if hatched else None,
                     edgecolor="white" if hatched else color, linewidth=0)
-            ink = "white" if dark(color) else INK
+            ink = "white" if dark(color) else journal.INK
             room = (w - 2 * pad - 0.003) * px
-            wrapped = fit_label(ax, renderer, label, room, fontsize=8, linespacing=1.05)
-            share = ax.text(0, 0, f"{w:.0%}", fontsize=12, fontweight="bold")
+            wrapped = fit_label(ax, renderer, label, room, fontsize=journal.FLOOR, linespacing=1.05)
+            share = ax.text(0, 0, f"{w:.0%}", fontsize=journal.BASE, fontweight="bold")
+            whole = ""
+            if (key, k) in of_all:
+                lo, hi = proportion_confint(part[k]["n"], n["stops"], method="wilson")
+                whole = f"{part[k]['n'] / n['stops']:.1%} of all stops ({lo:.1%}–{hi:.1%})"
             if wrapped and share.get_window_extent(renderer).width <= room:
                 box = dict(boxstyle="square,pad=0.15", fc=color, ec="none") if hatched else None
-                ax.text(x + pad, y + 0.17, f"{w:.0%}", color=ink, fontsize=12, fontweight="bold", va="center", bbox=box)
-                ax.text(x + pad, y - 0.02, wrapped, color=ink, fontsize=8, va="top", linespacing=1.05, bbox=box)
+                ax.text(x + pad, y + 0.17, f"{w:.0%}", color=ink, fontsize=journal.BASE, fontweight="bold", va="center", bbox=box)
+                if whole:
+                    indent = (share.get_window_extent(renderer).width + 4) / px
+                    probe = ax.text(0, 0, whole, fontsize=journal.FLOOR)
+                    beside = probe.get_window_extent(renderer).width / px <= w - 2 * pad - indent
+                    probe.remove()
+                    if beside:
+                        ax.text(x + pad + indent, y + 0.17, whole, color=ink, fontsize=journal.FLOOR, va="center")
+                    else:
+                        under = fit_label(ax, renderer, whole, room, max_lines=2, fontsize=journal.FLOOR,
+                                          linespacing=1.05)
+                        if under:
+                            wrapped += "\n" + under
+                        else:
+                            outside.append((x + w / 2, whole))
+                ax.text(x + pad, y - 0.02, wrapped, color=ink, fontsize=journal.FLOOR, va="top", linespacing=1.05, bbox=box)
             else:
-                outside.append((x + w / 2, f"{label} {w:.0%}"))
+                share_text = "<1%" if 0 < w < 0.005 else f"{w:.0%}"
+                outside.append((x + w / 2, f"{label} {share_text}" + (f", {whole}" if whole else "")))
             share.remove()
             if j == 0:
                 drilled = w
@@ -710,7 +829,7 @@ def why_stop():
         # Lane labels sit under their segments, nudged right where they would overlap, then back left to end in the bar.
         widths = []
         for _, text in outside:
-            t = ax.text(0, 0, text, fontsize=8)
+            t = ax.text(0, 0, text, fontsize=journal.FLOOR)
             widths.append(t.get_window_extent(renderer).width / px)
             t.remove()
         lefts, right = [], 0.0
@@ -721,15 +840,24 @@ def why_stop():
         for m in reversed(range(len(outside))):
             lefts[m] = min(lefts[m], limit - widths[m])
             limit = lefts[m] - 0.012
-        for (centre, text), left in zip(outside, lefts):
-            ax.plot([centre, centre], [y - height / 2, y - height / 2 - 0.1], color=MUTED, linewidth=0.8)
-            ax.text(left, y - height / 2 - 0.13, text, color=INK2, fontsize=8, va="top")
+        for (centre, text), left, width in zip(outside, lefts, widths):
+            ax.plot([centre, centre, left + width / 2], [y - height / 2, y - height / 2 - 0.05, y - height / 2 - 0.2],
+                    color=journal.INK, linewidth=0.5)
+            ax.text(left, y - height / 2 - 0.23, text, color=journal.INK, fontsize=journal.FLOOR, va="top")
         if i < len(DRILL) - 1:
             bottom, top = y - height / 2, -(i + 1) * gap + height / 2 + 0.45
             drop = bottom - lane if outside else bottom
             ax.add_patch(matplotlib.patches.Polygon([(0, bottom), (drilled, bottom), (drilled, drop), (1, top), (0, top)],
-                                                    closed=True, color=ACCENT, alpha=0.08, linewidth=0))
-    save(fig, "why_stop")
+                                                    closed=True, color=journal.BLUE, alpha=0.08, linewidth=0))
+    return pd.DataFrame([{"bar": key, "segment": k, "n": n[key][k]["n"]} for key, _, segments in DRILL
+                         for k, *_ in segments])
+
+
+@styled
+def why_stop():
+    """The stop drill-down (drill_panel) as a figure of its own."""
+    fig, ax = plt.subplots(figsize=(journal.DOUBLE, 100 * journal.MM), layout="constrained")
+    journal.save(fig, trend_values("why_stop"), drill_panel(ax))
 
 
 # Eras of drug discovery: (from, to, technology, unit of the biological hypothesis, examples).
@@ -980,11 +1108,11 @@ def origin_blocks() -> list[tuple[str, list[tuple[str, str, str]]]]:
     return blocks + [("Not evidence about the target", [(label, key, MUTED) for key, label in NOT_EVIDENCE.items()])]
 
 
-def target_origin_share():
+def origin_share_panel(ax) -> pd.DataFrame:
     """Settled targets (drug groups) by what first proposed the target for the disease (report.target_origin
     origin_counts), as bars under one heading per broad category of the evidence list (each origin under its kind,
-    pipeline.target_origin.ORIGIN_KIND), then the origin that is no
-    evidence about the target in gray; each bar with its count and share of the settled pairs."""
+    pipeline.target_origin.ORIGIN_KIND) in its category's Okabe-Ito colour (origin_okabe), then the origin that is no
+    evidence about the target in neutral grey; each bar with its count and share of the settled pairs."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_counts.csv")).set_index("origin")
     n = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["origins"]
     rows, headings, y = [], [], 0.0
@@ -992,51 +1120,50 @@ def target_origin_share():
         y -= 0.6 if rows else 0
         headings.append((y, title))
         y -= 1
-        for label, key, color in members:
-            rows.append((y, label, int(t.targets.get(key, 0)), color))
+        for label, key, _ in members:
+            rows.append((y, label, int(t.targets.get(key, 0)), origin_okabe(key)))
             y -= 1
-    fig, ax = plt.subplots(figsize=(10, 0.36 * (len(rows) + len(headings)) + 1.6))
     settled = n["settled"]
     for yi, label, k, color in rows:
-        ax.barh(yi, k, height=0.62, color=color)
+        ax.barh(yi, k, height=0.62, color=color, linewidth=0)
         share = k / settled
         ax.text(k + settled * 0.003, yi, f"{k:,}  ({share:.0%})" if share >= 0.005 else f"{k:,}  (<1%)",
-                va="center", color=INK2, fontsize=10)
-        ax.text(-0.02, yi, label, transform=ax.get_yaxis_transform(), ha="right", va="center", color=INK2,
-                fontsize=10.5)
+                va="center", fontsize=journal.FLOOR)
+        ax.text(-0.02, yi, label, transform=ax.get_yaxis_transform(), ha="right", va="center")
     for yh, title in headings:
-        ax.text(-0.02, yh, title, transform=ax.get_yaxis_transform(), ha="right", va="center", color=INK,
-                fontsize=10.5, fontweight="bold")
+        ax.text(-0.02, yh, title, transform=ax.get_yaxis_transform(), ha="right", va="center", fontweight="bold")
     ax.set_yticks([])
     ax.set_xlim(0, max(r[2] for r in rows) * 1.22)
     ax.set_ylim(rows[-1][0] - 0.7, headings[0][0] + 0.7)
-    ax.tick_params(axis="x", labelsize=10, colors=INK2)
-    ax.set_xlabel("Targets (the genes one drug acts on in a disease, counted once)", color=INK2, fontsize=10)
-    style(ax)
-    save(fig, "target_origin_share")
+    ax.spines["left"].set_visible(False)
+    ax.set_xlabel("Targets (the genes one drug acts on in a disease, counted once)")
+    return pd.DataFrame([{"origin": label, "targets": k, "share": k / settled} for _, label, k, _ in rows])
+
+
+def origin_share_rows() -> int:
+    """The bars and headings origin_share_panel draws, which set the figure's height."""
+    return sum(len(members) + 1 for _, members in origin_blocks())
+
+
+@styled
+def target_origin_share():
+    """The origin counts (origin_share_panel) as a figure of their own."""
+    fig, ax = journal.figure("double", origin_share_rows() * 5.2 * journal.MM + 18 * journal.MM)
+    journal.save(fig, trend_values("target_origin_share"), origin_share_panel(ax))
 
 
 # The trend, outlook and funnel figures are drawn in the journal style of report.style (issue #213)
 TREND_MIN_TARGETS = 60  # origins drawn in the trend charts: at least this many targets across the window
 # Okabe-Ito colour of each broad category of the evidence list (pipeline.target_origin.ORIGIN_KIND)
-ORIGIN_CATEGORY_OKABE = {"human_genetics": journal.BLUE, "in_vitro": journal.ORANGE, "animals": journal.GREEN,
+ORIGIN_CATEGORY_OKABE = {"human_genetics": journal.BLACK, "in_vitro": journal.ORANGE, "animals": journal.GREEN,
                          "human": journal.PURPLE}
-# Names short enough for 8 pt labels at column width
+# Names short enough for 7 pt labels at column width
 SHORT_NAMES = {"human_genetics": "Human genetics", "tumour_genetics": "Tumour genetics",
                "diseased_tissue": "Diseased tissue", "human_cell_perturbation": "Primary human cells",
                "cell_line_perturbation": "Cell lines", "mouse_genetics": "Mouse genetics",
                "animal_model_pharmacology": "Animal-model pharmacology",
                "observational_biomarker": "Blood or imaging marker", "clinical_observation": "Clinical observation",
                "earlier_drug_other_disease": "Approved for another disease"}
-
-
-def styled(fn):
-    """Draw fn's figure under report.style's theme, leaving the other figures' settings untouched."""
-    def run():
-        with plt.rc_context(journal.RC):
-            fn()
-    run.__doc__ = fn.__doc__
-    return run
 
 
 def origin_okabe(origin: str) -> str:
@@ -1068,12 +1195,12 @@ def trend_origins(t: pd.DataFrame) -> list[str]:
 
 def origin_lines(t: pd.DataFrame, value: str, ax, label_gap: float) -> None:
     """One line per origin of trend_origins over the years of `t` (report.target_origin.trend_by_year): human
-    genetics in blue, the rest in neutral grey, each labelled in black at its end."""
+    genetics in black, the rest in neutral grey, each labelled in black at its end."""
     ends = []
     for origin in trend_origins(t):
         r = t[t.origin.eq(origin)].sort_values("year")
         lead = origin == "human_genetics"
-        ax.plot(r.year, r[value], color=journal.BLUE if lead else journal.NEUTRAL, linewidth=1.75 if lead else 1.0,
+        ax.plot(r.year, r[value], color=journal.BLACK if lead else journal.NEUTRAL, linewidth=1.75 if lead else 1.0,
                 marker="o", markersize=2.5, zorder=3 if lead else 2)
         ends.append((float(r[value].iloc[-1]), origin))
     last = int(t.year.max())
@@ -1091,35 +1218,16 @@ def trend_values(name: str) -> str:
     return os.path.join(FIG, name)
 
 
-@styled
-def target_origin_trend():
-    """New targets per year of first Phase 2 or 3 entry, by origin (report.target_origin.trend_by_year)."""
-    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
-    fig, ax = journal.figure("double", 75 * journal.MM)
-    origin_lines(t, "targets", ax, 4.2)
-    ax.set_ylabel("New targets")
-    journal.save(fig, trend_values("target_origin_trend"), t[["origin", "year", "targets"]])
-
-
-@styled
-def target_origin_cumulative():
-    """Targets that went on to an approved drug for the disease within the trend's follow-up, summed over the years
-    of first entry, by origin (report.target_origin.trend_by_year)."""
-    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
-    years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
-    fig, ax = journal.figure("double", 75 * journal.MM)
-    origin_lines(t, "cumulative_approved", ax, 2.6)
-    ax.set_ylabel(f"Targets approved within {years} years, summed")
-    journal.save(fig, trend_values("target_origin_cumulative"), t[["origin", "year", "cumulative_approved"]])
-
-
 def yield_bars(t: pd.DataFrame, ax, years: int) -> None:
     """Per origin with at least TREND_MIN_TARGETS targets, the share approved within `years` (period all), with its
     95% range and count; bars in the origin's category colour, most often approved at the top."""
     a = t[t.period.eq("all") & t.targets.ge(TREND_MIN_TARGETS)].sort_values("approved_share")
     for i, r in enumerate(a.itertuples()):
-        ax.barh(i, r.approved_share * 100, height=0.65, color=origin_okabe(r.origin))
-        ax.plot([r.lo * 100, r.hi * 100], [i, i], color=journal.INK, linewidth=0.75)
+        color, share = origin_okabe(r.origin), r.approved_share * 100
+        ax.barh(i, share, height=0.65, color=color)
+        inside = "white" if color == journal.BLACK else journal.INK  # the range stays visible across a black bar
+        ax.plot([r.lo * 100, min(r.hi * 100, share)], [i, i], color=inside, linewidth=0.75)
+        ax.plot([share, r.hi * 100], [i, i], color=journal.INK, linewidth=0.75)
         ax.text(r.hi * 100 + 0.6, i, f"{r.approved_share:.0%} ({r.approved} of {r.targets})", va="center",
                 fontsize=journal.FLOOR)
     ax.set_yticks(range(len(a)), [SHORT_NAMES.get(o, o) for o in a.origin])
@@ -1133,13 +1241,22 @@ def yield_bars(t: pd.DataFrame, ax, years: int) -> None:
 
 @styled
 def target_origin_yield():
-    """target_origin's yield bars alone (yield_bars)."""
+    """Two panels: (a) each origin's share of targets approved within the trend's follow-up (yield_bars); (b) those
+    approvals summed over the years of first entry (report.target_origin.trend_by_year)."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend.csv"))
+    by_year = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
     years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
-    fig, ax = journal.figure("single", 80 * journal.MM)
-    yield_bars(t, ax, years)
-    journal.save(fig, trend_values("target_origin_yield"),
-               t[t.period.eq("all")][["origin", "targets", "approved", "approved_share", "lo", "hi"]])
+    fig, (a, b) = journal.figure("double", 80 * journal.MM, ncols=2, width_ratios=[1, 1.15])
+    yield_bars(t, a, years)
+    origin_lines(by_year, "cumulative_approved", b, 2.6)
+    b.set_ylabel(f"Targets approved within {years} years, summed")
+    b.set_xticks(sorted(by_year.year.unique())[::4])
+    journal.panel(a, "a", x=-0.75)
+    journal.panel(b, "b", x=-0.15)
+    values = pd.concat([t[t.period.eq("all")][["origin", "targets", "approved", "approved_share", "lo", "hi"]]
+                        .assign(panel="a"),
+                        by_year[["origin", "year", "cumulative_approved"]].assign(panel="b")], ignore_index=True)
+    journal.save(fig, trend_values("target_origin_yield"), values)
 
 
 # Where panel a's labels sit where points crowd: origin -> (x offset in targets, y offset in points, alignment)
@@ -1313,7 +1430,7 @@ def disease_landscape():
             text = f"{label}  {len(p):,} ({w:.0%})" if w >= 0.005 else f"{label}  {len(p):,} (<1%)"
             if w - g > LABEL_WIDTH * len(text) + 0.016:  # the label fits inside the bar beside the hatching
                 ax.text(x + g + 0.008, y, text, va="center", fontsize=journal.FLOOR,
-                        color="white" if color in dark else journal.INK)
+                        color=journal.INK)
             else:
                 small.append((text, color))
             values.append({"row": name, "segment": label, "terms": len(p), "genetic": int(p.genetic.sum())})
@@ -1337,26 +1454,20 @@ def disease_landscape():
 GENETIC_ROWS = {"chromosomal": "Chromosomal", "monogenic": "Monogenic", "mendelian_heterogeneous": "Mendelian, several genes",
                 "complex_with_monogenic_forms": "Complex, rare monogenic forms", "complex": "Complex",
                 "acquired": "Acquired"}
-MECHANISM_COLORS = {"replaces the missing product": journal.BLUE, "acts on a target": journal.VERMILION,
-                    "no human target": journal.LIGHT}
-# report.disease_landscape MECHANISMS folded into MECHANISM_COLORS: lowering, raising or otherwise acting on a target
-# are one group, since the proposal turns on replacing a missing product against acting on a target
-MECHANISM_GROUP = {"replaces the missing product": "replaces the missing product", "lowers a target": "acts on a target",
-                   "raises a target": "acts on a target", "other mechanism": "acts on a target",
-                   "no human target": "no human target"}
+# report.disease_landscape TARGET_ROLES: what each program's drug acts on in its disease
+ROLE_COLORS = {"disease target": journal.VERMILION, "general target": journal.ORANGE,
+               "no single target": journal.PURPLE, "pathogen": journal.GREEN, "unknown": journal.LIGHT}
 
 
 @styled
 def genetic_cause():
     """(a) Monogenic diseases (report.disease_landscape genetics monogenic): all, with any drug program, with an
     FDA-approved drug, and solved; (b) for the programs on diseases of each class with a drug program, the share whose
-    drug replaces the missing product, lowers or raises a target, acts otherwise or on no human target, with each
-    class's programs."""
+    drug acts on a target in the disease's cause, a general target, no single target, a pathogen or is unknown
+    (ROLE_COLORS), with each class's programs."""
     n = json.load(open(os.path.join(OUT, "disease_landscape", "numbers.json")))["genetics"]["monogenic"]
     k = pd.read_csv(os.path.join(OUT, "disease_landscape", "drug_kinds.csv"))
-    k = k[k.by.eq("mechanism") & k.genetics.isin(GENETIC_ROWS)]
-    k = k.assign(kind=k.kind.map(MECHANISM_GROUP)).groupby(["genetics", "kind"], as_index=False)[["programs",
-                                                                                                "approved"]].sum()
+    k = k[k.by.eq("target_role") & k.genetics.isin(GENETIC_ROWS)]
     fig, (a, b) = journal.figure("double", 95 * journal.MM, ncols=2, gridspec_kw={"width_ratios": [1, 1.25]})
     total = sum(n.values())
     stages = [("All monogenic diseases", total), ("Any drug program", total - n["never_tried"]),
@@ -1375,12 +1486,12 @@ def genetic_cause():
     for i, g in enumerate(rows):
         x = k[k.genetics.eq(g)].set_index("kind").programs
         left = 0.0
-        for kind, color in MECHANISM_COLORS.items():
+        for kind, color in ROLE_COLORS.items():
             w = x.get(kind, 0) / x.sum()
             b.barh(-i, w, left=left, height=0.6, color=color, linewidth=0)
             if w >= 0.08:
                 b.text(left + w / 2, -i, f"{w:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
-                       color="white" if color in (journal.BLUE, journal.VERMILION, journal.GREEN) else journal.INK)
+                       color=journal.INK)
             left += w
         b.text(1.02, -i, f"{int(x.sum()):,}", va="center", fontsize=journal.FLOOR)
     b.set_yticks([-i for i in range(len(rows))], [GENETIC_ROWS[g] for g in rows])
@@ -1390,7 +1501,7 @@ def genetic_cause():
     b.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
     b.set_xlabel("Share of drug programs")
     b.legend(handles=[matplotlib.patches.Patch(color=c, label=kind[0].upper() + kind[1:])
-                      for kind, c in MECHANISM_COLORS.items()], loc="upper right", bbox_to_anchor=(1.0, -0.22),
+                      for kind, c in ROLE_COLORS.items()], loc="upper right", bbox_to_anchor=(1.0, -0.22),
              ncols=2, fontsize=journal.FLOOR, handlelength=1.0)
     journal.panel(a, "a")
     journal.panel(b, "b")
@@ -1413,8 +1524,12 @@ DIRECTIONS = [
      "Human causal evidence at scale (biobank sequencing, protein genetics, human perturbation); patient stratification"),
     ("acquired", "Acquired", "Targets come from the course of injury",
      "Mechanism read from patients; clinical observation"),
+    ("cancer", "Cancer", "Resistance and heterogeneity of the tumour",
+     "Combinations matched to the tumour's genetics"),
+    ("infectious", "Infectious disease", "Resistance and the economics of antimicrobials",
+     "New antimicrobial classes, vaccines and incentives"),
 ]
-MIN_MECHANISM_PROGRAMS = 100  # classes with fewer drug programs are left out of the mechanism panel
+MIN_ROLE_PROGRAMS = 100  # classes with fewer drug programs are left out of the target-role panel
 MAP_STATUS = [("Never tried", ("never_tried",), journal.LIGHT), ("Tried, none approved", ("tried_not_approved",),
               journal.NEUTRAL), ("FDA-approved drug", ("approved",), journal.SKY), ("Solved", ("solved",), journal.BLUE)]
 
@@ -1442,67 +1557,148 @@ def origin_scatter(ax, t: pd.DataFrame, years: int) -> pd.DataFrame:
     return pts
 
 
-@styled
-def future_directions():
-    """The disease map. (a) Every distinct human disease outside cancer and infection with a genetic class
-    (report.disease_landscape, distinct), one bar per class split by how far drugs have got with it or any of its
-    subtypes (family_status), with its diseases and the share ever tried; (b) what the drugs tried for each class do (drug_kinds, mechanism), with the programs at right."""
+def map_panel(a) -> pd.DataFrame:
+    """Every distinct human disease with a class (report.disease_landscape, distinct), one bar per class split by how
+    far drugs have got with it or any of its subtypes (family_status, MAP_STATUS), with its diseases and the share ever
+    tried."""
     t = pd.read_csv(os.path.join(OUT, "disease_landscape", "terms.csv"))
-    k = pd.read_csv(os.path.join(OUT, "disease_landscape", "drug_kinds.csv"))
-    fig, (a, c) = journal.figure("double", 150 * journal.MM, nrows=2, gridspec_kw={"height_ratios": [1, 1]})
     rows = [g for g, *_ in DIRECTIONS]
     names = {g: n for g, n, *_ in DIRECTIONS}
+    status_legend = [matplotlib.patches.Patch(color=col, label=lab) for lab, _, col in MAP_STATUS]
     values = []
-    top = max(int((t.genetics.eq(g) & t.distinct).sum()) for g in rows)
     t = t[t.distinct]
+    top = max(int(t.genetics.eq(g).sum()) for g in rows)
     for i, g in enumerate(rows):
         s_ = t[t.genetics.eq(g)].family_status
         left = 0
         for label, statuses, color in MAP_STATUS:
             v = int(s_.isin(statuses).sum())
             a.barh(-i, v, left=left, height=0.62, color=color, linewidth=0)
-            values.append({"panel": "a", "genetics": g, "status": label, "diseases": v})
+            values.append({"genetics": g, "status": label, "diseases": v})
             left += v
         tried = int(s_.ne("never_tried").sum())
         share = f"{tried / left:.0%}" if tried / left >= 0.005 else "<1%"
-        a.text(left + top * 0.01, -i, f"{left:,} ({tried:,} tried, {share})", va="center",
-               fontsize=journal.FLOOR)
+        a.text(left + top * 0.01, -i, f"{left:,} ({tried:,} tried, {share})", va="center", fontsize=journal.FLOOR)
     a.set_yticks([-i for i in range(len(rows))], [names[g] for g in rows])
-    a.tick_params(axis="y", length=0)
-    a.spines["left"].set_visible(False)
     a.set_xlim(0, top * 1.3)
     a.set_xlabel("Distinct human diseases (MONDO, subtypes folded into their disease)")
-    a.legend(handles=[matplotlib.patches.Patch(color=col, label=lab) for lab, _, col in MAP_STATUS],
-             loc="upper left", bbox_to_anchor=(0, -0.2), ncols=4, fontsize=journal.FLOOR, handlelength=1.0)
-    mech = k[k.by.eq("mechanism") & k.genetics.isin(rows)]
-    mech = mech.assign(kind=mech.kind.map(MECHANISM_GROUP)).groupby(["genetics", "kind"], as_index=False)[
-        ["programs", "approved"]].sum()
-    shown = mech.groupby("genetics").programs.sum()
-    rows = [g for g in rows if shown.get(g, 0) >= MIN_MECHANISM_PROGRAMS]
-    for i, g in enumerate(rows):
-        x = mech[mech.genetics.eq(g)].set_index("kind").programs
-        left = 0.0
-        for kind, color in MECHANISM_COLORS.items():
-            w = x.get(kind, 0) / x.sum() if x.sum() else 0
-            c.barh(-i, w, left=left, height=0.62, color=color, linewidth=0)
+    a.legend(handles=status_legend, loc="center right", bbox_to_anchor=(1, 0.5), fontsize=journal.FLOOR,
+             handlelength=1.0)
+    a.tick_params(axis="y", length=0)
+    a.spines["left"].set_visible(False)
+    return pd.DataFrame(values)
+
+
+def burden_status_panel(b) -> pd.DataFrame:
+    """The DALYs of all classes together, then of each class, as shares by how far drugs have got (MAP_STATUS,
+    report.disease_burden status.csv), each distinct disease carrying its estimated share of its WHO cause."""
+    st = pd.read_csv(os.path.join(OUT, "disease_burden", "status.csv"))
+    rows = [g for g, *_ in DIRECTIONS]
+    names = {g: n for g, n, *_ in DIRECTIONS}
+    shown = st[st.genetics.isin(rows)]
+    bars = [("All diseases", shown.groupby("family_status").dalys.sum() / 1e6, 0.0)]
+    bars += [(names[g], shown[shown.genetics.eq(g)].set_index("family_status").dalys / 1e6, -1.4 - i)
+             for i, g in enumerate(rows)]
+    for label, x, y in bars:
+        total, left = float(x.sum()), 0.0
+        for _, statuses, color in MAP_STATUS:
+            w = float(x.reindex(list(statuses)).fillna(0).sum()) / total
+            b.barh(y, w, left=left, height=0.62, color=color, linewidth=0)
             if w >= 0.07:
-                c.text(left + w / 2, -i, f"{w:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
-                       color="white" if color in (journal.BLUE, journal.VERMILION, journal.GREEN) else journal.INK)
+                b.text(left + w / 2, y, f"{w:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
+                       color=journal.INK)
             left += w
-        c.text(1.01, -i, f"{int(x.sum()):,}", va="center", fontsize=journal.FLOOR)
-    c.set_yticks([-i for i in range(len(rows))], [names[g] for g in rows])
+        b.text(1.01, y, f"{total:,.0f}", va="center", fontsize=journal.FLOOR)
+    b.set_yticks([y for *_, y in bars], [label for label, *_ in bars])
+    b.get_yticklabels()[0].set_fontweight("bold")
+    b.axhline(-0.7, color=journal.NEUTRAL, linewidth=0.5)
+    b.set_xlim(0, 1)
+    b.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    b.set_xlabel("Share of DALYs by how far drugs have got, as in a (DALYs at right, millions, 2021)")
+    b.tick_params(axis="y", length=0)
+    b.spines["left"].set_visible(False)
+    return st
+
+
+def burden_route_panel(c, available: bool = True) -> pd.DataFrame:
+    """Per origin, the DALYs of the distinct diseases its targets first tested 2008-2019 were tried in and of those
+    where one led to an approval within the trend's years (report.disease_burden origins.csv); when available, also the
+    DALYs of the diseases where its kind of evidence is available, where that is measured (for human genetics, strong
+    germline evidence outside infection, dalys_strong)."""
+    o = pd.read_csv(os.path.join(OUT, "disease_burden", "origins.csv"))
+    by_year = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
+    years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
+    o = o[o.origin.isin(trend_origins(by_year))].copy()
+    o["could"] = o.dalys_strong.where(o.origin.eq("human_genetics"), o.dalys_could) if available else np.nan
+    o = o.sort_values(["could", "dalys"], na_position="first")
+    top = float(o[["dalys", "could"]].max().max()) / 1e6
+    for i, r in enumerate(o.itertuples()):
+        color = origin_okabe(r.origin)
+        could = r.could / 1e6 if pd.notna(r.could) else None
+        if could is not None:
+            c.barh(i, could, height=0.62, color=color, alpha=0.18, linewidth=0)
+        c.barh(i, r.dalys / 1e6, height=0.62, color=color, alpha=0.45, linewidth=0)
+        c.barh(i, r.dalys_approved / 1e6, height=0.62, color=color, linewidth=0)
+        end = max(could or 0, r.dalys / 1e6)
+        label = f"tried in {r.dalys / 1e6:,.0f}, approved in {r.dalys_approved / 1e6:,.0f}"
+        if could is not None:
+            label += f", available in {could:,.0f}"
+        c.text(end + top * 0.015, i, label, va="center", fontsize=journal.FLOOR)
+    c.set_yticks(range(len(o)), [SHORT_NAMES.get(x, x) for x in o.origin])
+    c.set_xlim(0, top * (1.75 if available else 1.45))
+    c.set_xlabel("Disease burden, millions of DALYs (2021)")
+    shades = [(0.45, "Diseases where its targets were tried"), (1.0, f"…and led to an approved drug within {years} years")]
+    if available:
+        shades.insert(0, (0.18, "Diseases where this evidence is available"))
+    c.legend(handles=[matplotlib.patches.Patch(color=journal.INK, alpha=a, label=lab) for a, lab in shades],
+             loc="lower right", ncols=1, fontsize=journal.FLOOR, handlelength=1.0)
     c.tick_params(axis="y", length=0)
     c.spines["left"].set_visible(False)
-    c.set_xlim(0, 1)
-    c.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
-    c.set_xlabel("Share of drug programs (programs at right)")
-    c.legend(handles=[matplotlib.patches.Patch(color=col, label=kind[0].upper() + kind[1:])
-                      for kind, col in MECHANISM_COLORS.items()], loc="upper left", bbox_to_anchor=(0, -0.2),
-             ncols=3, fontsize=journal.FLOOR, handlelength=1.0)
-    journal.panel(a, "a")
-    journal.panel(c, "b")
-    journal.save(fig, trend_values("future_directions"), pd.concat([pd.DataFrame(values), mech.assign(panel="b")]))
+    return o
 
+
+def target_role_panel(d) -> pd.DataFrame:
+    """What the drugs tried for each class act on (report.disease_landscape drug_kinds, target_role), with the
+    programs at right; classes with fewer than MIN_ROLE_PROGRAMS programs are left out."""
+    k = pd.read_csv(os.path.join(OUT, "disease_landscape", "drug_kinds.csv"))
+    rows = [g for g, *_ in DIRECTIONS]
+    names = {g: n for g, n, *_ in DIRECTIONS}
+    mech = k[k.by.eq("target_role") & k.genetics.isin(rows)]
+    programs = mech.groupby("genetics").programs.sum()
+    role_rows = [g for g in rows if programs.get(g, 0) >= MIN_ROLE_PROGRAMS]
+    for i, g in enumerate(role_rows):
+        x = mech[mech.genetics.eq(g)].set_index("kind").programs
+        left = 0.0
+        for kind, color in ROLE_COLORS.items():
+            w = x.get(kind, 0) / x.sum() if x.sum() else 0
+            d.barh(-i, w, left=left, height=0.62, color=color, linewidth=0)
+            if w >= 0.07:
+                d.text(left + w / 2, -i, f"{w:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
+                       color=journal.INK)
+            left += w
+        d.text(1.01, -i, f"{int(x.sum()):,}", va="center", fontsize=journal.FLOOR)
+    d.set_yticks([-i for i in range(len(role_rows))], [names[g] for g in role_rows])
+    d.set_xlim(0, 1)
+    d.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    d.set_xlabel("Share of drug programs (programs at right)")
+    d.legend(handles=[matplotlib.patches.Patch(color=col, label=kind[0].upper() + kind[1:])
+                      for kind, col in ROLE_COLORS.items()], loc="upper left", bbox_to_anchor=(0, -0.32),
+             ncols=5, fontsize=journal.FLOOR, handlelength=1.0)
+    d.tick_params(axis="y", length=0)
+    d.spines["left"].set_visible(False)
+    return mech
+
+
+@styled
+def future_directions():
+    """The disease map, its burden and what drug programs act on: (a) map_panel, (b) burden_status_panel, (c)
+    burden_route_panel, (d) target_role_panel."""
+    fig, (a, b, c, d) = journal.figure("double", 240 * journal.MM, nrows=4, height_ratios=[1, 1.1, 1, 0.8])
+    values = pd.concat([map_panel(a).assign(panel="a"), burden_status_panel(b).assign(panel="b"),
+                        burden_route_panel(c).assign(panel="c"), target_role_panel(d).assign(panel="d")])
+    for ax, letter in ((a, "a"), (b, "b"), (c, "c"), (d, "d")):
+        journal.panel(ax, letter)
+    journal.save(fig, trend_values("future_directions"), values)
 
 ORIGIN_AREA_PANELS = 12  # disease areas drawn, the largest by settled targets; "other" and "unmapped" are not areas
 ORIGIN_AREA_COLS = 4
@@ -1558,23 +1754,35 @@ ROUTE_LIM = (0.25, 4)
 
 def target_origin_routes():
     """For each route of target selection and the genetic routes pooled (report.target_origin.route_contrasts), the
-    adjusted risk ratio of approval and of a not-causal stop against every other settled origin: two marks per row,
-    rows by approval, the pooled genetics row shaded at the top. A filled dot is a 95% range clear of 1; a range past
-    the axis ends in an arrowhead."""
-    t = pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts.csv"))
+    adjusted risk ratio of approval and of a not-causal stop against every other settled origin (routes_forest)."""
+    routes_forest(pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts.csv")), "target_origin_routes")
+
+
+def routes_forest(t: pd.DataFrame, stem: str, title: str | None = None) -> None:
+    """Two marks per route (ROUTE_OUTCOMES) with each ratio and range written at right, rows by approval, the pooled
+    genetics row shaded at the top. A filled dot is a 95% range clear of 1; a range past the axis ends in an
+    arrowhead. Routes with no estimate for either outcome are left out and named in the footnote; the pooled row is
+    drawn only when both genetic routes are."""
     rr = t.pivot(index="route", columns="outcome", values="rr")
-    order = ["genetics", *rr.drop("genetics").approved.sort_values(ascending=False).index]
-    entries = t[t.outcome.eq("approved")].set_index("route").exposed_entries
+    shown = rr.dropna(how="all").index
+    if "genetics" in shown and not {"human_genetics", "tumour_genetics"} <= set(shown):
+        shown = shown.drop("genetics")  # pooled over one estimable route it only repeats that route
+    missing = [r for r in rr.index if r not in shown and r != "genetics"]
+    order = [r for r in ["genetics", *rr.loc[shown].drop("genetics", errors="ignore").approved
+                         .sort_values(ascending=False, na_position="last").index] if r in shown]
+    names = {"genetics": "Genetics, human or tumour (pooled)", **ORIGIN_NAMES}
     lim = tuple(np.log2(ROUTE_LIM))
-    fig, ax = plt.subplots(figsize=(10, 0.46 * len(order) + 1.9))
-    ax.axhspan(-0.5, 0.5, color=GRID, alpha=0.6, linewidth=0)
+    fig, ax = plt.subplots(figsize=(10, 0.46 * len(order) + 1.9 + (0.4 if title else 0)))
+    if "genetics" in order:
+        ax.axhspan(-0.5, 0.5, color=GRID, alpha=0.6, linewidth=0)
     for i, route in enumerate(order):
         y = -i
         for j, (outcome, (_, color)) in enumerate(ROUTE_OUTCOMES.items()):
             r = t[t.route.eq(route) & t.outcome.eq(outcome)].iloc[0]
-            if pd.isna(r.rr):
-                continue
             yo = y + (0.14 if j == 0 else -0.14)
+            if pd.isna(r.rr):
+                ax.text(lim[1] + 0.12, yo, "not estimable", va="center", color=INK2, fontsize=9.5)
+                continue
             ax.plot([np.log2(max(r.lo, ROUTE_LIM[0])), np.log2(min(r.hi, ROUTE_LIM[1]))], [yo, yo], color=color,
                     linewidth=2, solid_capstyle="round")
             for end, beyond, mark in ((lim[0], r.lo < ROUTE_LIM[0], "<"), (lim[1], r.hi > ROUTE_LIM[1], ">")):
@@ -1582,33 +1790,445 @@ def target_origin_routes():
                     ax.plot(end, yo, mark, markersize=6, color=color, clip_on=False)
             ax.plot(np.log2(r.rr), yo, "o", markersize=7, color=color, markeredgewidth=1.5,
                     markerfacecolor=color if r.lo > 1 or r.hi < 1 else "white", markeredgecolor=color)
-        ax.text(lim[1] + 0.12, y, f"n={entries[route]:,.0f}", va="center", color=INK2, fontsize=10)
-    names = {"genetics": "Genetics, human or tumour (pooled)", **ORIGIN_NAMES}
+            ax.text(lim[1] + 0.12, yo, f"{r.rr:.2f}× ({r.lo:.2f}–{r.hi:.2f})", va="center", color=INK2, fontsize=9.5)
     ax.set_yticks([-i for i in range(len(order))], [names[r] for r in order], color=INK2, fontsize=10.5)
-    ax.get_yticklabels()[0].set_color(INK)
-    ax.get_yticklabels()[0].set_fontweight("bold")
+    if order and order[0] == "genetics":
+        ax.get_yticklabels()[0].set_color(INK)
+        ax.get_yticklabels()[0].set_fontweight("bold")
     ax.axvline(0, color=INK2, linewidth=1)
     ticks = [0.25, 0.5, 1, 2, 4]
     ax.set_xticks(np.log2(ticks), [f"{x:g}×" for x in ticks])
     ax.tick_params(axis="x", labelsize=10)
     ax.set_xlim(*lim)
     ax.set_ylim(-len(order) + 0.4, 1.1)
-    ax.set_xlabel("Adjusted risk ratio against programs whose target came by any other route (95% range)",
-                  color=INK2, fontsize=10)
+    ax.set_xlabel("Relative to targets chosen any other way (adjusted risk ratio, 95% range)", color=INK2,
+                  fontsize=10)
     style(ax)
     for j, (label, color) in enumerate(ROUTE_OUTCOMES.values()):
         x = lim[0] + j * 1.3
         ax.plot(x + 0.05, 0.85, "o", markersize=7, color=color)
         ax.text(x + 0.18, 0.85, label, va="center", color=INK, fontsize=10)
-    ax.text(0, -0.13, "Programs that stopped although the target was causal count as not stopping for a non-causal "
-            "target. Filled: the 95% range excludes 1.", transform=ax.transAxes, color=INK2, fontsize=9, va="top")
-    save(fig, "target_origin_routes")
+    if title:
+        ax.set_title(title, loc="left", color=INK, fontsize=12, fontweight="bold", pad=14)
+    note = ("Programs that stopped although the target was causal count as not stopping for a non-causal target. "
+            "Filled: the 95% range excludes 1.")
+    if missing:
+        note += " Too few targets to estimate: " + ", ".join(names[r] for r in missing) + "."
+    ax.text(0, -0.13 - 0.4 / fig.get_figheight(), note, transform=ax.transAxes, color=INK2, fontsize=9, va="top",
+            wrap=True)
+    save(fig, stem)
+
+
+ROUTE_STRATA = (("route_contrasts_by_class.csv", "class"), ("route_contrasts_by_area.csv", "area"))
+
+
+def target_origin_routes_by_stratum():
+    """routes_forest within each disease class and disease area (report.target_origin route_contrasts_by_class,
+    route_contrasts_by_area) with at least one route estimable, titled with the stratum and its entries."""
+    for name, kind in ROUTE_STRATA:
+        t = pd.read_csv(os.path.join(OUT, "target_origin", name))
+        for stratum, g in t.groupby("stratum"):
+            if stratum in ("unmapped", "other") or g.rr.isna().all():
+                continue
+            label = stratum_name(stratum)
+            routes_forest(g, f"target_origin_routes_{kind}_{stratum}",
+                          f"{label}: {int(g.stratum_entries.iloc[0]):,} Phase 2–3 entries")
+
+
+GRID_COLS = 3
+
+
+@styled
+def target_origin_routes_grid(name: str, kind: str):
+    """routes_forest within each stratum of `name` (report.target_origin route_contrasts_by_class or _by_area) as one
+    figure of small panels, GRID_COLS across, every panel with the same rows on a shared axis and the
+    origin names in the first column: the adjusted risk ratio of approval (blue) and of a not-causal stop
+    (vermilion), filled where the 95% range excludes 1, an arrowhead where it runs past the axis. Strata with no
+    estimable route are left out."""
+    # rows, top to bottom: the pooled genetic routes, then the origins in the order and groups of FRAMEWORK_GROUPS
+    GRID_ROUTES = ["genetics", *(o for _, origins in FRAMEWORK_GROUPS for o in origins)]
+    t = pd.read_csv(os.path.join(OUT, "target_origin", name))
+    strata = [(st, g) for st, g in sorted(t.groupby("stratum"), key=lambda x: -x[1].stratum_entries.iloc[0])
+              if st not in ("unmapped", "other") and g.rr.notna().any()]
+    rows = int(np.ceil(len(strata) / GRID_COLS))
+    fig, axes = journal.figure("double", (rows * 58 + 14) * journal.MM, nrows=rows, ncols=GRID_COLS, sharex=True,
+                               sharey=True, squeeze=False)
+    lim = np.log2(ROUTE_LIM)
+    names = {"genetics": "Genetics, pooled", **SHORT_NAMES}
+    colors = {"approved": journal.BLUE, "mode_not_causal": journal.VERMILION}
+    for i, ax in enumerate(axes.flat):
+        if i >= len(strata):
+            ax.set_visible(False)
+            continue
+        stratum, g = strata[i]
+        g = g.set_index(["route", "outcome"])
+        for y, route in enumerate(GRID_ROUTES):
+            for j, (outcome, color) in enumerate(colors.items()):
+                if (route, outcome) not in g.index or pd.isna(g.loc[(route, outcome), "rr"]):
+                    continue
+                r = g.loc[(route, outcome)]
+                yo = -y + (0.16 if j == 0 else -0.16)
+                ax.plot([np.log2(max(r.lo, ROUTE_LIM[0])), np.log2(min(r.hi, ROUTE_LIM[1]))], [yo, yo],
+                        color=color, linewidth=0.75)
+                for end, beyond, mark in ((lim[0], r.lo < ROUTE_LIM[0], "<"), (lim[1], r.hi > ROUTE_LIM[1], ">")):
+                    if beyond:
+                        ax.plot(end, yo, mark, markersize=2.5, color=color, clip_on=False)
+                ax.plot(np.log2(r.rr), yo, "o", markersize=3, color=color, markeredgewidth=0.75,
+                        markerfacecolor=color if (r.lo > 1 or r.hi < 1) else "white")
+        ax.axvline(0, color=journal.INK, linewidth=0.5)
+        ax.axhspan(-0.5, 0.5, color=journal.LIGHT, linewidth=0, zorder=0)
+        short = {"complex_with_monogenic_forms": "Complex, monogenic forms"}.get(stratum, stratum_name(stratum))
+        ax.set_title(f"{short} ({int(g.stratum_entries.iloc[0]):,})", loc="left",
+                     fontsize=journal.FLOOR, fontweight="bold", pad=3)
+        ax.tick_params(axis="y", length=0)
+        ax.spines["left"].set_visible(False)
+        journal.panel(ax, "abcdefghijklmnop"[i], x=-0.04, y=1.1)
+    ticks = [0.25, 0.5, 1, 2, 4]
+    for ax in axes.flat:
+        ax.tick_params(axis="x", labelbottom=True)
+        ax.set_xlim(*lim)
+        ax.set_xticks(np.log2(ticks), [f"{x:g}" for x in ticks])
+        ax.set_ylim(-len(GRID_ROUTES) + 0.5, 0.6)
+        ax.set_yticks([-y for y in range(len(GRID_ROUTES))], [names[r] for r in GRID_ROUTES])
+    fig.supxlabel("Adjusted risk ratio against targets chosen any other way, within the stratum (entries in brackets)",
+                  fontsize=journal.BASE)
+    fig.legend(handles=[matplotlib.lines.Line2D([], [], color=c, marker="o", markersize=3, linewidth=0.75, label=l)
+                        for l, c in (("Approved", journal.BLUE), ("Stopped: target not causal", journal.VERMILION))],
+               loc="outside upper center", ncols=2, fontsize=journal.FLOOR, frameon=False)
+    journal.save(fig, trend_values(f"target_origin_routes_{kind}_grid"), t)
+
+
+STRATUM_NAMES = {**{g: n for g, n, *_ in DIRECTIONS}, "grouping": "Disease groupings"}
+
+
+def stratum_name(stratum: str) -> str:
+    """A disease class by its outlook-figure name, a disease area by its own name in sentence case."""
+    return STRATUM_NAMES.get(stratum, stratum.replace("_", " ").capitalize())
+STRATUM_ROUTE = "genetics"
+
+
+@styled
+def target_origin_routes_strata():
+    """The pooled genetics row of target_origin_routes within each disease class (route_contrasts_by_class.csv) and
+    each disease area (route_contrasts_by_area.csv): the adjusted risk ratio of approval and of a not-causal stop for
+    entries whose target came from human or tumour genetics against every other settled origin, in the stratum. A
+    filled mark's 95% range excludes 1; a stratum without an estimate (too few genetic targets or no events in an arm)
+    is named with its genetic entries."""
+    blocks = [("By disease class", pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts_by_class.csv"))),
+              ("By disease area", pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts_by_area.csv")))]
+    colors = {"approved": journal.BLUE, "mode_not_causal": journal.VERMILION}
+    lim = np.log2(ROUTE_LIM)
+    rows, y = [], 0.0
+    for title, t in blocks:
+        t = t[t.route.eq(STRATUM_ROUTE) & ~t.stratum.isin(["unmapped", "other"])]
+        rows.append((y, title, None))
+        y -= 1
+        for stratum, g in sorted(t.groupby("stratum"), key=lambda x: -x[1].stratum_entries.iloc[0]):
+            rows.append((y, stratum_name(stratum), g.set_index("outcome")))
+            y -= 1
+        y -= 0.4
+    fig, ax = journal.figure("double", (0.36 * len(rows) + 1.3) * 25.4 * journal.MM)
+    for yi, label, g in rows:
+        if g is None:
+            continue
+        n = int(g.exposed_entries.iloc[0]) if g.exposed_entries.notna().any() else 0
+        if g.rr.isna().all():
+            ax.text(lim[0] + 0.05, yi, f"too few genetic targets to estimate ({n} entr{'y' if n == 1 else 'ies'})", va="center",
+                    fontsize=journal.FLOOR)
+        for j, (outcome, color) in enumerate(colors.items()):
+            r = g.loc[outcome]
+            if pd.isna(r.rr):
+                continue
+            yo = yi + (0.15 if j == 0 else -0.15)
+            ax.plot([np.log2(max(r.lo, ROUTE_LIM[0])), np.log2(min(r.hi, ROUTE_LIM[1]))], [yo, yo], color=color,
+                    linewidth=1.0)
+            for end, beyond, mark in ((lim[0], r.lo < ROUTE_LIM[0], "<"), (lim[1], r.hi > ROUTE_LIM[1], ">")):
+                if beyond:
+                    ax.plot(end, yo, mark, markersize=3.5, color=color, clip_on=False)
+            clear = r.lo > 1 or r.hi < 1
+            ax.plot(np.log2(r.rr), yo, "o", markersize=4, color=color, markeredgewidth=0.9,
+                    markerfacecolor=color if clear else "white")
+        if g.rr.notna().any():
+            ax.text(lim[1] + 0.1, yi, f"n={n}", va="center", fontsize=journal.FLOOR)
+    ax.set_yticks([yi for yi, *_ in rows], [label for _, label, _ in rows])
+    for tick, (_, _, g) in zip(ax.get_yticklabels(), rows):
+        if g is None:
+            tick.set_fontweight("bold")
+    ax.tick_params(axis="y", length=0)
+    ax.spines["left"].set_visible(False)
+    ax.axvline(0, color=journal.INK, linewidth=0.75)
+    ticks = [0.25, 0.5, 1, 2, 4]
+    ax.set_xticks(np.log2(ticks), [f"{x:g}×" for x in ticks])
+    ax.set_xlim(*lim)
+    ax.set_ylim(rows[-1][0] - 0.6, 0.6)
+    ax.set_xlabel("Genetic origin against any other origin, within the stratum (adjusted risk ratio, 95% range)")
+    ax.legend(handles=[matplotlib.lines.Line2D([], [], color=c, marker="o", markersize=4, linewidth=1.0, label=l)
+                       for l, c in (("Approved", journal.BLUE), ("Stopped: target not causal", journal.VERMILION))],
+              loc="upper right", fontsize=journal.FLOOR, frameon=False)
+    journal.save(fig, trend_values("target_origin_routes_strata"),
+                 pd.concat([t.assign(block=title) for title, t in blocks]))
+
+
+
+# The origins of the evidence-framework figure, grouped by what the evidence tests about the target-disease link
+FRAMEWORK_GROUPS = [("Tests causation in people", ("human_genetics", "tumour_genetics", "clinical_observation")),
+                    ("Shows association in patients", ("diseased_tissue", "observational_biomarker")),
+                    ("Perturbs the target outside the patient", ("human_cell_perturbation", "cell_line_perturbation")),
+                    ("Tests it in another species", ("mouse_genetics", "animal_model_pharmacology")),
+                    ("Borrows a drug from another disease", ("earlier_drug_other_disease",))]
+# report.single_target why_not_one_drug for a disease no drug brings to the goal: (key, label, colour)
+NOT_ONE_DRUG = [("different_patients", "Different patients need different targets", journal.ORANGE),
+                ("several_targets", "Each patient needs several targets", journal.PURPLE),
+                ("cant_tell", "Several kinds of drug approved, no data comparing them", journal.NEUTRAL),
+                ("not_assessed", "Only one kind of drug approved, nothing to compare", journal.LIGHT)]
+
+
+def origin_ratio_panel(a) -> pd.DataFrame:
+    """The adjusted risk ratio of approval for each origin against targets chosen any other way (report.target_origin
+    route_contrasts), grouped by what the evidence tests (FRAMEWORK_GROUPS)."""
+    t = pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts.csv"))
+    t = t[t.outcome.eq("approved")].set_index("route")
+    values = []
+    lim = np.log2(ROUTE_LIM)
+    y, ticks, labels, bold = 0.0, [], [], []
+    for title, origins in FRAMEWORK_GROUPS:
+        ticks.append(y)
+        labels.append(title)
+        bold.append(True)
+        y -= 1
+        for origin in origins:
+            r = t.loc[origin]
+            clear = r.lo > 1 or r.hi < 1
+            color = journal.BLUE if r.lo > 1 else journal.VERMILION if r.hi < 1 else journal.INK
+            a.plot([np.log2(r.lo), np.log2(r.hi)], [y, y], color=color, linewidth=1.0)
+            a.plot(np.log2(r.rr), y, "o", markersize=4, color=color, markerfacecolor=color if clear else "white",
+                   markeredgewidth=0.9)
+            a.text(lim[1] + 0.08, y, f"{r.rr:.2f}× ({r.lo:.2f}–{r.hi:.2f})", va="center", fontsize=journal.FLOOR)
+            ticks.append(y)
+            labels.append(SHORT_NAMES.get(origin, origin))
+            bold.append(False)
+            values.append({"origin": origin, "rr": r.rr, "lo": r.lo, "hi": r.hi})
+            y -= 1
+        y -= 0.3
+    a.set_yticks(ticks, labels)
+    for tick, b_ in zip(a.get_yticklabels(), bold):
+        tick.set_fontweight("bold" if b_ else "normal")
+    a.tick_params(axis="y", length=0)
+    a.spines["left"].set_visible(False)
+    a.axvline(0, color=journal.INK, linewidth=0.75)
+    xt = [0.25, 0.5, 1, 2, 4]
+    a.set_xticks(np.log2(xt), [f"{x:g}" for x in xt])
+    a.set_xlim(*lim)
+    a.set_ylim(y + 0.6, 0.6)
+    a.set_xlabel("Approval against targets chosen any other way (ratio)")
+    return pd.DataFrame(values)
+
+
+def not_one_drug_panel(b) -> pd.DataFrame:
+    """The diseases with approved drugs and comparable controlled evidence, by whether one drug, several together or
+    neither yet brings half of patients to the treatment goal (report.single_target universe outcome_50), then one bar
+    of the diseases no drug brings to the goal, split by why (why_not_one_drug, NOT_ONE_DRUG)."""
+    u = pd.read_csv(os.path.join(OUT, "single_target", "universe.csv"))
+    values = []
+    counts = u.outcome_50.value_counts()
+    judged = int(sum(counts.get(k, 0) for k in SUPPLY_OUTCOMES))
+    unsolved = u[u.outcome_50.eq("unsolved_with_drugs")].why_not_one_drug.value_counts()
+    bars = [("One drug reaches the goal", int(counts.get("solved_by_one_drug", 0)), journal.BLUE),
+            ("Only a combination reaches the goal", int(counts.get("solved_by_stacking", 0)), journal.SKY),
+            ("No drug reaches the goal", int(counts.get("unsolved_with_drugs", 0)), "#595959")]
+    for i, (label, k, color) in enumerate(bars):
+        b.barh(-i, k, height=0.6, color=color, linewidth=0)
+        b.text(k + judged * 0.015, -i, f"{k} ({k / judged:.0%})", va="center", fontsize=journal.FLOOR)
+        values.append({"group": label, "diseases": k})
+    # why no drug reaches the goal: one bar of the same diseases, split by why_not_one_drug (NOT_ONE_DRUG)
+    y, left, n = -len(bars) - 0.7, 0.0, bars[-1][1]
+    for key, label, color in NOT_ONE_DRUG:
+        k = int(unsolved.get(key, 0))
+        b.barh(y, k, left=left, height=0.6, color=color, linewidth=0.5, edgecolor="white")
+        if k >= 20:
+            b.text(left + k / 2, y, str(k), ha="center", va="center", fontsize=journal.FLOOR)
+        values.append({"group": label, "diseases": k})
+        left += k
+    found = {key: int(unsolved.get(key, 0)) for key, *_ in NOT_ONE_DRUG}
+    b.text(n + judged * 0.015, y, f"different patients {found['different_patients']}, "
+           f"several targets {found['several_targets']}", va="center", fontsize=journal.FLOOR)
+    b.plot([0, 0], [-len(bars) + 1 - 0.3, y - 0.3], color=journal.INK, linewidth=0.5)
+    b.plot([n, n], [-len(bars) + 1 - 0.3, y + 0.3], color=journal.NEUTRAL, linewidth=0.5, linestyle=":")
+    b.set_yticks([*(-i for i in range(len(bars))), y], [*(label for label, *_ in bars), f"Why no drug reaches it ({n})"])
+    b.get_yticklabels()[-1].set_fontstyle("italic")
+    b.tick_params(axis="y", length=0)
+    b.spines["left"].set_visible(False)
+    b.set_xlim(0, 160)
+    b.set_xlabel(f"Diseases with approved drugs ({judged})")
+    b.legend(handles=[matplotlib.patches.Patch(color=color, label=label) for _, label, color in NOT_ONE_DRUG],
+             loc="upper left", bbox_to_anchor=(0, -0.32), ncols=1, fontsize=journal.FLOOR, frameon=False,
+             handlelength=1.0)
+    return pd.DataFrame(values)
+
+
+@styled
+def evidence_framework():
+    """What makes target evidence predictive: (a) origin_ratio_panel, (b) not_one_drug_panel."""
+    fig, (a, b) = journal.figure("double", 175 * journal.MM, nrows=2, height_ratios=[2.3, 1.15])
+    values = pd.concat([origin_ratio_panel(a).assign(panel="a"), not_one_drug_panel(b).assign(panel="b")])
+    for ax, letter in ((a, "a"), (b, "b")):
+        journal.panel(ax, letter)
+    journal.save(fig, trend_values("evidence_framework"), values)
+
+ATLAS = os.path.join(frame.REPO, "analyses", "model-system-atlas", "lessons")
+GLANCE = os.path.join(frame.REPO, "analyses", "model-system-atlas", "glance.csv")
+# The efficacy headline of an atlas tile, read with the direction its headline model pointed and, for a matched yes,
+# what the class's definitive efficacy evidence then showed (lessons/direction.py): (key, label, colour)
+ATLAS_EFFICACY = [("yes_definitive", "Said it would work; definitive efficacy confirmed", journal.BLUE),
+                  ("yes_early", "Said it would work; early readout agreed, class later stopped or still pending",
+                   journal.SKY),
+                  ("no_held", "Said it would not work, and it did not", journal.PURPLE),
+                  ("contra", "Prediction failed, including early readouts a definitive trial reversed",
+                   journal.VERMILION),
+                  ("retro", "Model published after the patient result", journal.NEUTRAL),
+                  ("untested", "Never compared", journal.LIGHT)]
+ATLAS_BOOT, ATLAS_SEED = 2000, 20261206  # resamples of disease-mechanism pairs for panel b's intervals
+# Each atlas model family (analyses/model-system-atlas/lessons/families.py) under the kind of the evidence list it is
+# (pipeline.evidence_kinds), so panel b reads in the categories of the target-origin charts; a xenograft is a drug-like
+# change in an animal disease model; families with no kind on the list (drug exposure and toxicology) pool apart
+ATLAS_KIND = {"target_lof_genetics": "human_genetics", "pharmacogenetic_stratification": "human_genetics",
+              "pharmacological_challenge_human": "clinical_observation", "allergen_challenge_human": "clinical_observation",
+              "cross_indication": "clinical_observation", "expression_classifier": "diseased_tissue",
+              "patient_material_ex_vivo": "human_cell_perturbation", "donor_primary_human": "human_cell_perturbation",
+              "cell_line_assay": "cell_line_perturbation", "biochemical_assay": "cell_line_perturbation",
+              "target_knockout": "mouse_genetics", "humanised_mouse": "mouse_genetics",
+              **{f: "animal_model_pharmacology" for f in (
+                  "inflammatory_disease_model", "genetic_disease_model", "metabolic_disease_model", "xenograft_cell_line",
+                  "xenograft_pdx", "behaviour_cns_model", "syngeneic_tumour", "infected_or_chimeric_liver",
+                  "nonrodent_disease_model", "organ_pharmacology_animal", "gemm_tumour")},
+              **{f: "drug_properties" for f in ("tox_repeat_dose", "qsp_mechanistic", "pkpd_occupancy_animal",
+                                                "poppk_exposure_response")}}
+# Kinds drawn in panel b: at least this many compared efficacy tracks whose model said yes
+MIN_KIND_TRACKS = 8
+
+
+def efficacy_headlines() -> pd.DataFrame:
+    """Each atlas tile's efficacy headline (glance.csv) with whether a member of its class is approved for the disease by any regulator
+    (lessons engagement_vs_efficacy) and its kind of ATLAS_EFFICACY: a matched headline whose model said no is no_held;
+    one whose model said yes takes what the class's definitive efficacy evidence showed (lessons efficacy_outcome,
+    direction.py outcome), a definitive trial that failed counting as a failed prediction."""
+    g = pd.read_csv(GLANCE, keep_default_na=False)
+    g = g[g.question.eq("efficacy")].drop_duplicates("slug")[["slug", "status", "modality", "track_id"]]
+    d = pd.read_csv(os.path.join(ATLAS, "efficacy_direction.csv"), keep_default_na=False)
+    d = d.drop_duplicates(["slug", "track_id"]).set_index(["slug", "track_id"]).direction
+    later = pd.read_csv(os.path.join(ATLAS, "efficacy_outcome.csv")).set_index("slug").outcome
+    approved = pd.read_csv(os.path.join(ATLAS, "engagement_vs_efficacy.csv")).set_index("slug").approved
+    yes = {"definitive": "yes_definitive", "surrogate_only": "contra", "stopped_other": "yes_early",
+           "pending": "yes_early"}
+    kind = ["no_held" if s == "same" and d.get((slug, k)) == "no" else yes[later[slug]] if s == "same" else s
+            for slug, s, k in zip(g.slug, g.status, g.track_id)]
+    return g.assign(kind=kind, approved=g.slug.map(approved))
+
+
+def kind_rates(seed: int = ATLAS_SEED) -> pd.DataFrame:
+    """Per evidence-list kind (ATLAS_KIND), the compared efficacy tracks whose model said the drug would work
+    (lessons families.csv) and how many held, with a 95% interval from resampling disease-mechanism pairs."""
+    f = pd.read_csv(os.path.join(ATLAS, "families.csv"))
+    f = f[f.question.eq("efficacy") & f.final.isin(["same", "contra"]) & f.pred.eq("yes")]
+    f = f.assign(kind=f.family.map(ATLAS_KIND), held=f.final.eq("same"))
+    rng = np.random.default_rng(seed)
+    rows = []
+    for kind, g in f.groupby("kind"):
+        by = g.groupby("slug").held.agg(["sum", "size"])
+        draws = rng.integers(0, len(by), size=(ATLAS_BOOT, len(by)))
+        share = by["sum"].to_numpy()[draws].sum(axis=1) / by["size"].to_numpy()[draws].sum(axis=1)
+        rows.append({"kind": kind, "matched": int(g.held.sum()), "n": len(g), "pairs": len(by),
+                     "lo": float(np.quantile(share, 0.025)), "hi": float(np.quantile(share, 0.975))})
+    return pd.DataFrame(rows).set_index("kind")
+
+
+def atlas_headline_panel(a, by_outcome: bool = True) -> pd.DataFrame:
+    """The efficacy headline of each disease-mechanism tile of the model-system atlas (efficacy_headlines), all tiles
+    and, when by_outcome, by whether a member of the class is approved for the disease by any regulator."""
+    e = efficacy_headlines()
+    values = []
+    rows = [("All pairs", e)]
+    if by_outcome:
+        rows += [("Approved drug in the class", e[e.approved]), ("No approved drug yet", e[~e.approved])]
+    for i, (label, x) in enumerate(rows):
+        left = 0.0
+        for kind, _, color in ATLAS_EFFICACY:
+            w = float(x.kind.eq(kind).mean())
+            a.barh(-i, w, left=left, height=0.6, color=color, linewidth=0)
+            if w >= 0.07:
+                a.text(left + w / 2, -i, f"{w:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
+                       color=journal.INK)
+            left += w
+            values.append({"group": label, "kind": kind, "tiles": int(x.kind.eq(kind).sum())})
+        a.text(1.02, -i, f"{len(x)}", va="center", fontsize=journal.FLOOR)
+    a.set_yticks([-i for i in range(len(rows))], [label for label, _ in rows])
+    a.get_yticklabels()[0].set_fontweight("bold")
+    a.tick_params(axis="y", length=0)
+    a.spines["left"].set_visible(False)
+    a.set_xlim(0, 1)
+    a.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    a.set_xlabel("Disease-mechanism pairs (number at right)")
+    a.legend(handles=[matplotlib.patches.Patch(color=c, label=l) for _, l, c in ATLAS_EFFICACY], loc="upper left",
+             bbox_to_anchor=(0, -0.3), ncols=2, fontsize=journal.FLOOR, frameon=False, handlelength=1.0)
+    return pd.DataFrame(values)
+
+
+def atlas_kind_panel(b) -> pd.DataFrame:
+    """Per kind of the evidence list (ATLAS_KIND, under the headings of FRAMEWORK_GROUPS) with at least
+    MIN_KIND_TRACKS compared efficacy tracks whose model said the drug would work, the share that held in patients,
+    with its 95% interval from resampling disease-mechanism pairs (kind_rates)."""
+    k = kind_rates()
+    k = k[k.n.ge(MIN_KIND_TRACKS) & k.index.isin([x for _, kinds in FRAMEWORK_GROUPS for x in kinds])]
+    values = []
+    groups, names = FRAMEWORK_GROUPS, SHORT_NAMES
+    y, ticks, labels, bold = 0.0, [], [], []
+    for title, kinds in groups:
+        shown = [x for x in kinds if x in k.index]
+        if not shown:
+            continue
+        ticks.append(y)
+        labels.append(title)
+        bold.append(True)
+        y -= 1
+        for kind in shown:
+            r = k.loc[kind]
+            lo, hi = r.lo, r.hi
+            b.plot([lo, hi], [y, y], color=journal.INK, linewidth=1.0)
+            b.plot(r.matched / r.n, y, "o", markersize=4, color=journal.INK)
+            b.text(1.03, y, f"{int(r.matched)} of {int(r.n)}", va="center", fontsize=journal.FLOOR)
+            ticks.append(y)
+            labels.append(names.get(kind, kind))
+            bold.append(False)
+            values.append({"kind": kind, "matched": int(r.matched), "tracks": int(r.n), "lo": lo,
+                           "hi": hi})
+            y -= 1
+        y -= 0.3
+    b.set_yticks(ticks, labels)
+    for tick, b_ in zip(b.get_yticklabels(), bold):
+        tick.set_fontweight("bold" if b_ else "normal")
+    b.set_ylim(y + 0.6, 0.6)
+    b.tick_params(axis="y", length=0)
+    b.spines["left"].set_visible(False)
+    b.set_xlim(0, 1)
+    b.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    b.set_xlabel("Positive predictions that held in patients")
+    return pd.DataFrame(values)
+
+
+@styled
+def model_efficacy():
+    """What the efficacy predictions of preclinical models were worth: (a) atlas_headline_panel, (b)
+    atlas_kind_panel."""
+    fig, (a, b) = journal.figure("double", 160 * journal.MM, nrows=2, height_ratios=[0.6, 1.15])
+    values = pd.concat([atlas_headline_panel(a).assign(panel="a"), atlas_kind_panel(b).assign(panel="b")])
+    journal.panel(a, "a")
+    journal.panel(b, "b")
+    journal.save(fig, trend_values("model_efficacy"), values)
 
 
 def main():
     history()
-    loa_bars("loa_by_area.csv", "Likelihood of approval by disease area", "loa_by_area", bio.AREA_LOA)
-    loa_bars("loa_by_modality.csv", "Likelihood of approval by modality", "loa_by_modality", bio.MODALITY_LOA)
+    approval_likelihood()
     if os.path.exists(os.path.join(OUT, "section2", "relative_success.csv")):
         genetic_strength()
         prediction()
@@ -1620,6 +2240,8 @@ def main():
         why_stop()
         stop_causes_by_phase()
         registered_vs_traced()
+    if os.path.exists(os.path.join(OUT, "stop_causes", "by_class.csv")):
+        stop_causes_by_class()
     if os.path.exists(os.path.join(OUT, "section3", "rules.csv")):
         s3_evidence_map()
         s3_specificity()
@@ -1639,19 +2261,27 @@ def main():
         target_origin_by_area()
     if os.path.exists(os.path.join(OUT, "target_origin", "route_contrasts.csv")):
         target_origin_routes()
-    if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend.csv")):
-        target_origin_yield()
+    if os.path.exists(os.path.join(OUT, "target_origin", "route_contrasts_by_class.csv")):
+        target_origin_routes_strata()
+        target_origin_routes_by_stratum()
+        for name, kind in ROUTE_STRATA:
+            target_origin_routes_grid(name, kind)
     if os.path.exists(os.path.join(OUT, "disease_landscape", "terms.csv")):
         disease_landscape()
     if os.path.exists(os.path.join(OUT, "disease_landscape", "drug_kinds.csv")):
         genetic_cause()
-        if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend.csv")):
+        if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend.csv")) and os.path.exists(
+                os.path.join(OUT, "disease_burden", "status.csv")):
             future_directions()
+    if os.path.exists(os.path.join(ATLAS, "engagement_vs_efficacy.csv")):
+        model_efficacy()
+    if os.path.exists(os.path.join(OUT, "target_origin", "route_contrasts.csv")) and os.path.exists(
+            os.path.join(OUT, "single_target", "universe.csv")):
+        evidence_framework()
     if os.path.exists(os.path.join(OUT, "disease_funnel", "funnel.csv")):
         disease_funnel()
     if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv")):
-        target_origin_trend()
-        target_origin_cumulative()
+        target_origin_yield()
         if os.path.exists(os.path.join(OUT, "single_target", "universe.csv")):
             target_supply()
 

@@ -1,0 +1,103 @@
+origin,targets,share,origin_rr,origin_lo,origin_hi,approved,panel,year,heading,cumulative_targets
+human_genetics,163.0,0.05792466240227434,1.7838105915869673,1.3447418664196191,2.3662386857411386,,a-b,,,
+tumour_genetics,73.0,0.025941719971570718,1.8344893270436815,0.9985069768227116,3.370383151198262,,a-b,,,
+clinical_observation,223.0,0.07924662402274342,1.7429946097037872,1.1353203975190314,2.6759232161206117,,a-b,,,
+diseased_tissue,659.0,0.2341862117981521,0.891140023130453,0.701519924021243,1.132014235993242,,a-b,,,
+observational_biomarker,193.0,0.06858564321250889,0.7939483568946036,0.4963243512903759,1.2700444614027222,,a-b,,,
+human_cell_perturbation,177.0,0.0628997867803838,0.8624684704847064,0.5585122371822371,1.331845236432156,,a-b,,,
+cell_line_perturbation,144.0,0.0511727078891258,0.6559287654358572,0.3079947179106913,1.396915337525251,,a-b,,,
+mouse_genetics,178.0,0.06325515280739161,0.8754156818026054,0.5017070118513122,1.5274903436530796,,a-b,,,
+animal_model_pharmacology,631.0,0.2242359630419332,0.7427798110949385,0.5498067670605009,1.003483188684582,,a-b,,,
+earlier_drug_other_disease,313.0,0.11122956645344705,1.0520276504189503,0.760896279581514,1.4545506489461697,,a-b,,,
+phenotypic_screen,55.0,0.01954513148542999,,,,,a-b,,,
+pathogen: resistance_or_escape,11.0,,4.325408161515432,2.2455126039801185,8.331797261143299,8.0,a-b,,,
+pathogen: pathogen_genetics,5.0,,,,,0.0,a-b,,,
+pathogen: protective_immunity,43.0,,1.300690027482081,0.5485723498091631,3.083995298304547,6.0,a-b,,,
+pathogen: target_biochemistry,14.0,,0.7660711625868732,0.3164195755938671,1.8547051807580337,4.0,a-b,,,
+pathogen: whole_cell_screen,14.0,,0.5003498533695337,0.1943346120650854,1.2882418273645877,3.0,a-b,,,
+pathogen: animal_infection_model,40.0,,0.4257014681090639,0.143265345552516,1.264937722736186,3.0,a-b,,,
+pathogen: earlier_drug_elsewhere,13.0,,1.391020025306389,0.546846768358773,3.538352647873603,4.0,a-b,,,
+,,,,,,,c,2008.0,Borrows a drug from another disease,18.0
+,,,,,,,c,2009.0,Borrows a drug from another disease,41.0
+,,,,,,,c,2010.0,Borrows a drug from another disease,67.0
+,,,,,,,c,2011.0,Borrows a drug from another disease,84.0
+,,,,,,,c,2012.0,Borrows a drug from another disease,107.0
+,,,,,,,c,2013.0,Borrows a drug from another disease,141.0
+,,,,,,,c,2014.0,Borrows a drug from another disease,158.0
+,,,,,,,c,2015.0,Borrows a drug from another disease,184.0
+,,,,,,,c,2016.0,Borrows a drug from another disease,212.0
+,,,,,,,c,2017.0,Borrows a drug from another disease,247.0
+,,,,,,,c,2018.0,Borrows a drug from another disease,274.0
+,,,,,,,c,2019.0,Borrows a drug from another disease,296.0
+,,,,,,,c,2008.0,Human genetics,9.0
+,,,,,,,c,2009.0,Human genetics,19.0
+,,,,,,,c,2010.0,Human genetics,25.0
+,,,,,,,c,2011.0,Human genetics,31.0
+,,,,,,,c,2012.0,Human genetics,41.0
+,,,,,,,c,2013.0,Human genetics,57.0
+,,,,,,,c,2014.0,Human genetics,63.0
+,,,,,,,c,2015.0,Human genetics,79.0
+,,,,,,,c,2016.0,Human genetics,97.0
+,,,,,,,c,2017.0,Human genetics,109.0
+,,,,,,,c,2018.0,Human genetics,127.0
+,,,,,,,c,2019.0,Human genetics,149.0
+,,,,,,,c,2008.0,No target hypothesis,3.0
+,,,,,,,c,2009.0,No target hypothesis,8.0
+,,,,,,,c,2010.0,No target hypothesis,9.0
+,,,,,,,c,2011.0,No target hypothesis,13.0
+,,,,,,,c,2012.0,No target hypothesis,15.0
+,,,,,,,c,2013.0,No target hypothesis,18.0
+,,,,,,,c,2014.0,No target hypothesis,21.0
+,,,,,,,c,2015.0,No target hypothesis,23.0
+,,,,,,,c,2016.0,No target hypothesis,29.0
+,,,,,,,c,2017.0,No target hypothesis,35.0
+,,,,,,,c,2018.0,No target hypothesis,39.0
+,,,,,,,c,2019.0,No target hypothesis,42.0
+,,,,,,,c,2008.0,Perturbs the target outside the patient,25.0
+,,,,,,,c,2009.0,Perturbs the target outside the patient,59.0
+,,,,,,,c,2010.0,Perturbs the target outside the patient,78.0
+,,,,,,,c,2011.0,Perturbs the target outside the patient,97.0
+,,,,,,,c,2012.0,Perturbs the target outside the patient,113.0
+,,,,,,,c,2013.0,Perturbs the target outside the patient,130.0
+,,,,,,,c,2014.0,Perturbs the target outside the patient,162.0
+,,,,,,,c,2015.0,Perturbs the target outside the patient,191.0
+,,,,,,,c,2016.0,Perturbs the target outside the patient,211.0
+,,,,,,,c,2017.0,Perturbs the target outside the patient,242.0
+,,,,,,,c,2018.0,Perturbs the target outside the patient,270.0
+,,,,,,,c,2019.0,Perturbs the target outside the patient,299.0
+,,,,,,,c,2008.0,Shows association in patients,69.0
+,,,,,,,c,2009.0,Shows association in patients,134.0
+,,,,,,,c,2010.0,Shows association in patients,177.0
+,,,,,,,c,2011.0,Shows association in patients,248.0
+,,,,,,,c,2012.0,Shows association in patients,311.0
+,,,,,,,c,2013.0,Shows association in patients,354.0
+,,,,,,,c,2014.0,Shows association in patients,395.0
+,,,,,,,c,2015.0,Shows association in patients,465.0
+,,,,,,,c,2016.0,Shows association in patients,538.0
+,,,,,,,c,2017.0,Shows association in patients,617.0
+,,,,,,,c,2018.0,Shows association in patients,702.0
+,,,,,,,c,2019.0,Shows association in patients,784.0
+,,,,,,,c,2008.0,Tests it in another species,56.0
+,,,,,,,c,2009.0,Tests it in another species,121.0
+,,,,,,,c,2010.0,Tests it in another species,174.0
+,,,,,,,c,2011.0,Tests it in another species,226.0
+,,,,,,,c,2012.0,Tests it in another species,283.0
+,,,,,,,c,2013.0,Tests it in another species,341.0
+,,,,,,,c,2014.0,Tests it in another species,394.0
+,,,,,,,c,2015.0,Tests it in another species,453.0
+,,,,,,,c,2016.0,Tests it in another species,525.0
+,,,,,,,c,2017.0,Tests it in another species,601.0
+,,,,,,,c,2018.0,Tests it in another species,683.0
+,,,,,,,c,2019.0,Tests it in another species,758.0
+,,,,,,,c,2008.0,Tumour genetics or clinical observation,17.0
+,,,,,,,c,2009.0,Tumour genetics or clinical observation,32.0
+,,,,,,,c,2010.0,Tumour genetics or clinical observation,48.0
+,,,,,,,c,2011.0,Tumour genetics or clinical observation,65.0
+,,,,,,,c,2012.0,Tumour genetics or clinical observation,78.0
+,,,,,,,c,2013.0,Tumour genetics or clinical observation,97.0
+,,,,,,,c,2014.0,Tumour genetics or clinical observation,119.0
+,,,,,,,c,2015.0,Tumour genetics or clinical observation,134.0
+,,,,,,,c,2016.0,Tumour genetics or clinical observation,153.0
+,,,,,,,c,2017.0,Tumour genetics or clinical observation,173.0
+,,,,,,,c,2018.0,Tumour genetics or clinical observation,206.0
+,,,,,,,c,2019.0,Tumour genetics or clinical observation,226.0

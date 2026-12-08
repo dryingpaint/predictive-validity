@@ -1,0 +1,90 @@
+bar,segment,n,panel,class,stops,share
+shown,efficacy,2512.0,a,,,
+shown,sponsor_decision,1114.0,a,,,
+shown,positive_not_advanced,965.0,a,,,
+shown,operational,343.0,a,,,
+shown,safety,215.0,a,,,
+shown,unknown,47.0,a,,,
+efficacy,engaged_no_benefit,1148.0,a,,,
+efficacy,not_engaged,277.0,a,,,
+efficacy,trial_design,155.0,a,,,
+efficacy,no_engagement_data,898.0,a,,,
+efficacy,not_examined,34.0,a,,,
+engaged,not_causal,702.0,a,,,
+engaged,wrong_patients,61.0,a,,,
+engaged,drug_fell_short,66.0,a,,,
+engaged,wrong_time,10.0,a,,,
+engaged,trial_could_not_answer,69.0,a,,,
+engaged,unresolved,240.0,a,,,
+,Target does not cause the disease,,b,All classes,702.0,0.1351039260969977
+,Drug never reached its target or fell short,,b,All classes,343.0,0.06601231716705158
+,Wrong patients or wrong time,,b,All classes,71.0,0.013664357197844496
+,"Efficacy, reason not resolved",,b,All classes,1396.0,0.2686682063125481
+,Safety,,b,All classes,215.0,0.041377983063895306
+,Sponsor decision,,b,All classes,1114.0,0.21439568899153194
+,"Positive result, not taken forward",,b,All classes,965.0,0.1857197844495766
+,Operational,,b,All classes,343.0,0.06601231716705158
+,Unknown,,b,All classes,47.0,0.009045419553502694
+,Target does not cause the disease,,b,Complex,171.0,0.15350089766606823
+,Drug never reached its target or fell short,,b,Complex,71.0,0.06373429084380611
+,Wrong patients or wrong time,,b,Complex,9.0,0.00807899461400359
+,"Efficacy, reason not resolved",,b,Complex,361.0,0.3240574506283663
+,Safety,,b,Complex,32.0,0.02872531418312388
+,Sponsor decision,,b,Complex,179.0,0.1606822262118492
+,"Positive result, not taken forward",,b,Complex,227.0,0.20377019748653502
+,Operational,,b,Complex,56.0,0.05026929982046679
+,Unknown,,b,Complex,8.0,0.00718132854578097
+,Target does not cause the disease,,b,"Complex, rare monogenic forms",133.0,0.13739669421487602
+,Drug never reached its target or fell short,,b,"Complex, rare monogenic forms",61.0,0.06301652892561983
+,Wrong patients or wrong time,,b,"Complex, rare monogenic forms",14.0,0.014462809917355372
+,"Efficacy, reason not resolved",,b,"Complex, rare monogenic forms",284.0,0.29338842975206614
+,Safety,,b,"Complex, rare monogenic forms",54.0,0.05578512396694215
+,Sponsor decision,,b,"Complex, rare monogenic forms",169.0,0.17458677685950413
+,"Positive result, not taken forward",,b,"Complex, rare monogenic forms",214.0,0.22107438016528927
+,Operational,,b,"Complex, rare monogenic forms",34.0,0.03512396694214876
+,Unknown,,b,"Complex, rare monogenic forms",5.0,0.005165289256198347
+,Target does not cause the disease,,b,Acquired,69.0,0.11386138613861387
+,Drug never reached its target or fell short,,b,Acquired,24.0,0.039603960396039604
+,Wrong patients or wrong time,,b,Acquired,1.0,0.0016501650165016502
+,"Efficacy, reason not resolved",,b,Acquired,170.0,0.28052805280528054
+,Safety,,b,Acquired,14.0,0.0231023102310231
+,Sponsor decision,,b,Acquired,125.0,0.20627062706270627
+,"Positive result, not taken forward",,b,Acquired,133.0,0.21947194719471946
+,Operational,,b,Acquired,64.0,0.10561056105610561
+,Unknown,,b,Acquired,6.0,0.009900990099009901
+,Target does not cause the disease,,b,Monogenic,21.0,0.11666666666666667
+,Drug never reached its target or fell short,,b,Monogenic,20.0,0.1111111111111111
+,Wrong patients or wrong time,,b,Monogenic,3.0,0.016666666666666666
+,"Efficacy, reason not resolved",,b,Monogenic,46.0,0.25555555555555554
+,Safety,,b,Monogenic,9.0,0.05
+,Sponsor decision,,b,Monogenic,37.0,0.20555555555555555
+,"Positive result, not taken forward",,b,Monogenic,28.0,0.15555555555555556
+,Operational,,b,Monogenic,16.0,0.08888888888888889
+,Unknown,,b,Monogenic,0.0,0.0
+,Target does not cause the disease,,b,"Mendelian, several genes",8.0,0.11940298507462686
+,Drug never reached its target or fell short,,b,"Mendelian, several genes",2.0,0.029850746268656716
+,Wrong patients or wrong time,,b,"Mendelian, several genes",2.0,0.029850746268656716
+,"Efficacy, reason not resolved",,b,"Mendelian, several genes",19.0,0.2835820895522388
+,Safety,,b,"Mendelian, several genes",1.0,0.014925373134328358
+,Sponsor decision,,b,"Mendelian, several genes",17.0,0.2537313432835821
+,"Positive result, not taken forward",,b,"Mendelian, several genes",18.0,0.26865671641791045
+,Operational,,b,"Mendelian, several genes",0.0,0.0
+,Unknown,,b,"Mendelian, several genes",0.0,0.0
+,Target does not cause the disease,,b,Cancer,146.0,0.16168327796234774
+,Drug never reached its target or fell short,,b,Cancer,87.0,0.09634551495016612
+,Wrong patients or wrong time,,b,Cancer,24.0,0.026578073089700997
+,"Efficacy, reason not resolved",,b,Cancer,184.0,0.20376522702104097
+,Safety,,b,Cancer,33.0,0.036544850498338874
+,Sponsor decision,,b,Cancer,246.0,0.2724252491694352
+,"Positive result, not taken forward",,b,Cancer,102.0,0.11295681063122924
+,Operational,,b,Cancer,72.0,0.07973421926910298
+,Unknown,,b,Cancer,9.0,0.009966777408637873
+,Target does not cause the disease,,b,Infectious,20.0,0.0468384074941452
+,Drug never reached its target or fell short,,b,Infectious,20.0,0.0468384074941452
+,Wrong patients or wrong time,,b,Infectious,7.0,0.01639344262295082
+,"Efficacy, reason not resolved",,b,Infectious,98.0,0.22950819672131148
+,Safety,,b,Infectious,23.0,0.053864168618266976
+,Sponsor decision,,b,Infectious,93.0,0.21779859484777517
+,"Positive result, not taken forward",,b,Infectious,123.0,0.28805620608899296
+,Operational,,b,Infectious,36.0,0.08430913348946135
+,Unknown,,b,Infectious,7.0,0.01639344262295082

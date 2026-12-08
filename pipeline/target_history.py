@@ -49,19 +49,19 @@ VALIDATION_PER_FATE = 25
 VALIDATION_SEED = 20261108
 MAX_PARTNERS = 12  # other drugs on the target shown to the model, most successful first
 
-ASSESS_METHOD = "stop_target_history@v1"
+ASSESS_METHOD = "stop_target_history@v2"
 ASSESS_DESCRIPTION = f"""Cohort: every Phase {'/'.join(map(str, PHASES))} stop in preclin.stop whose cause, or likely
 cause where no source states one, is efficacy with subcause engaged_no_benefit. Partners: other entities sharing a
-primary target (preclin.moiety_target, human Ensembl genes) whose action is compatible (both lower or both raise
-function, or either is ambiguous). A partner worked in a disease when it is FDA-approved for it
-(preclin.dev_program_approval) or a Phase 2/3 trial of it met its primary endpoint there (preclin.trial_outcome); the
+primary target whose action is compatible: a human Ensembl gene (preclin.moiety_target), both lowering or both raising
+function or either ambiguous, or a pathogen molecule (preclin.pathogen_target), every entity on it acting against it.
+A partner worked in a disease when it is FDA-approved for it (preclin.dev_program_approval) or a Phase 2/3 trial of it met its primary endpoint there (preclin.trial_outcome); the
 success is biomarker-selected when its successful trials restricted enrolment by a biomarker
 (preclin.trial_biomarker_selection). Diseases are this disease (MONDO Lin >= {CLOSE}), related (Lin >= {RELATED}) or
 other. Fate, first that applies: worked_here (worked_here_selected when every success here was biomarker-selected and
 this program was not); worked_related; worked_elsewhere_only; never_worked_tried_again (a partner also missed a
 primary endpoint, stopped for futility or stopped for efficacy in a related disease); never_worked_single; no_target
-(no resolved human primary target). success_first: a success here ended before this program's last trial. No LLM is
-involved."""
+(no resolved human or pathogen primary target). success_first: a success here ended before this program's last
+trial. No LLM is involved."""
 
 
 @dataclass(frozen=True)
@@ -104,6 +104,13 @@ def targets() -> pd.DataFrame:
                        WHERE mt.is_primary AND t.ensembl_id IS NOT NULL""")
     t["sign"] = np.where(t.action.isin(DECREASE), "-", np.where(t.action.isin(INCREASE), "+", "?"))
     return t
+
+
+def pathogen_targets() -> pd.DataFrame:
+    """Each entity's primary pathogen molecules in targets()'s columns: a drug, antibody or vaccine acts against its
+    molecule, so every entity on one is a partner."""
+    t = frame.query("SELECT moiety_id, target_key AS ens FROM preclin.pathogen_target WHERE is_primary")
+    return t.assign(action=None, sign="-")
 
 
 def partner_map(t: pd.DataFrame) -> dict[int, set[int]]:
@@ -158,7 +165,7 @@ class History:
 
     def __init__(self):
         self.nb = neighbourhood()
-        t = targets()
+        t = pd.concat([targets(), pathogen_targets()], ignore_index=True)
         self.has_target = set(t.moiety_id)
         self.partners = partner_map(t)
         self.succ = successes()
@@ -195,6 +202,7 @@ def assess(_args) -> None:
         llm.record_method(cur, ASSESS_METHOD, "Target history of engaged-without-benefit efficacy stops",
                           ASSESS_DESCRIPTION,
                           ["preclin.stop", "preclin.stop_signal", "preclin.evidence_entry", "preclin.moiety_target",
+                           "preclin.pathogen_target",
                            "preclin.dev_program_approval", "preclin.trial_outcome",
                            "preclin.trial_biomarker_selection", "MONDO"],
                           {"close": CLOSE, "related": RELATED, "phases": list(PHASES)})

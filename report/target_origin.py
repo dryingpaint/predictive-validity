@@ -53,10 +53,15 @@ built from the pairs the latest build still finds (current) and counted against 
 origin but UNSETTLED), with the genetic origins (GENETIC) together. The pair counts are kept beside them
 (origins_pairs). Descriptive, not registered: the route contrasts with entries taking their drug group's origin
 (routes_drug_groups), and without entries whose drug is itself the missing gene product (REPLACEMENT;
-routes_without_replacement).
+routes_without_replacement). The route contrasts are also fitted within each disease class of the disease map
+(preclin.disease_class; route_contrasts_by_class.csv) and within each disease area (bio_area;
+route_contrasts_by_area.csv), for strata with at least MIN_STRATUM_ENTRIES entries; estimate leaves a stratum's ratio
+empty when it has too few exposed targets or no events in an arm.
 
 Writes report/output/target_origin/: by_origin.csv, tests.csv, origin_counts.csv, origin_by_area.csv,
-origin_by_period.csv, origin_trend.csv, origin_trend_by_year.csv, route_by_area.csv, route_by_period.csv, route_contrasts.csv and numbers.json.
+origin_by_period.csv, origin_trend.csv, origin_trend_by_year.csv, trend_targets.csv (the drug groups behind the
+trend, one row each with disease, origin, year and approval), route_by_area.csv, route_by_period.csv, route_contrasts.csv,
+route_contrasts_by_class.csv, route_contrasts_by_area.csv and numbers.json.
 """
 from __future__ import annotations
 
@@ -107,6 +112,8 @@ ROUTES = {"genetics": ("human_genetics", "tumour_genetics"),
                                "cell_line_perturbation", "mouse_genetics", "animal_model_pharmacology",
                                "observational_biomarker", "clinical_observation", "earlier_drug_other_disease")}}
 APPROVED = "approved"
+MIN_STRATUM_ENTRIES = 50  # entries below which a stratum's route contrasts are not fitted
+CLASS_SQL = "SELECT mondo_id, class FROM preclin.disease_class"
 # Registered contrasts: name -> (exposed origins, reference origins)
 CONTRASTS = {"o1": (EXPOSED, REFERENCE),
              "observational_biomarker": (("observational_biomarker",), REFERENCE),
@@ -253,6 +260,14 @@ def route_contrasts(d: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def route_contrasts_by(d: pd.DataFrame, by: str) -> pd.DataFrame:
+    """route_contrasts within each value of column `by` with at least MIN_STRATUM_ENTRIES entries, with the stratum
+    and its entries."""
+    sizes = d[by].value_counts()
+    return pd.concat([route_contrasts(d[d[by].eq(s)]).assign(stratum=s, stratum_entries=int(n))
+                      for s, n in sizes.items() if n >= MIN_STRATUM_ENTRIES], ignore_index=True)
+
+
 def circular(d: pd.DataFrame, key: pd.Series, h: pd.DataFrame) -> dict:
     """For each CIRCULAR_ORIGINS origin: its entries, its OUTCOME events and how many of them the target's fate
     alone made not causal (worked_elsewhere_only), split by whether the entry has one primary target."""
@@ -301,6 +316,12 @@ def pair_frame(pairs: pd.DataFrame) -> pd.DataFrame:
     return p.assign(origin=p.origin.where(~p.validated_at_entry.astype(bool), "validated_at_entry"),
                     bio_area=p.bio_area.fillna("unmapped"),
                     period=pd.cut(pd.to_datetime(p.first_entry).dt.year, ERA_BINS, labels=ERA_LABELS).astype(str))
+
+
+def in_window(units: pd.DataFrame) -> pd.Series:
+    """Whether each unit (pair or drug group) first entered Phase 2 or 3 in one of the ERA_LABELS periods; a unit
+    labelled when its first entry was in the window can move out of it as registry dates are corrected."""
+    return pd.cut(pd.to_datetime(units.first_entry).dt.year, ERA_BINS, labels=ERA_LABELS).notna()
 
 
 def drug_groups(pairs: pd.DataFrame, links: pd.DataFrame) -> pd.DataFrame:
@@ -467,6 +488,10 @@ def main() -> None:
         os.path.join(OUT, "tests.csv"), index=False)
     routes = route_contrasts(e)
     routes.to_csv(os.path.join(OUT, "route_contrasts.csv"), index=False)
+    route_contrasts_by(e, "bio_area").to_csv(os.path.join(OUT, "route_contrasts_by_area.csv"), index=False)
+    cls = frame.query(CLASS_SQL).set_index("mondo_id")["class"]
+    route_contrasts_by(e.assign(genetics=e.mondo_id.map(cls)), "genetics").to_csv(
+        os.path.join(OUT, "route_contrasts_by_class.csv"), index=False)
     routes_fic = route_contrasts(first_in_class(e))
     links = frame.query(GROUP_LINKS_SQL)
     grouped = drug_groups(pairs, links)
@@ -480,10 +505,11 @@ def main() -> None:
     table.to_csv(os.path.join(OUT, "by_origin.csv"), index=False)
     current = pairs[pairs.current]
     p = pair_frame(groups)
-    counts, origins = origin_counts(groups)
-    _, origins_pairs = origin_counts(current)
+    counts, origins = origin_counts(groups[in_window(groups)])
+    _, origins_pairs = origin_counts(current[in_window(current)])
     counts.to_csv(os.path.join(OUT, "origin_counts.csv"), index=False)
     tt = trend_targets(grouped[grouped.current], groups, Evidence(frame.programs()), frame.snapshot())
+    tt[["group", "mondo_id", "origin", "year", "approved"]].to_csv(os.path.join(OUT, "trend_targets.csv"), index=False)
     trends = trend(tt)
     trends.to_csv(os.path.join(OUT, "origin_trend.csv"), index=False)
     trend_by_year(tt).to_csv(os.path.join(OUT, "origin_trend_by_year.csv"), index=False)

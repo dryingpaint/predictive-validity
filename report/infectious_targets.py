@@ -18,7 +18,8 @@ Risk ratios of advancing come from a modified Poisson model with errors clustere
 pathogen, modality, entity novelty and entry period. Stops are the report's traced Phase 2 and 3 stops in the window
 (report.stop_causes). The molecules are preclin.pathogen_molecule first entered in the window with their checked
 origins (preclin.pathogen_molecule_origin); a molecule worked when any infectious-disease program on it was later
-FDA-approved for its disease.
+FDA-approved for its disease. Origins are compared among molecules new at entry (origin_contrasts): each settled
+origin against every other, crude and adjusted for vaccine and kind of pathogen (modified Poisson, robust errors).
 
 Writes report/output/infectious_targets/: numbers.json and one CSV per table.
 """
@@ -264,6 +265,33 @@ def origin_table(m: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(out, columns=cols).sort_values("molecules", ascending=False)
 
 
+ORIGIN_COVARIATES = "vaccine + C(pathogen)"  # pathogen: virus, bacterium or other (fungus, parasite, other)
+
+
+def origin_contrasts(m: pd.DataFrame) -> pd.DataFrame:
+    """Per origin of the molecules new at entry (no approved drug on them yet) with a settled origin: the share that
+    worked with its Wilson interval, and the risk ratio of working against new molecules of every other settled
+    origin, crude and adjusted for vaccine and kind of pathogen (modified Poisson, robust errors) where it has at least
+    five molecules and one that worked; the counterpart of Fig. 2b for pathogen targets."""
+    x = m[~m.established_at_entry & m.origin.notna() & ~m.origin.isin(UNSETTLED)]
+    x = x.assign(y=x.worked.astype(float), vaccine=x.vaccine.astype(float),
+                 pathogen=x.kind.where(x.kind.isin(("virus", "bacterium")), "other"))
+    out = []
+    for o, g in x.groupby("origin"):
+        rest = x[x.origin.ne(o)]
+        row = {"origin": o, **{f"worked_{k}": v for k, v in share_ci(int(g.worked.sum()), len(g)).items()},
+               "others_worked": int(rest.worked.sum()), "others": int(len(rest))}
+        if len(g) >= 5 and g.worked.any():
+            for name, formula in (("crude", "y ~ flag"), ("adjusted", f"y ~ flag + {ORIGIN_COVARIATES}")):
+                fit = smf.glm(formula, x.assign(flag=x.origin.eq(o).astype(float)),
+                              family=sm.families.Poisson()).fit(cov_type="HC0")
+                lo, hi = np.exp(fit.conf_int().loc["flag"])
+                row |= {f"rr_{name}": float(np.exp(fit.params["flag"])), f"lo_{name}": float(lo),
+                        f"hi_{name}": float(hi)}
+        out.append(row)
+    return pd.DataFrame(out).sort_values("worked_n", ascending=False)
+
+
 def host_targets(rows: pd.DataFrame) -> pd.DataFrame:
     """The most common human targets of host-directed infectious-disease programs, with their programs and approvals."""
     h = rows[rows.mech.eq("host_target") & ~rows.credited]
@@ -304,6 +332,7 @@ def main() -> None:
     m = molecules()
     tables["molecules"] = m.drop(columns=["sources"])
     tables["origins"] = origin_table(m)
+    tables["origin_contrasts"] = origin_contrasts(m)
     tables["host_targets"] = host_targets(rows)
     for name, t in tables.items():
         t.to_csv(os.path.join(OUT, f"{name}.csv"), index=False)
