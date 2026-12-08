@@ -184,61 +184,57 @@ def origin_columns(a, b, c) -> pd.DataFrame:
     return pd.DataFrame(values)
 
 
-def entries_by_year_panel(top, bottom) -> pd.DataFrame:
-    """Per year of first entry, the targets new to a disease that entered Phase 2 or 3, stacked by the heading their
-    origin sits under in origin_share_panel (figures.origin_blocks; the genetics heading at the base), with human
-    genetics' share of the year's targets at the ends; beneath, on its own axis, the year's targets that led to an
-    approved drug for the disease within the trend's years (report.target_origin origin_trend_by_year.csv)."""
+def cumulative_panel(ax) -> pd.DataFrame:
+    """Targets new to a disease that entered Phase 2 or 3, summed from 2008 to each year of first entry, one line per
+    heading of ORIGIN_ROWS in its colour, human genetics drawn apart from the rest of its heading, each line labelled
+    at its end with its total (report.target_origin origin_trend_by_year.csv)."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
-    years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
+    t = t[t.origin.ne("curated_pathway")]  # left out of Fig. 2a-c too
     heading = {o: title for title, origins in ORIGIN_ROWS for o in origins}
     causal = ORIGIN_ROWS[0][0]
-    others = f"{causal[0]}{causal[1:]}: tumour genetics or clinical observation"
+    others = "Tumour genetics or clinical observation"
     t["heading"] = t.origin.map(heading).fillna(ORIGIN_ROWS[-1][0]).replace({causal: others})
     t.loc[t.origin.eq("human_genetics"), "heading"] = "Human genetics"
-    colors = {**GROUP_COLORS, "Human genetics": journal.BLACK, others: figures.DRILL_GREYS[1]}
+    styles = {**{title: (GROUP_COLORS[title], "-") for title, _ in ORIGIN_ROWS},
+              "Human genetics": (journal.BLACK, "-"), others: (journal.BLACK, (0, (3, 1.5)))}
+    by = t.pivot_table(index="year", columns="heading", values="targets", aggfunc="sum").fillna(0).cumsum()
     order = ["Human genetics", others, *(title for title, _ in ORIGIN_ROWS[1:])]
-    by = t.pivot_table(index="year", columns="heading", values="targets", aggfunc="sum").reindex(columns=order)
-    approved = t.groupby("year").approved.sum()
-    base = np.zeros(len(by))
+    ends = []
     for title in order:
-        top.bar(by.index, by[title].fillna(0), bottom=base, width=0.72, color=colors[title], linewidth=0,
-                label=title)
-        base += by[title].fillna(0).to_numpy()
-    genetics = t[t.origin.eq("human_genetics")].set_index("year").targets.reindex(by.index)
-    for year in (by.index[0], by.index[-1]):
-        top.text(year, base[list(by.index).index(year)] + 4, f"{genetics[year] / base[list(by.index).index(year)]:.0%}",
-                 ha="center", va="bottom", fontsize=journal.FLOOR)
-    top.set_ylabel("New targets")
-    top.tick_params(axis="x", labelbottom=False)
-    top.set_ylim(0, base.max() * 1.6)
-    top.legend(loc="upper left", fontsize=journal.FLOOR, handlelength=1.0, ncols=2, columnspacing=0.8)
-    bottom.bar(approved.index, approved, width=0.72, color=journal.BLUE, linewidth=0)
-    for year, k in approved.items():
-        bottom.text(year, k + 0.8, str(int(k)), ha="center", va="bottom", fontsize=journal.FLOOR)
-    bottom.set_ylim(0, approved.max() * 1.35)
-    bottom.set_ylabel(f"Approved\nwithin {years} years")
-    bottom.set_xticks(list(by.index)[::2], [str(y) for y in list(by.index)[::2]])
-    bottom.set_xlabel("Year of first Phase 2 or 3 entry")
-    out = by.reset_index().melt(id_vars="year", var_name="heading", value_name="targets")
-    return pd.concat([out, approved.rename("approved").reset_index().assign(heading="approved within window")])
+        color, dash = styles[title]
+        ax.plot(by.index, by[title], color=color, linestyle=dash, linewidth=1.2 if title == "Human genetics" else 1.0)
+        ends.append([float(by[title].iloc[-1]), title, color])
+    # labels at the right end, nudged apart so none overlap
+    ends.sort()
+    gap = by.to_numpy().max() * 0.045
+    for k in range(1, len(ends)):
+        ends[k][0] = max(ends[k][0], ends[k - 1][0] + gap)
+    last = by.index[-1]
+    for (y, title, color), total in zip(ends, [by[e[1]].iloc[-1] for e in ends]):
+        ax.text(last + 0.25, y, f"{title} ({int(total)})", va="center", fontsize=journal.FLOOR, color=journal.INK)
+        ax.plot([last + 0.05, last + 0.2], [by[title].iloc[-1], y], color=color, linewidth=0.5)
+    ax.set_xlim(by.index[0] - 0.3, last + 0.2)
+    ax.set_ylim(0, max(e[0] for e in ends) * 1.05)
+    ax.set_xticks(list(by.index)[::2], [str(y) for y in list(by.index)[::2]])
+    ax.set_xlabel("Year of first Phase 2 or 3 entry")
+    ax.set_ylabel("New targets, cumulative")
+    return by.reset_index().melt(id_vars="year", var_name="heading", value_name="cumulative_targets")
 
 
 @styled
 def fig2():
     """Where targets came from and how they fared: (a-c) one row per origin across aligned columns (origin_columns),
-    (d) new targets and validated targets by year (entries_by_year_panel)."""
+    (d) cumulative new targets by year (cumulative_panel)."""
     fig = plt.figure(figsize=(journal.DOUBLE, 190 * journal.MM))
     top, h = 0.955, 0.56
     a = fig.add_axes((0.27, top - h, 0.2, h))
     b = fig.add_axes((0.50, top - h, 0.22, h))
     c = fig.add_axes((0.76, top - h, 0.22, h))
-    d_top = fig.add_axes((0.08, 0.135, 0.9, 0.17))
-    d_bottom = fig.add_axes((0.08, 0.045, 0.9, 0.075), sharex=d_top)
+    d = fig.add_axes((0.08, 0.05, 0.56, 0.25))
     for ax, text in ((a, "a"), (b, "b"), (c, "c")):
         fig.text(ax.get_position().x0 - 0.01, 0.995, text, fontsize=journal.PANEL, fontweight="bold", va="top")
     fig.text(0.005, 0.335, "d", fontsize=journal.PANEL, fontweight="bold", va="top")
-    save(fig, 2, {"abc": origin_columns(a, b, c), "d": entries_by_year_panel(d_top, d_bottom)})
+    save(fig, 2, {"abc": origin_columns(a, b, c), "d": cumulative_panel(d)})
 
 
 # Fig. 3 ------------------------------------------------------------------------------------------------------------
