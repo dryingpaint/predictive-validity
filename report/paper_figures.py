@@ -695,37 +695,64 @@ BOTTLENECKS = [
 ]
 
 
-def remaining_panel(a, b) -> pd.DataFrame:
-    """For each group of BOTTLENECKS, its distinct human diseases (a; report.disease_landscape terms.csv, distinct) and
-    the DALYs placed on them (b; report.disease_burden status.csv), each bar split by how far drugs have got
-    (figures.MAP_STATUS), with the total at right."""
+# Short names of the limiting steps for headings, and every class's row label
+STEP_NAMES = {"Inherited, gene not yet found": "The cause", "Target known, the drug is the limit": "The drug",
+              "Choosing the target is the limit": "Choosing the target",
+              "Target in a tumour or pathogen: resistance (cancer) or access (infection)": "Target in a tumour or pathogen"}
+CLASS_NAMES = {"mendelian_gene_unknown": "Mendelian, gene unknown", "monogenic": "Monogenic",
+               "mendelian_heterogeneous": "Mendelian, several genes", "chromosomal": "Chromosomal",
+               "complex_with_monogenic_forms": "Complex with monogenic forms", "complex": "Complex",
+               "acquired": "Acquired", "cancer": "Cancer", "infectious": "Infectious"}
+
+
+def landscape_status() -> pd.DataFrame:
+    """Distinct diseases (report.disease_landscape terms.csv) and DALYs (report.disease_burden status.csv) of every
+    class and status."""
     t = pd.read_csv(os.path.join(OUT, "disease_landscape", "terms.csv"))
     counts = t[t.distinct].groupby(["genetics", "family_status"]).size().rename("diseases").reset_index()
     st = pd.read_csv(os.path.join(OUT, "disease_burden", "status.csv")).drop(columns="diseases")
-    st = st.merge(counts, on=["genetics", "family_status"], how="outer").fillna(0)
-    values = []
-    for i, (name, _, gs) in enumerate(BOTTLENECKS):
-        by = st[st.genetics.isin(gs)].groupby("family_status")[["diseases", "dalys"]].sum()
-        for ax, col, scale, floor, pad in ((a, "diseases", 1, 500, 90), (b, "dalys", 1e6, 120, 25)):
-            total, left = float(by[col].sum()) / scale, 0.0
-            for label, statuses, color in figures.MAP_STATUS:
-                w = float(by.reindex(list(statuses))[col].fillna(0).sum()) / scale
-                ax.barh(-i, w, left=left, height=0.62, color=color, linewidth=0)
-                if w >= floor and w / total >= 0.12:
-                    ax.text(left + w / 2, -i, f"{w / total:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
-                            color="white" if color == journal.BLUE else journal.INK)
-                values.append({"group": name, "measure": col, "status": label, "value": w})
-                left += w
-            ax.text(left + pad, -i, f"{total:,.0f}", va="center", fontsize=journal.FLOOR)
-    a.set_yticks([-i for i in range(len(BOTTLENECKS))], ["\n".join(textwrap.wrap(g[0], 34)) for g in BOTTLENECKS])
-    a.set_xlim(0, 10500)
-    b.set_xlim(0, 2000)
+    return st.merge(counts, on=["genetics", "family_status"], how="outer").fillna(0)
+
+
+def remaining_panel(a, b) -> pd.DataFrame:
+    """Every class of disease as a row under the BOTTLENECKS group that limits it, groups and the classes within them
+    in order of burden: its distinct human diseases (a) and the DALYs placed on them (b), each bar split by how far
+    drugs have got (figures.MAP_STATUS), with the total at right (landscape_status)."""
+    st = landscape_status()
+    burden = st.groupby("genetics").dalys.sum()
+    groups = sorted(BOTTLENECKS, key=lambda g: -burden.reindex(list(g[2])).sum())
+    values, ticks, labels, y = [], [], [], 0.0
+    for name, _, gs in groups:
+        a.text(-0.02, y, STEP_NAMES[name], transform=a.get_yaxis_transform(), ha="right", va="center",
+               fontweight="bold")
+        y -= 1
+        for g in sorted(gs, key=lambda g: -burden.get(g, 0)):
+            by = st[st.genetics.eq(g)].groupby("family_status")[["diseases", "dalys"]].sum()
+            for ax, col, scale, floor, pad in ((a, "diseases", 1, 400, 70), (b, "dalys", 1e6, 60, 12)):
+                total, left = float(by[col].sum()) / scale, 0.0
+                for label, statuses, color in figures.MAP_STATUS:
+                    w = float(by.reindex(list(statuses))[col].fillna(0).sum()) / scale
+                    ax.barh(y, w, left=left, height=0.7, color=color, linewidth=0)
+                    if w >= floor and w / total >= 0.15:
+                        ax.text(left + w / 2, y, f"{w / total:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
+                                color="white" if color == journal.BLUE else journal.INK)
+                    values.append({"group": STEP_NAMES[name], "class": g, "measure": col, "status": label, "value": w})
+                    left += w
+                ax.text(left + pad, y, f"{total:,.0f}", va="center", fontsize=journal.FLOOR)
+            ticks.append(y)
+            labels.append(CLASS_NAMES[g])
+            y -= 1
+        y -= 0.4
+    a.set_yticks(ticks, labels)
+    a.set_ylim(y + 0.6, 0.7)
+    a.set_xlim(0, 6400)
+    b.set_xlim(0, 860)
     a.set_xlabel("Distinct diseases")
     b.set_xlabel("Disease burden, million DALYs (2021)")
     for ax in (a, b):
         bare_y(ax)
     a.legend(handles=[matplotlib.patches.Patch(color=c, label=lab) for lab, _, c in figures.MAP_STATUS],
-             loc="upper left", bbox_to_anchor=(0, -0.32), ncols=4, fontsize=journal.FLOOR, handlelength=1.0)
+             loc="upper left", bbox_to_anchor=(0, -0.1), ncols=4, fontsize=journal.FLOOR, handlelength=1.0)
     return pd.DataFrame(values)
 
 
@@ -733,10 +760,7 @@ def table1() -> None:
     """Table 1: every group of BOTTLENECKS and each of its classes, by distinct diseases, the share ever tested, DALYs and
     their share of all burden, and the shares of the group's burden never tested and with an approved drug (the
     sources of remaining_panel), written as source data."""
-    t = pd.read_csv(os.path.join(OUT, "disease_landscape", "terms.csv"))
-    counts = t[t.distinct].groupby(["genetics", "family_status"]).size().rename("diseases").reset_index()
-    st = pd.read_csv(os.path.join(OUT, "disease_burden", "status.csv")).drop(columns="diseases")
-    st = st.merge(counts, on=["genetics", "family_status"], how="outer").fillna(0)
+    st = landscape_status()
     total = st.dalys.sum()
     rows = []
     for name, _, gs in BOTTLENECKS:
@@ -761,12 +785,12 @@ def fig4():
 
 @styled
 def fig5():
-    """What remains: each group of BOTTLENECKS by distinct diseases and by burden, split by how far drugs have got
-    (remaining_panel)."""
-    fig, (a, b) = plt.subplots(1, 2, figsize=(journal.DOUBLE, 62 * journal.MM), sharey=True,
+    """What remains: every class of disease under the step that limits it, by distinct diseases and by burden, split by
+    how far drugs have got (remaining_panel)."""
+    fig, (a, b) = plt.subplots(1, 2, figsize=(journal.DOUBLE, 95 * journal.MM), sharey=True,
                                gridspec_kw={"wspace": 0.08})
     values = remaining_panel(a, b)
-    fig.subplots_adjust(left=0.24, right=0.97, top=0.97, bottom=0.3)
+    fig.subplots_adjust(left=0.23, right=0.97, top=0.98, bottom=0.2)
     journal.save(fig, os.path.join(PAPER, "fig5"), values)
 
 
