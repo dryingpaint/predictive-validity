@@ -475,7 +475,7 @@ BOTTLENECKS = [
     ("The cause is unknown", journal.GREEN, ("mendelian_gene_unknown",)),
     ("Target known, the drug is the limit", journal.ORANGE, ("monogenic", "mendelian_heterogeneous", "chromosomal")),
     ("Choosing the target is the limit", journal.VERMILION, ("complex_with_monogenic_forms", "complex", "acquired")),
-    ("Target in a tumour or pathogen, resistance is the limit", journal.PURPLE, ("cancer", "infectious")),
+    ("Target in a tumour or pathogen: resistance (cancer) or access (infection)", journal.PURPLE, ("cancer", "infectious")),
 ]
 
 
