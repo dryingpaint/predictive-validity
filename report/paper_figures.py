@@ -146,14 +146,56 @@ def six_year_panel(ax) -> pd.DataFrame:
     return pts[["origin", "targets", "approved", "approved_share", "lo", "hi"]]
 
 
+def entries_by_year_panel(sub) -> pd.DataFrame:
+    """Per year of first entry, the targets new to a disease that entered Phase 2 or 3, stacked by the heading their
+    origin sits under in origin_share_panel (figures.origin_blocks; the genetics heading at the base), with human
+    genetics' share of the year's targets at the ends; beneath, on its own axis, the year's targets that led to an
+    approved drug for the disease within the trend's years (report.target_origin origin_trend_by_year.csv)."""
+    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
+    years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
+    blocks = figures.origin_blocks()
+    heading = {key: title for title, members in blocks for _, key, _ in members}
+    heading["human_genetics"] = "Human genetics"
+    rest = "Tumour genetics or curated pathway"
+    heading.update({key: rest for _, key, _ in blocks[0][1] if key != "human_genetics"})
+    t["heading"] = t.origin.map(heading).fillna("Not evidence about the target")
+    colors = {title: figures.origin_okabe(members[0][1]) for title, members in blocks}
+    colors.update({"Human genetics": journal.BLACK, rest: figures.DRILL_GREYS[1]})
+    order = [x for x in ["Human genetics", rest, *(title for title, _ in blocks[1:])] if x in set(t.heading)]
+    by = t.pivot_table(index="year", columns="heading", values="targets", aggfunc="sum").reindex(columns=order)
+    approved = t.groupby("year").approved.sum()
+    top, bottom = sub.subplots(2, 1, sharex=True, height_ratios=[2.3, 1])
+    base = np.zeros(len(by))
+    for title in order:
+        top.bar(by.index, by[title], bottom=base, width=0.72, color=colors[title], linewidth=0, label=title)
+        base += by[title].to_numpy()
+    genetics = t[t.origin.eq("human_genetics")].set_index("year").targets.reindex(by.index)
+    for year in (by.index[0], by.index[-1]):
+        top.text(year, base[list(by.index).index(year)] + 4, f"{genetics[year] / base[list(by.index).index(year)]:.0%}",
+                 ha="center", va="bottom", fontsize=journal.FLOOR)
+    top.set_ylabel("New targets")
+    top.set_ylim(0, base.max() * 1.6)
+    top.legend(loc="upper left", fontsize=journal.FLOOR, handlelength=1.0, ncols=2, columnspacing=0.8)
+    bottom.bar(approved.index, approved, width=0.72, color=journal.BLUE, linewidth=0)
+    for year, k in approved.items():
+        bottom.text(year, k + 0.8, str(int(k)), ha="center", va="bottom", fontsize=journal.FLOOR)
+    bottom.set_ylim(0, approved.max() * 1.35)
+    bottom.set_ylabel(f"Approved\nwithin {years} years")
+    bottom.set_xticks(list(by.index)[::2], [str(y) for y in list(by.index)[::2]])
+    bottom.set_xlabel("Year of first Phase 2 or 3 entry")
+    out = by.reset_index().melt(id_vars="year", var_name="heading", value_name="targets")
+    return pd.concat([out, approved.rename("approved").reset_index().assign(heading="approved within window")])
+
+
 @styled
 def fig2():
     """Where targets came from and how they fared: (a) origin counts (figures.origin_share_panel), (b) approval by
-    origin (figures.origin_ratio_panel), (c) targets new to a disease approved within six years (six_year_panel)."""
-    fig = new(170)
-    p = panels(fig, [["a", "b"], ["c", "c"]], height_ratios=[1, 0.34], width_ratios=[1.05, 1])
+    origin (figures.origin_ratio_panel), (c) targets new to a disease approved within six years (six_year_panel),
+    (d) new targets and validated targets by year (entries_by_year_panel)."""
+    fig = new(205)
+    p = panels(fig, [["a", "b"], ["c", "d"]], height_ratios=[1, 0.55], width_ratios=[1.05, 1])
     parts = {"a": figures.origin_share_panel(p["a"].subplots()), "b": figures.origin_ratio_panel(p["b"].subplots()),
-             "c": six_year_panel(p["c"].subplots())}
+             "c": six_year_panel(p["c"].subplots()), "d": entries_by_year_panel(p["d"])}
     save(fig, 2, parts)
 
 
