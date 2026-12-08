@@ -275,69 +275,113 @@ def fig3():
 
 # Fig. 4 ------------------------------------------------------------------------------------------------------------
 
-# The three conditions a target must meet, what tests or assumes each, the case studies that show it (name, outcome)
-# and the study's number on it. Outcomes: held, failed, or split (one route failed, another held).
-CONDITIONS = [
-    ("1  Causal for the disease in people",
-     "Human genetics; clinical observation; patient cells carrying the causal variant",
-     "Change in diseased tissue; blood or imaging marker; induced animal injury; transgenic model",
-     [("CFTR correctors, cystic fibrosis", "held"), ("NGF, interstitial cystitis", "failed"),
-      ("BACE1, Alzheimer's disease", "failed"), ("LOXL2, pulmonary fibrosis", "failed")],
-     "Missing in 61% of stops where the drug engaged its target without benefit"),
-    ("2  Matters in the patients enrolled",
-     "A marker that selects patients; genotype-matched patients; patient-derived cells",
-     "Evidence from an unselected population",
-     [("IL-5, eosinophilic asthma", "held"), ("Nav1.7, inherited erythromelalgia", "held"),
-      ("Nav1.7, common pain", "failed")],
-     "Different patients need different targets in 8 of 9 testable diseases"),
-    ("3  Moved the right way, by enough",
-     "Direction of the genetic effect; exposure and occupancy measured in people",
-     "An effect at any dose or site in an animal",
-     [("PCSK9, hypercholesterolaemia", "held"), ("Huntingtin lowering, Huntington's disease", "split"),
-      ("TrkA, osteoarthritis pain", "split")],
-     "The drug never engaged its target in 10% of efficacy stops"),
-]
+# The three conditions a target must meet for a drug acting on it to succeed (the column heads of Fig. 4)
+CONDITIONS = ["Causal for the\ndisease in people", "Matters in the\npatients enrolled", "Moved the right\nway, by enough"]
+# For each origin of Fig. 2b, how far that kind of evidence tests each condition: 2 tests it, 1 tests it in part (in
+# another species, or only for the patients the evidence itself defines), 0 does not. These encode Section 2's argument.
+TESTS = [("human_genetics", (2, 1, 2)), ("clinical_observation", (2, 0, 2)), ("observational_biomarker", (0, 1, 0)),
+         ("diseased_tissue", (0, 0, 0)), ("human_cell_perturbation", (0, 1, 0)), ("cell_line_perturbation", (0, 0, 0)),
+         ("mouse_genetics", (1, 0, 1)), ("animal_model_pharmacology", (0, 0, 0))]
+# The case studies of Section 2: (drug or target and disease, the evidence behind it, the condition that decided the
+# outcome as a column of CONDITIONS, outcome, what happened)
+CASES = [("CFTR correctors, cystic fibrosis", "Patient cells carrying F508del", 0, "held", "Improved lung function"),
+         ("Anti-NGF, interstitial cystitis", "Chemically inflamed rodent bladder", 0, "failed",
+          "Larger trial stopped for futility"),
+         ("BACE1 inhibitors, Alzheimer's disease", "Transgenic APP mice; protective APP variant", 0, "failed",
+          "Amyloid fell, cognition worsened"),
+         ("LOXL2, pulmonary fibrosis", "Raised in scarred lung", 0, "failed", "Failed"),
+         ("Anti-IL-5, asthma", "Blood eosinophil count selects patients", 1, "held",
+          "Failed unselected; succeeded once selected"),
+         ("Nav1.7 blockers, inherited erythromelalgia", "SCN9A gain-of-function carriers", 1, "held", "Eased pain"),
+         ("Nav1.7 blockers, common pain", "No causal variant in these patients", 1, "failed", "Failed"),
+         ("PCSK9 inhibitors, hypercholesterolaemia", "Loss-of-function variants lower LDL and risk", 2, "held",
+          "Approved"),
+         ("Huntingtin lowering, Huntington's disease", "Mouse models of the disease", 2, "split",
+          "Spinal antisense failed; striatal gene therapy slowed decline"),
+         ("TrkA inhibition, osteoarthritis pain", "Rat pain models; people lacking NTRK1", 2, "split",
+          "Systemic drug failed; drug given into the joint met its endpoint")]
 OUTCOME_MARKS = {"held": ("o", journal.BLUE, journal.BLUE), "failed": ("X", journal.VERMILION, journal.VERMILION),
                  "split": ("D", journal.ORANGE, "white")}
 OUTCOME_NAMES = {"held": "Succeeded", "failed": "Failed", "split": "One route failed, another succeeded"}
+TEST_NAMES = {2: "Tests it", 1: "Tests it in part", 0: "Does not test it"}
+
+
+def condition_grid(ax, ys, xs) -> None:
+    for x in xs:
+        ax.plot([x, x], [min(ys) - 0.5, max(ys) + 0.5], color=journal.LIGHT, linewidth=0.5, zorder=0)
+
+
+def tests_panel(ax) -> pd.DataFrame:
+    """For each origin of Fig. 2b (TESTS), whether that kind of evidence tests each of the three CONDITIONS, as a full,
+    half or empty circle, beside the origin's adjusted risk ratio of approval (report.target_origin route_contrasts)."""
+    t = pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts.csv"))
+    t = t[t.outcome.eq("approved")].set_index("route")
+    xs = [0, 1, 2]
+    ys = [-i for i in range(len(TESTS))]
+    condition_grid(ax, ys, xs)
+    values = []
+    for y, (origin, marks) in zip(ys, TESTS):
+        for x, m in zip(xs, marks):
+            ax.plot(x, y, "o", markersize=6, color=journal.INK, markeredgewidth=0.8,
+                    fillstyle={2: "full", 1: "left", 0: "none"}[m], markerfacecoloralt="white")
+        r = t.loc[origin]
+        clear = r.lo > 1 or r.hi < 1
+        ax.text(3.0, y, f"{r.rr:.2f} ({r.lo:.2f}–{r.hi:.2f})", va="center", fontsize=journal.FLOOR,
+                fontweight="bold" if clear else "normal")
+        values.append({"origin": origin, **{f"condition_{k + 1}": m for k, m in enumerate(marks)}, "rr": r.rr,
+                       "lo": r.lo, "hi": r.hi})
+    for y, (origin, _) in zip(ys, TESTS):
+        ax.text(-0.75, y, figures.SHORT_NAMES.get(origin, origin), ha="right", va="center", fontsize=journal.BASE)
+    ax.set_yticks([])
+    ax.set_xticks(xs + [3.45], CONDITIONS + ["Approval ratio when it\nfirst proposed the target"])
+    ax.xaxis.tick_top()
+    ax.tick_params(axis="x", length=0, pad=4)
+    ax.set_xlim(-0.6, 4.1)
+    ax.set_ylim(min(ys) - 0.6, 0.6)
+    for side in ("bottom", "left"):
+        ax.spines[side].set_visible(False)
+    ax.legend(handles=[plt.Line2D([], [], marker="o", linestyle="none", markersize=6, color=journal.INK,
+                                  markeredgewidth=0.8, fillstyle={2: "full", 1: "left", 0: "none"}[k],
+                                  markerfacecoloralt="white", label=TEST_NAMES[k]) for k in (2, 1, 0)],
+              loc="upper left", bbox_to_anchor=(0, -0.02), ncols=3, fontsize=journal.FLOOR, handletextpad=0.3)
+    return pd.DataFrame(values)
+
+
+def cases_panel(ax) -> pd.DataFrame:
+    """The case studies (CASES), each marked by its outcome in the column of the condition that decided it, with the
+    evidence behind it under its name and what happened at right."""
+    xs = [0, 1, 2]
+    ys = [-i for i in range(len(CASES))]
+    condition_grid(ax, ys, xs)
+    for y, (name, evidence, col, outcome, what) in zip(ys, CASES):
+        mark, edge, face = OUTCOME_MARKS[outcome]
+        ax.plot(xs[col], y, mark, markersize=5, color=edge, markerfacecolor=face, markeredgewidth=0.9)
+        ax.text(-0.75, y + 0.13, name, ha="right", va="center", fontsize=journal.BASE)
+        ax.text(-0.75, y - 0.22, evidence, ha="right", va="center", fontsize=journal.FLOOR, color="#595959")
+        ax.text(2.6, y, textwrap.fill(what, 34), va="center", fontsize=journal.FLOOR, linespacing=1.1)
+    ax.set_yticks([])
+    ax.set_xticks([])
+    ax.set_xlim(-0.6, 4.1)
+    ax.set_ylim(min(ys) - 0.6, 0.6)
+    for side in ("bottom", "left"):
+        ax.spines[side].set_visible(False)
+    ax.legend(handles=[plt.Line2D([], [], marker=m, linestyle="none", markersize=5, color=e, markerfacecolor=f,
+                                  markeredgewidth=0.9, label=OUTCOME_NAMES[k]) for k, (m, e, f) in OUTCOME_MARKS.items()],
+              loc="upper left", bbox_to_anchor=(0, -0.0), ncols=3, fontsize=journal.FLOOR, handletextpad=0.3)
+    return pd.DataFrame([{"case": c[0], "evidence": c[1], "condition": c[2] + 1, "outcome": c[3], "what": c[4]}
+                         for c in CASES])
 
 
 @styled
 def fig4():
-    """What predictive evidence tests: the three CONDITIONS as columns, each with the evidence that tests or assumes
-    it, the case studies that show it (OUTCOME_MARKS: shape and colour both carry the outcome) and the number from
-    the study that bears on it."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 92 * journal.MM))
-    ax = fig.add_axes((0, 0, 1, 1))
-    ax.set_xlim(0, 183)
-    ax.set_ylim(0, 92)
-    ax.axis("off")
-    ax.text(91.5, 88, "Evidence claim: acting on this target will change this disease", ha="center", va="center",
-            fontsize=journal.BASE, fontstyle="italic")
-    ax.plot([4, 179], [84.5, 84.5], color=journal.NEUTRAL, linewidth=0.5)
-    width, gap, x0, top = 56.5, 3, 4, 81
-    for i, (title, tests, assumes, cases, stat) in enumerate(CONDITIONS):
-        x = x0 + i * (width + gap)
-        ax.add_patch(matplotlib.patches.FancyBboxPatch((x, 6), width, top - 6, boxstyle="round,pad=0,rounding_size=1.5",
-                                                       facecolor="white", edgecolor=journal.NEUTRAL, linewidth=0.5))
-        ax.text(x + 3, top - 4, title, fontsize=journal.BASE, fontweight="bold", va="center")
-        ax.text(x + 3, top - 10, "TESTS IT", fontsize=journal.FLOOR, fontweight="bold", va="center")
-        ax.text(x + 3, top - 13, textwrap.fill(tests, 48), fontsize=journal.FLOOR, va="top", linespacing=1.3)
-        ax.text(x + 3, top - 25, "ASSUMES IT", fontsize=journal.FLOOR, fontweight="bold", va="center")
-        ax.text(x + 3, top - 28, textwrap.fill(assumes, 48), fontsize=journal.FLOOR, va="top", linespacing=1.3)
-        for j, (name, outcome) in enumerate(cases):
-            yy = top - 42 - j * 5.2
-            mark, edge, face = OUTCOME_MARKS[outcome]
-            ax.plot(x + 4.5, yy, mark, markersize=4, color=edge, markerfacecolor=face, markeredgewidth=0.8)
-            ax.text(x + 8, yy, name, fontsize=journal.FLOOR, va="center")
-        ax.plot([x + 3, x + width - 3], [19, 19], color=journal.NEUTRAL, linewidth=0.5)
-        ax.text(x + 3, 16, textwrap.fill(stat, 50), fontsize=journal.FLOOR, va="top", color=journal.BLUE, linespacing=1.3)
-    handles = [plt.Line2D([], [], marker=m, linestyle="none", markersize=4, color=e, markerfacecolor=f,
-                          markeredgewidth=0.8, label=OUTCOME_NAMES[k]) for k, (m, e, f) in OUTCOME_MARKS.items()]
-    ax.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 0), ncols=3, fontsize=journal.FLOOR,
-              handletextpad=0.4, columnspacing=1.5)
-    rows = [{"condition": c[0], "case": name, "outcome": o} for c in CONDITIONS for name, o in c[3]]
-    save(fig, 4, {"a": pd.DataFrame(rows)})
+    """What predictive evidence tests: (a) tests_panel, (b) cases_panel, the two sharing the three CONDITIONS as
+    columns."""
+    fig = plt.figure(figsize=(journal.DOUBLE, 175 * journal.MM))
+    a = fig.add_axes((0.31, 0.585, 0.68, 0.355))
+    b = fig.add_axes((0.31, 0.05, 0.68, 0.45))
+    for y, text in ((0.995, "a"), (0.525, "b")):
+        fig.text(0.005, y, text, fontsize=journal.PANEL, fontweight="bold", va="top")
+    save(fig, 4, {"a": tests_panel(a), "b": cases_panel(b)})
 
 
 # Fig. 5 ------------------------------------------------------------------------------------------------------------

@@ -1,11 +1,19 @@
-condition,case,outcome,panel
-1  Causal for the disease in people,"CFTR correctors, cystic fibrosis",held,a
-1  Causal for the disease in people,"NGF, interstitial cystitis",failed,a
-1  Causal for the disease in people,"BACE1, Alzheimer's disease",failed,a
-1  Causal for the disease in people,"LOXL2, pulmonary fibrosis",failed,a
-2  Matters in the patients enrolled,"IL-5, eosinophilic asthma",held,a
-2  Matters in the patients enrolled,"Nav1.7, inherited erythromelalgia",held,a
-2  Matters in the patients enrolled,"Nav1.7, common pain",failed,a
-"3  Moved the right way, by enough","PCSK9, hypercholesterolaemia",held,a
-"3  Moved the right way, by enough","Huntingtin lowering, Huntington's disease",split,a
-"3  Moved the right way, by enough","TrkA, osteoarthritis pain",split,a
+origin,condition_1,condition_2,condition_3,rr,lo,hi,panel,case,evidence,condition,outcome,what
+human_genetics,2.0,1.0,2.0,1.7838105915869673,1.3447418664196191,2.3662386857411386,a,,,,,
+clinical_observation,2.0,0.0,2.0,1.7429946097037872,1.1353203975190314,2.6759232161206117,a,,,,,
+observational_biomarker,0.0,1.0,0.0,0.7939483568946036,0.4963243512903759,1.2700444614027222,a,,,,,
+diseased_tissue,0.0,0.0,0.0,0.891140023130453,0.701519924021243,1.132014235993242,a,,,,,
+human_cell_perturbation,0.0,1.0,0.0,0.8624684704847064,0.5585122371822371,1.331845236432156,a,,,,,
+cell_line_perturbation,0.0,0.0,0.0,0.6559287654358572,0.3079947179106913,1.396915337525251,a,,,,,
+mouse_genetics,1.0,0.0,1.0,0.8754156818026054,0.5017070118513122,1.5274903436530796,a,,,,,
+animal_model_pharmacology,0.0,0.0,0.0,0.7427798110949385,0.5498067670605009,1.003483188684582,a,,,,,
+,,,,,,,b,"CFTR correctors, cystic fibrosis",Patient cells carrying F508del,1.0,held,Improved lung function
+,,,,,,,b,"Anti-NGF, interstitial cystitis",Chemically inflamed rodent bladder,1.0,failed,Larger trial stopped for futility
+,,,,,,,b,"BACE1 inhibitors, Alzheimer's disease",Transgenic APP mice; protective APP variant,1.0,failed,"Amyloid fell, cognition worsened"
+,,,,,,,b,"LOXL2, pulmonary fibrosis",Raised in scarred lung,1.0,failed,Failed
+,,,,,,,b,"Anti-IL-5, asthma",Blood eosinophil count selects patients,2.0,held,Failed unselected; succeeded once selected
+,,,,,,,b,"Nav1.7 blockers, inherited erythromelalgia",SCN9A gain-of-function carriers,2.0,held,Eased pain
+,,,,,,,b,"Nav1.7 blockers, common pain",No causal variant in these patients,2.0,failed,Failed
+,,,,,,,b,"PCSK9 inhibitors, hypercholesterolaemia",Loss-of-function variants lower LDL and risk,3.0,held,Approved
+,,,,,,,b,"Huntingtin lowering, Huntington's disease",Mouse models of the disease,3.0,split,Spinal antisense failed; striatal gene therapy slowed decline
+,,,,,,,b,"TrkA inhibition, osteoarthritis pain",Rat pain models; people lacking NTRK1,3.0,split,Systemic drug failed; drug given into the joint met its endpoint
