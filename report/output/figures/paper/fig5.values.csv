@@ -1,49 +1,70 @@
-genetics,kind,programs,approved,by,panel,group,diseases
-acquired,disease target,743.0,174.0,target_role,a,,
-acquired,general target,2256.0,123.0,target_role,a,,
-acquired,no single target,788.0,49.0,target_role,a,,
-acquired,pathogen,133.0,13.0,target_role,a,,
-acquired,unknown,148.0,0.0,target_role,a,,
-cancer,disease target,1958.0,284.0,target_role,a,,
-cancer,general target,10459.0,624.0,target_role,a,,
-cancer,no single target,1965.0,175.0,target_role,a,,
-cancer,pathogen,306.0,5.0,target_role,a,,
-cancer,unknown,136.0,0.0,target_role,a,,
-chromosomal,disease target,15.0,3.0,target_role,a,,
-chromosomal,general target,35.0,1.0,target_role,a,,
-chromosomal,no single target,6.0,1.0,target_role,a,,
-complex,disease target,1694.0,340.0,target_role,a,,
-complex,general target,2801.0,143.0,target_role,a,,
-complex,no single target,822.0,28.0,target_role,a,,
-complex,pathogen,107.0,11.0,target_role,a,,
-complex,unknown,302.0,0.0,target_role,a,,
-complex_with_monogenic_forms,disease target,1958.0,409.0,target_role,a,,
-complex_with_monogenic_forms,general target,2546.0,134.0,target_role,a,,
-complex_with_monogenic_forms,no single target,738.0,23.0,target_role,a,,
-complex_with_monogenic_forms,pathogen,151.0,7.0,target_role,a,,
-complex_with_monogenic_forms,unknown,317.0,5.0,target_role,a,,
-infectious,disease target,81.0,5.0,target_role,a,,
-infectious,general target,1025.0,54.0,target_role,a,,
-infectious,no single target,451.0,11.0,target_role,a,,
-infectious,pathogen,3100.0,641.0,target_role,a,,
-infectious,unknown,50.0,0.0,target_role,a,,
-mendelian_gene_unknown,disease target,4.0,1.0,target_role,a,,
-mendelian_gene_unknown,general target,7.0,1.0,target_role,a,,
-mendelian_gene_unknown,no single target,4.0,0.0,target_role,a,,
-mendelian_heterogeneous,disease target,274.0,57.0,target_role,a,,
-mendelian_heterogeneous,general target,244.0,5.0,target_role,a,,
-mendelian_heterogeneous,no single target,110.0,3.0,target_role,a,,
-mendelian_heterogeneous,pathogen,6.0,0.0,target_role,a,,
-mendelian_heterogeneous,unknown,12.0,0.0,target_role,a,,
-monogenic,disease target,585.0,113.0,target_role,a,,
-monogenic,general target,431.0,7.0,target_role,a,,
-monogenic,no single target,171.0,16.0,target_role,a,,
-monogenic,pathogen,39.0,2.0,target_role,a,,
-monogenic,unknown,14.0,0.0,target_role,a,,
-,,,,,b,One drug reaches the goal,68.0
-,,,,,b,Only a combination reaches the goal,6.0
-,,,,,b,No drug reaches the goal,123.0
-,,,,,b,Different patients need different targets,8.0
-,,,,,b,Each patient needs several targets,1.0
-,,,,,b,"Several kinds of drug approved, no data comparing them",48.0
-,,,,,b,"Only one kind of drug approved, nothing to compare",66.0
+bar,group,share,panel,status,dalys,genetics,kind,programs,approved,by
+"Diseases (14,872)",The cause is unknown,0.13508606777837548,a,,,,,,,
+"Diseases (14,872)","Target known, the drug is the limit",0.46160570199031736,a,,,,,,,
+"Diseases (14,872)",Choosing the target is the limit,0.22841581495427649,a,,,,,,,
+"Diseases (14,872)",Target in a tumour or pathogen: resistance (cancer) or access (infection),0.17489241527703067,a,,,,,,,
+"Burden (2,708 million DALYs)",The cause is unknown,0.006206688348528565,a,,,,,,,
+"Burden (2,708 million DALYs)","Target known, the drug is the limit",0.032678570491291886,a,,,,,,,
+"Burden (2,708 million DALYs)",Choosing the target is the limit,0.5929053762657559,a,,,,,,,
+"Burden (2,708 million DALYs)",Target in a tumour or pathogen: resistance (cancer) or access (infection),0.36820936489442363,a,,,,,,,
+,All diseases,0.2065437072343913,b,Never tried,559259895.3793322,,,,,
+,All diseases,0.21049098273865066,b,"Tried, none approved",569947961.9154881,,,,,
+,All diseases,0.47312910774665623,b,FDA-approved drug,1281095119.4898143,,,,,
+,All diseases,0.10983620228030173,b,Solved,297404282.21536535,,,,,
+,The cause is unknown,0.9929304305191821,b,Never tried,16687084.6525954,,,,,
+,The cause is unknown,0.0031031531457717627,b,"Tried, none approved",52151.266233612274,,,,,
+,The cause is unknown,0.003966416335046169,b,FDA-approved drug,66659.17683250415,,,,,
+,The cause is unknown,0.0,b,Solved,0.0,,,,,
+,"Target known, the drug is the limit",0.6833678345160444,b,Never tried,60467121.20029814,,,,,
+,"Target known, the drug is the limit",0.11455110068753638,b,"Tried, none approved",10135939.88339554,,,,,
+,"Target known, the drug is the limit",0.14442035987000318,b,FDA-approved drug,12778891.488556191,,,,,
+,"Target known, the drug is the limit",0.057660704926415965,b,Solved,5102049.960764377,,,,,
+,Choosing the target is the limit,0.22848608324185474,b,Never tried,366814800.5315856,,,,,
+,Choosing the target is the limit,0.2148849064428338,b,"Tried, none approved",344979278.28121436,,,,,
+,Choosing the target is the limit,0.3757908021922738,b,FDA-approved drug,603299886.7675127,,,,,
+,Choosing the target is the limit,0.18083820812303786,b,Solved,290320225.634601,,,,,
+,Target in a tumour or pathogen: resistance (cancer) or access (infection),0.11563743471022879,b,Never tried,115290888.99485305,,,,,
+,Target in a tumour or pathogen: resistance (cancer) or access (infection),0.2154261881142762,b,"Tried, none approved",214780592.48464462,,,,,
+,Target in a tumour or pathogen: resistance (cancer) or access (infection),0.666948412965021,b,FDA-approved drug,664949682.0569129,,,,,
+,Target in a tumour or pathogen: resistance (cancer) or access (infection),0.001987964210473936,b,Solved,1982006.62,,,,,
+,,,c,,,acquired,disease target,743.0,174.0,target_role
+,,,c,,,acquired,general target,2256.0,123.0,target_role
+,,,c,,,acquired,no single target,788.0,49.0,target_role
+,,,c,,,acquired,pathogen,133.0,13.0,target_role
+,,,c,,,acquired,unknown,148.0,0.0,target_role
+,,,c,,,cancer,disease target,1958.0,284.0,target_role
+,,,c,,,cancer,general target,10459.0,624.0,target_role
+,,,c,,,cancer,no single target,1965.0,175.0,target_role
+,,,c,,,cancer,pathogen,306.0,5.0,target_role
+,,,c,,,cancer,unknown,136.0,0.0,target_role
+,,,c,,,chromosomal,disease target,15.0,3.0,target_role
+,,,c,,,chromosomal,general target,35.0,1.0,target_role
+,,,c,,,chromosomal,no single target,6.0,1.0,target_role
+,,,c,,,complex,disease target,1694.0,340.0,target_role
+,,,c,,,complex,general target,2801.0,143.0,target_role
+,,,c,,,complex,no single target,822.0,28.0,target_role
+,,,c,,,complex,pathogen,107.0,11.0,target_role
+,,,c,,,complex,unknown,302.0,0.0,target_role
+,,,c,,,complex_with_monogenic_forms,disease target,1958.0,409.0,target_role
+,,,c,,,complex_with_monogenic_forms,general target,2546.0,134.0,target_role
+,,,c,,,complex_with_monogenic_forms,no single target,738.0,23.0,target_role
+,,,c,,,complex_with_monogenic_forms,pathogen,151.0,7.0,target_role
+,,,c,,,complex_with_monogenic_forms,unknown,317.0,5.0,target_role
+,,,c,,,infectious,disease target,81.0,5.0,target_role
+,,,c,,,infectious,general target,1025.0,54.0,target_role
+,,,c,,,infectious,no single target,451.0,11.0,target_role
+,,,c,,,infectious,pathogen,3100.0,641.0,target_role
+,,,c,,,infectious,unknown,50.0,0.0,target_role
+,,,c,,,mendelian_gene_unknown,disease target,4.0,1.0,target_role
+,,,c,,,mendelian_gene_unknown,general target,7.0,1.0,target_role
+,,,c,,,mendelian_gene_unknown,no single target,4.0,0.0,target_role
+,,,c,,,mendelian_heterogeneous,disease target,274.0,57.0,target_role
+,,,c,,,mendelian_heterogeneous,general target,244.0,5.0,target_role
+,,,c,,,mendelian_heterogeneous,no single target,110.0,3.0,target_role
+,,,c,,,mendelian_heterogeneous,pathogen,6.0,0.0,target_role
+,,,c,,,mendelian_heterogeneous,unknown,12.0,0.0,target_role
+,,,c,,,monogenic,disease target,585.0,113.0,target_role
+,,,c,,,monogenic,general target,431.0,7.0,target_role
+,,,c,,,monogenic,no single target,171.0,16.0,target_role
+,,,c,,,monogenic,pathogen,39.0,2.0,target_role
+,,,c,,,monogenic,unknown,14.0,0.0,target_role
