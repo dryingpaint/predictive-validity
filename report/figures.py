@@ -1530,7 +1530,7 @@ DIRECTIONS = [
 ]
 MIN_ROLE_PROGRAMS = 100  # classes with fewer drug programs are left out of the target-role panel
 MAP_STATUS = [("Never tried", ("never_tried",), journal.LIGHT), ("Tried, none approved", ("tried_not_approved",),
-              journal.NEUTRAL), ("FDA-approved drug", ("approved",), journal.SKY), ("Solved", ("solved",), journal.BLUE)]
+              journal.NEUTRAL), ("Approved, not solved", ("approved",), journal.SKY), ("Solved", ("solved",), journal.BLUE)]
 
 
 def origin_scatter(ax, t: pd.DataFrame, years: int) -> pd.DataFrame:

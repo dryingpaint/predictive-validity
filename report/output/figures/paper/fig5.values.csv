@@ -1,26 +1,33 @@
-mode,stops,stop_share,diseases,disease_share,dalys,daly_share,panel,group,status,share
-Target does not cause the disease,702.0,0.13237789930228172,3416.0,0.23003367003367003,1656296841.4142046,0.6136762445673093,a,,,
-Drug never reached its target or fell short,343.0,0.06468036960211201,6871.0,0.4626936026936027,88727099.04265659,0.032874368633920785,a,,,
-Target lies in a tumour or pathogen: resistance or reaching patients,,,2554.0,0.171986531986532,937097125.8184806,0.34720481895991895,a,,,
-Cause of the disease unknown,,,2009.0,0.1352861952861953,16853932.47505954,0.00624456783885095,a,,,
-Safety,215.0,0.04054308881765039,,,,,a,,,
-,,,,,555003660.8948885,,b,All diseases,Never tried,0.20563497666775338
-,,,,,566685358.8002716,,b,All diseases,"Tried, none approved",0.2099631745616915
-,,,,,1281862695.9924178,,b,All diseases,FDA-approved drug,0.4749442646137543
-,,,,,295423283.06282353,,b,All diseases,Solved,0.10945758415680085
-,,,,,16735122.031993425,,b,The cause is unknown,Never tried,0.9929505803323984
-,,,,,52151.266233612274,,b,The cause is unknown,"Tried, none approved",0.0030943084832448305
-,,,,,66659.17683250415,,b,The cause is unknown,FDA-approved drug,0.0039551111843569116
-,,,,,0.0,,b,The cause is unknown,Solved,0.0
-,,,,,60705946.486707054,,b,"Target known, the drug is the limit",Never tried,0.6841872115927284
-,,,,,10140103.687143743,,b,"Target known, the drug is the limit","Tried, none approved",0.11428417920289234
-,,,,,12778998.908041412,,b,"Target known, the drug is the limit",FDA-approved drug,0.14402588437944713
-,,,,,5102049.960764377,,b,"Target known, the drug is the limit",Solved,0.05750272482493209
-,,,,,366564811.8598463,,b,Choosing the target is the limit,Never tried,0.22131589138747637
-,,,,,395170769.45857084,,b,Choosing the target is the limit,"Tried, none approved",0.2385869245039193
-,,,,,604240026.9937285,,b,Choosing the target is the limit,FDA-approved drug,0.3648138497189955
-,,,,,290321233.1020592,,b,Choosing the target is the limit,Solved,0.175283334389609
-,,,,,110997780.51634169,,b,Target in a tumour or pathogen: resistance (cancer) or access (infection),Never tried,0.11844853373058192
-,,,,,161322334.38832352,,b,Target in a tumour or pathogen: resistance (cancer) or access (infection),"Tried, none approved",0.17215113561192616
-,,,,,664777010.9138155,,b,Target in a tumour or pathogen: resistance (cancer) or access (infection),FDA-approved drug,0.7094003306574919
-,,,,,0.0,,b,Target in a tumour or pathogen: resistance (cancer) or access (infection),Solved,0.0
+group,measure,status,value
+"Inherited, gene not yet found",diseases,Never tried,2000.0
+"Inherited, gene not yet found",diseases,"Tried, none approved",6.0
+"Inherited, gene not yet found",diseases,"Approved, not solved",3.0
+"Inherited, gene not yet found",diseases,Solved,0.0
+"Inherited, gene not yet found",dalys,Never tried,16.735122031993424
+"Inherited, gene not yet found",dalys,"Tried, none approved",0.05215126623361228
+"Inherited, gene not yet found",dalys,"Approved, not solved",0.06665917683250415
+"Inherited, gene not yet found",dalys,Solved,0.0
+"Target known, the drug is the limit",diseases,Never tried,6539.0
+"Target known, the drug is the limit",diseases,"Tried, none approved",227.0
+"Target known, the drug is the limit",diseases,"Approved, not solved",89.0
+"Target known, the drug is the limit",diseases,Solved,16.0
+"Target known, the drug is the limit",dalys,Never tried,60.705946486707056
+"Target known, the drug is the limit",dalys,"Tried, none approved",10.140103687143743
+"Target known, the drug is the limit",dalys,"Approved, not solved",12.778998908041412
+"Target known, the drug is the limit",dalys,Solved,5.1020499607643774
+Choosing the target is the limit,diseases,Never tried,2681.0
+Choosing the target is the limit,diseases,"Tried, none approved",412.0
+Choosing the target is the limit,diseases,"Approved, not solved",270.0
+Choosing the target is the limit,diseases,Solved,53.0
+Choosing the target is the limit,dalys,Never tried,366.5648118598463
+Choosing the target is the limit,dalys,"Tried, none approved",395.1707694585708
+Choosing the target is the limit,dalys,"Approved, not solved",604.2400269937285
+Choosing the target is the limit,dalys,Solved,290.3212331020592
+Target in a tumour or pathogen: resistance (cancer) or access (infection),diseases,Never tried,1766.0
+Target in a tumour or pathogen: resistance (cancer) or access (infection),diseases,"Tried, none approved",440.0
+Target in a tumour or pathogen: resistance (cancer) or access (infection),diseases,"Approved, not solved",348.0
+Target in a tumour or pathogen: resistance (cancer) or access (infection),diseases,Solved,0.0
+Target in a tumour or pathogen: resistance (cancer) or access (infection),dalys,Never tried,110.99778051634169
+Target in a tumour or pathogen: resistance (cancer) or access (infection),dalys,"Tried, none approved",161.32233438832353
+Target in a tumour or pathogen: resistance (cancer) or access (infection),dalys,"Approved, not solved",664.7770109138155
+Target in a tumour or pathogen: resistance (cancer) or access (infection),dalys,Solved,0.0
