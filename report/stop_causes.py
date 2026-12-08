@@ -27,6 +27,7 @@ from report.section3 import jsonable
 
 OUT = os.path.join(frame.REPO, "report", "output", "stop_causes")
 MAIN_PHASES = (2, 3)  # the headline numbers; Phase 1 stops are reported apart
+CLASS_SQL = "SELECT mondo_id, class FROM preclin.disease_class"
 CAUSE_LABELS = {"efficacy": "Efficacy or exposure (PK, dose, formulation)", "safety": "Safety",
                 "sponsor_decision": "Sponsor decision (portfolio, commercial, partner, acquisition, funding or closure)",
                 "operational": "Operational (enrollment, sites, supply, regulatory)",
@@ -92,7 +93,7 @@ def within(d: pd.DataFrame, window) -> pd.Series:
 
 def distribution(d: pd.DataFrame, col: str, levels: list[str] = CAUSES) -> dict:
     counts = d[col].value_counts().reindex(levels, fill_value=0)
-    return {c: {"n": int(n), "share": float(n / len(d))} for c, n in counts.items()}
+    return {c: {"n": int(n), "share": float(n / len(d)) if len(d) else None} for c, n in counts.items()}
 
 
 def validation() -> dict:
@@ -133,19 +134,21 @@ def subcause_audit() -> dict:
 DRILL_EFFICACY = {"engaged_no_benefit": "engaged_no_benefit", "not_engaged": "not_engaged",
                   "trial_design": "trial_design",
                   "no_engagement_data": "no_engagement_data"}  # any other subcause: the stop was not examined
+DRILL_LEVELS = ["engaged_no_benefit", "not_engaged", "trial_design", "no_engagement_data", "not_examined"]
 TARGET_FATES = ["worked_elsewhere_only", "worked_here", "worked_related", "never_worked_tried_again", "never_worked_single",
          "no_target"]  # pipeline.target_history, worked_here_selected counted with worked_here
 
 
-def drilldown(d: pd.DataFrame) -> dict:
+def drilldown(d: pd.DataFrame, h: pd.DataFrame | None = None, by_class: bool = True) -> dict:
     """The headline stops broken down three times: by the cause shown, the efficacy stops by what the evidence shows
     about engagement, and the engaged-without-benefit stops by top-level group and failure mode (report.engaged_modes),
     with the basis of each not-causal call, the target fates behind them, the groups and modes by disease area, and the
-    modes as shares of every stop."""
+    modes as shares of every stop; and, with by_class, the same within each disease class (preclin.disease_class; a
+    stop whose disease has no class is unclassified). h: report.engaged_modes(), read when not given."""
     shown = d[d.shown.notna()]
     eff = shown[shown.shown.eq("efficacy")]
     kind = eff.subcause.map(DRILL_EFFICACY).fillna("not_examined")
-    h = engaged_modes()
+    h = engaged_modes() if h is None else h
     fate_of = dict(zip(h.key, h.target_fate.replace({"worked_here_selected": "worked_here"})))
     mode_of = dict(zip(h.key, h["mode"]))
     basis_of = dict(zip(h.key, h.not_causal_basis))
@@ -156,19 +159,36 @@ def drilldown(d: pd.DataFrame) -> dict:
     engaged = engaged.assign(group=engaged["mode"].map(GROUP_OF), basis=engaged.key.map(basis_of))
     not_causal = engaged[engaged["mode"].eq("not_causal")]
     fates = engaged.key.map(fate_of)
-    return {"stops": int(len(shown)), "shown": distribution(shown, "shown", list(SHOWN)),
-            "efficacy": {"stops": int(len(eff)), **distribution(kind.to_frame("k"), "k", [
-                "engaged_no_benefit", "not_engaged", "trial_design", "no_engagement_data", "not_examined"])},
+    out = {"stops": int(len(shown)), "shown": distribution(shown, "shown", list(SHOWN)),
+            "efficacy": {"stops": int(len(eff)), **distribution(kind.to_frame("k"), "k", DRILL_LEVELS)},
             "engaged": {"stops": int(len(engaged)), "traced": int(fates.notna().sum()),
                         **distribution(engaged, "mode", ENGAGED_MODES),
-                        "of_all_stops": {m: float(engaged["mode"].eq(m).sum() / len(shown)) for m in ENGAGED_MODES},
+                        "of_all_stops": {m: float(engaged["mode"].eq(m).sum() / len(shown)) if len(shown) else None
+                                         for m in ENGAGED_MODES},
                         "not_causal_basis": distribution(not_causal, "basis", list(NOT_CAUSAL_BASES)),
-                        "strict_not_causal": float(engaged.basis.eq("stop_evidence").mean())},
+                        "strict_not_causal": float(engaged.basis.eq("stop_evidence").mean()) if len(engaged) else None},
             "engaged_groups": {"stops": int(len(engaged)), **distribution(engaged, "group", list(GROUPS))},
             "engaged_fates": {"stops": int(len(engaged)), **distribution(fates.to_frame("f"), "f", TARGET_FATES)},
             "engaged_by_area": {a: {"stops": int(len(g)), **distribution(g, "mode", ENGAGED_MODES),
                                     "groups": distribution(g, "group", list(GROUPS))}
                                 for a, g in engaged.groupby("area")}}
+    if by_class:
+        cls = d.mondo_id.map(frame.query(CLASS_SQL).set_index("mondo_id")["class"]).fillna("unclassified")
+        out["by_class"] = {c: drilldown(g, h, by_class=False) for c, g in d.groupby(cls)}
+    return out
+
+
+def by_class_table(drill: dict) -> pd.DataFrame:
+    """One row per disease class (drilldown by_class), bar and level: the stops by cause shown, the efficacy stops by
+    engagement and the engaged-without-benefit stops by failure mode, with the level's count, its share of its bar and
+    its share of all the class's stops."""
+    rows = []
+    for c, x in drill["by_class"].items():
+        for bar, part, levels in (("cause", x["shown"], SHOWN), ("engagement", x["efficacy"], DRILL_LEVELS),
+                                  ("mode", x["engaged"], ENGAGED_MODES)):
+            rows += [{"class": c, "stops": x["stops"], "bar": bar, "level": lv, "n": part[lv]["n"],
+                      "share": part[lv]["share"], "of_all_stops": part[lv]["n"] / x["stops"]} for lv in levels]
+    return pd.DataFrame(rows)
 
 
 def engaged_by_disease(d: pd.DataFrame) -> pd.DataFrame:
@@ -243,6 +263,7 @@ def main() -> None:
                    for c, g in d.groupby("cause") if c in SUBCAUSES},
          "positive_discontinued": float(d[d.cause.eq("positive_not_advanced")].subcause.isin(DISCONTINUED).mean()),
          "validation": validation(), "subcause_audit": subcause_audit(), "drilldown": drilldown(d)}
+    by_class_table(n["drilldown"]).to_csv(os.path.join(OUT, "by_class.csv"), index=False)
     with open(os.path.join(OUT, "numbers.json"), "w") as f:
         json.dump(n, f, indent=1, default=jsonable)
 

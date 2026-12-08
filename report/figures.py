@@ -159,6 +159,60 @@ LIKELY_ONLY = "cause_likely"  # a stop whose cause is the model's likely cause h
 LIGHT = "#d9d7d1"
 
 
+CLASS_ROWS = {"complex": "Complex", "complex_with_monogenic_forms": "Complex, rare monogenic forms",
+              "acquired": "Acquired", "monogenic": "Monogenic", "mendelian_heterogeneous": "Mendelian, several genes",
+              "cancer": "Cancer", "infectious": "Infectious disease"}  # classes shown with at least MIN_CLASS_STOPS
+MIN_CLASS_STOPS = 50
+MODE_COLORS = {  # report.engaged_modes.ENGAGED_MODES, in stacking order; not causal in the efficacy color
+    "not_causal": EFFICACY, "wrong_patients": "#f4a261", "drug_fell_short": "#e9c46a", "wrong_time": "#8d99ae",
+    "trial_could_not_answer": "#c9c6bd", "unresolved": "#e8e6e0"}
+MODE_NAMES = {"not_causal": "Target not causal", "wrong_patients": "Causal, wrong patients",
+              "drug_fell_short": "Causal, drug fell short", "wrong_time": "Causal, wrong time",
+              "trial_could_not_answer": "Trial couldn't answer", "unresolved": "Unclear"}
+
+
+def stop_causes_by_class():
+    """Why Phase 2 and 3 programs stop, by disease class (report.stop_causes by_class.csv, preclin.disease_class): all
+    stops by cause (left) and the stops where the drug engaged its target without benefit by failure mode (right), one
+    row per class with at least MIN_CLASS_STOPS stops, all classes first."""
+    n = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))
+    t = pd.read_csv(os.path.join(OUT, "stop_causes", "by_class.csv"))
+    drill = n["drilldown"]
+    rows = [("All", drill["stops"], {c: drill["shown"][c]["share"] for c in SHOWN_COLORS},
+             drill["engaged"]["stops"], {m: drill["engaged"][m]["share"] for m in MODE_COLORS})]
+    for c, name in CLASS_ROWS.items():
+        x = t[t["class"].eq(c)]
+        if x.empty or x.stops.iloc[0] < MIN_CLASS_STOPS:
+            continue
+        cause = x[x.bar.eq("cause")].set_index("level").share
+        mode = x[x.bar.eq("mode")].set_index("level")
+        rows.append((name, int(x.stops.iloc[0]), cause.to_dict(), int(mode.n.sum()), mode.share.fillna(0).to_dict()))
+    with plt.rc_context(RC):
+        fig, axes = plt.subplots(1, 2, figsize=(13, 1.2 + 0.62 * len(rows)), gridspec_kw={"wspace": 0.12})
+        fig.text(0.03, 0.98, "Why Phase 2 and 3 programs stop, by disease class", fontsize=15,
+                 fontweight="demibold", color=INK, va="top")
+        for ax, title in zip(axes, ("All stops, by cause", "Engaged the target without benefit, by why")):
+            ax.set_xlim(0, 1)
+            ax.set_ylim(-0.6, len(rows) - 0.4)
+            ax.axis("off")
+            ax.set_title(title, loc="left", fontsize=10.5, color=INK2, fontweight="demibold")
+        for i, (name, stops, cause, engaged, mode) in enumerate(rows):
+            y = len(rows) - 1 - i
+            stacked(axes[0], y, [(float(cause.get(c) or 0), col, c == "unknown") for c, col in SHOWN_COLORS.items()])
+            stacked(axes[1], y, [(float(mode.get(m) or 0), col, m == "unresolved") for m, col in MODE_COLORS.items()])
+            axes[0].text(-0.02, y + 0.03, name, ha="right", va="bottom", fontsize=9.5, color=INK, fontweight="demibold")
+            axes[0].text(-0.02, y - 0.02, f"{stops:,} stops", ha="right", va="top", fontsize=7.5, color=MUTED)
+            axes[1].text(-0.015, y, f"{engaged:,}", ha="right", va="center", fontsize=8, color=MUTED)
+        for ax, colors, names in ((axes[0], SHOWN_COLORS, SHOWN), (axes[1], MODE_COLORS, MODE_NAMES)):
+            ax.legend(handles=[matplotlib.patches.Patch(facecolor=col, edgecolor="white",
+                                                        hatch="////" if k in ("unknown", "unresolved") else None,
+                                                        label=names[k]) for k, col in colors.items()],
+                      frameon=False, fontsize=8, loc="upper left", handlelength=1.0, handleheight=1.0, ncol=2,
+                      labelcolor=INK2, bbox_to_anchor=(-0.02, 0.0))
+        fig.subplots_adjust(left=0.17, right=0.98, top=1 - 0.75 / fig.get_figheight(), bottom=0.16)
+        save(fig, "stop_causes_by_class")
+
+
 def stop_causes_by_phase():
     """Why Phase 1, 2 and 3 programs stop: each phase's stops by cause (sourced or likely), then each cause's stops by
     subcause in one panel per phase (for efficacy, what the evidence shows about target engagement), solid where the
@@ -278,7 +332,7 @@ def genetics_by_area():
     labels = [*groups, "All areas"]
     y = np.arange(len(labels))
     fig, axes = plt.subplots(1, len(BY_AREA_LINES), figsize=(10, 0.42 * len(labels) + 1.2), sharey=True,
-                             gridspec_kw={"wspace": 0.08})
+                             gridspec_kw={"wspace": 0.12})
     for ax, (feature, title) in zip(axes, BY_AREA_LINES.items()):
         d = df[df.feature.eq(feature)].set_index("group_label").reindex(groups)
         p = pooled.loc[feature]
@@ -467,7 +521,7 @@ def s3_specificity():
     n = json.load(open(os.path.join(OUT, "section3", "numbers.json")))
     names = {"g0": "None (G0)", "g1": "Unrelated diseases only (G1)", "g2": "Related disease only (G2)",
              "g3": "The program's disease (G3)"}
-    fig, axes = plt.subplots(1, 2, figsize=(11, 3.4), sharex=True, gridspec_kw={"wspace": 0.08})
+    fig, axes = plt.subplots(1, 2, figsize=(11, 3.4), sharex=True, gridspec_kw={"wspace": 0.12})
     for ax, lv, title in zip(axes, (n["h1"], n["levels_onc"]), ("Non-oncology", "Oncology")):
         rows = [(k, lv[k]["ppv"], lv[k]["n"], lv[k].get("rr")) for k in ("g0", "g1", "g2", "g3")]
         y = np.arange(len(rows))[::-1]
@@ -2186,6 +2240,8 @@ def main():
         why_stop()
         stop_causes_by_phase()
         registered_vs_traced()
+    if os.path.exists(os.path.join(OUT, "stop_causes", "by_class.csv")):
+        stop_causes_by_class()
     if os.path.exists(os.path.join(OUT, "section3", "rules.csv")):
         s3_evidence_map()
         s3_specificity()

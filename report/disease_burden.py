@@ -38,7 +38,8 @@ import pandas as pd
 from pipeline.opentargets import GERMLINE_DATASOURCES
 from pipeline.disease_burden import NONE, causes, cause_of, shares
 from report import frame
-from report.disease_landscape import COUNTED, DESCENDANTS_SQL, OUT as LANDSCAPE, TARGET_ROLES
+from pipeline.disease_genetics import DESCENDANTS_SQL
+from report.disease_landscape import COUNTED, OUT as LANDSCAPE, TARGET_ROLES
 
 OUT = os.path.join(frame.REPO, "report", "output", "disease_burden")
 TREND_TARGETS = os.path.join(frame.REPO, "report", "output", "target_origin", "trend_targets.csv")

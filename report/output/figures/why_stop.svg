@@ -136,25 +136,49 @@ z
    </g>
    <g id="patch_15">
     <path d="M 8.0271 259.542439 
-L 315.136033 259.542439 
-L 315.136033 219.691224 
+L 318.449406 259.542439 
+L 318.449406 219.691224 
 L 8.0271 219.691224 
 z
 " clip-path="url(#p41a7805f7b)" style="fill: #0072b2"/>
    </g>
    <g id="patch_16">
-    <path d="M 316.644091 259.542439 
-L 369.570012 259.542439 
-L 369.570012 219.691224 
-L 316.644091 219.691224 
+    <path d="M 319.957464 259.542439 
+L 345.903064 259.542439 
+L 345.903064 219.691224 
+L 319.957464 219.691224 
 z
 " clip-path="url(#p41a7805f7b)" style="fill: #5f5e5a"/>
    </g>
    <g id="patch_17">
-    <path d="M 371.078069 259.542439 
+    <path d="M 347.411122 259.542439 
+L 375.723418 259.542439 
+L 375.723418 219.691224 
+L 347.411122 219.691224 
+z
+" clip-path="url(#p41a7805f7b)" style="fill: #8f8e88"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 377.231476 259.542439 
+L 380.456807 259.542439 
+L 380.456807 219.691224 
+L 377.231476 219.691224 
+z
+" clip-path="url(#p41a7805f7b)" style="fill: #b6b5ae"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 381.964865 259.542439 
+L 412.643855 259.542439 
+L 412.643855 219.691224 
+L 381.964865 219.691224 
+z
+" clip-path="url(#p41a7805f7b)" style="fill: #d4d3cd"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 414.151913 259.542439 
 L 509.205 259.542439 
 L 509.205 219.691224 
-L 371.078069 219.691224 
+L 414.151913 219.691224 
 z
 " clip-path="url(#p41a7805f7b)" style="fill: url(#h24c85dd341)"/>
    </g>
@@ -180,6 +204,30 @@ L 487.755914 75.230568
     <path d="M 286.550425 162.405101 
 L 286.550425 164.895802 
 L 286.550425 172.367905 
+" clip-path="url(#p41a7805f7b)" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 333.684293 259.542439 
+L 333.684293 262.03314 
+L 179.30874 269.505243 
+" clip-path="url(#p41a7805f7b)" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 362.321299 259.542439 
+L 362.321299 262.03314 
+L 282.679262 269.505243 
+" clip-path="url(#p41a7805f7b)" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 379.59817 259.542439 
+L 379.59817 262.03314 
+L 379.621784 269.505243 
+" clip-path="url(#p41a7805f7b)" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 398.058389 259.542439 
+L 398.058389 262.03314 
+L 468.156252 269.505243 
 " clip-path="url(#p41a7805f7b)" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="text_1">
@@ -230,7 +278,7 @@ L 286.550425 172.367905
     <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #ffffff" transform="translate(225.078311 153.664348)">engaged</text>
    </g>
    <g id="text_16">
-    <g id="patch_18">
+    <g id="patch_21">
      <path d="M 304.466088 138.280837 
 L 320.575932 138.280837 
 L 320.575932 129.741384 
@@ -241,7 +289,7 @@ z
     <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="305.516088" y="136.041384" transform="rotate(-0 305.516088 136.041384)">31%</text>
    </g>
    <g id="text_17">
-    <g id="patch_19">
+    <g id="patch_22">
      <path d="M 304.616088 150.171282 
 L 385.458588 150.171282 
 L 385.458588 142.575774 
@@ -265,39 +313,44 @@ z
     <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="8.0271" y="214.181414" transform="rotate(-0 8.0271 214.181414)">Engaged the target, no benefit  (1,062)</text>
    </g>
    <g id="text_22">
-    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="12.048587" y="233.178721" transform="rotate(-0 12.048587 233.178721)">61%</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="12.048587" y="233.178721" transform="rotate(-0 12.048587 233.178721)">62%</text>
    </g>
    <g id="text_23">
-    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="12.048587" y="245.029615" transform="rotate(-0 12.048587 245.029615)">Target not causal for the disease</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="12.048587" y="245.006178" transform="rotate(-0 12.048587 245.006178)">The target goes along with the disease but does not cause it</text>
    </g>
    <g id="text_24">
-    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="320.665579" y="233.178721" transform="rotate(-0 320.665579 233.178721)">11%</text>
+    <g id="patch_23">
+     <path d="M 417.123401 235.418174 
+L 433.233245 235.418174 
+L 433.233245 226.878721 
+L 417.123401 226.878721 
+z
+" style="fill: #ecebe6"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="418.173401" y="233.178721" transform="rotate(-0 418.173401 233.178721)">19%</text>
    </g>
    <g id="text_25">
-    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #ffffff" transform="translate(320.665579 244.999147)">Target</text>
-    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #ffffff" transform="translate(320.665579 251.398405)">causal</text>
+    <g id="patch_24">
+     <path d="M 417.273401 247.308619 
+L 439.747151 247.308619 
+L 439.747151 239.713112 
+L 417.273401 239.713112 
+z
+" style="fill: #ecebe6"/>
+    </g>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="418.173401" y="245.605709" transform="rotate(-0 418.173401 245.605709)">Unclear</text>
    </g>
    <g id="text_26">
-    <g id="patch_20">
-     <path d="M 374.049557 235.418174 
-L 390.159401 235.418174 
-L 390.159401 226.878721 
-L 374.049557 226.878721 
-z
-" style="fill: #ecebe6"/>
-    </g>
-    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="375.099557" y="233.178721" transform="rotate(-0 375.099557 233.178721)">28%</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="132.935309" y="275.499663" transform="rotate(-0 132.935309 275.499663)">Causal, wrong patients 5%</text>
    </g>
    <g id="text_27">
-    <g id="patch_21">
-     <path d="M 374.199557 247.308619 
-L 396.673307 247.308619 
-L 396.673307 239.713112 
-L 374.199557 239.713112 
-z
-" style="fill: #ecebe6"/>
-    </g>
-    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="375.099557" y="245.605709" transform="rotate(-0 375.099557 245.605709)">Unclear</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="231.714403" y="275.499663" transform="rotate(-0 231.714403 275.499663)">Causal, the drug fell short 6%</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="339.676354" y="275.499663" transform="rotate(-0 339.676354 275.499663)">Causal, wrong time 1%</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="425.599446" y="275.499663" transform="rotate(-0 425.599446 275.499663)">Trial couldn't answer 6%</text>
    </g>
   </g>
  </g>

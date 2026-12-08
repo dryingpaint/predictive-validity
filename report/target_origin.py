@@ -54,7 +54,7 @@ origin but UNSETTLED), with the genetic origins (GENETIC) together. The pair cou
 (origins_pairs). Descriptive, not registered: the route contrasts with entries taking their drug group's origin
 (routes_drug_groups), and without entries whose drug is itself the missing gene product (REPLACEMENT;
 routes_without_replacement). The route contrasts are also fitted within each disease class of the disease map
-(report.disease_landscape genetics; route_contrasts_by_class.csv) and within each disease area (bio_area;
+(preclin.disease_class; route_contrasts_by_class.csv) and within each disease area (bio_area;
 route_contrasts_by_area.csv), for strata with at least MIN_STRATUM_ENTRIES entries; estimate leaves a stratum's ratio
 empty when it has too few exposed targets or no events in an arm.
 
@@ -113,7 +113,7 @@ ROUTES = {"genetics": ("human_genetics", "tumour_genetics"),
                                "observational_biomarker", "clinical_observation", "earlier_drug_other_disease")}}
 APPROVED = "approved"
 MIN_STRATUM_ENTRIES = 50  # entries below which a stratum's route contrasts are not fitted
-LANDSCAPE_TERMS = os.path.join(frame.REPO, "report", "output", "disease_landscape", "terms.csv")
+CLASS_SQL = "SELECT mondo_id, class FROM preclin.disease_class"
 # Registered contrasts: name -> (exposed origins, reference origins)
 CONTRASTS = {"o1": (EXPOSED, REFERENCE),
              "observational_biomarker": (("observational_biomarker",), REFERENCE),
@@ -465,10 +465,9 @@ def main() -> None:
     routes = route_contrasts(e)
     routes.to_csv(os.path.join(OUT, "route_contrasts.csv"), index=False)
     route_contrasts_by(e, "bio_area").to_csv(os.path.join(OUT, "route_contrasts_by_area.csv"), index=False)
-    if os.path.exists(LANDSCAPE_TERMS):
-        cls = pd.read_csv(LANDSCAPE_TERMS, usecols=["mondo_id", "genetics"]).set_index("mondo_id").genetics
-        route_contrasts_by(e.assign(genetics=e.mondo_id.map(cls)), "genetics").to_csv(
-            os.path.join(OUT, "route_contrasts_by_class.csv"), index=False)
+    cls = frame.query(CLASS_SQL).set_index("mondo_id")["class"]
+    route_contrasts_by(e.assign(genetics=e.mondo_id.map(cls)), "genetics").to_csv(
+        os.path.join(OUT, "route_contrasts_by_class.csv"), index=False)
     routes_fic = route_contrasts(first_in_class(e))
     links = frame.query(GROUP_LINKS_SQL)
     grouped = drug_groups(pairs, links)
