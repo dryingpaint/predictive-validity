@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="518.740157pt" height="260.787402pt" viewBox="0 0 518.740157 260.787402" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 260.787402 
+L 518.740157 260.787402 
+L 518.740157 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 15.590551 243.779528 
+L 167.244094 243.779528 
+Q 171.496063 243.779528 171.496063 239.527559 
+L 171.496063 35.433071 
+Q 171.496063 31.181102 167.244094 31.181102 
+L 15.590551 31.181102 
+Q 11.338583 31.181102 11.338583 35.433071 
+L 11.338583 239.527559 
+Q 11.338583 243.779528 15.590551 243.779528 
+z
+" clip-path="url(#pe7e9d5e5d3)" style="fill: #ffffff; stroke: #bfbfbf; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 184.251969 243.779528 
+L 335.905512 243.779528 
+Q 340.15748 243.779528 340.15748 239.527559 
+L 340.15748 35.433071 
+Q 340.15748 31.181102 335.905512 31.181102 
+L 184.251969 31.181102 
+Q 180 31.181102 180 35.433071 
+L 180 239.527559 
+Q 180 243.779528 184.251969 243.779528 
+z
+" clip-path="url(#pe7e9d5e5d3)" style="fill: #ffffff; stroke: #bfbfbf; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 352.913386 243.779528 
+L 504.566929 243.779528 
+Q 508.818898 243.779528 508.818898 239.527559 
+L 508.818898 35.433071 
+Q 508.818898 31.181102 504.566929 31.181102 
+L 352.913386 31.181102 
+Q 348.661417 31.181102 348.661417 35.433071 
+L 348.661417 239.527559 
+Q 348.661417 243.779528 352.913386 243.779528 
+z
+" clip-path="url(#pe7e9d5e5d3)" style="fill: #ffffff; stroke: #bfbfbf; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 11.338583 21.259843 
+L 507.401575 21.259843 
+" clip-path="url(#pe7e9d5e5d3)" style="fill: none; stroke: #bfbfbf; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <defs>
+     <path id="md41ec17361" d="M 0 2 
+C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
+C 1.789267 1.03916 2 0.530406 2 0 
+C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
+C 1.03916 -1.789267 0.530406 -2 0 -2 
+C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214 
+C -1.789267 -1.03916 -2 -0.530406 -2 0 
+C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214 
+C -1.03916 1.789267 -0.530406 2 0 2 
+z
+" style="stroke: #0072b2; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#pe7e9d5e5d3)">
+     <use xlink:href="#md41ec17361" x="24.094488" y="150.23622" style="fill: #0072b2; stroke: #0072b2; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="line2d_3">
+    <defs>
+     <path id="mbe77eb8c6f" d="M -1 2 
+L 0 1 
+L 1 2 
+L 2 1 
+L 1 0 
+L 2 -1 
+L 1 -2 
+L 0 -1 
+L -1 -2 
+L -2 -1 
+L -1 0 
+L -2 1 
+z
+" style="stroke: #d55e00; stroke-width: 0.8; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#pe7e9d5e5d3)">
+     <use xlink:href="#mbe77eb8c6f" x="24.094488" y="164.976378" style="fill: #d55e00; stroke: #d55e00; stroke-width: 0.8; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_4">
+    <g clip-path="url(#pe7e9d5e5d3)">
+     <use xlink:href="#mbe77eb8c6f" x="24.094488" y="179.716535" style="fill: #d55e00; stroke: #d55e00; stroke-width: 0.8; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_5">
+    <g clip-path="url(#pe7e9d5e5d3)">
+     <use xlink:href="#mbe77eb8c6f" x="24.094488" y="194.456693" style="fill: #d55e00; stroke: #d55e00; stroke-width: 0.8; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_6">
+    <path d="M 19.84252 206.929134 
+L 162.992126 206.929134 
+" clip-path="url(#pe7e9d5e5d3)" style="fill: none; stroke: #bfbfbf; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <g clip-path="url(#pe7e9d5e5d3)">
+     <use xlink:href="#md41ec17361" x="192.755906" y="150.23622" style="fill: #0072b2; stroke: #0072b2; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="line2d_8">
+    <g clip-path="url(#pe7e9d5e5d3)">
+     <use xlink:href="#md41ec17361" x="192.755906" y="164.976378" style="fill: #0072b2; stroke: #0072b2; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="line2d_9">
+    <g clip-path="url(#pe7e9d5e5d3)">
+     <use xlink:href="#mbe77eb8c6f" x="192.755906" y="179.716535" style="fill: #d55e00; stroke: #d55e00; stroke-width: 0.8; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_10">
+    <path d="M 188.503937 206.929134 
+L 331.653543 206.929134 
+" clip-path="url(#pe7e9d5e5d3)" style="fill: none; stroke: #bfbfbf; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <g clip-path="url(#pe7e9d5e5d3)">
+     <use xlink:href="#md41ec17361" x="361.417323" y="150.23622" style="fill: #0072b2; stroke: #0072b2; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="line2d_12">
+    <defs>
+     <path id="me67eb24f84" d="M -0 2.828427 
+L 2.828427 0 
+L 0 -2.828427 
+L -2.828427 -0 
+z
+" style="stroke: #e69f00; stroke-width: 0.8; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#pe7e9d5e5d3)">
+     <use xlink:href="#me67eb24f84" x="361.417323" y="164.976378" style="fill: #ffffff; stroke: #e69f00; stroke-width: 0.8; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_13">
+    <g clip-path="url(#pe7e9d5e5d3)">
+     <use xlink:href="#me67eb24f84" x="361.417323" y="179.716535" style="fill: #ffffff; stroke: #e69f00; stroke-width: 0.8; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <path d="M 357.165354 206.929134 
+L 500.314961 206.929134 
+" clip-path="url(#pe7e9d5e5d3)" style="fill: none; stroke: #bfbfbf; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-style: italic; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="259.370079" y="13.189208" transform="rotate(-0 259.370079 13.189208)">Evidence claim: acting on this target will change this disease</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="19.84252" y="44.411326" transform="rotate(-0 19.84252 44.411326)">1  Causal for the disease in people</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="19.84252" y="61.267793" transform="rotate(-0 19.84252 61.267793)">TESTS IT</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(19.84252 73.114504)">Human genetics; clinical observation; patient</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(19.84252 80.289895)">cells carrying the causal variant</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="19.84252" y="103.787478" transform="rotate(-0 19.84252 103.787478)">ASSUMES IT</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(19.84252 115.685751)">Change in diseased tissue; blood or imaging</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(19.84252 122.80958)">marker; induced animal injury; transgenic model</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="34.015748" y="151.843095" transform="rotate(-0 34.015748 151.843095)">CFTR correctors, cystic fibrosis</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="34.015748" y="166.583253" transform="rotate(-0 34.015748 166.583253)">NGF, interstitial cystitis</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="34.015748" y="181.45677" transform="rotate(-0 34.015748 181.45677)">BACE1, Alzheimer's disease</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="34.015748" y="196.063568" transform="rotate(-0 34.015748 196.063568)">LOXL2, pulmonary fibrosis</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #0072b2" transform="translate(19.84252 220.539516)">Missing in 61% of stops where the drug engaged its</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #0072b2" transform="translate(19.84252 227.714907)">target without benefit</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="188.503937" y="44.411326" transform="rotate(-0 188.503937 44.411326)">2  Matters in the patients enrolled</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="188.503937" y="61.267793" transform="rotate(-0 188.503937 61.267793)">TESTS IT</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(188.503937 73.114504)">A marker that selects patients; genotype-matched</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(188.503937 80.328332)">patients; patient-derived cells</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="188.503937" y="103.787478" transform="rotate(-0 188.503937 103.787478)">ASSUMES IT</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="188.503937" y="115.696064" transform="rotate(-0 188.503937 115.696064)">Evidence from an unselected population</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="202.677165" y="151.860908" transform="rotate(-0 202.677165 151.860908)">IL-5, eosinophilic asthma</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="202.677165" y="166.562628" transform="rotate(-0 202.677165 166.562628)">Nav1.7, inherited erythromelalgia</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="202.677165" y="181.341223" transform="rotate(-0 202.677165 181.341223)">Nav1.7, common pain</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #0072b2" transform="translate(188.503937 220.539516)">Different patients need different targets in 8 of</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #0072b2" transform="translate(188.503937 228.295219)">9 testable diseases</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="357.165354" y="44.382341" transform="rotate(-0 357.165354 44.382341)">3  Moved the right way, by enough</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="357.165354" y="61.267793" transform="rotate(-0 357.165354 61.267793)">TESTS IT</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(357.165354 73.137941)">Direction of the genetic effect; exposure and</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(357.165354 80.31052)">occupancy measured in people</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="357.165354" y="103.787478" transform="rotate(-0 357.165354 103.787478)">ASSUMES IT</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="357.165354" y="115.678251" transform="rotate(-0 357.165354 115.678251)">An effect at any dose or site in an animal</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="371.338583" y="151.843095" transform="rotate(-0 371.338583 151.843095)">PCSK9, hypercholesterolaemia</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="371.338583" y="166.562628" transform="rotate(-0 371.338583 166.562628)">Huntingtin lowering, Huntington's disease</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="371.338583" y="181.341223" transform="rotate(-0 371.338583 181.341223)">TrkA, osteoarthritis pain</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #0072b2" transform="translate(357.165354 220.539516)">The drug never engaged its target in 10% of</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #0072b2" transform="translate(357.165354 227.735532)">efficacy stops</text>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_15">
+     <g>
+      <use xlink:href="#md41ec17361" x="163.059766" y="252.26787" style="fill: #0072b2; stroke: #0072b2; stroke-width: 0.8"/>
+     </g>
+    </g>
+    <g id="text_30">
+     <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="171.459766" y="254.36787" transform="rotate(-0 171.459766 254.36787)">Succeeded</text>
+    </g>
+    <g id="line2d_16">
+     <g>
+      <use xlink:href="#mbe77eb8c6f" x="216.481329" y="252.26787" style="fill: #d55e00; stroke: #d55e00; stroke-width: 0.8; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="text_31">
+     <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="224.881329" y="254.36787" transform="rotate(-0 224.881329 254.36787)">Failed</text>
+    </g>
+    <g id="line2d_17">
+     <g>
+      <use xlink:href="#me67eb24f84" x="256.221954" y="252.26787" style="fill: #ffffff; stroke: #e69f00; stroke-width: 0.8; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="264.621954" y="254.36787" transform="rotate(-0 264.621954 254.36787)">One route failed, another succeeded</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe7e9d5e5d3">
+   <rect x="0" y="0" width="518.740157" height="260.787402"/>
+  </clipPath>
+ </defs>
+</svg>

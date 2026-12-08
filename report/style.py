@@ -1,8 +1,9 @@
 """One style for every figure in the report and the atlas.
 
-Journal rules: 89 mm single or 183 mm double column; Helvetica; 9 pt labels, 8 pt floor; panel letters 10 pt bold;
-black text; no in-figure title or subtitle (the caption carries the message); 0.75 pt axes; top and right spines
-off; Okabe-Ito colours; 300 dpi PNG, SVG with text as text, PDF with embedded editable fonts.
+Nature's final-submission rules: 89 mm single or 183 mm double column, at most 247 mm tall; Helvetica or Arial;
+text 5 to 7 pt (7 pt labels, 6 pt annotations); panel letters 8 pt bold, lower case and upright; lines 0.25 to 1 pt;
+black text; no in-figure title or subtitle (the caption carries the message); top and right spines off; Okabe-Ito
+colours; 300 dpi PNG, SVG with text as text, PDF with embedded editable fonts.
 """
 from __future__ import annotations
 
@@ -13,7 +14,7 @@ import matplotlib.pyplot as plt
 
 MM = 1 / 25.4
 SINGLE, DOUBLE, MAX_HEIGHT = 89 * MM, 183 * MM, 247 * MM   # Nature Portfolio column widths and page height, inches
-BASE, FLOOR, PANEL = 9, 8, 10                               # points: labels and ticks; annotations; panel letters
+BASE, FLOOR, PANEL = 7, 6, 8                                # points: labels and ticks; annotations; panel letters
 
 INK = "#000000"
 # Okabe-Ito, colour-blind safe
@@ -31,8 +32,8 @@ RC = {
     "axes.labelsize": BASE, "axes.titlesize": BASE, "xtick.labelsize": BASE, "ytick.labelsize": BASE,
     "legend.fontsize": BASE, "legend.frameon": False,
     "text.color": INK, "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK, "axes.edgecolor": INK,
-    "axes.linewidth": 0.75, "xtick.major.width": 0.75, "ytick.major.width": 0.75,
-    "xtick.major.size": 3, "ytick.major.size": 3, "axes.spines.top": False, "axes.spines.right": False,
+    "axes.linewidth": 0.5, "xtick.major.width": 0.5, "ytick.major.width": 0.5,
+    "xtick.major.size": 2.5, "ytick.major.size": 2.5, "axes.spines.top": False, "axes.spines.right": False,
     "axes.grid": False, "lines.linewidth": 1.0, "patch.linewidth": 0.5, "hatch.linewidth": 0.75,
     "hatch.color": "white", "figure.facecolor": "white", "axes.facecolor": "white", "savefig.facecolor": "white",
     "svg.fonttype": "none", "pdf.fonttype": 42, "ps.fonttype": 42, "savefig.dpi": 300,

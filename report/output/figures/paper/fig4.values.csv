@@ -1,0 +1,11 @@
+condition,case,outcome,panel
+1  Causal for the disease in people,"CFTR correctors, cystic fibrosis",held,a
+1  Causal for the disease in people,"NGF, interstitial cystitis",failed,a
+1  Causal for the disease in people,"BACE1, Alzheimer's disease",failed,a
+1  Causal for the disease in people,"LOXL2, pulmonary fibrosis",failed,a
+2  Matters in the patients enrolled,"IL-5, eosinophilic asthma",held,a
+2  Matters in the patients enrolled,"Nav1.7, inherited erythromelalgia",held,a
+2  Matters in the patients enrolled,"Nav1.7, common pain",failed,a
+"3  Moved the right way, by enough","PCSK9, hypercholesterolaemia",held,a
+"3  Moved the right way, by enough","Huntingtin lowering, Huntington's disease",split,a
+"3  Moved the right way, by enough","TrkA, osteoarthritis pain",split,a
