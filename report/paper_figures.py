@@ -549,18 +549,36 @@ def fig4():
 
 @styled
 def fig5():
-    """What each group needs: (a) what drug programs act on (figures.target_role_panel), (b) the burden each route
-    of target selection reached (figures.burden_route_panel), (c) diseases treated but not solved
-    (figures.not_one_drug_panel)."""
-    fig = new(200)
-    p = panels(fig, [["a"], ["b"], ["c"]], height_ratios=[0.85, 1, 1])
-    parts = {"a": figures.target_role_panel(p["a"].subplots()), "b": figures.burden_route_panel(p["b"].subplots()),
-             "c": figures.not_one_drug_panel(p["c"].subplots())}
+    """What each group needs: (a) what drug programs act on (figures.target_role_panel), (b) diseases treated but not
+    solved (figures.not_one_drug_panel)."""
+    fig = new(140)
+    p = panels(fig, [["a"], ["b"]], height_ratios=[0.85, 1])
+    parts = {"a": figures.target_role_panel(p["a"].subplots()), "b": figures.not_one_drug_panel(p["b"].subplots())}
     save(fig, 5, parts)
 
 
+@styled
+def extended_burden_route():
+    """Extended Data: the disease burden each route of target selection was tried in and led to approvals in
+    (figures.burden_route_panel, without the evidence-available bars)."""
+    fig, ax = journal.figure("double", 80 * journal.MM)
+    journal.save(fig, os.path.join(PAPER, "extended_burden_route"), figures.burden_route_panel(ax, available=False))
+
+
+@styled
+def supplementary_map():
+    """Supplementary: the disease map by class (figures.map_panel) and its burden by how far drugs have got
+    (figures.burden_status_panel)."""
+    fig = new(150)
+    p = panels(fig, [["a"], ["b"]], height_ratios=[1, 1.1])
+    parts = {"a": figures.map_panel(p["a"].subplots()), "b": figures.burden_status_panel(p["b"].subplots())}
+    save_as = os.path.join(PAPER, "supplementary_map")
+    journal.save(fig, save_as, pd.concat([v.assign(panel=k) for k, v in parts.items()], ignore_index=True))
+
+
 def main():
-    for draw in (fig1, fig2, fig3, fig4, fig5, extended_entry, extended_six_year, extended_atlas):
+    for draw in (fig1, fig2, fig3, fig4, fig5, extended_entry, extended_six_year, extended_atlas,
+                 extended_burden_route, supplementary_map):
         draw()
 
 

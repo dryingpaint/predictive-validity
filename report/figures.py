@@ -1562,16 +1562,16 @@ def burden_status_panel(b) -> pd.DataFrame:
     return st
 
 
-def burden_route_panel(c) -> pd.DataFrame:
-    """Per origin, the DALYs of the distinct diseases its targets first tested 2008-2019 were tested in and of those
-    where one led to an approval within the trend's years, beside the DALYs of the diseases its kind of evidence exists
-    for where that is measured (report.disease_burden origins.csv; for human genetics, strong germline evidence outside
-    infection, dalys_strong)."""
+def burden_route_panel(c, available: bool = True) -> pd.DataFrame:
+    """Per origin, the DALYs of the distinct diseases its targets first tested 2008-2019 were tried in and of those
+    where one led to an approval within the trend's years (report.disease_burden origins.csv); when available, also the
+    DALYs of the diseases where its kind of evidence is available, where that is measured (for human genetics, strong
+    germline evidence outside infection, dalys_strong)."""
     o = pd.read_csv(os.path.join(OUT, "disease_burden", "origins.csv"))
     by_year = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
     years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
     o = o[o.origin.isin(trend_origins(by_year))].copy()
-    o["could"] = o.dalys_strong.where(o.origin.eq("human_genetics"), o.dalys_could)
+    o["could"] = o.dalys_strong.where(o.origin.eq("human_genetics"), o.dalys_could) if available else np.nan
     o = o.sort_values(["could", "dalys"], na_position="first")
     top = float(o[["dalys", "could"]].max().max()) / 1e6
     for i, r in enumerate(o.itertuples()):
@@ -1582,15 +1582,17 @@ def burden_route_panel(c) -> pd.DataFrame:
         c.barh(i, r.dalys / 1e6, height=0.62, color=color, alpha=0.45, linewidth=0)
         c.barh(i, r.dalys_approved / 1e6, height=0.62, color=color, linewidth=0)
         end = max(could or 0, r.dalys / 1e6)
-        label = (f"tested {r.dalys / 1e6:,.0f}, approved {r.dalys_approved / 1e6:,.0f}, evidence in {could:,.0f}"
-                 if could is not None else f"tested {r.dalys / 1e6:,.0f}, approved {r.dalys_approved / 1e6:,.0f}")
+        label = f"tried in {r.dalys / 1e6:,.0f}, approved in {r.dalys_approved / 1e6:,.0f}"
+        if could is not None:
+            label += f", available in {could:,.0f}"
         c.text(end + top * 0.015, i, label, va="center", fontsize=journal.FLOOR)
     c.set_yticks(range(len(o)), [SHORT_NAMES.get(x, x) for x in o.origin])
-    c.set_xlim(0, top * 1.75)
-    c.set_xlabel("DALYs of the diseases, millions (2021)")
-    c.legend(handles=[matplotlib.patches.Patch(color=journal.NEUTRAL, alpha=0.18, label="Evidence exists"),
-                      matplotlib.patches.Patch(color=journal.NEUTRAL, alpha=0.45, label="Tested"),
-                      matplotlib.patches.Patch(color=journal.NEUTRAL, label=f"Approved within {years} years")],
+    c.set_xlim(0, top * (1.75 if available else 1.45))
+    c.set_xlabel("Disease burden, millions of DALYs (2021)")
+    shades = [(0.45, "Diseases where its targets were tried"), (1.0, f"…and led to an approved drug within {years} years")]
+    if available:
+        shades.insert(0, (0.18, "Diseases where this evidence is available"))
+    c.legend(handles=[matplotlib.patches.Patch(color=journal.INK, alpha=a, label=lab) for a, lab in shades],
              loc="lower right", ncols=1, fontsize=journal.FLOOR, handlelength=1.0)
     c.tick_params(axis="y", length=0)
     c.spines["left"].set_visible(False)
