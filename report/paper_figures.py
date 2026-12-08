@@ -103,7 +103,7 @@ def fig1():
 # The rows of Fig. 2a-c, top to bottom: the origins of figures.FRAMEWORK_GROUPS under their headings, then the origin
 # that is no evidence about the target
 ORIGIN_ROWS = [*figures.FRAMEWORK_GROUPS, ("No target hypothesis", ("phenotypic_screen",))]
-GROUP_COLORS = dict(zip([title for title, _ in ORIGIN_ROWS], [journal.BLACK, journal.ORANGE, journal.SKY,
+GROUP_COLORS = dict(zip([title for title, _ in ORIGIN_ROWS], [journal.BLACK, journal.ORANGE, journal.BLUE,
                                                                journal.GREEN, journal.PURPLE, journal.NEUTRAL]))
 ROW_NAMES = {**figures.SHORT_NAMES, "phenotypic_screen": "Molecule found first"}
 
@@ -391,17 +391,21 @@ def family_rates(seed: int = figures.ATLAS_SEED) -> pd.DataFrame:
 
 
 def model_family_column(ax) -> pd.DataFrame:
-    """Each kind of Fig. 2 with at least figures.MIN_KIND_TRACKS compared predictions that the drug would work, in
-    Fig. 2's order and colours: the share that held across all its models (figures.kind_rates, bold), then the same
-    predictions split by every model family (family_rates), highest share first, so the rows beneath a kind sum to it,
-    each with its 95% interval."""
+    """Each kind of Fig. 2 with at least figures.MIN_KIND_TRACKS compared predictions that the drug would work, under
+    Fig. 2's group headings and in its order and colours: the share that held across all its models (figures.kind_rates,
+    filled), then the same predictions split by every model family (family_rates), highest share first, so the rows
+    beneath a kind sum to it, each with its 95% interval."""
     kinds = figures.kind_rates()
     kinds = kinds[kinds.n.ge(figures.MIN_KIND_TRACKS)]
     fams = family_rates()
     names = {**family_names(), **FAMILY_LABELS}
     group_of = {o: title for title, origins in ORIGIN_ROWS for o in origins}
-    lines, y = [], 0.0
+    lines, headings, y = [], [], 0.0
     for title, origins in ORIGIN_ROWS:
+        if not any(kind in kinds.index for kind in origins):
+            continue
+        headings.append((y, title))
+        y -= 1
         for kind in origins:
             if kind not in kinds.index:
                 continue
@@ -414,16 +418,20 @@ def model_family_column(ax) -> pd.DataFrame:
                 lines.append((y, names.get(fr.family, fr.family), fr.matched, fr.n, fr.lo, fr.hi,
                               GROUP_COLORS[title], False, fr.family))
                 y -= 1
-            y -= 0.4
+            y -= 0.3
+        y -= 0.3
+    for yh, title in headings:
+        if yh != 0:
+            ax.axhline(yh + 0.75, color=journal.LIGHT, linewidth=0.5, zorder=0)
+        ax.text(-0.02, yh, title, transform=ax.get_yaxis_transform(), ha="right", va="center", fontweight="bold")
     values = []
     for y, label, k, n, lo, hi, color, pooled, key in lines:
         ax.text(-0.04 if pooled else -0.07, y, label, transform=ax.get_yaxis_transform(), ha="right", va="center",
-                fontweight="bold" if pooled else "normal", fontsize=journal.BASE if pooled else journal.FLOOR)
+                fontsize=journal.BASE if pooled else journal.FLOOR, color=journal.INK if pooled else "#404040")
         ax.plot([lo * 100, hi * 100], [y, y], color=color, linewidth=1.0 if pooled else 0.7)
         ax.plot(k / n * 100, y, "o", markersize=4.2 if pooled else 3.2, color=color,
                 markerfacecolor=color if pooled else "white", markeredgewidth=0.8, clip_on=False, zorder=3)
-        ax.text(103, y, f"{int(k)} of {int(n)}", va="center", fontsize=journal.FLOOR,
-                fontweight="bold" if pooled else "normal")
+        ax.text(103, y, f"{int(k)} of {int(n)}", va="center", fontsize=journal.FLOOR)
         values.append({"level": "kind" if pooled else "family", "key": key, "kind": group_of.get(key, ""),
                        "held": int(k), "predictions": int(n), "lo": lo, "hi": hi})
     ax.set_ylim(lines[-1][0] - 0.7, 0.7)
@@ -482,26 +490,32 @@ BOTTLENECKS = [
 
 
 def bottleneck_share_panel(ax) -> pd.DataFrame:
-    """For each group of BOTTLENECKS, its share of distinct human diseases (report.disease_landscape terms.csv,
-    distinct) and of the DALYs placed on them (report.disease_burden status.csv), as paired bars."""
+    """Two 100% bars, distinct human diseases (report.disease_landscape terms.csv, distinct) and the DALYs placed on
+    them (report.disease_burden status.csv), each split by the groups of BOTTLENECKS, with the groups in a legend."""
     t = pd.read_csv(os.path.join(OUT, "disease_landscape", "terms.csv"))
     t = t[t.distinct]
     st = pd.read_csv(os.path.join(OUT, "disease_burden", "status.csv"))
     classes = [g for *_, gs in BOTTLENECKS for g in gs]
     n_all, d_all = int(t.genetics.isin(classes).sum()), float(st[st.genetics.isin(classes)].dalys.sum())
+    bars = [(f"Diseases ({n_all:,})", [int(t.genetics.isin(gs).sum()) / n_all for *_, gs in BOTTLENECKS]),
+            (f"Burden ({d_all / 1e6:,.0f} million DALYs)",
+             [float(st[st.genetics.isin(gs)].dalys.sum()) / d_all for *_, gs in BOTTLENECKS])]
     values = []
-    for i, (name, color, gs) in enumerate(BOTTLENECKS):
-        n, d = int(t.genetics.isin(gs).sum()), float(st[st.genetics.isin(gs)].dalys.sum())
-        for dy, share, fill, text in ((0.19, n / n_all, "white", f"{n / n_all:.0%} of diseases ({n:,})"),
-                                      (-0.19, d / d_all, color, f"{d / d_all:.0%} of DALYs ({d / 1e6:,.0f} M)")):
-            ax.barh(-i + dy, share * 100, height=0.34, color=fill, edgecolor=color, linewidth=0.75)
-            ax.text(share * 100 + 1, -i + dy, text, va="center", fontsize=journal.FLOOR)
-        values.append({"group": name, "diseases": n, "disease_share": n / n_all, "dalys": d, "daly_share": d / d_all})
-    ax.set_yticks([-i for i in range(len(BOTTLENECKS))], ["\n".join(textwrap.wrap(b[0], 40))
-                                                          for b in BOTTLENECKS])
-    ax.set_xlim(0, 90)
-    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    ax.set_xlabel(f"Share of {n_all:,} distinct diseases (open) and of {d_all / 1e6:,.0f} million DALYs (filled)")
+    for i, (label, shares) in enumerate(bars):
+        left = 0.0
+        for (name, color, _), w in zip(BOTTLENECKS, shares):
+            ax.barh(-i, w, left=left, height=0.6, color=color, linewidth=0.5, edgecolor="white")
+            if w >= 0.04:
+                ax.text(left + w / 2, -i, f"{w:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
+                        color="white" if color in (journal.VERMILION, journal.PURPLE, journal.GREEN) else journal.INK)
+            values.append({"bar": label, "group": name, "share": w})
+            left += w
+    ax.set_yticks([0, -1], [label for label, _ in bars])
+    ax.set_xlim(0, 1)
+    ax.set_ylim(-1.5, 0.5)
+    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    ax.legend(handles=[matplotlib.patches.Patch(color=c, label=n) for n, c, _ in BOTTLENECKS], loc="upper left",
+              bbox_to_anchor=(0, -0.22), ncols=2, fontsize=journal.FLOOR, handlelength=1.0)
     bare_y(ax)
     return pd.DataFrame(values)
 
@@ -541,8 +555,8 @@ def bottleneck_status_panel(ax) -> pd.DataFrame:
 @styled
 def fig4():
     """What remains, by what limits it: (a) bottleneck_share_panel, (b) bottleneck_status_panel."""
-    fig = new(120)
-    p = panels(fig, [["a"], ["b"]], height_ratios=[1, 1.1])
+    fig = new(105)
+    p = panels(fig, [["a"], ["b"]], height_ratios=[0.55, 1.1])
     parts = {"a": bottleneck_share_panel(p["a"].subplots()), "b": bottleneck_status_panel(p["b"].subplots())}
     save(fig, 4, parts)
 
