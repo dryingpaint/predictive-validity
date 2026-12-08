@@ -167,13 +167,51 @@ def class_stops_panel(ax) -> pd.DataFrame:
     return pd.DataFrame(values)
 
 
+def phase_stops_panel(ax) -> pd.DataFrame:
+    """The stops of each phase as one 100% bar by cause (report.stop_causes numbers.json by_phase), in the order and
+    colours of class_stops_panel's families (CAUSE_FAMILY_COLORS), shares in the segments and stops at right."""
+    n = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))["by_phase"]
+    names = {k: label for k, label, *_ in figures.DRILL[0][2]}
+    segments = [(k, names[k], color, k == "unknown") for k, color in CAUSE_FAMILY_COLORS.items()]
+    values = []
+    for i, phase in enumerate(("1", "2", "3")):
+        stops, left = n[phase]["stops"], 0.0
+        for k, _, color, hatched in segments:
+            k_n = n[phase]["shown"][k]["n"]
+            w = k_n / stops * 100
+            ax.barh(-i, w, left=left, height=0.7, color=color, hatch="////" if hatched else None,
+                    edgecolor="white" if hatched else color, linewidth=0)
+            if w >= 6:
+                ax.text(left + w / 2, -i, f"{w:.0f}%", ha="center", va="center", fontsize=journal.FLOOR,
+                        color="white" if color in DARK_SEGMENTS else journal.INK)
+            values.append({"phase": int(phase), "cause": k, "stops": k_n, "share": k_n / stops})
+            left += w
+        ax.text(101, -i, f"{stops:,}", va="center", fontsize=journal.FLOOR)
+    ax.set_yticks([0, -1, -2], ["Phase 1", "Phase 2", "Phase 3"])
+    ax.set_xlim(0, 100)
+    ax.set_ylim(-2.5, 0.5)
+    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    ax.set_title("Every stop by phase (stops at right)", loc="left", fontsize=journal.BASE, fontweight="bold")
+    ax.legend(handles=[matplotlib.patches.Patch(facecolor=color, hatch="////" if hatched else None,
+                                                edgecolor="white" if hatched else color, label=label)
+                       for _, label, color, hatched in segments],
+              loc="upper left", bbox_to_anchor=(0, -0.32), ncols=len(segments), fontsize=journal.FLOOR,
+              handlelength=1.0, frameon=False)
+    bare_y(ax)
+    return pd.DataFrame(values)
+
+
 @styled
 def fig1():
-    """Why programs fail: (a) the stop drill-down (figures.drill_panel), its scientific causes also given as shares of
-    all stops (OF_ALL); (b) every stop of each disease class by failure mode (class_stops_panel)."""
-    fig = new(175)
-    p = panels(fig, [["a"], ["b"]], height_ratios=[1, 0.85])
-    parts = {"a": figures.drill_panel(p["a"].subplots(), OF_ALL), "b": class_stops_panel(p["b"].subplots())}
+    """Why programs fail: (a) every stop of each phase by cause (phase_stops_panel), then the Phase 2 and 3 stop
+    drill-down (figures.drill_panel), its scientific causes also given as shares of all stops (OF_ALL); (b) every
+    stop of each disease class by failure mode (class_stops_panel)."""
+    fig = new(215)
+    p = panels(fig, [["a"], ["b"]], height_ratios=[1.3, 0.85])
+    top, drill = p["a"].subplots(2, 1, height_ratios=[0.3, 1])
+    parts = {"a": pd.concat([phase_stops_panel(top).assign(bar="by_phase"), figures.drill_panel(drill, OF_ALL)],
+                            ignore_index=True),
+             "b": class_stops_panel(p["b"].subplots())}
     save(fig, 1, parts)
 
 

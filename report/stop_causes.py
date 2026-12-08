@@ -20,7 +20,7 @@ from sklearn.metrics import cohen_kappa_score
 from pipeline import llm
 from pipeline.stop_causes import NOT_A_STOP, VALIDATE_METHOD
 from pipeline.stops import CAUSE, CAUSES, COMPANY_ENDED, DISCONTINUED, FATES, REGISTRY_CAUSE, SUBCAUSES, keys
-from report import frame
+from report import frame, section1
 from report.engaged_modes import ENGAGED_MODES, GROUP_OF, GROUPS, NOT_CAUSAL_BASES, engaged_modes
 from report.windows import RECENT, SECTION1, SECTION1_PERIODS
 from report.section3 import jsonable
@@ -75,16 +75,28 @@ SUBCAUSE_NAMES = {
 
 
 def load() -> pd.DataFrame:
-    d = frame.query("""SELECT c.*, s.phase_entry, s.drug_continued_elsewhere, s.sponsor_active_after
-                       FROM preclin.stop c JOIN preclin.stop_signal s USING (moiety_id, mondo_id, phase)""")
+    d = frame.query("""SELECT c.*, s.phase_entry, s.drug_continued_elsewhere, s.sponsor_active_after,
+                              n.outcome AS continuation, n.on_date AS continued_on
+                       FROM preclin.stop c JOIN preclin.stop_signal s USING (moiety_id, mondo_id, phase)
+                       LEFT JOIN preclin.stop_continuation n USING (moiety_id, mondo_id, phase)""")
     d["key"] = keys(d)
     d["phase_entry"] = pd.to_datetime(d.phase_entry)
     d["headline"] = within(d, SECTION1) & d.phase.isin(MAIN_PHASES)
     d["recorded_cause"] = d.registry_reason.map(REGISTRY_CAUSE).map(CAUSE).fillna("unknown")
     d["likely"] = d.guess.where(d.cause.eq("unknown") & d.guess.notna(), d.cause)
-    d["shown"] = d.likely.where(~d.likely.isin(NOT_A_STOP))
+    d["shown"] = d.likely.where(~d.likely.isin(NOT_A_STOP), "unknown").where(~left_out(d))
     d["subcause"] = d.subcause.where(~d.cause.isin(list(SUBCAUSES)) | d.subcause.notna(), "not_stated")
     return d
+
+
+def left_out(d: pd.DataFrame) -> pd.Series:
+    """The stops Section 1 does not count as stops (section1.traced): not a development program, or development went
+    on to a later phase or is still going on. A stop tracing found went on and then went quiet stays a stop, of
+    unknown cause, as does one only guessed not to have stopped."""
+    snap = frame.snapshot()
+    went_on = [c == "not_stopped" and section1.continued(o, pd.Timestamp(on) if pd.notna(on) else None, e, snap)
+               is not None for c, o, on, e in zip(d.cause, d.continuation, d.continued_on, d.phase_entry)]
+    return d.cause.eq("not_a_program") | pd.Series(went_on, index=d.index)
 
 
 def within(d: pd.DataFrame, window) -> pd.Series:
