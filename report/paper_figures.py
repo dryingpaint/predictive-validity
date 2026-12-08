@@ -520,21 +520,31 @@ FAMILY_LABELS = {"target_lof_genetics": "People lacking a working copy of the ta
                  "biochemical_assay": "Biochemical or binding assay"}
 
 
-def family_rates(seed: int = figures.ATLAS_SEED) -> pd.DataFrame:
-    """Per atlas model family (lessons families.csv) under its kind (figures.ATLAS_KIND), the compared efficacy
-    predictions that the drug would work and how many held, with a 95% interval from resampling disease-mechanism
-    pairs, as figures.kind_rates does per kind; a kind's families sum to the kind."""
+def held_rate(g: pd.DataFrame, rng) -> tuple[int, int, float, float]:
+    """Predictions that held and compared in g (columns slug, held), with a 95% interval from resampling
+    disease-mechanism pairs (slugs), as figures.kind_rates does."""
+    by = g.groupby("slug").held.agg(["sum", "size"])
+    draws = rng.integers(0, len(by), size=(figures.ATLAS_BOOT, len(by)))
+    share = by["sum"].to_numpy()[draws].sum(axis=1) / by["size"].to_numpy()[draws].sum(axis=1)
+    return int(g.held.sum()), len(g), float(np.quantile(share, 0.025)), float(np.quantile(share, 0.975))
+
+
+def efficacy_tracks() -> pd.DataFrame:
+    """Compared atlas efficacy predictions that the drug would work (lessons families.csv), one row per model, with its
+    kind (figures.ATLAS_KIND) and whether it held."""
     f = pd.read_csv(os.path.join(figures.ATLAS, "families.csv"))
     f = f[f.question.eq("efficacy") & f.final.isin(["same", "contra"]) & f.pred.eq("yes")]
-    f = f.assign(kind=f.family.map(figures.ATLAS_KIND), held=f.final.eq("same"))
+    return f.assign(kind=f.family.map(figures.ATLAS_KIND), held=f.final.eq("same"))
+
+
+def family_rates(seed: int = figures.ATLAS_SEED) -> pd.DataFrame:
+    """Per atlas model family under its kind (figures.ATLAS_KIND), the compared efficacy predictions that the drug
+    would work and how many held, with a 95% interval (held_rate); a kind's families sum to the kind."""
     rng = np.random.default_rng(seed)
     rows = []
-    for (kind, family), g in f.groupby(["kind", "family"]):
-        by = g.groupby("slug").held.agg(["sum", "size"])
-        draws = rng.integers(0, len(by), size=(figures.ATLAS_BOOT, len(by)))
-        share = by["sum"].to_numpy()[draws].sum(axis=1) / by["size"].to_numpy()[draws].sum(axis=1)
-        rows.append({"kind": kind, "family": family, "matched": int(g.held.sum()), "n": len(g),
-                     "lo": float(np.quantile(share, 0.025)), "hi": float(np.quantile(share, 0.975))})
+    for (kind, family), g in efficacy_tracks().groupby(["kind", "family"]):
+        k, n, lo, hi = held_rate(g, rng)
+        rows.append({"kind": kind, "family": family, "matched": k, "n": n, "lo": lo, "hi": hi})
     return pd.DataFrame(rows)
 
 
@@ -591,13 +601,69 @@ def model_family_column(ax) -> pd.DataFrame:
     return pd.DataFrame(values)
 
 
+# Disease areas of Fig. 3b (atlas glance.csv area), the rest pooled; model families with fewer predictions in an area
+# than MIN_AREA_FAMILY are left out of its rows but counted in its total
+FIG3_AREAS = [("Oncology", ("oncology",)),
+              ("Immunology and inflammation", ("autoimmune", "respiratory", "allergy", "gastroenterology")),
+              ("Neuroscience", ("neurology", "psychiatry")),
+              ("Every other area", None)]
+MIN_AREA_FAMILY = 5
+
+
+def area_family_column(ax) -> pd.DataFrame:
+    """The predictions of model_family_column by disease area (FIG3_AREAS): each area's share that held (filled), then
+    the model families it relied on (open, at least MIN_AREA_FAMILY predictions), highest share first, each in its
+    kind's colour of Fig. 2, with 95% intervals (held_rate)."""
+    kinds = figures.kind_rates()
+    shown = set(kinds[kinds.n.ge(figures.MIN_KIND_TRACKS)].index) & {o for _, origins in ORIGIN_ROWS for o in origins}
+    f = efficacy_tracks()
+    f = f[f.kind.isin(shown)].merge(pd.read_csv(figures.GLANCE)[["slug", "area"]].drop_duplicates(), on="slug")
+    group_of = {o: title for title, origins in ORIGIN_ROWS for o in origins}
+    names = {**family_names(), **FAMILY_LABELS}
+    named = {a for _, areas in FIG3_AREAS if areas for a in areas}
+    rng = np.random.default_rng(figures.ATLAS_SEED)
+    lines, y = [], 0.0
+    for title, areas in FIG3_AREAS:
+        g = f[f.area.isin(areas)] if areas else f[~f.area.isin(named)]
+        lines.append((y, title, *held_rate(g, rng), journal.INK, True))
+        y -= 1
+        fams = [(h.held.mean(), len(h), fam, h) for fam, h in g.groupby("family") if len(h) >= MIN_AREA_FAMILY]
+        for _, _, fam, h in sorted(fams, key=lambda x: (-x[0], -x[1])):
+            lines.append((y, names.get(fam, fam), *held_rate(h, rng), GROUP_COLORS[group_of[h.kind.iloc[0]]], False))
+            y -= 1
+        y -= 0.5
+    values = []
+    for yy, label, k, n, lo, hi, color, pooled in lines:
+        if pooled and yy != 0:
+            ax.axhline(yy + 0.75, color=journal.LIGHT, linewidth=0.5, zorder=0)
+        ax.text(-0.04 if pooled else -0.07, yy, label, transform=ax.get_yaxis_transform(), ha="right", va="center",
+                fontsize=journal.BASE if pooled else journal.FLOOR, fontweight="bold" if pooled else "normal",
+                color=journal.INK if pooled else "#404040")
+        ax.plot([lo * 100, hi * 100], [yy, yy], color=color, linewidth=1.0 if pooled else 0.7)
+        ax.plot(k / n * 100, yy, "o", markersize=4.2 if pooled else 3.2, color=color,
+                markerfacecolor=color if pooled else "white", markeredgewidth=0.8, clip_on=False, zorder=3)
+        ax.text(103, yy, f"{k} of {n}", va="center", fontsize=journal.FLOOR)
+        values.append({"level": "area" if pooled else "family", "row": label, "held": k, "predictions": n,
+                       "lo": lo, "hi": hi})
+    ax.set_ylim(lines[-1][0] - 0.7, 0.7)
+    ax.set_yticks([])
+    ax.spines["left"].set_visible(False)
+    ax.set_xlim(0, 100)
+    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    ax.set_xlabel("Positive efficacy predictions that held in patients")
+    return pd.DataFrame(values)
+
+
 @styled
 def fig3():
-    """What model systems predicted: the share of positive predictions that held, by kind and model family in the
-    order and colours of Fig. 2 (model_family_column)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 135 * journal.MM))
-    a = fig.add_axes((0.36, 0.1, 0.47, 0.88))
-    save(fig, 3, {"a": model_family_column(a)})
+    """What model systems predicted: the share of positive predictions that held (a) by kind and model family in the
+    order and colours of Fig. 2 (model_family_column) and (b) by disease area (area_family_column)."""
+    fig = plt.figure(figsize=(journal.DOUBLE, 235 * journal.MM))
+    a = fig.add_axes((0.36, 0.45, 0.47, 0.54))
+    b = fig.add_axes((0.36, 0.04, 0.47, 0.35))
+    fig.text(0.005, 0.995, "a", fontsize=journal.PANEL, fontweight="bold", va="top")
+    fig.text(0.005, 0.405, "b", fontsize=journal.PANEL, fontweight="bold", va="top")
+    save(fig, 3, {"a": model_family_column(a), "b": area_family_column(b)})
 
 
 @styled
