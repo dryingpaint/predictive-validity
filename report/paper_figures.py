@@ -452,7 +452,11 @@ ENTRY_GROUPS = [
     ("Tests it in another species", [("mouse_genetics", "Mouse genetics with the disease"),
                                      ("lit_animal_disease", "Drug improved an animal model"),
                                      ("lit_animal_healthy", "Exposure measured in healthy animals")]),
-    ("The drug itself", [("area_measured", "Binding measured before entry"), ("drug_like", "Drug-like chemistry"),
+    ("The drug itself", [("area_measured", "Binding measured before entry"),
+                         ("potent_100nm", "Binds its target at 100 nM or better"),
+                         ("potent_10nm", "Binds its target at 10 nM or better"),
+                         ("selective", "At least 10-fold selective (small molecules)"),
+                         ("drug_like", "Drug-like chemistry"),
                          ("approved_unrelated_only", "Drug approved only for unrelated diseases")]),
 ]
 ENTRY_LIM = (0.5, 4)
