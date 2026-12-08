@@ -17,6 +17,8 @@ for, its genetic architecture.
     python -m pipeline.disease_genetics classify   # LLM: genetic architecture of every MONDO disease (task
                                                    #   disease_genetic_cause; decisions only, read by
                                                    #   report.disease_landscape)
+    python -m pipeline.disease_genetics classes    # the class of every human MONDO disease, cancer, infectious and
+                                                   #   acquired included -> preclin.disease_class
 
 genes reads MONDO's has_material_basis_in_germline_mutation_in assertions: the curated single-gene cause of a
 monogenic disease, mostly from OMIM. MONDO makes them on the specific monogenic form (Parkinson disease 2, autosomal
@@ -521,6 +523,117 @@ def check_run(_args) -> None:
           {c: round(v["confirmed"], 2) for c, v in out["per_class"].items()})
 
 
+HUMAN_TERMS_SQL = """SELECT t.term_id AS mondo_id, t.label FROM preclin.ontology_term t
+               WHERE t.ontology = 'MONDO' AND NOT t.is_obsolete
+                 AND EXISTS (SELECT 1 FROM preclin.ontology_ancestor a WHERE a.ontology = 'MONDO'
+                             AND a.term_id = t.term_id AND a.ancestor_id = 'MONDO:0000001')
+                 AND NOT EXISTS (SELECT 1 FROM preclin.ontology_ancestor a WHERE a.ontology = 'MONDO'
+                                 AND a.term_id = t.term_id AND a.ancestor_id = %s)"""
+# Every class a human disease term takes in preclin.disease_class
+CLASS_OF_DISEASE = ["chromosomal", "monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown",
+            "complex_with_monogenic_forms", "complex", "acquired", "cancer", "infectious", "grouping", "unclassified"]
+# MONDO's chromosomal disorder (aneuploidies, deletions, duplications) and sex chromosome disorder of sex development,
+# which holds Turner syndrome outside the first
+CHROMOSOMAL_ROOTS = ("MONDO:0019040", "MONDO:0017975")
+ACQUIRED_GENOME = {"cancer": ("MONDO:0004992", "oncology"), "infectious": ("MONDO:0005550", "infectious_disease")}
+APART_SQL = """SELECT DISTINCT term_id AS mondo_id FROM preclin.ontology_ancestor
+               WHERE ontology = 'MONDO' AND ancestor_id = %s
+               UNION SELECT mondo_id FROM preclin.mondo_bio_area WHERE bio_area = %s"""
+# MONDO's autosomal dominant, autosomal recessive, X-linked and Y-linked diseases and its hereditary neoplastic
+# syndromes: a cancer under any of them is an inherited predisposition syndrome
+INHERITED_ROOTS = ("MONDO:0000426", "MONDO:0006025", "MONDO:0000425", "MONDO:0000428", "MONDO:0015356")
+DESCENDANTS_SQL = "SELECT ancestor_id AS mondo_id, term_id AS descendant FROM preclin.ontology_ancestor WHERE ontology = 'MONDO'"
+CURATED_SQL = """SELECT mondo_id, status, genes FROM preclin.curated_disease_genetics
+                 UNION ALL SELECT mondo_id, 'gene_known', ARRAY[symbol] FROM preclin.mondo_causal_gene"""
+
+
+COMMON = ("complex", "complex_with_monogenic_forms", "acquired")
+CHROMOSOMAL_SQL = """SELECT term_id AS mondo_id FROM preclin.ontology_ancestor
+                     WHERE ontology = 'MONDO' AND ancestor_id = ANY(%s)"""
+SUBSET_SQL = "SELECT mondo_id, subset FROM preclin.mondo_subset WHERE subset = ANY(%s)"
+GROUPING_SUBSETS = ("disease_grouping", "ordo_group_of_disorders")  # MONDO's marks of a category of diseases
+
+
+def curated_class(statuses: set[str], genes: set[str], subtype_genes: set[str], model: str | None) -> str | None:
+    """The class curated sources give a disease, or None where they say nothing. statuses and genes: the disease's
+    own curated records (CURATED_SQL); subtype_genes: the known genes of its MONDO subtypes. A known gene, its own
+    or its subtypes', makes it monogenic, or mendelian_heterogeneous with several genes, unless the model reads a
+    grouping term (it stays a grouping) or a common disease (its genes are rare monogenic forms). A record of a Mendelian form with the gene unknown
+    makes it mendelian_gene_unknown, unless the model reads a common or acquired disease: the record is then of a
+    rare familial form, not of the disease. A susceptibility alone makes it complex unless the model reads it as
+    another common or acquired class."""
+    known = genes if "gene_known" in statuses else subtype_genes
+    if known or "gene_known" in statuses:
+        if model == "grouping":
+            return "grouping"  # a category whose members have causal genes is still a category
+        if model in COMMON:
+            # a curated gene is a rare monogenic form of a common or acquired disease; a molecular-basis record with
+            # no gene leaves the model's class
+            return "complex_with_monogenic_forms" if known else model
+        if len(known) <= 1:
+            return "monogenic"
+        return model if model == "complex_with_monogenic_forms" else "mendelian_heterogeneous"
+    if "gene_unknown" in statuses:
+        return model if model in COMMON + ("grouping",) else "mendelian_gene_unknown"
+    if "susceptibility" in statuses:
+        return model if model in COMMON else "complex"
+    return None
+
+
+def disease_class(t: pd.DataFrame) -> pd.DataFrame:
+    """The class (CLASS_OF_DISEASE) of each term (t: mondo_id) and its basis: curated where OMIM, HPO, Orphanet or MONDO's causal genes
+    say anything about it or its subtypes (curated_class), else the class pipeline.disease_genetics classify gave it
+    (model)."""
+    acquired_genome = {c: set(frame.query(APART_SQL, args).mondo_id) for c, args in ACQUIRED_GENOME.items()}
+    inherited = set(frame.query(CHROMOSOMAL_SQL, (list(INHERITED_ROOTS),)).mondo_id)
+    groupings = set(frame.query(SUBSET_SQL, (list(GROUPING_SUBSETS),)).mondo_id)
+    chromosomal = set(frame.query(CHROMOSOMAL_SQL, (list(CHROMOSOMAL_ROOTS),)).mondo_id)
+    d = llm.latest_decisions(TASK.name, TASK.prompt_version)
+    model = {k: o["class"] for k, o in zip(d.key, d.parsed_output)}
+    c = frame.query(CURATED_SQL)
+    statuses = c.groupby("mondo_id").status.apply(set)
+    known = c[c.status.eq("gene_known")]
+    genes = known.groupby("mondo_id").genes.apply(lambda g: {x for gs in g for x in gs})
+    desc = frame.query(DESCENDANTS_SQL)
+    desc = desc[desc.descendant.isin(genes.index)]
+    subtype = desc.assign(g=desc.descendant.map(genes)).groupby("mondo_id").g.apply(
+        lambda gs: set().union(*gs))
+    out = []
+    for m in t.mondo_id:
+        if m in groupings:
+            out.append(("grouping", "curated"))
+            continue
+        if m in acquired_genome["cancer"] and m not in inherited:
+            out.append(("cancer", "curated"))
+            continue
+        if m in acquired_genome["infectious"]:
+            out.append(("infectious", "curated"))
+            continue
+        if m in chromosomal:
+            out.append(("chromosomal", "curated"))
+            continue
+        cur = curated_class(statuses.get(m, set()), genes.get(m, set()), subtype.get(m, set()), model.get(m))
+        if not cur and m in inherited and m not in model:  # an inherited cancer syndrome no curated gene names
+            cur = "mendelian_gene_unknown"
+        out.append((cur, "curated") if cur else (model.get(m, "unclassified"), "model" if m in model else "none"))
+    return pd.DataFrame(out, columns=["genetics", "basis"], index=t.index)
+
+CLASS_METHOD = "disease_class@v1"
+
+
+def classes(_args) -> None:
+    """preclin.disease_class: the class of every human MONDO disease term (disease_class), replacing the table."""
+    t = frame.query(HUMAN_TERMS_SQL, (NON_HUMAN_ROOT,))
+    t[["class", "basis"]] = disease_class(t)
+    release = frame.query("SELECT max(mondo_release) AS r FROM preclin.mondo_subset").r.iloc[0]
+    with llm.connect() as conn, conn.cursor() as cur:
+        cur.execute("DELETE FROM preclin.disease_class")
+        execute_values(cur, "INSERT INTO preclin.disease_class (mondo_id, class, basis, mondo_release, method_id) VALUES %s",
+                       [(m, c, b, release, CLASS_METHOD) for m, c, b in zip(t.mondo_id, t["class"], t.basis)])
+        conn.commit()
+    print(t["class"].value_counts().reindex(CLASS_OF_DISEASE, fill_value=0).to_string())
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(required=True)
@@ -532,6 +645,7 @@ def main() -> None:
     sub.add_parser("check-model").set_defaults(fn=check_model)
     sub.add_parser("check-registries").set_defaults(fn=check_registries)
     sub.add_parser("review-sheet").set_defaults(fn=review_sheet)
+    sub.add_parser("classes").set_defaults(fn=classes)
     args = ap.parse_args()
     args.fn(args)
 
