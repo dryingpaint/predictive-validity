@@ -1,39 +1,37 @@
-column,label,rr,lo,hi,programs_with,descriptive,panel,kind,matched,tracks,group,tiles
-g3,"Human genetics, any",2.5049492367114774,1.94707820068456,3.20856119065558,919.0,False,a,,,,,
-tier_rare_only,Rare variants only,2.6697156985336545,2.0348038151600676,3.4260620648715094,677.0,False,a,,,,,
-tier_common_only,Common variants only (GWAS),1.7594511823237915,1.0615046519050535,2.61883562107824,194.0,False,a,,,,,
-somatic,Tumour driver gene (cancer),2.0151649467210224,1.1574693767203743,3.448892661495838,1108.0,False,a,,,,,
-validated_at_entry,Drug approved for this or a close disease,2.034390235339963,1.6805275253063574,2.466537394849232,1436.0,False,a,,,,,
-observational_biomarker,Blood or imaging marker,1.8847217912080272,1.42949265149096,2.505966064070486,2749.0,True,a,,,,,
-expression,RNA change in diseased tissue,0.9504673851326738,0.6469353127983154,1.276452992579301,942.0,False,a,,,,,
-primary_cell_perturbation,Primary human cells,1.841800872187905,1.437977523021856,2.4100384775522654,2944.0,True,a,,,,,
-mouse_genetics,Mouse genetics with the disease,1.4467348549673305,1.118619446472996,1.8773670117776864,1580.0,False,a,,,,,
-lit_animal_disease,Drug improved an animal model,0.7413160673547231,0.6085429952497817,0.9070106932117924,4798.0,False,a,,,,,
-lit_animal_healthy,Exposure measured in healthy animals,0.6510382442338145,0.5461385932047287,0.7824023115053188,5529.0,False,a,,,,,
-area_measured,Binding measured before entry,1.3685042942746048,0.9889769622597936,1.7912065556657852,1720.0,False,a,,,,,
-drug_like,Drug-like chemistry,0.9833729247692018,0.72826201737595,1.3672376824207804,4768.0,False,a,,,,,
-approved_unrelated_only,Drug approved only for unrelated diseases,0.7022131264309994,0.5447819724540213,0.8966479673144445,2011.0,False,a,,,,,
-,,,0.46153846153846156,0.9333333333333333,,,b,human_genetics,10.0,14.0,,
-,,,0.047619047619047616,0.45454545454545453,,,b,clinical_observation,5.0,22.0,,
-,,,0.2173136645962733,0.6666666666666666,,,b,human_cell_perturbation,11.0,25.0,,
-,,,0.30434782608695654,0.7878787878787878,,,b,cell_line_perturbation,17.0,30.0,,
-,,,0.1,0.5714285714285714,,,b,mouse_genetics,5.0,17.0,,
-,,,0.20833333333333334,0.36764705882352944,,,b,animal_model_pharmacology,59.0,207.0,,
-,,,,,,,c,yes_definitive,,,All pairs,49.0
-,,,,,,,c,yes_early,,,All pairs,12.0
-,,,,,,,c,no_held,,,All pairs,11.0
-,,,,,,,c,contra,,,All pairs,39.0
-,,,,,,,c,retro,,,All pairs,24.0
-,,,,,,,c,untested,,,All pairs,31.0
-,,,,,,,c,yes_definitive,,,Approved drug in the class,39.0
-,,,,,,,c,yes_early,,,Approved drug in the class,0.0
-,,,,,,,c,no_held,,,Approved drug in the class,5.0
-,,,,,,,c,contra,,,Approved drug in the class,12.0
-,,,,,,,c,retro,,,Approved drug in the class,21.0
-,,,,,,,c,untested,,,Approved drug in the class,15.0
-,,,,,,,c,yes_definitive,,,No approved drug yet,10.0
-,,,,,,,c,yes_early,,,No approved drug yet,12.0
-,,,,,,,c,no_held,,,No approved drug yet,6.0
-,,,,,,,c,contra,,,No approved drug yet,27.0
-,,,,,,,c,retro,,,No approved drug yet,3.0
-,,,,,,,c,untested,,,No approved drug yet,16.0
+level,key,kind,held,predictions,lo,hi,panel,group,tiles
+kind,human_genetics,Tests causation in people,10.0,14.0,0.46153846153846156,0.9333333333333333,a,,
+family,target_lof_genetics,,8.0,10.0,0.5,1.0,a,,
+kind,clinical_observation,Tests causation in people,5.0,22.0,0.047619047619047616,0.45454545454545453,a,,
+family,allergen_challenge_human,,1.0,10.0,0.0,0.23076923076923078,a,,
+kind,human_cell_perturbation,Perturbs the target outside the patient,11.0,25.0,0.2173136645962733,0.6666666666666666,a,,
+family,patient_material_ex_vivo,,10.0,20.0,0.23809523809523808,0.75,a,,
+kind,cell_line_perturbation,Perturbs the target outside the patient,17.0,30.0,0.30434782608695654,0.7878787878787878,a,,
+family,cell_line_assay,,16.0,28.0,0.28,0.8064516129032258,a,,
+kind,mouse_genetics,Tests it in another species,5.0,17.0,0.1,0.5714285714285714,a,,
+family,target_knockout,,1.0,11.0,0.0,0.3333333333333333,a,,
+kind,animal_model_pharmacology,Tests it in another species,59.0,207.0,0.20833333333333334,0.36764705882352944,a,,
+family,inflammatory_disease_model,,9.0,59.0,0.059992537313432834,0.2692460317460316,a,,
+family,xenograft_cell_line,,17.0,42.0,0.23076923076923078,0.5778070175438594,a,,
+family,metabolic_disease_model,,12.0,23.0,0.2857142857142857,0.7619047619047619,a,,
+family,genetic_disease_model,,1.0,22.0,0.0,0.15,a,,
+family,xenograft_pdx,,6.0,20.0,0.055482456140350876,0.5790570175438591,a,,
+family,behaviour_cns_model,,0.0,15.0,0.0,0.0,a,,
+family,syngeneic_tumour,,6.0,10.0,0.23055555555555557,0.9092803030303019,a,,
+,,yes_definitive,,,,,b,All pairs,49.0
+,,yes_early,,,,,b,All pairs,12.0
+,,no_held,,,,,b,All pairs,11.0
+,,contra,,,,,b,All pairs,39.0
+,,retro,,,,,b,All pairs,24.0
+,,untested,,,,,b,All pairs,31.0
+,,yes_definitive,,,,,b,Approved drug in the class,39.0
+,,yes_early,,,,,b,Approved drug in the class,0.0
+,,no_held,,,,,b,Approved drug in the class,5.0
+,,contra,,,,,b,Approved drug in the class,12.0
+,,retro,,,,,b,Approved drug in the class,21.0
+,,untested,,,,,b,Approved drug in the class,15.0
+,,yes_definitive,,,,,b,No approved drug yet,10.0
+,,yes_early,,,,,b,No approved drug yet,12.0
+,,no_held,,,,,b,No approved drug yet,6.0
+,,contra,,,,,b,No approved drug yet,27.0
+,,retro,,,,,b,No approved drug yet,3.0
+,,untested,,,,,b,No approved drug yet,16.0

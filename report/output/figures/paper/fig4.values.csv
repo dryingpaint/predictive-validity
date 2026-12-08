@@ -1,21 +1,25 @@
-origin,condition_1,condition_2,condition_3,rr,lo,hi,panel,case,evidence,condition,outcome,what
-human_genetics,2.0,1.0,2.0,1.7838105915869673,1.3447418664196191,2.3662386857411386,a,,,,,
-tumour_genetics,2.0,1.0,2.0,1.8344893270436815,0.9985069768227116,3.370383151198262,a,,,,,
-clinical_observation,2.0,0.0,2.0,1.7429946097037872,1.1353203975190314,2.6759232161206117,a,,,,,
-observational_biomarker,0.0,1.0,0.0,0.7939483568946036,0.4963243512903759,1.2700444614027222,a,,,,,
-diseased_tissue,0.0,0.0,0.0,0.891140023130453,0.701519924021243,1.132014235993242,a,,,,,
-human_cell_perturbation,0.0,1.0,0.0,0.8624684704847064,0.5585122371822371,1.331845236432156,a,,,,,
-cell_line_perturbation,0.0,0.0,0.0,0.6559287654358572,0.3079947179106913,1.396915337525251,a,,,,,
-mouse_genetics,1.0,0.0,1.0,0.8754156818026054,0.5017070118513122,1.5274903436530796,a,,,,,
-animal_model_pharmacology,0.0,0.0,0.0,0.7427798110949385,0.5498067670605009,1.003483188684582,a,,,,,
-earlier_drug_other_disease,0.0,0.0,1.0,1.0520276504189503,0.760896279581514,1.4545506489461697,a,,,,,
-,,,,,,,b,"CFTR correctors, cystic fibrosis",Patient cells carrying F508del,1.0,held,Improved lung function
-,,,,,,,b,"Anti-NGF, interstitial cystitis",Chemically inflamed rodent bladder,1.0,failed,Larger trial stopped for futility
-,,,,,,,b,"BACE1 inhibitors, Alzheimer's disease",Transgenic APP mice; protective APP variant,1.0,failed,"Amyloid fell, cognition worsened"
-,,,,,,,b,"LOXL2, pulmonary fibrosis",Raised in scarred lung,1.0,failed,Failed
-,,,,,,,b,"Anti-IL-5, asthma",Blood eosinophil count selects patients,2.0,held,Failed unselected; succeeded once selected
-,,,,,,,b,"Nav1.7 blockers, inherited erythromelalgia",SCN9A gain-of-function carriers,2.0,held,Eased pain
-,,,,,,,b,"Nav1.7 blockers, common pain",No causal variant in these patients,2.0,failed,Failed
-,,,,,,,b,"PCSK9 inhibitors, hypercholesterolaemia",Loss-of-function variants lower LDL and risk,3.0,held,Approved
-,,,,,,,b,"Huntingtin lowering, Huntington's disease",Mouse models of the disease,3.0,split,Spinal antisense failed; striatal gene therapy slowed decline
-,,,,,,,b,"TrkA inhibition, osteoarthritis pain",Rat pain models; people lacking NTRK1,3.0,split,Systemic drug failed; drug given into the joint met its endpoint
+group,diseases,disease_share,dalys,daly_share,panel,status,share
+The cause is unknown,2009.0,0.13508606777837548,16805895.095661517,0.006206688348528565,a,,
+"Target known, the drug is the limit",6865.0,0.46160570199031736,88484002.53301424,0.032678570491291886,a,,
+Choosing the target is the limit,3397.0,0.22841581495427649,1605414191.2149136,0.5929053762657559,a,,
+"Target in a tumour or pathogen, resistance is the limit",2601.0,0.17489241527703067,997003170.1564106,0.36820936489442363,a,,
+All diseases,,,559259895.3793322,,b,Never tried,0.2065437072343913
+All diseases,,,569947961.9154881,,b,"Tried, none approved",0.21049098273865066
+All diseases,,,1281095119.4898143,,b,FDA-approved drug,0.47312910774665623
+All diseases,,,297404282.21536535,,b,Solved,0.10983620228030173
+The cause is unknown,,,16687084.6525954,,b,Never tried,0.9929304305191821
+The cause is unknown,,,52151.266233612274,,b,"Tried, none approved",0.0031031531457717627
+The cause is unknown,,,66659.17683250415,,b,FDA-approved drug,0.003966416335046169
+The cause is unknown,,,0.0,,b,Solved,0.0
+"Target known, the drug is the limit",,,60467121.20029814,,b,Never tried,0.6833678345160444
+"Target known, the drug is the limit",,,10135939.88339554,,b,"Tried, none approved",0.11455110068753638
+"Target known, the drug is the limit",,,12778891.488556191,,b,FDA-approved drug,0.14442035987000318
+"Target known, the drug is the limit",,,5102049.960764377,,b,Solved,0.057660704926415965
+Choosing the target is the limit,,,366814800.5315856,,b,Never tried,0.22848608324185474
+Choosing the target is the limit,,,344979278.28121436,,b,"Tried, none approved",0.2148849064428338
+Choosing the target is the limit,,,603299886.7675127,,b,FDA-approved drug,0.3757908021922738
+Choosing the target is the limit,,,290320225.634601,,b,Solved,0.18083820812303786
+"Target in a tumour or pathogen, resistance is the limit",,,115290888.99485305,,b,Never tried,0.11563743471022879
+"Target in a tumour or pathogen, resistance is the limit",,,214780592.48464462,,b,"Tried, none approved",0.2154261881142762
+"Target in a tumour or pathogen, resistance is the limit",,,664949682.0569129,,b,FDA-approved drug,0.666948412965021
+"Target in a tumour or pathogen, resistance is the limit",,,1982006.62,,b,Solved,0.001987964210473936
