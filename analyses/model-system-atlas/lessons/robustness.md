@@ -2,7 +2,7 @@
 
 ## Engagement held, by class outcome
 
-Engagement headline matched in 37 of 78 approved classes and 41 of 88 never-approved classes (Fisher p = 1.00). Among the 78 tiles with engagement held, efficacy was contradicted in 19 of 41 never-approved and 2 of 37 approved classes.
+Engagement headline matched in 43 of 92 approved classes and 35 of 74 never-approved classes (Fisher p = 1.00). Among the 78 tiles with engagement held, efficacy was contradicted in 17 of 35 never-approved and 4 of 43 approved classes.
 
 ## Efficacy contradicted among tiles with engagement held, by readout tier (Wilson 95 %)
 

@@ -10,8 +10,6 @@ For development programs that entered a phase in 2008–2019 and were developed 
 
 ### By disease area and modality
 
-![Likelihood of approval by disease area](report/output/figures/loa_by_area.png)
-
-![Likelihood of approval by modality](report/output/figures/loa_by_modality.png)
+![Likelihood of approval from Phase 1 by disease area (a) and by modality (b)](report/output/figures/approval_likelihood.png)
 
 {{SECTION1_STRATA}}

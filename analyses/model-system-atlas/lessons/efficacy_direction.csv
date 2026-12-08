@@ -224,7 +224,7 @@ malignant-pancreatic-neoplasm-map2k1-2-inhibitors,,pdac-xenograft-pdx / refameti
 malignant-pancreatic-neoplasm-map2k1-2-inhibitors,,pdac-xenograft-pdx / trametinib / oral,yes
 mantle-cell-lymphoma-btk-inhibitors,,canine-spontaneous-bnhl / ibrutinib / oral,yes
 mantle-cell-lymphoma-cd19-directed-depleters,cell therapy,murine-cd19-car-syngeneic / brexucabtagene autoleucel / iv,yes
-melanoma-braf-inhibitors,,braf-mutant-vs-wildtype-cell-panel / vemurafenib / oral,no
+melanoma-braf-inhibitors,,braf-mutant-vs-wildtype-cell-panel / vemurafenib / oral,yes
 melanoma-braf-inhibitors,,braf-v600e-cell-xenograft / vemurafenib / oral,yes
 melanoma-braf-inhibitors,,vemurafenib-resistant-xenograft-intermittent / dabrafenib / oral,yes
 melanoma-braf-inhibitors,,vemurafenib-resistant-xenograft-intermittent / vemurafenib / oral,yes
@@ -249,7 +249,7 @@ non-small-cell-lung-carcinoma-anti-ctla4-antibodies,,syngeneic-mouse-surrogate-c
 non-small-cell-lung-carcinoma-anti-igf1r-antibodies,,a549-xenograft-anti-igf1r / dalotuzumab / iv,yes
 non-small-cell-lung-carcinoma-anti-igf1r-antibodies,,a549-xenograft-anti-igf1r / teprotumumab / iv,yes
 non-small-cell-lung-carcinoma-anti-igf1r-antibodies,,r1507-nsclc-cell-line-panel / teprotumumab / iv,yes
-non-small-cell-lung-carcinoma-anti-pdcd1-antibodies,,nsg-mc38-allogeneic-ctl / toripalimab / iv,no
+non-small-cell-lung-carcinoma-anti-pdcd1-antibodies,,nsg-mc38-allogeneic-ctl / toripalimab / iv,yes
 non-small-cell-lung-carcinoma-egfr-inhibitors,,egfr-ex20ins-bafs-pdx / mobocertinib / oral,yes
 non-small-cell-lung-carcinoma-egfr-inhibitors,,egfrm-t790m-xenograft-transgenic / osimertinib / oral,yes
 non-small-cell-lung-carcinoma-egfr-inhibitors,,lung-cancer-organoid-dst / osimertinib / oral,yes
@@ -344,7 +344,7 @@ systemic-lupus-erythematosus-btk-inhibitors,,nzbw-lupus-mouse / fenebrutinib / o
 type-1-diabetes-mellitus-slc5a2-inhibitors,,stz-rat / dapagliflozin / oral,yes
 type-1-diabetes-mellitus-slc5a2-inhibitors,,stz-rat / empagliflozin / oral,yes
 type-1-diabetes-mellitus-slc5a2-inhibitors,,stz-rat / ipragliflozin / oral,yes
-type-2-diabetes-mellitus-ccr2-antagonists,,dio-dbdb-mouse-ccr2-antagonist / jnj-41443532 / oral,no
+type-2-diabetes-mellitus-ccr2-antagonists,,dio-dbdb-mouse-ccr2-antagonist / jnj-41443532 / oral,yes
 type-2-diabetes-mellitus-gcgr-antagonists,,gcgr-ko-mouse / class / oral,yes
 type-2-diabetes-mellitus-gcgr-glp1r-agonists,,human-glp1-glucagon-coinfusion / cotadutide / sc,yes
 type-2-diabetes-mellitus-gck-activators,,gck-human-genetics / cadisegliatin / oral,yes
