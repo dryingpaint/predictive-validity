@@ -361,19 +361,24 @@ def family_names() -> dict[str, str]:
     return {f: names[1] for f, names in module.FAMILIES.items()}
 
 
-OTHER_FAMILY = "other"  # a kind's families with fewer than figures.MIN_KIND_TRACKS compared predictions, pooled
+# Plain names for the model families whose atlas short names are jargon
+FAMILY_LABELS = {"target_lof_genetics": "People lacking a working copy of the target",
+                 "pharmacogenetic_stratification": "Patients grouped by genotype",
+                 "cross_indication": "The drug's effect in another disease",
+                 "pharmacological_challenge_human": "Drug challenge in people",
+                 "organ_pharmacology_animal": "Evoked organ response in animals",
+                 "gemm_tumour": "Engineered mouse tumour",
+                 "infected_or_chimeric_liver": "Infected or human-liver animal",
+                 "biochemical_assay": "Biochemical or binding assay"}
 
 
 def family_rates(seed: int = figures.ATLAS_SEED) -> pd.DataFrame:
     """Per atlas model family (lessons families.csv) under its kind (figures.ATLAS_KIND), the compared efficacy
     predictions that the drug would work and how many held, with a 95% interval from resampling disease-mechanism
-    pairs, as figures.kind_rates does per kind. A kind's families with fewer than figures.MIN_KIND_TRACKS such
-    predictions are pooled as OTHER_FAMILY, so a kind's families sum to the kind."""
+    pairs, as figures.kind_rates does per kind; a kind's families sum to the kind."""
     f = pd.read_csv(os.path.join(figures.ATLAS, "families.csv"))
     f = f[f.question.eq("efficacy") & f.final.isin(["same", "contra"]) & f.pred.eq("yes")]
     f = f.assign(kind=f.family.map(figures.ATLAS_KIND), held=f.final.eq("same"))
-    small = f.groupby(["kind", "family"]).family.transform("size").lt(figures.MIN_KIND_TRACKS)
-    f = f.assign(family=f.family.where(~small, OTHER_FAMILY))
     rng = np.random.default_rng(seed)
     rows = []
     for (kind, family), g in f.groupby(["kind", "family"]):
@@ -388,12 +393,12 @@ def family_rates(seed: int = figures.ATLAS_SEED) -> pd.DataFrame:
 def model_family_column(ax) -> pd.DataFrame:
     """Each kind of Fig. 2 with at least figures.MIN_KIND_TRACKS compared predictions that the drug would work, in
     Fig. 2's order and colours: the share that held across all its models (figures.kind_rates, bold), then the same
-    predictions split by model family (family_rates), smaller families pooled as "Other models" so the rows beneath a
-    kind sum to it, each with its 95% interval."""
+    predictions split by every model family (family_rates), so the rows beneath a kind sum to it, each with its 95%
+    interval."""
     kinds = figures.kind_rates()
     kinds = kinds[kinds.n.ge(figures.MIN_KIND_TRACKS)]
     fams = family_rates()
-    names = {**family_names(), OTHER_FAMILY: "Other models"}
+    names = {**family_names(), **FAMILY_LABELS}
     group_of = {o: title for title, origins in ORIGIN_ROWS for o in origins}
     lines, y = [], 0.0
     for title, origins in ORIGIN_ROWS:
@@ -403,10 +408,7 @@ def model_family_column(ax) -> pd.DataFrame:
             r = kinds.loc[kind]
             lines.append((y, ROW_NAMES.get(kind, kind), r.matched, r.n, r.lo, r.hi, GROUP_COLORS[title], True, kind))
             y -= 1
-            members = fams[fams.kind.eq(kind)]
-            members = members.assign(last=members.family.eq(OTHER_FAMILY)).sort_values(["last", "n"],
-                                                                                      ascending=[True, False])
-            for fr in members.itertuples():
+            for fr in fams[fams.kind.eq(kind)].sort_values("n", ascending=False).itertuples():
                 lines.append((y, names.get(fr.family, fr.family), fr.matched, fr.n, fr.lo, fr.hi,
                               GROUP_COLORS[title], False, fr.family))
                 y -= 1
@@ -417,7 +419,7 @@ def model_family_column(ax) -> pd.DataFrame:
                 fontweight="bold" if pooled else "normal", fontsize=journal.BASE if pooled else journal.FLOOR)
         ax.plot([lo * 100, hi * 100], [y, y], color=color, linewidth=1.0 if pooled else 0.7)
         ax.plot(k / n * 100, y, "o", markersize=4.2 if pooled else 3.2, color=color,
-                markerfacecolor=color if pooled else "white", markeredgewidth=0.8)
+                markerfacecolor=color if pooled else "white", markeredgewidth=0.8, clip_on=False, zorder=3)
         ax.text(103, y, f"{int(k)} of {int(n)}", va="center", fontsize=journal.FLOOR,
                 fontweight="bold" if pooled else "normal")
         values.append({"level": "kind" if pooled else "family", "key": key, "kind": group_of.get(key, ""),
@@ -435,11 +437,11 @@ def model_family_column(ax) -> pd.DataFrame:
 def fig3():
     """What model systems predicted: (a) the share of positive predictions that held, by kind and model family in the
     order and colours of Fig. 2 (model_family_column), (b) the atlas efficacy headlines (figures.atlas_headline_panel)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 175 * journal.MM))
-    a = fig.add_axes((0.33, 0.43, 0.5, 0.55))
-    b = fig.add_axes((0.2, 0.135, 0.62, 0.17))
+    fig = plt.figure(figsize=(journal.DOUBLE, 200 * journal.MM))
+    a = fig.add_axes((0.36, 0.4, 0.47, 0.585))
+    b = fig.add_axes((0.2, 0.12, 0.62, 0.15))
     fig.text(0.005, 0.995, "a", fontsize=journal.PANEL, fontweight="bold", va="top")
-    fig.text(0.005, 0.355, "b", fontsize=journal.PANEL, fontweight="bold", va="top")
+    fig.text(0.005, 0.32, "b", fontsize=journal.PANEL, fontweight="bold", va="top")
     parts = {"a": model_family_column(a), "b": figures.atlas_headline_panel(b)}
     b.get_legend().set_bbox_to_anchor((-0.1, -0.42))  # under the whole figure width, clear of the right edge
     save(fig, 3, parts)
