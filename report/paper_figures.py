@@ -179,7 +179,7 @@ def fig1():
 
 # Fig. 2 ------------------------------------------------------------------------------------------------------------
 
-# The rows of Fig. 2a-c, top to bottom: the origins of figures.FRAMEWORK_GROUPS under their headings, then the origin
+# The rows of Fig. 2a-b, top to bottom: the origins of figures.FRAMEWORK_GROUPS under their headings, then the origin
 # that is no evidence about the target
 ORIGIN_ROWS = [*figures.FRAMEWORK_GROUPS, ("No target hypothesis", ("phenotypic_screen",))]
 GROUP_COLORS = dict(zip([title for title, _ in ORIGIN_ROWS], [journal.BLACK, journal.ORANGE, journal.BLUE,
@@ -188,7 +188,7 @@ ROW_NAMES = {**figures.SHORT_NAMES, "phenotypic_screen": "Molecule found first"}
 
 
 def origin_rows(keep=None) -> list[tuple[float, str | None, str]]:
-    """(y, origin or None for a heading, label) for each line of Fig. 2a-d, or only for the origins in keep (and the
+    """(y, origin or None for a heading, label) for each line of Fig. 2a-b, or only for the origins in keep (and the
     headings over them) when given."""
     rows, y = [], 0.0
     for title, origins in ORIGIN_ROWS:
@@ -205,22 +205,13 @@ def origin_rows(keep=None) -> list[tuple[float, str | None, str]]:
     return rows
 
 
-# Each origin's evidence at clinical entry (report.evidence_analysis lines.csv column), for Fig. 2c
-ENTRY_OF_ORIGIN = {"human_genetics": "g3", "tumour_genetics": "somatic", "clinical_observation": "clinical_observation",
-                   "diseased_tissue": "expression", "observational_biomarker": "observational_biomarker",
-                   "human_cell_perturbation": "primary_cell_perturbation",
-                   "cell_line_perturbation": "cell_line_perturbation", "mouse_genetics": "mouse_genetics",
-                   "animal_model_pharmacology": "lit_animal_disease",
-                   "earlier_drug_other_disease": "approved_other_disease"}
-
-
-def ratio_mark(ax, y, v, lo, hi, color, square=False) -> None:
-    """A ratio on a log2 axis with its 95% interval: filled when the interval excludes 1, a square when descriptive."""
+def ratio_mark(ax, y, v, lo, hi, color) -> None:
+    """A ratio on a log2 axis with its 95% interval: filled when the interval excludes 1."""
     clear = lo > 1 or hi < 1
     ax.plot([np.log2(max(lo, figures.ROUTE_LIM[0])), np.log2(min(hi, figures.ROUTE_LIM[1]))], [y, y], color=color,
             linewidth=0.9)
-    ax.plot(np.log2(v), y, "s" if square else "o", markersize=3.6 if square else 4, color=color,
-            markerfacecolor=color if clear and not square else "white", markeredgewidth=0.8)
+    ax.plot(np.log2(v), y, "o", markersize=4, color=color, markerfacecolor=color if clear else "white",
+            markeredgewidth=0.8)
 
 
 def ratio_axis(ax, label: str) -> None:
@@ -280,21 +271,17 @@ def pathogen_rows(a, b, top: float, values: list) -> float:
     return y
 
 
-def origin_columns(a, b, c) -> pd.DataFrame:
-    """One row per origin across three aligned columns: (a) settled targets first proposed by it (report.target_origin
+def origin_columns(a, b) -> pd.DataFrame:
+    """One row per origin across two aligned columns: (a) settled targets first proposed by it (report.target_origin
     origin_counts); (b) the adjusted risk ratio of approval against targets chosen any other way (route_contrasts);
-    (c) the relative likelihood of approval for programs with the same kind of evidence in the year before entry
-    against programs without it (report.evidence_analysis lines.csv, ENTRY_OF_ORIGIN; literature-screen evidence as an
-    open square at its corrected estimate); then the pathogen targets of infectious disease on (a) and (b)
-    (pathogen_rows)."""
+    then the pathogen targets of infectious disease (pathogen_rows)."""
     counts = pd.read_csv(os.path.join(OUT, "target_origin", "origin_counts.csv")).set_index("origin")
     settled = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["origins"]["settled"]
     rr = pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts.csv"))
     rr = rr[rr.outcome.eq("approved")].set_index("route")
-    entry = pd.read_csv(os.path.join(OUT, "evidence_analysis", "lines.csv")).drop_duplicates("column").set_index("column")
     rows = origin_rows()
     values = []
-    for ax in (a, b, c):
+    for ax in (a, b):
         for y, origin, _ in rows:
             if origin is None and y != 0:
                 ax.axhline(y + 0.68, color=journal.LIGHT, linewidth=0.5, zorder=0)
@@ -314,12 +301,6 @@ def origin_columns(a, b, c) -> pd.DataFrame:
             r = rr.loc[origin]
             ratio_mark(b, y, r.rr, r.lo, r.hi, color)
             row.update(origin_rr=r.rr, origin_lo=r.lo, origin_hi=r.hi)
-        if origin in ENTRY_OF_ORIGIN:
-            r = entry.loc[ENTRY_OF_ORIGIN[origin]]
-            desc = pd.notna(r.rs_corr)
-            v, lo, hi = (r.rs_corr, r.rs_corr_lo, r.rs_corr_hi) if desc else (r.rs_rs, r.rs_rs_lo, r.rs_rs_hi)
-            ratio_mark(c, y, v, lo, hi, color, square=desc)
-            row.update(entry_column=ENTRY_OF_ORIGIN[origin], entry_rr=v, entry_lo=lo, entry_hi=hi, descriptive=desc)
         values.append(row)
     bottom = pathogen_rows(a, b, rows[-1][0] - 1.35, values)
     ylim = (bottom - 0.7, 0.7)
@@ -327,8 +308,7 @@ def origin_columns(a, b, c) -> pd.DataFrame:
     a.set_xticks([0, 300, 600])
     a.set_xlabel("Targets first proposed")
     ratio_axis(b, "When it first proposed the target\n(approval ratio)")
-    ratio_axis(c, "When it existed at clinical entry\n(approval ratio)")
-    for ax in (a, b, c):
+    for ax in (a, b):
         ax.set_ylim(*ylim)
         ax.set_yticks([])
         ax.spines["left"].set_visible(False)
@@ -374,7 +354,7 @@ def cumulative_panel(ax) -> pd.DataFrame:
     heading of ORIGIN_ROWS in its colour, human genetics drawn apart from the rest of its heading, each line labelled
     at its end with its total (report.target_origin origin_trend_by_year.csv)."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
-    t = t[t.origin.ne("curated_pathway")]  # left out of Fig. 2a-c too
+    t = t[t.origin.ne("curated_pathway")]  # left out of Fig. 2a-b too
     heading = {o: title for title, origins in ORIGIN_ROWS for o in origins}
     causal = ORIGIN_ROWS[0][0]
     others = "Tumour genetics or clinical observation"
@@ -408,22 +388,22 @@ def cumulative_panel(ax) -> pd.DataFrame:
 
 @styled
 def fig2():
-    """Where targets came from and how they fared: (a-c) one row per origin across aligned columns (origin_columns),
-    (d) cumulative new targets by year (cumulative_panel)."""
+    """Where targets came from and how they fared: (a, b) one row per origin across aligned columns (origin_columns),
+    (c) cumulative new targets by year (cumulative_panel)."""
     fig = plt.figure(figsize=(journal.DOUBLE, 215 * journal.MM))
     top, h = 0.955, 0.63
-    cols = [(0.27, 0.19), (0.5, 0.22), (0.76, 0.22)]
-    a, b, c = (fig.add_axes((x, top - h, w, h)) for x, w in cols)
-    d = fig.add_axes((0.08, 0.045, 0.56, 0.19))
-    for ax, text in ((a, "a"), (b, "b"), (c, "c")):
+    cols = [(0.27, 0.27), (0.62, 0.33)]
+    a, b = (fig.add_axes((x, top - h, w, h)) for x, w in cols)
+    c = fig.add_axes((0.08, 0.045, 0.56, 0.19))
+    for ax, text in ((a, "a"), (b, "b")):
         fig.text(ax.get_position().x0 - 0.01, 0.995, text, fontsize=journal.PANEL, fontweight="bold", va="top")
-    fig.text(0.005, 0.27, "d", fontsize=journal.PANEL, fontweight="bold", va="top")
-    save(fig, 2, {"a-c": origin_columns(a, b, c), "d": cumulative_panel(d)})
+    fig.text(0.005, 0.27, "c", fontsize=journal.PANEL, fontweight="bold", va="top")
+    save(fig, 2, {"a-b": origin_columns(a, b), "c": cumulative_panel(c)})
 
 
 # Fig. 3 ------------------------------------------------------------------------------------------------------------
 
-# Evidence at clinical entry (report.evidence_analysis lines.csv column), grouped as the origins are in Fig. 2b
+# Evidence at clinical entry (report.evidence_analysis lines.csv column), grouped as the origins are in Fig. 2a
 ENTRY_GROUPS = [
     ("Tests causation in people", [("g3", "Human genetics, any"), ("tier_rare_only", "Rare variants only"),
                                    ("tier_common_only", "Common variants only (GWAS)"), ("somatic", "Tumour driver gene (cancer)"),

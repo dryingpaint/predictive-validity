@@ -2,14 +2,14 @@
 the target was engaged and the disease did not respond, or something else.
 
     python -m pipeline.attribution literature   # PubMed: each entity's human pharmacology and its program diseases
-    python -m pipeline.attribution label        # LLM: three pillars and failure code of each stop
+    python -m pipeline.attribution label        # LLM: three pillars and failure code of each stop not yet labelled
     python -m pipeline.attribution check        # LLM: independent re-derivation on a seeded sample (stepwise prompt)
-    python -m pipeline.attribution search       # LLM with web search: Phase 2/3 programs the label left indeterminate
+    python -m pipeline.attribution search       # LLM with web search: programs the label left indeterminate, once each
 
 The cohort is every stop for efficacy or exposure (pipeline.stops.cohort): Section 1's
 suspensions for efficacy or for PK, dose or formulation, and stops with no usable registry
-reason that stop-cause inference traced there with a source, keyed by (entity, disease,
-phase); the program's trial that gave Section 1 its reason is the index trial. Each program's evidence bundle holds the
+reason that stop-cause inference traced there with a source or, without one, named the likely cause, keyed by
+(entity, disease, phase); the program's trial that gave Section 1 its reason is the index trial. Each program's evidence bundle holds the
 index trial (record, posted results, linked papers), the entity's other trials
 with their classified outcomes, results posted by its Phase 1 trials, its FDA
 approvals, other entities on the same primary target in the same or a related
@@ -464,7 +464,8 @@ preclin.pubmed_search. Results: preclin.moiety_publication, papers in public.pub
 ATTRIBUTION_METHOD = "efficacy_attribution@v1"
 ATTRIBUTION_DESCRIPTION = f"""Cohort: stops for efficacy or exposure (pipeline.stops.cohort): Section 1's suspensions for
 efficacy (sponsor-stated, or the primary endpoint missed) or for PK, dose or formulation, and stops with no usable
-registry reason that stop-cause inference traced there with a source, keyed by (entity, disease, phase); the trial
+registry reason that stop-cause inference traced there with a source or, without one, named the likely cause, keyed
+by (entity, disease, phase); the trial
 that gave Section 1 its reason is the index trial. Each program's
 bundle holds the index trial (record, classified outcome, primary outcomes, posted results up to {RESULTS_CHARS}
 characters, linked papers), up to {MAX_OTHER_TRIALS} other trials of the entity with classified outcomes, posted
@@ -487,7 +488,8 @@ def label(_args) -> None:
                           {"task": TASK.name, "prompt_version": TASK.prompt_version, "model": TASK.model,
                            "codes": CODES, "check_sample": CHECK_SAMPLE, "check_seed": CHECK_SEED})
         conn.commit()
-    items = bundles(cohort(stops()[0]))
+    eff = cohort(stops()[0])
+    items = bundles(eff[~eff.key.isin(set(decided(TASK.name).key))])
     run_id = llm.run(TASK, items)
     print(f"programs={len(items)} labelled={len(llm.decisions(run_id))} run={run_id}")
 
@@ -516,7 +518,8 @@ def search(_args) -> None:
     eff = cohort(stops()[0])
     eff = eff[eff.phase.isin(PHASES)]
     u = decided(TASK.name)
-    items = bundles(eff[eff.key.isin(set(u.key[u.primary_code.eq("U")]))])
+    todo = set(u.key[u.primary_code.eq("U")]) - set(decided(SEARCH_TASK.name).key)
+    items = bundles(eff[eff.key.isin(todo)])
     run_id = llm.run(SEARCH_TASK, items)
     out = llm.decisions(run_id)
     print(f"programs={len(items)} labelled={len(out)} decided={sum(o['primary_code'] != 'U' for _, _, o in out)} "

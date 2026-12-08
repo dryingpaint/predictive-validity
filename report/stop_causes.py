@@ -162,6 +162,8 @@ def drilldown(d: pd.DataFrame, h: pd.DataFrame | None = None, by_class: bool = T
     out = {"stops": int(len(shown)), "shown": distribution(shown, "shown", list(SHOWN)),
             "efficacy": {"stops": int(len(eff)), **distribution(kind.to_frame("k"), "k", DRILL_LEVELS)},
             "engaged": {"stops": int(len(engaged)), "traced": int(fates.notna().sum()),
+                        "engagement_borrowed": int(engaged.detail.eq("engagement_shown_in_other_trial").sum()),
+                        "guessed_efficacy": int(engaged.cause.eq("unknown").sum()),
                         **distribution(engaged, "mode", ENGAGED_MODES),
                         "of_all_stops": {m: float(engaged["mode"].eq(m).sum() / len(shown)) if len(shown) else None
                                          for m in ENGAGED_MODES},
