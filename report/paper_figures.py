@@ -85,7 +85,7 @@ def phase_panel(ax) -> pd.DataFrame:
 
 
 # The stop-drilldown segments whose share of all stops Fig. 1b carries: the scientific causes of an efficacy stop
-OF_ALL = frozenset({("engaged_groups", "not_causal"), ("engaged_groups", "causal"), ("efficacy", "not_engaged")})
+OF_ALL = frozenset({("engaged", "not_causal"), ("efficacy", "not_engaged")})
 
 
 @styled
@@ -393,8 +393,8 @@ def family_rates(seed: int = figures.ATLAS_SEED) -> pd.DataFrame:
 def model_family_column(ax) -> pd.DataFrame:
     """Each kind of Fig. 2 with at least figures.MIN_KIND_TRACKS compared predictions that the drug would work, in
     Fig. 2's order and colours: the share that held across all its models (figures.kind_rates, bold), then the same
-    predictions split by every model family (family_rates), so the rows beneath a kind sum to it, each with its 95%
-    interval."""
+    predictions split by every model family (family_rates), highest share first, so the rows beneath a kind sum to it,
+    each with its 95% interval."""
     kinds = figures.kind_rates()
     kinds = kinds[kinds.n.ge(figures.MIN_KIND_TRACKS)]
     fams = family_rates()
@@ -408,7 +408,9 @@ def model_family_column(ax) -> pd.DataFrame:
             r = kinds.loc[kind]
             lines.append((y, ROW_NAMES.get(kind, kind), r.matched, r.n, r.lo, r.hi, GROUP_COLORS[title], True, kind))
             y -= 1
-            for fr in fams[fams.kind.eq(kind)].sort_values("n", ascending=False).itertuples():
+            members = fams[fams.kind.eq(kind)]
+            members = members.assign(share=members.matched / members.n)
+            for fr in members.sort_values(["share", "n"], ascending=False).itertuples():
                 lines.append((y, names.get(fr.family, fr.family), fr.matched, fr.n, fr.lo, fr.hi,
                               GROUP_COLORS[title], False, fr.family))
                 y -= 1
