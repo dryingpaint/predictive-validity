@@ -8,17 +8,9 @@ For every target–disease pair whose first Phase 2 or 3 trial started in 2008�
 
 **Genetics' share of new targets rose, and its targets were among the most often approved.** Human genetics first proposed {{target_origin.trend.2008-11.human_genetics.share|pct0}} of the targets first tested in 2008–2011 and {{target_origin.trend.2016-19.human_genetics.share|pct0}} of those first tested in 2016–2019, while changes in diseased tissue and drug-like changes in animal disease models together held near half throughout. Within {{target_origin.trend.years|int}} years of first entry, {{target_origin.trend.all.human_genetics.approved_share|pct0}} of human-genetics targets had a drug approved for the disease, against {{target_origin.trend.all.diseased_tissue.approved_share|pct0}} of diseased-tissue targets and {{target_origin.trend.all.animal_model_pharmacology.approved_share|pct0}} of animal-model targets.
 
-![New targets each year by what first proposed them](report/output/figures/target_origin_trend.png)
+![Targets with an approved drug for the disease within six years by what first proposed them, and those approvals summed over the years the targets were first tested](report/output/figures/target_origin_yield.png)
 
-*Targets (the genes one drug acts on in a disease, counted once) by the year they were first tested in Phase 2 or 3, not already validated by an approved drug for the disease, whose origin is settled ({{target_origin.trend.all.targets|int}} in 2008–2019). Origins with fewer than 60 targets in all are left off.*
-
-![Targets that went on to an approved drug, summed over the years they were first tested](report/output/figures/target_origin_cumulative.png)
-
-*The same targets, counting those whose disease gained an FDA-approved drug acting on the target within {{target_origin.trend.years|int}} years of first entry, summed from 2008 by the year the target was first tested ({{target_origin.trend.all.approved|int}} in all). The slope is how many validated targets each year's new targets produced.*
-
-![Share of targets with an approved drug for the disease within six years, by what first proposed them](report/output/figures/target_origin_yield.png)
-
-*The same targets, 2008–2019 pooled: the share whose disease gained an FDA-approved drug acting on the target within {{target_origin.trend.years|int}} years of the target's first Phase 2 or 3 entry, with its 95% range. Every target has had the full {{target_origin.trend.years|int}} years.*
+*Targets (the genes one drug acts on in a disease, counted once) first tested in Phase 2 or 3 in 2008–2019, not already validated by an approved drug for the disease, whose origin is settled ({{target_origin.trend.all.targets|int}}). a, the share whose disease gained an FDA-approved drug acting on the target within {{target_origin.trend.years|int}} years of first entry, with its 95% range; every target has had the full {{target_origin.trend.years|int}} years. b, those approvals summed from 2008 by the year the target was first tested ({{target_origin.trend.all.approved|int}} in all); the slope is how many validated targets each year's new targets produced.*
 
 **Few targets were first proposed by genetics.** Genetics of any kind, inherited human variants, the tumour's own mutations or mouse genetics, first proposed {{target_origin.origins.genetic_share|pct0}} of settled targets. Most targets came from a change seen in diseased tissue ({{target_origin.origins.share.diseased_tissue|pct0}}), a drug-like change in an animal model of the disease ({{target_origin.origins.share.animal_model_pharmacology|pct0}}) or an earlier drug on the target approved for another disease ({{target_origin.origins.share.earlier_drug_other_disease|pct0}}), followed by clinical observation ({{target_origin.origins.share.clinical_observation|pct0}}) and work in primary human cells ({{target_origin.origins.share.human_cell_perturbation|pct0}}).
 
