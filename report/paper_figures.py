@@ -751,43 +751,6 @@ def supplementary_phases():
 
 
 @styled
-def supplementary_registered():
-    """Supplementary: per phase, the same stopped programs by the cause their ClinicalTrials.gov reason gives
-    (figures.REGISTERED) and by the cause after tracing (report.stop_causes programs.csv), in CAUSE_FAMILY_COLORS."""
-    n = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))
-    d = pd.read_csv(os.path.join(OUT, "stop_causes", "programs.csv"))
-    d = d[pd.to_datetime(d.phase_entry).dt.year.between(n["window"]["from"], n["window"]["to"]) & d.shown.notna()]
-    d = d.assign(registered=d.registry_reason.map(figures.REGISTERED))
-    fig, ax = journal.figure("double", 85 * journal.MM)
-    ticks, values = [], []
-    for k, phase in enumerate((1, 2, 3)):
-        p = d[d.phase.eq(phase)]
-        for j, (col, label) in enumerate((("registered", "As registered"), ("shown", "After tracing"))):
-            y = -k * 2.6 - j
-            left = 0.0
-            for cause, color in CAUSE_FAMILY_COLORS.items():
-                w = float((p[col] == cause).mean()) * 100
-                ax.barh(y, w, left=left, height=0.72, color=color, hatch="/////" if cause == "unknown" else None,
-                        edgecolor="white", linewidth=0.4)
-                if w >= 6:
-                    ax.text(left + w / 2, y, f"{w:.0f}", ha="center", va="center", fontsize=journal.FLOOR,
-                            color="white" if color in DARK_SEGMENTS else journal.INK)
-                values.append({"phase": phase, "basis": label, "cause": cause, "share": w / 100})
-                left += w
-            ticks.append((y, f"Phase {phase}, {label.lower()}" + (f" ({len(p):,})" if j == 0 else "")))
-    ax.set_yticks([y for y, _ in ticks], [lab for _, lab in ticks])
-    ax.set_xlim(0, 100)
-    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    ax.set_xlabel("Share of stopped programs that entered the phase in 2008 to 2019")
-    ax.legend(handles=[matplotlib.patches.Patch(facecolor=c, hatch="/////" if k == "unknown" else None,
-                                                edgecolor="white", label=figures.SHOWN[k])
-                       for k, c in CAUSE_FAMILY_COLORS.items()], loc="upper left", bbox_to_anchor=(0, -0.2),
-              ncols=3, fontsize=journal.FLOOR, handlelength=1.0)
-    bare_y(ax)
-    journal.save(fig, os.path.join(PAPER, "supplementary_registered"), pd.DataFrame(values))
-
-
-@styled
 def extended_burden_route():
     """Extended Data: the disease burden each route of target selection was tried in and led to approvals in
     (figures.burden_route_panel, without the evidence-available bars)."""
@@ -808,8 +771,7 @@ def supplementary_map():
 
 def main():
     for draw in (fig1, fig2, fig3, fig4, fig5, extended_entry, extended_six_year, extended_atlas,
-                 extended_burden_route, extended_target_role, supplementary_map, supplementary_phases,
-                 supplementary_registered):
+                 extended_burden_route, extended_target_role, supplementary_map, supplementary_phases):
         draw()
 
 
