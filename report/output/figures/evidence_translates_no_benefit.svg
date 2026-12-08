@@ -40,60 +40,60 @@ z
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="ma2c4a8f505" d="M 0 0 
-L 0 3 
-" style="stroke: #000000; stroke-width: 0.75"/>
+       <path id="m91080f381b" d="M 0 0 
+L 0 2.5 
+" style="stroke: #000000; stroke-width: 0.5"/>
       </defs>
       <g>
-       <use xlink:href="#ma2c4a8f505" x="259.370079" y="925.937008" style="stroke: #000000; stroke-width: 0.75"/>
+       <use xlink:href="#m91080f381b" x="259.370079" y="925.937008" style="stroke: #000000; stroke-width: 0.5"/>
       </g>
      </g>
      <g id="text_1">
-      <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="259.370079" y="939.187008" transform="rotate(-0 259.370079 939.187008)">0.25×</text>
+      <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="259.370079" y="937.187008" transform="rotate(-0 259.370079 937.187008)">0.25×</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use xlink:href="#ma2c4a8f505" x="300.869291" y="925.937008" style="stroke: #000000; stroke-width: 0.75"/>
+       <use xlink:href="#m91080f381b" x="300.869291" y="925.937008" style="stroke: #000000; stroke-width: 0.5"/>
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="300.869291" y="939.187008" transform="rotate(-0 300.869291 939.187008)">0.5×</text>
+      <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="300.869291" y="937.187008" transform="rotate(-0 300.869291 937.187008)">0.5×</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use xlink:href="#ma2c4a8f505" x="342.368504" y="925.937008" style="stroke: #000000; stroke-width: 0.75"/>
+       <use xlink:href="#m91080f381b" x="342.368504" y="925.937008" style="stroke: #000000; stroke-width: 0.5"/>
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="342.368504" y="939.187008" transform="rotate(-0 342.368504 939.187008)">1×</text>
+      <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="342.368504" y="937.187008" transform="rotate(-0 342.368504 937.187008)">1×</text>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use xlink:href="#ma2c4a8f505" x="383.867717" y="925.937008" style="stroke: #000000; stroke-width: 0.75"/>
+       <use xlink:href="#m91080f381b" x="383.867717" y="925.937008" style="stroke: #000000; stroke-width: 0.5"/>
       </g>
      </g>
      <g id="text_4">
-      <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="383.867717" y="939.187008" transform="rotate(-0 383.867717 939.187008)">2×</text>
+      <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="383.867717" y="937.187008" transform="rotate(-0 383.867717 937.187008)">2×</text>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_5">
       <g>
-       <use xlink:href="#ma2c4a8f505" x="425.366929" y="925.937008" style="stroke: #000000; stroke-width: 0.75"/>
+       <use xlink:href="#m91080f381b" x="425.366929" y="925.937008" style="stroke: #000000; stroke-width: 0.5"/>
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="425.366929" y="939.187008" transform="rotate(-0 425.366929 939.187008)">4×</text>
+      <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="425.366929" y="937.187008" transform="rotate(-0 425.366929 937.187008)">4×</text>
      </g>
     </g>
     <g id="text_6">
-     <text style="font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="342.368504" y="951.466305" transform="rotate(-0 342.368504 951.466305)">Approval with the evidence against without it, counting only efficacy stops where the drug engaged its target without benefit as failures</text>
+     <text style="font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle" x="342.368504" y="947.626461" transform="rotate(-0 342.368504 947.626461)">Approval with the evidence against without it, counting only efficacy stops where the drug engaged its target without benefit as failures</text>
     </g>
    </g>
    <g id="matplotlib.axis_2"/>
@@ -544,295 +544,295 @@ L 342.368504 31.748031
    <g id="patch_3">
     <path d="M 259.370079 925.937008 
 L 425.366929 925.937008 
-" style="fill: none; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_7">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="55.641984" transform="rotate(-0 428.686866 55.641984)">1.56× (1.35–1.80)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="55.096047" transform="rotate(-0 428.686866 55.096047)">1.56× (1.35–1.80)</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="74.186116" transform="rotate(-0 428.686866 74.186116)">1.78× (1.57–2.03)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="73.640178" transform="rotate(-0 428.686866 73.640178)">1.78× (1.57–2.03)</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="88.207288" transform="rotate(-0 428.686866 88.207288)">1.05× (0.69–1.41)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="87.661351" transform="rotate(-0 428.686866 87.661351)">1.05× (0.69–1.41)</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="106.75142" transform="rotate(-0 428.686866 106.75142)">1.32× (1.00–1.80)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="106.205482" transform="rotate(-0 428.686866 106.205482)">1.32× (1.00–1.80)</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="125.295551" transform="rotate(-0 428.686866 125.295551)">1.29× (1.00–1.72)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="124.749614" transform="rotate(-0 428.686866 124.749614)">1.29× (1.00–1.72)</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="139.316724" transform="rotate(-0 428.686866 139.316724)">1.16× (0.52–1.56)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="138.770787" transform="rotate(-0 428.686866 138.770787)">1.16× (0.52–1.56)</text>
    </g>
    <g id="text_13">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="157.860856" transform="rotate(-0 428.686866 157.860856)">1.59× (1.10–1.93)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="157.314918" transform="rotate(-0 428.686866 157.314918)">1.59× (1.10–1.93)</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="194.949119" transform="rotate(-0 428.686866 194.949119)">0.95× (0.71–1.17)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="194.403181" transform="rotate(-0 428.686866 194.403181)">0.95× (0.71–1.17)</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="208.970291" transform="rotate(-0 428.686866 208.970291)">0.74× (0.44–1.02)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="208.424354" transform="rotate(-0 428.686866 208.424354)">0.74× (0.44–1.02)</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="222.991464" transform="rotate(-0 428.686866 222.991464)">1.23× (0.90–1.50)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="222.445526" transform="rotate(-0 428.686866 222.445526)">1.23× (0.90–1.50)</text>
    </g>
    <g id="text_17">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="237.012637" transform="rotate(-0 428.686866 237.012637)">1.14× (1.00–1.30)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="236.466699" transform="rotate(-0 428.686866 236.466699)">1.14× (1.00–1.30)</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="255.556768" transform="rotate(-0 428.686866 255.556768)">1.42× (1.26–1.62)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="255.010831" transform="rotate(-0 428.686866 255.010831)">1.42× (1.26–1.62)</text>
    </g>
    <g id="text_19">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="278.623858" transform="rotate(-0 428.686866 278.623858)">0.89× (0.37–1.46)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="278.077921" transform="rotate(-0 428.686866 278.077921)">0.89× (0.37–1.46)</text>
    </g>
    <g id="text_20">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="301.690949" transform="rotate(-0 428.686866 301.690949)">1.29× (1.12–1.50)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="301.145011" transform="rotate(-0 428.686866 301.145011)">1.29× (1.12–1.50)</text>
    </g>
    <g id="text_21">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="338.779212" transform="rotate(-0 428.686866 338.779212)">1.30× (1.14–1.50)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="338.233274" transform="rotate(-0 428.686866 338.233274)">1.30× (1.14–1.50)</text>
    </g>
    <g id="text_22">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="352.800385" transform="rotate(-0 428.686866 352.800385)">1.30× (1.10–1.49)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="352.254447" transform="rotate(-0 428.686866 352.254447)">1.30× (1.10–1.49)</text>
    </g>
    <g id="text_23">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="366.821557" transform="rotate(-0 428.686866 366.821557)">1.20× (0.97–1.43)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="366.27562" transform="rotate(-0 428.686866 366.27562)">1.20× (0.97–1.43)</text>
    </g>
    <g id="text_24">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="385.365689" transform="rotate(-0 428.686866 385.365689)">1.19× (1.04–1.39)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="384.819751" transform="rotate(-0 428.686866 384.819751)">1.19× (1.04–1.39)</text>
    </g>
    <g id="text_25">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="408.432779" transform="rotate(-0 428.686866 408.432779)">1.10× (0.99–1.23)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="407.886842" transform="rotate(-0 428.686866 407.886842)">1.10× (0.99–1.23)</text>
    </g>
    <g id="text_26">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="436.022829" transform="rotate(-0 428.686866 436.022829)">1.16× (1.01–1.36)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="435.476891" transform="rotate(-0 428.686866 435.476891)">1.16× (1.01–1.36)</text>
    </g>
    <g id="text_27">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="463.612878" transform="rotate(-0 428.686866 463.612878)">1.16× (1.02–1.36)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="463.06694" transform="rotate(-0 428.686866 463.06694)">1.16× (1.02–1.36)</text>
    </g>
    <g id="text_28">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="505.2241" transform="rotate(-0 428.686866 505.2241)">1.23× (1.09–1.41)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="504.678162" transform="rotate(-0 428.686866 504.678162)">1.23× (1.09–1.41)</text>
    </g>
    <g id="text_29">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="528.29119" transform="rotate(-0 428.686866 528.29119)">1.28× (0.98–1.64)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="527.745253" transform="rotate(-0 428.686866 527.745253)">1.28× (0.98–1.64)</text>
    </g>
    <g id="text_30">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="546.835322" transform="rotate(-0 428.686866 546.835322)">1.33× (0.97–1.74)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="546.289384" transform="rotate(-0 428.686866 546.289384)">1.33× (0.97–1.74)</text>
    </g>
    <g id="text_31">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="565.338203" transform="rotate(-0 428.686866 565.338203)">n = 2,528, count only</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="564.802578" transform="rotate(-0 428.686866 564.802578)">n = 2,528, count only</text>
    </g>
    <g id="text_32">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="588.446544" transform="rotate(-0 428.686866 588.446544)">1.32× (1.14–1.55)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="587.900606" transform="rotate(-0 428.686866 587.900606)">1.32× (1.14–1.55)</text>
    </g>
    <g id="text_33">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="611.513634" transform="rotate(-0 428.686866 611.513634)">1.65× (1.48–1.86)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="610.967697" transform="rotate(-0 428.686866 610.967697)">1.65× (1.48–1.86)</text>
    </g>
    <g id="text_34">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="630.057766" transform="rotate(-0 428.686866 630.057766)">1.19× (1.00–1.37)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="629.511828" transform="rotate(-0 428.686866 629.511828)">1.19× (1.00–1.37)</text>
    </g>
    <g id="text_35">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="644.078938" transform="rotate(-0 428.686866 644.078938)">0.78× (0.66–0.92)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="643.533001" transform="rotate(-0 428.686866 643.533001)">0.78× (0.66–0.92)</text>
    </g>
    <g id="text_36">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="676.644243" transform="rotate(-0 428.686866 676.644243)">0.88× (0.74–1.01)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="676.098305" transform="rotate(-0 428.686866 676.098305)">0.88× (0.74–1.01)</text>
    </g>
    <g id="text_37">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="690.665415" transform="rotate(-0 428.686866 690.665415)">1.06× (0.88–1.24)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="690.119478" transform="rotate(-0 428.686866 690.119478)">1.06× (0.88–1.24)</text>
    </g>
    <g id="text_38">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="704.686588" transform="rotate(-0 428.686866 704.686588)">0.49× (0.33–0.71)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="704.14065" transform="rotate(-0 428.686866 704.14065)">0.49× (0.33–0.71)</text>
    </g>
    <g id="text_39">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="718.70776" transform="rotate(-0 428.686866 718.70776)">1.02× (0.74–1.34)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="718.161823" transform="rotate(-0 428.686866 718.161823)">1.02× (0.74–1.34)</text>
    </g>
    <g id="text_40">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="732.728933" transform="rotate(-0 428.686866 732.728933)">0.85× (0.62–1.10)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="732.182995" transform="rotate(-0 428.686866 732.182995)">0.85× (0.62–1.10)</text>
    </g>
    <g id="text_41">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="751.273065" transform="rotate(-0 428.686866 751.273065)">1.04× (0.93–1.15)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="750.727127" transform="rotate(-0 428.686866 750.727127)">1.04× (0.93–1.15)</text>
    </g>
    <g id="text_42">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="769.817196" transform="rotate(-0 428.686866 769.817196)">1.02× (0.90–1.14)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="769.271259" transform="rotate(-0 428.686866 769.271259)">1.02× (0.90–1.14)</text>
    </g>
    <g id="text_43">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="811.428418" transform="rotate(-0 428.686866 811.428418)">1.10× (0.93–1.30)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="810.882481" transform="rotate(-0 428.686866 810.882481)">1.10× (0.93–1.30)</text>
    </g>
    <g id="text_44">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="839.018467" transform="rotate(-0 428.686866 839.018467)">1.07× (0.89–1.25)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="838.47253" transform="rotate(-0 428.686866 838.47253)">1.07× (0.89–1.25)</text>
    </g>
    <g id="text_45">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="862.085558" transform="rotate(-0 428.686866 862.085558)">1.07× (0.91–1.26)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="861.53962" transform="rotate(-0 428.686866 861.53962)">1.07× (0.91–1.26)</text>
    </g>
    <g id="text_46">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="889.675607" transform="rotate(-0 428.686866 889.675607)">1.20× (0.93–1.59)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="889.12967" transform="rotate(-0 428.686866 889.12967)">1.20× (0.93–1.59)</text>
    </g>
    <g id="text_47">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="917.265656" transform="rotate(-0 428.686866 917.265656)">1.06× (0.87–1.29)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="428.686866" y="916.719719" transform="rotate(-0 428.686866 916.719719)">1.06× (0.87–1.29)</text>
    </g>
    <g id="text_48">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 51.435578)">Human genetics: inherited variants link the target to the</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 60.329641)">disease</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 51.941242)">Human genetics: inherited variants link the target to the</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 58.611789)">disease</text>
    </g>
    <g id="text_49">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="74.014241" transform="rotate(-0 5.187402 74.014241)">   Rare variants only</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="73.511272" transform="rotate(-0 5.187402 73.511272)">   Rare variants only</text>
    </g>
    <g id="text_50">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="88.086038" transform="rotate(-0 5.187402 88.086038)">   Common variants only (genome-wide association studies)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="87.570413" transform="rotate(-0 5.187402 87.570413)">   Common variants only (genome-wide association studies)</text>
    </g>
    <g id="text_51">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 102.574389)">Tumour genetics (oncology): the gene is recurrently mutated in</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 111.437201)">this cancer</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 103.072709)">Tumour genetics (oncology): the gene is recurrently mutated in</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 109.719818)">this cancer</text>
    </g>
    <g id="text_52">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="125.096176" transform="rotate(-0 5.187402 125.096176)">   Activating</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="124.600083" transform="rotate(-0 5.187402 124.600083)">   Activating</text>
    </g>
    <g id="text_53">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="139.449224" transform="rotate(-0 5.187402 139.449224)">   Mutated, effect unknown</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="138.870162" transform="rotate(-0 5.187402 138.870162)">   Mutated, effect unknown</text>
    </g>
    <g id="text_54">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 153.701949)">Curated pathway: a mutation that causes the disease in people</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 161.749762)">disrupts the target's pathway</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 154.195738)">Curated pathway: a mutation that causes the disease in people</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 160.231598)">disrupts the target's pathway</text>
    </g>
    <g id="text_55">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="194.802244" transform="rotate(-0 5.187402 194.802244)">Diseased tissue: the gene's level differs in diseased tissue</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="194.293025" transform="rotate(-0 5.187402 194.293025)">Diseased tissue: the gene's level differs in diseased tissue</text>
    </g>
    <g id="text_56">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="208.817791" transform="rotate(-0 5.187402 208.817791)">   Higher in disease (in at least one comparison)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="208.309979" transform="rotate(-0 5.187402 208.309979)">   Higher in disease (in at least one comparison)</text>
    </g>
    <g id="text_57">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="222.828964" transform="rotate(-0 5.187402 222.828964)">   Lower in disease only</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="222.323651" transform="rotate(-0 5.187402 222.323651)">   Lower in disease only</text>
    </g>
    <g id="text_58">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="236.865762" transform="rotate(-0 5.187402 236.865762)">The target's protein differs in patients' diseased tissue</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="236.356543" transform="rotate(-0 5.187402 236.356543)">The target's protein differs in patients' diseased tissue</text>
    </g>
    <g id="text_59">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 251.350362)">Primary cells: changing the target in primary human cells or</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 259.457549)">tissue changes a disease feature</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 251.856026)">Primary cells: changing the target in primary human cells or</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 257.936416)">tissue changes a disease feature</text>
    </g>
    <g id="text_60">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 274.454952)">Cell lines: changing the target in an established cell line</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 282.52464)">changes a disease feature</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 274.951241)">Cell lines: changing the target in an established cell line</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 281.003507)">changes a disease feature</text>
    </g>
    <g id="text_61">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 297.484543)">A published experiment: changing the target in an established</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 305.59173)">cell line changes a disease feature</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 297.990207)">A published experiment: changing the target in an established</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 304.070597)">cell line changes a disease feature</text>
    </g>
    <g id="text_62">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="338.620462" transform="rotate(-0 5.187402 338.620462)">Mouse genetics: mice with the gene altered show the disease</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="338.114212" transform="rotate(-0 5.187402 338.114212)">Mouse genetics: mice with the gene altered show the disease</text>
    </g>
    <g id="text_63">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="352.706635" transform="rotate(-0 5.187402 352.706635)">   Closely</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="352.184135" transform="rotate(-0 5.187402 352.184135)">   Closely</text>
    </g>
    <g id="text_64">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="366.649682" transform="rotate(-0 5.187402 366.649682)">   Loosely</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="366.146713" transform="rotate(-0 5.187402 366.146713)">   Loosely</text>
    </g>
    <g id="text_65">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 381.171158)">A knockout or transgene of the target alters an animal model</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 390.063345)">of the disease</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 381.673853)">A knockout or transgene of the target alters an animal model</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 388.342993)">of the disease</text>
    </g>
    <g id="text_66">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 404.226373)">Animal model pharmacology: a non-genetic change to the target</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 413.11856)">alters a disease model</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 404.732037)">Animal model pharmacology: a non-genetic change to the target</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 411.401178)">alters a disease model</text>
    </g>
    <g id="text_67">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 427.798141)">A published study: any agent acting on the target (the</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 435.893454)">program's drugs included) alters an animal model of the</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 444.758141)">disease</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 429.308375)">A published study: any agent acting on the target (the</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 435.37986)">program's drugs included) alters an animal model of the</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 442.028375)">disease</text>
    </g>
    <g id="text_68">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 459.406472)">An agent other than the program's drugs alters an animal model</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 467.531159)">of the disease (the registered L2's exposure)</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 459.912136)">An agent other than the program's drugs alters an animal model</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 466.005651)">of the disease (the registered L2's exposure)</text>
    </g>
    <g id="text_69">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 501.088319)">Observational biomarker: the target or its product, measured</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 509.124881)">in blood, another fluid or by imaging, tracks the disease</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 501.576326)">Observational biomarker: the target or its product, measured</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 507.603748)">in blood, another fluid or by imaging, tracks the disease</text>
    </g>
    <g id="text_70">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 524.155409)">Clinical observation: an effect seen in people implicates the</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 532.191972)">target, such as a side effect</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 524.643417)">Clinical observation: an effect seen in people implicates the</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 530.670839)">target, such as a side effect</text>
    </g>
    <g id="text_71">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="546.645322" transform="rotate(-0 5.187402 546.645322)">   Raising it: a drug that activates it</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="546.146884" transform="rotate(-0 5.187402 546.146884)">   Raising it: a drug that activates it</text>
    </g>
    <g id="text_72">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 561.173047)">A published observation in people implicates the target, such</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 569.428985)">as a side effect ‡</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 561.678711)">A published observation in people implicates the target, such</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 567.870664)">as a side effect ‡</text>
    </g>
    <g id="text_73">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 584.222638)">Approved on the target: a drug on the target was approved</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 592.357325)">before entry, for this disease or another</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 584.732677)">Approved on the target: a drug on the target was approved</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 590.833692)">before entry, for this disease or another</text>
    </g>
    <g id="text_74">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 607.340978)">   This disease or a very close one (Lin at least 0.8):</text>
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 615.39879)">   validated at entry</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 607.838205)">   This disease or a very close one (Lin at least 0.8):</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 613.881564)">   validated at entry</text>
    </g>
    <g id="text_75">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="629.974016" transform="rotate(-0 5.187402 629.974016)">   A related disease (Lin 0.5 to 0.8)</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="629.449016" transform="rotate(-0 5.187402 629.449016)">   A related disease (Lin 0.5 to 0.8)</text>
    </g>
    <g id="text_76">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="643.985188" transform="rotate(-0 5.187402 643.985188)">   Only unrelated diseases</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="643.462688" transform="rotate(-0 5.187402 643.462688)">   Only unrelated diseases</text>
    </g>
    <g id="text_77">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="676.497368" transform="rotate(-0 5.187402 676.497368)">Binding to the target measured before entry</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="675.988149" transform="rotate(-0 5.187402 675.988149)">Binding to the target measured before entry</text>
    </g>
    <g id="text_78">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="691.284165" transform="rotate(-0 5.187402 691.284165)">   10 nM or better</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="690.58354" transform="rotate(-0 5.187402 690.58354)">   10 nM or better</text>
    </g>
    <g id="text_79">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="705.295963" transform="rotate(-0 5.187402 705.295963)">   10 to 100 nM</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="704.597682" transform="rotate(-0 5.187402 704.597682)">   10 to 100 nM</text>
    </g>
    <g id="text_80">
-    <text style="font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="719.32651" transform="rotate(-0 5.187402 719.32651)">   Weaker than 100 nM</text>
+    <text style="font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="718.625885" transform="rotate(-0 5.187402 718.625885)">   Weaker than 100 nM</text>
    </g>
    <g id="text_81">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="732.582058" transform="rotate(-0 5.187402 732.582058)">Drug's effect measured in living cells</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="732.072839" transform="rotate(-0 5.187402 732.072839)">Drug's effect measured in living cells</text>
    </g>
    <g id="text_82">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 747.066658)">Pharmacokinetics or target engagement measured in healthy</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 755.960721)">animals</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 747.572322)">Pharmacokinetics or target engagement measured in healthy</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 754.242869)">animals</text>
    </g>
    <g id="text_83">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="769.658446" transform="rotate(-0 5.187402 769.658446)">Drug shown to act on its target in people</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="769.152196" transform="rotate(-0 5.187402 769.152196)">Drug shown to act on its target in people</text>
    </g>
    <g id="text_84">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 803.203731)">Any standard safety flag (aggregate): people rarely carry</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 811.281543)">broken copies of the gene, mice lacking it die before weaning,</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 819.374981)">or most cell types need it</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 804.713965)">Any standard safety flag (aggregate): people rarely carry</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 810.772324)">broken copies of the gene, mice lacking it die before weaning,</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 816.842402)">or most cell types need it</text>
    </g>
    <g id="text_85">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 834.882686)">People rarely carry broken copies of the gene (gnomAD LOEUF</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 842.946749)">below 0.35; today's data)</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 835.370694)">People rarely carry broken copies of the gene (gnomAD LOEUF</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 841.418741)">below 0.35; today's data)</text>
    </g>
    <g id="text_86">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 857.891027)">Mice lacking the gene die before weaning: as embryos, at birth</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 866.013839)">or as pups (today's data)</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 858.393722)">Mice lacking the gene die before weaning: as embryos, at birth</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 864.485831)">or as pups (today's data)</text>
    </g>
    <g id="text_87">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 881.421545)">Mutant mice show any abnormality in a vital organ system:</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 889.710607)">heart and blood vessels, liver, blood, immune or nervous</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 897.651545)">system (today's data) (exploratory)</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 882.939123)">Mutant mice show any abnormality in a vital organ system:</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 889.15592)">heart and blood vessels, liver, blood, immune or nervous</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 895.111623)">system (today's data) (exploratory)</text>
    </g>
    <g id="text_88">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 913.071125)">An earlier drug on the same target stopped for safety</text>
-    <text style="font-weight: 700; font-size: 8px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 921.193938)">(exploratory)</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 913.573821)">An earlier drug on the same target stopped for safety</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'" transform="translate(5.187402 919.66593)">(exploratory)</text>
    </g>
    <g id="text_89">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="38.984766" transform="rotate(-0 5.187402 38.984766)">Human genetics</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="38.984766" transform="rotate(-0 5.187402 38.984766)">Human genetics</text>
    </g>
    <g id="text_90">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="178.2919" transform="rotate(-0 5.187402 178.2919)">In vitro and ex vivo</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="178.2919" transform="rotate(-0 5.187402 178.2919)">In vitro and ex vivo</text>
    </g>
    <g id="text_91">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="322.121993" transform="rotate(-0 5.187402 322.121993)">Animals</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="322.121993" transform="rotate(-0 5.187402 322.121993)">Animals</text>
    </g>
    <g id="text_92">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="488.566881" transform="rotate(-0 5.187402 488.566881)">Human</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="488.566881" transform="rotate(-0 5.187402 488.566881)">Human</text>
    </g>
    <g id="text_93">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="659.987024" transform="rotate(-0 5.187402 659.987024)">The drug</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="659.987024" transform="rotate(-0 5.187402 659.987024)">The drug</text>
    </g>
    <g id="text_94">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="794.7712" transform="rotate(-0 5.187402 794.7712)">Target safety risk</text>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="5.187402" y="794.7712" transform="rotate(-0 5.187402 794.7712)">Target safety risk</text>
    </g>
   </g>
  </g>

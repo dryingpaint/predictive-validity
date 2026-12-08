@@ -1,0 +1,25 @@
+group,diseases,disease_share,dalys,daly_share,panel,status,share
+The cause is unknown,2009.0,0.13508606777837548,16805895.095661517,0.006206688348528565,a,,
+"Target known, the drug is the limit",6865.0,0.46160570199031736,88484002.53301424,0.032678570491291886,a,,
+Choosing the target is the limit,3397.0,0.22841581495427649,1605414191.2149136,0.5929053762657559,a,,
+Target in a tumour or pathogen: resistance (cancer) or access (infection),2601.0,0.17489241527703067,997003170.1564106,0.36820936489442363,a,,
+All diseases,,,559259895.3793322,,b,Never tried,0.2065437072343913
+All diseases,,,569947961.9154881,,b,"Tried, none approved",0.21049098273865066
+All diseases,,,1281095119.4898143,,b,FDA-approved drug,0.47312910774665623
+All diseases,,,297404282.21536535,,b,Solved,0.10983620228030173
+The cause is unknown,,,16687084.6525954,,b,Never tried,0.9929304305191821
+The cause is unknown,,,52151.266233612274,,b,"Tried, none approved",0.0031031531457717627
+The cause is unknown,,,66659.17683250415,,b,FDA-approved drug,0.003966416335046169
+The cause is unknown,,,0.0,,b,Solved,0.0
+"Target known, the drug is the limit",,,60467121.20029814,,b,Never tried,0.6833678345160444
+"Target known, the drug is the limit",,,10135939.88339554,,b,"Tried, none approved",0.11455110068753638
+"Target known, the drug is the limit",,,12778891.488556191,,b,FDA-approved drug,0.14442035987000318
+"Target known, the drug is the limit",,,5102049.960764377,,b,Solved,0.057660704926415965
+Choosing the target is the limit,,,366814800.5315856,,b,Never tried,0.22848608324185474
+Choosing the target is the limit,,,344979278.28121436,,b,"Tried, none approved",0.2148849064428338
+Choosing the target is the limit,,,603299886.7675127,,b,FDA-approved drug,0.3757908021922738
+Choosing the target is the limit,,,290320225.634601,,b,Solved,0.18083820812303786
+Target in a tumour or pathogen: resistance (cancer) or access (infection),,,115290888.99485305,,b,Never tried,0.11563743471022879
+Target in a tumour or pathogen: resistance (cancer) or access (infection),,,214780592.48464462,,b,"Tried, none approved",0.2154261881142762
+Target in a tumour or pathogen: resistance (cancer) or access (infection),,,664949682.0569129,,b,FDA-approved drug,0.666948412965021
+Target in a tumour or pathogen: resistance (cancer) or access (infection),,,1982006.62,,b,Solved,0.001987964210473936

@@ -56,6 +56,8 @@ db/data_program_master.csv
 !/report/output/figures/*.png
 !/report/output/figures/*.svg
 !/report/output/figures/*.pdf
+# The paper's main figures keep their plotted values (*.values.csv) as the journal's source data.
+!/report/output/figures/paper/
 
 # cohort-run progress logs
 /logs/

@@ -1,0 +1,19 @@
+row,share,lo,hi,panel,bar,segment,n
+Phase 1 to Phase 2,0.5731257023599293,0.5527276226062923,0.590742929924685,a,,,
+Phase 2 to Phase 3,0.3149089716253895,0.2999588212796122,0.3292727470821682,a,,,
+Phase 3 to approval,0.432296890672016,0.4036341349885736,0.4605472822519403,a,,,
+Phase 1 to approval,0.0780219913828559,0.0698307920156272,0.0863416656621893,a,,,
+,,,,b,shown,efficacy,2506.0
+,,,,b,shown,sponsor_decision,1124.0
+,,,,b,shown,positive_not_advanced,979.0
+,,,,b,shown,operational,343.0
+,,,,b,shown,safety,212.0
+,,,,b,shown,unknown,47.0
+,,,,b,efficacy,engaged_no_benefit,1062.0
+,,,,b,efficacy,not_engaged,252.0
+,,,,b,efficacy,trial_design,149.0
+,,,,b,efficacy,no_engagement_data,774.0
+,,,,b,efficacy,not_examined,269.0
+,,,,b,engaged_groups,not_causal,652.0
+,,,,b,engaged_groups,causal,115.0
+,,,,b,engaged_groups,unclear,295.0
