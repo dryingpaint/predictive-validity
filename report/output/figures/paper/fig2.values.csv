@@ -10,12 +10,12 @@ mouse_genetics,171.0,0.06266031513374863,0.8754156818026054,0.5017070118513122,1
 animal_model_pharmacology,615.0,0.2253572737266398,0.7427798110949385,0.5498067670605009,1.003483188684582,,a-b,,,
 earlier_drug_other_disease,307.0,0.11249541956760718,1.0520276504189503,0.760896279581514,1.4545506489461697,,a-b,,,
 phenotypic_screen,53.0,0.01942103334554782,,,,,a-b,,,
-pathogen: resistance_or_escape,6.0,,7.0566009025660765,2.613192820951464,19.05546957685494,5.0,a-b,,,
+pathogen: resistance_or_escape,6.0,,,,,5.0,a-b,,,
 pathogen: pathogen_genetics,4.0,,,,,0.0,a-b,,,
-pathogen: protective_immunity,22.0,,0.4598629363734022,0.0678682504187696,3.1159477214323883,1.0,a-b,,,
-pathogen: target_biochemistry,9.0,,0.7197280174414271,0.2182030492947914,2.373974244467774,2.0,a-b,,,
-pathogen: whole_cell_screen,13.0,,0.4674205792907884,0.1360614120238064,1.6057601835435085,2.0,a-b,,,
-pathogen: animal_infection_model,21.0,,0.9207141138050468,0.264649155118383,3.203163369180652,2.0,a-b,,,
+pathogen: protective_immunity,22.0,,,,,1.0,a-b,,,
+pathogen: target_biochemistry,9.0,,,,,2.0,a-b,,,
+pathogen: whole_cell_screen,13.0,,,,,2.0,a-b,,,
+pathogen: animal_infection_model,21.0,,,,,2.0,a-b,,,
 pathogen: earlier_drug_elsewhere,4.0,,,,,0.0,a-b,,,
 ,,,,,,,c,2008.0,Borrows a drug from another disease,18.0
 ,,,,,,,c,2009.0,Borrows a drug from another disease,41.0
