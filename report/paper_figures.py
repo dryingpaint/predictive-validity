@@ -554,22 +554,20 @@ def bottleneck_status_panel(ax) -> pd.DataFrame:
 
 @styled
 def fig4():
-    """What remains, by what limits it: (a) bottleneck_share_panel, (b) bottleneck_status_panel."""
-    fig = new(105)
-    p = panels(fig, [["a"], ["b"]], height_ratios=[0.55, 1.1])
-    parts = {"a": bottleneck_share_panel(p["a"].subplots()), "b": bottleneck_status_panel(p["b"].subplots())}
-    save(fig, 4, parts)
+    """Diseases that approved drugs treat but do not solve (figures.not_one_drug_panel), for the wrong-patients reason
+    of Section 2."""
+    fig, ax = journal.figure("double", 75 * journal.MM)
+    journal.save(fig, os.path.join(PAPER, "fig4"), figures.not_one_drug_panel(ax))
 
-
-# Fig. 5 ------------------------------------------------------------------------------------------------------------
 
 @styled
 def fig5():
-    """What each group needs: (a) what drug programs act on (figures.target_role_panel), (b) diseases treated but not
-    solved (figures.not_one_drug_panel)."""
-    fig = new(140)
-    p = panels(fig, [["a"], ["b"]], height_ratios=[0.85, 1])
-    parts = {"a": figures.target_role_panel(p["a"].subplots()), "b": figures.not_one_drug_panel(p["b"].subplots())}
+    """What remains, by what limits it: (a) bottleneck_share_panel, (b) bottleneck_status_panel, (c) what drug
+    programs act on (figures.target_role_panel)."""
+    fig = new(165)
+    p = panels(fig, [["a"], ["b"], ["c"]], height_ratios=[0.55, 1.1, 0.85])
+    parts = {"a": bottleneck_share_panel(p["a"].subplots()), "b": bottleneck_status_panel(p["b"].subplots()),
+             "c": figures.target_role_panel(p["c"].subplots())}
     save(fig, 5, parts)
 
 
