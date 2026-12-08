@@ -161,8 +161,8 @@ def fig2():
 
 # Evidence at clinical entry (report.evidence_analysis lines.csv column), grouped as the origins are in Fig. 2b
 ENTRY_GROUPS = [
-    ("Tests causation in people", [("g3", "Human genetics, any"), ("rare_variant", "Rare or Mendelian variants"),
-                                   ("gwas", "Common variants (GWAS)"), ("somatic", "Tumour driver gene (cancer)"),
+    ("Tests causation in people", [("g3", "Human genetics, any"), ("tier_rare_only", "Rare variants only"),
+                                   ("tier_common_only", "Common variants only (GWAS)"), ("somatic", "Tumour driver gene (cancer)"),
                                    ("validated_at_entry", "Drug approved for this or a close disease")]),
     ("Shows association in patients", [("observational_biomarker", "Blood or imaging marker"),
                                        ("expression", "RNA change in diseased tissue")]),

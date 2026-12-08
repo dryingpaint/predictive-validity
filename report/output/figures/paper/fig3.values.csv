@@ -1,7 +1,7 @@
 column,label,rr,lo,hi,programs_with,descriptive,panel,kind,matched,tracks,group,tiles
 g3,"Human genetics, any",2.5049492367114774,1.94707820068456,3.20856119065558,919.0,False,a,,,,,
-rare_variant,Rare or Mendelian variants,2.5708804994814,1.9681354003603064,3.340198498505105,725.0,False,a,,,,,
-gwas,Common variants (GWAS),1.6189380961636852,1.0517866068199424,2.3201843642256135,242.0,False,a,,,,,
+tier_rare_only,Rare variants only,2.6697156985336545,2.0348038151600676,3.4260620648715094,677.0,False,a,,,,,
+tier_common_only,Common variants only (GWAS),1.7594511823237915,1.0615046519050535,2.61883562107824,194.0,False,a,,,,,
 somatic,Tumour driver gene (cancer),2.0151649467210224,1.1574693767203743,3.448892661495838,1108.0,False,a,,,,,
 validated_at_entry,Drug approved for this or a close disease,2.034390235339963,1.6805275253063574,2.466537394849232,1436.0,False,a,,,,,
 observational_biomarker,Blood or imaging marker,1.8847217912080272,1.42949265149096,2.505966064070486,2749.0,True,a,,,,,
