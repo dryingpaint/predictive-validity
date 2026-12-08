@@ -39,13 +39,15 @@ B, SEED, MIN_TILES = 2000, 76, 4
 OUT = {k: os.path.join(HERE, f"{k}.csv") for k in ["families", "family_rates", "family_rates_by_outcome", "engagement_vs_efficacy",
                                                     "engagement_summary", "safety_misses"]}
 ROBUST = os.path.join(HERE, "robustness.md")
+DIRECTION = os.path.join(HERE, "efficacy_direction.csv")  # direction.py: which way each compared efficacy track pointed
 INPUTS = {k: os.path.join(HERE, f"{k}.csv") for k in ["overrides", "safety_types", "safety_types_coder1", "safety_types_coder2"]}
 
 
 # ---------------------------------------------------------------- the track table
 def prediction(question: str, final: str) -> str:
     """What the track's model put forward: a yes (the disease, exposure or target will respond), a no (the model's own data
-    fell below the class bar) or a safety picture."""
+    fell below the class bar) or a safety picture; tracks() replaces it for compared efficacy tracks with the direction
+    direction.py read from their entry."""
     if question == "safety":
         return "safety"
     return "no" if final == "neg" else "yes"
@@ -67,6 +69,10 @@ def tracks(e: pd.DataFrame, tiles: pd.DataFrame) -> pd.DataFrame:
     last["matched"] = last.final.isin(MATCHED)
     last["approved"] = last.furthest_phase == 4
     last["pred"] = [prediction(q, s) for q, s in zip(last.question, last.final)]
+    if os.path.exists(DIRECTION):  # efficacy tracks take the direction direction.py read from their entry
+        d = pd.read_csv(DIRECTION, keep_default_na=False).set_index(["slug", "modality", "track_id"]).direction
+        read = [d.get((s, m, k)) for s, m, k in zip(last.slug, last.modality, last.track_id)]
+        last["pred"] = [r if q == "efficacy" and r else p for q, r, p in zip(last.question, read, last.pred)]
     return last.reset_index(drop=True)
 
 
@@ -130,9 +136,9 @@ def rate_rows(c: pd.DataFrame, by: list[str]) -> pd.DataFrame:
 
 
 def rate_table(c: pd.DataFrame) -> pd.DataFrame:
-    """Per family and question, among compared tracks: the share whose prediction held, its interval, and the pooled share
-    of the same question as the reference."""
-    c = c[c.pred != "no"].assign(q=lambda d: d.question)
+    """Per family and question, among compared tracks whose model said yes (or gave a safety picture): the share whose
+    prediction held, its interval, and the pooled share of the same question as the reference."""
+    c = c[~c.pred.isin(["no", "unclear"])].assign(q=lambda d: d.question)
     fam = rate_rows(c, ["q", "family"])
     pooled = rate_rows(c, ["q"]).set_index("q")
     fam["pooled"] = fam.q.map(pooled.ppv)
@@ -152,9 +158,9 @@ def without_no_comparison(c: pd.DataFrame) -> pd.DataFrame:
 
 def cmd_rates(t: pd.DataFrame) -> None:
     c = without_no_comparison(t[t.compared])
-    no = t[(t.pred == "no") & t.compared]
+    no = t[t.pred.isin(["no", "unclear"]) & t.compared]
     if len(no):
-        print(f"tracks whose model said no ({len(no)}), kept out of every rate: " + "; ".join(f"{r.slug} {r.model_id} {r.final}" for r in no.itertuples()))
+        print(f"tracks whose model said no or whose direction is unclear ({len(no)}), kept out of every rate")
     fam = rate_table(c)
     fam.to_csv(OUT["family_rates"], index=False)
     by = pd.concat([rate_table(c[c.approved == a]).assign(approved=a) for a in (True, False)])

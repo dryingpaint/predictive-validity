@@ -20,8 +20,13 @@ Status, the first that applies (STATUSES):
 - never_tried: no drug program on the term.
 
 Genetics (GENETICS), the first that applies:
-- cancer_or_infection: a cancer or infectious disease (MONDO roots, or disease area), whose causes are somatic or a
-  pathogen, left out of the genetic question;
+- grouping: a term MONDO marks as a disease grouping (GROUPING_SUBSETS);
+- cancer: a cancer (MONDO's cancer, or disease area oncology), whose target lies in the tumour's somatic genome,
+  unless MONDO places it under a Mendelian inheritance pattern or the hereditary neoplastic syndromes
+  (INHERITED_ROOTS): such an inherited cancer predisposition syndrome (Lynch syndrome, multiple endocrine neoplasia
+  type 2) takes the genetic rules below;
+- infectious: an infectious disease (MONDO's infectious disease, or disease area infectious_disease), whose target
+  lies in the pathogen's genome;
 - the class pipeline.disease_genetics classify gave it: monogenic (one gene causes essentially every case),
   mendelian_heterogeneous (Mendelian, one gene per family, different genes in different families),
   mendelian_gene_unknown (Mendelian, no causal gene identified), complex_with_monogenic_forms (mostly not
@@ -33,8 +38,9 @@ Genetics (GENETICS), the first that applies:
 genetic: a defined genetic cause, monogenic or mendelian_heterogeneous.
 
 Drug kinds, per program on a classified term (programs.csv): its modality grouped (MODALITY_GROUP) and what its drug
-does to its primary targets (MECHANISMS): replaces the missing product (action replacement), lowers or raises a
-target, another mechanism, or no human target.
+acts on in its disease (TARGET_ROLES, pipeline.target_role): a target in the disease's cause, a general target, no
+single target, a pathogen, or unknown. A drug recorded as acting on a pathogen or on no single target keeps that
+record; the rest take the model's reading of the drug-disease pair, and a pair it has not read is unknown.
 
 Targets, for judged terms (TARGETS): one_target (solved by one drug); several_drugs (solved only by stacking);
 several_targets (unsolved, and patients who failed one drug do worse on a second: each patient seems to need more than
@@ -51,7 +57,7 @@ Distinct diseases (distinct): a term that does not fold into an ancestor Orphane
 disorder, or for a common class into an ancestor of its own class, so subtypes fold into the disease they belong to; its family_status is the furthest status it or any subtype of its class reached.
 
 Writes report/output/disease_landscape/: terms.csv (one row per term), counts.csv, programs.csv, drug_kinds.csv
-(programs and approvals by genetics and modality group or mechanism), genetic_drugs.csv (each disease with a defined
+(programs and approvals by genetics and modality group or target role), genetic_drugs.csv (each disease with a defined
 genetic cause and a drug program: its programs, approvals and modality groups) and numbers.json.
 """
 from __future__ import annotations
@@ -61,10 +67,10 @@ import os
 
 import pandas as pd
 
-from pipeline import llm
-from pipeline.disease_genetics import APART_AREAS, APART_ROOTS, NON_HUMAN_ROOT, TASK
+from pipeline import llm, target_role
+from pipeline.disease_genetics import NON_HUMAN_ROOT, TASK
 from report import frame
-from report.section3 import DECREASE, INCREASE
+
 
 OUT = os.path.join(frame.REPO, "report", "output", "disease_landscape")
 UNIVERSE = os.path.join(frame.REPO, "report", "output", "single_target", "universe.csv")
@@ -80,27 +86,31 @@ TERMS_SQL = """SELECT t.term_id AS mondo_id, t.label FROM preclin.ontology_term 
                  AND NOT EXISTS (SELECT 1 FROM preclin.ontology_ancestor a WHERE a.ontology = 'MONDO'
                                  AND a.term_id = t.term_id AND a.ancestor_id = %s)"""
 GENETICS = ["chromosomal", "monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown",
-            "complex_with_monogenic_forms", "complex", "acquired", "grouping", "unclassified", "cancer_or_infection"]
+            "complex_with_monogenic_forms", "complex", "acquired", "cancer", "infectious", "grouping", "unclassified"]
 # MONDO's chromosomal disorder (aneuploidies, deletions, duplications) and sex chromosome disorder of sex development,
 # which holds Turner syndrome outside the first
 CHROMOSOMAL_ROOTS = ("MONDO:0019040", "MONDO:0017975")
 DEFINED = ("monogenic", "mendelian_heterogeneous")
 CAUSAL_SQL = "SELECT DISTINCT mondo_id FROM preclin.mondo_causal_gene"
+ACQUIRED_GENOME = {"cancer": ("MONDO:0004992", "oncology"), "infectious": ("MONDO:0005550", "infectious_disease")}
 APART_SQL = """SELECT DISTINCT term_id AS mondo_id FROM preclin.ontology_ancestor
-               WHERE ontology = 'MONDO' AND ancestor_id = ANY(%s)
-               UNION SELECT mondo_id FROM preclin.mondo_bio_area WHERE bio_area = ANY(%s)"""
-DRUGS_SQL = """SELECT p.program_id, p.mondo_id, p.moiety_id, m.modality, a.approved = 'yes' AS approved
+               WHERE ontology = 'MONDO' AND ancestor_id = %s
+               UNION SELECT mondo_id FROM preclin.mondo_bio_area WHERE bio_area = %s"""
+# MONDO's autosomal dominant, autosomal recessive, X-linked and Y-linked diseases and its hereditary neoplastic
+# syndromes: a cancer under any of them is an inherited predisposition syndrome
+INHERITED_ROOTS = ("MONDO:0000426", "MONDO:0006025", "MONDO:0000425", "MONDO:0000428", "MONDO:0015356")
+DRUGS_SQL = """SELECT p.program_id, p.mondo_id, p.moiety_id, m.modality, m.target_kind, a.approved = 'yes' AS approved
                FROM preclin.dev_program p JOIN preclin.moiety m USING (moiety_id)
                LEFT JOIN preclin.dev_program_approval a USING (program_id) WHERE p.mondo_id IS NOT NULL"""
-ACTIONS_SQL = "SELECT DISTINCT moiety_id, action FROM preclin.moiety_target WHERE is_primary"
 MODALITY_GROUP = {"small_molecule": "small molecule", "monoclonal_antibody": "antibody",
                   "multispecific_antibody": "antibody", "antibody_drug_conjugate": "antibody",
                   "protein": "protein or peptide", "peptide": "protein or peptide", "gene_therapy": "gene therapy",
                   "antisense_oligonucleotide": "oligonucleotide or mRNA", "sirna_rnai": "oligonucleotide or mRNA",
                   "other_oligonucleotide": "oligonucleotide or mRNA", "mrna": "oligonucleotide or mRNA",
                   "car_t": "cell therapy", "other_cell_therapy": "cell therapy"}
-MECHANISMS = ["replaces the missing product", "lowers a target", "raises a target", "other mechanism",
-              "no human target"]
+TARGET_ROLES = {"disease_target": "disease target", "general_target": "general target",
+                "no_single_target": "no single target", "pathogen": "pathogen", "unknown": "unknown"}
+RECORDED_ROLES = ("pathogen", "no_single_target")  # moiety target kinds kept as recorded
 PROGRAMS_SQL = """SELECT p.mondo_id, bool_or(a.approved = 'yes') AS approved FROM preclin.dev_program p
                   LEFT JOIN preclin.dev_program_approval a USING (program_id)
                   WHERE p.mondo_id IS NOT NULL GROUP BY 1"""
@@ -137,20 +147,22 @@ DESCENDANTS_SQL = "SELECT ancestor_id AS mondo_id, term_id AS descendant FROM pr
 def curated_class(statuses: set[str], genes: set[str], subtype_genes: set[str], model: str | None) -> str | None:
     """The class curated sources give a disease, or None where they say nothing. statuses and genes: the disease's
     own curated records (CURATED_SQL); subtype_genes: the known genes of its MONDO subtypes. A known gene, its own
-    or its subtypes', makes it monogenic, or mendelian_heterogeneous with several genes (unless the model reads a
-    common disease with rare monogenic forms or a grouping term). A record of a Mendelian form with the gene unknown
+    or its subtypes', makes it monogenic, or mendelian_heterogeneous with several genes, unless the model reads a
+    grouping term (it stays a grouping) or a common disease (its genes are rare monogenic forms). A record of a Mendelian form with the gene unknown
     makes it mendelian_gene_unknown, unless the model reads a common or acquired disease: the record is then of a
     rare familial form, not of the disease. A susceptibility alone makes it complex unless the model reads it as
     another common or acquired class."""
     known = genes if "gene_known" in statuses else subtype_genes
     if known or "gene_known" in statuses:
+        if model == "grouping":
+            return "grouping"  # a category whose members have causal genes is still a category
         if model in COMMON:
             # a curated gene is a rare monogenic form of a common or acquired disease; a molecular-basis record with
             # no gene leaves the model's class
             return "complex_with_monogenic_forms" if known else model
         if len(known) <= 1:
             return "monogenic"
-        return model if model in ("complex_with_monogenic_forms", "grouping") else "mendelian_heterogeneous"
+        return model if model == "complex_with_monogenic_forms" else "mendelian_heterogeneous"
     if "gene_unknown" in statuses:
         return model if model in COMMON + ("grouping",) else "mendelian_gene_unknown"
     if "susceptibility" in statuses:
@@ -162,7 +174,8 @@ def genetics(t: pd.DataFrame) -> pd.DataFrame:
     """GENETICS of each term (t: mondo_id) and its basis: curated where OMIM, HPO, Orphanet or MONDO's causal genes
     say anything about it or its subtypes (curated_class), else the class pipeline.disease_genetics classify gave it
     (model)."""
-    apart = set(frame.query(APART_SQL, (list(APART_ROOTS), list(APART_AREAS))).mondo_id)
+    acquired_genome = {c: set(frame.query(APART_SQL, args).mondo_id) for c, args in ACQUIRED_GENOME.items()}
+    inherited = set(frame.query(CHROMOSOMAL_SQL, (list(INHERITED_ROOTS),)).mondo_id)
     groupings = set(frame.query(SUBSET_SQL, (list(GROUPING_SUBSETS),)).mondo_id)
     chromosomal = set(frame.query(CHROMOSOMAL_SQL, (list(CHROMOSOMAL_ROOTS),)).mondo_id)
     d = llm.latest_decisions(TASK.name, TASK.prompt_version)
@@ -177,16 +190,21 @@ def genetics(t: pd.DataFrame) -> pd.DataFrame:
         lambda gs: set().union(*gs))
     out = []
     for m in t.mondo_id:
-        if m in apart:
-            out.append(("cancer_or_infection", "apart"))
-            continue
         if m in groupings:
             out.append(("grouping", "curated"))
+            continue
+        if m in acquired_genome["cancer"] and m not in inherited:
+            out.append(("cancer", "curated"))
+            continue
+        if m in acquired_genome["infectious"]:
+            out.append(("infectious", "curated"))
             continue
         if m in chromosomal:
             out.append(("chromosomal", "curated"))
             continue
         cur = curated_class(statuses.get(m, set()), genes.get(m, set()), subtype.get(m, set()), model.get(m))
+        if not cur and m in inherited and m not in model:  # an inherited cancer syndrome no curated gene names
+            cur = "mendelian_gene_unknown"
         out.append((cur, "curated") if cur else (model.get(m, "unclassified"), "model" if m in model else "none"))
     return pd.DataFrame(out, columns=["genetics", "basis"], index=t.index)
 
@@ -194,13 +212,14 @@ def genetics(t: pd.DataFrame) -> pd.DataFrame:
 STATUS_RANK = {"never_tried": 0, "tried_not_approved": 1, "approved_not_judged": 2, "unsolved": 2,
                "solved_stacking": 3, "solved_one_drug": 3}
 COUNTED = ("chromosomal", "monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown",
-           "complex_with_monogenic_forms", "complex", "acquired")
+           "complex_with_monogenic_forms", "complex", "acquired", "cancer", "infectious")
 
 
 def distinct(t: pd.DataFrame) -> pd.DataFrame:
     """t with distinct and family_status. A term of a COUNTED class folds into each MONDO ancestor of a counted class
     that Orphanet places at the level of a single disorder (DISORDER_SUBSET), and a term of a common class (complex,
-    complex with monogenic forms, acquired) also into ancestors of its own class; a term that folds into none is a
+    complex with monogenic forms, acquired) into ancestors of its own class only, Orphanet disorder or not, so a common
+    disease never folds into a rare Mendelian entry above it; a term that folds into none is a
     distinct disease. family_status is the furthest status (STATUS_RANK) the term or any term folded into it reached,
     so a disease whose subtype has an approved drug counts as approved."""
     cls = t.set_index("mondo_id").genetics
@@ -209,7 +228,8 @@ def distinct(t: pd.DataFrame) -> pd.DataFrame:
     anc = frame.query(DESCENDANTS_SQL).rename(columns={"mondo_id": "ancestor", "descendant": "term"})
     anc = anc[anc.term.isin(ids) & anc.ancestor.isin(ids)]
     tc, ac = anc.term.map(cls), anc.ancestor.map(cls)
-    anc = anc[anc.ancestor.isin(disorders) | (tc.eq(ac) & tc.isin(COMMON))]
+    common = tc.isin(COMMON)
+    anc = anc[(anc.ancestor.isin(disorders) & (~common | tc.eq(ac))) | (common & tc.eq(ac))]
     rank = t.set_index("mondo_id").status.map(STATUS_RANK)
     best = rank.copy()
     reached = anc.assign(r=anc.term.map(rank)).groupby("ancestor").r.max()
@@ -219,26 +239,18 @@ def distinct(t: pd.DataFrame) -> pd.DataFrame:
                     family_status=t.mondo_id.map(best).map(by_rank))
 
 
-def mechanism(actions: set[str]) -> str:
-    """MECHANISMS of a drug from the actions on its primary targets."""
-    if "replacement" in actions:
-        return "replaces the missing product"
-    if actions & DECREASE:
-        return "lowers a target"
-    if actions & INCREASE:
-        return "raises a target"
-    return "other mechanism" if actions else "no human target"
-
-
 def drugs(t: pd.DataFrame) -> pd.DataFrame:
-    """One row per program on a term of t: genetics, modality group, mechanism and whether approved."""
+    """One row per program on a term of t: genetics, modality group, target role and whether approved."""
     p = frame.query(DRUGS_SQL)
     p = p[p.mondo_id.isin(t.mondo_id)]
-    acts = frame.query(ACTIONS_SQL).groupby("moiety_id").action.apply(set)
-    return p.assign(genetics=p.mondo_id.map(t.set_index("mondo_id").genetics),
-                    modality_group=p.modality.map(MODALITY_GROUP).fillna("other"),
-                    mechanism=[mechanism(acts.get(m, set())) for m in p.moiety_id],
-                    approved=p.approved.fillna(False).astype(bool))
+    read = target_role.roles().set_index(["moiety_id", "mondo_id"]).role
+    role = [kind if kind in RECORDED_ROLES else read.get((m, d), "unknown")
+            for kind, m, d in zip(p.target_kind, p.moiety_id, p.mondo_id)]
+    return p.drop(columns="target_kind").assign(
+        genetics=p.mondo_id.map(t.set_index("mondo_id").genetics),
+        modality_group=p.modality.map(MODALITY_GROUP).fillna("other"),
+        target_role=pd.Series(role, index=p.index).map(TARGET_ROLES),
+        approved=p.approved.fillna(False).astype(bool))
 
 
 def terms() -> pd.DataFrame:
@@ -276,7 +288,7 @@ def main() -> None:
     p.to_csv(os.path.join(OUT, "programs.csv"), index=False)
     kinds = pd.concat([p.groupby(["genetics", by]).agg(programs=("program_id", "size"), approved=("approved", "sum"))
                        .reset_index().rename(columns={by: "kind"}).assign(by=by)
-                       for by in ("modality_group", "mechanism")])
+                       for by in ("modality_group", "target_role")])
     kinds.to_csv(os.path.join(OUT, "drug_kinds.csv"), index=False)
     gen = p[p.genetics.isin(DEFINED)].groupby("mondo_id").agg(
         programs=("program_id", "size"), approved_programs=("approved", "sum"),
