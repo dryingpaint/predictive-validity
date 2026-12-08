@@ -729,8 +729,6 @@ def stop_ratios(blocks: list, lines: dict, name: str) -> None:
 
 
 # The stop drill-down's segments: (key, label, colour, hatched); the first segment of each bar is the next bar's whole.
-# Blue is the part carried down (and, in the last bar, the stops whose target was not causal); grey shades are the
-# other known answers, darkest first; a pale hatched segment is a stop whose answer is not known.
 # The drill-down in the colours of the paper's Fig. 1b: efficacy in shades of orange, darkest where the target is not
 # causal, unresolved efficacy pale and hatched; the other causes in their family colours.
 DRILL_ORANGES = ("#a63603", "#e6550d", "#fd8d3c", "#fdd0a2")
@@ -773,7 +771,7 @@ def fit_label(ax, renderer, text: str, width_px: float, max_lines: int = 3, **kw
 def drill_panel(ax, of_all: frozenset = frozenset()) -> pd.DataFrame:
     """Phase 2–3 stops among 2008–2019 entries broken down three times (report.stop_causes.drilldown): by cause, the
     efficacy stops by what the evidence shows about engagement, and the engaged-without-benefit stops by top-level group
-    (report.engaged_modes.GROUPS: blue, the target not causal). A segment too narrow for its label is named in a lane under its bar, which the funnel to
+    (report.engaged_modes.GROUPS), in the colours of DRILL. A segment too narrow for its label is named in a lane under its bar, which the funnel to
     the next bar leaves clear. Each (bar, segment) in of_all also carries its share of all stops with a Wilson 95%
     interval, beside its own share where that fits and otherwise under its label."""
     n = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))["drilldown"]
