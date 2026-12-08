@@ -193,7 +193,6 @@ def traced(rows: pd.DataFrame, progs: pd.DataFrame, snap: date, lag_months: int 
                            WHERE s.cause IN ('not_stopped', 'not_a_program')""")
     found = {(int(r.moiety_id), r.mondo_id, int(r.phase)): r for r in found.itertuples()}
     disease = rows.program_id.map(progs.set_index("program_id").mondo_id).fillna("")
-    cutoff = pd.Timestamp(snap) - pd.DateOffset(months=lag_months)
     out = []
     for r, mondo in zip(rows.to_dict(orient="records"), disease):
         f = found.get((int(r["moiety_id"]), mondo, int(r["phase"]))) if r["event"] == "suspended" else None
@@ -203,16 +202,31 @@ def traced(rows: pd.DataFrame, progs: pd.DataFrame, snap: date, lag_months: int 
         if f.cause == "not_a_program":
             continue
         on = pd.Timestamp(f.on_date) if pd.notna(f.on_date) else None
-        if f.outcome == "later_phase" and on is not None and r["entry"] <= on <= pd.Timestamp(snap):
+        event = continued(f.outcome, on, r["entry"], snap, lag_months)
+        if event == "advanced":
             r = {**r, "event": "advanced", "event_date": on, "years": max((on - r["entry"]).days, 0) / 365.25}
             out.append(r)
             out += [{**r, "phase": q, "credited": True} for q in range(r["phase"] + 1, int(f.phase_reached))]
-        elif f.outcome in ("active", "fda_approved") and on is not None and on > cutoff:
+        elif event == "censored":
             out.append({**r, "event": "censored", "event_date": pd.Timestamp(snap),
                         "years": max((pd.Timestamp(snap) - r["entry"]).days, 0) / 365.25})
         else:
             out.append(r)
     return pd.DataFrame(out, columns=rows.columns)
+
+
+def continued(outcome: str | None, on: pd.Timestamp | None, entry: pd.Timestamp, snap: date,
+              lag_months: int = LAG_MONTHS) -> str | None:
+    """What a registry stop that tracing found had not stopped counts as: "advanced" once a later-phase trial started
+    by the snapshot, "censored" while development went on within lag_months of it, and None, still a stop, when it went
+    on and then went quiet or tracing found no evidence that it went on."""
+    if on is None:
+        return None
+    if outcome == "later_phase" and entry <= on <= pd.Timestamp(snap):
+        return "advanced"
+    if outcome in ("active", "fda_approved") and on > pd.Timestamp(snap) - pd.DateOffset(months=lag_months):
+        return "censored"
+    return None
 
 
 def loa(rows: pd.DataFrame) -> float:
