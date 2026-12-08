@@ -278,10 +278,13 @@ def fig3():
 # The three conditions a target must meet for a drug acting on it to succeed (the column heads of Fig. 4)
 CONDITIONS = ["Causal for the\ndisease in people", "Matters in the\npatients enrolled", "Moved the right\nway, by enough"]
 # For each origin of Fig. 2b, how far that kind of evidence tests each condition: 2 tests it, 1 tests it in part (in
-# another species, or only for the patients the evidence itself defines), 0 does not. These encode Section 2's argument.
-TESTS = [("human_genetics", (2, 1, 2)), ("clinical_observation", (2, 0, 2)), ("observational_biomarker", (0, 1, 0)),
+# another species or another disease, or only for the patients the evidence itself defines), 0 does not. These encode
+# Section 2's argument.
+TESTS = [("human_genetics", (2, 1, 2)), ("tumour_genetics", (2, 1, 2)), ("clinical_observation", (2, 0, 2)),
+         ("observational_biomarker", (0, 1, 0)),
          ("diseased_tissue", (0, 0, 0)), ("human_cell_perturbation", (0, 1, 0)), ("cell_line_perturbation", (0, 0, 0)),
-         ("mouse_genetics", (1, 0, 1)), ("animal_model_pharmacology", (0, 0, 0))]
+         ("mouse_genetics", (1, 0, 1)), ("animal_model_pharmacology", (0, 0, 0)),
+         ("earlier_drug_other_disease", (0, 0, 1))]
 # The case studies of Section 2: (drug or target and disease, the evidence behind it, the condition that decided the
 # outcome as a column of CONDITIONS, outcome, what happened)
 CASES = [("CFTR correctors, cystic fibrosis", "Patient cells carrying F508del", 0, "held", "Improved lung function"),
@@ -376,10 +379,10 @@ def cases_panel(ax) -> pd.DataFrame:
 def fig4():
     """What predictive evidence tests: (a) tests_panel, (b) cases_panel, the two sharing the three CONDITIONS as
     columns."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 175 * journal.MM))
-    a = fig.add_axes((0.31, 0.585, 0.68, 0.355))
-    b = fig.add_axes((0.31, 0.05, 0.68, 0.45))
-    for y, text in ((0.995, "a"), (0.525, "b")):
+    fig = plt.figure(figsize=(journal.DOUBLE, 190 * journal.MM))
+    a = fig.add_axes((0.31, 0.565, 0.68, 0.38))
+    b = fig.add_axes((0.31, 0.045, 0.68, 0.415))
+    for y, text in ((0.995, "a"), (0.49, "b")):
         fig.text(0.005, y, text, fontsize=journal.PANEL, fontweight="bold", va="top")
     save(fig, 4, {"a": tests_panel(a), "b": cases_panel(b)})
 
