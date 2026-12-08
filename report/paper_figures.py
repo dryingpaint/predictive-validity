@@ -273,9 +273,9 @@ PATHOGEN_HEADING = "Pathogen targets (infectious disease)"
 
 
 def pathogen_rows(a, b, top: float, values: list) -> float:
-    """Under PATHOGEN_HEADING from y=top: per PATHOGEN_ORIGINS, (a) the pathogen molecules new at entry it first
-    proposed and (b) the adjusted risk ratio that one led to an approved drug against new molecules of every other
-    settled origin (report.infectious_targets origin_contrasts.csv), in its heading's colour; appends to values and
+    """Under PATHOGEN_HEADING from y=top: per PATHOGEN_ORIGINS, (a) the drug groups of pathogen molecules new at entry
+    it first proposed, in its heading's colour, and (b) how many of them led to an approved drug, written as a count
+    (report.infectious_targets origin_contrasts.csv): the groups are too few for a stable ratio. Appends to values and
     returns the last row's y."""
     t = pd.read_csv(os.path.join(OUT, "infectious_targets", "origin_contrasts.csv")).set_index("origin")
     for ax in (a, b):
@@ -291,21 +291,9 @@ def pathogen_rows(a, b, top: float, values: list) -> float:
         a.text(-0.04, y, label, transform=a.get_yaxis_transform(), ha="right", va="center")
         a.barh(y, r.worked_n, height=0.6, color=color, linewidth=0)
         a.text(r.worked_n + 12, y, str(int(r.worked_n)), va="center", fontsize=journal.FLOOR)
-        row = {"origin": f"pathogen: {origin}", "targets": int(r.worked_n), "approved": int(r.worked_k)}
-        if pd.notna(r.rr_adjusted) and r.rr_adjusted > figures.ROUTE_LIM[1]:  # past the axis: an arrow and the value
-            edge = np.log2(figures.ROUTE_LIM[1])
-            b.plot([np.log2(r.lo_adjusted), edge], [y, y], color=color, linewidth=0.9)
-            b.plot(edge, y, ">", markersize=4, color=color, clip_on=False)
-            b.text(edge - 0.08, y + 0.42, f"{r.rr_adjusted:.1f} ({r.lo_adjusted:.1f}–{r.hi_adjusted:.1f})", ha="right",
-                   va="center", fontsize=journal.FLOOR)
-            row.update(origin_rr=r.rr_adjusted, origin_lo=r.lo_adjusted, origin_hi=r.hi_adjusted)
-        elif pd.notna(r.rr_adjusted):
-            ratio_mark(b, y, r.rr_adjusted, r.lo_adjusted, r.hi_adjusted, color)
-            row.update(origin_rr=r.rr_adjusted, origin_lo=r.lo_adjusted, origin_hi=r.hi_adjusted)
-        else:
-            b.text(np.log2(figures.ROUTE_LIM[0]) + 0.1, y, f"{int(r.worked_k)} of {int(r.worked_n)} approved",
-                   va="center", fontsize=journal.FLOOR)
-        values.append(row)
+        b.text(np.log2(figures.ROUTE_LIM[0]) + 0.1, y, f"{int(r.worked_k)} of {int(r.worked_n)} approved",
+               va="center", fontsize=journal.FLOOR)
+        values.append({"origin": f"pathogen: {origin}", "targets": int(r.worked_n), "approved": int(r.worked_k)})
     return y
 
 
