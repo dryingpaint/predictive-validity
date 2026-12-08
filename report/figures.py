@@ -712,11 +712,12 @@ def fit_label(ax, renderer, text: str, width_px: float, max_lines: int = 3, **kw
     return None
 
 
-def drill_panel(ax) -> pd.DataFrame:
+def drill_panel(ax, of_all: frozenset = frozenset()) -> pd.DataFrame:
     """Phase 2–3 stops among 2008–2019 entries broken down three times (report.stop_causes.drilldown): by cause, the
     efficacy stops by what the evidence shows about engagement, and the engaged-without-benefit stops by top-level group
     (report.engaged_modes.GROUPS: blue, the target not causal). A segment too narrow for its label is named in a lane under its bar, which the funnel to
-    the next bar leaves clear."""
+    the next bar leaves clear. Each (bar, segment) in of_all also carries its share of all stops with a Wilson 95%
+    interval, beside its own share where that fits and otherwise under its label."""
     n = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))["drilldown"]
     fig = ax.figure
     height, lane, gap, pad = 0.8, 0.42, 1.95, 0.008
@@ -739,12 +740,30 @@ def drill_panel(ax) -> pd.DataFrame:
             room = (w - 2 * pad - 0.003) * px
             wrapped = fit_label(ax, renderer, label, room, fontsize=journal.FLOOR, linespacing=1.05)
             share = ax.text(0, 0, f"{w:.0%}", fontsize=journal.BASE, fontweight="bold")
+            whole = ""
+            if (key, k) in of_all:
+                lo, hi = proportion_confint(part[k]["n"], n["stops"], method="wilson")
+                whole = f"{part[k]['n'] / n['stops']:.1%} of all stops ({lo:.1%}–{hi:.1%})"
             if wrapped and share.get_window_extent(renderer).width <= room:
                 box = dict(boxstyle="square,pad=0.15", fc=color, ec="none") if hatched else None
                 ax.text(x + pad, y + 0.17, f"{w:.0%}", color=ink, fontsize=journal.BASE, fontweight="bold", va="center", bbox=box)
+                if whole:
+                    indent = (share.get_window_extent(renderer).width + 4) / px
+                    probe = ax.text(0, 0, whole, fontsize=journal.FLOOR)
+                    beside = probe.get_window_extent(renderer).width / px <= w - 2 * pad - indent
+                    probe.remove()
+                    if beside:
+                        ax.text(x + pad + indent, y + 0.17, whole, color=ink, fontsize=journal.FLOOR, va="center")
+                    else:
+                        under = fit_label(ax, renderer, whole, room, max_lines=2, fontsize=journal.FLOOR,
+                                          linespacing=1.05)
+                        if under:
+                            wrapped += "\n" + under
+                        else:
+                            outside.append((x + w / 2, whole))
                 ax.text(x + pad, y - 0.02, wrapped, color=ink, fontsize=journal.FLOOR, va="top", linespacing=1.05, bbox=box)
             else:
-                outside.append((x + w / 2, f"{label} {w:.0%}"))
+                outside.append((x + w / 2, f"{label} {w:.0%}" + (f", {whole}" if whole else "")))
             share.remove()
             if j == 0:
                 drilled = w

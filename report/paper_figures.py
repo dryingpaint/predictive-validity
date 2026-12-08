@@ -17,7 +17,6 @@ import matplotlib.patches
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-from statsmodels.stats.proportion import proportion_confint
 
 from report import figures
 from report import style as journal
@@ -84,42 +83,17 @@ def phase_panel(ax) -> pd.DataFrame:
     return pd.DataFrame([{"row": label, "share": v, "lo": lo, "hi": hi} for label, v, lo, hi, _ in rows])
 
 
-def scientific_causes_panel(ax) -> pd.DataFrame:
-    """The scientific causes of Phase 2-3 stops as shares of all stops (report.stop_causes drilldown), with Wilson
-    95% intervals: a not-causal target, a causal target that failed for another reason, a drug that never engaged its
-    target, safety, and the efficacy stops whose engagement or causality was not resolved."""
-    n = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))["drilldown"]
-    stops, eff, eng = n["stops"], n["shown"]["efficacy"]["n"], n["engaged_groups"]
-    known = eng["not_causal"]["n"] + eng["causal"]["n"] + n["efficacy"]["not_engaged"]["n"]
-    rows = [("Engaged a target not causal for the disease", eng["not_causal"]["n"], journal.BLUE),
-            ("Never engaged its target", n["efficacy"]["not_engaged"]["n"], figures.DRILL_GREYS[0]),
-            ("Stopped for safety", n["shown"]["safety"]["n"], figures.DRILL_GREYS[0]),
-            ("Causal target, failed for another reason", eng["causal"]["n"], figures.DRILL_GREYS[0]),
-            ("Efficacy stop, engagement or cause unresolved", eff - known, journal.NEUTRAL)]
-    values = []
-    for i, (label, k, color) in enumerate(rows):
-        lo, hi = proportion_confint(k, stops, method="wilson")
-        y = -i - (0.4 if i == len(rows) - 1 else 0)
-        ax.barh(y, k / stops * 100, height=0.6, color=color, linewidth=0)
-        ax.plot([lo * 100, hi * 100], [y, y], color=journal.INK, linewidth=0.75)
-        ax.text(hi * 100 + 0.8, y, f"{k / stops:.1%} ({k:,})", va="center", fontsize=journal.FLOOR)
-        values.append({"row": label, "stops": k, "of": stops, "share": k / stops, "lo": lo, "hi": hi})
-    ax.set_yticks([-i - (0.4 if i == len(rows) - 1 else 0) for i in range(len(rows))], [r[0] for r in rows])
-    ax.set_xlim(0, 38)
-    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    ax.set_xlabel(f"Share of all Phase 2 and 3 stops ({stops:,})")
-    bare_y(ax)
-    return pd.DataFrame(values)
+# The stop-drilldown segments whose share of all stops Fig. 1b carries: the scientific causes of an efficacy stop
+OF_ALL = frozenset({("engaged_groups", "not_causal"), ("engaged_groups", "causal"), ("efficacy", "not_engaged")})
 
 
 @styled
 def fig1():
-    """Why programs fail: (a) advancing through each phase, (b) the scientific causes of stops as shares of all stops,
-    (c) the stop drill-down (figures.drill_panel)."""
-    fig = new(150)
-    p = panels(fig, [["a", "b"], ["c", "c"]], height_ratios=[0.62, 1], width_ratios=[0.8, 1])
-    parts = {"a": phase_panel(p["a"].subplots()), "b": scientific_causes_panel(p["b"].subplots()),
-             "c": figures.drill_panel(p["c"].subplots())}
+    """Why programs fail: (a) advancing through each phase, (b) the stop drill-down (figures.drill_panel), its
+    scientific causes also given as shares of all stops (OF_ALL)."""
+    fig = new(140)
+    p = panels(fig, [["a"], ["b"]], height_ratios=[0.42, 1])
+    parts = {"a": phase_panel(p["a"].subplots()), "b": figures.drill_panel(p["b"].subplots(), OF_ALL)}
     save(fig, 1, parts)
 
 
