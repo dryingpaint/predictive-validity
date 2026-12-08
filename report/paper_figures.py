@@ -435,16 +435,22 @@ def model_family_column(ax) -> pd.DataFrame:
 
 @styled
 def fig3():
-    """What model systems predicted: (a) the share of positive predictions that held, by kind and model family in the
-    order and colours of Fig. 2 (model_family_column), (b) the atlas efficacy headlines (figures.atlas_headline_panel)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 200 * journal.MM))
-    a = fig.add_axes((0.36, 0.4, 0.47, 0.585))
-    b = fig.add_axes((0.2, 0.12, 0.62, 0.15))
-    fig.text(0.005, 0.995, "a", fontsize=journal.PANEL, fontweight="bold", va="top")
-    fig.text(0.005, 0.32, "b", fontsize=journal.PANEL, fontweight="bold", va="top")
-    parts = {"a": model_family_column(a), "b": figures.atlas_headline_panel(b)}
-    b.get_legend().set_bbox_to_anchor((-0.1, -0.42))  # under the whole figure width, clear of the right edge
-    save(fig, 3, parts)
+    """What model systems predicted: the share of positive predictions that held, by kind and model family in the
+    order and colours of Fig. 2 (model_family_column)."""
+    fig = plt.figure(figsize=(journal.DOUBLE, 135 * journal.MM))
+    a = fig.add_axes((0.36, 0.1, 0.47, 0.88))
+    save(fig, 3, {"a": model_family_column(a)})
+
+
+@styled
+def extended_atlas():
+    """Extended Data: the efficacy headline of every disease-mechanism pair of the atlas (figures.atlas_headline_panel,
+    all pairs only)."""
+    fig = plt.figure(figsize=(journal.DOUBLE, 50 * journal.MM))
+    a = fig.add_axes((0.12, 0.62, 0.78, 0.22))
+    values = figures.atlas_headline_panel(a, by_outcome=False)
+    a.get_legend().set_bbox_to_anchor((0, -1.25))  # below the axis label
+    journal.save(fig, os.path.join(PAPER, "extended_atlas"), values)
 
 
 @styled
@@ -554,7 +560,7 @@ def fig5():
 
 
 def main():
-    for draw in (fig1, fig2, fig3, fig4, fig5, extended_entry, extended_six_year):
+    for draw in (fig1, fig2, fig3, fig4, fig5, extended_entry, extended_six_year, extended_atlas):
         draw()
 
 

@@ -2082,13 +2082,14 @@ def kind_rates(seed: int = ATLAS_SEED) -> pd.DataFrame:
     return pd.DataFrame(rows).set_index("kind")
 
 
-def atlas_headline_panel(a) -> pd.DataFrame:
+def atlas_headline_panel(a, by_outcome: bool = True) -> pd.DataFrame:
     """The efficacy headline of each disease-mechanism tile of the model-system atlas (efficacy_headlines), all tiles
-    and by whether a member of the class is approved for the disease by any regulator."""
+    and, when by_outcome, by whether a member of the class is approved for the disease by any regulator."""
     e = efficacy_headlines()
     values = []
-    rows = [("All pairs", e), ("Approved drug in the class", e[e.approved]),
-            ("No approved drug yet", e[~e.approved])]
+    rows = [("All pairs", e)]
+    if by_outcome:
+        rows += [("Approved drug in the class", e[e.approved]), ("No approved drug yet", e[~e.approved])]
     for i, (label, x) in enumerate(rows):
         left = 0.0
         for kind, _, color in ATLAS_EFFICACY:

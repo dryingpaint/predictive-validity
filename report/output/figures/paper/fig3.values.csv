@@ -1,47 +1,29 @@
-level,key,kind,held,predictions,lo,hi,panel,group,tiles
-kind,human_genetics,Tests causation in people,10.0,14.0,0.46153846153846156,0.9333333333333333,a,,
-family,target_lof_genetics,,8.0,10.0,0.5,1.0,a,,
-family,pharmacogenetic_stratification,,2.0,4.0,0.0,1.0,a,,
-kind,clinical_observation,Tests causation in people,5.0,22.0,0.047619047619047616,0.45454545454545453,a,,
-family,allergen_challenge_human,,1.0,10.0,0.0,0.23076923076923078,a,,
-family,cross_indication,,3.0,6.0,0.0,0.875,a,,
-family,pharmacological_challenge_human,,1.0,6.0,0.0,0.6,a,,
-kind,human_cell_perturbation,Perturbs the target outside the patient,11.0,25.0,0.2173136645962733,0.6666666666666666,a,,
-family,patient_material_ex_vivo,,10.0,20.0,0.23809523809523808,0.75,a,,
-family,donor_primary_human,,1.0,5.0,0.0,0.42857142857142855,a,,
-kind,cell_line_perturbation,Perturbs the target outside the patient,17.0,30.0,0.30434782608695654,0.7878787878787878,a,,
-family,cell_line_assay,,16.0,28.0,0.28,0.8064516129032258,a,,
-family,biochemical_assay,,1.0,2.0,0.0,1.0,a,,
-kind,mouse_genetics,Tests it in another species,5.0,17.0,0.1,0.5714285714285714,a,,
-family,target_knockout,,1.0,11.0,0.0,0.3333333333333333,a,,
-family,humanised_mouse,,4.0,6.0,0.25,1.0,a,,
-kind,animal_model_pharmacology,Tests it in another species,59.0,207.0,0.20833333333333334,0.36764705882352944,a,,
-family,inflammatory_disease_model,,9.0,59.0,0.059992537313432834,0.2692460317460316,a,,
-family,xenograft_cell_line,,17.0,42.0,0.23076923076923078,0.5778070175438594,a,,
-family,metabolic_disease_model,,12.0,23.0,0.2857142857142857,0.7619047619047619,a,,
-family,genetic_disease_model,,1.0,22.0,0.0,0.15,a,,
-family,xenograft_pdx,,6.0,20.0,0.055482456140350876,0.5790570175438591,a,,
-family,behaviour_cns_model,,0.0,15.0,0.0,0.0,a,,
-family,syngeneic_tumour,,6.0,10.0,0.23055555555555557,0.9092803030303019,a,,
-family,infected_or_chimeric_liver,,2.0,6.0,0.0,0.8571428571428571,a,,
-family,nonrodent_disease_model,,3.0,4.0,0.5,1.0,a,,
-family,gemm_tumour,,3.0,3.0,1.0,1.0,a,,
-family,organ_pharmacology_animal,,0.0,3.0,0.0,0.0,a,,
-,,yes_definitive,,,,,b,All pairs,49.0
-,,yes_early,,,,,b,All pairs,12.0
-,,no_held,,,,,b,All pairs,11.0
-,,contra,,,,,b,All pairs,39.0
-,,retro,,,,,b,All pairs,24.0
-,,untested,,,,,b,All pairs,31.0
-,,yes_definitive,,,,,b,Approved drug in the class,39.0
-,,yes_early,,,,,b,Approved drug in the class,0.0
-,,no_held,,,,,b,Approved drug in the class,5.0
-,,contra,,,,,b,Approved drug in the class,12.0
-,,retro,,,,,b,Approved drug in the class,21.0
-,,untested,,,,,b,Approved drug in the class,15.0
-,,yes_definitive,,,,,b,No approved drug yet,10.0
-,,yes_early,,,,,b,No approved drug yet,12.0
-,,no_held,,,,,b,No approved drug yet,6.0
-,,contra,,,,,b,No approved drug yet,27.0
-,,retro,,,,,b,No approved drug yet,3.0
-,,untested,,,,,b,No approved drug yet,16.0
+level,key,kind,held,predictions,lo,hi,panel
+kind,human_genetics,Tests causation in people,10,14,0.46153846153846156,0.9333333333333333,a
+family,target_lof_genetics,,8,10,0.5,1.0,a
+family,pharmacogenetic_stratification,,2,4,0.0,1.0,a
+kind,clinical_observation,Tests causation in people,5,22,0.047619047619047616,0.45454545454545453,a
+family,allergen_challenge_human,,1,10,0.0,0.23076923076923078,a
+family,cross_indication,,3,6,0.0,0.875,a
+family,pharmacological_challenge_human,,1,6,0.0,0.6,a
+kind,human_cell_perturbation,Perturbs the target outside the patient,11,25,0.2173136645962733,0.6666666666666666,a
+family,patient_material_ex_vivo,,10,20,0.23809523809523808,0.75,a
+family,donor_primary_human,,1,5,0.0,0.42857142857142855,a
+kind,cell_line_perturbation,Perturbs the target outside the patient,17,30,0.30434782608695654,0.7878787878787878,a
+family,cell_line_assay,,16,28,0.28,0.8064516129032258,a
+family,biochemical_assay,,1,2,0.0,1.0,a
+kind,mouse_genetics,Tests it in another species,5,17,0.1,0.5714285714285714,a
+family,target_knockout,,1,11,0.0,0.3333333333333333,a
+family,humanised_mouse,,4,6,0.25,1.0,a
+kind,animal_model_pharmacology,Tests it in another species,59,207,0.20833333333333334,0.36764705882352944,a
+family,inflammatory_disease_model,,9,59,0.059992537313432834,0.2692460317460316,a
+family,xenograft_cell_line,,17,42,0.23076923076923078,0.5778070175438594,a
+family,metabolic_disease_model,,12,23,0.2857142857142857,0.7619047619047619,a
+family,genetic_disease_model,,1,22,0.0,0.15,a
+family,xenograft_pdx,,6,20,0.055482456140350876,0.5790570175438591,a
+family,behaviour_cns_model,,0,15,0.0,0.0,a
+family,syngeneic_tumour,,6,10,0.23055555555555557,0.9092803030303019,a
+family,infected_or_chimeric_liver,,2,6,0.0,0.8571428571428571,a
+family,nonrodent_disease_model,,3,4,0.5,1.0,a
+family,gemm_tumour,,3,3,1.0,1.0,a
+family,organ_pharmacology_animal,,0,3,0.0,0.0,a
