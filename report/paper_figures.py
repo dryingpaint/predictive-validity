@@ -99,55 +99,118 @@ def fig1():
 
 # Fig. 2 ------------------------------------------------------------------------------------------------------------
 
-def six_year_panel(ax) -> pd.DataFrame:
-    """For each origin with at least figures.TREND_MIN_TARGETS targets new to a disease in 2008-2019, the share that
-    led to an approved drug for it within the trend's years, with the Wilson 95% interval and the counts
-    (report.target_origin origin_trend.csv, period all)."""
-    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend.csv"))
-    years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
-    pts = t[t.period.eq("all") & t.targets.ge(figures.TREND_MIN_TARGETS)].sort_values("approved_share")
-    for i, r in enumerate(pts.itertuples()):
-        color = figures.origin_okabe(r.origin)
-        ax.barh(i, r.approved_share * 100, height=0.6, color=color, linewidth=0)
-        ax.plot([r.lo * 100, r.hi * 100], [i, i], color=journal.INK if color != journal.BLACK else journal.NEUTRAL,
-                linewidth=0.75)
-        ax.text(r.hi * 100 + 0.6, i, f"{int(r.approved)} of {int(r.targets)}", va="center", fontsize=journal.FLOOR)
-    ax.set_yticks(range(len(pts)), [figures.SHORT_NAMES.get(o, o) for o in pts.origin])
-    ax.set_xlim(0, pts.hi.max() * 100 * 1.3)
-    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    ax.set_xlabel(f"Targets new to a disease with an approved drug for it within {years} years")
-    bare_y(ax)
-    return pts[["origin", "targets", "approved", "approved_share", "lo", "hi"]]
+# The rows of Fig. 2a-c, top to bottom: the origins of figures.FRAMEWORK_GROUPS under their headings, then the origin
+# that is no evidence about the target
+ORIGIN_ROWS = [*figures.FRAMEWORK_GROUPS, ("No target hypothesis", ("phenotypic_screen",))]
+GROUP_COLORS = dict(zip([title for title, _ in ORIGIN_ROWS], [journal.BLACK, journal.ORANGE, journal.SKY,
+                                                               journal.GREEN, journal.PURPLE, journal.NEUTRAL]))
+ROW_NAMES = {**figures.SHORT_NAMES, "phenotypic_screen": "Molecule found first"}
 
 
-def entries_by_year_panel(sub) -> pd.DataFrame:
+def origin_rows() -> list[tuple[float, str | None, str]]:
+    """(y, origin or None for a heading, label) for each line of Fig. 2a-c."""
+    rows, y = [], 0.0
+    for title, origins in ORIGIN_ROWS:
+        rows.append((y, None, title))
+        y -= 1
+        for origin in origins:
+            rows.append((y, origin, ROW_NAMES.get(origin, origin)))
+            y -= 1
+        y -= 0.35
+    return rows
+
+
+def origin_columns(a, b, c) -> pd.DataFrame:
+    """One row per origin across three aligned columns: (a) settled targets first proposed by it (report.target_origin
+    origin_counts), (b) the adjusted risk ratio of approval against targets chosen any other way (route_contrasts),
+    (c) the share of targets new to a disease that led to an approved drug for it within the trend's years, with its
+    Wilson 95% interval (origin_trend, period all)."""
+    counts = pd.read_csv(os.path.join(OUT, "target_origin", "origin_counts.csv")).set_index("origin")
+    settled = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["origins"]["settled"]
+    rr = pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts.csv"))
+    rr = rr[rr.outcome.eq("approved")].set_index("route")
+    trend = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend.csv"))
+    trend = trend[trend.period.eq("all")].set_index("origin")
+    rows = origin_rows()
+    lim = np.log2(figures.ROUTE_LIM)
+    values = []
+    for ax in (a, b, c):
+        for y, origin, _ in rows:
+            if origin is None and y != 0:
+                ax.axhline(y + 0.68, color=journal.LIGHT, linewidth=0.5, zorder=0)
+    group = None
+    for y, origin, label in rows:
+        if origin is None:
+            group = label
+            a.text(-0.03, y, label, transform=a.get_yaxis_transform(), ha="right", va="center", fontweight="bold")
+            continue
+        a.text(-0.03, y, label, transform=a.get_yaxis_transform(), ha="right", va="center")
+        k = int(counts.targets.get(origin, 0))
+        color = GROUP_COLORS[group]
+        a.barh(y, k, height=0.6, color=color, linewidth=0)
+        a.text(k + 12, y, f"{k}  ({k / settled:.0%})", va="center", fontsize=journal.FLOOR)
+        row = {"origin": origin, "targets": k, "share": k / settled}
+        if origin in rr.index:
+            r = rr.loc[origin]
+            clear = r.lo > 1 or r.hi < 1
+            b.plot([np.log2(r.lo), np.log2(min(r.hi, figures.ROUTE_LIM[1]))], [y, y], color=color, linewidth=0.9)
+            b.plot(np.log2(r.rr), y, "o", markersize=4, color=color, markerfacecolor=color if clear else "white",
+                   markeredgewidth=0.8)
+            row.update(rr=r.rr, rr_lo=r.lo, rr_hi=r.hi)
+        if origin in trend.index:
+            r = trend.loc[origin]
+            c.plot([r.lo * 100, r.hi * 100], [y, y], color=color, linewidth=0.9)
+            c.plot(r.approved_share * 100, y, "o", markersize=4, color=color, markeredgewidth=0.8)
+            c.text(50, y, f"{int(r.approved)} of {int(r.targets)}", va="center", ha="right", fontsize=journal.FLOOR)
+            row.update(new_targets=int(r.targets), approved=int(r.approved), approved_share=r.approved_share,
+                       approved_lo=r.lo, approved_hi=r.hi)
+        values.append(row)
+    ylim = (rows[-1][0] - 0.7, 0.7)
+    a.set_xlim(0, counts.targets.drop(["unclear", "not_reached", "disputed"], errors="ignore").max() * 1.45)
+    a.set_xticks([0, 250, 500])
+    a.set_xlabel("Targets first proposed")
+    b.axvline(0, color=journal.INK, linewidth=0.5)
+    xt = [0.25, 0.5, 1, 2, 4]
+    b.set_xticks(np.log2(xt), [f"{x:g}" for x in xt])
+    b.set_xlim(*lim)
+    b.set_xlabel("Approval against any other origin (ratio)")
+    c.set_xlim(0, 51)
+    c.set_xticks([0, 10, 20, 30], ["0%", "10%", "20%", "30%"])
+    c.set_xlabel("New targets approved within 6 years")
+    for ax in (a, b, c):
+        ax.set_ylim(*ylim)
+        ax.set_yticks([])
+        ax.spines["left"].set_visible(False)
+    return pd.DataFrame(values)
+
+
+def entries_by_year_panel(top, bottom) -> pd.DataFrame:
     """Per year of first entry, the targets new to a disease that entered Phase 2 or 3, stacked by the heading their
     origin sits under in origin_share_panel (figures.origin_blocks; the genetics heading at the base), with human
     genetics' share of the year's targets at the ends; beneath, on its own axis, the year's targets that led to an
     approved drug for the disease within the trend's years (report.target_origin origin_trend_by_year.csv)."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
     years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
-    blocks = figures.origin_blocks()
-    heading = {key: title for title, members in blocks for _, key, _ in members}
-    heading["human_genetics"] = "Human genetics"
-    rest = "Tumour genetics or curated pathway"
-    heading.update({key: rest for _, key, _ in blocks[0][1] if key != "human_genetics"})
-    t["heading"] = t.origin.map(heading).fillna("Not evidence about the target")
-    colors = {title: figures.origin_okabe(members[0][1]) for title, members in blocks}
-    colors.update({"Human genetics": journal.BLACK, rest: figures.DRILL_GREYS[1]})
-    order = [x for x in ["Human genetics", rest, *(title for title, _ in blocks[1:])] if x in set(t.heading)]
+    heading = {o: title for title, origins in ORIGIN_ROWS for o in origins}
+    causal = ORIGIN_ROWS[0][0]
+    others = f"{causal[0]}{causal[1:]}: tumour genetics or clinical observation"
+    t["heading"] = t.origin.map(heading).fillna(ORIGIN_ROWS[-1][0]).replace({causal: others})
+    t.loc[t.origin.eq("human_genetics"), "heading"] = "Human genetics"
+    colors = {**GROUP_COLORS, "Human genetics": journal.BLACK, others: figures.DRILL_GREYS[1]}
+    order = ["Human genetics", others, *(title for title, _ in ORIGIN_ROWS[1:])]
     by = t.pivot_table(index="year", columns="heading", values="targets", aggfunc="sum").reindex(columns=order)
     approved = t.groupby("year").approved.sum()
-    top, bottom = sub.subplots(2, 1, sharex=True, height_ratios=[2.3, 1])
     base = np.zeros(len(by))
     for title in order:
-        top.bar(by.index, by[title], bottom=base, width=0.72, color=colors[title], linewidth=0, label=title)
-        base += by[title].to_numpy()
+        top.bar(by.index, by[title].fillna(0), bottom=base, width=0.72, color=colors[title], linewidth=0,
+                label=title)
+        base += by[title].fillna(0).to_numpy()
     genetics = t[t.origin.eq("human_genetics")].set_index("year").targets.reindex(by.index)
     for year in (by.index[0], by.index[-1]):
         top.text(year, base[list(by.index).index(year)] + 4, f"{genetics[year] / base[list(by.index).index(year)]:.0%}",
                  ha="center", va="bottom", fontsize=journal.FLOOR)
     top.set_ylabel("New targets")
+    top.tick_params(axis="x", labelbottom=False)
     top.set_ylim(0, base.max() * 1.6)
     top.legend(loc="upper left", fontsize=journal.FLOOR, handlelength=1.0, ncols=2, columnspacing=0.8)
     bottom.bar(approved.index, approved, width=0.72, color=journal.BLUE, linewidth=0)
@@ -163,14 +226,19 @@ def entries_by_year_panel(sub) -> pd.DataFrame:
 
 @styled
 def fig2():
-    """Where targets came from and how they fared: (a) origin counts (figures.origin_share_panel), (b) approval by
-    origin (figures.origin_ratio_panel), (c) targets new to a disease approved within six years (six_year_panel),
+    """Where targets came from and how they fared: (a-c) one row per origin across aligned columns (origin_columns),
     (d) new targets and validated targets by year (entries_by_year_panel)."""
-    fig = new(205)
-    p = panels(fig, [["a", "b"], ["c", "d"]], height_ratios=[1, 0.55], width_ratios=[1.05, 1])
-    parts = {"a": figures.origin_share_panel(p["a"].subplots()), "b": figures.origin_ratio_panel(p["b"].subplots()),
-             "c": six_year_panel(p["c"].subplots()), "d": entries_by_year_panel(p["d"])}
-    save(fig, 2, parts)
+    fig = plt.figure(figsize=(journal.DOUBLE, 190 * journal.MM))
+    top, h = 0.955, 0.56
+    a = fig.add_axes((0.27, top - h, 0.2, h))
+    b = fig.add_axes((0.50, top - h, 0.22, h))
+    c = fig.add_axes((0.76, top - h, 0.22, h))
+    d_top = fig.add_axes((0.08, 0.135, 0.9, 0.17))
+    d_bottom = fig.add_axes((0.08, 0.045, 0.9, 0.075), sharex=d_top)
+    for ax, text in ((a, "a"), (b, "b"), (c, "c")):
+        fig.text(ax.get_position().x0 - 0.01, 0.995, text, fontsize=journal.PANEL, fontweight="bold", va="top")
+    fig.text(0.005, 0.335, "d", fontsize=journal.PANEL, fontweight="bold", va="top")
+    save(fig, 2, {"abc": origin_columns(a, b, c), "d": entries_by_year_panel(d_top, d_bottom)})
 
 
 # Fig. 3 ------------------------------------------------------------------------------------------------------------
