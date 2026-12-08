@@ -44,3 +44,16 @@ def test_a_molecule_no_approved_drug_acted_on_is_not_established():
     entry = pd.DataFrame({"program_id": [1], "entry": pd.to_datetime(["2012-01-01"])})
     empty = pd.DataFrame({"target_key": pd.Series(dtype=str), "first_fda_approval": pd.Series(dtype="datetime64[ns]")})
     assert not bool(pathogen_molecules(programs, entry, empty).established_at_entry.iloc[0])
+
+
+def test_a_licence_answer_needs_a_retrieved_source_and_a_year_before_the_cutoff():
+    from pipeline.pathogen_origin import validate_licence
+    good = {"licensed": True, "product": "Typhim Vi", "year": 1994, "quote": "licensed in 1994",
+            "sources": ["https://a.org/vi"], "retrieved_urls": ["https://a.org/vi"]}
+    validate_licence({"cutoff_year": 2010}, good)
+    validate_licence({"cutoff_year": 2010}, {"licensed": False, "product": "", "year": None, "quote": "",
+                                             "sources": []})
+    for bad, cutoff in (({**good, "year": 2010}, 2010), ({**good, "retrieved_urls": []}, 2010),
+                        ({**good, "licensed": False}, 2010), ({**good, "quote": ""}, 2010)):
+        with pytest.raises(ValueError):
+            validate_licence({"cutoff_year": cutoff}, bad)
