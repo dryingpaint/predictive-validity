@@ -2,7 +2,7 @@
 
     python -m report.paper_figures
 
-Reads report/output/<step>/ (no database access) and writes fig1 to fig5 as PNG, SVG, PDF and the plotted values as
+Reads report/output/<step>/ (no database access) and writes fig1 to fig4 as PNG, SVG, PDF and the plotted values as
 CSV to report/output/figures/paper/ (Extended Data as extended_*). Each panel sits in its own subfigure, lettered at the subfigure's top left.
 """
 from __future__ import annotations
@@ -10,7 +10,6 @@ from __future__ import annotations
 import importlib.util
 import json
 import os
-import textwrap
 
 import matplotlib
 matplotlib.use("Agg")
@@ -273,9 +272,9 @@ PATHOGEN_HEADING = "Pathogen targets (infectious disease)"
 
 
 def pathogen_rows(a, b, top: float, values: list) -> float:
-    """Under PATHOGEN_HEADING from y=top: per PATHOGEN_ORIGINS, (a) the pathogen molecules new at entry it first
-    proposed and (b) the adjusted risk ratio that one led to an approved drug against new molecules of every other
-    settled origin (report.infectious_targets origin_contrasts.csv), in its heading's colour; appends to values and
+    """Under PATHOGEN_HEADING from y=top: per PATHOGEN_ORIGINS, (a) the drug groups of pathogen molecules new at entry
+    it first proposed, in its heading's colour, and (b) how many of them led to an approved drug, written as a count
+    (report.infectious_targets origin_contrasts.csv): the groups are too few for a stable ratio. Appends to values and
     returns the last row's y."""
     t = pd.read_csv(os.path.join(OUT, "infectious_targets", "origin_contrasts.csv")).set_index("origin")
     for ax in (a, b):
@@ -291,21 +290,9 @@ def pathogen_rows(a, b, top: float, values: list) -> float:
         a.text(-0.04, y, label, transform=a.get_yaxis_transform(), ha="right", va="center")
         a.barh(y, r.worked_n, height=0.6, color=color, linewidth=0)
         a.text(r.worked_n + 12, y, str(int(r.worked_n)), va="center", fontsize=journal.FLOOR)
-        row = {"origin": f"pathogen: {origin}", "targets": int(r.worked_n), "approved": int(r.worked_k)}
-        if pd.notna(r.rr_adjusted) and r.rr_adjusted > figures.ROUTE_LIM[1]:  # past the axis: an arrow and the value
-            edge = np.log2(figures.ROUTE_LIM[1])
-            b.plot([np.log2(r.lo_adjusted), edge], [y, y], color=color, linewidth=0.9)
-            b.plot(edge, y, ">", markersize=4, color=color, clip_on=False)
-            b.text(edge - 0.08, y + 0.42, f"{r.rr_adjusted:.1f} ({r.lo_adjusted:.1f}–{r.hi_adjusted:.1f})", ha="right",
-                   va="center", fontsize=journal.FLOOR)
-            row.update(origin_rr=r.rr_adjusted, origin_lo=r.lo_adjusted, origin_hi=r.hi_adjusted)
-        elif pd.notna(r.rr_adjusted):
-            ratio_mark(b, y, r.rr_adjusted, r.lo_adjusted, r.hi_adjusted, color)
-            row.update(origin_rr=r.rr_adjusted, origin_lo=r.lo_adjusted, origin_hi=r.hi_adjusted)
-        else:
-            b.text(np.log2(figures.ROUTE_LIM[0]) + 0.1, y, f"{int(r.worked_k)} of {int(r.worked_n)} approved",
-                   va="center", fontsize=journal.FLOOR)
-        values.append(row)
+        b.text(np.log2(figures.ROUTE_LIM[0]) + 0.1, y, f"{int(r.worked_k)} of {int(r.worked_n)} approved",
+               va="center", fontsize=journal.FLOOR)
+        values.append({"origin": f"pathogen: {origin}", "targets": int(r.worked_n), "approved": int(r.worked_k)})
     return y
 
 
@@ -700,110 +687,155 @@ def extended_entry():
 
 # The four groups of disease classes by the step that limits progress: (name, colour, classes of figures.DIRECTIONS)
 BOTTLENECKS = [
-    ("The cause is unknown", journal.GREEN, ("mendelian_gene_unknown",)),
+    ("Inherited, gene not yet found", journal.GREEN, ("mendelian_gene_unknown",)),
     ("Target known, the drug is the limit", journal.ORANGE, ("monogenic", "mendelian_heterogeneous", "chromosomal")),
     ("Choosing the target is the limit", journal.VERMILION, ("complex_with_monogenic_forms", "complex", "acquired")),
     ("Target in a tumour or pathogen: resistance (cancer) or access (infection)", journal.PURPLE, ("cancer", "infectious")),
 ]
 
 
-def failure_modes_panel(ax) -> pd.DataFrame:
-    """Each failure mode as three bars on one axis: its share of Phase 2 and 3 stops (report.stop_causes drilldown),
-    and of the distinct diseases and DALYs of the classes whose progress it limits (BOTTLENECKS; report.disease_landscape
-    terms.csv, report.disease_burden status.csv). A mode with no stops of its own or no class says so."""
-    d = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))["drilldown"]
-    n_stops, e = d["stops"], d["engaged"]
+# Short names of the limiting steps for headings, and every class's row label
+STEP_NAMES = {"Inherited, gene not yet found": "The cause", "Target known, the drug is the limit": "The drug",
+              "Choosing the target is the limit": "Choosing the target",
+              "Target in a tumour or pathogen: resistance (cancer) or access (infection)": "Target in a tumour or pathogen"}
+CLASS_NAMES = {"mendelian_gene_unknown": "Mendelian, gene unknown", "monogenic": "Monogenic",
+               "mendelian_heterogeneous": "Mendelian, several genes", "chromosomal": "Chromosomal",
+               "complex_with_monogenic_forms": "Complex with monogenic forms", "complex": "Complex",
+               "acquired": "Acquired", "cancer": "Cancer", "infectious": "Infectious"}
+
+
+def landscape_status() -> pd.DataFrame:
+    """Distinct diseases (report.disease_landscape terms.csv) and DALYs (report.disease_burden status.csv) of every
+    class and status."""
     t = pd.read_csv(os.path.join(OUT, "disease_landscape", "terms.csv"))
-    t = t[t.distinct]
-    st = pd.read_csv(os.path.join(OUT, "disease_burden", "status.csv"))
-    classes = {name: gs for name, _, gs in BOTTLENECKS}
-    counted = [g for gs in classes.values() for g in gs]
-    n_all, b_all = int(t.genetics.isin(counted).sum()), float(st[st.genetics.isin(counted)].dalys.sum())
-    modes = [("Target does not cause the disease", e["not_causal"]["n"], classes["Choosing the target is the limit"]),
-             ("Drug never reached its target or fell short",
-              d["efficacy"]["not_engaged"]["n"] + e["drug_fell_short"]["n"], classes["Target known, the drug is the limit"]),
-             ("Target lies in a tumour or pathogen:\nresistance or reaching patients", None,
-              classes["Target in a tumour or pathogen: resistance (cancer) or access (infection)"]),
-             ("Cause of the disease unknown", None, classes["The cause is unknown"]),
-             ("Safety", d["shown"]["safety"]["n"], None)]
-    bars = [(f"Phase 2 and 3 stops ({n_stops:,})", journal.INK, journal.INK),
-            (f"Distinct diseases ({n_all:,})", "white", journal.INK),
-            (f"Disease burden ({b_all / 1e6:,.0f} million DALYs, 2021)", journal.SKY, journal.SKY)]
-    h, values = 0.26, []
-    for i, (name, k, gs) in enumerate(modes):
-        n = None if gs is None else int(t.genetics.isin(gs).sum())
-        b = None if gs is None else float(st[st.genetics.isin(gs)].dalys.sum())
-        shares = [None if k is None else k / n_stops, None if n is None else n / n_all, None if b is None else b / b_all]
-        for j, ((_, fill, edge), v) in enumerate(zip(bars, shares)):
-            y = -i + h * (1 - j)
-            if v is None:
-                if j < 2:
-                    ax.text(0.5, y - (h / 2 if j else 0), "not measured" if j == 0 else "no disease class",
-                            va="center", fontsize=journal.FLOOR, color="#595959")
-                continue
-            ax.barh(y, v * 100, height=h * 0.9, color=fill, edgecolor=edge, linewidth=0.5)
-            ax.text(v * 100 + 0.8, y, f"{v:.1%}" if j == 0 else f"{v:.0%}", va="center", fontsize=journal.FLOOR)
-        values.append({"mode": name.replace("\n", " "), "stops": k, "stop_share": shares[0], "diseases": n,
-                       "disease_share": shares[1], "dalys": b, "daly_share": shares[2]})
-    ax.set_yticks([-i for i in range(len(modes))], [m[0] for m in modes])
-    ax.set_xlim(0, 65)
-    ax.set_ylim(-len(modes) + 0.5, 0.5)
-    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    ax.set_xlabel("Share of each total")
-    ax.legend(handles=[matplotlib.patches.Patch(facecolor=f, edgecolor=e_, linewidth=0.5, label=lab)
-                       for lab, f, e_ in bars], loc="lower right", fontsize=journal.FLOOR)
-    bare_y(ax)
+    counts = t[t.distinct].groupby(["genetics", "family_status"]).size().rename("diseases").reset_index()
+    st = pd.read_csv(os.path.join(OUT, "disease_burden", "status.csv")).drop(columns="diseases")
+    return st.merge(counts, on=["genetics", "family_status"], how="outer").fillna(0)
+
+
+def remaining_panel(a, b) -> pd.DataFrame:
+    """Every class of disease as a row under the BOTTLENECKS group that limits it, groups and the classes within them
+    in order of burden: its distinct human diseases (a) and the DALYs placed on them (b), each bar split by how far
+    drugs have got (figures.MAP_STATUS), with the total at right (landscape_status)."""
+    st = landscape_status()
+    burden = st.groupby("genetics").dalys.sum()
+    groups = sorted(BOTTLENECKS, key=lambda g: -burden.reindex(list(g[2])).sum())
+    values, ticks, labels, y = [], [], [], 0.0
+    for name, _, gs in groups:
+        a.text(-0.02, y, STEP_NAMES[name], transform=a.get_yaxis_transform(), ha="right", va="center",
+               fontweight="bold")
+        y -= 1
+        for g in sorted(gs, key=lambda g: -burden.get(g, 0)):
+            by = st[st.genetics.eq(g)].groupby("family_status")[["diseases", "dalys"]].sum()
+            for ax, col, scale, floor, pad in ((a, "diseases", 1, 400, 70), (b, "dalys", 1e6, 60, 12)):
+                total, left = float(by[col].sum()) / scale, 0.0
+                for label, statuses, color in figures.MAP_STATUS:
+                    w = float(by.reindex(list(statuses))[col].fillna(0).sum()) / scale
+                    ax.barh(y, w, left=left, height=0.7, color=color, linewidth=0)
+                    if w >= floor and w / total >= 0.15:
+                        ax.text(left + w / 2, y, f"{w / total:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
+                                color="white" if color == journal.BLUE else journal.INK)
+                    values.append({"group": STEP_NAMES[name], "class": g, "measure": col, "status": label, "value": w})
+                    left += w
+                ax.text(left + pad, y, f"{total:,.0f}", va="center", fontsize=journal.FLOOR)
+            ticks.append(y)
+            labels.append(CLASS_NAMES[g])
+            y -= 1
+        y -= 0.4
+    a.set_yticks(ticks, labels)
+    a.set_ylim(y + 0.6, 0.7)
+    a.set_xlim(0, 6400)
+    b.set_xlim(0, 860)
+    a.set_xlabel("Distinct diseases")
+    b.set_xlabel("Disease burden, million DALYs (2021)")
+    for ax in (a, b):
+        bare_y(ax)
+    a.legend(handles=[matplotlib.patches.Patch(color=c, label=lab) for lab, _, c in figures.MAP_STATUS],
+             loc="upper left", bbox_to_anchor=(0, -0.1), ncols=4, fontsize=journal.FLOOR, handlelength=1.0)
     return pd.DataFrame(values)
 
 
-def bottleneck_status_panel(ax) -> pd.DataFrame:
-    """The DALYs of all groups together, then of each group of BOTTLENECKS, as shares by how far drugs have got
-    (figures.MAP_STATUS, report.disease_burden status.csv), with the total at right."""
-    st = pd.read_csv(os.path.join(OUT, "disease_burden", "status.csv"))
-    classes = [g for *_, gs in BOTTLENECKS for g in gs]
-    bars = [("All diseases", st[st.genetics.isin(classes)], 0.0)]
-    bars += [(name, st[st.genetics.isin(gs)], -1.4 - i) for i, (name, _, gs) in enumerate(BOTTLENECKS)]
+def table1() -> None:
+    """Table 1: every group of BOTTLENECKS and each of its classes, by distinct diseases, the share ever tested, DALYs and
+    their share of all burden, and the shares of the group's burden never tested and with an approved drug (the
+    sources of remaining_panel), written as source data."""
+    st = landscape_status()
+    total = st.dalys.sum()
+    rows = []
+    for name, _, gs in BOTTLENECKS:
+        for label, classes in ((name, gs), *((g, (g,)) for g in gs if len(gs) > 1)):
+            by = st[st.genetics.isin(classes)].groupby("family_status")[["diseases", "dalys"]].sum()
+            d, y = by.diseases.sum(), by.dalys.sum()
+            rows.append({"group": name, "row": label, "diseases": int(d),
+                         "tested": int(d - by.diseases.get("never_tried", 0)),
+                         "dalys_million": y / 1e6, "share_of_burden": y / total,
+                         "burden_never_tested": by.dalys.get("never_tried", 0) / y,
+                         "burden_with_approved_drug": (by.dalys.get("approved", 0) + by.dalys.get("solved", 0)) / y})
+    pd.DataFrame(rows).to_csv(os.path.join(PAPER, "table1.values.csv"), index=False)
+
+
+# Therapy types shown in Extended Data Fig. 6, with at least this many programs started 2008-2019
+MIN_THERAPY_PROGRAMS = 10
+PHASE_SHADES = [("Phase 1", journal.LIGHT), ("Phase 2", journal.NEUTRAL), ("Phase 3", journal.SKY),
+                ("Approved", journal.BLUE)]
+
+
+@styled
+def extended_therapy_types():
+    """Extended Data: in inherited disease, (a) the share of industry programs started 2008-2019 that reached FDA
+    approval, by therapy type, with Wilson 95% intervals, and (b) programs started from 2020 by the furthest phase
+    reached (report.therapy_types by_type.csv), on the same rows."""
+    t = pd.read_csv(os.path.join(OUT, "therapy_types", "by_type.csv"))
+    old = t[t.period.eq("2008-2019") & t.programs.ge(MIN_THERAPY_PROGRAMS) & t.therapy.ne("Other")]
+    old = old.sort_values("approved_share", ascending=False)
+    new = t[t.period.eq("2020-2026")].set_index("therapy")
+    fig, (a, b) = plt.subplots(1, 2, figsize=(journal.DOUBLE, 62 * journal.MM), sharey=True,
+                               gridspec_kw={"wspace": 0.35})
     values = []
-    for label, x, y in bars:
-        by = x.groupby("family_status").dalys.sum()
-        total, left = float(by.sum()), 0.0
-        for status, statuses, color in figures.MAP_STATUS:
-            w = float(by.reindex(list(statuses)).fillna(0).sum()) / total
-            ax.barh(y, w, left=left, height=0.62, color=color, linewidth=0)
-            if w >= 0.06:
-                ax.text(left + w / 2, y, f"{w:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
-                        color="white" if color == journal.BLUE else journal.INK)
-            values.append({"group": label, "status": status, "share": w, "dalys": w * total})
-            left += w
-        ax.text(1.01, y, f"{total / 1e6:,.0f}", va="center", fontsize=journal.FLOOR)
-    ax.set_yticks([y for *_, y in bars], ["\n".join(textwrap.wrap(b[0], 40)) for b in bars])
-    ax.get_yticklabels()[0].set_fontweight("bold")
-    ax.axhline(-0.7, color=journal.NEUTRAL, linewidth=0.5)
-    ax.set_xlim(0, 1)
-    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
-    ax.set_xlabel("Share of DALYs by how far drugs have got (millions at right, 2021)")
-    ax.legend(handles=[matplotlib.patches.Patch(color=c, label=lab) for lab, _, c in figures.MAP_STATUS],
-              loc="upper left", bbox_to_anchor=(0, -0.28), ncols=4, fontsize=journal.FLOOR, handlelength=1.0)
-    bare_y(ax)
-    return pd.DataFrame(values)
+    for i, r in enumerate(old.itertuples()):
+        a.plot([r.lo, r.hi], [-i, -i], color=journal.INK, linewidth=0.9)
+        a.plot(r.approved_share, -i, "o", color=journal.INK, markersize=4)
+        a.text(1.02, -i, f"{r.approved} of {r.programs}", va="center", fontsize=journal.FLOOR,
+               transform=a.get_yaxis_transform())
+        n = new.loc[r.therapy] if r.therapy in new.index else None
+        counts = [0, 0, 0, 0] if n is None else [n.phase1, n.phase2, n.phase3 - n.approved, n.approved]
+        left = 0
+        for (label, color), c in zip(PHASE_SHADES, counts):
+            b.barh(-i, c, left=left, height=0.62, color=color, linewidth=0)
+            left += c
+        b.text(left + 2, -i, f"{left:,.0f}", va="center", fontsize=journal.FLOOR)
+        values.append({"therapy": r.therapy, "programs_2008_2019": r.programs, "approved": r.approved,
+                       "share": r.approved_share, "lo": r.lo, "hi": r.hi, "programs_since_2020": left,
+                       **{f"since_2020_{lab.lower().replace(' ', '_')}": c for (lab, _), c in zip(PHASE_SHADES, counts)}})
+    a.set_yticks([-i for i in range(len(old))], list(old.therapy))
+    a.set_xlim(0, 1)
+    a.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
+    a.set_xlabel("Programs started 2008-2019 that reached\nFDA approval (95% interval)")
+    b.set_xlabel("Programs started since 2020,\nby furthest phase reached")
+    for ax, letter in ((a, "a"), (b, "b")):
+        bare_y(ax)
+        ax.text(-0.02, 1.04, letter, transform=ax.transAxes, fontsize=journal.PANEL, fontweight="bold", ha="right")
+    b.set_xlim(0, max(values, key=lambda v: v["programs_since_2020"])["programs_since_2020"] * 1.15)
+    b.legend(handles=[matplotlib.patches.Patch(color=c, label=lab) for lab, c in PHASE_SHADES], loc="upper left",
+             bbox_to_anchor=(0, -0.42), ncols=4, fontsize=journal.FLOOR, handlelength=1.0, frameon=False)
+    fig.subplots_adjust(left=0.2, right=0.95, top=0.92, bottom=0.36)
+    journal.save(fig, os.path.join(PAPER, "extended_therapy_types"), pd.DataFrame(values))
 
 
 @styled
 def fig4():
-    """Diseases that approved drugs treat but do not solve (figures.not_one_drug_panel), for the wrong-patients reason
-    of Section 2."""
-    fig, ax = journal.figure("double", 75 * journal.MM)
-    journal.save(fig, os.path.join(PAPER, "fig4"), figures.not_one_drug_panel(ax))
-
-
-@styled
-def fig5():
-    """What remains: (a) each failure mode's share of stops, diseases and burden (failure_modes_panel), (b) the burden
-    of each group of BOTTLENECKS by how far drugs have got (bottleneck_status_panel)."""
-    fig = new(150)
-    p = panels(fig, [["a"], ["b"]], height_ratios=[1, 1])
-    parts = {"a": failure_modes_panel(p["a"].subplots()), "b": bottleneck_status_panel(p["b"].subplots())}
-    save(fig, 5, parts)
+    """What remains: (a) every class of disease under the step that limits it, by distinct diseases and by burden, split
+    by how far drugs have got (remaining_panel); (b) diseases that approved drugs treat but do not solve, and why
+    (figures.not_one_drug_panel)."""
+    fig = plt.figure(figsize=(journal.DOUBLE, 200 * journal.MM))
+    a1 = fig.add_axes((0.25, 0.5, 0.35, 0.48))
+    a2 = fig.add_axes((0.62, 0.5, 0.35, 0.48), sharey=a1)
+    b = fig.add_axes((0.25, 0.15, 0.6, 0.2))
+    fig.text(0.005, 0.995, "a", fontsize=journal.PANEL, fontweight="bold", va="top")
+    fig.text(0.005, 0.385, "b", fontsize=journal.PANEL, fontweight="bold", va="top")
+    parts = {"a": remaining_panel(a1, a2), "b": figures.not_one_drug_panel(b)}
+    a2.tick_params(axis="y", labelleft=False)  # the rows are named once, left of a's first half
+    save(fig, 4, parts)
 
 
 @styled
@@ -840,8 +872,9 @@ def supplementary_map():
 
 
 def main():
-    for draw in (fig1, fig2, fig3, fig4, fig5, extended_entry, extended_six_year, extended_atlas,
-                 extended_burden_route, extended_target_role, supplementary_map, supplementary_phases):
+    for draw in (fig1, fig2, fig3, fig4, extended_entry, extended_six_year, extended_atlas,
+                 extended_burden_route, extended_target_role, supplementary_map, supplementary_phases, table1,
+                 extended_therapy_types):
         draw()
 
 

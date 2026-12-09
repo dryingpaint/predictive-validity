@@ -17,6 +17,8 @@ for, its genetic architecture.
     python -m pipeline.disease_genetics classify   # LLM: genetic architecture of every MONDO disease (task
                                                    #   disease_genetic_cause; decisions only, read by
                                                    #   report.disease_landscape)
+    python -m pipeline.disease_genetics infection-check  # LLM: whether each disease filed under infection is caused
+                                                         #   by a pathogen (task disease_infectious_cause; decisions only)
     python -m pipeline.disease_genetics classes    # the class of every human MONDO disease, cancer, infectious and
                                                    #   acquired included -> preclin.disease_class
 
@@ -123,6 +125,28 @@ CHECK_TASK = llm.Task(name="disease_genetic_cause_check", prompt_version="v1", s
                       schema=SCHEMA, render=render, subject_type="mondo_disease", validate=check,
                       model="claude-opus-5-5", effort="medium", max_tokens=12000,
                       tools=[{"type": "web_search_20260209", "name": "web_search", "max_uses": 5}])
+# Whether a disease MONDO or the disease-area reading files under infection is caused by a pathogen present while it is
+# active: only such a disease is in the infectious class, whose drug targets lie in the pathogen
+INFECTION_SYSTEM = """You decide whether a human disease is an infection: whether it is caused by a pathogen (a virus, bacterium, fungus, parasite or prion, or a toxin it makes) that is present in the patient while the disease is active, so that a drug acting on the pathogen could treat it.
+
+Answer infection when the disease is the infection itself or its direct result while the pathogen is present (pneumococcal pneumonia, HIV infection, malaria, bacterial keratitis, Creutzfeldt-Jakob disease, tetanus), or when the term names a category of such diseases (eye infectious disorder).
+Answer not_infection when the disease is idiopathic, autoimmune, allergic, inflammatory, degenerative or structural, or a late effect that persists after the pathogen has gone (idiopathic pulmonary fibrosis, autoimmune encephalitis, post-polio syndrome, chalazion), even if MONDO files it under infectious disease or an infection can trigger it.
+reason: one sentence."""
+INFECTION_SCHEMA = {"type": "object",
+                    "properties": {"cause": {"type": "string", "enum": ["infection", "not_infection"]},
+                                   "reason": {"type": "string"}},
+                    "required": ["cause", "reason"], "additionalProperties": False}
+
+
+def render_infection(p: dict) -> str:
+    definition = f"\nDefinition: {p['definition']}" if p.get("definition") else ""
+    return f"Disease: {p['disease']} ({p['mondo_id']}){definition}"
+
+
+INFECTION_TASK = llm.Task(name="disease_infectious_cause", prompt_version="v1", schema_version="v1",
+                          system=INFECTION_SYSTEM, schema=INFECTION_SCHEMA, render=render_infection,
+                          subject_type="mondo_disease", model="claude-sonnet-5", effort="low", max_tokens=800)
+INFECTION_METHOD = "disease_infectious_cause@v1"
 CHECK_PER_CLASS = 25
 CHECK_SEED = 20261205
 CHECK_OUT = os.path.join(frame.REPO, "report", "audits", "disease_genetics_check.json")
@@ -426,10 +450,60 @@ def review_sheet(_args) -> None:
     print(f"{len(out)} diseases -> {REVIEW_OUT}")
 
 
+INFECTION_TERMS_SQL = """SELECT o.term_id AS mondo_id, o.label, left(o.definition, 600) AS definition
+                         FROM preclin.ontology_term o
+                         WHERE o.ontology = 'MONDO' AND NOT o.is_obsolete AND o.term_id = ANY(%s)"""
+
+
+def infection_terms() -> pd.DataFrame:
+    """Every human MONDO disease term MONDO places under infectious disease or the disease-area reading calls
+    infectious (ACQUIRED_GENOME infectious), with its label and definition."""
+    human = set(frame.query(HUMAN_TERMS_SQL, (NON_HUMAN_ROOT,)).mondo_id)
+    apart = set(frame.query(APART_SQL, ACQUIRED_GENOME["infectious"]).mondo_id) & human
+    return frame.query(INFECTION_TERMS_SQL, (sorted(apart),))
+
+
+def infection_items() -> dict[str, dict]:
+    t = infection_terms()
+    return {m: {"mondo_id": m, "disease": label, **({"definition": d} if isinstance(d, str) and d else {})}
+            for m, label, d in zip(t.mondo_id, t.label, t.definition)}
+
+
+PATHOGEN_PROGRAMS_SQL = """SELECT p.mondo_id, avg((m.target_kind = 'pathogen')::int) AS share
+                           FROM preclin.dev_program p JOIN preclin.moiety m USING (moiety_id)
+                           WHERE p.mondo_id = ANY(%s) GROUP BY 1"""
+
+
+def not_infections() -> set[str]:
+    """Terms the infection check (INFECTION_TASK) read as not an infection, except those at least half of whose drug
+    programs act on a pathogen: a term such as vaginitis names infections as well as other causes, and its programs
+    say which it is in the trials."""
+    d = llm.latest_decisions(INFECTION_TASK.name, INFECTION_TASK.prompt_version)
+    read = sorted(k for k, o in zip(d.key, d.parsed_output) if o["cause"] == "not_infection")
+    treated = frame.query(PATHOGEN_PROGRAMS_SQL, (read,))
+    return set(read) - set(treated.loc[treated.share.ge(0.5), "mondo_id"])
+
+
+def infection_check(_args) -> None:
+    it = infection_items()
+    run_id = llm.run(INFECTION_TASK, it)
+    decided = llm.decisions(run_id)
+    with llm.connect() as conn, conn.cursor() as cur:
+        llm.record_method(cur, INFECTION_METHOD, "Whether a disease filed under infection is caused by a pathogen",
+                          INFECTION_SYSTEM, ["MONDO", "preclin.mondo_bio_area"],
+                          {"task": INFECTION_TASK.name, "model": INFECTION_TASK.model, "run": str(run_id)})
+        conn.commit()
+    print(f"items={len(it)} decided={len(decided)} causes={dict(Counter(o['cause'] for _, _, o in decided))}")
+
+
 def items() -> dict[str, dict]:
-    """One item per MONDO disease outside APART_ROOTS and APART_AREAS, with its definition and the MONDO-asserted
-    genes of it and its subtypes (its own first, then the most frequent)."""
+    """One item per MONDO disease outside APART_ROOTS and APART_AREAS, and per disease filed under infection that the
+    infection check read as not an infection (outside cancer), with its definition and the MONDO-asserted genes of it
+    and its subtypes (its own first, then the most frequent)."""
     tried = frame.query(DISEASES_SQL, (list(APART_AREAS), list(APART_ROOTS), [NON_HUMAN_ROOT]))
+    cancer = set(frame.query(APART_SQL, ACQUIRED_GENOME["cancer"]).mondo_id)
+    extra = frame.query(INFECTION_TERMS_SQL, (sorted(not_infections() - cancer - set(tried.mondo_id)),))
+    tried = pd.concat([tried, extra], ignore_index=True)
     asserted = frame.query(ASSERTED_SQL, (list(tried.mondo_id),))
     shown = {}
     for m, g in asserted.groupby("term_id"):
@@ -583,13 +657,16 @@ def curated_class(statuses: set[str], genes: set[str], subtype_genes: set[str], 
 def disease_class(t: pd.DataFrame) -> pd.DataFrame:
     """The class (CLASS_OF_DISEASE) of each term (t: mondo_id) and its basis: curated where OMIM, HPO, Orphanet or MONDO's causal genes
     say anything about it or its subtypes (curated_class), else the class pipeline.disease_genetics classify gave it
-    (model)."""
+    (model). A term filed under infection (ACQUIRED_GENOME) is infectious unless the infection check read it as not an
+    infection, in which case it takes the genetic rules like any other disease."""
     acquired_genome = {c: set(frame.query(APART_SQL, args).mondo_id) for c, args in ACQUIRED_GENOME.items()}
     inherited = set(frame.query(CHROMOSOMAL_SQL, (list(INHERITED_ROOTS),)).mondo_id)
     groupings = set(frame.query(SUBSET_SQL, (list(GROUPING_SUBSETS),)).mondo_id)
     chromosomal = set(frame.query(CHROMOSOMAL_SQL, (list(CHROMOSOMAL_ROOTS),)).mondo_id)
     d = llm.latest_decisions(TASK.name, TASK.prompt_version)
     model = {k: o["class"] for k, o in zip(d.key, d.parsed_output)}
+    infection_read = set(llm.latest_decisions(INFECTION_TASK.name, INFECTION_TASK.prompt_version).key)
+    non_infections = not_infections()
     c = frame.query(CURATED_SQL)
     statuses = c.groupby("mondo_id").status.apply(set)
     known = c[c.status.eq("gene_known")]
@@ -606,8 +683,8 @@ def disease_class(t: pd.DataFrame) -> pd.DataFrame:
         if m in acquired_genome["cancer"] and m not in inherited:
             out.append(("cancer", "curated"))
             continue
-        if m in acquired_genome["infectious"]:
-            out.append(("infectious", "curated"))
+        if m in acquired_genome["infectious"] and m not in non_infections:
+            out.append(("infectious", "model" if m in infection_read else "curated"))
             continue
         if m in chromosomal:
             out.append(("chromosomal", "curated"))
@@ -618,7 +695,7 @@ def disease_class(t: pd.DataFrame) -> pd.DataFrame:
         out.append((cur, "curated") if cur else (model.get(m, "unclassified"), "model" if m in model else "none"))
     return pd.DataFrame(out, columns=["genetics", "basis"], index=t.index)
 
-CLASS_METHOD = "disease_class@v1"
+CLASS_METHOD = "disease_class@v2"
 
 
 def classes(_args) -> None:
@@ -645,6 +722,7 @@ def main() -> None:
     sub.add_parser("check-model").set_defaults(fn=check_model)
     sub.add_parser("check-registries").set_defaults(fn=check_registries)
     sub.add_parser("review-sheet").set_defaults(fn=review_sheet)
+    sub.add_parser("infection-check").set_defaults(fn=infection_check)
     sub.add_parser("classes").set_defaults(fn=classes)
     args = ap.parse_args()
     args.fn(args)

@@ -9,7 +9,8 @@ pathogen molecule (preclin.pathogen_entity single_target), the whole organism (a
 vaccine, a phage, a microbiome product), a human target (host-directed), or nothing single (other). A pathogen-molecule
 program takes the kind of pathogen of its primary molecules (preclin.pathogen_organism; mixed when they differ). A
 program's target is established at entry when an entity acting on one of its primary molecules (pathogen) or genes
-(human) was FDA-approved, for any disease, before that phase entry, and new otherwise.
+(human) was FDA-approved, for any disease, before that phase entry, or (pathogen) when a product on the molecule was
+licensed before then (preclin.pathogen_molecule.prior_licence_year, dated 1 January of its year), and new otherwise.
 
 Likelihood of approval (LOA) and phase rates are the report's (advanced over advanced plus suspended, per phase);
 95% intervals resample primary-target sets. Vaccine LOA is low by construction (strain-updated formulations are
@@ -92,6 +93,11 @@ def cohort() -> pd.DataFrame:
     genes = {m: sorted(g.target_key) for m, g in ht.groupby("moiety_id")}
     kinds = pt.groupby("moiety_id").kind.agg(lambda k: k.iloc[0] if k.nunique() == 1 else "mixed")
     first_mol = pt.assign(f=pt.moiety_id.map(first_fda)).groupby("target_key").f.min()
+    licence = frame.query("SELECT target_key, prior_licence_year FROM preclin.pathogen_molecule "
+                          "WHERE prior_licence_year IS NOT NULL")
+    first_mol = first_mol.combine(pd.to_datetime(licence.set_index("target_key").prior_licence_year.astype(str) + "-01-01"),
+                                  lambda a, b: min(x for x in (a, b) if pd.notna(x)) if pd.notna(a) or pd.notna(b)
+                                  else pd.NaT)
     pt["name"] = pt.target_key.str.split(" | ", regex=False).str[1]
     first_name = pt.assign(f=pt.moiety_id.map(first_fda)).groupby("name").f.min()
     name_of = dict(zip(pt.target_key, pt.name))
@@ -293,7 +299,7 @@ def origin_contrasts(m: pd.DataFrame) -> pd.DataFrame:
     out = []
     for o, g in x.groupby("origin"):
         rest = x[x.origin.ne(o)]
-        row = {"origin": o, "molecules": int(g.molecules.sum()),
+        row = {"origin": o, "molecules": int(g.molecules.sum()), "vaccine_groups": int(g.vaccine.sum()),
                **{f"worked_{k}": v for k, v in share_ci(int(g.worked.sum()), len(g)).items()},
                "others_worked": int(rest.worked.sum()), "others": int(len(rest))}
         if len(g) >= 5 and g.worked.any():

@@ -4,6 +4,7 @@ for drugs that act on a microbe or virus (preclin.moiety.target_kind pathogen), 
     python -m pipeline.pathogen_origin targets     # LLM: each pathogen-acting entity's pathogen targets
     python -m pipeline.pathogen_origin organisms   # LLM: what kind of pathogen each named organism is
     python -m pipeline.pathogen_origin build       # pathogen molecules of infectious-disease programs in Phase 2 or 3
+    python -m pipeline.pathogen_origin licences    # LLM: a US-licensed product already on each window molecule
     python -m pipeline.pathogen_origin label       # what first proposed each molecule first entered in the window
     python -m pipeline.pathogen_origin check       # a second model checks each graded label against its source
 
@@ -14,7 +15,8 @@ a microbiome product) has no single target. The unit is the molecule: in infecti
 molecule belongs to, so a molecule is proposed once, not once per infection site. A molecule enters when an
 infectious-disease program on it (preclin.mondo_bio_area) entered Phase 2 or 3 with an industry trial, vaccines
 included; it was established at entry when an entity with it as a primary target was FDA-approved, for any disease,
-before its first entry. Molecules first entered in the report's window are labelled: an established one takes
+before its first entry, or when LICENCE_TASK finds an FDA-licensed product on it licensed before then (the approval
+records miss vaccines and biologics licensed before 2015 that have no registered trial). Molecules first entered in the report's window are labelled: an established one takes
 earlier_drug_on_target from the FDA record, and every other is labelled from ORIGINS by a model that may search the
 web and cites only sources dated before the entry year; a second model checks the quote, the year and the category,
 and a label it does not support is stored unclear.
@@ -285,10 +287,93 @@ def build(_args) -> None:
                          int(r.first_moiety_id), int(r.programs),
                          r.first_fda_approval.date() if pd.notna(r.first_fda_approval) else None,
                          bool(r.established_at_entry), True) for r in hub.itertuples()])
+        cur.execute(ESTABLISHED_BY_LICENCE_SQL)
         conn.commit()
     win = hub.first_entry.between(pd.Timestamp(SECTION1[0]), pd.Timestamp(SECTION1[1]))
     print(f"{len(hub):,} molecules; established at entry {int(hub.established_at_entry.sum()):,}; in the window "
           f"{int(win.sum()):,} ({int((win & hub.established_at_entry).sum()):,} established)")
+
+
+# --- licences ---
+
+ESTABLISHED_BY_LICENCE_SQL = """UPDATE preclin.pathogen_molecule
+                                SET established_at_entry = coalesce(first_fda_approval < first_entry, false)
+                                    OR coalesce(prior_licence_year < extract(year FROM first_entry), false)"""
+
+LICENCE_SYSTEM = """You check whether a product acting on a pathogen molecule had already been licensed or approved by the US FDA before a given year.
+
+Count a product only if this molecule is its defined active ingredient or antigen: the antigen of a subunit, polysaccharide, conjugate, recombinant, virus-like-particle or split vaccine whose potency is defined by it (an inactivated influenza vaccine counts for haemagglutinin); the molecule an antimicrobial or antibody acts on. A live or whole-cell vaccine does not count for a single molecule of it, and a diagnostic test or assay does not count at all. The same molecule of another strain, serotype or lineage of the same species counts (an earlier seasonal influenza vaccine counts for a new lineage's haemagglutinin); the same kind of molecule in a different species does not. A product licensed and later withdrawn counts.
+
+licensed: true if such a product was FDA-licensed or approved before the cutoff year.
+product: its name; year: the year of its first US licence or approval; empty and null when not licensed.
+quote: verbatim text from a source you retrieved that gives the licence and its year; empty when not licensed.
+sources: the URLs or PMIDs (PMID:n) of those sources; empty when not licensed."""
+
+LICENCE_SCHEMA = {
+    "type": "object",
+    "properties": {"licensed": {"type": "boolean"}, "product": {"type": "string"},
+                   "year": {"type": ["integer", "null"]}, "quote": {"type": "string"},
+                   "sources": {"type": "array", "items": {"type": "string"}}},
+    "required": ["licensed", "product", "year", "quote", "sources"],
+    "additionalProperties": False,
+}
+
+
+def render_licence(p: dict) -> str:
+    return f"Organism: {p['organism']}\nMolecule: {p['molecule']}\nCutoff year: {p['cutoff_year']}"
+
+
+def validate_licence(p: dict, out: dict) -> None:
+    """Raise ValueError when a licence answer breaks a rule (pipeline.llm stores it invalid)."""
+    if not out["licensed"]:
+        if out["product"].strip() or out["year"] is not None or out["quote"].strip() or out["sources"]:
+            raise ValueError("an unlicensed answer carries a product, year, quote or source")
+        return
+    if not out["product"].strip() or out["year"] is None or not out["quote"].strip() or not out["sources"]:
+        raise ValueError("a licensed answer needs a product, year, quote and source")
+    if out["year"] >= p["cutoff_year"]:
+        raise ValueError(f"licensed {out['year']}, not before {p['cutoff_year']}")
+    retrieved = {llm.norm_url(u) for u in out.get("retrieved_urls", [])}
+    for s in out["sources"]:
+        if not s.startswith("PMID:") and llm.norm_url(s) not in retrieved:
+            raise ValueError(f"cites a source it did not retrieve: {s}")
+
+
+LICENCE_TASK = llm.Task(name="pathogen_molecule_licence", prompt_version="v2", schema_version="v1",
+                        system=LICENCE_SYSTEM, schema=LICENCE_SCHEMA, render=render_licence,
+                        validate=validate_licence, subject_type="pathogen_molecule", model="claude-sonnet-5",
+                        effort="medium", max_tokens=8000, tools=TOOLS)
+LICENCE_PASSES = 3
+LICENCE_SQL = """SELECT target_key, organism, molecule, first_entry FROM preclin.pathogen_molecule
+                 WHERE current AND first_entry BETWEEN %s AND %s
+                   AND NOT (first_fda_approval IS NOT NULL AND first_fda_approval < first_entry)"""
+
+
+def licences(_args) -> None:
+    """Ask LICENCE_TASK of every window molecule the approval records do not already establish, up to LICENCE_PASSES
+    times for answers that fail validation, and mark a molecule established when a product was licensed before its
+    first entry year."""
+    q = frame.query(LICENCE_SQL, SECTION1)
+    items = {r.target_key: {"organism": r.organism, "molecule": r.molecule,
+                            "cutoff_year": pd.Timestamp(r.first_entry).year} for r in q.itertuples()}
+    decided, todo = [], items
+    for _ in range(LICENCE_PASSES):
+        if not todo:
+            break
+        new = llm.decisions(llm.run(LICENCE_TASK, todo))
+        decided += new
+        todo = {k: v for k, v in todo.items() if k not in {d[0] for d in new}}
+    rows = [(k, o["year"] if o["licensed"] else None, o["product"].strip() or None, did) for k, did, o in decided]
+    with llm.connect() as conn, conn.cursor() as cur:
+        execute_values(cur, """UPDATE preclin.pathogen_molecule t SET prior_licence_year = v.year,
+                                 prior_licence_product = v.product, prior_licence_decision_id = v.did
+                               FROM (VALUES %s) AS v(target_key, year, product, did)
+                               WHERE t.target_key = v.target_key""", rows,
+                       template="(%s, %s::integer, %s, %s::bigint)")
+        cur.execute(ESTABLISHED_BY_LICENCE_SQL)
+        conn.commit()
+    print(f"checked={len(items)} answered={len(decided)} licensed={sum(1 for r in rows if r[1] is not None)} "
+          f"unanswered={len(todo)}")
 
 
 # --- label ---
@@ -361,7 +446,8 @@ LABEL_PASSES = 3
 CONTEXT = ("first_program",)
 
 WINDOW_SQL = """SELECT t.target_key, t.organism, t.molecule, t.first_entry, t.established_at_entry,
-                       t.first_fda_approval, o.label AS disease, m.name AS entity, t.first_moiety_id
+                       coalesce(extract(year FROM t.first_fda_approval)::int, t.prior_licence_year) AS established_year,
+                       o.label AS disease, m.name AS entity, t.first_moiety_id
                 FROM preclin.pathogen_molecule t
                 JOIN preclin.ontology_term o ON o.ontology = 'MONDO' AND o.term_id = t.first_mondo_id
                 JOIN preclin.moiety m ON m.moiety_id = t.first_moiety_id
@@ -375,9 +461,9 @@ FIRST_TRIAL_SQL = """SELECT DISTINCT ON (p.moiety_id, p.mondo_id) p.moiety_id, p
 
 def label_items(window: pd.DataFrame) -> dict[str, dict]:
     """One labelling payload per window molecule not established at entry and not yet labelled at its cutoff year (a
-    molecule never answered, not_reached, is asked again)."""
+    molecule never answered, not_reached, or holding a record origin it no longer has, is asked again)."""
     done = frame.query("""SELECT target_key, cutoff_year FROM preclin.pathogen_molecule_origin
-                          WHERE origin <> 'not_reached'""")
+                          WHERE origin <> 'not_reached' AND grade <> 'record'""")
     done = dict(zip(done.target_key, done.cutoff_year))
     first_mondo = frame.query("SELECT target_key, first_mondo_id FROM preclin.pathogen_molecule")
     first_mondo = dict(zip(first_mondo.target_key, first_mondo.first_mondo_id))
@@ -401,8 +487,8 @@ def label(args) -> None:
     asking again up to LABEL_PASSES times for answers that fail validation; with --model, another model labels under
     the same prompt (molecules the default model refuses), each decision recording its model."""
     window = frame.query(WINDOW_SQL, SECTION1)
-    record = [(r.target_key, pd.Timestamp(r.first_entry).year, RECORD_ORIGIN, pd.Timestamp(r.first_fda_approval).year,
-               "record", [], None, None, "not_checked") for r in window[window.established_at_entry].itertuples()]
+    record = [(r.target_key, pd.Timestamp(r.first_entry).year, RECORD_ORIGIN, int(r.established_year), "record", [],
+               None, None, "not_checked") for r in window[window.established_at_entry].itertuples()]
     items = label_items(window)
     task = dataclasses.replace(LABEL_TASK, model=args.model) if getattr(args, "model", None) else LABEL_TASK
     decided, todo = [], items
@@ -501,8 +587,8 @@ def check(_args) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
-    for name, fn in (("targets", targets), ("organisms", organisms), ("build", build), ("label", label),
-                     ("check", check)):
+    for name, fn in (("targets", targets), ("organisms", organisms), ("build", build), ("licences", licences),
+                     ("label", label), ("check", check)):
         p = sub.add_parser(name)
         p.set_defaults(fn=fn)
         if name == "label":
