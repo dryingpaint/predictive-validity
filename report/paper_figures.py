@@ -825,21 +825,21 @@ def extended_therapy_types():
 
 @styled
 def fig4():
-    """Diseases that approved drugs treat but do not solve (figures.not_one_drug_panel), for the wrong-patients reason
-    of Section 2."""
-    fig, ax = journal.figure("double", 75 * journal.MM)
-    journal.save(fig, os.path.join(PAPER, "fig4"), figures.not_one_drug_panel(ax))
-
-
-@styled
-def fig5():
     """What remains: every class of disease under the step that limits it, by distinct diseases and by burden, split by
     how far drugs have got (remaining_panel)."""
     fig, (a, b) = plt.subplots(1, 2, figsize=(journal.DOUBLE, 95 * journal.MM), sharey=True,
                                gridspec_kw={"wspace": 0.08})
     values = remaining_panel(a, b)
     fig.subplots_adjust(left=0.23, right=0.97, top=0.98, bottom=0.2)
-    journal.save(fig, os.path.join(PAPER, "fig5"), values)
+    journal.save(fig, os.path.join(PAPER, "fig4"), values)
+
+
+@styled
+def fig5():
+    """Diseases that approved drugs treat but do not solve (figures.not_one_drug_panel), in the treated-not-solved part of
+    Section 3."""
+    fig, ax = journal.figure("double", 75 * journal.MM)
+    journal.save(fig, os.path.join(PAPER, "fig5"), figures.not_one_drug_panel(ax))
 
 
 @styled
