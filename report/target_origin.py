@@ -505,7 +505,8 @@ def main() -> None:
     table.to_csv(os.path.join(OUT, "by_origin.csv"), index=False)
     current = pairs[pairs.current]
     p = pair_frame(groups)
-    counts, origins = origin_counts(groups[in_window(groups)])
+    win = groups[in_window(groups)]  # the drug groups first tested in the window, as every count of targets
+    counts, origins = origin_counts(win)
     _, origins_pairs = origin_counts(current[in_window(current)])
     counts.to_csv(os.path.join(OUT, "origin_counts.csv"), index=False)
     tt = trend_targets(grouped[grouped.current], groups, Evidence(frame.programs()), frame.snapshot())
@@ -529,15 +530,15 @@ def main() -> None:
          "any_date": {"labels_restored": int(year_only.grade.isin(("stated", "pattern")).sum()),
                       "entries_moved": int((e.origin != e_any.origin).sum())},
          "origins": origins, "origins_pairs": origins_pairs, "agreement": agreement(),
-         "drug_groups": {"groups": int(groups.origin.notna().sum()), "pairs": origins_pairs["labelled"],
-                         "multi_gene": int((groups.origin.notna() & groups.genes.gt(1)).sum()),
-                         "largest": int(groups.loc[groups.origin.notna(), "genes"].max()),
+         "drug_groups": {"groups": int(win.origin.notna().sum()), "pairs": origins_pairs["labelled"],
+                         "multi_gene": int((win.origin.notna() & win.genes.gt(1)).sum()),
+                         "largest": int(win.loc[win.origin.notna(), "genes"].max()),
                          "status": {s: int(e_grp.origin.eq(s).sum()) for s in STATUSES}},
          "replacement": {"entities": len(replacing),
                          "entries": int(e.moiety_id.isin(replacing).sum()),
                          "genetic_entries": int((e.moiety_id.isin(replacing)
                                                  & e.origin.isin(ROUTES["genetics"])).sum())},
-         "china": china(current, grouped[grouped.current]),
+         "china": china(current[in_window(current)], grouped[grouped.current & grouped.group.isin(win.group)]),
          "by_area": by_area(p),
          "pairs": {"labelled": int(len(p)), "validated_at_entry": int(p.origin.eq("validated_at_entry").sum()),
                    "origin": p.origin.value_counts().to_dict(),

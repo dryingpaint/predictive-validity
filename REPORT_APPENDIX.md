@@ -100,10 +100,10 @@ The numbers each figure in the main tab draws, with the columns the figures leav
 
 | Transition | All programs (95% CI) | Developed in the US (95% CI) | BIO 2011–2020 |
 | :---- | :---- | :---- | :---- |
-| Phase 1 → Phase 2 | 57.3% (55.3–59.1), n=6,229 | 58.2% (55.4–60.9), n=3,950 | 52.0% |
-| Phase 2 → Phase 3 | 31.5% (30.0–32.9), n=6,097 | 34.0% (32.2–35.8), n=3,994 | 28.9% |
-| Phase 3 → Approval | 43.2% (40.4–46.1), n=1,994 | 57.1% (54.0–60.2), n=1,425 | 52.4% |
-| **Phase 1 → Approval (LOA)** | **7.8%** (7.0–8.6) | **11.3%** (10.0–12.6) | **7.9%** (novel drugs 6.8%) |
+| Phase 1 → Phase 2 | 57.7% (55.6–59.7), n=6,183 | 58.8% (56.3–61.3), n=3,913 | 52.0% |
+| Phase 2 → Phase 3 | 31.5% (30.1–32.9), n=6,093 | 34.0% (32.3–35.8), n=3,990 | 28.9% |
+| Phase 3 → Approval | 43.3% (40.3–46.0), n=1,992 | 57.1% (54.0–60.3), n=1,425 | 52.4% |
+| **Phase 1 → Approval (LOA)** | **7.9%** (7.0–8.7) | **11.4%** (10.3–12.7) | **7.9%** (novel drugs 6.8%) |
 
 ### Why programs stop
 
@@ -111,14 +111,14 @@ Cause of each Phase 2 and 3 stop as registered and after tracing.
 
 | Cause of the stop | As registered | After tracing: sourced | After tracing: sourced or likely |
 | :---- | :---- | :---- | :---- |
-| Efficacy or exposure (PK, dose, formulation) | 29% (1,611) | 41% (2,264) | 46% (2,506) |
-| Safety | 1% (69) | 4% (201) | 4% (212) |
-| Sponsor decision (portfolio, commercial, partner, acquisition, funding or closure) | 5% (270) | 12% (665) | 20% (1,124) |
+| Efficacy or exposure (PK, dose, formulation) | 29% (1,611) | 41% (2,270) | 46% (2,512) |
+| Safety | 1% (69) | 4% (204) | 4% (215) |
+| Sponsor decision (portfolio, commercial, partner, acquisition, funding or closure) | 5% (270) | 12% (655) | 20% (1,114) |
 | Operational (enrollment, sites, supply, regulatory) | 5% (286) | 6% (323) | 6% (343) |
-| Positive readout, not yet advanced | 9% (521) | 17% (945) | 18% (979) |
+| Positive readout, not yet advanced | 9% (521) | 17% (931) | 18% (965) |
 | Unknown | 50% (2,729) | 15% (818) | 1% (47) |
-| Did not actually stop | 0% (0) | 4% (220) | 4% (225) |
-| Not a development program | 0% (0) | 1% (50) | 1% (50) |
+| Did not actually stop | 0% (0) | 4% (229) | 4% (234) |
+| Not a development program | 0% (0) | 1% (56) | 1% (56) |
 
 ### Why drugs that engaged their target failed, by disease
 
@@ -128,50 +128,51 @@ By disease area, each failure mode as a share of the area's stops.
 
 | Disease area | Stops | Target not causal | Causal: drug fell short | Causal: wrong patients | Causal: wrong time | Unclear: trial couldn't answer | Unclear: unresolved |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| All areas | 1,062 | 61% | 5% | 5% | 0% | 6% | 22% |
-| Oncology | 320 | 58% | 8% | 10% | 0% | 3% | 20% |
-| Autoimmune | 123 | 68% | 4% | 5% | 0% | 7% | 15% |
-| Neurology | 122 | 68% | 4% | 4% | 1% | 5% | 18% |
-| Other | 118 | 85% | 1% | 1% | 0% | 7% | 7% |
-| Respiratory | 79 | 58% | 3% | 3% | 0% | 8% | 29% |
-| Psychiatry | 61 | 56% | 3% | 2% | 0% | 15% | 25% |
-| Cardiovascular | 54 | 56% | 4% | 4% | 2% | 7% | 28% |
-| Infectious disease | 43 | 16% | 0% | 0% | 0% | 2% | 81% |
-| Gastroenterology | 37 | 54% | 3% | 3% | 3% | 8% | 30% |
-| Ophthalmology | 29 | 72% | 7% | 0% | 3% | 10% | 7% |
-| Endocrine | 26 | 38% | 23% | 8% | 0% | 8% | 23% |
-| Metabolic | 19 | 53% | 0% | 11% | 0% | 0% | 37% |
-| Allergy | 12 | 67% | 0% | 0% | 0% | 0% | 33% |
-| Urology | 10 | 80% | 0% | 10% | 0% | 10% | 0% |
-| Hematology | 9 | 67% | 22% | 0% | 0% | 0% | 11% |
+| All areas | 1,148 | 61% | 6% | 5% | 1% | 6% | 21% |
+| Oncology | 350 | 57% | 8% | 10% | 0% | 3% | 22% |
+| Autoimmune | 132 | 67% | 4% | 5% | 0% | 7% | 17% |
+| Neurology | 129 | 67% | 4% | 5% | 1% | 5% | 19% |
+| Other | 129 | 83% | 1% | 1% | 0% | 6% | 9% |
+| Respiratory | 81 | 59% | 2% | 2% | 0% | 10% | 26% |
+| Psychiatry | 63 | 56% | 3% | 2% | 0% | 16% | 24% |
+| Cardiovascular | 58 | 55% | 3% | 3% | 2% | 7% | 29% |
+| Infectious disease | 46 | 22% | 17% | 2% | 13% | 9% | 37% |
+| Gastroenterology | 38 | 58% | 5% | 3% | 3% | 8% | 24% |
+| Ophthalmology | 38 | 74% | 5% | 0% | 3% | 8% | 11% |
+| Endocrine | 29 | 38% | 24% | 7% | 0% | 7% | 24% |
+| Metabolic | 20 | 50% | 0% | 10% | 0% | 0% | 40% |
+| Allergy | 14 | 64% | 0% | 0% | 0% | 0% | 36% |
+| Urology | 11 | 82% | 0% | 9% | 0% | 9% | 0% |
+| Hematology | 10 | 60% | 20% | 0% | 0% | 0% | 20% |
 
 Every disease with at least ten such stops, by group and then by failure mode.
 
 | Disease | Area | Stops | Target not causal | Target causal | Unclear | Causal: drug fell short | Causal: wrong patients | Causal: wrong time | Unclear: trial couldn't answer | Unclear: unresolved |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| No disease term (symptom or procedure) | Other | 43 | 95% | 0% | 5% | 0% | 0% | 0% | 5% | 0% |
-| Non-small cell lung carcinoma | Oncology | 37 | 51% | 11% | 38% | 0% | 11% | 0% | 3% | 35% |
+| No disease term (symptom or procedure) | Other | 49 | 92% | 0% | 8% | 0% | 0% | 0% | 4% | 4% |
+| Non-small cell lung carcinoma | Oncology | 40 | 50% | 10% | 40% | 0% | 10% | 0% | 2% | 38% |
+| Rheumatoid arthritis | Autoimmune | 32 | 59% | 9% | 31% | 6% | 3% | 0% | 3% | 28% |
 | Asthma | Respiratory | 30 | 43% | 3% | 53% | 3% | 0% | 0% | 7% | 47% |
-| Rheumatoid arthritis | Autoimmune | 29 | 59% | 10% | 31% | 7% | 3% | 0% | 3% | 28% |
-| Alzheimer disease | Neurology | 26 | 62% | 12% | 27% | 4% | 8% | 0% | 0% | 27% |
-| Colorectal cancer | Oncology | 21 | 52% | 24% | 24% | 5% | 19% | 0% | 10% | 14% |
-| Ovarian cancer | Oncology | 19 | 58% | 26% | 16% | 16% | 11% | 0% | 0% | 16% |
+| Alzheimer disease | Neurology | 27 | 59% | 15% | 26% | 4% | 11% | 0% | 0% | 26% |
+| Colorectal cancer | Oncology | 24 | 54% | 25% | 21% | 8% | 17% | 0% | 8% | 12% |
+| Ovarian cancer | Oncology | 22 | 50% | 23% | 27% | 14% | 9% | 0% | 0% | 27% |
 | Breast cancer | Oncology | 19 | 58% | 21% | 21% | 5% | 16% | 0% | 0% | 21% |
-| Ulcerative colitis | Autoimmune | 17 | 65% | 12% | 24% | 6% | 6% | 0% | 12% | 12% |
-| Hepatocellular carcinoma | Oncology | 16 | 56% | 38% | 6% | 19% | 19% | 0% | 0% | 6% |
+| Ulcerative colitis | Autoimmune | 18 | 67% | 11% | 22% | 6% | 6% | 0% | 11% | 11% |
+| Malignant pancreatic neoplasm | Oncology | 17 | 59% | 6% | 35% | 0% | 6% | 0% | 0% | 35% |
+| Hepatocellular carcinoma | Oncology | 17 | 59% | 35% | 6% | 18% | 18% | 0% | 0% | 6% |
 | Atopic eczema | Other | 15 | 87% | 0% | 13% | 0% | 0% | 0% | 0% | 13% |
-| Malignant pancreatic neoplasm | Oncology | 15 | 67% | 0% | 33% | 0% | 0% | 0% | 0% | 33% |
-| Prostate cancer | Oncology | 13 | 69% | 23% | 8% | 23% | 0% | 0% | 0% | 8% |
-| Type 2 diabetes mellitus | Endocrine | 13 | 23% | 31% | 46% | 15% | 15% | 0% | 15% | 31% |
-| Chronic obstructive pulmonary disease | Respiratory | 13 | 69% | 8% | 23% | 0% | 8% | 0% | 8% | 15% |
-| Small cell lung carcinoma | Oncology | 13 | 69% | 8% | 23% | 0% | 8% | 0% | 0% | 23% |
-| Schizophrenia | Psychiatry | 13 | 46% | 0% | 54% | 0% | 0% | 0% | 0% | 54% |
+| Prostate cancer | Oncology | 15 | 67% | 20% | 13% | 20% | 0% | 0% | 0% | 13% |
+| Schizophrenia | Psychiatry | 14 | 50% | 0% | 50% | 0% | 0% | 0% | 0% | 50% |
+| Type 2 diabetes mellitus | Endocrine | 14 | 21% | 29% | 50% | 14% | 14% | 0% | 14% | 36% |
+| Chronic obstructive pulmonary disease | Respiratory | 14 | 71% | 7% | 21% | 0% | 7% | 0% | 7% | 14% |
 | Acute myeloid leukemia | Oncology | 13 | 38% | 15% | 46% | 8% | 8% | 0% | 8% | 38% |
+| Small cell lung carcinoma | Oncology | 13 | 69% | 8% | 23% | 0% | 8% | 0% | 0% | 23% |
+| Systemic lupus erythematosus | Autoimmune | 12 | 58% | 25% | 17% | 0% | 25% | 0% | 17% | 0% |
 | Plasma cell myeloma | Oncology | 12 | 58% | 17% | 25% | 8% | 8% | 0% | 0% | 25% |
 | Major depressive disorder | Psychiatry | 12 | 42% | 17% | 42% | 8% | 8% | 0% | 17% | 25% |
-| Systemic lupus erythematosus | Autoimmune | 11 | 64% | 18% | 18% | 0% | 18% | 0% | 18% | 0% |
+| Idiopathic pulmonary fibrosis | Respiratory | 11 | 91% | 0% | 9% | 0% | 0% | 0% | 0% | 9% |
 | Crohn disease | Autoimmune | 10 | 60% | 10% | 30% | 10% | 0% | 0% | 20% | 10% |
-| Idiopathic pulmonary fibrosis | Respiratory | 10 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Diffuse large B-cell lymphoma | Oncology | 10 | 50% | 20% | 30% | 20% | 0% | 0% | 10% | 20% |
 
 ### Why efficacy failed
 
@@ -180,9 +181,9 @@ Efficacy and exposure stops by what the evidence shows about target engagement, 
 | What the evidence shows | Phase 2 | Phase 3 | Phase 2 and 3 | Outside oncology |
 | :---- | :---- | :---- | :---- | :---- |
 | Not engaged: exposure or engagement too low, or another drug on the target worked | 11% (200) | 10% (52) | 11% (252) | 10% (168) |
-| Engaged, no benefit: target or mechanism wrong for the disease as tested | 47% (816) | 50% (248) | 47% (1,064) | 45% (744) |
+| Engaged, no benefit: target or mechanism wrong for the disease as tested | 47% (817) | 50% (248) | 48% (1,065) | 45% (745) |
 | Trial design, population or endpoint, mechanism not in question | 6% (102) | 9% (47) | 7% (149) | 8% (129) |
-| No engagement data: no human evidence of engagement either way | 36% (626) | 30% (149) | 35% (775) | 37% (624) |
+| No engagement data: no human evidence of engagement either way | 36% (625) | 30% (149) | 35% (774) | 37% (623) |
 | **Not engaged, of failures whose mechanism was tested** | **20%** (17–22) | **17%** (13–22) | **19%** (17–22) | **18%** (16–21) |
 | Programs (entities) | 1,745 (1,348) | 496 (433) | 2,241 (1,658) | 1,666 (1,310) |
 
@@ -191,27 +192,27 @@ Efficacy and exposure stops by what the evidence shows about target engagement, 
 | Disease area | All programs, LOA (95% CI) | Entities | Developed in the US, LOA (95% CI) | BIO 2011–2020 |
 | :---- | :---- | :---- | :---- | :---- |
 | Hematology | 24.5% (18.0–31.7) | 231 | 30.7% (21.4–40.3) | 23.9% |
-| Oncology | 13.6% (11.0–16.3) | 1,810 | 15.8% (12.4–19.5) | 5.3% |
-| Metabolic | 13.5% (8.8–18.8) | 267 | 20.4% (13.4–27.6) | 15.5% |
+| Oncology | 13.7% (11.1–16.5) | 1,810 | 16.0% (12.7–19.8) | 5.3% |
+| Metabolic | 13.6% (8.9–18.8) | 266 | 20.5% (13.0–28.1) | 15.5% |
 | Allergy | 11.4% (5.5–18.0) | 127 | 18.9% (8.5–31.5) | 10.3% |
-| Infectious disease | 10.4% (7.9–12.9) | 642 | 19.2% (14.8–23.8) | 13.2% |
-| Autoimmune | 9.5% (6.7–12.5) | 508 | 12.2% (8.3–16.1) | 10.7% |
-| Neurology | 8.8% (6.7–11.0) | 752 | 12.3% (9.6–15.2) | 5.9% |
-| Endocrine | 8.8% (5.4–12.2) | 319 | 15.2% (9.4–21.6) | 6.6% |
-| Psychiatry | 7.9% (4.8–11.2) | 309 | 10.3% (6.1–14.5) | 7.3% |
-| Ophthalmology | 7.1% (4.1–10.2) | 321 | 7.9% (4.7–11.4) | 11.9% |
-| Respiratory | 6.6% (3.8–9.4) | 347 | 11.5% (6.8–16.6) | 7.5% |
-| Other | 6.0% (4.2–8.0) | 730 | 11.0% (8.0–14.6) | 13.0% |
-| Cardiovascular | 4.7% (2.5–7.4) | 313 | 7.7% (3.8–12.0) | 4.8% |
+| Infectious disease | 10.5% (8.2–13.4) | 640 | 19.3% (15.1–23.6) | 13.2% |
+| Autoimmune | 9.6% (6.8–12.9) | 507 | 12.2% (8.3–16.1) | 10.7% |
+| Neurology | 8.9% (6.8–11.0) | 750 | 12.5% (9.5–15.4) | 5.9% |
+| Endocrine | 8.8% (5.5–12.4) | 319 | 15.4% (9.6–21.9) | 6.6% |
+| Psychiatry | 7.9% (4.8–11.3) | 309 | 10.3% (6.1–14.5) | 7.3% |
+| Ophthalmology | 7.2% (4.5–10.3) | 319 | 7.9% (4.7–11.4) | 11.9% |
+| Respiratory | 6.6% (3.8–9.4) | 347 | 11.7% (6.9–16.9) | 7.5% |
+| Other | 6.0% (4.2–8.0) | 730 | 11.1% (8.1–14.6) | 13.0% |
+| Cardiovascular | 4.7% (2.5–7.5) | 312 | 7.8% (4.1–12.3) | 4.8% |
 | Gastroenterology | 3.6% (1.7–5.8) | 315 | 8.6% (4.6–13.1) | 8.3% |
 | Urology | 3.4% (0.7–7.3) | 78 | – | 3.6% |
 
 | Modality | All programs, LOA (95% CI) | Entities | Developed in the US, LOA (95% CI) | BIO 2011–2020 |
 | :---- | :---- | :---- | :---- | :---- |
-| Monoclonal antibody | 16.0% (12.3–20.4) | 837 | 18.1% (13.4–22.9) | 12.1% |
+| Monoclonal antibody | 16.1% (12.3–20.4) | 837 | 18.2% (13.5–22.9) | 12.1% |
 | Antibody–drug conjugate | 12.4% (6.1–19.8) | 149 | 12.4% (5.7–20.1) | 10.8% |
 | Protein | 9.1% (6.5–12.1) | 464 | 11.6% (8.0–15.7) | 9.4% |
-| Small molecule | 7.4% (6.5–8.4) | 4,100 | 10.6% (9.4–12.0) | 7.5% |
+| Small molecule | 7.5% (6.6–8.5) | 4,099 | 10.8% (9.5–12.2) | 7.5% |
 | Gene therapy | 6.8% (2.7–11.8) | 149 | 8.1% (3.4–14.5) | 10.0% |
 | Peptide | 5.2% (2.8–8.4) | 274 | 8.0% (4.3–12.8) | 8.0% |
 | Antisense oligonucleotide | 4.0% (1.0–9.0) | 91 | 5.5% (1.5–12.4) | 5.2% |
@@ -308,7 +309,7 @@ Every kind of evidence on US-developed programs, section by section: the kind, t
 | · Mice lacking the gene die before weaning: as embryos, at birth or as pups (today's data) | 3,842 / 7,654 | 594 | 0.97 (0.71–1.33) | 1.08 (0.88–1.32) | 1.07 (0.87–1.31) | 1.17 (0.63–2.19) (safety) |
 | · Most human cell types need the gene (DepMap common essential) | 0 / 7,654 | 0 | Too rare to estimate | – | – | – |
 | · Mutant mice show any abnormality in a vital organ system: heart and blood vessels, liver, blood, immune or nervous system (today's data) (exploratory) | 6,782 / 7,654 | 1,104 | 1.47 (0.97–2.36) | 1.14 (0.87–1.50) | 1.13 (0.87–1.49) | 2.06 (0.72–5.88) (safety) |
-| · An earlier drug on the same target stopped for safety (exploratory) | 1,209 / 6,014 | 257 | 0.82 (0.59–1.18) | 1.06 (0.85–1.32) | 1.06 (0.85–1.32) | 1.24 (0.45–3.42) (safety) |
+| · An earlier drug on the same target stopped for safety (exploratory) | 1,233 / 6,014 | 259 | 0.85 (0.60–1.21) | 1.05 (0.85–1.31) | 1.06 (0.85–1.32) | 1.13 (0.40–3.22) (safety) |
 | · Most human cell types need the gene, on today's list (hindsight) | 690 / 7,654 | 102 | 0.43 (0.20–0.76) | 0.64 (0.42–0.98) | 0.64 (0.42–0.98) | 0.88 (0.27–2.89) (safety) |
 | **Adjustment** |  |  |  |  |  |  |
 | Trial enrolled patients selected by a biomarker | 1,907 / 10,206 | 834 | 1.73 (1.32–2.23) | 1.26 (1.05–1.51) | – | 0.93 (0.78–1.10) |
