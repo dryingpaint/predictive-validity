@@ -2,7 +2,7 @@
 
     python -m report.paper_figures
 
-Reads report/output/<step>/ (no database access) and writes fig1 to fig5 as PNG, SVG, PDF and the plotted values as
+Reads report/output/<step>/ (no database access) and writes fig1 to fig4 as PNG, SVG, PDF and the plotted values as
 CSV to report/output/figures/paper/ (Extended Data as extended_*). Each panel sits in its own subfigure, lettered at the subfigure's top left.
 """
 from __future__ import annotations
@@ -10,7 +10,6 @@ from __future__ import annotations
 import importlib.util
 import json
 import os
-import textwrap
 
 import matplotlib
 matplotlib.use("Agg")
@@ -825,21 +824,18 @@ def extended_therapy_types():
 
 @styled
 def fig4():
-    """What remains: every class of disease under the step that limits it, by distinct diseases and by burden, split by
-    how far drugs have got (remaining_panel)."""
-    fig, (a, b) = plt.subplots(1, 2, figsize=(journal.DOUBLE, 95 * journal.MM), sharey=True,
-                               gridspec_kw={"wspace": 0.08})
-    values = remaining_panel(a, b)
-    fig.subplots_adjust(left=0.23, right=0.97, top=0.98, bottom=0.2)
-    journal.save(fig, os.path.join(PAPER, "fig4"), values)
-
-
-@styled
-def fig5():
-    """Diseases that approved drugs treat but do not solve (figures.not_one_drug_panel), in the treated-not-solved part of
-    Section 3."""
-    fig, ax = journal.figure("double", 75 * journal.MM)
-    journal.save(fig, os.path.join(PAPER, "fig5"), figures.not_one_drug_panel(ax))
+    """What remains: (a) every class of disease under the step that limits it, by distinct diseases and by burden, split
+    by how far drugs have got (remaining_panel); (b) diseases that approved drugs treat but do not solve, and why
+    (figures.not_one_drug_panel)."""
+    fig = plt.figure(figsize=(journal.DOUBLE, 200 * journal.MM))
+    a1 = fig.add_axes((0.25, 0.5, 0.35, 0.48))
+    a2 = fig.add_axes((0.62, 0.5, 0.35, 0.48), sharey=a1)
+    b = fig.add_axes((0.25, 0.15, 0.6, 0.2))
+    fig.text(0.005, 0.995, "a", fontsize=journal.PANEL, fontweight="bold", va="top")
+    fig.text(0.005, 0.385, "b", fontsize=journal.PANEL, fontweight="bold", va="top")
+    parts = {"a": remaining_panel(a1, a2), "b": figures.not_one_drug_panel(b)}
+    a2.tick_params(axis="y", labelleft=False)  # the rows are named once, left of a's first half
+    save(fig, 4, parts)
 
 
 @styled
@@ -876,7 +872,7 @@ def supplementary_map():
 
 
 def main():
-    for draw in (fig1, fig2, fig3, fig4, fig5, extended_entry, extended_six_year, extended_atlas,
+    for draw in (fig1, fig2, fig3, fig4, extended_entry, extended_six_year, extended_atlas,
                  extended_burden_route, extended_target_role, supplementary_map, supplementary_phases, table1,
                  extended_therapy_types):
         draw()
