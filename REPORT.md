@@ -119,7 +119,7 @@ Safety counts only stops whose sponsor states a safety reason, and the classifie
 
 ![Likelihood of approval from Phase 1 by disease area (a) and by modality (b)](report/output/figures/approval_likelihood.png)
 
-Disease areas rank differently from BIO's: the rank correlation with BIO's LOA across the 15 areas is 0.46 for all programs and 0.46 for US-developed ones. Across all programs, hematology programs reach approval most often (24.5%), then oncology, metabolic and allergy programs (13.7%, 13.6% and 11.4%), and cardiovascular, gastroenterology and urology programs least (4.7%, 3.6% and 3.4%). Among US-developed programs, endocrine (15.4%) and oncology programs (16.0%) come out far above BIO's 6.6% and 5.3%; for oncology, the window takes in the wave of immunotherapy and antibody–drug conjugate approvals, and an approval in a cancer subtype counts for the program's cancer. Ophthalmology (7.9%) falls well below BIO's 11.9%. Among modalities, monoclonal antibodies and antibody–drug conjugates reach approval most often across all programs (16.1% and 12.4%), and among the classes BIO also reports, antisense oligonucleotides (4.0%), peptides (5.2%) and gene therapies (6.8%) least. RNA interference and CAR-T, near the top of BIO's ordering, have too few entities resolved in Phase 3 here (most of their approvals came straight from Phase 2) to estimate. Across the 7 classes both estimate, the modality ordering agrees with BIO's (rank correlation 0.82).
+Disease areas rank differently from BIO's: the rank correlation with BIO's LOA across the 15 areas is 0.46 for all programs and 0.46 for US-developed ones. Across all programs, hematology programs reach approval most often (24.5%), then oncology, metabolic and allergy programs (13.7%, 13.6% and 11.4%), and cardiovascular, gastroenterology and urology programs least (4.7%, 3.6% and 3.4%). Among US-developed programs, endocrine (15.4%) and oncology programs (16.0%) come out far above BIO's 6.6% and 5.3%; for oncology, the window takes in the wave of immunotherapy and antibody–drug conjugate approvals, and an approval in a cancer subtype counts for the program's cancer. Ophthalmology (7.9%) falls well below BIO's 11.9%. Among modalities, monoclonal antibodies and antibody–drug conjugates reach approval most often across all programs (16.1% and 12.4%), and among the classes BIO also reports, antisense oligonucleotides (4.0%), peptides (5.2%) and gene therapies (6.8%) least. RNA interference, second in BIO's ordering, has too few entities resolved in Phase 3 here (most of its approvals came straight from Phase 2) to estimate, and CAR-T, first in BIO's ordering, is counted with the other cell therapies (4.0%) for the same reason. Across the 7 classes both estimate, the modality ordering agrees with BIO's (rank correlation 0.82).
 
 
 
@@ -248,7 +248,7 @@ Beyond that, sharper versions do not help. Among programs with germline genetics
 
 ### Biology or sponsor commitment?
 
-![A: the risk ratio of advancing from Phase 2 within four years for programs with genetic evidence for their disease, as reported, with sponsor size, with each large sponsor compared with itself, and within sponsor-size tiers. B: for each large sponsor with at least three programs of each kind, the share of its genetically supported Phase 2 programs that advanced against the share of its other programs. C: at the first randomised Phase 2 efficacy trial, the risk ratio of meeting the primary endpoint and of advancing after a met or a missed endpoint](report/output/figures/sponsor_confound.png)
+![a, the risk ratio of advancing from Phase 2 within four years for programs with genetic evidence for their disease, as reported, with sponsor size, with each large sponsor compared with itself, and within sponsor-size tiers. b, for each large sponsor with at least three programs of each kind, the share of its genetically supported Phase 2 programs that advanced against the share of its other programs. c, at the first randomised Phase 2 efficacy trial, the risk ratio of meeting the primary endpoint and of advancing after a met or a missed endpoint](report/output/figures/sponsor_confound.png)
 
 Advancing from Phase 2 is partly a sponsor's decision, so genetically supported programs might do better because sponsors back them harder, not because their biology is right. Two checks point mostly to the biology.
 
@@ -590,7 +590,7 @@ Drugs and vaccines that act on a microbe or virus have no human target, so the t
 
 Programs that entered Phase 1 in 2008–2016 were followed for ten years (3,026 programs, 186 approved), and models were tested on targets they had not seen.
 
-![Held-out AUC with and without the evidence lines, and the change in AUC when each line is removed](report/output/figures/prediction.png)
+![Held-out AUC with and without the evidence lines, and the change in AUC when each line is removed: programs entering Phase 1 in 2008–2016, approval within 10 years](report/output/figures/prediction.png)
 
 Disease area, modality, novelty and entry year alone give a held-out AUC of 0.601; adding the evidence lines raises it to 0.634 (0.585–0.687), and a split by entry year agrees. Human genetics carries the gain (removing it costs 0.025). This is consistent with the relative success: genetic support more than doubles the chance of approval for the 10% of programs that have it, but says nothing about the rest.
 
@@ -651,7 +651,7 @@ Of the registered rules only the benchmark met the bar (held-out risk ratio 2.22
 
 ### By endpoint
 
-![Endpoint classes](report/output/figures/s3_endpoints.png)
+![Randomised industry Phase 2/3 efficacy trials started 2008–2019, by primary endpoint](report/output/figures/s3_endpoints.png)
 
 Across 6,055 randomised industry efficacy trials, 45% missed their governing primary endpoint. Regulatory surrogates were missed least (21%); outside oncology, exploratory biomarkers (68%) and clinician-rated scales (50%) were missed most, and oncology's response and survival endpoints as often.
 
