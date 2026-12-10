@@ -4,6 +4,10 @@ Nature's final-submission rules: 89 mm single or 183 mm double column, at most 2
 text 5 to 7 pt (7 pt labels, 6 pt annotations); panel letters 8 pt bold, lower case and upright; lines 0.25 to 1 pt;
 black text; no in-figure title or subtitle (the caption carries the message); top and right spines off; Okabe-Ito
 colours; 300 dpi PNG, SVG with text as text, PDF with embedded editable fonts.
+
+Across figures: a stop cause, an efficacy reason, a kind of evidence (report.figures GROUP_COLORS) and a disease class
+(report.figures CLASS_NAMES) keep one colour, name and order wherever they appear; panel letters sit at the top left of
+each panel, its labels included (letters); counts on an axis take thousands separators (counts).
 """
 from __future__ import annotations
 
@@ -11,6 +15,9 @@ import os
 
 import matplotlib as mpl
 import matplotlib.pyplot as plt
+import matplotlib.ticker
+from matplotlib.figure import SubFigure
+from matplotlib.transforms import Bbox
 
 MM = 1 / 25.4
 SINGLE, DOUBLE, MAX_HEIGHT = 89 * MM, 183 * MM, 247 * MM   # Nature Portfolio column widths and page height, inches
@@ -20,12 +27,13 @@ INK = "#000000"
 # Okabe-Ito, colour-blind safe
 BLACK, ORANGE, SKY, GREEN, YELLOW, BLUE, VERMILION, PURPLE = (
     "#000000", "#e69f00", "#56b4e9", "#009e73", "#f0e442", "#0072b2", "#d55e00", "#cc79a7")
-NEUTRAL, LIGHT = "#bfbfbf", "#e6e6e6"                       # fills only, never text
+NEUTRAL, LIGHT, MID = "#bfbfbf", "#e6e6e6", "#8c8c8c"       # fills only, never text
 ACCENT = BLUE
-CAUSES = {"efficacy": VERMILION, "safety": ORANGE, "sponsor_decision": BLUE, "operational": SKY,
-          "positive_not_advanced": PURPLE, "unknown": LIGHT}
-EFFICACY_PARTS = {"not_engaged": "#8a3d00", "engaged_no_benefit": VERMILION, "trial_design": "#f2a56e",
-                  "no_engagement_data": "#fbe0cc"}            # tints of one hue: lightness carries the order
+# Efficacy and the reasons within it in shades of one orange, darkest where the target is not causal, so lightness
+# carries the order; the other stop causes in colours of their own; unknown light and hatched.
+EFFICACY = ("#a63603", "#e6550d", "#fd8d3c", "#fdd0a2")
+CAUSES = {"efficacy": EFFICACY[1], "safety": PURPLE, "sponsor_decision": BLUE, "positive_not_advanced": SKY,
+          "operational": MID, "unknown": LIGHT}
 
 RC = {
     "font.family": ["Helvetica", "Arial", "DejaVu Sans"], "font.size": BASE,
@@ -51,8 +59,25 @@ def figure(width: str = "double", height: float | None = None, **kw):
     return plt.subplots(figsize=(w, min(height or 0.55 * w, MAX_HEIGHT)), **kw)
 
 
-def panel(ax, letter: str, x: float = -0.02, y: float = 1.02) -> None:
-    ax.text(x, y, letter, transform=ax.transAxes, fontsize=PANEL, fontweight="bold", ha="right", va="bottom", color=INK)
+def letters(fig, panels: dict) -> None:
+    """Each panel's letter at the top left of the panel, its tick labels, headings and legend included: just above it
+    where the figure has room, else at the figure's top edge. A panel is an Axes, a list of them or a subfigure. The
+    layout is run first, at the resolution the figure is saved at, and then fixed, so the letters do not move it."""
+    fig.set_dpi(RC["savefig.dpi"])
+    fig.canvas.draw()
+    renderer = fig.canvas.get_renderer()
+    height = PANEL / 72 / fig.get_figheight()
+    for text, panel in panels.items():
+        axes = panel.axes if isinstance(panel, SubFigure) else panel if isinstance(panel, list) else [panel]
+        box = Bbox.union([ax.get_tightbbox(renderer) for ax in axes]).transformed(fig.transFigure.inverted())
+        fig.text(max(box.x0, 0), min(box.y1 + height, 1), text, fontsize=PANEL, fontweight="bold", ha="left", va="top",
+                 color=INK)
+    fig.set_layout_engine("none")
+
+
+def counts(axis) -> None:
+    """Thousands separators on an axis of counts."""
+    axis.set_major_formatter(matplotlib.ticker.StrMethodFormatter("{x:,.0f}"))
 
 
 def save(fig, stem: str, values=None) -> None:
