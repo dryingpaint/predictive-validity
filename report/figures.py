@@ -1031,12 +1031,14 @@ UNSETTLED_ORIGINS = {"phenotypic_screen": "Phenotypic screen: the drug came befo
 MIN_ORIGIN_ENTRIES = 20  # origins with fewer entries are left off the chart; the table lists them
 
 
+@styled
 def target_origin_not_causal():
     """The share of Phase 2–3 entries that stopped because the target was not causal for the disease, by what first
     proposed the target for the disease (report.target_origin), under one heading per broad category of the evidence
     list in its order, then the origins that are no kind of evidence. Validated at entry is drawn for reference; it is
-    not an origin the test compares. The groups O1 compares are blue; the line is the Wilson 95% interval. An origin
-    that is the record the not-causal rule reads (report.target_origin.CIRCULAR_ORIGINS) is marked and footnoted."""
+    not an origin the test compares. The groups O1 compares are blue, the rest grey; the line is the Wilson 95%
+    interval. An origin that is the record the not-causal rule reads (report.target_origin.CIRCULAR_ORIGINS) is marked
+    and footnoted."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "by_origin.csv")).set_index("origin")
     t = t[t.entries >= MIN_ORIGIN_ENTRIES]
     compared = {"human_genetics", "diseased_tissue", "observational_biomarker"}
@@ -1045,43 +1047,38 @@ def target_origin_not_causal():
     blocks.append(("No kind of evidence", [(k, label) for k, label in UNSETTLED_ORIGINS.items() if k in t.index]))
     rows, headings, y = [], [], 0.0
     for title, members in (b for b in blocks if b[1]):
-        y -= 1.6 if rows else 0
-        headings.append((y + 1.1, title))
+        y -= 0.4 if rows else 0
+        headings.append((y, title))
+        y -= 1
         for key, label in members:
-            rows.append((y, key, label))
+            rows.append((y, key, label + (" †" if key in CIRCULAR_ORIGINS else "")))
             y -= 1
-    fig, ax = plt.subplots(figsize=(10, 0.4 * len(rows) + 0.55 * len(headings) + 1.2))
+    fig, ax = journal.figure("double", (3.4 * (len(rows) + len(headings)) + 22) * journal.MM)
     right = float(t.not_causal_hi.max()) * 100 + 2
-    rows = [(yi, key, label + (" †" if key in CIRCULAR_ORIGINS else "")) for yi, key, label in rows]
-    for yi, key, _ in rows:
+    values = []
+    for yi, key, label in rows:
         r = t.loc[key]
-        color = ACCENT if key in compared else MUTED
-        ax.plot([r.not_causal_lo * 100, r.not_causal_hi * 100], [yi, yi], color=color, linewidth=2,
-                solid_capstyle="round")
-        ax.plot(r.mode_not_causal * 100, yi, "o", markersize=7, color=color)
-        ax.text(right, yi, f"{r.mode_not_causal:.0%}", va="center", color=INK2, fontsize=10)
-        ax.text(right + 3.5, yi, f"n={r.entries:,.0f}", va="center", color=INK2, fontsize=10)
-    ax.set_xlim(0, right)
-    ax.xaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(decimals=0))
-    ax.tick_params(axis="x", labelsize=10)
-    ax.set_xlabel("Share of entries that stopped because the target was not causal for the disease (95% range)",
-                  color=INK2, fontsize=10)
-    style(ax)
-    ax.set_yticks([r[0] for r in rows], [r[2] for r in rows], color=INK2, fontsize=10.5)
-    for tick in ax.get_yticklabels():
-        tick.set_horizontalalignment("left")
-    pad = label_pad(fig, ax)
-    ax.tick_params(axis="y", pad=pad)
-    label_x = -pad / 72 / (fig.get_figwidth() * ax.get_position().width)
+        color = journal.BLUE if key in compared else journal.MID
+        ax.plot([r.not_causal_lo * 100, r.not_causal_hi * 100], [yi, yi], color=color, linewidth=1.0)
+        ax.plot(r.mode_not_causal * 100, yi, "o", markersize=3.5, color=color)
+        ax.text(right, yi, f"{r.mode_not_causal:.0%}  (n={r.entries:,.0f})", va="center", fontsize=journal.FLOOR)
+        ax.text(-0.02, yi, label, transform=ax.get_yaxis_transform(), ha="right", va="center")
+        values.append({"origin": key, "label": label, "not_causal": r.mode_not_causal, "lo": r.not_causal_lo,
+                       "hi": r.not_causal_hi, "entries": r.entries, "compared": key in compared})
     for yh, title in headings:
-        ax.text(label_x, yh, title, transform=ax.get_yaxis_transform(), color=INK, fontsize=11.5, fontweight="bold")
-    ax.set_ylim(rows[-1][0] - 0.7, headings[0][0] + 0.8)
+        ax.text(-0.02, yh, title, transform=ax.get_yaxis_transform(), ha="right", va="center", fontweight="bold")
+    ax.set_yticks([])
+    ax.spines["left"].set_visible(False)
+    ax.set_xlim(0, right)
+    ax.set_ylim(rows[-1][0] - 0.7, headings[0][0] + 0.7)
+    ax.xaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(decimals=0))
+    ax.set_xlabel("Entries that stopped because the target was not causal for the disease (95% range)")
     if any(k in CIRCULAR_ORIGINS for _, k, _ in rows):
-        ax.text(label_x, -0.085, "† An approval for another disease is the record that labels most of these stops "
-                "\"not causal\" (the target worked only elsewhere), so this origin is shown apart from the comparison.",
-                transform=ax.transAxes, color=INK2, fontsize=9, va="top")
-    save(fig, "target_origin_not_causal")
-
+        ax.annotate("† An approval for another disease is the record that labels most of these stops \"not causal\" "
+                    "(the target worked only elsewhere), so this origin is shown apart from the comparison.",
+                    (0, 0), xycoords="axes fraction", xytext=(0, -24), textcoords="offset points", va="top",
+                    fontsize=journal.FLOOR)
+    journal.save(fig, trend_values("target_origin_not_causal"), pd.DataFrame(values))
 
 # Colours of the broad categories of the evidence list in the target-origin share chart
 ORIGIN_CATEGORY_COLORS = {"human_genetics": "#2a78d6", "in_vitro": "#eda100", "animals": "#1baf7a", "human": "#4a3aa7"}
@@ -1671,20 +1668,20 @@ ORIGIN_AREA_PANELS = 12  # disease areas drawn, the largest by settled targets; 
 ORIGIN_AREA_COLS = 4
 
 
+@styled
 def target_origin_by_area():
     """What first proposed the target, one panel per disease area (report.target_origin origin_by_area): each settled
-    origin's share of the area's settled targets (drug groups), in the rows and colours of the share chart
-    (origin_blocks). Targets
-    validated at entry are their own status in origin_by_area and are not drawn. The ORIGIN_AREA_PANELS largest
-    areas, largest first; the x scale is shared so panels compare."""
+    origin's share of the area's settled targets (drug groups), in the rows of the share chart (origin_blocks) and the
+    colours of their groups (origin_color). Targets validated at entry are their own status in origin_by_area and are
+    not drawn. The ORIGIN_AREA_PANELS largest areas, largest first; the x scale is shared so panels compare."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_by_area.csv"))
     blocks = origin_blocks()
-    order = [(label, key, color) for _, members in blocks for label, key, color in members]
-    settled = t[t.origin.isin([k for _, k, _ in order])]
+    order = [(label, key) for _, members in blocks for label, key, _ in members]
+    settled = t[t.origin.isin([k for _, k in order])]
     counts = settled.pivot_table(index="bio_area", columns="origin", values="targets", aggfunc="sum", fill_value=0)
     counts = counts.drop(index=["other", "unmapped"], errors="ignore")
     totals = counts.sum(axis=1).sort_values(ascending=False).head(ORIGIN_AREA_PANELS)
-    shares = counts.loc[totals.index].div(totals, axis=0).reindex(columns=[k for _, k, _ in order], fill_value=0)
+    shares = counts.loc[totals.index].div(totals, axis=0).reindex(columns=[k for _, k in order], fill_value=0)
     ys, y = [], 0.0
     for i, (_, members) in enumerate(blocks):
         y -= 0.6 if i else 0
@@ -1692,40 +1689,44 @@ def target_origin_by_area():
             ys.append(y)
             y -= 1
     nrows = -(-len(totals) // ORIGIN_AREA_COLS)
-    fig, axes = plt.subplots(nrows, ORIGIN_AREA_COLS, figsize=(15, 4.1 * nrows), sharex=True, sharey=True)
-    right = float(shares.max().max()) * 1.3
+    fig, axes = journal.figure("double", 240 * journal.MM, nrows=nrows, ncols=ORIGIN_AREA_COLS, sharex=True,
+                               sharey=True, squeeze=False)
+    right = float(shares.max().max()) * 1.35
+    values = []
     for ax, area in zip(axes.flat, totals.index):
-        for yi, (_, key, color) in zip(ys, order):
+        for yi, (_, key) in zip(ys, order):
             v = shares.at[area, key]
-            ax.barh(yi, v, height=0.7, color=color)
+            ax.barh(yi, v, height=0.7, color=origin_color(key), linewidth=0)
             if v >= 0.005:
-                ax.text(v + right * 0.02, yi, f"{v:.0%}", va="center", color=INK2, fontsize=8.5)
-        ax.set_title(f"{stratum_name(area)}  (n={totals[area]:,})", loc="left", color=INK, fontsize=11,
-                     fontweight="bold")
-        style(ax)
+                ax.text(v + right * 0.02, yi, f"{v:.0%}", va="center", fontsize=journal.FLOOR)
+            values.append({"area": area, "origin": key, "share": v, "area_targets": int(totals[area])})
+        ax.set_title(f"{stratum_name(area)} ({totals[area]:,})", loc="left", fontsize=journal.FLOOR,
+                     fontweight="bold", pad=3)
         ax.set_xlim(0, right)
         ax.xaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(xmax=1, decimals=0))
-        ax.tick_params(axis="x", labelsize=9)
+        ax.tick_params(axis="x", labelbottom=True)
+        ax.tick_params(axis="y", length=0)
+        ax.spines["left"].set_visible(False)
     for ax in axes.flat[len(totals):]:
         ax.set_visible(False)
-    axes.flat[0].set_yticks(ys, [label for label, _, _ in order], fontsize=9.5, color=INK2)
+    axes.flat[0].set_yticks(ys, [label for label, _ in order])
     axes.flat[0].set_ylim(ys[-1] - 0.7, 0.7)
-    fig.supxlabel("Share of the area's new targets (drug groups, not validated at entry) with a settled origin", color=INK2, fontsize=10)
-    fig.tight_layout()
-    save(fig, "target_origin_by_area")
+    fig.supxlabel("Share of the area's new targets with a settled origin (drug groups, not validated at entry; "
+                  "targets in brackets)", fontsize=journal.BASE)
+    journal.save(fig, trend_values("target_origin_by_area"), pd.DataFrame(values))
 
-
-ROUTE_OUTCOMES = {"approved": ("Approved", "#2a78d6"), "mode_not_causal": ("Stopped: target not causal", "#eb6834")}
+ROUTE_OUTCOMES = {"approved": ("Approved", journal.BLUE), "mode_not_causal": ("Stopped: target not causal", journal.VERMILION)}
 ROUTE_LIM = (0.25, 4)
 
 
+@styled
 def target_origin_routes():
     """For each route of target selection and the genetic routes pooled (report.target_origin.route_contrasts), the
     adjusted risk ratio of approval and of a not-causal stop against every other settled origin (routes_forest)."""
     routes_forest(pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts.csv")), "target_origin_routes")
 
 
-def routes_forest(t: pd.DataFrame, stem: str, title: str | None = None) -> None:
+def routes_forest(t: pd.DataFrame, stem: str) -> None:
     """Two marks per route (ROUTE_OUTCOMES) with each ratio and range written at right, rows by approval, the pooled
     genetics row shaded at the top. A filled dot is a 95% range clear of 1; a range past the axis ends in an
     arrowhead. Routes with no estimate for either outcome are left out and named in the footnote; the pooled row is
@@ -1737,54 +1738,50 @@ def routes_forest(t: pd.DataFrame, stem: str, title: str | None = None) -> None:
     missing = [r for r in rr.index if r not in shown and r != "genetics"]
     order = [r for r in ["genetics", *rr.loc[shown].drop("genetics", errors="ignore").approved
                          .sort_values(ascending=False, na_position="last").index] if r in shown]
-    names = {"genetics": "Genetics, human or tumour (pooled)", **ORIGIN_NAMES}
+    names = {"genetics": "Genetics, human or tumour (pooled)", **SHORT_NAMES}
     lim = tuple(np.log2(ROUTE_LIM))
-    fig, ax = plt.subplots(figsize=(10, 0.46 * len(order) + 1.9 + (0.4 if title else 0)))
+    fig, ax = journal.figure("double", (6 * len(order) + 30) * journal.MM)
     if "genetics" in order:
-        ax.axhspan(-0.5, 0.5, color=GRID, alpha=0.6, linewidth=0)
+        ax.axhspan(-0.5, 0.5, color=journal.LIGHT, linewidth=0, zorder=0)
+    values = []
     for i, route in enumerate(order):
         y = -i
         for j, (outcome, (_, color)) in enumerate(ROUTE_OUTCOMES.items()):
             r = t[t.route.eq(route) & t.outcome.eq(outcome)].iloc[0]
-            yo = y + (0.14 if j == 0 else -0.14)
+            yo = y + (0.16 if j == 0 else -0.16)
+            values.append({"route": route, "outcome": outcome, "rr": r.rr, "lo": r.lo, "hi": r.hi})
             if pd.isna(r.rr):
-                ax.text(lim[1] + 0.12, yo, "not estimable", va="center", color=INK2, fontsize=9.5)
+                ax.text(lim[1] + 0.12, yo, "not estimable", va="center", fontsize=journal.FLOOR)
                 continue
             ax.plot([np.log2(max(r.lo, ROUTE_LIM[0])), np.log2(min(r.hi, ROUTE_LIM[1]))], [yo, yo], color=color,
-                    linewidth=2, solid_capstyle="round")
+                    linewidth=0.9)
             for end, beyond, mark in ((lim[0], r.lo < ROUTE_LIM[0], "<"), (lim[1], r.hi > ROUTE_LIM[1], ">")):
                 if beyond:
-                    ax.plot(end, yo, mark, markersize=6, color=color, clip_on=False)
-            ax.plot(np.log2(r.rr), yo, "o", markersize=7, color=color, markeredgewidth=1.5,
+                    ax.plot(end, yo, mark, markersize=3, color=color, clip_on=False)
+            ax.plot(np.log2(r.rr), yo, "o", markersize=3.5, color=color, markeredgewidth=0.8,
                     markerfacecolor=color if r.lo > 1 or r.hi < 1 else "white", markeredgecolor=color)
-            ax.text(lim[1] + 0.12, yo, f"{r.rr:.2f}× ({r.lo:.2f}–{r.hi:.2f})", va="center", color=INK2, fontsize=9.5)
-    ax.set_yticks([-i for i in range(len(order))], [names[r] for r in order], color=INK2, fontsize=10.5)
+            ax.text(lim[1] + 0.12, yo, f"{r.rr:.2f}× ({r.lo:.2f}–{r.hi:.2f})", va="center", fontsize=journal.FLOOR)
+    ax.set_yticks([-i for i in range(len(order))], [names[r] for r in order])
     if order and order[0] == "genetics":
-        ax.get_yticklabels()[0].set_color(INK)
         ax.get_yticklabels()[0].set_fontweight("bold")
-    ax.axvline(0, color=INK2, linewidth=1)
+    ax.tick_params(axis="y", length=0)
+    ax.spines["left"].set_visible(False)
+    ax.axvline(0, color=journal.INK, linewidth=0.5)
     ticks = [0.25, 0.5, 1, 2, 4]
     ax.set_xticks(np.log2(ticks), [f"{x:g}×" for x in ticks])
-    ax.tick_params(axis="x", labelsize=10)
     ax.set_xlim(*lim)
-    ax.set_ylim(-len(order) + 0.4, 1.1)
-    ax.set_xlabel("Relative to targets chosen any other way (adjusted risk ratio, 95% range)", color=INK2,
-                  fontsize=10)
-    style(ax)
-    for j, (label, color) in enumerate(ROUTE_OUTCOMES.values()):
-        x = lim[0] + j * 1.3
-        ax.plot(x + 0.05, 0.85, "o", markersize=7, color=color)
-        ax.text(x + 0.18, 0.85, label, va="center", color=INK, fontsize=10)
-    if title:
-        ax.set_title(title, loc="left", color=INK, fontsize=12, fontweight="bold", pad=14)
+    ax.set_ylim(-len(order) + 0.4, 0.6)
+    ax.set_xlabel("Relative to targets chosen any other way (adjusted risk ratio, 95% range)")
+    ax.legend(handles=[matplotlib.lines.Line2D([], [], color=color, marker="o", markersize=3.5, linewidth=0.9,
+                                               label=label) for label, color in ROUTE_OUTCOMES.values()],
+              loc="lower left", bbox_to_anchor=(0, 1.0), ncols=2, fontsize=journal.FLOOR, frameon=False)
     note = ("Programs that stopped although the target was causal count as not stopping for a non-causal target. "
             "Filled: the 95% range excludes 1.")
     if missing:
         note += " Too few targets to estimate: " + ", ".join(names[r] for r in missing) + "."
-    ax.text(0, -0.13 - 0.4 / fig.get_figheight(), note, transform=ax.transAxes, color=INK2, fontsize=9, va="top",
-            wrap=True)
-    save(fig, stem)
-
+    ax.annotate(textwrap.fill(note, 150), (0, 0), xycoords="axes fraction", xytext=(0, -24),
+                textcoords="offset points", va="top", fontsize=journal.FLOOR)
+    journal.save(fig, trend_values(stem), pd.DataFrame(values))
 
 ROUTE_STRATA = (("route_contrasts_by_class.csv", "class"), ("route_contrasts_by_area.csv", "area"))
 
