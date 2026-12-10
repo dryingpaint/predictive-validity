@@ -3,7 +3,7 @@ tried.
 
     python -m report.druggability
 
-Reads preclin.protein_class (pipeline.protein_class), gnomAD constraint (public.gene_constraint),
+Reads preclin.protein_class (pipeline.protein_class), gnomAD constraint (public.gene_constraint), preclin.cancer_driver,
 preclin.gene_disease_mechanism (pipeline.targets mechanism), the primary targets of every program
 (preclin.moiety_target), the Phase 2 cohort of report/output/section1 phase_cohort_rows.csv, the traced stops of
 report/output/stop_causes programs.csv with their failure modes (report.engaged_modes), and the disease landscape of
@@ -11,11 +11,13 @@ report.gene_discovery. Writes report/output/druggability/: genes.csv (each prote
 LOEUF band, and whether it causes a Mendelian disease or is a trial target), programs.csv (each Phase 2 program's
 fate and target), diseases.csv, numbers.json and the figure (PNG, SVG, PDF, values).
 
-(a) The share of each protein family, location and LOEUF band among the genes of the Mendelian diseases with their
-gene found, against the share among the proteins that drug programs target. (b) What became of every program that
-entered Phase 2 in the Section 1 window (approved, stopped by cause, or still running), for all programs and by the
-kind of target. (c) The share of the Mendelian diseases with one known gene that a drug program has tried, and that
-have an FDA-approved drug, by how the gene's variants act. (d) The drugs against KRAS entering their first trial each
+(a) The share of each protein family, location and LOEUF band among all protein-coding genes against among the
+targets of all drug programs, and among cancer driver genes (IntOGen, preclin.cancer_driver) against among the targets
+of cancer programs. (b) What became of every program that entered Phase 2 in the Section 1 window (approved, stopped
+by cause, or still running), for all programs and by the kind of target, for all diseases and for cancer. (c) The
+share of disease genes that are a drug program's target, and an approved drug's: Mendelian genes by how their
+variants act, cancer drivers by role and by how often they are mutated. numbers.json also holds the Mendelian
+diseases with one known gene tried and approved by mechanism. (d) The drugs against KRAS entering their first trial each
 year, with the year its drug pocket was found and the year of the first approval. Family and location are read from
 UniProt alone, and LOEUF from population variation, never from whether a drug exists.
 """
@@ -47,6 +49,11 @@ CONSTRAINT_SQL = """SELECT t.ensembl_id, min(g.loeuf) AS loeuf FROM public.gene_
                     JOIN public.targets t ON t.id = g.target_id
                     WHERE t.ensembl_id IS NOT NULL AND g.loeuf IS NOT NULL GROUP BY 1"""
 PROGRAM_SQL = "SELECT program_id, mondo_id FROM preclin.dev_program"
+DRIVER_SQL = "SELECT symbol, role AS driver_role, max_sample_share FROM preclin.cancer_driver"
+ONCOLOGY_MOIETIES_SQL = """SELECT DISTINCT p.moiety_id FROM preclin.dev_program p
+                           JOIN preclin.mondo_bio_area a USING (mondo_id) WHERE a.bio_area = 'oncology'"""
+APPROVED_MOIETIES_SQL = """SELECT DISTINCT p.moiety_id FROM preclin.dev_program p
+                           JOIN preclin.dev_program_approval a USING (program_id) WHERE a.approved = 'yes'"""
 TARGETS_SQL = """SELECT DISTINCT mt.moiety_id, t.ensembl_id FROM preclin.moiety_target mt
                  JOIN preclin.moiety m USING (moiety_id) JOIN public.targets t ON t.id = mt.target_id
                  WHERE mt.is_primary AND m.target_kind = 'human_protein'"""
@@ -75,20 +82,20 @@ FAMILIES = {"gpcr": "GPCR", "ion_channel": "Ion channel", "nuclear_receptor": "N
             "other": "Scaffold, structural\nand other"}
 LOCATIONS = {"cell_surface": "Cell surface", "secreted": "Secreted", "intracellular": "Inside the cell"}
 # LOEUF bands, most to least constrained: (upper bound, key, label); 0.6 is gnomAD's threshold for intolerance
-CONSTRAINT_BANDS = [(0.35, "strong", "Strongly constrained\n(LOEUF < 0.35)"), (0.6, "constrained", "Constrained (0.35-0.6)"),
-                    (1.0, "weak", "Weakly constrained (0.6-1)"), (float("inf"), "tolerant", "Tolerant (1 or more)")]
+CONSTRAINT_BANDS = [(0.35, "strong", "Strongly constrained\n(LOEUF < 0.35)"),
+                    (0.6, "constrained", "Constrained (0.35-0.6)"), (1.0, "weak", "Weakly constrained (0.6-1)"), (float("inf"), "tolerant", "Tolerant (1 or more)")]
 CONSTRAINTS = {k: lab for _, k, lab in CONSTRAINT_BANDS}
 # The attributes of a target shown down panels a and b: (heading, column, levels)
 AXES = [("Protein family", "family", FAMILIES), ("Location", "location", LOCATIONS),
         ("Mutation tolerance", "constraint", CONSTRAINTS)]
 # What became of a program that entered Phase 2, in the order and colours of panel b; a stop's cause as Fig. 1 shows it
 FATES = {"approved": ("Approved", journal.GREEN),
-         "not_causal": ("Stopped: target did not cause the disease", journal.VERMILION),
-         "efficacy": ("Stopped: other efficacy", journal.EFFICACY_PARTS["trial_design"]),
-         "safety": ("Stopped: safety", journal.PURPLE),
-         "business": ("Stopped: sponsor decision", journal.BLUE),
-         "operational": ("Stopped: operational, unknown", journal.SKY),
-         "running": ("Still running or unresolved", journal.LIGHT)}
+         "not_causal": ("Stopped, target not causal", journal.VERMILION),
+         "efficacy": ("Stopped, other efficacy", journal.EFFICACY_PARTS["trial_design"]),
+         "safety": ("Stopped, safety", journal.PURPLE),
+         "business": ("Stopped, sponsor decision", journal.BLUE),
+         "operational": ("Stopped, operational or unknown", journal.SKY),
+         "running": ("Running or unresolved", journal.LIGHT)}
 SHOWN_FATE = {"efficacy": "efficacy", "safety": "safety", "sponsor_decision": "business",
               "positive_not_advanced": "business", "operational": "operational", "unknown": "operational"}
 # A disease's mechanism from its genes' (pipeline.targets mechanism), the order of panel c
@@ -116,14 +123,22 @@ def band(loeuf: float) -> str:
 
 
 def genes() -> pd.DataFrame:
-    """Every protein-coding gene with its family, location, LOEUF and its band (unknown without one), whether it
-    causes a Mendelian disease with its gene found, and whether it is a primary target of a drug program."""
+    """Every protein-coding gene with its family, location, LOEUF and its band (unknown without one); its mechanism
+    in the Mendelian diseases it causes (disease_mechanism over them; empty when it causes none) and, for a cancer
+    driver (IntOGen), its role and the largest share of a cohort's tumours mutated in it; and whether it is a primary
+    target of any drug program, of a cancer program, and of a drug approved for any of its programs' diseases."""
     g = frame.query(CLASS_SQL).merge(frame.query(CONSTRAINT_SQL), on="ensembl_id", how="left")
-    causal = set(frame.query(PAIRS_SQL, (list(CLASSES),)).symbol)
+    g = g.merge(frame.query(DRIVER_SQL), on="symbol", how="left")
+    pairs = frame.query(PAIRS_SQL, (list(CLASSES),)).merge(frame.query(HGNC_SQL), on="symbol")
+    mech = pairs.merge(frame.query(MECHANISM_SQL), on=["ensembl_id", "mondo_id"], how="left")
+    by = mech.groupby("symbol").risk_mechanism.agg(lambda s: disease_mechanism(set(s.dropna())))
     targets = frame.query(TARGETS_SQL)
-    targets = targets[targets.moiety_id.isin(frame.query(PROGRAM_MOIETIES_SQL).moiety_id)]
-    return g.assign(constraint=g.loeuf.map(band), mendelian=g.symbol.isin(causal),
-                    target=g.ensembl_id.isin(targets.ensembl_id))
+    of = lambda sql: set(targets[targets.moiety_id.isin(frame.query(sql).moiety_id)].ensembl_id)
+    return g.assign(constraint=g.loeuf.map(band), all=True, mendelian=g.symbol.isin(pairs.symbol),
+                    mendelian_mechanism=g.symbol.map(by), driver=g.driver_role.notna(),
+                    target=g.ensembl_id.isin(of(PROGRAM_MOIETIES_SQL)),
+                    oncology_target=g.ensembl_id.isin(of(ONCOLOGY_MOIETIES_SQL)),
+                    approved_target=g.ensembl_id.isin(of(APPROVED_MOIETIES_SQL)))
 
 
 def programs(g: pd.DataFrame) -> pd.DataFrame:
@@ -161,7 +176,8 @@ def programs(g: pd.DataFrame) -> pd.DataFrame:
                                      constraint=("constraint", one))
     for col in ("family", "location", "constraint"):
         p2[col] = p2.moiety_id.map(by[col]).fillna("none")
-    return p2[["program_id", "moiety_id", "mondo_id", "entry", "fate", "family", "location", "constraint"]]
+    return p2[["program_id", "moiety_id", "mondo_id", "bio_area", "entry", "fate", "family", "location",
+               "constraint"]]
 
 
 def diseases(c: pd.DataFrame) -> pd.DataFrame:
@@ -191,6 +207,22 @@ def g2p_agreement() -> dict:
     m = m[m.risk_mechanism.isin(list(G2P_MECHANISMS.values()))]
     return {"pairs": len(m), "agree": float(m.risk_mechanism.eq(m.g2p).mean()) if len(m) else None,
             "crosstab": pd.crosstab(m.g2p, m.risk_mechanism).to_dict()}
+
+
+# The disease genes of panel c, by how their mutations act: (heading, [(label, genes selector)])
+GENE_GROUPS = [
+    ("Mendelian disease genes", [
+        ("Gain of function", lambda g: g.mendelian_mechanism.eq("gain_of_function")),
+        ("Dominant negative", lambda g: g.mendelian_mechanism.eq("dominant_negative")),
+        ("Loss of function", lambda g: g.mendelian_mechanism.eq("loss_of_function"))]),
+    ("Cancer driver genes", [
+        ("Oncogene (activating)", lambda g: g.driver_role.eq("activating")),
+        ("Tumour suppressor", lambda g: g.driver_role.eq("loss_of_function"))]),
+    ("How often drivers are mutated", [
+        ("Under 10% of tumours", lambda g: g.driver & g.max_sample_share.lt(0.1)),
+        ("10-30%", lambda g: g.driver & g.max_sample_share.between(0.1, 0.3, inclusive="left")),
+        ("30% or more", lambda g: g.driver & g.max_sample_share.ge(0.3))]),
+]
 
 
 def case_entries() -> pd.DataFrame:
@@ -225,87 +257,101 @@ def label_rows(ax, layout) -> None:
 
 @styled
 def figure(g: pd.DataFrame, s: pd.DataFrame, d: pd.DataFrame, case: pd.DataFrame) -> None:
-    fig = plt.figure(figsize=(journal.DOUBLE, 200 * journal.MM))
-    a = fig.add_axes((0.2, 0.4, 0.3, 0.58))
-    b = fig.add_axes((0.54, 0.4, 0.38, 0.58), sharey=a)
-    c = fig.add_axes((0.2, 0.05, 0.33, 0.19))
-    e = fig.add_axes((0.66, 0.05, 0.32, 0.19))
-    for x, y, letter in ((0.005, 0.995, "a"), (0.52, 0.995, "b"), (0.005, 0.27, "c"), (0.58, 0.27, "d")):
+    fig = plt.figure(figsize=(journal.DOUBLE, 225 * journal.MM))
+    a = fig.add_axes((0.17, 0.42, 0.25, 0.555))
+    b = fig.add_axes((0.45, 0.42, 0.22, 0.555), sharey=a)
+    b2 = fig.add_axes((0.72, 0.42, 0.22, 0.555), sharey=a)
+    c = fig.add_axes((0.2, 0.04, 0.3, 0.25))
+    e = fig.add_axes((0.66, 0.04, 0.32, 0.25))
+    for x, y, letter in ((0.005, 0.995, "a"), (0.43, 0.995, "b"), (0.005, 0.32, "c"), (0.58, 0.32, "d")):
         fig.text(x, y, letter, fontsize=journal.PANEL, fontweight="bold", va="top")
     layout = rows()
     values = []
 
-    # (a) share of Mendelian disease genes vs share of trial targets
-    groups = [("mendelian", "Genes of Mendelian diseases", journal.BLUE),
-              ("target", "Drug-program targets", journal.VERMILION)]
-    n = {k: int(g[k].sum()) for k, _, _ in groups}
+    # (a) the share of each kind of protein among all genes against among drug targets, and among cancer drivers
+    # against among cancer drug targets
+    pairs = [(0.17, ("all", "All protein-coding genes", journal.NEUTRAL),
+              ("target", "Targets of all programs", journal.VERMILION)),
+             (-0.17, ("driver", "Cancer driver genes", journal.PURPLE),
+              ("oncology_target", "Targets of cancer programs", journal.INK))]
     first = True
     for y, col, k, _ in layout:
         if col is None or k is None:
             continue
-        # a share among the genes with a level on this axis (a gene without a LOEUF has no band)
-        share = {gk: (x[col] == k).mean() * 100 for gk, x in
-                 ((gk, g[g[gk] & g[col].ne("unknown")]) for gk, _, _ in groups)}
-        a.plot([share["mendelian"], share["target"]], [y, y], color=journal.NEUTRAL, linewidth=1.0, zorder=1)
-        for gk, glab, colour in groups:
-            a.scatter(share[gk], y, s=14, color=colour, zorder=2, linewidth=0,
-                      label=f"{glab} ({n[gk]:,})" if first else None)
-            values.append({"panel": "a", "axis": col, "level": k, "group": gk, "share": share[gk] / 100,
-                           "genes": int((g[g[gk]][col] == k).sum()), "of": n[gk]})
+        for dy, *groups in pairs:
+            # a share among the genes with a level on this axis (a gene without a LOEUF has no band)
+            share = {gk: (g[g[gk] & g[col].ne("unknown")][col] == k).mean() * 100 for gk, _, _ in groups}
+            a.plot([share[gk] for gk, _, _ in groups], [y + dy] * 2, color=journal.LIGHT, linewidth=1.0, zorder=1)
+            for gk, glab, colour in groups:
+                a.scatter(share[gk], y + dy, s=9, color=colour, zorder=2, linewidth=0,
+                          label=f"{glab} ({int(g[gk].sum()):,})" if first else None)
+                values.append({"panel": "a", "axis": col, "level": k, "group": gk, "share": share[gk] / 100,
+                               "genes": int((g[g[gk]][col] == k).sum()), "of": int(g[gk].sum())})
         first = False
-    a.set_xlim(0, None)
     a.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
     a.set_xlabel("Share of the genes")
-    a.legend(loc="upper right", fontsize=journal.FLOOR, handletextpad=0.2, borderaxespad=0)
-    a.set_xlim(0, 80)
+    a.legend(loc="upper right", fontsize=journal.FLOOR, handletextpad=0.1, borderaxespad=0, labelspacing=0.3)
+    a.set_xlim(0, 85)
     label_rows(a, layout)
 
-    # (b) what became of every program that entered Phase 2, by the kind of its target
-    for y, col, k, _ in layout:
-        if k is None:
-            continue
-        x = s if col is None else s[s[col].eq(k)]
-        left = 0.0
-        for f, (flab, colour) in FATES.items():
-            w = x.fate.eq(f).mean() * 100
-            b.barh(y, w, left=left, height=0.7, color=colour, linewidth=0, label=flab if col is None else None)
-            if w >= 7 and f in ("approved", "not_causal"):
-                b.text(left + w / 2, y, f"{w:.0f}", ha="center", va="center", fontsize=journal.FLOOR,
-                       color="white")
-            values.append({"panel": "b", "axis": col or "all", "level": k, "group": f, "programs": len(x),
-                           "n": int(x.fate.eq(f).sum()), "share": w / 100})
-            left += w
-        b.text(101, y, f"{len(x):,}", va="center", fontsize=journal.FLOOR)
-    b.set_xlim(0, 100)
-    b.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    b.set_xlabel("Programs that entered Phase 2 in 2008-2019 (programs at right)")
-    b.legend(loc="upper left", bbox_to_anchor=(-0.02, -0.06), ncols=2, columnspacing=0.8, fontsize=journal.FLOOR, handlelength=1.0)
-    b.tick_params(axis="y", labelleft=False, length=0)
-    b.spines["left"].set_visible(False)
+    # (b) what became of every program that entered Phase 2, by the kind of its target: all programs, then cancer
+    for ax, x_all, title in ((b, s, "All diseases"), (b2, s[s.bio_area.eq("oncology")], "Cancer")):
+        for y, col, k, _ in layout:
+            if k is None:
+                continue
+            x = x_all if col is None else x_all[x_all[col].eq(k)]
+            left = 0.0
+            for f, (flab, colour) in FATES.items():
+                w = x.fate.eq(f).mean() * 100 if len(x) else 0.0
+                ax.barh(y, w, left=left, height=0.7, color=colour, linewidth=0,
+                        label=flab if col is None and ax is b else None)
+                if w >= 9 and f in ("approved", "not_causal"):
+                    ax.text(left + w / 2, y, f"{w:.0f}", ha="center", va="center", fontsize=journal.FLOOR,
+                            color="white")
+                values.append({"panel": "b", "diseases": title, "axis": col or "all", "level": k, "group": f,
+                               "programs": len(x), "n": int(x.fate.eq(f).sum()), "share": w / 100})
+                left += w
+            ax.text(101, y, f"{len(x):,}", va="center", fontsize=journal.FLOOR)
+        ax.set_title(title, fontsize=journal.BASE, pad=2)
+        ax.set_xlim(0, 100)
+        ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+        ax.tick_params(axis="y", labelleft=False, length=0)
+        ax.spines["left"].set_visible(False)
+    fig.text(0.695, 0.375, "Programs that entered Phase 2 in 2008-2019 (programs at right)", ha="center",
+             fontsize=journal.BASE)
+    b.legend(loc="upper left", bbox_to_anchor=(0, -0.09), ncols=3, columnspacing=0.6, fontsize=journal.FLOOR,
+             handlelength=0.9, handletextpad=0.4)
     a.set_ylim(layout[-1][0] - 0.6, layout[0][0] + 0.6)
 
-    # (c) Mendelian diseases of one known gene tried and approved, by mechanism: a disease of many genes is a broader
-    # term that programs reach more often whatever its genes do
-    d = d[d.genes.eq(1)]
-    for i, (k, lab) in enumerate(MECHANISMS.items()):
-        x = d[d.mechanism.eq(k)]
-        for j, (col, slab, colour) in enumerate([("tried", "Drug program", journal.SKY),
-                                                 ("approved", "FDA-approved drug", journal.INK)]):
-            kk, nn = int(x[col].sum()), len(x)
-            lo, hi = wilson(kk, nn)
-            y = -i + 0.2 - 0.4 * j
-            c.barh(y, kk / nn * 100, height=0.36, color=colour, linewidth=0, label=slab if i == 0 else None)
-            c.plot([lo * 100, hi * 100], [y, y], color=journal.INK, linewidth=0.5)
-            c.text(hi * 100 + 0.3, y, f"{kk / nn:.1%}", va="center", fontsize=journal.FLOOR)
-            values.append({"panel": "c", "axis": "mechanism", "level": k, "group": col, "diseases": nn,
-                           "reached": kk, "share": kk / nn, "lo": lo, "hi": hi})
-    c.set_yticks([-i for i in range(len(MECHANISMS))],
-                 [f"{lab} (n = {int(d.mechanism.eq(k).sum()):,})" for k, lab in MECHANISMS.items()])
-    c.set_xlim(0, 18)
-    c.xaxis.set_major_locator(plt.MultipleLocator(2))
+    # (c) the disease genes that are a drug target, and the target of an approved drug, by how their mutations act
+    y, ticks = 0.0, []
+    for heading, members in GENE_GROUPS:
+        ticks.append((y, heading, True))
+        y -= 1
+        for lab, pick in members:
+            x = g[pick(g)]
+            for j, (col, slab, colour) in enumerate([("target", "Target of a drug program", journal.SKY),
+                                                     ("approved_target", "Target of an approved drug", journal.INK)]):
+                kk, nn = int(x[col].sum()), len(x)
+                lo, hi = wilson(kk, nn)
+                yy = y + 0.18 - 0.36 * j
+                c.barh(yy, kk / nn * 100, height=0.34, color=colour, linewidth=0,
+                       label=slab if len(ticks) == 2 else None)
+                c.plot([lo * 100, hi * 100], [yy, yy], color=journal.INK, linewidth=0.5)
+                c.text(hi * 100 + 0.8, yy, f"{kk / nn:.0%}", va="center", fontsize=journal.FLOOR)
+                values.append({"panel": "c", "axis": heading, "level": lab, "group": col, "genes": nn,
+                               "reached": kk, "share": kk / nn, "lo": lo, "hi": hi})
+            ticks.append((y, f"{lab} ({len(x):,})", False))
+            y -= 1
+        y -= 0.3
+    c.set_yticks([t[0] for t in ticks], [t[1] for t in ticks])
+    for t, (_, _, bold) in zip(c.get_yticklabels(), ticks):
+        if bold:
+            t.set_fontweight("bold")
+    c.set_xlim(0, 60)
     c.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    c.set_xlabel("Share of the Mendelian diseases with one known gene")
-    c.legend(loc="upper right", fontsize=journal.FLOOR, handlelength=1.0)
+    c.set_xlabel("Share of the genes")
+    c.legend(loc="lower right", fontsize=journal.FLOOR, handlelength=1.0)
     c.tick_params(axis="y", length=0)
     c.spines["left"].set_visible(False)
 
