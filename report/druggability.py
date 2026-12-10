@@ -9,7 +9,7 @@ preclin.gene_disease_mechanism (pipeline.targets mechanism), the primary targets
 report/output/stop_causes programs.csv with their failure modes (report.engaged_modes), and the disease landscape of
 report.gene_discovery. Writes report/output/druggability/: genes.csv (each protein-coding gene's family, location and
 LOEUF band, whether it causes disease and how, and whether it is a drug target), programs.csv (each Phase 2 program's
-fate and target), diseases.csv, numbers.json and the figure (PNG, SVG, PDF, values).
+fate and target), diseases.csv, numbers.json, the figure and the mechanism figure (PNG, SVG, PDF, values).
 
 (a) How over- or under-represented each protein family, location and LOEUF band is among the targets of drug
 programs, against among the genes that cause disease (Mendelian disease genes and IntOGen cancer drivers,
@@ -17,7 +17,9 @@ preclin.cancer_driver): the ratio of the two shares. (b) What became of every pr
 Section 1 window (approved, stopped by cause, or still running), for all programs and by the kind of target. (c) The
 share of the genes that cause disease that are a drug program's target, and an approved drug's, by how their
 disease-causing mutations act. numbers.json also holds the Mendelian diseases with one known gene tried and approved
-by mechanism. Family and location are read
+by mechanism. The mechanism figure: the share of the Mendelian diseases with their gene found that a drug program,
+and an FDA-approved drug, has reached (the disease or a subtype), by how the disease's genes act (disease_mechanism),
+with Wilson 95% intervals. Family and location are read
 from UniProt alone, and LOEUF from population variation, never from whether a drug exists.
 """
 from __future__ import annotations
@@ -339,6 +341,35 @@ def figure(g: pd.DataFrame, s: pd.DataFrame) -> None:
     journal.save(fig, os.path.join(OUT, "figure"), pd.DataFrame(values))
 
 
+@styled
+def mechanism_figure(d: pd.DataFrame) -> None:
+    """The share of the Mendelian diseases with their gene found that have a drug program, and an FDA-approved drug,
+    for every such disease and by its mechanism (MECHANISMS order), with Wilson 95% intervals."""
+    groups = [("all", "All", d)] + [(m, name, d[d.mechanism.eq(m)]) for m, name in MECHANISMS.items()]
+    fig = plt.figure(figsize=(journal.SINGLE, 70 * journal.MM))
+    ax = fig.add_axes((0.4, 0.17, 0.57, 0.8))
+    rows = []
+    for i, (m, name, x) in enumerate(groups):
+        for j, (col, slab, colour) in enumerate([("tried", "Drug program", journal.SKY),
+                                                 ("approved", "FDA-approved drug", journal.INK)]):
+            k, n = int(x[col].sum()), len(x)
+            lo, hi = wilson(k, n)
+            y = -i + 0.2 - 0.4 * j
+            ax.barh(y, k / n * 100, height=0.36, color=colour, linewidth=0, label=slab if i == 0 else None)
+            ax.plot([lo * 100, hi * 100], [y, y], color=journal.INK, linewidth=0.5)
+            ax.text(hi * 100 + 0.3, y, f"{k / n:.1%}", va="center", fontsize=journal.FLOOR)
+            rows.append({"mechanism": m, "stage": col, "diseases": n, "reached": k})
+    ax.set_yticks([-i for i in range(len(groups))], [f"{name} (n = {len(x):,})" for _, name, x in groups])
+    ax.get_yticklabels()[0].set_fontweight("bold")
+    ax.set_xlim(0, 17)
+    ax.set_xticks([0, 5, 10, 15], ["0%", "5%", "10%", "15%"])
+    ax.set_xlabel("Share of Mendelian diseases with their gene found")
+    ax.legend(loc="upper right", fontsize=journal.FLOOR, handlelength=1.0)
+    ax.tick_params(axis="y", length=0)
+    ax.spines["left"].set_visible(False)
+    journal.save(fig, os.path.join(OUT, "mechanism"), pd.DataFrame(rows))
+
+
 def main() -> None:
     os.makedirs(OUT, exist_ok=True)
     g = genes()
@@ -372,6 +403,7 @@ def main() -> None:
     with open(os.path.join(OUT, "numbers.json"), "w") as f:
         json.dump(n, f, indent=1)
     figure(g, s)
+    mechanism_figure(d)
     print(json.dumps(n, indent=1))
 
 
