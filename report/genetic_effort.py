@@ -2,11 +2,13 @@
 
     python -m report.genetic_effort
 
-Cohort: the US-developed industry phase entries of 2008-2019 (report.evidence_lines.build, us()) on a human target
-whose genetic evidence for the disease is known (has_target_disease). Genetic support is g3, human genetic evidence
-for the disease dated by the year before entry.
+Cohort: one row per program, the US-developed industry Phase 2 and 3 entries of 2008-2019 (report.evidence_lines.build,
+us()) on a human target whose genetic evidence for the disease is known (has_target_disease), each program at its
+first such entry: its genetic support, novelty, entry phase and approval are those of that entry, and its effort is
+summed over Phases 2 and 3. Genetic support is g3, human genetic evidence for the disease dated by the year before
+entry. Ratios are adjusted for disease area, period and entry phase, and errors clustered by primary-target set.
 
-Novelty of an entry's setting, each as of its entry date, with the disease taken as the program's MONDO term, its
+Novelty of a program's setting, each as of its entry date, with the disease taken as the program's MONDO term, its
 subtypes and every term at least CLOSE similar (report.section3.Neighbourhood):
 - no_approved_drug: no FDA-approved program (report.section1.approval_dates) on the disease before entry, so no
   regulator has yet accepted an endpoint, a disease stage or a trial design for it;
@@ -16,19 +18,18 @@ subtypes and every term at least CLOSE similar (report.section3.Neighbourhood):
 - first_in_class: no FDA-approved entity on any of the drug's primary targets before entry (precedent 0);
 - inherited: the disease's class (preclin.disease_class) is an inherited (Mendelian or chromosomal) one.
 
-Effort of an entry: its program's own industry trials in the entry's phase (report.section1.own_trials), each
+Effort of a program: its own industry Phase 2 and 3 trials (report.section1.own_trials), each
 trial's enrolment split equally among the programs it is attached to. patients is the enrolment; patient_years
 multiplies each trial's enrolment by its length, start to primary completion (to completion when that is missing),
-capped at MAX_TRIAL_YEARS, an upper bound on time on drug that ranks trials as their cost does. Effort is counted in
-Phases 2 and 3 only: a Phase 1 trial is mostly a healthy-volunteer or basket study of the drug, not of one program.
+capped at MAX_TRIAL_YEARS, an upper bound on time on drug that ranks trials as their cost does. Phase 1 is left out:
+a Phase 1 trial is mostly a healthy-volunteer or basket study of the drug, not of one program.
 
-Writes report/output/genetic_effort/: entries.csv (every cohort entry with its genetics, novelty and effort),
-novelty.csv (share of supported and unsupported entries in each novel setting by phase, with the risk ratio adjusted
-for area and period), effort.csv (Phase 2 and 3 effort per entry and supported entries' share of all effort, with the
-adjusted ratio of mean effort, then also adjusted for the novel settings), novelty_cost.csv (effort per entry inside
-and outside each novel setting), within.csv (approval with and without genetic support among Phase 2 entries inside
-and outside each novel setting), per_approval.csv (Phase 2 and 3 effort per approved program by genetic support) and
-numbers.json.
+Writes report/output/genetic_effort/: programs.csv (every cohort program with its genetics, novelty and effort),
+novelty.csv (share of supported and unsupported programs in each novel setting, with the adjusted risk ratio),
+effort.csv (effort per program and supported programs' share of all effort, with the adjusted ratio of mean effort,
+then also adjusted for the novel settings), novelty_cost.csv (effort per program inside and outside each novel
+setting), within.csv (approval with and without genetic support inside and outside each novel setting),
+per_approval.csv (effort per approved program by genetic support) and numbers.json.
 """
 from __future__ import annotations
 
@@ -54,7 +55,7 @@ INHERITED = ("monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown", "
 NOVELTY = ("no_approved_drug", "few_prior_trials", "new_modality", "first_in_class", "inherited")
 EFFORT = ("trials", "patients", "patient_years")
 # Effort models leave out modality and novelty of the target, which are among the settings compared
-EFFORT_COVARS = ("bio_area", "era")
+EFFORT_COVARS = ("bio_area", "era", "phase")
 
 
 def enrolment() -> pd.DataFrame:
@@ -122,12 +123,15 @@ def novelty(d: pd.DataFrame, progs: pd.DataFrame, trials: pd.DataFrame) -> pd.Da
 
 
 def cohort(entries: pd.DataFrame | None = None) -> pd.DataFrame:
-    """The cohort with its novelty and effort, from the evidence dataset (built when not given)."""
+    """One row per program at its first Phase 2 or 3 entry, with its novelty and its Phase 2 and 3 effort, from the
+    evidence dataset (built when not given)."""
     progs, trials = frame.programs(), frame.program_trials()
     d = us(build() if entries is None else entries)
-    d = d[d.has_target_disease].reset_index(drop=True)
+    d = d[d.has_target_disease & d.phase.isin([2, 3])].sort_values(["program_id", "phase"])
+    d = d.drop_duplicates("program_id").reset_index(drop=True)
     d = d.join(novelty(d, progs, trials))
-    d = d.merge(effort(progs, trials, enrolment()), on=["program_id", "phase"], how="left")
+    e = effort(progs, trials, enrolment())
+    d = d.merge(e[e.phase.isin([2, 3])].groupby("program_id")[list(EFFORT)].sum(), on="program_id", how="left")
     d[list(EFFORT)] = d[list(EFFORT)].fillna(0)
     d["genetic"] = d.g3.gt(0).astype(float)
     d["approved"] = d.approval_date.notna().astype(float)
@@ -151,84 +155,69 @@ def fit(y: pd.Series, d: pd.DataFrame, exposure: list[str], covars: tuple[str, .
 
 
 def novelty_table(d: pd.DataFrame) -> pd.DataFrame:
-    """Per phase (and Phase 2-3 pooled) and novel setting: share of supported and of unsupported entries in it, and
-    the risk ratio of being in it for supported entries, adjusted for area and period."""
+    """Per novel setting: share of supported and of unsupported programs in it, and the adjusted risk ratio of being
+    in it for supported programs."""
     out = []
-    for phase, g in [("1", d[d.phase.eq(1)]), ("2", d[d.phase.eq(2)]), ("3", d[d.phase.eq(3)]),
-                     ("2-3", d[d.phase.isin([2, 3])])]:
-        for col in NOVELTY:
-            h = g[g[col].notna()]
-            row = {"phase": phase, "setting": col}
-            for lab, s in (("supported", h[h.genetic.eq(1)]), ("unsupported", h[h.genetic.eq(0)])):
-                k, n = s[col].sum(), len(s)
-                lo, hi = wilson(k, n)
-                row |= {f"{lab}_n": int(n), f"{lab}_k": int(k), f"{lab}_share": k / n if n else np.nan,
-                        f"{lab}_lo": lo, f"{lab}_hi": hi}
-            covars = EFFORT_COVARS + (("phase",) if phase == "2-3" else ())
-            row |= coef(fit(h[col], h, ["genetic"], covars), "genetic")
-            out.append(row)
+    for col in NOVELTY:
+        h = d[d[col].notna()]
+        row = {"setting": col}
+        for lab, s in (("supported", h[h.genetic.eq(1)]), ("unsupported", h[h.genetic.eq(0)])):
+            k, n = s[col].sum(), len(s)
+            lo, hi = wilson(k, n)
+            row |= {f"{lab}_n": int(n), f"{lab}_k": int(k), f"{lab}_share": k / n if n else np.nan,
+                    f"{lab}_lo": lo, f"{lab}_hi": hi}
+        out.append(row | coef(fit(h[col], h, ["genetic"], EFFORT_COVARS), "genetic"))
     return pd.DataFrame(out)
 
 
 def effort_table(d: pd.DataFrame) -> pd.DataFrame:
-    """Per phase: entries, mean and median effort per entry and share of all effort, supported against unsupported,
-    and the ratio of mean effort adjusted for area and period, then also for the novel settings."""
+    """Per measure: mean and median effort per program and share of all effort, supported against unsupported, and
+    the adjusted ratio of mean effort, then also adjusted for the novel settings."""
     out = []
-    for phase in (2, 3):
-        g = d[d.phase.eq(phase)]
-        for m in EFFORT:
-            row = {"phase": phase, "measure": m, "entries": int(len(g)),
-                   "supported_entry_share": float(g.genetic.mean()),
-                   "supported_effort_share": float(g.loc[g.genetic.eq(1), m].sum() / g[m].sum())}
-            for lab, s in (("supported", g[g.genetic.eq(1)]), ("unsupported", g[g.genetic.eq(0)])):
-                row |= {f"{lab}_mean": float(s[m].mean()), f"{lab}_median": float(s[m].median())}
-            row |= {f"adj_{k}": v for k, v in coef(fit(g[m], g, ["genetic"], EFFORT_COVARS), "genetic", "ratio").items()}
-            h = g.dropna(subset=list(NOVELTY))
-            row |= {f"adj_novel_{k}": v for k, v in
-                    coef(fit(h[m], h, ["genetic", *NOVELTY], EFFORT_COVARS), "genetic", "ratio").items()}
-            out.append(row)
+    h = d.dropna(subset=list(NOVELTY))
+    for m in EFFORT:
+        row = {"measure": m, "programs": int(len(d)), "supported_program_share": float(d.genetic.mean()),
+               "supported_effort_share": float(d.loc[d.genetic.eq(1), m].sum() / d[m].sum())}
+        for lab, s in (("supported", d[d.genetic.eq(1)]), ("unsupported", d[d.genetic.eq(0)])):
+            row |= {f"{lab}_mean": float(s[m].mean()), f"{lab}_median": float(s[m].median())}
+        row |= {f"adj_{k}": v for k, v in coef(fit(d[m], d, ["genetic"], EFFORT_COVARS), "genetic", "ratio").items()}
+        row |= {f"adj_novel_{k}": v for k, v in
+                coef(fit(h[m], h, ["genetic", *NOVELTY], EFFORT_COVARS), "genetic", "ratio").items()}
+        out.append(row)
     return pd.DataFrame(out)
 
 
 def novelty_cost(d: pd.DataFrame) -> pd.DataFrame:
-    """Per phase and novel setting: mean effort per entry in it and outside it, and the adjusted ratio."""
+    """Per novel setting: mean effort per program in it and outside it, and the adjusted ratio."""
     out = []
-    for phase in (2, 3):
-        g = d[d.phase.eq(phase)]
-        for col in NOVELTY:
-            h = g[g[col].notna()]
-            for m in ("patients", "patient_years"):
-                out.append({"phase": phase, "setting": col, "measure": m,
-                            "in_mean": float(h.loc[h[col].eq(1), m].mean()),
-                            "out_mean": float(h.loc[h[col].eq(0), m].mean()),
-                            **coef(fit(h[m], h, [col], EFFORT_COVARS), col, "ratio")})
+    for col in NOVELTY:
+        h = d[d[col].notna()]
+        for m in ("patients", "patient_years"):
+            out.append({"setting": col, "measure": m, "in_mean": float(h.loc[h[col].eq(1), m].mean()),
+                        "out_mean": float(h.loc[h[col].eq(0), m].mean()),
+                        **coef(fit(h[m], h, [col], EFFORT_COVARS), col, "ratio")})
     return pd.DataFrame(out)
 
 
 def within(d: pd.DataFrame) -> pd.DataFrame:
-    """Phase 2 entries: approval with and without genetic support, inside and outside each novel setting, and the
-    adjusted risk ratio of approval for genetic support there."""
-    g = d[d.phase.eq(2)]
+    """Approval with and without genetic support, inside and outside each novel setting, and the adjusted risk ratio
+    of approval for genetic support there."""
     out = []
     for col in NOVELTY:
         for val in (1.0, 0.0):
-            h = g[g[col].eq(val)]
-            out.append({"setting": col, "in_setting": bool(val), "entries": int(len(h)),
+            h = d[d[col].eq(val)]
+            out.append({"setting": col, "in_setting": bool(val), "programs": int(len(h)),
                         "supported": int(h.genetic.sum()),
                         "approved_supported": float(h.loc[h.genetic.eq(1), "approved"].mean()),
                         "approved_unsupported": float(h.loc[h.genetic.eq(0), "approved"].mean()),
-                        **coef(fit(h.approved, h, ["genetic"], COVARS), "genetic")})
+                        **coef(fit(h.approved, h, ["genetic"], (*COVARS, "phase")), "genetic")})
     return pd.DataFrame(out)
 
 
 def per_approval(d: pd.DataFrame, draws: int = N_BOOT) -> pd.DataFrame:
-    """Phase 2 and 3 effort of the programs that entered Phase 2 or 3, summed by genetic support at their first such
-    entry, per approved program; the ratio of supported to unsupported with a 95% interval from resampling target
-    sets."""
-    e = d[d.phase.isin([2, 3])]
-    first = e.sort_values(["program_id", "phase"]).drop_duplicates("program_id").set_index("program_id")
-    tot = e.groupby("program_id")[list(EFFORT)].sum().join(first[["genetic", "approved", "target"]])
-    by_target = tot.groupby(["target", "genetic"])[[*EFFORT, "approved"]].sum().reset_index()
+    """Effort summed by genetic support per approved program; the ratio of supported to unsupported with a 95%
+    interval from resampling target sets."""
+    by_target = d.groupby(["target", "genetic"])[[*EFFORT, "approved"]].sum().reset_index()
 
     def per(t: pd.DataFrame) -> pd.DataFrame:
         s = t.groupby("genetic")[[*EFFORT, "approved"]].sum()
@@ -240,17 +229,16 @@ def per_approval(d: pd.DataFrame, draws: int = N_BOOT) -> pd.DataFrame:
     groups = dict(iter(by_target.groupby("target")))
     ratios = np.array([(lambda r: (r.loc[1.0] / r.loc[0.0]).values)(per(pd.concat(
         [groups[t] for t in rng.choice(targets, len(targets))]))) for _ in range(draws)])
-    out = []
-    for i, m in enumerate(EFFORT):
-        out.append({"measure": m, "supported_programs": int(tot.genetic.eq(1).sum()),
-                    "unsupported_programs": int(tot.genetic.eq(0).sum()),
-                    "supported_approved": int(tot.loc[tot.genetic.eq(1), "approved"].sum()),
-                    "unsupported_approved": int(tot.loc[tot.genetic.eq(0), "approved"].sum()),
-                    "supported_per_approval": float(point.at[1.0, m]),
-                    "unsupported_per_approval": float(point.at[0.0, m]),
-                    "ratio": float(point.at[1.0, m] / point.at[0.0, m]),
-                    "lo": float(np.quantile(ratios[:, i], 0.025)), "hi": float(np.quantile(ratios[:, i], 0.975))})
-    return pd.DataFrame(out)
+    counts = d.groupby("genetic").agg(programs=("program_id", "size"), approved=("approved", "sum"))
+    return pd.DataFrame([{"measure": m, "supported_programs": int(counts.at[1.0, "programs"]),
+                          "unsupported_programs": int(counts.at[0.0, "programs"]),
+                          "supported_approved": int(counts.at[1.0, "approved"]),
+                          "unsupported_approved": int(counts.at[0.0, "approved"]),
+                          "supported_per_approval": float(point.at[1.0, m]),
+                          "unsupported_per_approval": float(point.at[0.0, m]),
+                          "ratio": float(point.at[1.0, m] / point.at[0.0, m]),
+                          "lo": float(np.quantile(ratios[:, i], 0.025)), "hi": float(np.quantile(ratios[:, i], 0.975))}
+                         for i, m in enumerate(EFFORT)])
 
 
 def main(d: pd.DataFrame | None = None) -> None:
@@ -259,14 +247,13 @@ def main(d: pd.DataFrame | None = None) -> None:
     d = cohort() if d is None else d
     keep = ["program_id", "moiety_id", "mondo_id", "phase", "entry_date", "entry_year", "era", "bio_area", "modality",
             "target", "genetic", "approved", "prior_trials", "modality_approvals", "disease_class", *NOVELTY, *EFFORT]
-    d[keep].to_csv(os.path.join(OUT, "entries.csv"), index=False)
+    d[keep].to_csv(os.path.join(OUT, "programs.csv"), index=False)
     novelty_table(d).to_csv(os.path.join(OUT, "novelty.csv"), index=False)
     effort_table(d).to_csv(os.path.join(OUT, "effort.csv"), index=False)
     novelty_cost(d).to_csv(os.path.join(OUT, "novelty_cost.csv"), index=False)
     within(d).to_csv(os.path.join(OUT, "within.csv"), index=False)
     per_approval(d).to_csv(os.path.join(OUT, "per_approval.csv"), index=False)
-    n = {"entries": int(len(d)), "programs": int(d.program_id.nunique()),
-         "by_phase": {int(k): int(v) for k, v in d.phase.value_counts().sort_index().items()},
+    n = {"programs": int(len(d)), "by_entry_phase": {int(k): int(v) for k, v in d.phase.value_counts().sort_index().items()},
          "supported_share": float(d.genetic.mean()),
          "few_trials": FEW_TRIALS, "few_approvals": FEW_APPROVALS, "max_trial_years": MAX_TRIAL_YEARS}
     with open(os.path.join(OUT, "numbers.json"), "w") as f:
