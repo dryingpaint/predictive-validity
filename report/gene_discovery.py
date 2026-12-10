@@ -1,7 +1,7 @@
 """From gene discovery to drug: who found the genes of the inherited diseases, and how far drug development has got
 with each disease.
 
-    python -m report.gene_discovery     # after pipeline.gene_discovery verify
+    python -m report.gene_discovery     # after pipeline.gene_discovery verify and python -m report.single_target
 
 Unit: a disease of class monogenic or mendelian_heterogeneous with a traced gene (preclin.gene_discovery, pairs traced
 themselves, not inherited). A disease with several genes takes the kind of institution and country of its earliest
@@ -27,7 +27,7 @@ import numpy as np
 import pandas as pd
 
 from report import style as journal
-from report import frame
+from report import disease_landscape, frame
 from report.figures import styled
 
 OUT = os.path.join(frame.REPO, "report", "output", "gene_discovery")
@@ -48,7 +48,6 @@ PROGRAMS_SQL = """SELECT p.program_id, p.mondo_id,
                   LEFT JOIN preclin.dev_program_approval a USING (program_id)
                   WHERE p.mondo_id = ANY(%s) GROUP BY 1, 2"""
 STAGES = ["diseases", "tried", "industry", "approved"]
-CLASS_SQL = """SELECT mondo_id, class FROM preclin.disease_class WHERE class NOT IN ('grouping', 'unclassified')"""
 MENDELIAN = ("monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown")
 GENE_FOUND = ("monogenic", "mendelian_heterogeneous")
 
@@ -220,68 +219,30 @@ def sankey(d: pd.DataFrame) -> None:
                  d.groupby(["institution_type", "program", "sponsor", "fda"]).size().rename("diseases").reset_index())
 
 
-def landscape() -> pd.DataFrame:
-    """Every MONDO disease but grouping terms: its class, and whether a drug program, and an FDA approval, reaches it
-    or any of its subtypes."""
-    c = frame.query(CLASS_SQL)
-    ids = list(c.mondo_id)
-    sub = frame.query(SUBTYPES_SQL, (ids, ids, ids))
-    progs = frame.query(PROGRAMS_SQL, (list(sub.term_id.unique()),))
-    reach = sub.merge(progs, left_on="term_id", right_on="mondo_id", suffixes=("", "_program")).groupby(
-        "mondo_id").approved.any()
-    return c.assign(tried=c.mondo_id.isin(reach.index),
-                    approved=c.mondo_id.map(reach).fillna(False).astype(bool))
-
-
 @styled
-def attrition(c: pd.DataFrame) -> None:
-    """(a) all diseases, then the Mendelian ones, those with their gene found, those a drug program has tried and
-    those with an FDA-approved drug, on a log scale with each stage's share of the one above; (b) the share of diseases
-    with a drug program and with an approved drug: Mendelian with the gene found, Mendelian with no gene found, and
-    every other disease, with Wilson 95% intervals."""
-    mend, gene = c["class"].isin(MENDELIAN), c["class"].isin(GENE_FOUND)
-    steps = [("All diseases", len(c)), ("Mendelian", int(mend.sum())), ("Gene found", int(gene.sum())),
-             ("Drug program", int((gene & c.tried).sum())), ("FDA-approved drug", int((gene & c.approved).sum()))]
-    fig = plt.figure(figsize=(journal.DOUBLE, 75 * journal.MM))
-    a = fig.add_axes((0.14, 0.2, 0.36, 0.72))
-    b = fig.add_axes((0.72, 0.2, 0.26, 0.72))
-    fig.text(0.005, 0.99, "a", fontsize=journal.PANEL, fontweight="bold", va="top")
-    fig.text(0.56, 0.99, "b", fontsize=journal.PANEL, fontweight="bold", va="top")
+def attrition(t: pd.DataFrame) -> None:
+    """One bar per stage, counting distinct diseases (report.disease_landscape): every disease, the Mendelian ones,
+    those with their gene found, those a drug program has reached (the disease or a subtype folded into it) and those
+    with an FDA-approved drug, each labelled with its count and its share of every disease."""
+    d = t[t.distinct]
+    gene = d.genetics.isin(GENE_FOUND)
+    steps = [("All diseases", len(d)), ("Mendelian", int(d.genetics.isin(MENDELIAN).sum())),
+             ("Gene found", int(gene.sum())),
+             ("Drug program", int((gene & d.family_status.ne("never_tried")).sum())),
+             ("FDA-approved drug", int((gene & d.family_status.isin(["approved", "solved"])).sum()))]
+    fig = plt.figure(figsize=(journal.SINGLE, 55 * journal.MM))
+    ax = fig.add_axes((0.3, 0.2, 0.66, 0.76))
     for i, (lab, n) in enumerate(steps):
-        a.barh(-i, n, color=journal.BLUE if i < 3 else journal.INK, height=0.65, linewidth=0)
-        share = f" ({n / steps[i - 1][1]:.0%} of above)" if i else ""
-        a.text(n * 1.15, -i, f"{n:,}{share}", va="center", fontsize=journal.FLOOR)
-    a.set_xscale("log")
-    a.set_xlim(50, 3e5)
-    a.set_xticks([100, 1000, 10000, 100000], ["100", "1,000", "10,000", "100,000"])
-    a.xaxis.set_minor_locator(plt.NullLocator())
-    a.set_yticks([-i for i in range(len(steps))], [s[0] for s in steps])
-    a.set_xlabel("Diseases (log scale)")
-    groups = [("Mendelian,\ngene found", gene), ("Mendelian,\nno gene found", c["class"].eq("mendelian_gene_unknown")),
-              ("Not Mendelian", ~mend)]
-    rows = []
-    for i, (lab, m) in enumerate(groups):
-        x = c[m]
-        for j, (col, slab, colour) in enumerate([("tried", "Drug program", journal.SKY),
-                                                 ("approved", "FDA-approved drug", journal.INK)]):
-            k, n = int(x[col].sum()), len(x)
-            lo, hi = wilson(k, n)
-            y = -i + 0.2 - 0.4 * j
-            b.barh(y, k / n * 100, height=0.36, color=colour, linewidth=0, label=slab if i == 0 else None)
-            b.plot([lo * 100, hi * 100], [y, y], color=journal.INK, linewidth=0.5)
-            b.text(hi * 100 + 0.8, y, f"{k / n:.1%}", va="center", fontsize=journal.FLOOR)
-            rows.append({"group": lab.replace("\n", " "), "stage": col, "diseases": n, "reached": k})
-    b.set_yticks([-i for i in range(len(groups))], [f"{g[0]}\n(n = {int(g[1].sum()):,})" for g in groups])
-    b.set_xlim(0, 32)
-    b.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    b.set_xlabel("Share of diseases")
-    b.legend(loc="upper right", fontsize=journal.FLOOR, handlelength=1.0)
-    for ax in (a, b):
-        ax.tick_params(axis="y", length=0)
-        ax.spines["left"].set_visible(False)
-    journal.save(fig, os.path.join(OUT, "attrition"),
-                 pd.concat([pd.DataFrame(steps, columns=["stage", "diseases"]).assign(panel="a"),
-                            pd.DataFrame(rows).assign(panel="b")]))
+        ax.barh(-i, n, color=journal.BLUE if i < 3 else journal.INK, height=0.65, linewidth=0)
+        share = f" ({n / steps[0][1]:.1%})" if i else ""
+        ax.text(n + steps[0][1] * 0.015, -i, f"{n:,}{share}", va="center", fontsize=journal.FLOOR)
+    ax.set_xlim(0, steps[0][1] * 1.25)
+    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:,.0f}"))
+    ax.set_yticks([-i for i in range(len(steps))], [s[0] for s in steps])
+    ax.set_xlabel("Diseases")
+    ax.tick_params(axis="y", length=0)
+    ax.spines["left"].set_visible(False)
+    journal.save(fig, os.path.join(OUT, "attrition"), pd.DataFrame(steps, columns=["stage", "diseases"]))
 
 
 def main() -> None:
@@ -307,7 +268,7 @@ def main() -> None:
         json.dump(n, fh, indent=1)
     figure(g, f, inst)
     sankey(d)
-    attrition(landscape())
+    attrition(disease_landscape.terms())
     print(f.to_string(index=False))
 
 
