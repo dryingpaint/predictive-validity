@@ -311,7 +311,7 @@ def figure(g: pd.DataFrame, s: pd.DataFrame) -> None:
                  [f"{lab} ({int(g.mechanism.eq(k).sum()):,})" for k, lab in GENE_MECHANISMS.items()])
     c.set_xlim(0, 60)
     c.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    c.set_xlabel("Share of the genes that cause disease")
+    c.set_xlabel("Share of the disease-causing genes in each row")
     c.legend(loc="center left", bbox_to_anchor=(1.02, 0.5), fontsize=journal.FLOOR, handlelength=1.0)
     c.tick_params(axis="y", length=0)
     c.spines["left"].set_visible(False)
