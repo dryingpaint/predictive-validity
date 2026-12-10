@@ -1,4 +1,5 @@
-"""Which proteins get drugged, whether their kind predicts a wrong-target failure, and which Mendelian diseases get tried.
+"""Which proteins get drugged, whether their kind predicts a wrong-target failure, and which Mendelian diseases are
+tried.
 
     python -m report.druggability
 
@@ -11,9 +12,10 @@ Mendelian disease or is a trial target), stops.csv, diseases.csv, numbers.json a
 (a) The share of each protein family and location among the genes of the Mendelian diseases with their gene found,
 against the share among the proteins that drug programs target. (b) The share of Phase 2 and 3 stops whose target
 turned out not to cause the disease, by the kind of target, against every stop. (c) The share of the Mendelian
-diseases with their gene found that a drug program has tried, and that have an FDA-approved drug, by how their genes'
+diseases with one known gene that a drug program has tried, and that have an FDA-approved drug, by how the gene's
 variants act. (d) The drugs against KRAS entering their first trial each year, with the year its drug pocket was
-found and the year of the first approval. Family and location are read from UniProt alone, never from whether a drug exists.
+found and the year of the first approval. Family and location are read from UniProt alone, never from whether a drug
+exists.
 """
 from __future__ import annotations
 
@@ -65,7 +67,7 @@ FAMILIES = {"gpcr": "GPCR", "ion_channel": "Ion channel", "nuclear_receptor": "N
 LOCATIONS = {"cell_surface": "Cell surface", "secreted": "Secreted", "intracellular": "Inside the cell"}
 # A disease's mechanism from its genes' (pipeline.targets mechanism), the order of panel c
 MECHANISMS = {"gain_of_function": "Gain of function", "dominant_negative": "Dominant negative",
-              "loss_of_function": "Loss of function", "mixed": "Genes act both ways",
+              "loss_of_function": "Loss of function", "mixed": "Gene acts both ways",
               "unknown": "Not established"}
 
 
@@ -112,12 +114,15 @@ def stops(g: pd.DataFrame) -> pd.DataFrame:
 
 
 def diseases(c: pd.DataFrame) -> pd.DataFrame:
-    """The Mendelian diseases with their gene found (report.gene_discovery landscape) with their mechanism."""
-    pairs = frame.query(PAIRS_SQL, (list(CLASSES),)).merge(frame.query(HGNC_SQL), on="symbol")
-    mech = pairs.merge(frame.query(MECHANISM_SQL), on=["ensembl_id", "mondo_id"])
+    """The Mendelian diseases with their gene found (report.gene_discovery landscape) with their curated genes and
+    mechanism. A disease whose class says its gene is found but that has no gene in the curated lists has genes 0."""
+    pairs = frame.query(PAIRS_SQL, (list(CLASSES),))
+    mech = pairs.merge(frame.query(HGNC_SQL), on="symbol").merge(frame.query(MECHANISM_SQL),
+                                                                  on=["ensembl_id", "mondo_id"])
     by = mech.groupby("mondo_id").risk_mechanism.agg(lambda s: disease_mechanism(set(s)))
     d = c[c["class"].isin(GENE_FOUND)]
-    return d.assign(mechanism=d.mondo_id.map(by).fillna("unknown"))
+    return d.assign(genes=d.mondo_id.map(pairs.groupby("mondo_id").symbol.nunique()).fillna(0).astype(int),
+                    mechanism=d.mondo_id.map(by).fillna("unknown"))
 
 
 def g2p_agreement() -> dict:
@@ -226,7 +231,9 @@ def figure(g: pd.DataFrame, s: pd.DataFrame, d: pd.DataFrame, case: pd.DataFrame
     b.spines["left"].set_visible(False)
     a.set_ylim(layout[-1][0] - 0.6, layout[0][0] + 1.2)
 
-    # (c) Mendelian diseases tried and approved, by mechanism
+    # (c) Mendelian diseases of one known gene tried and approved, by mechanism: a disease of many genes is a broader
+    # term that programs reach more often whatever its genes do
+    d = d[d.genes.eq(1)]
     for i, (k, lab) in enumerate(MECHANISMS.items()):
         x = d[d.mechanism.eq(k)]
         for j, (col, slab, colour) in enumerate([("tried", "Drug program", journal.SKY),
@@ -241,9 +248,11 @@ def figure(g: pd.DataFrame, s: pd.DataFrame, d: pd.DataFrame, case: pd.DataFrame
                            "reached": kk, "share": kk / nn, "lo": lo, "hi": hi})
     c.set_yticks([-i for i in range(len(MECHANISMS))],
                  [f"{lab} (n = {int(d.mechanism.eq(k).sum()):,})" for k, lab in MECHANISMS.items()])
+    c.set_xlim(0, 18)
+    c.xaxis.set_major_locator(plt.MultipleLocator(2))
     c.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    c.set_xlabel("Share of the Mendelian diseases with their gene found")
-    c.legend(loc="lower right", fontsize=journal.FLOOR, handlelength=1.0)
+    c.set_xlabel("Share of the Mendelian diseases with one known gene")
+    c.legend(loc="upper right", fontsize=journal.FLOOR, handlelength=1.0)
     c.tick_params(axis="y", length=0)
     c.spines["left"].set_visible(False)
 
@@ -272,9 +281,13 @@ def main() -> None:
     n = {"genes": len(g), "mendelian_genes": int(g.mendelian.sum()), "target_genes": int(g.target.sum()),
          "stops": len(s), "not_causal": int(s.not_causal.sum()),
          "stops_by_family": s.family.value_counts().to_dict(), "stops_by_location": s.location.value_counts().to_dict(),
-         "diseases": len(d), "mechanism": d.mechanism.value_counts().to_dict(),
-         "tried_by_mechanism": d.groupby("mechanism").tried.mean().to_dict(),
-         "approved_by_mechanism": d.groupby("mechanism").approved.mean().to_dict()}
+         "diseases": len(d), "no_curated_gene": int(d.genes.eq(0).sum()), "one_gene": int(d.genes.eq(1).sum()),
+         "mechanism": d.mechanism.value_counts().to_dict(),
+         "one_gene_by_mechanism": d[d.genes.eq(1)].groupby("mechanism").agg(
+             diseases=("tried", "size"), tried=("tried", "mean"),
+             approved=("approved", "mean")).to_dict(orient="index"),
+         "tried_by_genes": {"none": float(d[d.genes.eq(0)].tried.mean()), "one": float(d[d.genes.eq(1)].tried.mean()),
+                            "several": float(d[d.genes.gt(1)].tried.mean())}}
     n["g2p"] = g2p_agreement()
     k = case_entries()
     n["case"] = {"gene": CASE, "drugs": int(k.drugs.sum()),
