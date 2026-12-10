@@ -128,6 +128,7 @@ def sensitivity_table() -> str:
 
 STRATUM_NAMES = {"sirna_rnai": "siRNA / RNAi", "car_t": "CAR-T", "mrna": "mRNA (non-vaccine)",
                  "antibody_drug_conjugate": "Antibody–drug conjugate", "other_cell_therapy": "Other cell therapy",
+                 "cell_therapy": "Cell therapy (incl. CAR-T)",
                  "microbiome_or_live_biotherapeutic": "Microbiome or live biotherapeutic",
                  "infectious_disease": "Infectious disease"}
 

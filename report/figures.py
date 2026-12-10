@@ -24,9 +24,11 @@ from statsmodels.stats.proportion import proportion_confint
 
 from report import bio, frame
 from report import style as journal
+from report.section1 import MIN_RESOLVED_ENTITIES
 from report.evidence_lines import CATEGORIES, KINDS
 from report.evidence_lines import FACTS
-from report.render import S3_ENDPOINTS, S3_MAP_ROWS, stratum_name
+from report import render
+from report.render import S3_ENDPOINTS, S3_MAP_ROWS
 from report.attribution import SUBCAUSE_LABELS
 from report.stop_causes import BREAKDOWN, SHOWN, SUBCAUSE_NAMES
 from pipeline.target_origin import ORIGIN_KIND
@@ -291,13 +293,17 @@ def stop_causes_by_phase():
 @styled
 def approval_likelihood():
     """Likelihood of FDA approval from Phase 1 by disease area (a) and by modality (b), with 95% intervals; a black
-    tick is BIO's estimate for 2011 to 2020 (report.bio). The highest stratum of each panel is blue."""
+    tick is BIO's estimate for 2011 to 2020 (report.bio). The highest stratum of each panel is blue. A stratum with
+    too few entities resolved in a phase for an LOA (report.section1) is a row below the others with no bar, naming
+    the phase and its count of resolved entities."""
     fig, axes = journal.figure("double", 105 * journal.MM, ncols=2)
     values = []
     for ax, csv, ref, letter in zip(axes, ("loa_by_area.csv", "loa_by_modality.csv"), (bio.AREA_LOA, bio.MODALITY_LOA),
                                     "ab"):
-        df = pd.read_csv(os.path.join(OUT, "section1", csv)).dropna(subset=["loa"]).sort_values("loa")
-        y = np.arange(len(df))
+        all_rows = pd.read_csv(os.path.join(OUT, "section1", csv))
+        df = all_rows.dropna(subset=["loa"]).sort_values("loa")
+        unest = all_rows[all_rows.loa.isna()].sort_values("n_entities")
+        y = np.arange(len(df)) + len(unest)
         top = df.loa.idxmax()
         ax.barh(y, df.loa * 100, height=0.62, linewidth=0,
                 color=[journal.BLUE if i == top else journal.NEUTRAL for i in df.index])
@@ -310,6 +316,17 @@ def approval_likelihood():
                     fontsize=journal.FLOOR)
             values.append({"panel": letter, "stratum": r.label, "loa": r.loa, "lo": r.loa_lo, "hi": r.loa_hi,
                            "bio": ref.get(r.label)})
+        for yi, r in zip(range(len(unest)), unest.itertuples()):
+            phase = next(ph for ph in (3, 2, 1) if getattr(r, f"ph{ph}_n_entities_resolved") < MIN_RESOLVED_ENTITIES)
+            if r.label in ref:
+                ax.plot([ref[r.label]] * 2, [yi - 0.38, yi + 0.38], color=journal.INK, linewidth=1.5)
+            n = getattr(r, f"ph{phase}_n_entities_resolved")
+            ax.text(ref.get(r.label, 0) + 1.0, yi, f"too few Phase {phase} outcomes ({n} drugs)", va="center",
+                    fontsize=journal.FLOOR)
+            values.append({"panel": letter, "stratum": r.label, "loa": None, "lo": None, "hi": None,
+                           "bio": ref.get(r.label)})
+        y = np.concatenate([np.arange(len(unest)), y])
+        df = pd.concat([unest, df])
         ax.set_yticks(y, [stratum_name(l) for l in df.label])
         ax.tick_params(axis="y", length=0)
         ax.spines["left"].set_visible(False)
@@ -1897,11 +1914,13 @@ def target_origin_routes_grid(name: str, kind: str):
     journal.save(fig, trend_values(f"target_origin_routes_{kind}_grid"), t)
 
 
-STRATUM_NAMES = {**{g: n for g, n, *_ in DIRECTIONS}, "grouping": "Disease groupings"}
+STRATUM_NAMES = {**render.STRATUM_NAMES, **{g: n for g, n, *_ in DIRECTIONS}, "grouping": "Disease groupings",
+                 "hematology": "Haematology"}  # the paper's British spelling
 
 
 def stratum_name(stratum: str) -> str:
-    """A disease class by its outlook-figure name, a disease area by its own name in sentence case."""
+    """A disease class by its outlook-figure name, a modality or disease area by its report name or its own name in
+    sentence case."""
     return STRATUM_NAMES.get(stratum, stratum.replace("_", " ").capitalize())
 STRATUM_ROUTE = "genetics"
 

@@ -43,6 +43,8 @@ HORIZON_YEARS = 6.0
 N_BOOT = 1000
 SEED = 20261020
 MIN_RESOLVED_ENTITIES = 10  # per phase, below which a cohort's LOA and intervals are not estimated
+# Modalities pooled into one stratum for the LOA table: CAR-T alone has too few entities resolved in Phase 3
+MODALITY_STRATA = {"car_t": "cell_therapy", "other_cell_therapy": "cell_therapy"}
 
 
 BEFORE_LETTERS = pd.Timestamp(LETTERS_FROM) - pd.Timedelta(days=1)  # the latest date an approval that predates the letters can carry
@@ -474,6 +476,23 @@ def still_running(rows: pd.DataFrame, why: pd.Series) -> pd.DataFrame:
     return out.reset_index()
 
 
+def write_strata(rows: pd.DataFrame) -> None:
+    """loa_by_area.csv and loa_by_modality.csv: one row per disease area and per modality stratum with at least 20
+    entities, with the US-developed columns where those programs number at least 20 entities too."""
+    for strata_of, name, skip in ((rows.bio_area, "area", "unmapped"),
+                                  (rows.modality.replace(MODALITY_STRATA), "modality", "unknown")):
+        strata = []
+        for value, g in rows.groupby(strata_of):
+            if value == skip or g.moiety_id.nunique() < 20:
+                continue
+            us = g[g.us_site]
+            strata.append({**summarize(g, value), **{f"us_{k}": v for k, v in summarize(us, value).items()
+                                                      if k != "label"}} if us.moiety_id.nunique() >= 20
+                          else summarize(g, value))
+        pd.DataFrame(strata).sort_values("loa", ascending=False).to_csv(
+            os.path.join(OUT, f"loa_by_{name}.csv"), index=False)
+
+
 def main() -> None:
     os.makedirs(OUT, exist_ok=True)
     snap = frame.snapshot()
@@ -500,17 +519,7 @@ def main() -> None:
     results.append(summarize(registry[registry.us_site], "registry only, developed in the US"))
     pd.DataFrame(results).to_csv(os.path.join(OUT, "loa_overall.csv"), index=False)
 
-    for column, name, skip in (("bio_area", "area", "unmapped"), ("modality", "modality", "unknown")):
-        strata = []
-        for value, g in rows.groupby(column):
-            if value == skip or g.moiety_id.nunique() < 20:
-                continue
-            us = g[g.us_site]
-            strata.append({**summarize(g, value), **{f"us_{k}": v for k, v in summarize(us, value).items()
-                                                      if k != "label"}} if us.moiety_id.nunique() >= 20
-                          else summarize(g, value))
-        pd.DataFrame(strata).sort_values("loa", ascending=False).to_csv(
-            os.path.join(OUT, f"loa_by_{name}.csv"), index=False)
+    write_strata(rows)
     periods = by_period(rows)
     periods.to_csv(os.path.join(OUT, "loa_by_period.csv"), index=False)
     by_year(rows).to_csv(os.path.join(OUT, "rates_by_entry_year.csv"), index=False)
