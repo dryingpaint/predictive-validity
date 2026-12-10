@@ -11,12 +11,13 @@ report.gene_discovery. Writes report/output/druggability/: genes.csv (each prote
 LOEUF band, whether it causes disease and how, and whether it is a drug target), programs.csv (each Phase 2 program's
 fate and target), diseases.csv, numbers.json and the figure (PNG, SVG, PDF, values).
 
-(a) The share of each protein family, location and LOEUF band among all protein-coding genes, among the genes that
-cause disease (Mendelian disease genes and IntOGen cancer drivers, preclin.cancer_driver), and among the targets of
-drug programs. (b) What became of every program that entered Phase 2 in the Section 1 window (approved, stopped by
-cause, or still running), for all programs and by the kind of target. (c) The share of the genes that cause disease
-that are a drug program's target, and an approved drug's, by how their disease-causing mutations act. numbers.json
-also holds the Mendelian diseases with one known gene tried and approved by mechanism. Family and location are read
+(a) How over- or under-represented each protein family, location and LOEUF band is among the targets of drug
+programs, against among the genes that cause disease (Mendelian disease genes and IntOGen cancer drivers,
+preclin.cancer_driver): the ratio of the two shares. (b) What became of every program that entered Phase 2 in the
+Section 1 window (approved, stopped by cause, or still running), for all programs and by the kind of target. (c) The
+share of the genes that cause disease that are a drug program's target, and an approved drug's, by how their
+disease-causing mutations act. numbers.json also holds the Mendelian diseases with one known gene tried and approved
+by mechanism. Family and location are read
 from UniProt alone, and LOEUF from population variation, never from whether a drug exists.
 """
 from __future__ import annotations
@@ -28,6 +29,7 @@ import urllib.request
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import numpy as np
 import pandas as pd
 
 from pipeline.gene_discovery import CLASSES, PAIRS_SQL
@@ -240,27 +242,31 @@ def figure(g: pd.DataFrame, s: pd.DataFrame) -> None:
     layout = rows()
     values = []
 
-    # (a) the share of each kind of protein among all genes, among the genes that cause disease, and among drug targets
-    groups = [("all", "All protein-coding genes", journal.NEUTRAL),
-              ("disease_gene", "Genes that cause disease", journal.BLUE),
-              ("target", "Drug-program targets", journal.VERMILION)]
-    first = True
+    # (a) how over- or under-represented each kind of protein is among drug targets, against among the genes that
+    # cause disease: the ratio of the two shares, on a log scale, with a 95% interval on the log ratio
     for y, col, k, _ in layout:
         if col is None or k is None:
             continue
-        # a share among the genes with a level on this axis (a gene without a LOEUF has no band)
-        share = {gk: (g[g[gk] & g[col].ne("unknown")][col] == k).mean() * 100 for gk, _, _ in groups}
-        a.plot([min(share.values()), max(share.values())], [y, y], color=journal.LIGHT, linewidth=1.0, zorder=1)
-        for gk, glab, colour in groups:
-            a.scatter(share[gk], y, s=12, color=colour, zorder=2, linewidth=0,
-                      label=f"{glab} ({int(g[gk].sum()):,})" if first else None)
-            values.append({"panel": "a", "axis": col, "level": k, "group": gk, "share": share[gk] / 100,
-                           "genes": int((g[g[gk]][col] == k).sum()), "of": int(g[gk].sum())})
-        first = False
-    a.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    a.set_xlabel("Share of the genes")
-    a.legend(loc="upper right", fontsize=journal.FLOOR, handletextpad=0.1, borderaxespad=0, labelspacing=0.3)
-    a.set_xlim(0, 85)
+        # shares among the genes with a level on this axis (a gene without a LOEUF has no band)
+        t, dz = (g[g[gk] & g[col].ne("unknown")] for gk in ("target", "disease_gene"))
+        k1, n1, k0, n0 = int(t[col].eq(k).sum()), len(t), int(dz[col].eq(k).sum()), len(dz)
+        if not (k1 and k0):
+            continue
+        ratio = (k1 / n1) / (k0 / n0)
+        se = np.sqrt(1 / k1 - 1 / n1 + 1 / k0 - 1 / n0)
+        lo, hi = ratio * np.exp(-1.96 * se), ratio * np.exp(1.96 * se)
+        a.barh(y, np.log2(ratio), height=0.7, color=journal.INK if ratio > 1 else journal.NEUTRAL, linewidth=0)
+        a.plot([np.log2(lo), np.log2(hi)], [y, y], color=journal.INK, linewidth=0.5)
+        a.text(np.log2(hi) + 0.12 if ratio > 1 else np.log2(lo) - 0.12, y, f"{ratio:.1f}\u00d7", va="center",
+               ha="left" if ratio > 1 else "right", fontsize=journal.FLOOR)
+        values.append({"panel": "a", "axis": col, "level": k, "targets": k1, "of_targets": n1, "disease_genes": k0,
+                       "of_disease_genes": n0, "ratio": ratio, "lo": lo, "hi": hi})
+    a.axvline(0, color=journal.INK, linewidth=0.5)
+    a.set_xlim(-2.9, 3.7)
+    a.set_xticks([-2, -1, 0, 1, 2, 3], ["\u00bc\u00d7", "\u00bd\u00d7", "1\u00d7", "2\u00d7", "4\u00d7", "8\u00d7"])
+    a.set_xlabel("Share among drug targets relative to\namong the genes that cause disease")
+    a.text(-0.1, layout[0][0], "Under-picked", ha="right", va="center", fontsize=journal.FLOOR)
+    a.text(0.1, layout[0][0], "Over-picked", ha="left", va="center", fontsize=journal.FLOOR)
     label_rows(a, layout)
 
     # (b) what became of every program that entered Phase 2, by the kind of its target
