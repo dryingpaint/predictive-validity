@@ -174,58 +174,9 @@ CLASS_NAMES = {"chromosomal": "Chromosomal", "mendelian_gene_unknown": "Mendelia
                "monogenic": "Monogenic", "mendelian_heterogeneous": "Mendelian, several genes",
                "complex_with_monogenic_forms": "Complex, rare monogenic forms", "complex": "Complex",
                "acquired": "Acquired", "cancer": "Cancer", "infectious": "Infectious disease"}
-CLASS_ROWS = {c: CLASS_NAMES[c] for c in CLASS_NAMES  # classes shown with at least MIN_CLASS_STOPS
+CLASS_ROWS = {c: CLASS_NAMES[c] for c in CLASS_NAMES  # classes with at least 50 Phase 2 and 3 stops
               if c in ("monogenic", "mendelian_heterogeneous", "complex_with_monogenic_forms", "complex", "acquired",
                        "cancer", "infectious")}
-MIN_CLASS_STOPS = 50
-MODE_COLORS = {  # report.engaged_modes.ENGAGED_MODES, in stacking order; not causal in the efficacy color
-    "not_causal": EFFICACY, "wrong_patients": "#f4a261", "drug_fell_short": "#e9c46a", "wrong_time": "#8d99ae",
-    "trial_could_not_answer": "#c9c6bd", "unresolved": "#e8e6e0"}
-MODE_NAMES = {"not_causal": "Target not causal", "wrong_patients": "Causal, wrong patients",
-              "drug_fell_short": "Causal, drug fell short", "wrong_time": "Causal, wrong time",
-              "trial_could_not_answer": "Trial couldn't answer", "unresolved": "Unclear"}
-
-
-def stop_causes_by_class():
-    """Why Phase 2 and 3 programs stop, by disease class (report.stop_causes by_class.csv, preclin.disease_class): all
-    stops by cause (left) and the stops where the drug engaged its target without benefit by failure mode (right), one
-    row per class with at least MIN_CLASS_STOPS stops, all classes first."""
-    n = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))
-    t = pd.read_csv(os.path.join(OUT, "stop_causes", "by_class.csv"))
-    drill = n["drilldown"]
-    rows = [("All", drill["stops"], {c: drill["shown"][c]["share"] for c in journal.CAUSES},
-             drill["engaged"]["stops"], {m: drill["engaged"][m]["share"] for m in MODE_COLORS})]
-    for c, name in CLASS_ROWS.items():
-        x = t[t["class"].eq(c)]
-        if x.empty or x.stops.iloc[0] < MIN_CLASS_STOPS:
-            continue
-        cause = x[x.bar.eq("cause")].set_index("level").share
-        mode = x[x.bar.eq("mode")].set_index("level")
-        rows.append((name, int(x.stops.iloc[0]), cause.to_dict(), int(mode.n.sum()), mode.share.fillna(0).to_dict()))
-    with plt.rc_context(RC):
-        fig, axes = plt.subplots(1, 2, figsize=(13, 1.2 + 0.62 * len(rows)), gridspec_kw={"wspace": 0.12})
-        fig.text(0.03, 0.98, "Why Phase 2 and 3 programs stop, by disease class", fontsize=15,
-                 fontweight="demibold", color=INK, va="top")
-        for ax, title in zip(axes, ("All stops, by cause", "Engaged the target without benefit, by why")):
-            ax.set_xlim(0, 1)
-            ax.set_ylim(-0.6, len(rows) - 0.4)
-            ax.axis("off")
-            ax.set_title(title, loc="left", fontsize=10.5, color=INK2, fontweight="demibold")
-        for i, (name, stops, cause, engaged, mode) in enumerate(rows):
-            y = len(rows) - 1 - i
-            stacked(axes[0], y, [(float(cause.get(c) or 0), col, c == "unknown") for c, col in journal.CAUSES.items()])
-            stacked(axes[1], y, [(float(mode.get(m) or 0), col, m == "unresolved") for m, col in MODE_COLORS.items()])
-            axes[0].text(-0.02, y + 0.03, name, ha="right", va="bottom", fontsize=9.5, color=INK, fontweight="demibold")
-            axes[0].text(-0.02, y - 0.02, f"{stops:,} stops", ha="right", va="top", fontsize=7.5, color=MUTED)
-            axes[1].text(-0.015, y, f"{engaged:,}", ha="right", va="center", fontsize=8, color=MUTED)
-        for ax, colors, names in ((axes[0], journal.CAUSES, SHOWN), (axes[1], MODE_COLORS, MODE_NAMES)):
-            ax.legend(handles=[matplotlib.patches.Patch(facecolor=col, edgecolor="white",
-                                                        hatch="////" if k in ("unknown", "unresolved") else None,
-                                                        label=names[k]) for k, col in colors.items()],
-                      frameon=False, fontsize=8, loc="upper left", handlelength=1.0, handleheight=1.0, ncol=2,
-                      labelcolor=INK2, bbox_to_anchor=(-0.02, 0.0))
-        fig.subplots_adjust(left=0.17, right=0.98, top=1 - 0.75 / fig.get_figheight(), bottom=0.16)
-        save(fig, "stop_causes_by_class")
 
 
 def stop_causes_by_phase():
@@ -611,12 +562,6 @@ def ratio_axis(ax, label: str) -> None:
     ax.set_xlabel(label, color=INK2, fontsize=10)
 
 
-# The stops each failure definition (report.evidence_analysis.FAILURES) counts as failures, as the axis names them.
-FAILURE_AXIS = {"efficacy_safety": "efficacy and safety stops", "safety": "safety stops", "efficacy": "efficacy stops",
-                "not_reached": "efficacy stops where the drug never adequately reached its target",
-                "no_benefit": "efficacy stops where the drug engaged its target without benefit"}
-
-
 RATIO_LIM_JOURNAL = (0.25, 4)  # evidence_translates, as Fig. 4a
 # Target-literature rows shown by count alone: published clinical observations, whose precision against the adjudicated
 # set (0.28, on 7 confirmed pairs) is too low and too uncertain for an observed or corrected estimate to mean anything.
@@ -624,17 +569,16 @@ COUNTS_ONLY = {"tl_clinical"}
 
 
 @styled
-def evidence_translates(failure: str = "all"):
+def evidence_translates():
     """Relative success to approval from any phase for each kind of evidence and the values of its chart fact
-    (report.evidence_lines.chart_rows), on US-developed programs, under one failure definition (every stop, or only
-    the stops of FAILURE_AXIS with the rest censored), under one heading per broad category, drawn as Fig. 4a is: blue
+    (report.evidence_lines.chart_rows), on US-developed programs with every stop a failure, under one heading per broad category, drawn as Fig. 4a is: blue
     a 95% range above 1, vermilion below 1, black across it, filled when clear of 1. Only rows with an estimate are
     drawn; every line tried is in the appendix table. A range that runs past the axis ends in an arrowhead at its edge.
     A #154 target-literature row (‡) draws its estimate corrected for the search's coverage and precision
     (report.evidence_analysis.corrected), and its label gives the coverage; a row in COUNTS_ONLY shows its count and
     no estimate."""
     lines = pd.read_csv(os.path.join(OUT, "evidence_analysis", "chart.csv"))
-    lines = lines[lines.failure.eq(failure) & (lines.estimated.eq(True) | lines.column.isin(COUNTS_ONLY))].reset_index(drop=True)
+    lines = lines[lines.failure.eq("all") & (lines.estimated.eq(True) | lines.column.isin(COUNTS_ONLY))].reset_index(drop=True)
     labels = [textwrap.fill(r.label + (" ‡" if r.column in COUNTS_ONLY or ("rs_corr" in lines.columns and
                                                                           pd.notna(r.rs_corr)) else ""), 62,
                             initial_indent="   " if r.level == "value" else "",
@@ -685,10 +629,8 @@ def evidence_translates(failure: str = "all"):
     ax.set_xticks(np.log2(xt), [f"{x:g}×" for x in xt])
     ax.set_xlim(*lim)
     ax.set_ylim(ys[-1] - 1.2, ys[0] + 2.4)
-    ax.set_xlabel("Approval with the evidence against without it"
-                  + (f", counting only {FAILURE_AXIS[failure]} as failures" if failure != "all" else ""))
-    journal.save(fig, trend_values("evidence_translates" + (f"_{failure}" if failure != "all" else "")),
-                 pd.DataFrame(values))
+    ax.set_xlabel("Approval with the evidence against without it")
+    journal.save(fig, trend_values("evidence_translates"), pd.DataFrame(values))
 
 
 # Evidence lines whose stops are what an outcome's label was read from: published human engagement is the evidence the
@@ -1818,19 +1760,6 @@ def routes_forest(t: pd.DataFrame, stem: str, title: str | None = None) -> None:
 ROUTE_STRATA = (("route_contrasts_by_class.csv", "class"), ("route_contrasts_by_area.csv", "area"))
 
 
-def target_origin_routes_by_stratum():
-    """routes_forest within each disease class and disease area (report.target_origin route_contrasts_by_class,
-    route_contrasts_by_area) with at least one route estimable, titled with the stratum and its entries."""
-    for name, kind in ROUTE_STRATA:
-        t = pd.read_csv(os.path.join(OUT, "target_origin", name))
-        for stratum, g in t.groupby("stratum"):
-            if stratum in ("unmapped", "other") or g.rr.isna().all():
-                continue
-            label = stratum_name(stratum)
-            routes_forest(g, f"target_origin_routes_{kind}_{stratum}",
-                          f"{label}: {int(g.stratum_entries.iloc[0]):,} Phase 2–3 entries")
-
-
 GRID_COLS = 3
 
 
@@ -2247,16 +2176,13 @@ def main():
         why_stop()
         stop_causes_by_phase()
         registered_vs_traced()
-    if os.path.exists(os.path.join(OUT, "stop_causes", "by_class.csv")):
-        stop_causes_by_class()
     if os.path.exists(os.path.join(OUT, "section3", "rules.csv")):
         s3_evidence_map()
         s3_specificity()
         s3_endpoints()
         s3_hypotheses()
     if os.path.exists(os.path.join(OUT, "evidence_analysis", "lines.csv")):
-        for failure in ("all", *FAILURE_AXIS):
-            evidence_translates(failure)
+        evidence_translates()
     if os.path.exists(os.path.join(OUT, "evidence_analysis", "stop_risk.csv")):
         stop_ratios(EFFICACY_BLOCKS, EFFICACY_ROWS, "efficacy_risk")
         stop_ratios(SAFETY_BLOCKS, SAFETY_ROWS, "safety_risk")
@@ -2270,7 +2196,6 @@ def main():
         target_origin_routes()
     if os.path.exists(os.path.join(OUT, "target_origin", "route_contrasts_by_class.csv")):
         target_origin_routes_strata()
-        target_origin_routes_by_stratum()
         for name, kind in ROUTE_STRATA:
             target_origin_routes_grid(name, kind)
     if os.path.exists(os.path.join(OUT, "disease_landscape", "terms.csv")):

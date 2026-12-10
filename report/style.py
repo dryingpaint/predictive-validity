@@ -15,6 +15,7 @@ import os
 
 import matplotlib as mpl
 import matplotlib.pyplot as plt
+import matplotlib.text
 import matplotlib.ticker
 from matplotlib.figure import SubFigure
 from matplotlib.transforms import Bbox
@@ -80,9 +81,35 @@ def counts(axis) -> None:
     axis.set_major_formatter(matplotlib.ticker.StrMethodFormatter("{x:,.0f}"))
 
 
+def breaches(fig) -> list[str]:
+    """Where the figure breaks the rules above: a width other than the two columns, a height over the page, a figure
+    title, text outside FLOOR to PANEL points, or text neither black nor white (white only on dark fills)."""
+    out = []
+    w, h = fig.get_size_inches()
+    if min(abs(w - SINGLE), abs(w - DOUBLE)) > 0.5 * MM:
+        out.append(f"width {w / MM:.0f} mm, not 89 or 183 mm")
+    if h > MAX_HEIGHT + 0.5 * MM:
+        out.append(f"height {h / MM:.0f} mm, over {MAX_HEIGHT / MM:.0f} mm")
+    if fig.get_suptitle():
+        out.append(f"figure title {fig.get_suptitle()!r}")
+    for t in fig.findobj(matplotlib.text.Text):
+        text = t.get_text().strip()
+        if not text or not t.get_visible():
+            continue
+        if not FLOOR <= t.get_fontsize() <= PANEL:
+            out.append(f"{text[:40]!r} at {t.get_fontsize():g} pt")
+        if mpl.colors.to_hex(t.get_color()) not in (INK, "#ffffff"):
+            out.append(f"{text[:40]!r} in {mpl.colors.to_hex(t.get_color())}")
+    return out
+
+
 def save(fig, stem: str, values=None) -> None:
     """PNG for the doc, SVG and PDF as the editable copies, and the plotted values as CSV for the numbers diff.
-    No dates or random ids are written, so a figure whose data did not change is the same file."""
+    No dates or random ids are written, so a figure whose data did not change is the same file. A figure that breaks
+    the rules (breaches) is not written."""
+    if problems := breaches(fig):
+        plt.close(fig)
+        raise ValueError(f"{os.path.basename(stem)} breaks the figure rules: " + "; ".join(problems))
     os.makedirs(os.path.dirname(stem), exist_ok=True)
     stamp = {"png": {}, "svg": {"Date": None}, "pdf": {"CreationDate": None}}
     with plt.rc_context({"svg.hashsalt": os.path.basename(stem)}):
