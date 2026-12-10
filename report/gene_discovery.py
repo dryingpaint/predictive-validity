@@ -143,6 +143,78 @@ def figure(g: pd.DataFrame, f: pd.DataFrame, inst: pd.DataFrame) -> None:
     journal.save(fig, os.path.join(OUT, "figure"), pd.concat([f.assign(panel="c"), top.assign(panel="b")]))
 
 
+def ribbon(ax, x0: float, y0: tuple[float, float], x1: float, y1: tuple[float, float], color: str) -> None:
+    """A band from the span y0 at x0 to the span y1 at x1, eased by a cubic curve."""
+    t = np.linspace(0, 1, 60)
+    e = 3 * t ** 2 - 2 * t ** 3
+    x = x0 + (x1 - x0) * t
+    ax.fill_between(x, y0[0] + (y1[0] - y0[0]) * e, y0[1] + (y1[1] - y0[1]) * e, color=color, alpha=0.55,
+                    linewidth=0)
+
+
+def flows(ax, d: pd.DataFrame, columns: list[tuple[str, list[tuple[object, str]]]], scale: float) -> None:
+    """A Sankey diagram of the diseases in d: the first column is the kind of institution that found the gene, each
+    later column a stage (column, [(value, label)]), and bands carry the institution's colour throughout."""
+    kinds = [t for t in TYPE_NAMES if t in set(d.institution_type)]
+    cols = [("institution_type", [(t, TYPE_NAMES[t]) for t in kinds])] + columns
+    gap, w = 0.025, 0.012
+    spans = []  # per column: {node value: [top, bottom]}
+    for c, (col, nodes) in enumerate(cols):
+        y, span = 1.0, {}
+        for v, _ in nodes:
+            h = (d[col] == v).sum() / scale
+            span[v] = [y, y - h]
+            y -= h + gap
+        spans.append(span)
+    xs = np.linspace(0, 1, len(cols))
+    for c in range(len(cols) - 1):
+        (a, an), (b, bn) = cols[c], cols[c + 1]
+        out = {v: spans[c][v][0] for v, _ in an}
+        inn = {v: spans[c + 1][v][0] for v, _ in bn}
+        pairs = d.groupby([a, b, "institution_type"]).size()
+        for (u, v, t), n in sorted(pairs.items(), key=lambda kv: ([x for x, _ in an].index(kv[0][0]),
+                                                                    [x for x, _ in bn].index(kv[0][1]),
+                                                                    kinds.index(kv[0][2]))):
+            h = n / scale
+            ribbon(ax, xs[c] + w, (out[u], out[u] - h), xs[c + 1], (inn[v], inn[v] - h), TYPE_COLORS[t])
+            out[u] -= h
+            inn[v] -= h
+    for c, (col, nodes) in enumerate(cols):
+        for v, lab in nodes:
+            top, bot = spans[c][v]
+            ax.add_patch(plt.Rectangle((xs[c], bot), w, top - bot, color=journal.INK, linewidth=0))
+            n = int((d[col] == v).sum())
+            last = c == len(cols) - 1
+            ax.text(xs[c] + (w + 0.01 if c else -0.01), (top + bot) / 2, f"{lab}  {n:,}",
+                    ha="right" if c == 0 else "left", va="center", fontsize=journal.FLOOR,
+                    bbox=None if (c == 0 or last) else {"facecolor": "white", "edgecolor": "none", "pad": 0.5})
+    ax.set_xlim(-0.02, 1.0 + w)
+    ax.set_ylim(min(s[1] for sp in spans for s in sp.values()) - gap, 1.0 + gap)
+    ax.axis("off")
+
+
+@styled
+def sankey(d: pd.DataFrame) -> None:
+    """(a) every disease, from the kind of institution that found its gene to whether any drug program has tried it;
+    (b) the diseases with a drug program, at their own scale: industry sponsorship, then FDA approval."""
+    d = d.assign(program=np.where(d.tried, "yes", "no"),
+                 sponsor=np.where(d.industry, "industry", "other"),
+                 fda=np.where(d.approved, "yes", "no"))
+    fig = plt.figure(figsize=(journal.DOUBLE, 170 * journal.MM))
+    a = fig.add_axes((0.2, 0.55, 0.55, 0.40))
+    b = fig.add_axes((0.2, 0.03, 0.55, 0.40))
+    fig.text(0.005, 0.995, "a", fontsize=journal.PANEL, fontweight="bold", va="top")
+    fig.text(0.005, 0.475, "b", fontsize=journal.PANEL, fontweight="bold", va="top")
+    flows(a, d, [("program", [("yes", "Drug program"), ("no", "No drug program")])], len(d) * 1.15)
+    tried = d[d.tried]
+    flows(b, tried, [("sponsor", [("industry", "Industry-sponsored"), ("other", "Other sponsors only")]),
+                     ("fda", [("yes", "FDA-approved drug"), ("no", "No approval")])], len(tried) * 1.15)
+    a.set_title("Diseases by who found the gene, and whether a drug program has tried them", fontsize=journal.BASE,
+                loc="left")
+    b.set_title("The diseases with a drug program", fontsize=journal.BASE, loc="left")
+    journal.save(fig, os.path.join(OUT, "sankey"),
+                 d.groupby(["institution_type", "program", "sponsor", "fda"]).size().rename("diseases").reset_index())
+
 
 def main() -> None:
     os.makedirs(OUT, exist_ok=True)
@@ -166,6 +238,7 @@ def main() -> None:
     with open(os.path.join(OUT, "numbers.json"), "w") as fh:
         json.dump(n, fh, indent=1)
     figure(g, f, inst)
+    sankey(d)
     print(f.to_string(index=False))
 
 
