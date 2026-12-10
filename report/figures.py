@@ -298,6 +298,7 @@ def approval_likelihood():
 BY_AREA_LINES = {"g3": "Human genetics", "mouse_genetics": "Mouse genetics"}
 
 
+@styled
 def genetics_by_area():
     """Relative success of human genetics and of mouse genetics in each disease-area group, one panel each; a
     group with too few programs carrying the line to estimate shows its count instead of a dot."""
@@ -306,34 +307,35 @@ def genetics_by_area():
     groups = list(df[df.feature.eq("g3")].sort_values("rs", na_position="first").group_label)
     labels = [*groups, "All areas"]
     y = np.arange(len(labels))
-    fig, axes = plt.subplots(1, len(BY_AREA_LINES), figsize=(10, 0.42 * len(labels) + 1.2), sharey=True,
-                             gridspec_kw={"wspace": 0.12})
+    fig, axes = journal.figure("double", (6 * len(labels) + 30) * journal.MM, ncols=len(BY_AREA_LINES), sharey=True)
+    values = []
     for ax, (feature, title) in zip(axes, BY_AREA_LINES.items()):
         d = df[df.feature.eq(feature)].set_index("group_label").reindex(groups)
         p = pooled.loc[feature]
         rs, lo, hi = [*d.rs, p.rs], [*d.rs_lo, p.rs_lo], [*d.rs_hi, p.rs_hi]
         n = [*d.n_with.fillna(0).astype(int), int(p.n_with)]
         for yi in y:
+            values.append({"line": title, "group": labels[yi], "rs": rs[yi], "lo": lo[yi], "hi": hi[yi], "n": n[yi]})
             if pd.isna(rs[yi]):
-                ax.text(0.05, yi, f"too few to estimate (n={n[yi]:,})", va="center", color=MUTED, fontsize=8)
+                ax.text(0.05, yi, f"too few to estimate (n={n[yi]:,})", va="center", fontsize=journal.FLOOR)
                 continue
             last = yi == len(labels) - 1
-            ax.plot([np.log2(lo[yi]), np.log2(hi[yi])], [yi, yi], color=INK2, linewidth=1)
-            ax.scatter(np.log2(rs[yi]), yi, s=60 if last else 28, color=INK if last else ACCENT, zorder=3,
-                       edgecolors="none")
-            ax.text(max(np.log2(hi[yi]), 0) + 0.08, yi, f"{rs[yi]:.2f}× (n={n[yi]:,})", va="center", color=INK2,
-                    fontsize=8)
-        ax.axvline(0, color=INK2, linewidth=1)
+            ax.plot([np.log2(lo[yi]), np.log2(hi[yi])], [yi, yi], color=journal.INK, linewidth=0.75)
+            ax.plot(np.log2(rs[yi]), yi, "o", markersize=4.5 if last else 3.5,
+                    color=journal.INK if last else journal.BLUE, zorder=3)
+            ax.text(max(np.log2(hi[yi]), 0) + 0.08, yi, f"{rs[yi]:.2f}× (n={n[yi]:,})", va="center",
+                    fontsize=journal.FLOOR)
+        ax.axvline(0, color=journal.INK, linewidth=0.5)
         ticks = [0.5, 1, 2, 4, 8]
         ax.set_xticks(np.log2(ticks), [f"{t:g}×" for t in ticks])
         ax.set_xlim(np.log2(0.4), np.log2(14))
-        style(ax)
-        ax.set_title(title, loc="left", color=INK, fontsize=10)
-    axes[0].set_yticks(y, labels, color=INK, fontsize=9)
+        ax.tick_params(axis="y", length=0)
+        ax.spines["left"].set_visible(False)
+        ax.set_title(title, loc="left", fontweight="bold")
+        ax.set_xlabel("Relative success in reaching approval (95% CI)")
+    axes[0].set_yticks(y, labels)
     axes[0].get_yticklabels()[-1].set_fontweight("bold")
-    fig.suptitle("Relative success in reaching approval, by disease area (95% CI)", x=0.12, ha="left", color=INK,
-                 fontsize=10, y=1.02)
-    save(fig, "genetics_by_area")
+    journal.save(fig, trend_values("genetics_by_area"), pd.DataFrame(values))
 
 
 COMMITMENT_ROWS = {  # (panel, label) -> row label, in drawing order; None leaves a gap
@@ -345,73 +347,85 @@ READOUT_ROWS = {"advanced_overall": "Advanced", "met_readout": "Met primary endp
                 "advanced_if_met": "Advanced after a met endpoint", "advanced_if_not_met": "Advanced after a miss"}
 
 
+@styled
 def sponsor_confound():
-    """The Phase 2 genetics risk ratio under sponsor adjustments and within sponsor-size tiers (A), each large
-    sponsor's genetically supported against other programs (B), and the advantage split at the Phase 2 readout (C)."""
+    """The Phase 2 genetics risk ratio under sponsor adjustments and within sponsor-size tiers (a), the advantage split
+    at the Phase 2 readout (b), and each large sponsor's genetically supported against other programs (c), one panel
+    above the next."""
     c = pd.read_csv(os.path.join(OUT, "section3", "commitment.csv")).set_index(["panel", "label"])
     w = pd.read_csv(os.path.join(OUT, "section3", "within_sponsor.csv"))
-    fig, (a, b, cc) = plt.subplots(1, 3, figsize=(16, 5.4), gridspec_kw={"width_ratios": [1, 0.9, 1], "wspace": 1.0})
+    fig, (a, cc, b) = journal.figure("double", 235 * journal.MM, nrows=3, height_ratios=[7, 5, 16])
+    values = []
     rows, ticks, labels, y = [], [], [], len(COMMITMENT_ROWS)
     for key, label in COMMITMENT_ROWS.items():
         y -= 1
         if key is None or key not in c.index or pd.isna(c.loc[key, "rr"]):
             continue
         r = c.loc[key]
-        rows.append((y, r.rr, r.lo, r.hi, INK if key[0] == "sponsor" and key[1] == "reported" else
-                     ACCENT if key[0] == "sponsor" else INK2, True))
+        rows.append((y, r.rr, r.lo, r.hi, journal.INK if key[0] == "sponsor" and key[1] == "reported" else
+                     journal.BLUE if key[0] == "sponsor" else journal.MID, True))
         ticks.append(y)
         labels.append(f"{label} (n={int(r.n):,})")
+        values.append({"panel": "a", "row": label, "rr": r.rr, "lo": r.lo, "hi": r.hi, "n": int(r.n)})
     forest(a, rows, lim=(0.5, 4))
-    a.set_yticks(ticks, labels, color=INK, fontsize=8)
-    a.set_xlabel("Risk ratio of advancing from Phase 2 within 4 years,\ngenetics for the disease vs none", color=INK2,
-                 fontsize=8)
-    a.set_title("A  Sponsor size", loc="left", color=INK, fontsize=10)
-    w = w.assign(gap=w.s4_with - w.s4_without).sort_values("gap").reset_index(drop=True)
-    for i, r in w.iterrows():
-        b.plot([100 * r.s4_without, 100 * r.s4_with], [i, i], color=ACCENT if r.gap > 0 else MUTED, linewidth=1.5,
-               alpha=0.6)
-        b.scatter(100 * r.s4_without, i, s=10 + (r.programs - r["with"]), color=BAR, edgecolor="white", zorder=3)
-        b.scatter(100 * r.s4_with, i, s=10 + 5 * r["with"], color=ACCENT, edgecolor="white", zorder=4)
-    b.set_yticks([])
-    b.set_xlim(-2, 102)
-    b.set_xlabel("Phase 2 programs that advanced within 4 years (%)", color=INK2, fontsize=8)
-    style(b)
-    b.set_title(f"B  Within each large sponsor: higher at {int((w.gap > 0).sum())} of {len(w)}", loc="left",
-                color=INK, fontsize=10)
-    b.scatter([], [], s=40, color=ACCENT, label="Genetic evidence for the disease")
-    b.scatter([], [], s=40, color=BAR, label="The sponsor's other programs")
-    b.legend(frameon=False, fontsize=8, loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=2)
+    a.set_yticks(ticks, labels)
+    a.set_xlabel("Risk ratio of advancing from Phase 2 within 4 years,\ngenetics for the disease vs none")
+    a.set_title("Sponsor size", loc="left", fontweight="bold")
     rows, ticks, labels = [], [], []
     for i, (key, label) in enumerate(READOUT_ROWS.items()):
         if ("readout", key) not in c.index or pd.isna(c.loc[("readout", key), "rr"]):
             continue
         r, yy = c.loc[("readout", key)], len(READOUT_ROWS) - 1 - i
-        rows.append((yy, r.rr, r.lo, r.hi, INK if key == "advanced_overall" else ACCENT, True))
+        rows.append((yy, r.rr, r.lo, r.hi, journal.INK if key == "advanced_overall" else journal.BLUE, True))
         ticks.append(yy)
         labels.append(f"{label} (n={int(r.n):,})")
+        values.append({"panel": "b", "row": label, "rr": r.rr, "lo": r.lo, "hi": r.hi, "n": int(r.n)})
     forest(cc, rows, lim=(0.5, 4))
-    cc.set_yticks(ticks, labels, color=INK, fontsize=8)
-    cc.set_xlabel("Risk ratio, genetics for the disease vs none", color=INK2, fontsize=8)
-    cc.set_title("C  At the first Phase 2 efficacy readout", loc="left", color=INK, fontsize=10)
-    save(fig, "sponsor_confound")
+    cc.set_yticks(ticks, labels)
+    cc.set_xlabel("Risk ratio, genetics for the disease vs none")
+    cc.set_title("At the first Phase 2 efficacy readout", loc="left", fontweight="bold")
+    w = w.assign(gap=w.s4_with - w.s4_without).sort_values("gap").reset_index(drop=True)
+    for i, r in w.iterrows():
+        b.plot([100 * r.s4_without, 100 * r.s4_with], [i, i], color=journal.BLUE if r.gap > 0 else journal.MID,
+               linewidth=1, alpha=0.6)
+        b.scatter(100 * r.s4_without, i, s=0.4 * (10 + (r.programs - r["with"])), color=journal.NEUTRAL,
+                  edgecolor="white", linewidth=0.3, zorder=3)
+        b.scatter(100 * r.s4_with, i, s=0.4 * (10 + 5 * r["with"]), color=journal.BLUE, edgecolor="white",
+                  linewidth=0.3, zorder=4)
+        values.append({"panel": "c", "row": i, "s4_without": r.s4_without, "s4_with": r.s4_with,
+                       "programs": r.programs, "with": r["with"]})
+    b.set_yticks([])
+    b.spines["left"].set_visible(False)
+    b.set_xlim(-2, 102)
+    b.set_xlabel("Phase 2 programs that advanced within 4 years (%)")
+    b.set_title(f"Within each large sponsor: higher at {int((w.gap > 0).sum())} of {len(w)}", loc="left",
+                fontweight="bold")
+    b.scatter([], [], s=16, color=journal.BLUE, label="Genetic evidence for the disease")
+    b.scatter([], [], s=16, color=journal.NEUTRAL, label="The sponsor's other programs")
+    b.legend(loc="center right")
+    journal.letters(fig, {"a": a, "b": cc, "c": b})
+    journal.save(fig, trend_values("sponsor_confound"), pd.DataFrame(values))
 
 
+@styled
 def genetic_strength():
+    """Likelihood of approval from Phase 1 by the strength of human genetic support before entry, 95% intervals."""
     df = pd.read_csv(os.path.join(OUT, "section2", "genetic_strength.csv"))
     names = dict(FACTS["genetic_strength"].values)
-    fig, ax = plt.subplots(figsize=(7.4, 2.2))
+    fig, ax = journal.figure("double", 55 * journal.MM)
     y = np.arange(len(df))[::-1]
-    ax.barh(y, df.loa * 100, height=0.6, color=[BAR if b == "none" else ACCENT for b in df.band])
+    ax.barh(y, df.loa * 100, height=0.6, linewidth=0,
+            color=[journal.NEUTRAL if b == "none" else journal.BLUE for b in df.band])
     ax.errorbar(df.loa * 100, y, xerr=[(df.loa - df.loa_lo) * 100, (df.loa_hi - df.loa) * 100],
-                fmt="none", ecolor=INK2, elinewidth=1, capsize=0)
+                fmt="none", ecolor=journal.INK, elinewidth=0.75, capsize=0)
     for yi, (v, hi, n) in zip(y, zip(df.loa, df.loa_hi, df.n_programs)):
-        ax.text(hi * 100 + 0.4, yi, f"{v:.1%} (n={n:,})", va="center", color=INK2, fontsize=8)
-    ax.set_yticks(y, [textwrap.fill(names[b].split(":")[0], 30) for b in df.band], color=INK, fontsize=9)
-    ax.set_xlabel("Likelihood of FDA approval from Phase 1 (%), 95% CI", color=INK2, fontsize=8)
-    ax.set_ylabel("Human genetic support before entry", color=INK2, fontsize=8)
-    style(ax)
-    ax.set_title("Likelihood of approval by strength of human genetic support", loc="left", color=INK, fontsize=11)
-    save(fig, "genetic_strength")
+        ax.text(hi * 100 + 0.4, yi, f"{v:.1%} (n={n:,})", va="center", fontsize=journal.FLOOR)
+    ax.set_yticks(y, [textwrap.fill(names[b].split(":")[0], 30) for b in df.band])
+    ax.tick_params(axis="y", length=0)
+    ax.spines["left"].set_visible(False)
+    ax.set_xlabel("Likelihood of FDA approval from Phase 1 (%), 95% CI")
+    ax.set_ylabel("Human genetic support before entry")
+    journal.save(fig, trend_values("genetic_strength"), df)
 
 
 # Marks are coloured by what the evidence is about: the target, the drug, or (target safety risk) the target's safety.
@@ -422,9 +436,10 @@ ABOUT_COLORS = {"target": journal.BLUE, "drug": journal.GREEN, "safety": journal
 
 def about_color(category: str, about: str) -> str:
     return ABOUT_COLORS["safety" if category == "safety" else about]
-# The Section 3 evidence map's colours, by the kind of evidence of each row
-CATEGORY_COLORS = {"human_genetics": "#2a78d6", "tumour_genetics": "#eb6834", "diseased_tissue": "#eda100",
-                   "animal": "#1baf7a", "safety_risk": "#6b6a65", "precedent": "#4a3aa7"}
+# The Section 3 evidence map's colours, by the kind of evidence of each row: the evidence groups' colours
+# (GROUP_COLORS), the target's safety risk neutral
+CATEGORY_COLORS = {"human_genetics": journal.BLACK, "tumour_genetics": journal.BLACK, "diseased_tissue": journal.ORANGE,
+                   "animal": journal.GREEN, "safety_risk": journal.MID, "precedent": journal.PURPLE}
 # Section 3 evidence-map rows by the category whose colour they take
 S3_GROUP = {"g3": "human_genetics", "gwas": "human_genetics", "gwas_strong": "human_genetics",
             "gwas_mid": "human_genetics", "gwas_weak": "human_genetics", "mendelian": "human_genetics",
@@ -435,89 +450,95 @@ S3_GROUP = {"g3": "human_genetics", "gwas": "human_genetics", "gwas_strong": "hu
 MIN_G3_TRIALS = 10  # endpoint classes with fewer genetically supported trials are left out of the figure
 
 
+@styled
 def s3_evidence_map():
+    """Each registered rule's adjusted risk ratio of a Phase 2 program advancing within 4 years, with the programs
+    carrying it, the share of them that advanced and their share of all advancers."""
     df = pd.read_csv(os.path.join(OUT, "section3", "evidence_map.csv"))
     df = df[df.scope == "C2"].set_index("feature")
     rows = [f for f in S3_MAP_ROWS if pd.notna(df.at[f, "rr"])]
-    fig, ax = plt.subplots(figsize=(9.5, 0.36 * len(rows) + 1.2))
+    fig, ax = journal.figure("double", (5 * len(rows) + 25) * journal.MM)
     for i, f in enumerate(rows):
         y = len(rows) - 1 - i
         r = df.loc[f]
         color = CATEGORY_COLORS[S3_GROUP[f]]
-        ax.plot([np.log2(r.lo), np.log2(r.hi)], [y, y], color=color, linewidth=2, solid_capstyle="round")
-        ax.plot(np.log2(r.rr), y, "o", color=color, markersize=6, markeredgecolor="white", markeredgewidth=1)
-        ax.text(3.15, y, f"{int(r.n):,}", va="center", ha="right", color=INK2, fontsize=8)
-        ax.text(3.9, y, f"{r.ppv:.0%}", va="center", ha="right", color=INK2, fontsize=8)
-        ax.text(4.75, y, f"{r.coverage:.0%}", va="center", ha="right", color=INK2, fontsize=8)
+        ax.plot([np.log2(r.lo), np.log2(r.hi)], [y, y], color=color, linewidth=1.0)
+        ax.plot(np.log2(r.rr), y, "o", color=color, markersize=3.5, markeredgecolor="white", markeredgewidth=0.5)
+        ax.text(3.15, y, f"{int(r.n):,}", va="center", ha="right", fontsize=journal.FLOOR)
+        ax.text(3.9, y, f"{r.ppv:.0%}", va="center", ha="right", fontsize=journal.FLOOR)
+        ax.text(4.75, y, f"{r.coverage:.0%}", va="center", ha="right", fontsize=journal.FLOOR)
     for x, head in ((3.15, "Programs"), (3.9, "Advanced"), (4.75, "Share of all\nadvancers")):
-        ax.text(x, len(rows) - 0.45, head, ha="right", va="bottom", color=INK2, fontsize=8)
+        ax.text(x, len(rows) - 0.45, head, ha="right", va="bottom", fontsize=journal.FLOOR)
     ax.set_ylim(-0.6, len(rows) + 0.3)
-    ax.axvline(0, color=INK2, linewidth=1)
+    ax.axvline(0, color=journal.INK, linewidth=0.5)
     ticks = [0.25, 0.5, 1, 2, 4]
     ax.set_xticks(np.log2(ticks), [f"{t:g}×" for t in ticks])
     ax.set_xlim(np.log2(0.2), 4.85)
-    ax.set_yticks(range(len(rows)), [df.at[f, "label"] for f in rows][::-1], color=INK, fontsize=9)
-    ax.set_xlabel("Risk ratio of reaching Phase 3 or approval within 4 years of Phase 2 entry, "
-                  "adjusted; bars: 95% CI", color=INK2, fontsize=8)
-    style(ax)
-    ax.set_title("Phase 2 programs, 2008–2019: evidence for the disease as of the year before entry",
-                 loc="left", color=INK, fontsize=10, pad=24)
-    save(fig, "s3_evidence_map")
+    ax.spines["bottom"].set_bounds(np.log2(0.2), np.log2(4))
+    ax.set_yticks(range(len(rows)), [df.at[f, "label"] for f in rows][::-1])
+    ax.tick_params(axis="y", length=0)
+    ax.spines["left"].set_visible(False)
+    ax.set_xlabel("Risk ratio of reaching Phase 3 or approval within 4 years of Phase 2 entry, adjusted; bars: 95% CI")
+    journal.save(fig, trend_values("s3_evidence_map"), df.loc[rows].reset_index())
 
 
+@styled
 def s3_endpoints():
+    """For each primary-endpoint class, the share of trials whose primary endpoint was not met without and with
+    germline genetics for the disease."""
     df = pd.read_csv(os.path.join(OUT, "section3", "endpoint_classes.csv"))
     df = df[(df.scope == "all") & df.endpoint_class.isin(S3_ENDPOINTS) & (df.n >= MIN_G3_TRIALS)] \
         .set_index("endpoint_class")
     order = [c for c in S3_ENDPOINTS if c in df.index]
-    fig, ax = plt.subplots(figsize=(8.5, 0.42 * len(order) + 1.2))
+    fig, ax = journal.figure("double", (6 * len(order) + 25) * journal.MM)
     for i, c in enumerate(order):
         y = len(order) - 1 - i
         r = df.loc[c]
-        ax.plot([r.rate_without * 100, r.ppv * 100], [y, y], color=GRID, linewidth=3, solid_capstyle="round")
-        ax.plot(r.rate_without * 100, y, "o", color=BAR, markersize=8, markeredgecolor="white", markeredgewidth=1.5)
-        ax.plot(r.ppv * 100, y, "o", color=ACCENT, markersize=8, markeredgecolor="white", markeredgewidth=1.5)
-        ax.text(101, y, f"{int(r.n):,} / {int(r.n_cohort):,}", va="center", color=INK2, fontsize=8)
-    ax.text(101, len(order) - 0.45, "Trials with genetics\n/ all trials", va="bottom", color=INK2, fontsize=8)
+        ax.plot([r.rate_without * 100, r.ppv * 100], [y, y], color=journal.LIGHT, linewidth=2, solid_capstyle="round")
+        ax.plot(r.rate_without * 100, y, "o", color=journal.NEUTRAL, markersize=4.5, markeredgecolor="white",
+                markeredgewidth=0.5)
+        ax.plot(r.ppv * 100, y, "o", color=journal.BLUE, markersize=4.5, markeredgecolor="white", markeredgewidth=0.5)
+        ax.text(101, y, f"{int(r.n):,} / {int(r.n_cohort):,}", va="center", fontsize=journal.FLOOR)
+    ax.text(101, len(order) - 0.45, "Trials with genetics\n/ all trials", va="bottom", fontsize=journal.FLOOR)
     ax.set_ylim(-0.6, len(order) + 0.3)
-    ax.set_yticks(range(len(order)), [S3_ENDPOINTS[c] for c in order][::-1], color=INK, fontsize=9)
+    ax.set_yticks(range(len(order)), [S3_ENDPOINTS[c] for c in order][::-1])
+    ax.tick_params(axis="y", length=0)
+    ax.spines["left"].set_visible(False)
     ax.set_xlim(0, 100)
-    ax.set_xlabel("Primary endpoint not met (%): grey, no germline genetics for the disease; blue, with it",
-                  color=INK2, fontsize=8)
-    style(ax)
-    ax.set_title("Randomised industry Phase 2/3 efficacy trials started 2008–2019, by primary endpoint",
-                 loc="left", color=INK, fontsize=10, pad=24)
-    save(fig, "s3_endpoints")
+    ax.set_xlabel("Primary endpoint not met (%): grey, no germline genetics for the disease; blue, with it")
+    journal.save(fig, trend_values("s3_endpoints"), df.loc[order].reset_index())
 
 
+@styled
 def s3_specificity():
     """Share of Phase 2 programs advancing within four years by where the target's germline genetic evidence lay,
-    outside and inside oncology, with 95% Wilson intervals."""
+    outside (a) and inside (b) oncology, with 95% Wilson intervals."""
     n = json.load(open(os.path.join(OUT, "section3", "numbers.json")))
     names = {"g0": "None (G0)", "g1": "Unrelated diseases only (G1)", "g2": "Related disease only (G2)",
              "g3": "The program's disease (G3)"}
-    fig, axes = plt.subplots(1, 2, figsize=(11, 3.4), sharex=True, gridspec_kw={"wspace": 0.12})
+    fig, axes = journal.figure("double", 60 * journal.MM, ncols=2, sharex=True)
+    values = []
     for ax, lv, title in zip(axes, (n["h1"], n["levels_onc"]), ("Non-oncology", "Oncology")):
         rows = [(k, lv[k]["ppv"], lv[k]["n"], lv[k].get("rr")) for k in ("g0", "g1", "g2", "g3")]
         y = np.arange(len(rows))[::-1]
         lo, hi = np.array([proportion_confint(round(v * m), m, method="wilson") for _, v, m, _ in rows]).T
-        ax.barh(y, [100 * v for _, v, _, _ in rows], height=0.6, color=[BAR, BAR, BAR, ACCENT])
+        ax.barh(y, [100 * v for _, v, _, _ in rows], height=0.6, linewidth=0,
+                color=[journal.NEUTRAL, journal.NEUTRAL, journal.NEUTRAL, journal.BLUE])
         ax.errorbar([100 * v for _, v, _, _ in rows], y, xerr=[100 * (np.array([v for _, v, _, _ in rows]) - lo),
                                                               100 * (hi - np.array([v for _, v, _, _ in rows]))],
-                    fmt="none", ecolor=INK2, elinewidth=1.2, capsize=0)
-        for yi, (k, v, m, rr), h in zip(y, rows, hi):
+                    fmt="none", ecolor=journal.INK, elinewidth=0.75, capsize=0)
+        for yi, (k, v, m, rr), l, h in zip(y, rows, lo, hi):
             ax.text(100 * h + 1, yi, f"{v:.0%}" + ("" if rr is None else f"  ({rr:.2f}× G0)"), va="center",
-                    color=INK2, fontsize=10)
-        ax.set_yticks(y, [f"{names[k]}, {m:,}" for k, _, m, _ in rows], color=INK, fontsize=10.5)
-        ax.set_title(title, loc="left", color=INK, fontsize=11.5)
+                    fontsize=journal.FLOOR)
+            values.append({"panel": title, "level": k, "share": v, "lo": l, "hi": h, "programs": m, "rr_vs_g0": rr})
+        ax.set_yticks(y, [f"{names[k]}, {m:,}" for k, _, m, _ in rows])
+        ax.tick_params(axis="y", length=0)
+        ax.spines["left"].set_visible(False)
+        ax.set_title(title, loc="left", fontweight="bold")
         ax.set_xlim(0, 60)
-        ax.tick_params(axis="x", labelsize=10)
-        style(ax)
+        ax.set_xlabel("Phase 2 programs advancing within 4 years (%, 95% interval)")
     axes[1].set_yticklabels([])
-    axes[1].tick_params(axis="y", length=0)
-    fig.suptitle("Phase 2 programs advancing within 4 years, by where the target's germline genetic evidence lay "
-                 "before entry (%, 95% interval; label: programs)", x=0.01, y=1.04, ha="left", color=INK2, fontsize=10.5)
-    save(fig, "s3_specificity")
+    journal.save(fig, trend_values("s3_specificity"), pd.DataFrame(values))
 
 
 LABEL_PAD = 300  # points between the evidence labels, left-aligned, and the first panel
@@ -874,15 +895,15 @@ def history():
 def forest(ax, rows, lim=(0.25, 4)):
     """Dot and 95% interval per (y, estimate, lo, hi, color, filled) on a log2 axis with a line at 1."""
     for y, est, lo, hi, color, filled in rows:
-        ax.plot([np.log2(max(lo, lim[0])), np.log2(min(hi, lim[1]))], [y, y], color=color, linewidth=2,
-                solid_capstyle="round")
-        ax.plot(np.log2(est), y, "o", markersize=6, color=color, markeredgewidth=1.5,
+        ax.plot([np.log2(max(lo, lim[0])), np.log2(min(hi, lim[1]))], [y, y], color=color, linewidth=1.0)
+        ax.plot(np.log2(est), y, "o", markersize=3.5, color=color, markeredgewidth=0.75,
                 markerfacecolor=color if filled else "white", markeredgecolor=color)
-    ax.axvline(0, color=INK2, linewidth=1)
+    ax.axvline(0, color=journal.INK, linewidth=0.5)
     ticks = [t for t in (0.25, 0.5, 1, 2, 4) if lim[0] <= t <= lim[1]]
     ax.set_xticks(np.log2(ticks), [f"{t:g}×" for t in ticks])
     ax.set_xlim(np.log2(lim[0]), np.log2(lim[1]))
-    style(ax)
+    ax.tick_params(axis="y", length=0)
+    ax.spines["left"].set_visible(False)
 
 
 @styled
@@ -952,6 +973,7 @@ MEASURES = {"H1": "risk ratio", "H2": "odds ratio", "H3": "risk ratio", "H4": "r
             "H5": "ratio of risk ratios", "H6": "risk ratio", "H7": "risk ratio"}
 
 
+@styled
 def s3_hypotheses():
     """The seven registered hypotheses and, as a second family Holm-corrected on its own, N1-N3 of the
     plan amendment (US-developed programs); N2's two claims are drawn as two rows sharing its Holm p."""
@@ -962,7 +984,7 @@ def s3_hypotheses():
         for k in path:
             r = r[k]
         holm_p = n["holm"].get(h, 1)
-        rows.append((-i, r[field], r["lo"], r["hi"], ACCENT if holm_p < 0.05 else BAR, holm_p < 0.05))
+        rows.append((-i, r[field], r["lo"], r["hi"], journal.BLUE if holm_p < 0.05 else journal.MID, holm_p < 0.05))
         labels.append(f"{h}  {label}")
         measures.append(MEASURES[h])
     amendment = os.path.join(OUT, "evidence_analysis", "numbers.json")
@@ -975,23 +997,24 @@ def s3_hypotheses():
             if r.get("rr") is None:
                 continue
             ok = a["holm"].get(h, 1) < 0.05
-            rows.append((y, r["rr"], r["lo"], r["hi"], ACCENT if ok else BAR, ok))
+            rows.append((y, r["rr"], r["lo"], r["hi"], journal.BLUE if ok else journal.MID, ok))
             labels.append(f"{h}  {label}")
             measures.append("risk ratio")
             y -= 1
-    fig, ax = plt.subplots(figsize=(9, 0.4 * len(rows) + 1.6))
+    fig, ax = journal.figure("double", (6 * len(rows) + 30) * journal.MM)
     forest(ax, rows, lim=(0.25, 8))
     ax.set_xticks(np.log2([0.25, 0.5, 1, 2, 4, 8]), ["0.25×", "0.5×", "1×", "2×", "4×", "8×"])
     for (y, *_), m in zip(rows, measures):
-        ax.text(np.log2(8) + 0.15, y, m, va="center", color=INK2, fontsize=8)
-    ax.set_yticks([r[0] for r in rows], labels, color=INK, fontsize=8.5)
+        ax.text(np.log2(8) + 0.15, y, m, va="center", fontsize=journal.FLOOR)
+    ax.set_yticks([r[0] for r in rows], labels)
     if first_n is not None:
-        ax.text(np.log2(0.25), first_n + 0.75, "Added by the plan amendment before outcomes were seen: "
-                "US-developed programs, Holm-corrected across the three", color=INK2, fontsize=8, style="italic")
-    ax.set_xlabel("Estimate (95% CI); blue: supported after Holm correction within its family", color=INK2,
-                  fontsize=8)
-    ax.set_title("The pre-registered hypotheses", loc="left", color=INK, fontsize=10)
-    save(fig, "s3_hypotheses")
+        ax.text(np.log2(0.25), first_n + 0.9, "Added by the plan amendment before outcomes were seen:\n"
+                "US-developed programs, Holm-corrected across the three", fontsize=journal.FLOOR, style="italic",
+                va="center")
+    ax.set_xlabel("Estimate (95% CI); blue: supported after Holm correction within its family")
+    journal.save(fig, trend_values("s3_hypotheses"),
+                 pd.DataFrame([{"label": lab, "measure": m, "estimate": est, "lo": lo, "hi": hi, "supported": ok}
+                               for lab, m, (_, est, lo, hi, _, ok) in zip(labels, measures, rows)]))
 
 
 def amendment_hypotheses(a: dict) -> list[tuple[str, str, dict]]:
