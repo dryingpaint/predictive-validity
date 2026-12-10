@@ -116,9 +116,9 @@ def pocket(path: str) -> tuple[str, int, int, float]:
     best = 0.0
     if sum(v >= CONFIDENT for v in plddt.values()) >= MIN_RESIDUES:
         with tempfile.TemporaryDirectory() as tmp:
-            path = os.path.join(tmp, "m.pdb")
-            open(path, "w").write("\n".join(keep + ["END"]) + "\n")
-            subprocess.run(["fpocket", "-f", path], capture_output=True, check=True)
+            confident = os.path.join(tmp, "m.pdb")
+            open(confident, "w").write("\n".join(keep + ["END"]) + "\n")
+            subprocess.run(["fpocket", "-f", confident], capture_output=True, check=True)
             info = os.path.join(tmp, "m_out", "m_info.txt")
             scores = [float(ln.split(":")[1]) for ln in open(info) if ln.strip().startswith("Druggability Score")] \
                 if os.path.exists(info) else []
