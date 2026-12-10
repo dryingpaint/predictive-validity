@@ -83,7 +83,8 @@ FAMILIES = {"gpcr": "GPCR", "ion_channel": "Ion channel", "nuclear_receptor": "N
 LOCATIONS = {"cell_surface": "Cell surface", "secreted": "Secreted", "intracellular": "Inside the cell"}
 # LOEUF bands, most to least constrained: (upper bound, key, label); 0.6 is gnomAD's threshold for intolerance
 CONSTRAINT_BANDS = [(0.35, "strong", "Strongly constrained\n(LOEUF < 0.35)"),
-                    (0.6, "constrained", "Constrained (0.35-0.6)"), (1.0, "weak", "Weakly constrained (0.6-1)"), (float("inf"), "tolerant", "Tolerant (1 or more)")]
+                    (0.6, "constrained", "Constrained (0.35-0.6)"), (1.0, "weak", "Weakly constrained (0.6-1)"),
+                    (float("inf"), "tolerant", "Tolerant (1 or more)")]
 CONSTRAINTS = {k: lab for _, k, lab in CONSTRAINT_BANDS}
 # The attributes of a target shown down panels a and b: (heading, column, levels)
 AXES = [("Protein family", "family", FAMILIES), ("Location", "location", LOCATIONS),
