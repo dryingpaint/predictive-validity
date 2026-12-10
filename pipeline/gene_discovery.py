@@ -5,6 +5,8 @@ cause the disease, and the group that made it.
     python -m pipeline.gene_discovery verify   # PubMed record of each cited paper; the table -> preclin.gene_discovery
     python -m pipeline.gene_discovery repair   # LLM with web search: the PubMed record of each pair verify left
                                                #   unresolved; run verify again after it
+    python -m pipeline.gene_discovery institutions  # LLM: each institution's standard name, merged within each
+                                                    #   country; run verify again after it
     python -m pipeline.gene_discovery summary  # counts by institution type, country and decade
 
 The pairs are every gene curated as the cause of a disease of class monogenic or mendelian_heterogeneous
@@ -109,6 +111,42 @@ def render_repair(p: dict) -> str:
 REPAIR_TASK = llm.Task(name="gene_discovery_pmid", prompt_version="v1", schema_version="v1", system=REPAIR_SYSTEM,
                        schema=REPAIR_SCHEMA, render=render_repair, subject_type="gene_disease",
                        model="claude-opus-5-5", effort="medium", max_tokens=8000, tools=TOOLS)
+
+
+INSTITUTION_SYSTEM = """You give the standard name of the institution a scientific paper's senior author worked at. You are given the institution as the paper or a summary named it (often with a department, lab or city) and its country. Return the institution's current official English name at the level a reader would cite: the university (a university's medical school, hospital or department takes the university's name), an independent hospital or research institute not part of a university, or, for a government research institute, its national agency (any NIH institute or branch is "National Institutes of Health"; INSERM, CNRS and the Max Planck institutes keep their own names, e.g. "Max Planck Institute for Molecular Genetics"). A university hospital that is a separate legal entity with its own name (e.g. "Radboud University Medical Center", "King Faisal Specialist Hospital and Research Centre") keeps that name. Where several institutions are listed, take the first. Do not abbreviate."""
+INSTITUTION_SCHEMA = {"type": "object", "properties": {"name": {"type": "string"}}, "required": ["name"],
+                      "additionalProperties": False}
+
+
+def render_institution(p: dict) -> str:
+    return f"Institution as named: {p['institution']}\nCountry: {p['country']}"
+
+
+INSTITUTION_TASK = llm.Task(name="gene_discovery_institution", prompt_version="v1", schema_version="v1",
+                            system=INSTITUTION_SYSTEM, schema=INSTITUTION_SCHEMA, render=render_institution,
+                            subject_type="institution", model="claude-sonnet-5", effort="low", max_tokens=400)
+MERGE_SYSTEM = """You merge institution names that refer to the same institution. You are given the standard names given to the institutions of one country's scientific papers. Some refer to the same institution under different spellings or levels (e.g. "Radboud University Nijmegen Medical Centre" and "Radboud University Medical Center"; "King Faisal Specialist Hospital and Research Center" and "King Faisal Specialist Hospital and Research Centre"). Return every name that should be merged, with the one name it should take, the most complete current name of the group. Names that are distinct institutions stay apart: different universities, or a university and an independent institute in the same city. Return only names that change."""
+MERGE_SCHEMA = {"type": "object",
+                "properties": {"merges": {"type": "array", "items": {
+                    "type": "object", "properties": {"name": {"type": "string"}, "into": {"type": "string"}},
+                    "required": ["name", "into"], "additionalProperties": False}}},
+                "required": ["merges"], "additionalProperties": False}
+
+
+def render_merge(p: dict) -> str:
+    return f"Country: {p['country']}\nNames:\n" + "\n".join(f"- {n}" for n in p["names"])
+
+
+def validate_merge(p: dict, out: dict) -> None:
+    names = set(p["names"])
+    for m in out["merges"]:
+        if m["name"] not in names or m["into"] not in names:
+            raise ValueError(f"merges a name not in the list: {m}")
+
+
+MERGE_TASK = llm.Task(name="gene_discovery_institution_merge", prompt_version="v1", schema_version="v1",
+                      system=MERGE_SYSTEM, schema=MERGE_SCHEMA, render=render_merge, validate=validate_merge,
+                      subject_type="country", model="claude-opus-5-5", effort="medium", max_tokens=32000)
 
 
 def pairs() -> pd.DataFrame:
@@ -268,6 +306,7 @@ def verify(_args) -> None:
     dec = {k: (i, o) for k, i, o in zip(d.key, d.llm_decision_id, d.parsed_output)}
     names = gene_names()
     found = resolve(dec, names)
+    standard = institution_names()
     rows = []
     for r in p.itertuples():
         src = key(r.inherited_from, r.symbol) if isinstance(r.inherited_from, str) else key(r.mondo_id, r.symbol)
@@ -280,13 +319,15 @@ def verify(_args) -> None:
         year = rec["year"] if rec and rec["year"] else o["year"]
         rows.append((r.mondo_id, r.symbol, r.inherited_from if isinstance(r.inherited_from, str) else None,
                      pmid, o["pmid"] or None, check, named, year, rec["title"] if rec else o["title"],
-                     o["senior_author"], o["institution"], o["country"], o["institution_type"], o["confidence"],
-                     int(i), METHOD))
+                     o["senior_author"], o["institution"],
+                     standard.get(institution_key(o["institution"], o["country"])), o["country"],
+                     o["institution_type"], o["confidence"], int(i), METHOD))
     with llm.connect() as conn, conn.cursor() as cur:
         cur.execute("DELETE FROM preclin.gene_discovery")
         execute_values(cur, """INSERT INTO preclin.gene_discovery (mondo_id, symbol, inherited_from, pmid, traced_pmid,
-                                 pmid_check, gene_named, year, title, senior_author, institution, country,
-                                 institution_type, confidence, llm_decision_id, method_id) VALUES %s""", rows)
+                                 pmid_check, gene_named, year, title, senior_author, institution, institution_name,
+                                 country, institution_type, confidence, llm_decision_id, method_id) VALUES %s""",
+                       rows)
         conn.commit()
     print(f"pairs={len(p)} stored={len(rows)} pmid_check={dict(Counter(r[5] for r in rows))} "
           f"gene_named={dict(Counter(r[6] for r in rows))}")
@@ -305,6 +346,35 @@ def repair(_args) -> None:
     print(f"unresolved={len(items)} decided={len(decided)}")
 
 
+def institution_key(institution: str, country: str) -> str:
+    return f"{country}|{institution}"
+
+
+def institutions(_args) -> None:
+    """The standard name of every traced institution (INSTITUTION_TASK), then the names of each country merged where
+    they are one institution (MERGE_TASK); verify writes them to institution_name."""
+    d = llm.latest_decisions(TASK.name, TASK.prompt_version)
+    pairs_ = {(o["institution"], o["country"]) for o in d.parsed_output}
+    items = {institution_key(i, c): {"institution": i, "country": c} for i, c in pairs_}
+    std = {k: o["name"] for k, _, o in llm.decisions(llm.run(INSTITUTION_TASK, items))}
+    by_country = {}
+    for k, name in std.items():
+        by_country.setdefault(k.split("|", 1)[0], set()).add(name)
+    merge_items = {c: {"country": c, "names": sorted(ns)} for c, ns in by_country.items() if len(ns) > 1}
+    merged = llm.decisions(llm.run(MERGE_TASK, merge_items))
+    print(f"institutions={len(items)} names={len(set(std.values()))} "
+          f"merges={sum(len(o['merges']) for _, _, o in merged)}")
+
+
+def institution_names() -> dict[str, str]:
+    """(country|institution as traced) -> its standard name after merging, from the latest decisions."""
+    std = llm.latest_decisions(INSTITUTION_TASK.name, INSTITUTION_TASK.prompt_version)
+    std = {k: o["name"] for k, o in zip(std.key, std.parsed_output)}
+    m = llm.latest_decisions(MERGE_TASK.name, MERGE_TASK.prompt_version)
+    into = {(c, x["name"]): x["into"] for c, o in zip(m.key, m.parsed_output) for x in o["merges"]}
+    return {k: into.get((k.split("|", 1)[0], n), n) for k, n in std.items()}
+
+
 def summary(_args) -> None:
     g = frame.query("SELECT * FROM preclin.gene_discovery WHERE inherited_from IS NULL")
     print(f"discoveries={len(g)} genes={g.symbol.nunique()}")
@@ -314,7 +384,7 @@ def summary(_args) -> None:
     print(g.confidence.value_counts().to_string())
     print(g.country.value_counts().head(12).to_string())
     print((g.year // 10 * 10).value_counts().sort_index().to_string())
-    print(g.institution.value_counts().head(20).to_string())
+    print(g.institution_name.value_counts().head(25).to_string())
 
 
 def main() -> None:
@@ -323,6 +393,7 @@ def main() -> None:
     sub.add_parser("trace").set_defaults(fn=trace)
     sub.add_parser("verify").set_defaults(fn=verify)
     sub.add_parser("repair").set_defaults(fn=repair)
+    sub.add_parser("institutions").set_defaults(fn=institutions)
     sub.add_parser("summary").set_defaults(fn=summary)
     args = ap.parse_args()
     args.fn(args)
