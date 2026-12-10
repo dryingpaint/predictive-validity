@@ -31,10 +31,11 @@ from report import frame
 from report.figures import styled
 
 OUT = os.path.join(frame.REPO, "report", "output", "gene_discovery")
-DISCOVERY_SQL = """SELECT mondo_id, symbol, pmid, year, institution, institution_name, country, institution_type,
-                          confidence,
-                          pmid_check, gene_named
-                   FROM preclin.gene_discovery WHERE inherited_from IS NULL"""
+DISCOVERY_SQL = """SELECT g.mondo_id, t.label AS disease, g.symbol, g.pmid, g.year, g.institution, g.institution_name,
+                          g.country, g.institution_type, g.confidence, g.pmid_check, g.gene_named
+                   FROM preclin.gene_discovery g
+                   JOIN preclin.ontology_term t ON t.ontology = 'MONDO' AND t.term_id = g.mondo_id
+                   WHERE g.inherited_from IS NULL"""
 SUBTYPES_SQL = """SELECT ancestor_id AS mondo_id, term_id FROM preclin.ontology_ancestor
                   WHERE ontology = 'MONDO' AND ancestor_id = ANY(%s)
                   UNION SELECT unnest(%s::text[]), unnest(%s::text[])"""
