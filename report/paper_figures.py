@@ -695,10 +695,18 @@ def landscape_status() -> pd.DataFrame:
     return st.merge(counts, on=["genetics", "family_status"], how="outer").fillna(0)
 
 
+def tried_label(by: pd.DataFrame) -> str:
+    """The share of a class's distinct diseases ever tested, to one decimal below 10%, so that classes whose bars are
+    all but wholly untested still differ in print."""
+    share = 1 - by.diseases.get("never_tried", 0) / by.diseases.sum()
+    return f" · {share:.1%} tried" if share < 0.1 else f" · {share:.0%} tried"
+
+
 def remaining_panel(a, b) -> pd.DataFrame:
     """Every class of disease as a row under the BOTTLENECKS group that limits it, groups and the classes within them
     in order of burden: its distinct human diseases (a) and the DALYs placed on them (b), each bar split by how far
-    drugs have got (figures.MAP_STATUS), with the total at right (landscape_status)."""
+    drugs have got (figures.MAP_STATUS), with the total at right and, for diseases, the share ever tested
+    (landscape_status)."""
     st = landscape_status()
     burden = st.groupby("genetics").dalys.sum()
     groups = sorted(BOTTLENECKS, key=lambda g: -burden.reindex(list(g[2])).sum())
@@ -719,14 +727,15 @@ def remaining_panel(a, b) -> pd.DataFrame:
                                 color="white" if color == journal.BLUE else journal.INK)
                     values.append({"group": STEP_NAMES[name], "class": g, "measure": col, "status": label, "value": w})
                     left += w
-                ax.text(left + pad, y, f"{total:,.0f}", va="center", fontsize=journal.FLOOR)
+                ax.text(left + pad, y, f"{total:,.0f}" + (tried_label(by) if col == "diseases" else ""), va="center",
+                        fontsize=journal.FLOOR)
             ticks.append(y)
             labels.append(figures.CLASS_NAMES[g])
             y -= 1
         y -= 0.4
     a.set_yticks(ticks, labels)
     a.set_ylim(y + 0.6, 0.7)
-    a.set_xlim(0, 6400)
+    a.set_xlim(0, 7600)
     b.set_xlim(0, 860)
     a.set_xlabel("Distinct diseases")
     journal.counts(a.xaxis)
@@ -811,8 +820,8 @@ def fig4():
     by how far drugs have got (remaining_panel); (b) diseases that approved drugs treat but do not solve, and why
     (figures.not_one_drug_panel)."""
     fig = plt.figure(figsize=(journal.DOUBLE, 200 * journal.MM))
-    a1 = fig.add_axes((0.25, 0.5, 0.35, 0.48))
-    a2 = fig.add_axes((0.62, 0.5, 0.35, 0.48), sharey=a1)
+    a1 = fig.add_axes((0.25, 0.5, 0.4, 0.48))
+    a2 = fig.add_axes((0.67, 0.5, 0.3, 0.48), sharey=a1)
     b = fig.add_axes((0.25, 0.15, 0.6, 0.2))
     parts = {"a": remaining_panel(a1, a2), "b": figures.not_one_drug_panel(b)}
     a2.tick_params(axis="y", labelleft=False)  # the rows are named once, left of a's first half
