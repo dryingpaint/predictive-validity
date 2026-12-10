@@ -157,8 +157,7 @@ def phase_stops_panel(ax) -> pd.DataFrame:
     """The stops of each phase as one 100% bar by cause (report.stop_causes numbers.json by_phase), in the order and
     colours of report.style CAUSES, shares in the segments and stops at right."""
     n = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))["by_phase"]
-    names = {k: label for k, label, *_ in figures.DRILL[0][2]}
-    segments = [(k, names[k], color, k == "unknown") for k, color in journal.CAUSES.items()]
+    segments = [(k, figures.CAUSE_NAMES[k], color, k == "unknown") for k, color in journal.CAUSES.items()]
     values = []
     for i, phase in enumerate(("1", "2", "3")):
         stops, left = n[phase]["stops"], 0.0

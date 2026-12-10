@@ -29,34 +29,11 @@ from report.evidence_lines import FACTS
 from report import render
 from report.render import S3_ENDPOINTS, S3_MAP_ROWS
 from report.attribution import SUBCAUSE_LABELS
-from report.stop_causes import BREAKDOWN, SHOWN, SUBCAUSE_NAMES
-from pipeline.target_origin import ORIGIN_KIND
+from report.stop_causes import BREAKDOWN, SUBCAUSE_NAMES
 from report.target_origin import CIRCULAR_ORIGINS
 
 OUT = os.path.join(frame.REPO, "report", "output")
 FIG = os.path.join(OUT, "figures")
-
-INK, INK2, MUTED = "#0b0b0b", "#52514e", "#8a8984"
-GRID, BAR, ACCENT = "#e4e3df", "#c3c2b7", "#2a78d6"
-def style(ax):
-    for side in ("top", "right", "left"):
-        ax.spines[side].set_visible(False)
-    ax.spines["bottom"].set_color(GRID)
-    ax.tick_params(colors=INK2, length=0)
-    ax.grid(axis="x", color=GRID, linewidth=1)
-    ax.set_axisbelow(True)
-
-
-def save(fig, name):
-    os.makedirs(FIG, exist_ok=True)
-    # The PNG is what the doc embeds; SVG and PDF are the full-resolution copies. No dates or random ids are
-    # written, so a figure whose data did not change is the same file.
-    stamp = {"png": {}, "svg": {"Date": None}, "pdf": {"CreationDate": None}}
-    with plt.rc_context({"svg.hashsalt": name}):
-        for ext in ("png", "svg", "pdf"):
-            fig.savefig(os.path.join(FIG, f"{name}.{ext}"), dpi=200, bbox_inches="tight", metadata=stamp[ext])
-    plt.close(fig)
-
 
 def styled(fn):
     """Draw fn's figure under report.style's theme, leaving the other figures' settings untouched."""
@@ -72,10 +49,6 @@ ATTRIBUTION_COLORS = {  # report.attribution.SUBCAUSE_LABELS, in stacking order;
     "not_engaged": journal.EFFICACY[1], "engaged_no_benefit": journal.EFFICACY[0], "trial_design": journal.EFFICACY[2],
     "no_engagement_data": journal.EFFICACY[3],
 }
-
-
-RC = {"font.family": ["Avenir Next", "Helvetica Neue", "Helvetica", "Arial", "DejaVu Sans"], "font.size": 9,
-      "hatch.color": "white", "hatch.linewidth": 1.4}
 
 
 def dark(color: str) -> bool:
@@ -119,7 +92,6 @@ def registered_vs_traced():
     entry = pd.to_datetime(traced.phase_entry).dt.year
     stopped = traced[entry.between(n["window"]["from"], n["window"]["to"]) & traced.shown.notna()]
     stopped = stopped.assign(registered=stopped.registry_reason.map(REGISTERED))
-    names = {k: label for k, label, *_ in DRILL[0][2]}
     fig, ax = journal.figure("double", 95 * journal.MM)
     ticks, labels, values, y = [], [], [], 0.0
     for phase in (1, 2, 3):
@@ -153,7 +125,7 @@ def registered_vs_traced():
     ax.tick_params(axis="y", length=0)
     ax.spines["left"].set_visible(False)
     ax.legend(handles=[matplotlib.patches.Patch(facecolor=color, hatch="////" if c == "unknown" else None,
-                                                edgecolor="white" if c == "unknown" else color, label=names[c])
+                                                edgecolor="white" if c == "unknown" else color, label=CAUSE_NAMES[c])
                        for c, color in journal.CAUSES.items()],
               loc="upper left", bbox_to_anchor=(0, -0.16), ncols=len(journal.CAUSES), fontsize=journal.FLOOR,
               handlelength=1.0)
@@ -164,7 +136,6 @@ BROKEN_DOWN = ("efficacy", "sponsor_decision", "safety", "operational", "positiv
 EFFICACY_PARTS = [*ATTRIBUTION_COLORS, "not_attributed"]  # why efficacy failed, from the efficacy attribution
 GRAY_PARTS = ("not_stated", "no_engagement_data", "not_attributed")
 LIKELY_ONLY = "cause_likely"  # a stop whose cause is the model's likely cause has no subcause
-LIGHT = "#d9d7d1"
 
 
 # Every disease class (preclin.disease_class) by its name in every figure, in the order figures list them: inherited
@@ -215,7 +186,7 @@ def stop_causes_by_phase():
         values += [{"phase": phase, "cause": c, "part": None, "programs": int((shown == c).sum()),
                     "share": float((shown == c).mean())} for c in journal.CAUSES]
     ax.legend(handles=[matplotlib.patches.Patch(facecolor=col, edgecolor="white",
-                                                hatch="////" if c == "unknown" else None, label=SHOWN[c])
+                                                hatch="////" if c == "unknown" else None, label=CAUSE_NAMES[c])
                        for c, col in journal.CAUSES.items()],
               fontsize=journal.FLOOR, loc="upper left", handlelength=1.0, handleheight=1.0, columnspacing=1.2,
               ncol=3, bbox_to_anchor=(0, 0.2))
@@ -243,7 +214,7 @@ def stop_causes_by_phase():
             ax.set_xticks([])
             for side in ax.spines.values():
                 side.set_visible(False)
-            ax.text(0, len(order) - 0.3, (SHOWN[cause] if j == 0 else "") + f"\nPhase {phase} ({len(g):,})",
+            ax.text(0, len(order) - 0.3, (CAUSE_NAMES[cause] if j == 0 else "") + f"\nPhase {phase} ({len(g):,})",
                     va="bottom", fontsize=journal.FLOOR, fontweight="bold")
     journal.save(fig, trend_values("stop_causes_by_phase"), pd.DataFrame(values))
 
@@ -349,12 +320,12 @@ READOUT_ROWS = {"advanced_overall": "Advanced", "met_readout": "Met primary endp
 
 @styled
 def sponsor_confound():
-    """The Phase 2 genetics risk ratio under sponsor adjustments and within sponsor-size tiers (a), the advantage split
-    at the Phase 2 readout (b), and each large sponsor's genetically supported against other programs (c), one panel
-    above the next."""
+    """The Phase 2 genetics risk ratio under sponsor adjustments and within sponsor-size tiers (a), each large sponsor's
+    genetically supported against other programs (b) and the advantage split at the Phase 2 readout (c), one panel above
+    the next, as the report's caption letters them."""
     c = pd.read_csv(os.path.join(OUT, "section3", "commitment.csv")).set_index(["panel", "label"])
     w = pd.read_csv(os.path.join(OUT, "section3", "within_sponsor.csv"))
-    fig, (a, cc, b) = journal.figure("double", 235 * journal.MM, nrows=3, height_ratios=[7, 5, 16])
+    fig, (a, b, cc) = journal.figure("double", 235 * journal.MM, nrows=3, height_ratios=[7, 16, 5])
     values = []
     rows, ticks, labels, y = [], [], [], len(COMMITMENT_ROWS)
     for key, label in COMMITMENT_ROWS.items():
@@ -379,7 +350,7 @@ def sponsor_confound():
         rows.append((yy, r.rr, r.lo, r.hi, journal.INK if key == "advanced_overall" else journal.BLUE, True))
         ticks.append(yy)
         labels.append(f"{label} (n={int(r.n):,})")
-        values.append({"panel": "b", "row": label, "rr": r.rr, "lo": r.lo, "hi": r.hi, "n": int(r.n)})
+        values.append({"panel": "c", "row": label, "rr": r.rr, "lo": r.lo, "hi": r.hi, "n": int(r.n)})
     forest(cc, rows, lim=(0.5, 4))
     cc.set_yticks(ticks, labels)
     cc.set_xlabel("Risk ratio, genetics for the disease vs none")
@@ -392,7 +363,7 @@ def sponsor_confound():
                   edgecolor="white", linewidth=0.3, zorder=3)
         b.scatter(100 * r.s4_with, i, s=0.4 * (10 + 5 * r["with"]), color=journal.BLUE, edgecolor="white",
                   linewidth=0.3, zorder=4)
-        values.append({"panel": "c", "row": i, "s4_without": r.s4_without, "s4_with": r.s4_with,
+        values.append({"panel": "b", "row": i, "s4_without": r.s4_without, "s4_with": r.s4_with,
                        "programs": r.programs, "with": r["with"]})
     b.set_yticks([])
     b.spines["left"].set_visible(False)
@@ -403,7 +374,7 @@ def sponsor_confound():
     b.scatter([], [], s=16, color=journal.BLUE, label="Genetic evidence for the disease")
     b.scatter([], [], s=16, color=journal.NEUTRAL, label="The sponsor's other programs")
     b.legend(loc="center right")
-    journal.letters(fig, {"a": a, "b": cc, "c": b})
+    journal.letters(fig, {"a": a, "b": b, "c": cc})
     journal.save(fig, trend_values("sponsor_confound"), pd.DataFrame(values))
 
 
@@ -434,8 +405,6 @@ def genetic_strength():
 ABOUT_COLORS = {"target": journal.BLUE, "drug": journal.GREEN, "safety": journal.CAUSES["safety"]}
 
 
-def about_color(category: str, about: str) -> str:
-    return ABOUT_COLORS["safety" if category == "safety" else about]
 # The Section 3 evidence map's colours, by the kind of evidence of each row: the evidence groups' colours
 # (GROUP_COLORS), the target's safety risk neutral
 CATEGORY_COLORS = {"human_genetics": journal.BLACK, "tumour_genetics": journal.BLACK, "diseased_tissue": journal.ORANGE,
@@ -541,15 +510,9 @@ def s3_specificity():
     journal.save(fig, trend_values("s3_specificity"), pd.DataFrame(values))
 
 
-LABEL_PAD = 300  # points between the evidence labels, left-aligned, and the first panel
 
 
-def label_pad(fig, ax) -> float:
-    """Points between left-aligned y labels and the plot: LABEL_PAD, or the widest label plus a margin when a label
-    would otherwise run into the plot."""
-    renderer = fig.canvas.get_renderer()
-    widest = max((t.get_window_extent(renderer).width for t in ax.get_yticklabels()), default=0) * 72 / fig.dpi
-    return max(LABEL_PAD, widest + 12)
+
 
 
 RATIO_LIM = (np.log2(0.2), np.log2(5))  # the ratio charts' log2 axis: 0.2× to 5×
@@ -746,6 +709,8 @@ DRILL = [
         ("trial_could_not_answer", "Trial couldn't answer", journal.EFFICACY[3], False),
         ("unresolved", "Unclear", journal.EFFICACY[3], True)]),
 ]
+# Each stop cause by its name in every figure
+CAUSE_NAMES = {k: label for k, label, *_ in DRILL[0][2]}
 
 
 def fit_label(ax, renderer, text: str, width_px: float, max_lines: int = 3, **kw) -> str | None:
@@ -1080,29 +1045,16 @@ def target_origin_not_causal():
                     fontsize=journal.FLOOR)
     journal.save(fig, trend_values("target_origin_not_causal"), pd.DataFrame(values))
 
-# Colours of the broad categories of the evidence list in the target-origin share chart
-ORIGIN_CATEGORY_COLORS = {"human_genetics": "#2a78d6", "in_vitro": "#eda100", "animals": "#1baf7a", "human": "#4a3aa7"}
-# Each origin as the share chart names it; an origin that is no kind of evidence is drawn gray under its own heading
-ORIGIN_NAMES = {"human_genetics": "Human genetics", "tumour_genetics": "Tumour genetics",
-                "curated_pathway": "Curated pathway", "diseased_tissue": "Diseased tissue",
-                "human_cell_perturbation": "Changing the target in primary human cells",
-                "cell_line_perturbation": "Changing the target in cell lines", "mouse_genetics": "Mouse genetics",
-                "animal_model_pharmacology": "Drug-like change in an animal disease model",
-                "observational_biomarker": "Marker in blood, other fluid or imaging",
-                "clinical_observation": "Clinical observation",
-                "earlier_drug_other_disease": "A drug on the target approved for another disease"}
-NOT_EVIDENCE = {"phenotypic_screen": "A molecule found without a target hypothesis came first"}
+# Settled origins counted in every share's denominator but drawn in no chart: five targets, as Fig. 2 leaves them out
+UNDRAWN_ORIGINS = ("curated_pathway",)
 
 
 def origin_blocks() -> list[tuple[str, list[tuple[str, str, str]]]]:
     """The settled origins as the target-origin charts draw them: one (heading, [(label, origin, color)]) block per
-    broad category of the evidence list, each origin under its kind (pipeline.target_origin.ORIGIN_KIND), then the
-    origin that is no evidence about the target in gray."""
-    origin_of = {kind: origin for origin, kind in ORIGIN_KIND.items()}
-    blocks = [(CATEGORIES[c], [(ORIGIN_NAMES[origin_of[k.key]], origin_of[k.key], color) for k in KINDS.values()
-                               if k.category == c and origin_of.get(k.key) in ORIGIN_NAMES])
-              for c, color in ORIGIN_CATEGORY_COLORS.items()]
-    return blocks + [("Not evidence about the target", [(label, key, MUTED) for key, label in NOT_EVIDENCE.items()])]
+    FRAMEWORK_GROUPS group in its GROUP_COLORS colour, as Fig. 2 draws them, then the molecule found with no target
+    hypothesis in neutral grey."""
+    return [(title, [(SHORT_NAMES[o], o, GROUP_COLORS[title]) for o in origins]) for title, origins in FRAMEWORK_GROUPS] + [
+        ("No target hypothesis", [("Molecule found first", "phenotypic_screen", journal.NEUTRAL)])]
 
 
 def origin_share_panel(ax) -> pd.DataFrame:
@@ -1677,7 +1629,7 @@ def target_origin_by_area():
     t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_by_area.csv"))
     blocks = origin_blocks()
     order = [(label, key) for _, members in blocks for label, key, _ in members]
-    settled = t[t.origin.isin([k for _, k in order])]
+    settled = t[t.origin.isin([k for _, k in order] + list(UNDRAWN_ORIGINS))]
     counts = settled.pivot_table(index="bio_area", columns="origin", values="targets", aggfunc="sum", fill_value=0)
     counts = counts.drop(index=["other", "unmapped"], errors="ignore")
     totals = counts.sum(axis=1).sort_values(ascending=False).head(ORIGIN_AREA_PANELS)
