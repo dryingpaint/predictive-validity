@@ -43,7 +43,8 @@ from report.gene_discovery import GENE_FOUND, landscape, wilson
 OUT = os.path.join(frame.REPO, "report", "output", "druggability")
 STOPS = os.path.join(frame.REPO, "report", "output", "stop_causes", "programs.csv")
 COHORT = os.path.join(frame.REPO, "report", "output", "section1", "phase_cohort_rows.csv")
-CLASS_SQL = "SELECT symbol, ensembl_id, family, location FROM preclin.protein_class"
+CLASS_SQL = """SELECT symbol, ensembl_id, family, location, pocket_score, disordered_fraction, max_ntpm,
+                      tissue_specificity FROM preclin.protein_class"""
 # gnomAD v4.1 LOEUF of each gene: how far it tolerates damaging (loss-of-function) variants in people
 CONSTRAINT_SQL = """SELECT t.ensembl_id, min(g.loeuf) AS loeuf FROM public.gene_constraint g
                     JOIN public.targets t ON t.id = g.target_id
@@ -76,7 +77,23 @@ CONSTRAINT_BANDS = [(0.35, "strong", "Strongly constrained\n(LOEUF < 0.35)"),
                     (float("inf"), "tolerant", "Tolerant (1 or more)")]
 CONSTRAINTS = {k: lab for _, k, lab in CONSTRAINT_BANDS}
 # The attributes of a target shown down panels a and b: (heading, column, levels)
+# Bands of a gene's properties: (upper bound, key, label), each band below its bound
+POCKET_BANDS = [(0.5, "no_pocket", "No druggable pocket (< 0.5)"), (0.8, "druggable", "Druggable pocket (0.5-0.8)"),
+                (float("inf"), "strong", "Highly druggable (0.8 or more)")]
+DISORDER_BANDS = [(0.1, "ordered", "Under 10% disordered"), (0.3, "partly", "10-30% disordered"),
+                  (float("inf"), "disordered", "30% or more disordered")]
+LEVEL_BANDS = [(10, "low", "Low (under 10 nTPM)"), (100, "medium", "Medium (10-100)"),
+               (float("inf"), "high", "High (100 or more)")]
+BREADTH = {"restricted": "In one or a few tissues", "enhanced": "Raised in some tissues",
+           "broad": "Throughout the body", "absent": "Not detected"}
+BREADTH_OF = {"tissue_enriched": "restricted", "group_enriched": "restricted", "tissue_enhanced": "enhanced",
+              "low_specificity": "broad", "not_detected": "absent"}
+labels = lambda bands: {k: lab for _, k, lab in bands}
 AXES = [("Protein family", "family", FAMILIES), ("Location", "location", LOCATIONS),
+        ("Binding pocket (AlphaFold)", "pocket", labels(POCKET_BANDS)),
+        ("Disorder (AlphaFold)", "disorder", labels(DISORDER_BANDS)),
+        ("Expression level (highest tissue)", "level", labels(LEVEL_BANDS)),
+        ("Expression across tissues", "breadth", BREADTH),
         ("Mutation tolerance", "constraint", CONSTRAINTS)]
 # What became of a program that entered Phase 2, in the order and colours of panel b; a stop's cause as Fig. 1 shows it
 FATES = {"approved": ("Approved", journal.GREEN),
@@ -108,8 +125,8 @@ def disease_mechanism(ms: set[str]) -> str:
     return "dominant_negative" if "dominant_negative" in ms else "loss_of_function"
 
 
-def band(loeuf: float) -> str:
-    return "unknown" if pd.isna(loeuf) else next(k for top, k, _ in CONSTRAINT_BANDS if loeuf < top)
+def band(value: float, bands=CONSTRAINT_BANDS) -> str:
+    return "unknown" if pd.isna(value) else next(k for top, k, _ in bands if value < top)
 
 
 def genes() -> pd.DataFrame:
@@ -125,7 +142,11 @@ def genes() -> pd.DataFrame:
     by = mech.groupby("symbol").risk_mechanism.agg(lambda s: disease_mechanism(set(s.dropna())))
     targets = frame.query(TARGETS_SQL)
     of = lambda sql: set(targets[targets.moiety_id.isin(frame.query(sql).moiety_id)].ensembl_id)
-    g = g.assign(constraint=g.loeuf.map(band), all=True, mendelian=g.symbol.isin(pairs.symbol),
+    g = g.assign(constraint=g.loeuf.map(band), pocket=g.pocket_score.map(lambda v: band(v, POCKET_BANDS)),
+                 disorder=g.disordered_fraction.map(lambda v: band(v, DISORDER_BANDS)),
+                 level=g.max_ntpm.map(lambda v: band(v, LEVEL_BANDS)),
+                 breadth=g.tissue_specificity.map(BREADTH_OF).fillna("unknown"), all=True,
+                 mendelian=g.symbol.isin(pairs.symbol),
                  mendelian_mechanism=g.symbol.map(by), driver=g.driver_role.notna(),
                  target=g.ensembl_id.isin(of(PROGRAM_MOIETIES_SQL)),
                  approved_target=g.ensembl_id.isin(of(APPROVED_MOIETIES_SQL)))
@@ -164,14 +185,13 @@ def programs(g: pd.DataFrame) -> pd.DataFrame:
         else:
             fate.append("running")
     p2 = p2.assign(fate=fate)
-    of = frame.query(TARGETS_SQL).merge(g[["ensembl_id", "family", "location", "constraint"]], on="ensembl_id")
+    cols = [col for _, col, _ in AXES]
+    of = frame.query(TARGETS_SQL).merge(g[["ensembl_id", *cols]], on="ensembl_id")
     one = lambda s: s.iat[0] if s.nunique() == 1 else "multiple"
-    by = of.groupby("moiety_id").agg(family=("family", one), location=("location", one),
-                                     constraint=("constraint", one))
-    for col in ("family", "location", "constraint"):
+    by = of.groupby("moiety_id")[cols].agg(one)
+    for col in cols:
         p2[col] = p2.moiety_id.map(by[col]).fillna("none")
-    return p2[["program_id", "moiety_id", "mondo_id", "bio_area", "entry", "fate", "family", "location",
-               "constraint"]]
+    return p2[["program_id", "moiety_id", "mondo_id", "bio_area", "entry", "fate", *cols]]
 
 
 def diseases(c: pd.DataFrame) -> pd.DataFrame:
@@ -233,11 +253,11 @@ def label_rows(ax, layout) -> None:
 
 @styled
 def figure(g: pd.DataFrame, s: pd.DataFrame) -> None:
-    fig = plt.figure(figsize=(journal.DOUBLE, 200 * journal.MM))
-    a = fig.add_axes((0.2, 0.4, 0.3, 0.58))
-    b = fig.add_axes((0.54, 0.4, 0.38, 0.58), sharey=a)
-    c = fig.add_axes((0.2, 0.05, 0.5, 0.17))
-    for x, y, letter in ((0.005, 0.995, "a"), (0.52, 0.995, "b"), (0.005, 0.27, "c")):
+    fig = plt.figure(figsize=(journal.DOUBLE, journal.MAX_HEIGHT))
+    a = fig.add_axes((0.22, 0.3, 0.28, 0.69))
+    b = fig.add_axes((0.54, 0.3, 0.38, 0.69), sharey=a)
+    c = fig.add_axes((0.22, 0.04, 0.48, 0.13))
+    for x, y, letter in ((0.005, 0.997, "a"), (0.52, 0.997, "b"), (0.005, 0.2, "c")):
         fig.text(x, y, letter, fontsize=journal.PANEL, fontweight="bold", va="top")
     layout = rows()
     values = []
