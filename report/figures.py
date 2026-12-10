@@ -1914,7 +1914,8 @@ def target_origin_routes_grid(name: str, kind: str):
     journal.save(fig, trend_values(f"target_origin_routes_{kind}_grid"), t)
 
 
-STRATUM_NAMES = {**render.STRATUM_NAMES, **{g: n for g, n, *_ in DIRECTIONS}, "grouping": "Disease groupings"}
+STRATUM_NAMES = {**render.STRATUM_NAMES, **{g: n for g, n, *_ in DIRECTIONS}, "grouping": "Disease groupings",
+                 "hematology": "Haematology"}  # the paper's British spelling
 
 
 def stratum_name(stratum: str) -> str:
