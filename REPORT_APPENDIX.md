@@ -216,7 +216,7 @@ Efficacy and exposure stops by what the evidence shows about target engagement, 
 | Gene therapy | 6.8% (2.7–11.8) | 149 | 8.1% (3.4–14.5) | 10.0% |
 | Peptide | 5.2% (2.8–8.4) | 274 | 8.0% (4.3–12.8) | 8.0% |
 | Antisense oligonucleotide | 4.0% (1.0–9.0) | 91 | 5.5% (1.5–12.4) | 5.2% |
-| Other cell therapy | 2.7% (1.0–5.1) | 269 | 5.4% (2.0–11.3) | – |
+| Cell therapy (incl. CAR-T) | 4.0% (1.8–7.1) | 359 | 8.3% (3.4–15.0) | – |
 | Microbiome or live biotherapeutic | 1.0% (0.0–5.3) | 47 | – | – |
 | Other | 0.7% (0.2–1.4) | 274 | 1.7% (0.3–4.3) | – |
 
