@@ -55,7 +55,8 @@ PROGRAMS_SQL = """SELECT p.program_id, p.mondo_id, bool_or(s.lead_sponsor_class 
                   WHERE p.mondo_id IS NOT NULL GROUP BY 1, 2"""
 MENDELIAN = ("monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown")
 GENE_FOUND = ("monogenic", "mendelian_heterogeneous")
-LIST_DROPS = ["tried", "country", "industry", "institution_type", "pmid_check", "gene_named"]  # kept for the charts, not the list
+# Kept for the charts, not the list; the list's institution is the standard name
+LIST_DROPS = ["tried", "country", "industry", "institution", "institution_type", "pmid_check", "gene_named"]
 DISCOVERY = ["symbol", "pmid", "year", "institution", "institution_name", "country", "institution_type", "confidence",
              "pmid_check", "gene_named"]
 
@@ -290,7 +291,8 @@ def main() -> None:
     g = frame.query(DISCOVERY_SQL)
     t = table()
     m = t[t["class"].isin(MENDELIAN)]
-    m.drop(columns=LIST_DROPS).to_csv(os.path.join(OUT, "diseases.csv"), index=False)
+    m.drop(columns=LIST_DROPS).rename(columns={"institution_name": "institution"}).to_csv(
+        os.path.join(OUT, "diseases.csv"), index=False)
     d = m[m.institution_type.notna()]
     f = funnel(d)
     f.to_csv(os.path.join(OUT, "funnel.csv"), index=False)
