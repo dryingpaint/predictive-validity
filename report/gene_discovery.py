@@ -236,7 +236,7 @@ def landscape() -> pd.DataFrame:
 @styled
 def attrition(c: pd.DataFrame) -> None:
     """(a) all diseases, then the Mendelian ones, those with their gene found, those a drug program has tried and
-    those with an FDA-approved drug, on a log scale with each stage's share of the one above; (b) the share of diseases
+    those with an FDA-approved drug, on a log scale with each stage's share of all diseases and of the one above; (b) the share of diseases
     with a drug program and with an approved drug: Mendelian with the gene found, Mendelian with no gene found, and
     every other disease, with Wilson 95% intervals."""
     mend, gene = c["class"].isin(MENDELIAN), c["class"].isin(GENE_FOUND)
@@ -249,10 +249,11 @@ def attrition(c: pd.DataFrame) -> None:
     fig.text(0.56, 0.99, "b", fontsize=journal.PANEL, fontweight="bold", va="top")
     for i, (lab, n) in enumerate(steps):
         a.barh(-i, n, color=journal.BLUE if i < 3 else journal.INK, height=0.65, linewidth=0)
-        share = f" ({n / steps[i - 1][1]:.0%} of above)" if i else ""
+        share = f" ({n / steps[0][1]:.1%} of all, {n / steps[i - 1][1]:.0%} of above)" if i > 1 else \
+            f" ({n / steps[0][1]:.0%} of all)" if i else ""
         a.text(n * 1.15, -i, f"{n:,}{share}", va="center", fontsize=journal.FLOOR)
     a.set_xscale("log")
-    a.set_xlim(50, 3e5)
+    a.set_xlim(50, 3e6)
     a.set_xticks([100, 1000, 10000, 100000], ["100", "1,000", "10,000", "100,000"])
     a.xaxis.set_minor_locator(plt.NullLocator())
     a.set_yticks([-i for i in range(len(steps))], [s[0] for s in steps])
