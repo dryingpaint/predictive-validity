@@ -202,8 +202,9 @@ def share(_args) -> None:
 
 
 def shares() -> pd.DataFrame:
-    """Each distinct disease's share of its GHE cause's DALYs: mondo_id, code, share (0-1). A disease alone under its
-    cause takes all of it; the others take the share the cause's decision names, or an even part of its rest."""
+    """Each distinct disease's share of its GHE cause's DALYs: mondo_id, code, share (0-1), summing to 1 over each
+    cause. A disease alone under its cause takes all of it; the others take the share the cause's decision names, or
+    an even part of its rest."""
     c = causes()
     t = distinct_under(c)
     d = llm.latest_decisions(SHARE_TASK.name, SHARE_TASK.prompt_version)
@@ -215,9 +216,10 @@ def shares() -> pd.DataFrame:
             out += [(m, code, 1 / len(g)) for m in g.mondo_id]
             continue
         total = sum(s["percent"] for s in o["shares"]) + o["rest_percent"]
-        listed = {s["mondo_id"]: s["percent"] / total for s in o["shares"]}
+        # A decision can name a disease that has since moved under another cause; its share joins the rest
+        listed = {s["mondo_id"]: s["percent"] / total for s in o["shares"] if s["mondo_id"] in set(g.mondo_id)}
         others = len(g) - len(listed)
-        rest = o["rest_percent"] / total
+        rest = 1 - sum(listed.values())
         if not others:  # every disease is named; the rest goes back to them in proportion
             listed = {m: v / (1 - rest) for m, v in listed.items()}
         out += [(m, code, listed.get(m, rest / others if others else 0.0)) for m in g.mondo_id]
