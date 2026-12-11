@@ -142,10 +142,12 @@ def replace(_args) -> None:
 
 SHARE_SYSTEM = """You estimate how the disease burden (DALYs) of a WHO Global Health Estimates cause divides among the diseases placed under it, for a study weighting diseases by burden.
 
-You are given a GHE cause, its global DALYs in 2021, and the distinct diseases placed under it (MONDO ids and names). Most such lists hold one or a few common diseases that carry nearly all the burden and many rare ones that carry very little.
+You are given a GHE cause, its global DALYs in 2021, and the distinct diseases placed under it (MONDO ids and names). The list need not cover the cause: the common disease that carries most of its burden may be missing (only rare inherited forms of lung cancer, or one complication of COVID-19, may be listed), and the listed diseases then carry only their own small part.
 
-shares: the diseases that each carry a notable part of the cause's burden, at most 15, each with your estimate of its percent of the cause's DALYs, largest first. Base it on prevalence, severity and mortality as known. A rare disease (prevalence below about 1 in 2,000) belongs here only if it is a major part of a cause that holds little else.
-rest_percent: the percent left for all the diseases not in shares together; shares and rest_percent sum to 100.
+unlisted_percent: your estimate of the percent of the cause's DALYs that belongs to none of the listed diseases: the cases, forms and diseases of the cause that the list leaves out. 0 when the list covers the cause.
+shares: the listed diseases that each carry a notable part of the cause's burden, at most 15, each with your estimate of its percent of the cause's DALYs, largest first. Base it on prevalence, severity and mortality as known. A rare disease (prevalence below about 1 in 2,000) carries a correspondingly small percent, however few diseases are listed.
+rest_percent: the percent for all the listed diseases not in shares together.
+unlisted_percent, shares and rest_percent sum to 100.
 reason: one sentence."""
 
 
@@ -159,7 +161,9 @@ def share_check(p: dict, out: dict) -> None:
     unknown = [s["mondo_id"] for s in out["shares"] if s["mondo_id"] not in ids]
     if unknown:
         raise ValueError(f"shares name diseases not under the cause: {unknown[:3]}")
-    total = sum(s["percent"] for s in out["shares"]) + out["rest_percent"]
+    total = sum(s["percent"] for s in out["shares"]) + out["rest_percent"] + out["unlisted_percent"]
+    if min([out["rest_percent"], out["unlisted_percent"], *(s["percent"] for s in out["shares"])]) < 0:
+        raise ValueError("a negative percent")
     if abs(total - 100) > 10:  # small slips are rescaled to 100 by shares()
         raise ValueError(f"shares sum to {total}")
     if len(out["shares"]) > 15 or len({s["mondo_id"] for s in out["shares"]}) < len(out["shares"]):
@@ -167,12 +171,14 @@ def share_check(p: dict, out: dict) -> None:
 
 
 SHARE_TASK = llm.Task(
-    name="ghe_cause_share", prompt_version="v1", schema_version="v1", system=SHARE_SYSTEM,
-    schema={"type": "object", "additionalProperties": False, "required": ["shares", "rest_percent", "reason"],
+    name="ghe_cause_share", prompt_version="v2", schema_version="v2", system=SHARE_SYSTEM,
+    schema={"type": "object", "additionalProperties": False,
+            "required": ["unlisted_percent", "shares", "rest_percent", "reason"],
             "properties": {"shares": {"type": "array", "items": {
                 "type": "object", "additionalProperties": False, "required": ["mondo_id", "percent"],
                 "properties": {"mondo_id": {"type": "string"}, "percent": {"type": "number"}}}},
-                "rest_percent": {"type": "number"}, "reason": {"type": "string"}}},
+                "rest_percent": {"type": "number"}, "unlisted_percent": {"type": "number"},
+                "reason": {"type": "string"}}},
     render=share_render, subject_type="ghe_cause", validate=share_check, model="claude-opus-5-5", effort="low",
     max_tokens=4000)
 
@@ -187,14 +193,14 @@ def distinct_under(c: pd.DataFrame) -> pd.DataFrame:
 def share(_args) -> None:
     c = causes()
     t = distinct_under(c)
-    groups = {code: g for code, g in t.groupby("code") if len(g) > 1}
+    groups = dict(list(t.groupby("code")))
     items = {str(r.code): {"cause": r.cause, "group": r.group if isinstance(r.group, str) else "",
                            "dalys": int(r.dalys), "diseases": list(zip(groups[r.code].mondo_id, groups[r.code].label))}
              for r in c.itertuples() if r.code in groups}
     run_id = llm.run(SHARE_TASK, items)
     decided = llm.decisions(run_id)
     with llm.connect() as conn, conn.cursor() as cur:
-        llm.record_method(cur, "ghe_cause_share@v1", "The share of each GHE cause's DALYs its diseases carry",
+        llm.record_method(cur, "ghe_cause_share@v2", "The share of each GHE cause's DALYs its diseases carry",
                           SHARE_SYSTEM, [GHE_FILE, "disease_ghe_cause@v1"],
                           {"task": SHARE_TASK.name, "model": SHARE_TASK.model, "run": str(run_id)})
         conn.commit()
@@ -202,9 +208,11 @@ def share(_args) -> None:
 
 
 def shares() -> pd.DataFrame:
-    """Each distinct disease's share of its GHE cause's DALYs: mondo_id, code, share (0-1), summing to 1 over each
-    cause. A disease alone under its cause takes all of it; the others take the share the cause's decision names, or
-    an even part of its rest."""
+    """Each distinct disease's share of its GHE cause's DALYs: mondo_id, code, share (0-1). Each cause's decision
+    (SHARE_TASK) names the percents of its notable diseases, the percent of its other listed diseases together, split
+    evenly among them, and the percent that belongs to no listed disease, which stays unassigned; a cause's shares sum
+    to 1 less that. A decision must name only diseases still under its cause: run share again when the diseases under a
+    cause change."""
     c = causes()
     t = distinct_under(c)
     d = llm.latest_decisions(SHARE_TASK.name, SHARE_TASK.prompt_version)
@@ -212,19 +220,18 @@ def shares() -> pd.DataFrame:
     out = []
     for code, g in t.groupby("code"):
         o = named.get(code)
-        if len(g) == 1 or o is None:
-            out += [(m, code, 1 / len(g)) for m in g.mondo_id]
-            continue
-        total = sum(s["percent"] for s in o["shares"]) + o["rest_percent"]
-        # A decision can name a disease that has since moved under another cause; its share joins the rest
-        listed = {s["mondo_id"]: s["percent"] / total for s in o["shares"] if s["mondo_id"] in set(g.mondo_id)}
+        present = set(g.mondo_id)
+        if o is None or any(x["mondo_id"] not in present for x in o["shares"]):
+            raise ValueError(f"no current share decision for cause {code}: run python -m pipeline.disease_burden share")
+        total = sum(x["percent"] for x in o["shares"]) + o["rest_percent"] + o["unlisted_percent"]
+        listed = {x["mondo_id"]: x["percent"] / total for x in o["shares"]}
         others = len(g) - len(listed)
-        rest = 1 - sum(listed.values())
-        if not others:  # every disease is named; the rest goes back to them in proportion
-            listed = {m: v / (1 - rest) for m, v in listed.items()}
+        rest = o["rest_percent"] / total
+        if not others and listed:  # every disease is named; the rest goes back to them in proportion
+            named_sum = sum(listed.values())
+            listed = {m: v * (named_sum + rest) / named_sum for m, v in listed.items()}
         out += [(m, code, listed.get(m, rest / others if others else 0.0)) for m in g.mondo_id]
     return pd.DataFrame(out, columns=["mondo_id", "code", "share"])
-
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
