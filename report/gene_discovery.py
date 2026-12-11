@@ -8,9 +8,10 @@ Unit: a distinct disease of report.disease_landscape (subtypes folded into the d
 the paper's disease map. table() gives every one of them (cancer and infectious disease included):
 - class: its genetic class (preclin.disease_class), Mendelian when monogenic, mendelian_heterogeneous or
   mendelian_gene_unknown, its gene found when one of the first two;
-- tried and approved: how far drugs have got with it or any disease folded into it (the landscape's family_status);
-  industry: tried, with a program on it or a term under it (report.disease_burden distinct_of) whose trial
-  ClinicalTrials.gov gives an industry lead sponsor; programs: those programs;
+- programs: the drug programs (preclin.dev_program: any interventional drug trial on ClinicalTrials.gov, any
+  sponsor) on it or a term under it, each program counted for the nearest distinct disease above its term
+  (report.disease_burden distinct_of); tried: at least one; industry: one with a trial whose lead sponsor
+  ClinicalTrials.gov classes as industry; approved: one with an FDA approval (preclin.dev_program_approval);
 - dalys: its share of its WHO GHE 2021 cause's DALYs (pipeline.disease_burden shares);
 - the discovery: the earliest traced first report (preclin.gene_discovery, a broader term taking its subtype's) among
   it and the terms that fold into it, with that report's gene, PMID, year, institution, country and kind of institution; genes:
@@ -45,14 +46,16 @@ OUT = os.path.join(frame.REPO, "report", "output", "gene_discovery")
 PAIRS_SQL = """SELECT mondo_id, symbol, pmid, year, institution, institution_name, country, institution_type, confidence,
                       pmid_check, gene_named FROM preclin.gene_discovery"""
 DISCOVERY_SQL = PAIRS_SQL + " WHERE inherited_from IS NULL"
-PROGRAMS_SQL = """SELECT p.program_id, p.mondo_id, bool_or(s.lead_sponsor_class = 'INDUSTRY') AS industry
+PROGRAMS_SQL = """SELECT p.program_id, p.mondo_id, bool_or(s.lead_sponsor_class = 'INDUSTRY') AS industry,
+                         bool_or(a.approved = 'yes') AS approved
                   FROM preclin.dev_program p
                   LEFT JOIN preclin.dev_program_trial dt USING (program_id)
                   LEFT JOIN preclin.ctgov_study s USING (nct_id)
+                  LEFT JOIN preclin.dev_program_approval a USING (program_id)
                   WHERE p.mondo_id IS NOT NULL GROUP BY 1, 2"""
 MENDELIAN = ("monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown")
 GENE_FOUND = ("monogenic", "mendelian_heterogeneous")
-LIST_DROPS = ["country", "industry", "institution_type", "pmid_check", "gene_named"]  # kept for the charts, not the list
+LIST_DROPS = ["tried", "country", "industry", "institution_type", "pmid_check", "gene_named"]  # kept for the charts, not the list
 DISCOVERY = ["symbol", "pmid", "year", "institution", "institution_name", "country", "institution_type", "confidence",
              "pmid_check", "gene_named"]
 
@@ -60,21 +63,23 @@ DISCOVERY = ["symbol", "pmid", "year", "institution", "institution_name", "count
 def table() -> pd.DataFrame:
     """One row per distinct disease (see the module docstring)."""
     t = pd.read_csv(os.path.join(disease_landscape.OUT, "terms.csv"))
-    d = t[t.distinct][["mondo_id", "label", "genetics", "family_status"]].rename(
+    d = t[t.distinct][["mondo_id", "label", "genetics"]].rename(
         columns={"label": "disease", "genetics": "class"})
     to_distinct = distinct_of(set(t.mondo_id), set(d.mondo_id), frame.query(DESCENDANTS_SQL))
     g = frame.query(PAIRS_SQL).assign(disease_id=lambda x: x.mondo_id.map(to_distinct)).dropna(
         subset=["disease_id"])
     first = g.sort_values(["year", "symbol"]).drop_duplicates("disease_id").set_index("disease_id")[DISCOVERY]
     p = frame.query(PROGRAMS_SQL).assign(disease_id=lambda x: x.mondo_id.map(to_distinct))
-    by = p.groupby("disease_id").agg(programs=("program_id", "nunique"), industry=("industry", "any"))
+    by = p.groupby("disease_id").agg(programs=("program_id", "nunique"), industry=("industry", "any"),
+                                     approved=("approved", "any"))
     c = causes()
     s = shares().merge(c[["code", "dalys"]], on="code")
-    d = d.assign(tried=d.family_status.ne("never_tried"), approved=d.family_status.isin(["approved", "solved"]),
-                 programs=d.mondo_id.map(by.programs).fillna(0).astype(int),
+    d = d.assign(programs=d.mondo_id.map(by.programs).fillna(0).astype(int),
                  dalys=d.mondo_id.map(pd.Series((s.dalys * s.share).to_numpy(), index=s.mondo_id)).fillna(0.0),
                  genes=d.mondo_id.map(g.groupby("disease_id").symbol.nunique()).fillna(0).astype(int))
-    d["industry"] = d.tried & d.mondo_id.map(by.industry).fillna(False).astype(bool)
+    d["tried"] = d.programs.gt(0)
+    for col in ("industry", "approved"):
+        d[col] = d.mondo_id.map(by[col]).fillna(False).astype(bool)
     d = d.join(first, on="mondo_id")
     return d[["mondo_id", "disease", "class", "tried", "industry", "approved", "programs", "dalys",
               "genes", *DISCOVERY]]
