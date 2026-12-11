@@ -56,7 +56,8 @@ PROGRAMS_SQL = """SELECT p.program_id, p.mondo_id, bool_or(s.lead_sponsor_class 
 MENDELIAN = ("monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown")
 GENE_FOUND = ("monogenic", "mendelian_heterogeneous")
 # Kept for the charts, not the list; the list's institution is the standard name
-LIST_DROPS = ["tried", "country", "industry", "institution", "institution_type", "pmid_check", "gene_named"]
+LIST_DROPS = ["tried", "country", "industry", "institution", "institution_type", "confidence", "pmid_check",
+              "gene_named"]
 DISCOVERY = ["symbol", "pmid", "year", "institution", "institution_name", "country", "institution_type", "confidence",
              "pmid_check", "gene_named"]
 
