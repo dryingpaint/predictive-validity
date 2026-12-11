@@ -8,8 +8,8 @@ preclin.gene_disease_mechanism (pipeline.targets mechanism), the primary targets
 (preclin.moiety_target), the Phase 2 cohort of report/output/section1 phase_cohort_rows.csv, the traced stops of
 report/output/stop_causes programs.csv with their failure modes (report.engaged_modes), and the disease landscape of
 report.gene_discovery. Writes report/output/druggability/: genes.csv (each protein-coding gene's family, location and
-LOEUF band, whether it causes disease and how, and whether it is a drug target), programs.csv (each Phase 2 program's
-fate and target), diseases.csv, numbers.json, the figure and the mechanism figure (PNG, SVG, PDF, values).
+LOEUF band, DALYs, whether it causes disease and how, and whether it is a drug target), programs.csv (each Phase 2
+program's fate and target), diseases.csv, numbers.json, the figure and the mechanism figure (PNG, SVG, PDF, values).
 
 (a) How over- or under-represented each protein family, location and LOEUF band is among the targets of drug
 programs, against among the genes that cause disease (Mendelian disease genes and IntOGen cancer drivers,
@@ -34,10 +34,13 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
+from pipeline.disease_burden import causes
+from pipeline.disease_genetics import DESCENDANTS_SQL
 from pipeline.gene_discovery import CLASSES, PAIRS_SQL
 from report import frame
 from report import style as journal
 from pipeline.stops import keys
+from report.disease_burden import dalys_of, distinct_of, distinct_terms
 from report.engaged_modes import engaged_modes
 from report.figures import styled
 from report.gene_discovery import GENE_FOUND, landscape, wilson
@@ -70,11 +73,11 @@ G2P_MECHANISMS = {"loss of function": "loss_of_function", "gain of function": "g
                   "dominant negative": "dominant_negative"}
 FAMILIES = {"gpcr": "GPCR", "ion_channel": "Ion channel", "nuclear_receptor": "Nuclear receptor", "kinase": "Kinase",
             "enzyme": "Other enzyme", "transporter": "Transporter", "receptor": "Other receptor",
-            "ligand": "Hormone, cytokine or\ngrowth factor", "transcription_factor": "Transcription factor",
-            "other": "Scaffold, structural\nand other"}
+            "ligand": "Hormone, cytokine, growth factor", "transcription_factor": "Transcription factor",
+            "other": "Scaffold, structural, other"}
 LOCATIONS = {"cell_surface": "Cell surface", "secreted": "Secreted", "intracellular": "Inside the cell"}
 # LOEUF bands, most to least constrained: (upper bound, key, label); 0.6 is gnomAD's threshold for intolerance
-CONSTRAINT_BANDS = [(0.35, "strong", "Strongly constrained\n(LOEUF < 0.35)"),
+CONSTRAINT_BANDS = [(0.35, "strong", "Strongly constrained (< 0.35)"),
                     (0.6, "constrained", "Constrained (0.35-0.6)"), (1.0, "weak", "Weakly constrained (0.6-1)"),
                     (float("inf"), "tolerant", "Tolerant (1 or more)")]
 CONSTRAINTS = {k: lab for _, k, lab in CONSTRAINT_BANDS}
@@ -90,13 +93,19 @@ BREADTH = {"restricted": "In one or a few tissues", "enhanced": "Raised in some 
            "broad": "Throughout the body", "absent": "Not detected"}
 BREADTH_OF = {"tissue_enriched": "restricted", "group_enriched": "restricted", "tissue_enhanced": "enhanced",
               "low_specificity": "broad", "not_detected": "absent"}
+BURDEN_BANDS = [(1e4, "under_10k", "Under 10,000 DALYs"), (1e5, "10k", "10,000-100,000"),
+                (1e6, "100k", "100,000-1 million"), (float("inf"), "1m", "1 million or more")]
+# The classes of a distinct disease whose burden its Mendelian genes carry: a Mendelian form that folds into a common
+# disease (SCNN1A into COPD, LRRK2 into Parkinson's disease) would otherwise carry that disease's whole burden
+INHERITED = ("monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown", "chromosomal")
 labels = lambda bands: {k: lab for _, k, lab in bands}
 AXES = [("Protein family", "family", FAMILIES), ("Location", "location", LOCATIONS),
         ("Binding pocket (AlphaFold)", "pocket", labels(POCKET_BANDS)),
         ("Disorder (AlphaFold)", "disorder", labels(DISORDER_BANDS)),
         ("Expression level (highest tissue)", "level", labels(LEVEL_BANDS)),
         ("Expression across tissues", "breadth", BREADTH),
-        ("Mutation tolerance", "constraint", CONSTRAINTS)]
+        ("Burden (Mendelian genes)", "burden", labels(BURDEN_BANDS)),
+        ("Mutation tolerance (LOEUF)", "constraint", CONSTRAINTS)]
 # What became of a program that entered Phase 2, in the order and colours of panel b; a stop's cause as Fig. 1 shows it
 FATES = {"approved": ("Approved", journal.GREEN),
          "not_causal": ("Stopped, target not causal", journal.VERMILION),
@@ -131,12 +140,27 @@ def band(value: float, bands=CONSTRAINT_BANDS) -> str:
     return "unknown" if pd.isna(value) else next(k for top, k, _ in bands if value < top)
 
 
+def gene_dalys(pairs: pd.DataFrame) -> pd.Series:
+    """Each Mendelian disease gene's DALYs: the summed burden (report.disease_burden: its GHE cause's DALYs times the
+    disease's share) of the distinct diseases its diseases fold into (distinct_of), each counted once and only when its
+    own class is INHERITED; missing for a gene none of whose diseases has a burden placed."""
+    t = distinct_terms()
+    dalys = dalys_of(t, causes())
+    to = distinct_of(set(pairs.mondo_id), set(t.mondo_id), frame.query(DESCENDANTS_SQL))
+    inherited = set(t[t.genetics.isin(INHERITED)].mondo_id)
+    q = pairs.assign(distinct=pairs.mondo_id.map(to))
+    q = q[q.distinct.isin(inherited)].drop_duplicates(["symbol", "distinct"])
+    return q.assign(dalys=q.distinct.map(dalys)).groupby("symbol").dalys.sum(min_count=1)
+
+
 def genes() -> pd.DataFrame:
     """Every protein-coding gene with its family, location, LOEUF and its band (unknown without one); whether it causes
     disease (a Mendelian disease with its gene found, or a cancer as an IntOGen driver) and how its disease-causing
     mutations act (disease_mechanism over its Mendelian diseases and its driver role, an oncogene counting as gain of
     function and a tumour suppressor as loss; empty when it causes none or none is established); and whether it is a
-    primary target of any drug program, and of a drug approved for any of its programs' diseases."""
+    primary target of any drug program, and of a drug approved for any of its programs' diseases. A Mendelian gene
+    carries the DALYs of its diseases (gene_dalys) and their band; a cancer driver that causes no Mendelian disease has
+    none, since a cancer's burden is not its drivers' to split."""
     g = frame.query(CLASS_SQL).merge(frame.query(CONSTRAINT_SQL), on="ensembl_id", how="left")
     g = g.merge(frame.query(DRIVER_SQL), on="symbol", how="left")
     pairs = frame.query(PAIRS_SQL, (list(CLASSES),)).merge(frame.query(HGNC_SQL), on="symbol")
@@ -144,7 +168,9 @@ def genes() -> pd.DataFrame:
     by = mech.groupby("symbol").risk_mechanism.agg(lambda s: disease_mechanism(set(s.dropna())))
     targets = frame.query(TARGETS_SQL)
     of = lambda sql: set(targets[targets.moiety_id.isin(frame.query(sql).moiety_id)].ensembl_id)
-    g = g.assign(constraint=g.loeuf.map(band), pocket=g.pocket_score.map(lambda v: band(v, POCKET_BANDS)),
+    g = g.assign(dalys=g.symbol.map(gene_dalys(pairs)))
+    g = g.assign(burden=g.dalys.map(lambda v: band(v, BURDEN_BANDS)), constraint=g.loeuf.map(band),
+                 pocket=g.pocket_score.map(lambda v: band(v, POCKET_BANDS)),
                  disorder=g.disordered_fraction.map(lambda v: band(v, DISORDER_BANDS)),
                  level=g.max_ntpm.map(lambda v: band(v, LEVEL_BANDS)),
                  breadth=g.tissue_specificity.map(BREADTH_OF).fillna("unknown"), all=True,
