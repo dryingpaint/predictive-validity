@@ -259,6 +259,48 @@ def g2p_agreement() -> dict:
             "crosstab": pd.crosstab(m.g2p, m.risk_mechanism).to_dict()}
 
 
+SEED = 20261211
+N_BOOT = 1000
+# The kinds of target whose not-causal stops are compared with every other kind within disease areas: (column, level)
+WITHIN_AREA = [("location", "secreted"), ("location", "cell_surface"), ("family", "ligand"), ("family", "gpcr")]
+
+
+def area_ratio(s: pd.DataFrame, picked: np.ndarray) -> float:
+    """Mantel-Haenszel risk ratio of a not-causal stop for programs on the picked kind of target against every other
+    program with a known target of that axis, stratified by disease area."""
+    num = den = 0.0
+    for _, x in s.assign(picked=picked).groupby("bio_area"):
+        a, b = x[x.picked], x[~x.picked]
+        if len(a) and len(b):
+            num += a.not_causal.sum() * len(b) / len(x)
+            den += b.not_causal.sum() * len(a) / len(x)
+    return num / den if den else float("nan")
+
+
+def within_area(s: pd.DataFrame, rng: np.random.Generator) -> dict:
+    """For each of WITHIN_AREA, the share of its programs stopped because the target was not causal, the share of the
+    others, and the risk ratio within disease areas (area_ratio) with a 95% interval from resampling drugs, since the
+    programs of one drug are not independent."""
+    out = {}
+    for col, level in WITHIN_AREA:
+        x = s[~s[col].isin(["none", "multiple", "unknown"])].assign(not_causal=lambda d: d.fate.eq("not_causal"))
+        x = x.reset_index(drop=True)
+        rows = x.groupby("moiety_id").indices
+        drugs = np.array(list(rows))
+        boot = []
+        for _ in range(N_BOOT):
+            idx = np.concatenate([rows[m] for m in rng.choice(drugs, len(drugs))])
+            b = x.iloc[idx]
+            boot.append(area_ratio(b, b[col].eq(level).to_numpy()))
+        lo, hi = np.nanpercentile(boot, [2.5, 97.5])
+        picked = x[col].eq(level)
+        out[f"{col}:{level}"] = {"programs": int(picked.sum()), "not_causal": float(x[picked].not_causal.mean()),
+                                 "others": int((~picked).sum()),
+                                 "others_not_causal": float(x[~picked].not_causal.mean()),
+                                 "rr_within_area": area_ratio(x, picked.to_numpy()), "lo": float(lo), "hi": float(hi)}
+    return out
+
+
 def rows() -> list[tuple[float, str | None, str | None, str]]:
     """(y, column, level, label) down the shared rows of panels a and b: every program first (column None, level
     "all"), then each of AXES under its heading (level None)."""
@@ -404,6 +446,7 @@ def main() -> None:
                                            ("10_to_30", g.driver & g.max_sample_share.between(0.1, 0.3,
                                                                                                inclusive="left")),
                                            ("30_plus", g.driver & g.max_sample_share.ge(0.3)))}
+    n["within_area"] = within_area(s, np.random.default_rng(SEED))
     n["g2p"] = g2p_agreement()
     with open(os.path.join(OUT, "numbers.json"), "w") as f:
         json.dump(n, f, indent=1)
