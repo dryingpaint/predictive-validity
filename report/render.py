@@ -37,7 +37,9 @@ def pct(x, digits=1):
 FORMATS = {"": str, "pct": pct, "pct0": lambda v: pct(v, 0), "int": lambda v: f"{int(v):,}",
            "x2": "{:.2f}".format, "x3": "{:.3f}".format, "p": lambda v: p_value(v),
            "reduction": lambda rr: pct(1 - rr, 0),  # a risk ratio below 1 as the share fewer
-           "inverse": lambda share: f"{1 / share:.0f}"}  # a share as "one in N"
+           "inverse": lambda share: f"{1 / share:.0f}",  # a share as "one in N"
+           "years": lambda v: f"{v[0]}–{v[1]}",  # a [first, last] window
+           "year": lambda v: str(v)[:4]}  # the year of a date
 def ci(lo, hi, digits=1):
     return "" if pd.isna(lo) else f" ({100 * lo:.{digits}f}–{100 * hi:.{digits}f})"
 

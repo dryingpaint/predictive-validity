@@ -3,6 +3,8 @@ cause the disease, and the group that made it.
 
     python -m pipeline.gene_discovery trace    # LLM with web search: the first report of every pair -> llm_decision
     python -m pipeline.gene_discovery verify   # PubMed record of each cited paper; the table -> preclin.gene_discovery
+    python -m pipeline.gene_discovery recheck  # LLM with web search: each pair traced at medium or low confidence
+                                               #   searched again for an earlier report; run verify again after it
     python -m pipeline.gene_discovery repair   # LLM with web search: the PubMed record of each pair verify left
                                                #   unresolved; run verify again after it
     python -m pipeline.gene_discovery institutions  # LLM: each institution's standard name, merged within each
@@ -96,6 +98,31 @@ TASK = llm.Task(name="gene_discovery_source", prompt_version="v1", schema_versio
                 render=render, validate=validate, subject_type="gene_disease", model="claude-opus-5-5",
                 effort="medium", max_tokens=12000, tools=TOOLS)
 METHOD = "gene_discovery_source@v1"
+
+
+RECHECK_SYSTEM = SYSTEM.replace("Use at most a handful of searches.", """An earlier search named the paper below as the first report but was not sure of it. Check it: search for any earlier paper that identified the gene as the cause (OMIM's earliest allelic variant reference, GeneReviews' molecular genetics section, the named paper's own introduction and the reviews that cite it), and confirm the named paper only when nothing earlier is found. Use up to ten searches.""")
+RECHECK_TOOLS = [{"type": "web_search_20260209", "name": "web_search", "max_uses": 10}]
+
+
+def render_recheck(p: dict) -> str:
+    e = p["earlier"]
+    return (render(p) + f"\nNamed as the first report ({e['confidence']} confidence): {e['title']} ({e['year']}), "
+            f"PMID {e['pmid'] or 'none'}, {e['institution']}, {e['country']}.\nWhy: {e['evidence']}")
+
+
+RECHECK_TASK = llm.Task(name="gene_discovery_recheck", prompt_version="v1", schema_version="v1",
+                        system=RECHECK_SYSTEM, schema=SCHEMA, render=render_recheck, validate=validate,
+                        subject_type="gene_disease", model="claude-opus-5-5", effort="high", max_tokens=16000,
+                        tools=RECHECK_TOOLS)
+
+
+def traced() -> dict[str, tuple[int, dict]]:
+    """Each traced pair's answer, key -> (llm_decision_id, output): the recheck's where one was made, else the trace's."""
+    out = {}
+    for task in (TASK, RECHECK_TASK):
+        d = llm.latest_decisions(task.name, task.prompt_version)
+        out.update({k: (i, o) for k, i, o in zip(d.key, d.llm_decision_id, d.parsed_output)})
+    return out
 
 
 REPAIR_SYSTEM = """You find a paper's record in PubMed. You are given a gene, a disease and a paper that was named as the first report that the gene causes the disease, with a PubMed ID that may be wrong and a title that may be paraphrased. Search PubMed for the paper and return its PubMed ID and its title exactly as PubMed gives it. If the named paper is not in PubMed but another paper in PubMed is the first report, return that one; if none can be found, return pmid "" and title ""."""
@@ -299,11 +326,10 @@ def gene_names() -> dict[str, set[str]]:
 
 
 def verify(_args) -> None:
-    """preclin.gene_discovery from the latest decisions: each traced pair with its paper resolved in PubMed (resolve),
-    and each broader pair with the answer of the subtype it inherits from."""
+    """preclin.gene_discovery from the latest decisions (traced): each traced pair with its paper resolved in PubMed
+    (resolve), and each broader pair with the answer of the subtype it inherits from."""
     p = pairs()
-    d = llm.latest_decisions(TASK.name, TASK.prompt_version)
-    dec = {k: (i, o) for k, i, o in zip(d.key, d.llm_decision_id, d.parsed_output)}
+    dec = traced()
     names = gene_names()
     found = resolve(dec, names)
     standard = institution_names()
@@ -333,6 +359,26 @@ def verify(_args) -> None:
           f"gene_named={dict(Counter(r[6] for r in rows))}")
 
 
+def recheck(_args) -> None:
+    """Search again for an earlier report of each pair the trace answered at medium or low confidence (RECHECK_TASK)."""
+    p = pairs()
+    own = p[p.inherited_from.isna()].set_index(p[p.inherited_from.isna()].apply(
+        lambda r: key(r.mondo_id, r.symbol), axis=1))
+    d = llm.latest_decisions(TASK.name, TASK.prompt_version)
+    items = {k: {"mondo_id": own.mondo_id[k], "symbol": own.symbol[k], "disease": own.label[k],
+                 **({"definition": own.definition[k]} if isinstance(own.definition[k], str) else {}), "earlier": o}
+             for k, o in zip(d.key, d.parsed_output) if k in own.index and o["confidence"] != "high"}
+    with llm.connect() as conn, conn.cursor() as cur:
+        llm.record_method(cur, "gene_discovery_recheck@v1", "First report of each inherited disease's gene, searched "
+                          "again where the trace was not sure", RECHECK_SYSTEM, [METHOD, "web search"],
+                          {"task": RECHECK_TASK.name, "model": RECHECK_TASK.model, "effort": RECHECK_TASK.effort,
+                           "tools": RECHECK_TOOLS})
+        conn.commit()
+    decided = llm.decisions(llm.run(RECHECK_TASK, items))
+    print(f"rechecked={len(items)} decided={len(decided)} "
+          f"confidence={dict(Counter(o['confidence'] for _, _, o in decided))}")
+
+
 def repair(_args) -> None:
     """Ask again for the PubMed record of each traced pair verify left unresolved (REPAIR_TASK)."""
     g = frame.query("""SELECT d.mondo_id, d.symbol, d.year, d.title, d.traced_pmid, t.label
@@ -353,8 +399,7 @@ def institution_key(institution: str, country: str) -> str:
 def institutions(_args) -> None:
     """The standard name of every traced institution (INSTITUTION_TASK), then the names of each country merged where
     they are one institution (MERGE_TASK); verify writes them to institution_name."""
-    d = llm.latest_decisions(TASK.name, TASK.prompt_version)
-    pairs_ = {(o["institution"], o["country"]) for o in d.parsed_output}
+    pairs_ = {(o["institution"], o["country"]) for _, o in traced().values()}
     items = {institution_key(i, c): {"institution": i, "country": c} for i, c in pairs_}
     std = {k: o["name"] for k, _, o in llm.decisions(llm.run(INSTITUTION_TASK, items))}
     by_country = {}
@@ -392,6 +437,7 @@ def main() -> None:
     sub = ap.add_subparsers(required=True)
     sub.add_parser("trace").set_defaults(fn=trace)
     sub.add_parser("verify").set_defaults(fn=verify)
+    sub.add_parser("recheck").set_defaults(fn=recheck)
     sub.add_parser("repair").set_defaults(fn=repair)
     sub.add_parser("institutions").set_defaults(fn=institutions)
     sub.add_parser("summary").set_defaults(fn=summary)

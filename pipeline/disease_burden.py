@@ -5,6 +5,8 @@
                                                  #   -> one GHE cause
                                                  #   (task disease_ghe_cause; decisions only, read by
                                                  #   report.disease_burden)
+    python -m pipeline.disease_burden replace    # LLM: the diseases classify placed under no cause, placed again
+                                                 #   with SYNDROME_RULE (task disease_ghe_cause v2)
     python -m pipeline.disease_burden share      # LLM: per GHE cause, the share of its DALYs each of its distinct
                                                  #   diseases carries (task ghe_cause_share)
 
@@ -41,12 +43,16 @@ def causes() -> pd.DataFrame:
     return pd.read_csv(GHE_FILE)
 
 
-def system(c: pd.DataFrame) -> str:
+# The rule of the second pass (replace), for the diseases the first placed under no cause
+SYNDROME_RULE = """ A disease that affects several organs is not a grouping that spans several causes: an inherited or congenital syndrome goes under its main organ's cause, else under Other congenital anomalies (Other chromosomal anomalies for a chromosomal disorder); a rare disease of a group with no cause of its own goes under that group's "Other ..." cause. Choose {NONE} only for a symptom, sign, procedure, state or grouping as above."""
+
+
+def system(c: pd.DataFrame, second: bool = False) -> str:
     listing = "\n".join(f"{r.code}: {r.cause} ({r.group})" if isinstance(r.group, str) else f"{r.code}: {r.cause}"
                         for r in c.itertuples())
     return f"""You place a human disease under the cause of the WHO Global Health Estimates (GHE) whose burden it is part of, for a study weighting drug development by disease burden.
 
-Choose the one GHE cause below that counts this disease's burden: the cause the disease is, is a subtype or form of, or is a complication counted under (diabetic retinopathy under diabetes mellitus; HER2-positive breast carcinoma under breast cancer; myocardial infarction under ischaemic heart disease; a rare inherited anaemia under other haemoglobinopathies and haemolytic anaemias). Use an "Other ..." cause for a disease of that group with no cause of its own. Choose {NONE} when GHE counts the disease under no cause: a symptom or sign, a procedure or its complication, a state counted through the diseases it causes (obesity, hypercholesterolaemia, hypertension), a disease grouping that spans several causes, or a disease outside human health.
+Choose the one GHE cause below that counts this disease's burden: the cause the disease is, is a subtype or form of, or is a complication counted under (diabetic retinopathy under diabetes mellitus; HER2-positive breast carcinoma under breast cancer; myocardial infarction under ischaemic heart disease; a rare inherited anaemia under other haemoglobinopathies and haemolytic anaemias). Use an "Other ..." cause for a disease of that group with no cause of its own. Choose {NONE} when GHE counts the disease under no cause: a symptom or sign, a procedure or its complication, a state counted through the diseases it causes (obesity, hypercholesterolaemia, hypertension), a disease grouping that spans several causes, or a disease outside human health.{SYNDROME_RULE.format(NONE=NONE) if second else ""}
 
 GHE causes (code: cause (group)):
 {listing}
@@ -66,9 +72,10 @@ def check(codes: set[int]):
     return validate
 
 
-def task() -> llm.Task:
+def task(second: bool = False) -> llm.Task:
     c = causes()
-    return llm.Task(name="disease_ghe_cause", prompt_version="v1", schema_version="v1", system=system(c),
+    return llm.Task(name="disease_ghe_cause", prompt_version="v2" if second else "v1", schema_version="v1",
+                    system=system(c, second),
                     schema={"type": "object", "additionalProperties": False, "required": ["code", "reason"],
                             "properties": {"code": {"type": "integer"}, "reason": {"type": "string"}}},
                     render=render, subject_type="mondo_disease", validate=check(set(c.code)),
@@ -82,10 +89,18 @@ DISEASES_SQL = """SELECT o.term_id AS mondo_id, o.label, left(o.definition, 400)
                         OR EXISTS (SELECT 1 FROM preclin.dev_program p WHERE p.mondo_id = o.term_id))"""
 
 
+TERMS_SQL = """SELECT term_id AS mondo_id, label, left(definition, 400) AS definition FROM preclin.ontology_term
+               WHERE ontology = 'MONDO' AND term_id = ANY(%s)"""
+
+
 def cause_of() -> pd.DataFrame:
-    """The latest decision per MONDO disease: mondo_id, code (NONE for no cause)."""
-    d = llm.latest_decisions("disease_ghe_cause", "v1")
-    return pd.DataFrame({"mondo_id": d.key, "code": [o["code"] for o in d.parsed_output]})
+    """The latest decision per MONDO disease: mondo_id, code (NONE for no cause); the second pass's (replace) where it
+    re-placed a disease."""
+    code = {}
+    for version in ("v1", "v2"):
+        d = llm.latest_decisions("disease_ghe_cause", version)
+        code.update({k: o["code"] for k, o in zip(d.key, d.parsed_output)})
+    return pd.DataFrame({"mondo_id": list(code), "code": list(code.values())})
 
 
 def classify(_args) -> None:
@@ -105,6 +120,24 @@ def classify(_args) -> None:
     named = {r.code: r.cause for r in causes().itertuples()} | {NONE: "none"}
     print(f"items={len(items)} decided={len(decided)}")
     print(dict(Counter(named[o["code"]] for _, _, o in decided).most_common(25)))
+
+
+def replace(_args) -> None:
+    """Place again, with SYNDROME_RULE, every disease the first pass placed under no cause."""
+    t = task(second=True)
+    first = llm.latest_decisions("disease_ghe_cause", "v1")
+    ids = [k for k, o in zip(first.key, first.parsed_output) if o["code"] == NONE]
+    d = frame.query(TERMS_SQL, (ids,))
+    items = {m: {"mondo_id": m, "disease": label, **({"definition": df} if isinstance(df, str) and df else {})}
+             for m, label, df in zip(d.mondo_id, d.label, d.definition)}
+    run_id = llm.run(t, items)
+    decided = llm.decisions(run_id)
+    with llm.connect() as conn, conn.cursor() as cur:
+        llm.record_method(cur, "disease_ghe_cause@v2", "The GHE cause of each disease the first pass placed under no "
+                          "cause, with the syndrome rule", t.system, ["disease_ghe_cause@v1", GHE_FILE],
+                          {"task": t.name, "model": t.model, "run": str(run_id)})
+        conn.commit()
+    print(f"items={len(items)} decided={len(decided)} still_none={sum(o['code'] == NONE for _, _, o in decided)}")
 
 
 SHARE_SYSTEM = """You estimate how the disease burden (DALYs) of a WHO Global Health Estimates cause divides among the diseases placed under it, for a study weighting diseases by burden.
@@ -195,6 +228,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="command", required=True)
     sub.add_parser("classify").set_defaults(fn=classify)
+    sub.add_parser("replace").set_defaults(fn=replace)
     sub.add_parser("share").set_defaults(fn=share)
     a = ap.parse_args()
     a.fn(a)
