@@ -10,10 +10,12 @@ entry. Ratios are adjusted for disease area, period and entry phase, and errors 
 
 Novelty of a program's setting, each as of its entry date, with the disease taken as the program's MONDO term, its
 subtypes and every term at least CLOSE similar (report.section3.Neighbourhood):
-- no_approved_drug: no FDA-approved program (report.section1.approval_dates) on the disease before entry, so no
-  regulator has yet accepted an endpoint, a disease stage or a trial design for it;
-- few_prior_trials: fewer than FEW_TRIALS industry Phase 2 or 3 trials of other entities on the disease started
-  before entry, the experience of sites, investigators and endpoints the program can draw on;
+- new_disease: the disease is new to drug development, as the two signs of it overlap: no drug approved for it before
+  entry modifies it (pipeline.drug_effect: an approved program on the disease read as disease_modifying, dated by
+  report.section1.approval_dates), so no regulator has yet accepted an endpoint, a disease stage or a trial design
+  for changing its course; or fewer than FEW_TRIALS industry Phase 2 or 3 trials of other entities on the disease
+  started before entry, the experience of sites, investigators and endpoints the program can draw on. Both signs
+  are kept beside it (no_modifying_drug, few_prior_trials);
 - new_modality: fewer than FEW_APPROVALS entities of the program's modality FDA-approved before entry;
 - first_in_class: no FDA-approved entity on any of the drug's primary targets before entry (precedent 0).
 The disease's class (preclin.disease_class) is kept beside them but is not a setting: an inherited disease's cause
@@ -45,6 +47,7 @@ import numpy as np
 import pandas as pd
 import statsmodels.api as sm
 
+from pipeline.drug_effect import effects
 from report import frame
 from report.evidence_lines import build, us
 from report.section1 import approval_dates, own_trials
@@ -53,7 +56,7 @@ from report.section3 import CLOSE, COVARS, coef, design, jsonable, neighbourhood
 OUT = os.path.join(frame.REPO, "report", "output", "genetic_effort")
 FEW_TRIALS = 5  # industry Phase 2/3 trials on the disease before entry below which it is a new setting for trials
 FEW_APPROVALS = 5  # FDA-approved entities of a modality before entry below which the modality is new
-NOVELTY = ("no_approved_drug", "few_prior_trials", "new_modality", "first_in_class")
+NOVELTY = ("new_disease", "new_modality", "first_in_class")
 EFFORT = ("trials", "patients", "patient_years", "cost")
 # Average cost of a US study, million 2013 dollars, by phase and therapeutic area (ASPE 2014 Table 1)
 STUDY_COST = {"anti_infective": (14.2, 22.8), "cardiovascular": (7.0, 25.2), "cns": (13.9, 19.2),
@@ -106,7 +109,8 @@ def dated(keyed: pd.DataFrame, key: str, date: str, cols: tuple[str, ...] = ()) 
 def novelty(d: pd.DataFrame, progs: pd.DataFrame, trials: pd.DataFrame) -> pd.DataFrame:
     """The NOVELTY columns of each entry of d."""
     p = progs.set_index("program_id")
-    appr = approval_dates(p, p.approved.eq("yes")).rename("approved_on").reset_index()
+    modifying = p.index.isin(effects()[lambda e: e.eq("disease_modifying")].index)
+    appr = approval_dates(p, p.approved.eq("yes") & modifying).rename("approved_on").reset_index()
     appr = appr.assign(mondo_id=appr.program_id.map(p.mondo_id), moiety_id=appr.program_id.map(p.moiety_id))
     approvals = dated(appr, "mondo_id", "approved_on", ("moiety_id",))
 
@@ -124,18 +128,19 @@ def novelty(d: pd.DataFrame, progs: pd.DataFrame, trials: pd.DataFrame) -> pd.Da
     for r in d.itertuples():
         entry = np.datetime64(pd.Timestamp(r.entry))
         near = terms.get(r.mondo_id, frozenset())
-        approved_before = any(((on < entry) & (m != r.moiety_id)).any()
+        modifying_before = any(((on < entry) & (m != r.moiety_id)).any()
                               for on, m in (approvals[x] for x in near if x in approvals))
         prior = {n for on, m, nct in (disease_trials[x] for x in near if x in disease_trials)
                  for n in nct[(on < entry) & (m != r.moiety_id)]}
         mod = modality_approvals.get(r.modality)
-        rows.append({"no_approved_drug": float(not approved_before), "prior_trials": len(prior),
+        rows.append({"no_modifying_drug": float(not modifying_before), "prior_trials": len(prior),
                      "few_prior_trials": float(len(prior) < FEW_TRIALS),
                      "modality_approvals": int((mod[0] < entry).sum()) if mod else 0,
                      "first_in_class": float(r.precedent == 0) if pd.notna(r.precedent) else np.nan,
                      "disease_class": classes.get(r.mondo_id)})
     n = pd.DataFrame(rows, index=d.index)
     n["new_modality"] = (n.modality_approvals < FEW_APPROVALS).astype(float)
+    n["new_disease"] = (n.no_modifying_drug.eq(1) | n.few_prior_trials.eq(1)).astype(float)
     return n
 
 
@@ -224,7 +229,8 @@ def main(d: pd.DataFrame | None = None) -> None:
     os.makedirs(OUT, exist_ok=True)
     d = cohort() if d is None else d
     keep = ["program_id", "moiety_id", "mondo_id", "phase", "entry_date", "entry_year", "era", "bio_area", "modality",
-            "target", "genetic", "approved", "prior_trials", "modality_approvals", "disease_class", *NOVELTY, *EFFORT]
+            "target", "genetic", "approved", "prior_trials", "modality_approvals", "disease_class", "no_modifying_drug",
+            "few_prior_trials", *NOVELTY, *EFFORT]
     d[keep].to_csv(os.path.join(OUT, "programs.csv"), index=False)
     novelty_table(d).to_csv(os.path.join(OUT, "novelty.csv"), index=False)
     effort_table(d).to_csv(os.path.join(OUT, "effort.csv"), index=False)
