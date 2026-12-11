@@ -262,7 +262,8 @@ def g2p_agreement() -> dict:
 SEED = 20261211
 N_BOOT = 1000
 # The kinds of target whose not-causal stops are compared with every other kind within disease areas: (column, level)
-WITHIN_AREA = [("location", "secreted"), ("location", "cell_surface"), ("family", "ligand"), ("family", "gpcr")]
+WITHIN_AREA = [("location", "secreted"), ("location", "cell_surface"), ("family", "ligand"), ("family", "gpcr"),
+               ("constraint", "strong")]
 
 
 def area_ratio(s: pd.DataFrame, picked: np.ndarray) -> float:
