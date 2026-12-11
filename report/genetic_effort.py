@@ -24,7 +24,11 @@ trials (report.section1.own_trials), each trial split equally among the programs
 trial's enrolment where the registry gives it as actual (preclin.ctgov_study.enrollment_type ACTUAL); patient_years
 multiplies that enrolment by the trial's length, start to study completion. A trial whose enrolment is planned, or
 whose type or dates are unknown, adds a trial but no patients or patient-years. Phase 1 is left out: a Phase 1 trial
-is mostly a healthy-volunteer or basket study of the drug, not of one program.
+is mostly a healthy-volunteer or basket study of the drug, not of one program. cost prices each trial at the average
+cost of a US study of its phase in its therapeutic area (STUDY_COST: ASPE, Examination of Clinical Trial Costs and
+Barriers for Drug Development, 2014, Table 1; Sertkaya et al. 2016, Clin Trials 13:117), the program's disease area
+read as the nearest of those areas (COST_AREA) and an area with none as their mean; it is a trial count weighted by
+what a typical trial of that kind costs, in 2013 dollars, not what a given trial cost.
 
 Writes report/output/genetic_effort/: programs.csv (every cohort program with its genetics, novelty and effort),
 novelty.csv (share of supported and unsupported programs in each novel setting, with the adjusted risk ratio),
@@ -50,7 +54,18 @@ OUT = os.path.join(frame.REPO, "report", "output", "genetic_effort")
 FEW_TRIALS = 5  # industry Phase 2/3 trials on the disease before entry below which it is a new setting for trials
 FEW_APPROVALS = 5  # FDA-approved entities of a modality before entry below which the modality is new
 NOVELTY = ("no_approved_drug", "few_prior_trials", "new_modality", "first_in_class")
-EFFORT = ("trials", "patients", "patient_years")
+EFFORT = ("trials", "patients", "patient_years", "cost")
+# Average cost of a US study, million 2013 dollars, by phase and therapeutic area (ASPE 2014 Table 1)
+STUDY_COST = {"anti_infective": (14.2, 22.8), "cardiovascular": (7.0, 25.2), "cns": (13.9, 19.2),
+              "dermatology": (8.9, 11.5), "endocrine": (12.1, 17.0), "gastrointestinal": (15.8, 14.5),
+              "genitourinary": (14.6, 17.5), "hematology": (19.6, 15.0), "immunomodulation": (16.0, 11.9),
+              "oncology": (11.2, 22.1), "ophthalmology": (13.8, 30.7), "pain": (17.0, 52.9),
+              "respiratory": (12.2, 23.1)}
+COST_AREA = {"oncology": "oncology", "neurology": "cns", "psychiatry": "cns", "autoimmune": "immunomodulation",
+             "allergy": "immunomodulation", "ophthalmology": "ophthalmology", "respiratory": "respiratory",
+             "gastroenterology": "gastrointestinal", "endocrine": "endocrine", "metabolic": "endocrine",
+             "cardiovascular": "cardiovascular", "hematology": "hematology", "infectious_disease": "anti_infective",
+             "urology": "genitourinary"}
 # Effort models leave out modality and novelty of the target, which are among the settings compared
 EFFORT_COVARS = ("bio_area", "era", "phase")
 
@@ -62,13 +77,18 @@ def enrolment() -> pd.DataFrame:
 
 
 def effort(progs: pd.DataFrame, trials: pd.DataFrame, enrol: pd.DataFrame) -> pd.DataFrame:
-    """Per (program_id, phase): own industry trials, patients and patient-years, each trial split among its programs."""
+    """Per (program_id, phase): own industry trials, patients, patient-years and cost, each trial split among its
+    programs."""
     t = trials[own_trials(progs, trials) & trials.industry].drop_duplicates(["program_id", "nct_id", "phase"])
     t = t.merge(enrol, on="nct_id", how="left")
     share = 1.0 / t.groupby("nct_id").program_id.transform("nunique")
     years = ((pd.to_datetime(t.completion_date) - pd.to_datetime(t.start_date)).dt.days / 365.25).clip(lower=0)
+    mean = {ph: float(np.mean([c[ph - 2] for c in STUDY_COST.values()])) for ph in (2, 3)}
+    area = t.program_id.map(progs.set_index("program_id").bio_area).map(COST_AREA)
+    price = [STUDY_COST[a][ph - 2] if isinstance(a, str) else mean[ph] if ph in mean else 0.0
+             for a, ph in zip(area, t.phase)]
     t = t.assign(trials=share, patients=t.enrollment.fillna(0) * share,
-                 patient_years=(t.enrollment * years).fillna(0) * share)
+                 patient_years=(t.enrollment * years).fillna(0) * share, cost=np.array(price) * share)
     return t.groupby(["program_id", "phase"])[list(EFFORT)].sum().reset_index()
 
 
