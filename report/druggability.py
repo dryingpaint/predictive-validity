@@ -6,7 +6,7 @@ drug targets.
 Reads preclin.protein_class (pipeline.protein_class), gnomAD constraint (public.gene_constraint), preclin.cancer_driver,
 preclin.gene_disease_mechanism (pipeline.targets mechanism), the primary targets of every program
 (preclin.moiety_target), the Phase 2 cohort of report/output/section1 phase_cohort_rows.csv, the traced stops of
-report/output/stop_causes programs.csv with their failure modes (report.engaged_modes), and the disease landscape of
+report/output/stop_causes programs.csv with their failure modes (report.engaged_modes), and the distinct diseases of
 report.gene_discovery. Writes report/output/druggability/: genes.csv (each protein-coding gene's family, location and
 LOEUF band, DALYs, whether it causes disease and how, and whether it is a drug target), programs.csv (each Phase 2
 program's fate and target), diseases.csv, numbers.json, the figure and the mechanism figure (PNG, SVG, PDF, values).
@@ -44,7 +44,7 @@ from pipeline.stops import keys
 from report.disease_burden import dalys_of, distinct_of, distinct_terms
 from report.engaged_modes import engaged_modes
 from report.figures import styled
-from report.gene_discovery import GENE_FOUND, landscape, wilson
+from report.gene_discovery import GENE_FOUND, table, wilson
 
 OUT = os.path.join(frame.REPO, "report", "output", "druggability")
 STOPS = os.path.join(frame.REPO, "report", "output", "stop_causes", "programs.csv")
@@ -113,11 +113,11 @@ AXES = [("Protein family", "family", FAMILIES), ("Location", "location", LOCATIO
         ("Mutation tolerance (LOEUF)", "constraint", CONSTRAINTS)]
 # What became of a program that entered Phase 2, in the order and colours of panel b; a stop's cause as Fig. 1 shows it
 FATES = {"approved": ("Approved", journal.GREEN),
-         "not_causal": ("Stopped, target not causal", journal.VERMILION),
-         "efficacy": ("Stopped, other efficacy", journal.EFFICACY_PARTS["trial_design"]),
-         "safety": ("Stopped, safety", journal.PURPLE),
-         "business": ("Stopped, sponsor decision", journal.BLUE),
-         "operational": ("Stopped, operational or unknown", journal.SKY),
+         "not_causal": ("Stopped, target not causal", journal.EFFICACY[0]),
+         "efficacy": ("Stopped, other efficacy", journal.EFFICACY[2]),
+         "safety": ("Stopped, safety", journal.CAUSES["safety"]),
+         "business": ("Stopped, sponsor decision", journal.CAUSES["sponsor_decision"]),
+         "operational": ("Stopped, operational or unknown", journal.CAUSES["operational"]),
          "running": ("Still running or unresolved", journal.LIGHT)}
 SHOWN_FATE = {"efficacy": "efficacy", "safety": "safety", "sponsor_decision": "business",
               "positive_not_advanced": "business", "operational": "operational", "unknown": "operational"}
@@ -228,14 +228,17 @@ def programs(g: pd.DataFrame) -> pd.DataFrame:
 
 
 def diseases(c: pd.DataFrame) -> pd.DataFrame:
-    """The Mendelian diseases with their gene found (report.gene_discovery landscape) with their curated genes and
-    mechanism. A disease whose class says its gene is found but that has no gene in the curated lists has genes 0."""
+    """The distinct Mendelian diseases with their gene found (report.gene_discovery table) with their curated genes and
+    mechanism, each curated gene-disease pair counted for the distinct disease its disease folds into (distinct_of).
+    A disease whose class says its gene is found but that has no gene in the curated lists has genes 0."""
     pairs = frame.query(PAIRS_SQL, (list(CLASSES),))
     mech = pairs.merge(frame.query(HGNC_SQL), on="symbol").merge(frame.query(MECHANISM_SQL),
                                                                   on=["ensembl_id", "mondo_id"])
-    by = mech.groupby("mondo_id").risk_mechanism.agg(lambda s: disease_mechanism(set(s)))
+    to = distinct_of(set(pairs.mondo_id), set(c.mondo_id), frame.query(DESCENDANTS_SQL))
+    pairs, mech = pairs.assign(disease=pairs.mondo_id.map(to)), mech.assign(disease=mech.mondo_id.map(to))
+    by = mech.groupby("disease").risk_mechanism.agg(lambda s: disease_mechanism(set(s)))
     d = c[c["class"].isin(GENE_FOUND)]
-    return d.assign(genes=d.mondo_id.map(pairs.groupby("mondo_id").symbol.nunique()).fillna(0).astype(int),
+    return d.assign(genes=d.mondo_id.map(pairs.groupby("disease").symbol.nunique()).fillna(0).astype(int),
                     mechanism=d.mondo_id.map(by).fillna("unknown"))
 
 
@@ -376,7 +379,7 @@ def main() -> None:
     os.makedirs(OUT, exist_ok=True)
     g = genes()
     s = programs(g)
-    d = diseases(landscape())
+    d = diseases(table())
     g.to_csv(os.path.join(OUT, "genes.csv"), index=False)
     s.to_csv(os.path.join(OUT, "programs.csv"), index=False)
     d.to_csv(os.path.join(OUT, "diseases.csv"), index=False)
