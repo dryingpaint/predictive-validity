@@ -11,12 +11,13 @@ report.gene_discovery. Writes report/output/druggability/: genes.csv (each prote
 LOEUF band, DALYs, whether it causes disease and how, and whether it is a drug target), programs.csv (each Phase 2
 program's fate and target), diseases.csv, numbers.json, the figure and the mechanism figure (PNG, SVG, PDF, values).
 
-(a) How over- or under-represented each protein family, location and LOEUF band is among the targets of drug
-programs, against among the genes that cause disease (Mendelian disease genes and IntOGen cancer drivers,
-preclin.cancer_driver): the ratio of the two shares. (b) What became of every program that entered Phase 2 in the
-Section 1 window (approved, stopped by cause, or still running), for all programs and by the kind of target. (c) The
-share of the genes that cause disease that are a drug program's target, and an approved drug's, by how their
-disease-causing mutations act. numbers.json also holds the Mendelian diseases with one known gene tried and approved
+(a) How over- or under-represented each kind of gene (AXES: family, location, pocket, disorder, expression, burden,
+how its disease-causing variants act, mutation tolerance) is among the targets of drug programs, against among the
+genes that cause disease (Mendelian disease genes and IntOGen cancer drivers, preclin.cancer_driver): the ratio of the
+two shares, each among the genes with a level on that axis. (b) What became of every program that entered Phase 2 in
+the Section 1 window (approved, stopped by cause, or still running), for all programs and by the kind of its target. A
+program's target is labelled by how the gene's variants act in the diseases they cause, which need not be the disease
+the program is for. numbers.json also holds the Mendelian diseases with one known gene tried and approved
 by mechanism. The mechanism figure: the share of the Mendelian diseases with their gene found that a drug program,
 and an FDA-approved drug, has reached (the disease or a subtype), by how the disease's genes act (disease_mechanism),
 with Wilson 95% intervals. Family and location are read
@@ -99,12 +100,16 @@ BURDEN_BANDS = [(1e4, "under_10k", "Under 10,000 DALYs"), (1e5, "10k", "10,000-1
 # disease (SCNN1A into COPD, LRRK2 into Parkinson's disease) would otherwise carry that disease's whole burden
 INHERITED = ("monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown", "chromosomal")
 labels = lambda bands: {k: lab for _, k, lab in bands}
+# How a disease gene's disease-causing mutations act (genes() mechanism)
+GENE_MECHANISMS = {"gain_of_function": "Gain of function", "dominant_negative": "Dominant negative",
+                   "loss_of_function": "Loss of function", "mixed": "Acts both ways"}
 AXES = [("Protein family", "family", FAMILIES), ("Location", "location", LOCATIONS),
         ("Binding pocket (AlphaFold)", "pocket", labels(POCKET_BANDS)),
         ("Disorder (AlphaFold)", "disorder", labels(DISORDER_BANDS)),
         ("Expression level (highest tissue)", "level", labels(LEVEL_BANDS)),
         ("Expression across tissues", "breadth", BREADTH),
         ("Burden (Mendelian genes)", "burden", labels(BURDEN_BANDS)),
+        ("How the gene's variants act", "mechanism", GENE_MECHANISMS),
         ("Mutation tolerance (LOEUF)", "constraint", CONSTRAINTS)]
 # What became of a program that entered Phase 2, in the order and colours of panel b; a stop's cause as Fig. 1 shows it
 FATES = {"approved": ("Approved", journal.GREEN),
@@ -181,7 +186,7 @@ def genes() -> pd.DataFrame:
     acts = [{m for m in (mm, DRIVER_MECHANISM.get(r)) if isinstance(m, str)}
             for mm, r in zip(g.mendelian_mechanism, g.driver_role)]
     return g.assign(disease_gene=g.mendelian | g.driver,
-                    mechanism=[disease_mechanism(a) if a else None for a in acts])
+                    mechanism=[disease_mechanism(a) if a else "unknown" for a in acts])
 
 
 def programs(g: pd.DataFrame) -> pd.DataFrame:
@@ -251,11 +256,6 @@ def g2p_agreement() -> dict:
             "crosstab": pd.crosstab(m.g2p, m.risk_mechanism).to_dict()}
 
 
-# The rows of panel c: disease genes by how their disease-causing mutations act (genes() mechanism)
-GENE_MECHANISMS = {"gain_of_function": "Gain of function", "dominant_negative": "Dominant negative",
-                   "loss_of_function": "Loss of function", "mixed": "Acts both ways"}
-
-
 def rows() -> list[tuple[float, str | None, str | None, str]]:
     """(y, column, level, label) down the shared rows of panels a and b: every program first (column None, level
     "all"), then each of AXES under its heading (level None)."""
@@ -282,10 +282,9 @@ def label_rows(ax, layout) -> None:
 @styled
 def figure(g: pd.DataFrame, s: pd.DataFrame) -> None:
     fig = plt.figure(figsize=(journal.DOUBLE, journal.MAX_HEIGHT))
-    a = fig.add_axes((0.22, 0.3, 0.28, 0.69))
-    b = fig.add_axes((0.54, 0.3, 0.38, 0.69), sharey=a)
-    c = fig.add_axes((0.22, 0.04, 0.48, 0.13))
-    for x, y, letter in ((0.005, 0.997, "a"), (0.52, 0.997, "b"), (0.005, 0.2, "c")):
+    a = fig.add_axes((0.22, 0.12, 0.28, 0.87))
+    b = fig.add_axes((0.54, 0.12, 0.38, 0.87), sharey=a)
+    for x, y, letter in ((0.005, 0.997, "a"), (0.52, 0.997, "b")):
         fig.text(x, y, letter, fontsize=journal.PANEL, fontweight="bold", va="top")
     layout = rows()
     values = []
@@ -340,29 +339,6 @@ def figure(g: pd.DataFrame, s: pd.DataFrame) -> None:
     b.tick_params(axis="y", labelleft=False, length=0)
     b.spines["left"].set_visible(False)
     a.set_ylim(layout[-1][0] - 0.6, layout[0][0] + 0.6)
-
-    # (c) the genes that cause disease that are a drug target, and the target of an approved drug, by how their
-    # disease-causing mutations act
-    for i, (k, lab) in enumerate(GENE_MECHANISMS.items()):
-        x = g[g.mechanism.eq(k)]
-        for j, (col, slab, colour) in enumerate([("target", "Target of a drug program", journal.SKY),
-                                                 ("approved_target", "Target of an approved drug", journal.INK)]):
-            kk, nn = int(x[col].sum()), len(x)
-            lo, hi = wilson(kk, nn)
-            y = -i + 0.2 - 0.4 * j
-            c.barh(y, kk / nn * 100, height=0.36, color=colour, linewidth=0, label=slab if i == 0 else None)
-            c.plot([lo * 100, hi * 100], [y, y], color=journal.INK, linewidth=0.5)
-            c.text(hi * 100 + 0.8, y, f"{kk / nn:.0%}", va="center", fontsize=journal.FLOOR)
-            values.append({"panel": "c", "axis": "mechanism", "level": k, "group": col, "genes": nn,
-                           "reached": kk, "share": kk / nn, "lo": lo, "hi": hi})
-    c.set_yticks([-i for i in range(len(GENE_MECHANISMS))],
-                 [f"{lab} ({int(g.mechanism.eq(k).sum()):,})" for k, lab in GENE_MECHANISMS.items()])
-    c.set_xlim(0, 60)
-    c.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    c.set_xlabel("Share of the disease-causing genes in each row")
-    c.legend(loc="center left", bbox_to_anchor=(1.02, 0.5), fontsize=journal.FLOOR, handlelength=1.0)
-    c.tick_params(axis="y", length=0)
-    c.spines["left"].set_visible(False)
 
     journal.save(fig, os.path.join(OUT, "figure"), pd.DataFrame(values))
 
