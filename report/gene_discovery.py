@@ -1,8 +1,8 @@
 """From gene discovery to drug: every disease with its genetic class, who found its gene, how far drug development has
 got and the burden it carries, in one table that every chart counts.
 
-    python -m report.gene_discovery     # after report.disease_landscape, pipeline.gene_discovery verify and names,
-                                        #   and pipeline.disease_burden share
+    python -m report.gene_discovery     # after report.disease_landscape, pipeline.gene_discovery verify and
+                                        #   pipeline.disease_burden share
 
 Unit: a distinct disease of report.disease_landscape (subtypes folded into the disease they belong to), the unit of
 the paper's disease map. table() gives every one of them (cancer and infectious disease included):
@@ -12,7 +12,6 @@ the paper's disease map. table() gives every one of them (cancer and infectious 
   industry: tried, with a program on it or a term under it (report.disease_burden distinct_of) whose trial
   ClinicalTrials.gov gives an industry lead sponsor; programs: those programs;
 - dalys: its share of its WHO GHE 2021 cause's DALYs (pipeline.disease_burden shares);
-- plain_name (Mendelian diseases): its name in plain words (pipeline.gene_discovery names);
 - the discovery: the earliest traced first report (preclin.gene_discovery, a broader term taking its subtype's) among
   it and the terms that fold into it, with that report's gene, PMID, year, institution, country and kind of institution; genes:
   the traced genes among them.
@@ -36,7 +35,6 @@ import pandas as pd
 from report import style as journal
 from pipeline.disease_burden import causes, shares
 from pipeline.disease_genetics import DESCENDANTS_SQL
-from pipeline.gene_discovery import plain_names
 from report import disease_landscape, frame
 from report.disease_burden import distinct_of
 from report.figures import styled
@@ -71,14 +69,13 @@ def table() -> pd.DataFrame:
     by = p.groupby("disease_id").agg(programs=("program_id", "nunique"), industry=("industry", "any"))
     c = causes()
     s = shares().merge(c[["code", "dalys"]], on="code")
-    d = d.assign(plain_name=d.mondo_id.map(plain_names()),
-                 tried=d.family_status.ne("never_tried"), approved=d.family_status.isin(["approved", "solved"]),
+    d = d.assign(tried=d.family_status.ne("never_tried"), approved=d.family_status.isin(["approved", "solved"]),
                  programs=d.mondo_id.map(by.programs).fillna(0).astype(int),
                  dalys=d.mondo_id.map(pd.Series((s.dalys * s.share).to_numpy(), index=s.mondo_id)).fillna(0.0),
                  genes=d.mondo_id.map(g.groupby("disease_id").symbol.nunique()).fillna(0).astype(int))
     d["industry"] = d.tried & d.mondo_id.map(by.industry).fillna(False).astype(bool)
     d = d.join(first, on="mondo_id")
-    return d[["mondo_id", "disease", "plain_name", "class", "tried", "industry", "approved", "programs", "dalys",
+    return d[["mondo_id", "disease", "class", "tried", "industry", "approved", "programs", "dalys",
               "genes", *DISCOVERY]]
 
 
@@ -300,8 +297,7 @@ def main() -> None:
          "by_class": t.groupby("class").agg(diseases=("mondo_id", "size"), tried=("tried", "sum"),
                                             approved=("approved", "sum"), dalys=("dalys", "sum")).to_dict(orient="index"),
          "mendelian": {"diseases": len(m), "tried": int(m.tried.sum()), "approved": int(m.approved.sum()),
-                       "dalys": float(m.dalys.sum()), "dalys_tried": float(m[m.tried].dalys.sum()),
-                       "plain_named": int(m.plain_name.notna().sum())},
+                       "dalys": float(m.dalys.sum()), "dalys_tried": float(m[m.tried].dalys.sum())},
          "pairs": len(g), "genes": int(g.symbol.nunique()), "diseases": len(d),
          "institution_type": g.institution_type.value_counts().to_dict(),
          "pmid_check": g.pmid_check.value_counts().to_dict(),
