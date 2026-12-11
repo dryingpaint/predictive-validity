@@ -1,4 +1,4 @@
-"""The lessons figures in the journal style of report.style (183 mm, Helvetica 9 pt, 8 pt floor, Okabe-Ito).
+"""The lessons figures in the journal style of report.style.
 
 atlas_lessons.*          a  tiles whose engagement headline matched, by efficacy headline: by class outcome, by the engagement
                             readout's tier and by area, each with the contradicted share and its Wilson 95 % interval
@@ -117,8 +117,7 @@ def draw(es: pd.DataFrame, n_tiles: int, u: pd.DataFrame, n_tracks: int, out: st
         fig, (a, b) = journal.figure("double", 175 * journal.MM, nrows=2, height_ratios=[1.45, 1])
         va = engagement_panel(a, es, n_tiles)
         vb = safety_panel(b, u, u.model_id.nunique(), n_tracks)
-        journal.panel(a, "a")
-        journal.panel(b, "b")
+        journal.letters(fig, {"a": a, "b": b})
         journal.save(fig, out, pd.concat([va, vb]))
     print(f"wrote {out}.png/.pdf/.svg")
 
@@ -171,7 +170,6 @@ def draw_families(rates: pd.DataFrame, out: str) -> None:
         fig, (a, b) = journal.figure("double", 240 * journal.MM, nrows=2, height_ratios=[len(eff) + 3, len(saf) + 3])
         va = forest(a, eff, "Predictions that the drug would work that held in patients")
         vb = forest(b, saf, "Safety predictions that held in patients")
-        journal.panel(a, "a")
-        journal.panel(b, "b")
+        journal.letters(fig, {"a": a, "b": b})
         journal.save(fig, out, pd.concat([va.assign(panel="a"), vb.assign(panel="b")]))
     print(f"wrote {out}.png/.pdf/.svg")

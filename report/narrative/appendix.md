@@ -60,7 +60,7 @@ Three labels were also compared with the decisions their revised prompts replace
 
 Programs that entered Phase 1 in 2008–2016 were followed for ten years ({{section2.n_prediction|int}} programs, {{section2.n_prediction_positive|int}} approved), and models were tested on targets they had not seen.
 
-![Held-out AUC with and without the evidence lines, and the change in AUC when each line is removed](report/output/figures/prediction.png)
+![Held-out AUC with and without the evidence lines, and the change in AUC when each line is removed: programs entering Phase 1 in {{section2.prediction_window|years}}, approval within {{section2.prediction_years}} years](report/output/figures/prediction.png)
 
 {{SECTION2_PREDICTION}}
 
@@ -68,7 +68,7 @@ Programs that entered Phase 1 in 2008–2016 were followed for ten years ({{sect
 
 ### By endpoint
 
-![Endpoint classes](report/output/figures/s3_endpoints.png)
+![Randomised industry Phase 2/3 efficacy trials started {{section3.window.start|year}}–{{section3.window.end|year}}, by primary endpoint](report/output/figures/s3_endpoints.png)
 
 {{SECTION3_ENDPOINTS}}
 

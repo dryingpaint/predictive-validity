@@ -43,33 +43,6 @@ phase,cause,stops,share,bar,segment,n,panel,class
 ,,965.0,0.18197246841410522,,"Positive result, not taken forward",,b,All classes
 ,,343.0,0.06468036960211201,,Operational,,b,All classes
 ,,154.0,0.029040165943805395,,Unknown,,b,All classes
-,,171.0,0.15,,Target does not cause the disease,,b,Complex
-,,71.0,0.062280701754385964,,Drug never reached its target or fell short,,b,Complex
-,,9.0,0.007894736842105263,,Wrong patients or wrong time,,b,Complex
-,,361.0,0.31666666666666665,,"Efficacy, reason not resolved",,b,Complex
-,,32.0,0.028070175438596492,,Safety,,b,Complex
-,,179.0,0.1570175438596491,,Sponsor decision,,b,Complex
-,,227.0,0.19912280701754387,,"Positive result, not taken forward",,b,Complex
-,,56.0,0.04912280701754386,,Operational,,b,Complex
-,,34.0,0.02982456140350877,,Unknown,,b,Complex
-,,143.0,0.14285714285714285,,Target does not cause the disease,,b,"Complex, rare monogenic forms"
-,,61.0,0.060939060939060936,,Drug never reached its target or fell short,,b,"Complex, rare monogenic forms"
-,,14.0,0.013986013986013986,,Wrong patients or wrong time,,b,"Complex, rare monogenic forms"
-,,289.0,0.2887112887112887,,"Efficacy, reason not resolved",,b,"Complex, rare monogenic forms"
-,,57.0,0.056943056943056944,,Safety,,b,"Complex, rare monogenic forms"
-,,172.0,0.17182817182817184,,Sponsor decision,,b,"Complex, rare monogenic forms"
-,,214.0,0.2137862137862138,,"Positive result, not taken forward",,b,"Complex, rare monogenic forms"
-,,35.0,0.03496503496503497,,Operational,,b,"Complex, rare monogenic forms"
-,,16.0,0.015984015984015984,,Unknown,,b,"Complex, rare monogenic forms"
-,,69.0,0.11093247588424437,,Target does not cause the disease,,b,Acquired
-,,24.0,0.03858520900321544,,Drug never reached its target or fell short,,b,Acquired
-,,1.0,0.001607717041800643,,Wrong patients or wrong time,,b,Acquired
-,,172.0,0.2765273311897106,,"Efficacy, reason not resolved",,b,Acquired
-,,14.0,0.022508038585209004,,Safety,,b,Acquired
-,,125.0,0.20096463022508038,,Sponsor decision,,b,Acquired
-,,135.0,0.2170418006430868,,"Positive result, not taken forward",,b,Acquired
-,,64.0,0.10289389067524116,,Operational,,b,Acquired
-,,18.0,0.028938906752411574,,Unknown,,b,Acquired
 ,,21.0,0.11413043478260869,,Target does not cause the disease,,b,Monogenic
 ,,20.0,0.10869565217391304,,Drug never reached its target or fell short,,b,Monogenic
 ,,3.0,0.016304347826086956,,Wrong patients or wrong time,,b,Monogenic
@@ -88,6 +61,33 @@ phase,cause,stops,share,bar,segment,n,panel,class
 ,,18.0,0.2608695652173913,,"Positive result, not taken forward",,b,"Mendelian, several genes"
 ,,0.0,0.0,,Operational,,b,"Mendelian, several genes"
 ,,2.0,0.028985507246376812,,Unknown,,b,"Mendelian, several genes"
+,,143.0,0.14285714285714285,,Target does not cause the disease,,b,"Complex, rare monogenic forms"
+,,61.0,0.060939060939060936,,Drug never reached its target or fell short,,b,"Complex, rare monogenic forms"
+,,14.0,0.013986013986013986,,Wrong patients or wrong time,,b,"Complex, rare monogenic forms"
+,,289.0,0.2887112887112887,,"Efficacy, reason not resolved",,b,"Complex, rare monogenic forms"
+,,57.0,0.056943056943056944,,Safety,,b,"Complex, rare monogenic forms"
+,,172.0,0.17182817182817184,,Sponsor decision,,b,"Complex, rare monogenic forms"
+,,214.0,0.2137862137862138,,"Positive result, not taken forward",,b,"Complex, rare monogenic forms"
+,,35.0,0.03496503496503497,,Operational,,b,"Complex, rare monogenic forms"
+,,16.0,0.015984015984015984,,Unknown,,b,"Complex, rare monogenic forms"
+,,171.0,0.15,,Target does not cause the disease,,b,Complex
+,,71.0,0.062280701754385964,,Drug never reached its target or fell short,,b,Complex
+,,9.0,0.007894736842105263,,Wrong patients or wrong time,,b,Complex
+,,361.0,0.31666666666666665,,"Efficacy, reason not resolved",,b,Complex
+,,32.0,0.028070175438596492,,Safety,,b,Complex
+,,179.0,0.1570175438596491,,Sponsor decision,,b,Complex
+,,227.0,0.19912280701754387,,"Positive result, not taken forward",,b,Complex
+,,56.0,0.04912280701754386,,Operational,,b,Complex
+,,34.0,0.02982456140350877,,Unknown,,b,Complex
+,,69.0,0.11093247588424437,,Target does not cause the disease,,b,Acquired
+,,24.0,0.03858520900321544,,Drug never reached its target or fell short,,b,Acquired
+,,1.0,0.001607717041800643,,Wrong patients or wrong time,,b,Acquired
+,,172.0,0.2765273311897106,,"Efficacy, reason not resolved",,b,Acquired
+,,14.0,0.022508038585209004,,Safety,,b,Acquired
+,,125.0,0.20096463022508038,,Sponsor decision,,b,Acquired
+,,135.0,0.2170418006430868,,"Positive result, not taken forward",,b,Acquired
+,,64.0,0.10289389067524116,,Operational,,b,Acquired
+,,18.0,0.028938906752411574,,Unknown,,b,Acquired
 ,,146.0,0.1600877192982456,,Target does not cause the disease,,b,Cancer
 ,,87.0,0.09539473684210527,,Drug never reached its target or fell short,,b,Cancer
 ,,24.0,0.02631578947368421,,Wrong patients or wrong time,,b,Cancer
@@ -97,12 +97,12 @@ phase,cause,stops,share,bar,segment,n,panel,class
 ,,102.0,0.1118421052631579,,"Positive result, not taken forward",,b,Cancer
 ,,72.0,0.07894736842105263,,Operational,,b,Cancer
 ,,18.0,0.019736842105263157,,Unknown,,b,Cancer
-,,10.0,0.023696682464454975,,Target does not cause the disease,,b,Infectious
-,,20.0,0.04739336492890995,,Drug never reached its target or fell short,,b,Infectious
-,,7.0,0.016587677725118485,,Wrong patients or wrong time,,b,Infectious
-,,91.0,0.2156398104265403,,"Efficacy, reason not resolved",,b,Infectious
-,,20.0,0.04739336492890995,,Safety,,b,Infectious
-,,90.0,0.2132701421800948,,Sponsor decision,,b,Infectious
-,,121.0,0.28672985781990523,,"Positive result, not taken forward",,b,Infectious
-,,35.0,0.08293838862559241,,Operational,,b,Infectious
-,,28.0,0.06635071090047394,,Unknown,,b,Infectious
+,,10.0,0.023696682464454975,,Target does not cause the disease,,b,Infectious disease
+,,20.0,0.04739336492890995,,Drug never reached its target or fell short,,b,Infectious disease
+,,7.0,0.016587677725118485,,Wrong patients or wrong time,,b,Infectious disease
+,,91.0,0.2156398104265403,,"Efficacy, reason not resolved",,b,Infectious disease
+,,20.0,0.04739336492890995,,Safety,,b,Infectious disease
+,,90.0,0.2132701421800948,,Sponsor decision,,b,Infectious disease
+,,121.0,0.28672985781990523,,"Positive result, not taken forward",,b,Infectious disease
+,,35.0,0.08293838862559241,,Operational,,b,Infectious disease
+,,28.0,0.06635071090047394,,Unknown,,b,Infectious disease

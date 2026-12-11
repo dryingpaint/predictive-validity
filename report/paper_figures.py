@@ -25,13 +25,9 @@ from report.figures import OUT, styled
 PAPER = os.path.join(figures.FIG, "paper")
 
 
-def letter(sub, text: str) -> None:
-    sub.text(0, 1, text, fontsize=journal.PANEL, fontweight="bold", ha="left", va="top", color=journal.INK)
-
-
 def panels(fig, layout: list[list[str]], **kw) -> dict:
     """Subfigures laid out as `layout` (rows of panel letters, a letter repeated across columns to span them),
-    each lettered, keyed by letter."""
+    keyed by letter for journal.letters."""
     rows, cols = len(layout), len(layout[0])
     grid = fig.add_gridspec(rows, cols, **kw)
     out = {}
@@ -39,9 +35,7 @@ def panels(fig, layout: list[list[str]], **kw) -> dict:
         cells = [(i, j) for i, row in enumerate(layout) for j, x in enumerate(row) if x == name]
         r0, r1 = min(i for i, _ in cells), max(i for i, _ in cells) + 1
         c0, c1 = min(j for _, j in cells), max(j for _, j in cells) + 1
-        sub = fig.add_subfigure(grid[r0:r1, c0:c1])
-        letter(sub, name)
-        out[name] = sub
+        out[name] = fig.add_subfigure(grid[r0:r1, c0:c1])
     return out
 
 
@@ -89,24 +83,17 @@ OF_ALL = frozenset({("engaged", "not_causal"), ("efficacy", "not_engaged")})
 
 # Every stop as one segment, scientific failures first (shades of the efficacy hue, then safety), business in blues,
 # operational grey: (label, colour, hatched). FAMILIES label them over the top bar: (name, first, last segment).
-FAILURE_SEGMENTS = [("Target does not cause the disease", "#a63603", False),
-                    ("Drug never reached its target or fell short", "#e6550d", False),
-                    ("Wrong patients or wrong time", "#fd8d3c", False),
-                    ("Efficacy, reason not resolved", "#fdd0a2", True),
-                    ("Safety", journal.PURPLE, False),
-                    ("Sponsor decision", journal.BLUE, False),
-                    ("Positive result, not taken forward", journal.SKY, False),
-                    ("Operational", "#8c8c8c", False),
-                    ("Unknown", journal.LIGHT, True)]
+FAILURE_SEGMENTS = [("Target does not cause the disease", journal.EFFICACY[0], False),
+                    ("Drug never reached its target or fell short", journal.EFFICACY[1], False),
+                    ("Wrong patients or wrong time", journal.EFFICACY[2], False),
+                    ("Efficacy, reason not resolved", journal.EFFICACY[3], True),
+                    ("Safety", journal.CAUSES["safety"], False),
+                    ("Sponsor decision", journal.CAUSES["sponsor_decision"], False),
+                    ("Positive result, not taken forward", journal.CAUSES["positive_not_advanced"], False),
+                    ("Operational", journal.CAUSES["operational"], False),
+                    ("Unknown", journal.CAUSES["unknown"], True)]
 FAMILIES = [("Efficacy", 0, 3), ("Safety", 4, 4), ("Business", 5, 6), ("Operational", 7, 7)]
-DARK_SEGMENTS = ("#a63603", "#e6550d", journal.BLUE, "#8c8c8c")
-# report.stop_causes SHOWN causes in the colours of their FAILURE_SEGMENTS family
-CAUSE_FAMILY_COLORS = {"efficacy": "#e6550d", "safety": journal.PURPLE, "sponsor_decision": journal.BLUE,
-                       "positive_not_advanced": journal.SKY, "operational": "#8c8c8c", "unknown": journal.LIGHT}
-# Disease classes shown in Fig. 1b (preclin.disease_class), each with at least 50 Phase 2 and 3 stops
-STOP_CLASSES = {"complex": "Complex", "complex_with_monogenic_forms": "Complex, rare monogenic forms",
-                "acquired": "Acquired", "monogenic": "Monogenic", "mendelian_heterogeneous": "Mendelian, several genes",
-                "cancer": "Cancer", "infectious": "Infectious"}
+DARK_SEGMENTS = (journal.EFFICACY[0], journal.EFFICACY[1], journal.BLUE, journal.MID)
 
 
 def failure_counts(cause: dict, engagement: dict, mode: dict) -> list[int]:
@@ -120,14 +107,14 @@ def failure_counts(cause: dict, engagement: dict, mode: dict) -> list[int]:
 
 
 def class_stops_panel(ax) -> pd.DataFrame:
-    """Every Phase 2 and 3 stop of all classes, then of each of STOP_CLASSES, as one 100% bar split by
+    """Every Phase 2 and 3 stop of all classes, then of each of figures.CLASS_ROWS, as one 100% bar split by
     FAILURE_SEGMENTS (report.stop_causes numbers.json drilldown and by_class.csv), families labelled over the top bar
     and stops at right."""
     d = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))["drilldown"]
     t = pd.read_csv(os.path.join(OUT, "stop_causes", "by_class.csv"))
     n_of = lambda part: {k: v["n"] for k, v in part.items() if isinstance(v, dict) and "n" in v}
     rows = [("All classes", d["stops"], failure_counts(n_of(d["shown"]), n_of(d["efficacy"]), n_of(d["engaged"])))]
-    for c, name in STOP_CLASSES.items():
+    for c, name in figures.CLASS_ROWS.items():
         x = t[t["class"].eq(c)]
         by = {bar: x[x.bar.eq(bar)].set_index("level").n for bar in ("cause", "engagement", "mode")}
         rows.append((name, int(x.stops.iloc[0]), failure_counts(by["cause"], by["engagement"], by["mode"])))
@@ -137,7 +124,7 @@ def class_stops_panel(ax) -> pd.DataFrame:
         left = 0.0
         for (label, color, hatched), k in zip(FAILURE_SEGMENTS, ks):
             w = k / n * 100
-            ax.barh(y, w, left=left, height=0.68, color=color, hatch="/////" if hatched else None,
+            ax.barh(y, w, left=left, height=0.68, color=color, hatch="////" if hatched else None,
                     edgecolor="white", linewidth=0.4)
             if w >= 6:
                 ax.text(left + w / 2, y, f"{w:.0f}", ha="center", va="center", fontsize=journal.FLOOR,
@@ -157,7 +144,7 @@ def class_stops_panel(ax) -> pd.DataFrame:
     ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
     ax.set_xlabel("Share of the class's Phase 2 and 3 stops (stops at right)")
     patch = lambda label, color, hatched: matplotlib.patches.Patch(
-        facecolor=color, hatch="/////" if hatched else None, edgecolor="white", label=label)
+        facecolor=color, hatch="////" if hatched else None, edgecolor="white", label=label)
     blank = matplotlib.patches.Patch(color="none", label="")
     columns = [FAILURE_SEGMENTS[0:4], [FAILURE_SEGMENTS[4], *FAILURE_SEGMENTS[7:9]], FAILURE_SEGMENTS[5:7]]
     ax.legend(handles=[patch(*seg) if seg else blank for col in columns for seg in col + [None] * (4 - len(col))],
@@ -168,10 +155,9 @@ def class_stops_panel(ax) -> pd.DataFrame:
 
 def phase_stops_panel(ax) -> pd.DataFrame:
     """The stops of each phase as one 100% bar by cause (report.stop_causes numbers.json by_phase), in the order and
-    colours of class_stops_panel's families (CAUSE_FAMILY_COLORS), shares in the segments and stops at right."""
+    colours of report.style CAUSES, shares in the segments and stops at right."""
     n = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))["by_phase"]
-    names = {k: label for k, label, *_ in figures.DRILL[0][2]}
-    segments = [(k, names[k], color, k == "unknown") for k, color in CAUSE_FAMILY_COLORS.items()]
+    segments = [(k, figures.CAUSE_NAMES[k], color, k == "unknown") for k, color in journal.CAUSES.items()]
     values = []
     for i, phase in enumerate(("1", "2", "3")):
         stops, left = n[phase]["stops"], 0.0
@@ -190,7 +176,7 @@ def phase_stops_panel(ax) -> pd.DataFrame:
     ax.set_xlim(0, 100)
     ax.set_ylim(-2.5, 0.5)
     ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    ax.set_title("Every stop by phase (stops at right)", loc="left", fontsize=journal.BASE, fontweight="bold")
+    ax.set_xlabel("Share of the phase's stops (stops at right)")
     ax.legend(handles=[matplotlib.patches.Patch(facecolor=color, hatch="////" if hatched else None,
                                                 edgecolor="white" if hatched else color, label=label)
                        for _, label, color, hatched in segments],
@@ -211,6 +197,7 @@ def fig1():
     parts = {"a": pd.concat([phase_stops_panel(top).assign(bar="by_phase"), figures.drill_panel(drill, OF_ALL)],
                             ignore_index=True),
              "b": class_stops_panel(p["b"].subplots())}
+    journal.letters(fig, p)
     save(fig, 1, parts)
 
 
@@ -219,8 +206,7 @@ def fig1():
 # The rows of Fig. 2a-b, top to bottom: the origins of figures.FRAMEWORK_GROUPS under their headings, then the origin
 # that is no evidence about the target
 ORIGIN_ROWS = [*figures.FRAMEWORK_GROUPS, ("No target hypothesis", ("phenotypic_screen",))]
-GROUP_COLORS = dict(zip([title for title, _ in ORIGIN_ROWS], [journal.BLACK, journal.ORANGE, journal.BLUE,
-                                                               journal.GREEN, journal.PURPLE, journal.NEUTRAL]))
+GROUP_COLORS = {**figures.GROUP_COLORS, "No target hypothesis": journal.NEUTRAL}
 ROW_NAMES = {**figures.SHORT_NAMES, "phenotypic_screen": "Molecule found first"}
 
 
@@ -416,14 +402,13 @@ def fig2():
     """Where targets came from and how they fared: (a, b) one row per origin across aligned columns (origin_columns),
     (c) cumulative new targets by year (cumulative_panel)."""
     fig = plt.figure(figsize=(journal.DOUBLE, 215 * journal.MM))
-    top, h = 0.955, 0.63
+    top, h = 0.975, 0.63
     cols = [(0.27, 0.27), (0.62, 0.33)]
     a, b = (fig.add_axes((x, top - h, w, h)) for x, w in cols)
     c = fig.add_axes((0.08, 0.045, 0.56, 0.19))
-    for ax, text in ((a, "a"), (b, "b")):
-        fig.text(ax.get_position().x0 - 0.01, 0.995, text, fontsize=journal.PANEL, fontweight="bold", va="top")
-    fig.text(0.005, 0.27, "c", fontsize=journal.PANEL, fontweight="bold", va="top")
-    save(fig, 2, {"a-b": origin_columns(a, b), "c": cumulative_panel(c)})
+    parts = {"a-b": origin_columns(a, b), "c": cumulative_panel(c)}
+    journal.letters(fig, {"a": a, "b": b, "c": c})
+    save(fig, 2, parts)
 
 
 # Fig. 3 ------------------------------------------------------------------------------------------------------------
@@ -452,12 +437,15 @@ ENTRY_LIM = (0.5, 4)
 def entry_evidence_panel(ax) -> pd.DataFrame:
     """Relative likelihood of approval for programs with each kind of evidence in the year before entry against
     programs without it, with 95% intervals from resampling sets of primary targets (report.evidence_analysis
-    lines.csv rs_rs). Evidence found by the literature screens is drawn as an open square at its estimate corrected
-    for the screens' recall and precision (rs_corr), the descriptive reading the text reports."""
+    lines.csv rs_rs), in its group's colour (GROUP_COLORS; the drug's own properties neutral), filled where the
+    interval excludes 1 as in Fig. 2b. Evidence found by the literature screens is drawn as an open square at its
+    estimate corrected for the screens' recall and precision (rs_corr), the descriptive reading the text reports."""
     t = pd.read_csv(os.path.join(OUT, "evidence_analysis", "lines.csv")).drop_duplicates("column").set_index("column")
     lim = np.log2(ENTRY_LIM)
     y, ticks, labels, bold, values = 0.0, [], [], [], []
     for title, rows in ENTRY_GROUPS:
+        if ticks:
+            ax.axhline(y + 0.65, color=journal.LIGHT, linewidth=0.5, zorder=0)
         ticks.append(y)
         labels.append(title)
         bold.append(True)
@@ -467,7 +455,7 @@ def entry_evidence_panel(ax) -> pd.DataFrame:
             desc = pd.notna(r.rs_corr)
             v, lo, hi = (r.rs_corr, r.rs_corr_lo, r.rs_corr_hi) if desc else (r.rs_rs, r.rs_rs_lo, r.rs_rs_hi)
             clear = lo > 1 or hi < 1
-            color = journal.BLUE if lo > 1 else journal.VERMILION if hi < 1 else journal.INK
+            color = GROUP_COLORS.get(title, journal.MID)
             ax.plot([np.log2(lo), np.log2(hi)], [y, y], color=color, linewidth=1.0)
             ax.plot(np.log2(v), y, "s" if desc else "o", markersize=3.5, color=color,
                     markerfacecolor="white" if desc or not clear else color, markeredgewidth=0.8)
@@ -576,7 +564,7 @@ def model_family_column(ax) -> pd.DataFrame:
     values = []
     for y, label, k, n, lo, hi, color, pooled, key in lines:
         ax.text(-0.04 if pooled else -0.07, y, label, transform=ax.get_yaxis_transform(), ha="right", va="center",
-                fontsize=journal.BASE if pooled else journal.FLOOR, color=journal.INK if pooled else "#404040")
+                fontsize=journal.BASE if pooled else journal.FLOOR)
         ax.plot([lo * 100, hi * 100], [y, y], color=color, linewidth=1.0 if pooled else 0.7)
         ax.plot(k / n * 100, y, "o", markersize=4.2 if pooled else 3.2, color=color,
                 markerfacecolor=color if pooled else "white", markeredgewidth=0.8, clip_on=False, zorder=3)
@@ -628,8 +616,7 @@ def area_family_column(ax) -> pd.DataFrame:
         if pooled and yy != 0:
             ax.axhline(yy + 0.75, color=journal.LIGHT, linewidth=0.5, zorder=0)
         ax.text(-0.04 if pooled else -0.07, yy, label, transform=ax.get_yaxis_transform(), ha="right", va="center",
-                fontsize=journal.BASE if pooled else journal.FLOOR, fontweight="bold" if pooled else "normal",
-                color=journal.INK if pooled else "#404040")
+                fontsize=journal.BASE if pooled else journal.FLOOR, fontweight="bold" if pooled else "normal")
         ax.plot([lo * 100, hi * 100], [yy, yy], color=color, linewidth=1.0 if pooled else 0.7)
         ax.plot(k / n * 100, yy, "o", markersize=4.2 if pooled else 3.2, color=color,
                 markerfacecolor=color if pooled else "white", markeredgewidth=0.8, clip_on=False, zorder=3)
@@ -652,9 +639,9 @@ def fig3():
     fig = plt.figure(figsize=(journal.DOUBLE, 235 * journal.MM))
     a = fig.add_axes((0.36, 0.45, 0.47, 0.54))
     b = fig.add_axes((0.36, 0.04, 0.47, 0.35))
-    fig.text(0.005, 0.995, "a", fontsize=journal.PANEL, fontweight="bold", va="top")
-    fig.text(0.005, 0.405, "b", fontsize=journal.PANEL, fontweight="bold", va="top")
-    save(fig, 3, {"a": model_family_column(a), "b": area_family_column(b)})
+    parts = {"a": model_family_column(a), "b": area_family_column(b)}
+    journal.letters(fig, {"a": a, "b": b})
+    save(fig, 3, parts)
 
 
 @styled
@@ -671,8 +658,7 @@ def extended_atlas():
 @styled
 def extended_six_year():
     """Extended Data: six-year approval of targets new to a disease, by origin (six_year_column)."""
-    fig = plt.figure(figsize=(journal.SINGLE * 1.6, 105 * journal.MM))
-    ax = fig.add_axes((0.42, 0.13, 0.5, 0.84))
+    fig, ax = journal.figure("double", 105 * journal.MM)
     journal.save(fig, os.path.join(PAPER, "extended_six_year"), six_year_column(ax))
 
 
@@ -685,7 +671,7 @@ def extended_entry():
 
 # Fig. 4 ------------------------------------------------------------------------------------------------------------
 
-# The four groups of disease classes by the step that limits progress: (name, colour, classes of figures.DIRECTIONS)
+# The four groups of disease classes by the step that limits progress: (name, colour, classes of figures.CLASS_NAMES)
 BOTTLENECKS = [
     ("Inherited, gene not yet found", journal.GREEN, ("mendelian_gene_unknown",)),
     ("Target known, the drug is the limit", journal.ORANGE, ("monogenic", "mendelian_heterogeneous", "chromosomal")),
@@ -694,14 +680,10 @@ BOTTLENECKS = [
 ]
 
 
-# Short names of the limiting steps for headings, and every class's row label
+# Short names of the limiting steps for headings; every class's row label is its figures.CLASS_NAMES name
 STEP_NAMES = {"Inherited, gene not yet found": "The cause", "Target known, the drug is the limit": "The drug",
               "Choosing the target is the limit": "Choosing the target",
               "Target in a tumour or pathogen: resistance (cancer) or access (infection)": "Target in a tumour or pathogen"}
-CLASS_NAMES = {"mendelian_gene_unknown": "Mendelian, gene unknown", "monogenic": "Monogenic",
-               "mendelian_heterogeneous": "Mendelian, several genes", "chromosomal": "Chromosomal",
-               "complex_with_monogenic_forms": "Complex with monogenic forms", "complex": "Complex",
-               "acquired": "Acquired", "cancer": "Cancer", "infectious": "Infectious"}
 
 
 def landscape_status() -> pd.DataFrame:
@@ -713,10 +695,18 @@ def landscape_status() -> pd.DataFrame:
     return st.merge(counts, on=["genetics", "family_status"], how="outer").fillna(0)
 
 
+def tried_label(by: pd.DataFrame) -> str:
+    """The share of a class's distinct diseases ever tested, to one decimal below 10%, so that classes whose bars are
+    all but wholly untested still differ in print."""
+    share = 1 - by.diseases.get("never_tried", 0) / by.diseases.sum()
+    return f" · {share:.1%} tried" if share < 0.1 else f" · {share:.0%} tried"
+
+
 def remaining_panel(a, b) -> pd.DataFrame:
     """Every class of disease as a row under the BOTTLENECKS group that limits it, groups and the classes within them
     in order of burden: its distinct human diseases (a) and the DALYs placed on them (b), each bar split by how far
-    drugs have got (figures.MAP_STATUS), with the total at right (landscape_status)."""
+    drugs have got (figures.MAP_STATUS), with the total at right and, for diseases, the share ever tested
+    (landscape_status)."""
     st = landscape_status()
     burden = st.groupby("genetics").dalys.sum()
     groups = sorted(BOTTLENECKS, key=lambda g: -burden.reindex(list(g[2])).sum())
@@ -737,16 +727,18 @@ def remaining_panel(a, b) -> pd.DataFrame:
                                 color="white" if color == journal.BLUE else journal.INK)
                     values.append({"group": STEP_NAMES[name], "class": g, "measure": col, "status": label, "value": w})
                     left += w
-                ax.text(left + pad, y, f"{total:,.0f}", va="center", fontsize=journal.FLOOR)
+                ax.text(left + pad, y, f"{total:,.0f}" + (tried_label(by) if col == "diseases" else ""), va="center",
+                        fontsize=journal.FLOOR)
             ticks.append(y)
-            labels.append(CLASS_NAMES[g])
+            labels.append(figures.CLASS_NAMES[g])
             y -= 1
         y -= 0.4
     a.set_yticks(ticks, labels)
     a.set_ylim(y + 0.6, 0.7)
-    a.set_xlim(0, 6400)
+    a.set_xlim(0, 7600)
     b.set_xlim(0, 860)
     a.set_xlabel("Distinct diseases")
+    journal.counts(a.xaxis)
     b.set_xlabel("Disease burden, million DALYs (2021)")
     for ax in (a, b):
         bare_y(ax)
@@ -810,15 +802,15 @@ def extended_therapy_types():
     a.set_yticks([-i for i in range(len(old))], list(old.therapy))
     a.set_xlim(0, 1)
     a.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0%}"))
-    a.set_xlabel("Programs started 2008-2019 that reached\nFDA approval (95% interval)")
+    a.set_xlabel("Programs started 2008–2019 that reached\nFDA approval (95% interval)")
     b.set_xlabel("Programs started since 2020,\nby furthest phase reached")
-    for ax, letter in ((a, "a"), (b, "b")):
+    for ax in (a, b):
         bare_y(ax)
-        ax.text(-0.02, 1.04, letter, transform=ax.transAxes, fontsize=journal.PANEL, fontweight="bold", ha="right")
     b.set_xlim(0, max(values, key=lambda v: v["programs_since_2020"])["programs_since_2020"] * 1.15)
     b.legend(handles=[matplotlib.patches.Patch(color=c, label=lab) for lab, c in PHASE_SHADES], loc="upper left",
              bbox_to_anchor=(0, -0.42), ncols=4, fontsize=journal.FLOOR, handlelength=1.0, frameon=False)
     fig.subplots_adjust(left=0.2, right=0.95, top=0.92, bottom=0.36)
+    journal.letters(fig, {"a": a, "b": b})
     journal.save(fig, os.path.join(PAPER, "extended_therapy_types"), pd.DataFrame(values))
 
 
@@ -828,13 +820,12 @@ def fig4():
     by how far drugs have got (remaining_panel); (b) diseases that approved drugs treat but do not solve, and why
     (figures.not_one_drug_panel)."""
     fig = plt.figure(figsize=(journal.DOUBLE, 200 * journal.MM))
-    a1 = fig.add_axes((0.25, 0.5, 0.35, 0.48))
-    a2 = fig.add_axes((0.62, 0.5, 0.35, 0.48), sharey=a1)
+    a1 = fig.add_axes((0.25, 0.5, 0.4, 0.48))
+    a2 = fig.add_axes((0.67, 0.5, 0.3, 0.48), sharey=a1)
     b = fig.add_axes((0.25, 0.15, 0.6, 0.2))
-    fig.text(0.005, 0.995, "a", fontsize=journal.PANEL, fontweight="bold", va="top")
-    fig.text(0.005, 0.385, "b", fontsize=journal.PANEL, fontweight="bold", va="top")
     parts = {"a": remaining_panel(a1, a2), "b": figures.not_one_drug_panel(b)}
     a2.tick_params(axis="y", labelleft=False)  # the rows are named once, left of a's first half
+    journal.letters(fig, {"a": [a1, a2], "b": b})
     save(fig, 4, parts)
 
 
@@ -867,6 +858,7 @@ def supplementary_map():
     fig = new(150)
     p = panels(fig, [["a"], ["b"]], height_ratios=[1, 1.1])
     parts = {"a": figures.map_panel(p["a"].subplots()), "b": figures.burden_status_panel(p["b"].subplots())}
+    journal.letters(fig, p)
     save_as = os.path.join(PAPER, "supplementary_map")
     journal.save(fig, save_as, pd.concat([v.assign(panel=k) for k, v in parts.items()], ignore_index=True))
 
