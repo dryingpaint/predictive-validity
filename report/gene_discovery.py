@@ -16,8 +16,8 @@ the paper's disease map. table() gives every one of them (cancer and infectious 
   it and the terms that fold into it, with that report's gene, PMID, year, institution, country and kind of institution; genes:
   the traced genes among them.
 
-Writes report/output/gene_discovery/: diseases.csv (the table's Mendelian diseases, without LIST_DROPS), attrition and figure and sankey
-(PNG, SVG, PDF and values), funnel.csv (the diseases with a traced discovery at each stage, by kind of discovering
+Writes report/output/gene_discovery/: diseases.csv (the table's Mendelian diseases, without LIST_DROPS), attrition
+and figure and sankey (PNG, SVG, PDF and values), funnel.csv (the diseases with a traced discovery at each stage, by kind of discovering
 institution), institutions.csv (the institutions with the most discoveries), countries.csv and numbers.json.
 """
 from __future__ import annotations
