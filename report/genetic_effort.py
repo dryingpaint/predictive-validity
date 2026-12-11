@@ -15,8 +15,9 @@ subtypes and every term at least CLOSE similar (report.section3.Neighbourhood):
 - few_prior_trials: fewer than FEW_TRIALS industry Phase 2 or 3 trials of other entities on the disease started
   before entry, the experience of sites, investigators and endpoints the program can draw on;
 - new_modality: fewer than FEW_APPROVALS entities of the program's modality FDA-approved before entry;
-- first_in_class: no FDA-approved entity on any of the drug's primary targets before entry (precedent 0);
-- inherited: the disease's class (preclin.disease_class) is an inherited (Mendelian or chromosomal) one.
+- first_in_class: no FDA-approved entity on any of the drug's primary targets before entry (precedent 0).
+The disease's class (preclin.disease_class) is kept beside them but is not a setting: an inherited disease's cause
+is its gene, so genetic support there is close to given.
 
 Effort of a program, measured as Mortberg et al. (2022, Sci Rep 12:17708) measure it: its own industry Phase 2 and 3
 trials (report.section1.own_trials), each trial split equally among the programs it is attached to. patients is a
@@ -48,8 +49,7 @@ from report.section3 import CLOSE, COVARS, coef, design, jsonable, neighbourhood
 OUT = os.path.join(frame.REPO, "report", "output", "genetic_effort")
 FEW_TRIALS = 5  # industry Phase 2/3 trials on the disease before entry below which it is a new setting for trials
 FEW_APPROVALS = 5  # FDA-approved entities of a modality before entry below which the modality is new
-INHERITED = ("monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown", "chromosomal")
-NOVELTY = ("no_approved_drug", "few_prior_trials", "new_modality", "first_in_class", "inherited")
+NOVELTY = ("no_approved_drug", "few_prior_trials", "new_modality", "first_in_class")
 EFFORT = ("trials", "patients", "patient_years")
 # Effort models leave out modality and novelty of the target, which are among the settings compared
 EFFORT_COVARS = ("bio_area", "era", "phase")
@@ -116,7 +116,6 @@ def novelty(d: pd.DataFrame, progs: pd.DataFrame, trials: pd.DataFrame) -> pd.Da
                      "disease_class": classes.get(r.mondo_id)})
     n = pd.DataFrame(rows, index=d.index)
     n["new_modality"] = (n.modality_approvals < FEW_APPROVALS).astype(float)
-    n["inherited"] = n.disease_class.isin(INHERITED).astype(float).where(n.disease_class.notna())
     return n
 
 
