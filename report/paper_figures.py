@@ -690,11 +690,12 @@ def fig3():
 
 @styled
 def extended_druggability():
-    """The kinds of target drug programs pick and what became of them: report.druggability's figure, drawn there at
-    final size, published as Extended Data."""
-    for ext in ("png", "svg", "pdf", "values.csv"):
-        shutil.copyfile(os.path.join(OUT, "druggability", f"figure.{ext}"),
-                        os.path.join(PAPER, f"extended_druggability.{ext}"))
+    """The kinds of target drug programs pick and what became of them, and the modalities that reach each kind and how
+    they changed: report.druggability's figure and modality figure, drawn there at final size, published as Extended
+    Data."""
+    for source, name in (("figure", "extended_druggability"), ("modalities", "extended_modalities")):
+        for ext in ("png", "svg", "pdf", "values.csv"):
+            shutil.copyfile(os.path.join(OUT, "druggability", f"{source}.{ext}"), os.path.join(PAPER, f"{name}.{ext}"))
 
 
 def extended_atlas():

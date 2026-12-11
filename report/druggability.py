@@ -417,6 +417,147 @@ def mechanism_figure(d: pd.DataFrame) -> None:
     journal.save(fig, os.path.join(OUT, "mechanism"), pd.DataFrame(rows))
 
 
+# Modality groups of a drug (preclin.moiety modality); a small molecule whose action on a primary target is degrader
+# (a PROTAC, a molecular glue, a selective oestrogen receptor degrader, an IAP antagonist) is a small-molecule degrader
+MODALITY_GROUPS = {"small_molecule": "small_molecule", "monoclonal_antibody": "antibody",
+                   "multispecific_antibody": "antibody", "antibody_drug_conjugate": "conjugate",
+                   "radioligand": "conjugate", "protein": "protein", "peptide": "protein",
+                   "sirna_rnai": "oligonucleotide", "antisense_oligonucleotide": "oligonucleotide",
+                   "other_oligonucleotide": "oligonucleotide", "mrna": "oligonucleotide",
+                   "gene_therapy": "gene_therapy", "car_t": "cell_therapy", "other_cell_therapy": "cell_therapy"}
+MODALITIES = {"small_molecule": ("Small molecule", journal.INK), "degrader": ("Small-molecule degrader", journal.MID),
+              "protein": ("Protein or peptide", journal.NEUTRAL), "antibody": ("Antibody", journal.BLUE),
+              "conjugate": ("Antibody-drug conjugate or radioligand", journal.SKY),
+              "cell_therapy": ("Cell therapy", journal.VERMILION), "gene_therapy": ("Gene therapy", journal.ORANGE),
+              "oligonucleotide": ("Oligonucleotide", journal.GREEN), "other": ("Other", journal.LIGHT)}
+DRUGS_SQL = """SELECT mt.moiety_id, t.ensembl_id, mt.action, m.modality, min(s.start_date) AS first_trial
+               FROM preclin.moiety_target mt JOIN preclin.moiety m USING (moiety_id)
+               JOIN public.targets t ON t.id = mt.target_id JOIN preclin.dev_program p USING (moiety_id)
+               JOIN preclin.dev_program_trial dt USING (program_id) JOIN preclin.ctgov_study s USING (nct_id)
+               WHERE mt.is_primary AND m.target_kind = 'human_protein' GROUP BY 1, 2, 3, 4"""
+# The years of first trial whose drugs are fully registered: trials started in the latest year are still being added
+# (436 drugs in 2025 against 568 to 632 in each of the four years before, at the 2026-11 snapshot)
+TREND_YEARS = (2005, 2024)
+LABEL_GAP = 1.8  # percentage points between the line labels of panel b
+# The kinds of target followed over time in panel b of the modality figure: (label, selector, colour, line style).
+# A protein with no druggable pocket on the cell surface or secreted is in reach of an antibody or a cell therapy;
+# one inside the cell is in reach of neither.
+TREND_KINDS = [("No pocket, inside the cell", lambda d: d.pocket.eq("no_pocket") & d.location.eq("intracellular"),
+                journal.VERMILION, "-"),
+               ("No pocket, surface or secreted",
+                lambda d: d.pocket.eq("no_pocket") & d.location.isin(["cell_surface", "secreted"]), journal.SKY, "-"),
+               ("Transcription factor", lambda d: d.family.eq("transcription_factor"), journal.ORANGE, "-"),
+               ("Kinase", lambda d: d.family.eq("kinase"), journal.MID, "--"),
+               ("GPCR", lambda d: d.family.eq("gpcr"), journal.INK, "--")]
+# The kinds of target of panel a of the modality figure: (heading, [(label, column, level)])
+MODALITY_ROWS = [("Binding pocket (AlphaFold)", [("Highly druggable (0.8 or more)", "pocket", "strong"),
+                                                 ("Druggable (0.5-0.8)", "pocket", "druggable"),
+                                                 ("No druggable pocket (< 0.5)", "pocket", "no_pocket")]),
+                 ("Location", [(lab, "location", k) for k, lab in LOCATIONS.items()]),
+                 ("Protein family", [("GPCR", "family", "gpcr"), ("Kinase", "family", "kinase"),
+                                     ("Ion channel", "family", "ion_channel"),
+                                     ("Hormone, cytokine, growth factor", "family", "ligand"),
+                                     ("Transcription factor", "family", "transcription_factor"),
+                                     ("Scaffold, structural, other", "family", "other")]),
+                 ("How the gene's variants act", [("Gain of function", "mechanism", "gain_of_function"),
+                                                  ("Loss of function", "mechanism", "loss_of_function")])]
+
+
+def drugs(g: pd.DataFrame) -> pd.DataFrame:
+    """Every drug with a human protein target and a trial: its modality group (MODALITY_GROUPS, a small molecule that
+    degrades its primary target counted as a degrader), the year of its first trial, and the family, location, pocket
+    and mechanism of its primary targets (the one they share, multiple when they differ)."""
+    t = frame.query(DRUGS_SQL).merge(g[["ensembl_id", "family", "location", "pocket", "mechanism"]], on="ensembl_id")
+    one = lambda x: x.iat[0] if x.nunique() == 1 else "multiple"
+    d = t.groupby("moiety_id").agg(modality=("modality", "first"),
+                                   degrades=("action", lambda a: a.eq("degrader").any()),
+                                   first_trial=("first_trial", "min"), family=("family", one),
+                                   location=("location", one), pocket=("pocket", one), mechanism=("mechanism", one))
+    group = d.modality.map(MODALITY_GROUPS).fillna("other")
+    return d.assign(group=group.mask(group.eq("small_molecule") & d.degrades, "degrader"),
+                    year=pd.to_datetime(d.first_trial).dt.year).reset_index()
+
+
+@styled
+def modality_figure(dr: pd.DataFrame) -> None:
+    """(a) The modalities of the drugs against each kind of target; (b) the share of new drugs against each of
+    TREND_KINDS by year of first trial, 3-year averages with Wilson 95% bands; (c) the modalities of new drugs by year
+    of first trial, 3-year averages; both over TREND_YEARS."""
+    fig = plt.figure(figsize=(journal.DOUBLE, 125 * journal.MM))
+    a = fig.add_axes((0.22, 0.2, 0.27, 0.77))
+    b = fig.add_axes((0.6, 0.62, 0.22, 0.35))
+    c = fig.add_axes((0.6, 0.2, 0.22, 0.3))
+    for x, y, letter in ((0.005, 0.995, "a"), (0.54, 0.995, "b"), (0.54, 0.555, "c")):
+        fig.text(x, y, letter, fontsize=journal.PANEL, fontweight="bold", va="top")
+    values, y, ticks = [], 0.0, []
+    for heading, members in MODALITY_ROWS:
+        ticks.append((y, heading, True))
+        y -= 1
+        for label, col, level in members:
+            x = dr[dr[col].eq(level)]
+            left = 0.0
+            for k, (mlab, colour) in MODALITIES.items():
+                w = x.group.eq(k).mean() * 100
+                a.barh(y, w, left=left, height=0.7, color=colour, linewidth=0, label=mlab if len(ticks) == 1 else None)
+                values.append({"panel": "a", "axis": col, "level": level, "modality": k, "drugs": len(x),
+                               "share": w / 100})
+                left += w
+            a.text(101, y, f"{len(x):,}", va="center", fontsize=journal.FLOOR)
+            ticks.append((y, label, False))
+            y -= 1
+        y -= 0.4
+    a.set_yticks([t[0] for t in ticks], [t[1] for t in ticks])
+    for t, (_, _, bold) in zip(a.get_yticklabels(), ticks):
+        if bold:
+            t.set_fontweight("bold")
+    a.set_ylim(y + 0.4, 0.6)
+    a.set_xlim(0, 100)
+    a.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    a.set_xlabel("Drugs against each kind of target (drugs at right)")
+    a.tick_params(axis="y", length=0)
+    a.spines["left"].set_visible(False)
+    a.legend(loc="upper left", bbox_to_anchor=(-0.75, -0.08), ncols=3, fontsize=journal.FLOOR, handlelength=1.0,
+             columnspacing=0.8)
+
+    years = dr[dr.year.between(*TREND_YEARS)]
+    smooth = lambda s: s.rolling(3, center=True, min_periods=2).sum()
+    n = smooth(years.groupby("year").size())
+    ends = []
+    for label, pick, colour, style in TREND_KINDS:
+        k = smooth(years.assign(k=pick(years)).groupby("year").k.sum())
+        share = k / n * 100
+        band = [wilson(int(kk), int(nn)) for kk, nn in zip(k, n)]
+        b.fill_between(share.index, [lo * 100 for lo, _ in band], [hi * 100 for _, hi in band], color=colour,
+                       alpha=0.2, linewidth=0)
+        b.plot(share.index, share.values, color=colour, linestyle=style, linewidth=1.0)
+        ends.append([share.values[-1], label])
+        values += [{"panel": "b", "kind": label, "year": int(yr), "drugs": int(nn), "share": v / 100}
+                   for yr, v, nn in zip(share.index, share.values, n)]
+    ends.sort()
+    for i in range(1, len(ends)):  # labels at least LABEL_GAP points of share apart, pushed up from the lowest
+        ends[i][0] = max(ends[i][0], ends[i - 1][0] + LABEL_GAP)
+    for v, label in ends:
+        b.text(TREND_YEARS[1] + 0.6, v, label, fontsize=journal.FLOOR, va="center")
+    b.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    b.set_ylabel("Share of new drugs")
+    mix = years.groupby("year").group.value_counts().unstack(fill_value=0).reindex(columns=list(MODALITIES),
+                                                                                    fill_value=0)
+    mix = smooth(mix).div(n, axis=0) * 100
+    c.stackplot(mix.index, [mix[k] for k in MODALITIES], colors=[colour for _, colour in MODALITIES.values()],
+                linewidth=0)
+    values += [{"panel": "c", "modality": k, "year": int(yr), "share": v / 100}
+               for k in MODALITIES for yr, v in mix[k].items()]
+    c.set_ylim(0, 100)
+    c.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    c.set_ylabel("Share of new drugs")
+    c.set_xlabel("Year of first trial (3-year average)")
+    for ax in (b, c):
+        ax.set_xlim(*TREND_YEARS)
+        ax.set_xticks(range(TREND_YEARS[0], TREND_YEARS[1] + 1, 5))
+        ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}"))
+    journal.save(fig, os.path.join(OUT, "modalities"), pd.DataFrame(values))
+
+
 def main() -> None:
     os.makedirs(OUT, exist_ok=True)
     g = genes()
@@ -450,8 +591,11 @@ def main() -> None:
     n["g2p"] = g2p_agreement()
     with open(os.path.join(OUT, "numbers.json"), "w") as f:
         json.dump(n, f, indent=1)
+    dr = drugs(g)
+    dr.to_csv(os.path.join(OUT, "drugs.csv"), index=False)
     figure(g, s)
     mechanism_figure(d)
+    modality_figure(dr)
     print(json.dumps(n, indent=1))
 
 
