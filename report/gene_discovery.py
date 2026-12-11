@@ -16,7 +16,7 @@ the paper's disease map. table() gives every one of them (cancer and infectious 
   it and the terms that fold into it, with that report's gene, PMID, year, institution, country and kind of institution; genes:
   the traced genes among them.
 
-Writes report/output/gene_discovery/: diseases.csv (the table's Mendelian diseases), attrition and figure and sankey
+Writes report/output/gene_discovery/: diseases.csv (the table's Mendelian diseases, without LIST_DROPS), attrition and figure and sankey
 (PNG, SVG, PDF and values), funnel.csv (the diseases with a traced discovery at each stage, by kind of discovering
 institution), institutions.csv (the institutions with the most discoveries), countries.csv and numbers.json.
 """
@@ -52,6 +52,7 @@ PROGRAMS_SQL = """SELECT p.program_id, p.mondo_id, bool_or(s.lead_sponsor_class 
                   WHERE p.mondo_id IS NOT NULL GROUP BY 1, 2"""
 MENDELIAN = ("monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown")
 GENE_FOUND = ("monogenic", "mendelian_heterogeneous")
+LIST_DROPS = ["country", "industry", "institution_type", "pmid_check", "gene_named"]  # kept for the charts, not the list
 DISCOVERY = ["symbol", "pmid", "year", "institution", "institution_name", "country", "institution_type", "confidence",
              "pmid_check", "gene_named"]
 
@@ -284,7 +285,7 @@ def main() -> None:
     g = frame.query(DISCOVERY_SQL)
     t = table()
     m = t[t["class"].isin(MENDELIAN)]
-    m.to_csv(os.path.join(OUT, "diseases.csv"), index=False)
+    m.drop(columns=LIST_DROPS).to_csv(os.path.join(OUT, "diseases.csv"), index=False)
     d = m[m.institution_type.notna()]
     f = funnel(d)
     f.to_csv(os.path.join(OUT, "funnel.csv"), index=False)
