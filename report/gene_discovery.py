@@ -1,18 +1,25 @@
-"""From gene discovery to drug: who found the genes of the inherited diseases, and how far drug development has got
-with each disease.
+"""From gene discovery to drug: every disease with its genetic class, who found its gene, how far drug development has
+got and the burden it carries, in one table that every chart counts.
 
-    python -m report.gene_discovery     # after pipeline.gene_discovery verify
+    python -m report.gene_discovery     # after report.disease_landscape, pipeline.gene_discovery verify and names,
+                                        #   and pipeline.disease_burden share
 
-Unit: a disease of class monogenic or mendelian_heterogeneous with a traced gene (preclin.gene_discovery, pairs traced
-themselves, not inherited). A disease with several genes takes the kind of institution and country of its earliest
-traced report (its discovery). Its drug development, counting programs on the disease or any MONDO subtype of it:
-tried (a drug program, any sponsor: preclin.dev_program), industry (a program with a trial whose lead sponsor
-ClinicalTrials.gov classes as industry) and approved (an FDA approval of a program on it:
-preclin.dev_program_approval).
+Unit: a distinct disease of report.disease_landscape (subtypes folded into the disease they belong to), the unit of
+the paper's disease map. table() gives every one of them (cancer and infectious disease included):
+- class: its genetic class (preclin.disease_class), Mendelian when monogenic, mendelian_heterogeneous or
+  mendelian_gene_unknown, its gene found when one of the first two;
+- tried and approved: how far drugs have got with it or any disease folded into it (the landscape's family_status);
+  industry: tried, with a program on it or a term under it (report.disease_burden distinct_of) whose trial
+  ClinicalTrials.gov gives an industry lead sponsor; programs: those programs;
+- dalys: its share of its WHO GHE 2021 cause's DALYs (pipeline.disease_burden shares);
+- plain_name (Mendelian diseases): its name in plain words (pipeline.gene_discovery names);
+- the discovery: the earliest traced first report (preclin.gene_discovery, a broader term taking its subtype's) among
+  it and the terms that fold into it, with that report's gene, PMID, year, institution, country and kind of institution; genes:
+  the traced genes among them.
 
-Writes report/output/gene_discovery/: figure (PNG, SVG, PDF and values), diseases.csv (one row per disease), funnel.csv (diseases at each stage, by kind of
-discovering institution), institutions.csv (the institutions with the most discoveries), countries.csv and
-numbers.json.
+Writes report/output/gene_discovery/: diseases.csv (the table's Mendelian diseases), attrition and figure and sankey
+(PNG, SVG, PDF and values), funnel.csv (the diseases with a traced discovery at each stage, by kind of discovering
+institution), institutions.csv (the institutions with the most discoveries), countries.csv and numbers.json.
 """
 from __future__ import annotations
 
@@ -27,49 +34,52 @@ import numpy as np
 import pandas as pd
 
 from report import style as journal
-from report import frame
+from pipeline.disease_burden import causes, shares
+from pipeline.disease_genetics import DESCENDANTS_SQL
+from pipeline.gene_discovery import plain_names
+from report import disease_landscape, frame
+from report.disease_burden import distinct_of
 from report.figures import styled
 
 OUT = os.path.join(frame.REPO, "report", "output", "gene_discovery")
-DISCOVERY_SQL = """SELECT g.mondo_id, t.label AS disease, g.symbol, g.pmid, g.year, g.institution, g.institution_name,
-                          g.country, g.institution_type, g.confidence, g.pmid_check, g.gene_named
-                   FROM preclin.gene_discovery g
-                   JOIN preclin.ontology_term t ON t.ontology = 'MONDO' AND t.term_id = g.mondo_id
-                   WHERE g.inherited_from IS NULL"""
-SUBTYPES_SQL = """SELECT ancestor_id AS mondo_id, term_id FROM preclin.ontology_ancestor
-                  WHERE ontology = 'MONDO' AND ancestor_id = ANY(%s)
-                  UNION SELECT unnest(%s::text[]), unnest(%s::text[])"""
-PROGRAMS_SQL = """SELECT p.program_id, p.mondo_id,
-                         bool_or(s.lead_sponsor_class = 'INDUSTRY') AS industry,
-                         bool_or(a.approved = 'yes') AS approved
+# Every traced pair, a broader term's carrying the answer of the subtype it inherits from; DISCOVERY_SQL counts each
+# discovery once
+PAIRS_SQL = """SELECT mondo_id, symbol, pmid, year, institution, institution_name, country, institution_type, confidence,
+                      pmid_check, gene_named FROM preclin.gene_discovery"""
+DISCOVERY_SQL = PAIRS_SQL + " WHERE inherited_from IS NULL"
+PROGRAMS_SQL = """SELECT p.program_id, p.mondo_id, bool_or(s.lead_sponsor_class = 'INDUSTRY') AS industry
                   FROM preclin.dev_program p
                   LEFT JOIN preclin.dev_program_trial dt USING (program_id)
                   LEFT JOIN preclin.ctgov_study s USING (nct_id)
-                  LEFT JOIN preclin.dev_program_approval a USING (program_id)
-                  WHERE p.mondo_id = ANY(%s) GROUP BY 1, 2"""
-STAGES = ["diseases", "tried", "industry", "approved"]
-CLASS_SQL = """SELECT mondo_id, class FROM preclin.disease_class WHERE class NOT IN ('grouping', 'unclassified')"""
+                  WHERE p.mondo_id IS NOT NULL GROUP BY 1, 2"""
 MENDELIAN = ("monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown")
 GENE_FOUND = ("monogenic", "mendelian_heterogeneous")
+DISCOVERY = ["symbol", "pmid", "year", "institution", "institution_name", "country", "institution_type", "confidence",
+             "pmid_check", "gene_named"]
 
 
-def diseases() -> pd.DataFrame:
-    """One row per disease: its earliest traced discovery and how far drugs have got with it or its subtypes."""
-    g = frame.query(DISCOVERY_SQL)
-    first = g.sort_values(["year", "symbol"]).drop_duplicates("mondo_id")
-    ids = list(first.mondo_id)
-    sub = frame.query(SUBTYPES_SQL, (ids, ids, ids))
-    progs = frame.query(PROGRAMS_SQL, (list(sub.term_id.unique()),))
-    reach = sub.merge(progs, left_on="term_id", right_on="mondo_id", suffixes=("", "_program"))
-    by = reach.groupby("mondo_id").agg(programs=("program_id", "nunique"), industry=("industry", "any"),
-                                       approved=("approved", "any"))
-    d = first.set_index("mondo_id").join(by)
-    d["programs"] = d.programs.fillna(0).astype(int)
-    d["tried"] = d.programs.gt(0)
-    d["industry"] = d.industry.fillna(False).astype(bool)
-    d["approved"] = d.approved.fillna(False).astype(bool)
-    d["genes"] = g.groupby("mondo_id").symbol.nunique()
-    return d.reset_index()
+def table() -> pd.DataFrame:
+    """One row per distinct disease (see the module docstring)."""
+    t = pd.read_csv(os.path.join(disease_landscape.OUT, "terms.csv"))
+    d = t[t.distinct][["mondo_id", "label", "genetics", "family_status"]].rename(
+        columns={"label": "disease", "genetics": "class"})
+    to_distinct = distinct_of(set(t.mondo_id), set(d.mondo_id), frame.query(DESCENDANTS_SQL))
+    g = frame.query(PAIRS_SQL).assign(disease_id=lambda x: x.mondo_id.map(to_distinct)).dropna(
+        subset=["disease_id"])
+    first = g.sort_values(["year", "symbol"]).drop_duplicates("disease_id").set_index("disease_id")[DISCOVERY]
+    p = frame.query(PROGRAMS_SQL).assign(disease_id=lambda x: x.mondo_id.map(to_distinct))
+    by = p.groupby("disease_id").agg(programs=("program_id", "nunique"), industry=("industry", "any"))
+    c = causes()
+    s = shares().merge(c[["code", "dalys"]], on="code")
+    d = d.assign(plain_name=d.mondo_id.map(plain_names()),
+                 tried=d.family_status.ne("never_tried"), approved=d.family_status.isin(["approved", "solved"]),
+                 programs=d.mondo_id.map(by.programs).fillna(0).astype(int),
+                 dalys=d.mondo_id.map(pd.Series((s.dalys * s.share).to_numpy(), index=s.mondo_id)).fillna(0.0),
+                 genes=d.mondo_id.map(g.groupby("disease_id").symbol.nunique()).fillna(0).astype(int))
+    d["industry"] = d.tried & d.mondo_id.map(by.industry).fillna(False).astype(bool)
+    d = d.join(first, on="mondo_id")
+    return d[["mondo_id", "disease", "plain_name", "class", "tried", "industry", "approved", "programs", "dalys",
+              "genes", *DISCOVERY]]
 
 
 def funnel(d: pd.DataFrame) -> pd.DataFrame:
@@ -220,28 +230,15 @@ def sankey(d: pd.DataFrame) -> None:
                  d.groupby(["institution_type", "program", "sponsor", "fda"]).size().rename("diseases").reset_index())
 
 
-def landscape() -> pd.DataFrame:
-    """Every MONDO disease but grouping terms: its class, and whether a drug program, and an FDA approval, reaches it
-    or any of its subtypes."""
-    c = frame.query(CLASS_SQL)
-    ids = list(c.mondo_id)
-    sub = frame.query(SUBTYPES_SQL, (ids, ids, ids))
-    progs = frame.query(PROGRAMS_SQL, (list(sub.term_id.unique()),))
-    reach = sub.merge(progs, left_on="term_id", right_on="mondo_id", suffixes=("", "_program")).groupby(
-        "mondo_id").approved.any()
-    return c.assign(tried=c.mondo_id.isin(reach.index),
-                    approved=c.mondo_id.map(reach).fillna(False).astype(bool))
-
-
 @styled
-def attrition(c: pd.DataFrame) -> None:
-    """(a) all diseases, then the Mendelian ones, those with their gene found, those a drug program has tried and
-    those with an FDA-approved drug, on a log scale with each stage's share of all diseases and of the one above; (b) the share of diseases
-    with a drug program and with an approved drug: Mendelian with the gene found, Mendelian with no gene found, and
-    every other disease, with Wilson 95% intervals."""
-    mend, gene = c["class"].isin(MENDELIAN), c["class"].isin(GENE_FOUND)
-    steps = [("All diseases", len(c)), ("Mendelian", int(mend.sum())), ("Gene found", int(gene.sum())),
-             ("Drug program", int((gene & c.tried).sum())), ("FDA-approved drug", int((gene & c.approved).sum()))]
+def attrition(t: pd.DataFrame) -> None:
+    """Counts of table() t. (a) all diseases, then the Mendelian ones, those with their gene found, those a drug
+    program has tried and those with an FDA-approved drug, on a log scale with each stage's share of all diseases and
+    of the one above; (b) the share of diseases with a drug program and with an approved drug: Mendelian with the gene
+    found, Mendelian with no gene found, and every other disease, with Wilson 95% intervals."""
+    mend, gene = t["class"].isin(MENDELIAN), t["class"].isin(GENE_FOUND)
+    steps = [("All diseases", len(t)), ("Mendelian", int(mend.sum())), ("Gene found", int(gene.sum())),
+             ("Drug program", int((gene & t.tried).sum())), ("FDA-approved drug", int((gene & t.approved).sum()))]
     fig = plt.figure(figsize=(journal.DOUBLE, 75 * journal.MM))
     a = fig.add_axes((0.14, 0.2, 0.36, 0.72))
     b = fig.add_axes((0.72, 0.2, 0.26, 0.72))
@@ -258,11 +255,11 @@ def attrition(c: pd.DataFrame) -> None:
     a.xaxis.set_minor_locator(plt.NullLocator())
     a.set_yticks([-i for i in range(len(steps))], [s[0] for s in steps])
     a.set_xlabel("Diseases (log scale)")
-    groups = [("Mendelian,\ngene found", gene), ("Mendelian,\nno gene found", c["class"].eq("mendelian_gene_unknown")),
+    groups = [("Mendelian,\ngene found", gene), ("Mendelian,\nno gene found", t["class"].eq("mendelian_gene_unknown")),
               ("Not Mendelian", ~mend)]
     rows = []
     for i, (lab, m) in enumerate(groups):
-        x = c[m]
+        x = t[m]
         for j, (col, slab, colour) in enumerate([("tried", "Drug program", journal.SKY),
                                                  ("approved", "FDA-approved drug", journal.INK)]):
             k, n = int(x[col].sum()), len(x)
@@ -288,8 +285,10 @@ def attrition(c: pd.DataFrame) -> None:
 def main() -> None:
     os.makedirs(OUT, exist_ok=True)
     g = frame.query(DISCOVERY_SQL)
-    d = diseases()
-    d.to_csv(os.path.join(OUT, "diseases.csv"), index=False)
+    t = table()
+    m = t[t["class"].isin(MENDELIAN)]
+    m.to_csv(os.path.join(OUT, "diseases.csv"), index=False)
+    d = m[m.institution_type.notna()]
     f = funnel(d)
     f.to_csv(os.path.join(OUT, "funnel.csv"), index=False)
     inst = g.groupby(["institution_name", "country"]).agg(
@@ -297,7 +296,13 @@ def main() -> None:
     inst.sort_values("discoveries", ascending=False).to_csv(os.path.join(OUT, "institutions.csv"), index=False)
     g.country.value_counts().rename("discoveries").rename_axis("country").reset_index().to_csv(
         os.path.join(OUT, "countries.csv"), index=False)
-    n = {"pairs": len(g), "genes": int(g.symbol.nunique()), "diseases": len(d),
+    n = {"distinct_diseases": len(t), "dalys": float(t.dalys.sum()),
+         "by_class": t.groupby("class").agg(diseases=("mondo_id", "size"), tried=("tried", "sum"),
+                                            approved=("approved", "sum"), dalys=("dalys", "sum")).to_dict(orient="index"),
+         "mendelian": {"diseases": len(m), "tried": int(m.tried.sum()), "approved": int(m.approved.sum()),
+                       "dalys": float(m.dalys.sum()), "dalys_tried": float(m[m.tried].dalys.sum()),
+                       "plain_named": int(m.plain_name.notna().sum())},
+         "pairs": len(g), "genes": int(g.symbol.nunique()), "diseases": len(d),
          "institution_type": g.institution_type.value_counts().to_dict(),
          "pmid_check": g.pmid_check.value_counts().to_dict(),
          "gene_named": g.gene_named.value_counts(dropna=False).rename(str).to_dict(),
@@ -308,7 +313,7 @@ def main() -> None:
         json.dump(n, fh, indent=1)
     figure(g, f, inst)
     sankey(d)
-    attrition(landscape())
+    attrition(t)
     print(f.to_string(index=False))
 
 

@@ -7,6 +7,8 @@ cause the disease, and the group that made it.
                                                #   unresolved; run verify again after it
     python -m pipeline.gene_discovery institutions  # LLM: each institution's standard name, merged within each
                                                     #   country; run verify again after it
+    python -m pipeline.gene_discovery names    # LLM: the plain name of every Mendelian distinct disease (after
+                                               #   python -m report.disease_landscape)
     python -m pipeline.gene_discovery summary  # counts by institution type, country and decade
 
 The pairs are every gene curated as the cause of a disease of class monogenic or mendelian_heterogeneous
@@ -27,6 +29,7 @@ from __future__ import annotations
 import argparse
 import difflib
 import json
+import os
 import re
 import time
 import urllib.parse
@@ -49,6 +52,7 @@ PAIRS_SQL = """WITH cls AS (SELECT mondo_id FROM preclin.disease_class WHERE cla
                FROM g JOIN preclin.ontology_term t ON t.ontology = 'MONDO' AND t.term_id = g.mondo_id"""
 SUBTYPES_SQL = """SELECT ancestor_id, term_id FROM preclin.ontology_ancestor
                   WHERE ontology = 'MONDO' AND ancestor_id = ANY(%s) AND term_id = ANY(%s)"""
+LANDSCAPE_TERMS = os.path.join(frame.REPO, "report", "output", "disease_landscape", "terms.csv")
 INSTITUTION_TYPES = ("university", "hospital", "government_institute", "nonprofit_institute", "company", "consortium")
 
 SYSTEM = """You find who first identified a gene as the cause of an inherited disease: the first published report that germline variants in the gene cause the disease. Not a later confirmation, a review, or a report of a further family. If the disease was first linked to a chromosomal locus and the gene found later, the answer is the paper that identified the gene. If the gene was first reported for a broader or overlapping condition and the disease named here is the same condition under another name, give that first report.
@@ -346,6 +350,46 @@ def repair(_args) -> None:
     print(f"unresolved={len(items)} decided={len(decided)}")
 
 
+NAME_SYSTEM = """You give the plain name of a disease: the name a patient group, a clinician or a news article would use, for a reader who is not a geneticist. You are given the disease's ontology name, its synonyms and its definition. Return the most widely used name in plain words: spell out abbreviations, put a qualifier after the main name ("hemoglobin C disease" stays; "cholestasis, progressive familial intrahepatic, 10" becomes "progressive familial intrahepatic cholestasis type 10"), and keep the type number or the gene when it is what tells this disease from its relatives ("Coffin-Siris syndrome type 5", "GNAO1 encephalopathy"). A disease with no name beyond its ontology name keeps that name, reordered into plain words. Do not invent a name or describe the disease."""
+NAME_SCHEMA = {"type": "object", "properties": {"name": {"type": "string"}}, "required": ["name"],
+               "additionalProperties": False}
+NAMES_SQL = """SELECT term_id AS mondo_id, label, synonyms, left(definition, 400) AS definition
+               FROM preclin.ontology_term WHERE ontology = 'MONDO' AND term_id = ANY(%s)"""
+MENDELIAN = ("monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown")
+
+
+def render_name(p: dict) -> str:
+    lines = [f"Ontology name: {p['label']}"]
+    if p["synonyms"]:
+        lines.append("Synonyms: " + "; ".join(p["synonyms"]))
+    if p["definition"]:
+        lines.append(f"Definition: {p['definition']}")
+    return "\n".join(lines)
+
+
+NAME_TASK = llm.Task(name="disease_plain_name", prompt_version="v1", schema_version="v1", system=NAME_SYSTEM,
+                     schema=NAME_SCHEMA, render=render_name, subject_type="disease", model="claude-sonnet-5",
+                     effort="low", max_tokens=400)
+
+
+def names(_args) -> None:
+    """The plain name (NAME_TASK) of every distinct disease of a MENDELIAN class in the disease landscape."""
+    t = pd.read_csv(LANDSCAPE_TERMS, usecols=["mondo_id", "genetics", "distinct"])
+    ids = list(t[t.distinct & t.genetics.isin(MENDELIAN)].mondo_id)
+    rows = frame.query(NAMES_SQL, (ids,))
+    items = {r.mondo_id: {"label": r.label, "synonyms": list(r.synonyms)[:12],
+                          "definition": r.definition if isinstance(r.definition, str) else ""}
+             for r in rows.itertuples()}
+    decided = llm.decisions(llm.run(NAME_TASK, items))
+    print(f"diseases={len(items)} decided={len(decided)}")
+
+
+def plain_names() -> dict[str, str]:
+    """mondo_id -> plain name, from the latest decisions of NAME_TASK."""
+    d = llm.latest_decisions(NAME_TASK.name, NAME_TASK.prompt_version)
+    return {k: o["name"] for k, o in zip(d.key, d.parsed_output)}
+
+
 def institution_key(institution: str, country: str) -> str:
     return f"{country}|{institution}"
 
@@ -394,6 +438,7 @@ def main() -> None:
     sub.add_parser("verify").set_defaults(fn=verify)
     sub.add_parser("repair").set_defaults(fn=repair)
     sub.add_parser("institutions").set_defaults(fn=institutions)
+    sub.add_parser("names").set_defaults(fn=names)
     sub.add_parser("summary").set_defaults(fn=summary)
     args = ap.parse_args()
     args.fn(args)
