@@ -9,7 +9,7 @@ preclin.gene_disease_mechanism (pipeline.targets mechanism), the primary targets
 report/output/stop_causes programs.csv with their failure modes (report.engaged_modes), and the distinct diseases of
 report.gene_discovery. Writes report/output/druggability/: genes.csv (each protein-coding gene's family, location and
 LOEUF band, DALYs, whether it causes disease and how, and whether it is a drug target), programs.csv (each Phase 2
-program's fate and target), diseases.csv, numbers.json, the figure and the mechanism figure (PNG, SVG, PDF, values).
+program's fate and target), diseases.csv, burden.csv (every distinct disease with a burden placed: class, tried, DALYs), numbers.json, the figure and the mechanism figure (PNG, SVG, PDF, values).
 
 (a) How over- or under-represented each kind of gene (AXES: family, location, pocket, disorder, expression, burden,
 how its disease-causing variants act, mutation tolerance) is among the targets of drug programs, against among the
@@ -20,7 +20,9 @@ program's target is labelled by how the gene's variants act in the diseases they
 the program is for. numbers.json also holds the Mendelian diseases with one known gene tried and approved
 by mechanism. The mechanism figure: the share of the Mendelian diseases with their gene found that a drug program,
 and an FDA-approved drug, has reached (the disease or a subtype), by how the disease's genes act (disease_mechanism),
-with Wilson 95% intervals. Family and location are read
+with Wilson 95% intervals. diseases.csv also holds what a drug must do in each disease (disease_need: block, restore
+inside the cell, replace a secreted protein, or not established).
+Family and location are read
 from UniProt alone, and LOEUF from population variation, never from whether a drug exists.
 """
 from __future__ import annotations
@@ -125,8 +127,6 @@ SHOWN_FATE = {"efficacy": "efficacy", "safety": "safety", "sponsor_decision": "b
 MECHANISMS = {"gain_of_function": "Gain of function", "dominant_negative": "Dominant negative",
               "loss_of_function": "Loss of function", "mixed": "Gene acts both ways",
               "unknown": "Not established"}
-
-
 def disease_mechanism(ms: set[str]) -> str:
     """One disease's mechanism from those of its genes: the one they share; dominant negative when some genes act so
     and none gains function; mixed when some lose and others gain function (or one acts both ways); unknown when no
@@ -227,19 +227,44 @@ def programs(g: pd.DataFrame) -> pd.DataFrame:
     return p2[["program_id", "moiety_id", "mondo_id", "bio_area", "entry", "fate", *cols]]
 
 
+def disease_need(mechanism: str, secreted: bool) -> str:
+    """What a drug must do in a disease: block when its genes gain function or act dominant negative, replace
+    from outside when they lose function and every such gene's protein is secreted, restore inside the cell when they
+    lose function otherwise, and unknown when the mechanism is mixed or not established."""
+    if mechanism in ("gain_of_function", "dominant_negative"):
+        return "block"
+    if mechanism == "loss_of_function":
+        return "replace" if secreted else "restore"
+    return "unknown"
+
+
+def burden() -> pd.DataFrame:
+    """Every distinct disease placed under a GHE cause (report.disease_burden distinct_terms, dalys_of) with its class,
+    whether a drug program has reached it, and its DALYs, for the burden bars of Fig. 4b."""
+    t = distinct_terms()
+    dalys = dalys_of(t, causes())
+    t = t[t.mondo_id.isin(dalys.index)]
+    return t[["mondo_id", "genetics", "tried", "approved"]].assign(dalys=t.mondo_id.map(dalys))
+
+
 def diseases(c: pd.DataFrame) -> pd.DataFrame:
-    """The distinct Mendelian diseases with their gene found (report.gene_discovery table) with their curated genes and
-    mechanism, each curated gene-disease pair counted for the distinct disease its disease folds into (distinct_of).
-    A disease whose class says its gene is found but that has no gene in the curated lists has genes 0."""
+    """The distinct Mendelian diseases with their gene found (report.gene_discovery table) with their curated genes,
+    mechanism and what a drug must do (disease_need, from the location of its loss-of-function genes), each curated
+    gene-disease pair counted for the distinct disease its disease folds into (distinct_of). A disease whose class
+    says its gene is found but that has no gene in the curated lists has genes 0."""
     pairs = frame.query(PAIRS_SQL, (list(CLASSES),))
     mech = pairs.merge(frame.query(HGNC_SQL), on="symbol").merge(frame.query(MECHANISM_SQL),
                                                                   on=["ensembl_id", "mondo_id"])
+    mech = mech.merge(frame.query(CLASS_SQL)[["ensembl_id", "location"]], on="ensembl_id", how="left")
     to = distinct_of(set(pairs.mondo_id), set(c.mondo_id), frame.query(DESCENDANTS_SQL))
     pairs, mech = pairs.assign(disease=pairs.mondo_id.map(to)), mech.assign(disease=mech.mondo_id.map(to))
     by = mech.groupby("disease").risk_mechanism.agg(lambda s: disease_mechanism(set(s)))
+    lost = mech[mech.risk_mechanism.eq("loss_of_function")]
+    secreted = lost.groupby("disease").location.agg(lambda s: bool(s.eq("secreted").all()))
     d = c[c["class"].isin(GENE_FOUND)]
-    return d.assign(genes=d.mondo_id.map(pairs.groupby("disease").symbol.nunique()).fillna(0).astype(int),
-                    mechanism=d.mondo_id.map(by).fillna("unknown"))
+    d = d.assign(genes=d.mondo_id.map(pairs.groupby("disease").symbol.nunique()).fillna(0).astype(int),
+                 mechanism=d.mondo_id.map(by).fillna("unknown"))
+    return d.assign(need=[disease_need(m, bool(secreted.get(i, False))) for i, m in zip(d.mondo_id, d.mechanism)])
 
 
 def g2p_agreement() -> dict:
@@ -567,6 +592,7 @@ def main() -> None:
     g.to_csv(os.path.join(OUT, "genes.csv"), index=False)
     s.to_csv(os.path.join(OUT, "programs.csv"), index=False)
     d.to_csv(os.path.join(OUT, "diseases.csv"), index=False)
+    burden().to_csv(os.path.join(OUT, "burden.csv"), index=False)
     n = {"genes": len(g), "mendelian_genes": int(g.mendelian.sum()), "target_genes": int(g.target.sum()),
          "programs": len(s), "fate": s.fate.value_counts().to_dict(),
          "fate_by": {col: pd.crosstab(s[col], s.fate, normalize="index").round(4).to_dict(orient="index")
@@ -574,6 +600,8 @@ def main() -> None:
          "programs_by": {col: s[col].value_counts().to_dict() for _, col, _ in AXES},
          "diseases": len(d), "no_curated_gene": int(d.genes.eq(0).sum()), "one_gene": int(d.genes.eq(1).sum()),
          "mechanism": d.mechanism.value_counts().to_dict(),
+         "by_need": d.groupby("need").agg(diseases=("tried", "size"), tried=("tried", "mean"),
+                                          approved=("approved", "mean")).to_dict(orient="index"),
          "one_gene_by_mechanism": d[d.genes.eq(1)].groupby("mechanism").agg(
              diseases=("tried", "size"), tried=("tried", "mean"),
              approved=("approved", "mean")).to_dict(orient="index"),
