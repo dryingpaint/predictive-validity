@@ -10,6 +10,7 @@ from __future__ import annotations
 import importlib.util
 import json
 import os
+import shutil
 
 import matplotlib
 matplotlib.use("Agg")
@@ -397,17 +398,60 @@ def cumulative_panel(ax) -> pd.DataFrame:
     return by.reset_index().melt(id_vars="year", var_name="heading", value_name="cumulative_targets")
 
 
+# Fig. 2d: the kinds of target drug programs pick, against the genes that cause disease (report.druggability panel a)
+PICKED_AXES = [("Protein family", "family"), ("Location", "location")]
+PICKED_LIM = (0.25, 8)
+
+
+def picked_panel(ax) -> pd.DataFrame:
+    """Each protein family and location's share among drug-program targets relative to among the genes that cause
+    disease, with its 95% interval (report/output/druggability figure.values.csv, panel a), filled where the interval
+    excludes 1 as in Fig. 2b."""
+    from report.druggability import FAMILIES, LOCATIONS
+    names = {"family": FAMILIES, "location": LOCATIONS}
+    v = pd.read_csv(os.path.join(OUT, "druggability", "figure.values.csv"))
+    v = v[v.panel.eq("a")].set_index(["axis", "level"])
+    y, ticks, rows = 0.0, [], []
+    for heading, col in PICKED_AXES:
+        ticks.append((y, heading, True))
+        y -= 1
+        for level, label in names[col].items():
+            r = v.loc[(col, level)]
+            clear = r.lo > 1 or r.hi < 1
+            ax.plot([np.log2(max(r.lo, PICKED_LIM[0])), np.log2(min(r.hi, PICKED_LIM[1]))], [y, y], color=journal.INK,
+                    linewidth=0.9)
+            ax.plot(np.log2(r.ratio), y, "o", markersize=4, color=journal.INK,
+                    markerfacecolor=journal.INK if clear else "white", markeredgewidth=0.8)
+            ticks.append((y, label, False))
+            rows.append({"axis": col, "level": level, "ratio": r.ratio, "lo": r.lo, "hi": r.hi})
+            y -= 1
+        y -= 0.4
+    ax.set_yticks([t[0] for t in ticks], [t[1] for t in ticks], fontsize=journal.FLOOR)
+    for t, (_, _, bold) in zip(ax.get_yticklabels(), ticks):
+        if bold:
+            t.set_fontweight("bold")
+    ax.set_ylim(y + 0.6, 0.6)
+    ax.axvline(0, color=journal.INK, linewidth=0.5)
+    xt = [0.25, 0.5, 1, 2, 4, 8]
+    ax.set_xticks(np.log2(xt), ["0.25", "0.5", "1", "2", "4", "8"])
+    ax.set_xlim(*np.log2(PICKED_LIM))
+    ax.set_xlabel("Drug targets against\ngenes that cause disease")
+    bare_y(ax)
+    return pd.DataFrame(rows)
+
+
 @styled
 def fig2():
     """Where targets came from and how they fared: (a, b) one row per origin across aligned columns (origin_columns),
-    (c) cumulative new targets by year (cumulative_panel)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 215 * journal.MM))
-    top, h = 0.975, 0.63
+    (c) cumulative new targets by year (cumulative_panel), (d) the kinds of target programs pick (picked_panel)."""
+    fig = plt.figure(figsize=(journal.DOUBLE, journal.MAX_HEIGHT))
+    top, h = 0.98, 0.55
     cols = [(0.27, 0.27), (0.62, 0.33)]
     a, b = (fig.add_axes((x, top - h, w, h)) for x, w in cols)
-    c = fig.add_axes((0.08, 0.045, 0.56, 0.19))
-    parts = {"a-b": origin_columns(a, b), "c": cumulative_panel(c)}
-    journal.letters(fig, {"a": a, "b": b, "c": c})
+    c = fig.add_axes((0.08, 0.05, 0.27, 0.3))
+    d = fig.add_axes((0.8, 0.07, 0.18, 0.28))
+    parts = {"a-b": origin_columns(a, b), "c": cumulative_panel(c), "d": picked_panel(d)}
+    journal.letters(fig, {"a": a, "b": b, "c": c, "d": d})
     save(fig, 2, parts)
 
 
@@ -645,6 +689,15 @@ def fig3():
 
 
 @styled
+def extended_druggability():
+    """The kinds of target drug programs pick and what became of them, and the modalities that reach each kind and how
+    they changed: report.druggability's figure and modality figure, drawn there at final size, published as Extended
+    Data."""
+    for source, name in (("figure", "extended_druggability"), ("modalities", "extended_modalities")):
+        for ext in ("png", "svg", "pdf", "values.csv"):
+            shutil.copyfile(os.path.join(OUT, "druggability", f"{source}.{ext}"), os.path.join(PAPER, f"{name}.{ext}"))
+
+
 def extended_atlas():
     """Extended Data: the efficacy headline of every disease-mechanism pair of the atlas (figures.atlas_headline_panel,
     all pairs only)."""
@@ -866,7 +919,7 @@ def supplementary_map():
 def main():
     for draw in (fig1, fig2, fig3, fig4, extended_entry, extended_six_year, extended_atlas,
                  extended_burden_route, extended_target_role, supplementary_map, supplementary_phases, table1,
-                 extended_therapy_types):
+                 extended_therapy_types, extended_druggability):
         draw()
 
 
