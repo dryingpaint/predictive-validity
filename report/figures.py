@@ -221,14 +221,16 @@ def stop_causes_by_phase():
 
 @styled
 def approval_likelihood():
-    """Likelihood of FDA approval from Phase 1 by disease area (a) and by modality (b), with 95% intervals; a black
-    tick is BIO's estimate for 2011 to 2020 (report.bio). The highest stratum of each panel is blue. A stratum with
-    too few entities resolved in a phase for an LOA (report.section1) is a row below the others with no bar, naming
-    the phase and its count of resolved entities."""
-    fig, axes = journal.figure("double", 105 * journal.MM, ncols=2)
+    """Likelihood of FDA approval from Phase 1 by disease area (a), by modality (b) and by disease class (c), with 95%
+    intervals; a black tick is BIO's estimate for 2011 to 2020 (report.bio), which has none by class. The highest
+    stratum of each panel is blue. A stratum with too few entities resolved in a phase for an LOA (report.section1) is
+    a row below the others with no bar, naming the phase and its count of resolved entities."""
+    fig, grid = journal.figure("double", 155 * journal.MM, nrows=2, ncols=2, gridspec_kw={"height_ratios": [15, 9]})
+    grid[1, 1].remove()
+    axes = [grid[0, 0], grid[0, 1], grid[1, 0]]
     values = []
-    for ax, csv, ref, letter in zip(axes, ("loa_by_area.csv", "loa_by_modality.csv"), (bio.AREA_LOA, bio.MODALITY_LOA),
-                                    "ab"):
+    for ax, csv, ref, letter in zip(axes, ("loa_by_area.csv", "loa_by_modality.csv", "loa_by_class.csv"),
+                                    (bio.AREA_LOA, bio.MODALITY_LOA, {}), "abc"):
         all_rows = pd.read_csv(os.path.join(OUT, "section1", csv))
         df = all_rows.dropna(subset=["loa"]).sort_values("loa")
         unest = all_rows[all_rows.loa.isna()].sort_values("n_entities")
@@ -262,7 +264,7 @@ def approval_likelihood():
         ax.set_xlim(0, 36)
         ax.set_ylim(-0.6, len(df) - 0.4)
         ax.set_xlabel("Approval from Phase 1 (%)")
-    journal.letters(fig, dict(zip("ab", axes)))
+    journal.letters(fig, dict(zip("abc", axes)))
     journal.save(fig, trend_values("approval_likelihood"), pd.DataFrame(values))
 
 
