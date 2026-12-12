@@ -399,16 +399,16 @@ def cumulative_panel(ax) -> pd.DataFrame:
 
 
 # Fig. 4a: the kinds of target drug programs pick, against the genes that cause disease (report.druggability panel a)
-PICKED_AXES = [("Protein family", "family"), ("Location", "location")]
+PICKED_AXES = [("Protein family", "family"), ("Location", "location"), ("How the gene's variants act", "mechanism")]
 PICKED_LIM = (0.25, 8)
 
 
 def picked_panel(ax) -> pd.DataFrame:
-    """Each protein family and location's share among drug-program targets relative to among the genes that cause
+    """Each protein family, location and way the gene's disease-causing variants act: its share among drug-program targets relative to among the genes that cause
     disease, with its 95% interval (report/output/druggability figure.values.csv, panel a), filled where the interval
     excludes 1 as in Fig. 2b."""
-    from report.druggability import FAMILIES, LOCATIONS
-    names = {"family": FAMILIES, "location": LOCATIONS}
+    from report.druggability import FAMILIES, GENE_MECHANISMS, LOCATIONS
+    names = {"family": FAMILIES, "location": LOCATIONS, "mechanism": GENE_MECHANISMS}
     v = pd.read_csv(os.path.join(OUT, "druggability", "figure.values.csv"))
     v = v[v.panel.eq("a")].set_index(["axis", "level"])
     y, ticks, rows = 0.0, [], []
@@ -866,9 +866,12 @@ def extended_therapy_types():
     journal.save(fig, os.path.join(PAPER, "extended_therapy_types"), pd.DataFrame(values))
 
 
-# Fig. 4b: burden bands of a Mendelian disease (report.druggability diseases.csv dalys), upper edges
-NEED_BANDS = [(1e3, "Under 1,000"), (1e4, "1,000–\n10,000"), (1e5, "10,000–\n100,000"), (np.inf, "100,000\nor more")]
+# Fig. 4b: burden bands of a distinct disease (report.druggability burden.csv dalys), upper edges, and the fewest
+# diseases with a known causal gene a group of what a drug must do needs in a band to be drawn
+NEED_BANDS = [(1e3, "Under\n1,000"), (1e4, "1,000–\n10,000"), (1e5, "10,000–\n100,000"), (1e6, "100,000–\n1 million"),
+              (np.inf, "1 million\nor more")]
 NEED_COLORS = {"block": journal.BLUE, "restore": journal.SKY, "replace": journal.GREEN, "unknown": journal.NEUTRAL}
+NEED_MIN = 10
 
 
 def share_label(p: float) -> str:
@@ -876,38 +879,47 @@ def share_label(p: float) -> str:
 
 
 def need_panel(ax) -> pd.DataFrame:
-    """The Mendelian diseases with their gene found (report/output/druggability diseases.csv) by burden band
-    (NEED_BANDS): the share ever tried in each band (bar, Wilson 95% interval) and, as dots, within each band the share
-    tried of each group of what a drug must do (report.druggability NEEDS)."""
+    """Every distinct disease with a burden placed (report/output/druggability burden.csv) by burden band (NEED_BANDS):
+    the share ever tried in each band (bar, Wilson 95% interval); and, as dots, the share tried among the diseases with
+    a known causal gene (diseases.csv) of each group of what a drug must do (report.druggability NEEDS), where the group
+    has at least NEED_MIN diseases in the band."""
     from report.druggability import NEEDS
     from report.gene_discovery import wilson
+    edges = [-np.inf] + [b for b, _ in NEED_BANDS]
+    a = pd.read_csv(os.path.join(OUT, "druggability", "burden.csv"))
     d = pd.read_csv(os.path.join(OUT, "druggability", "diseases.csv"))
-    d["band"] = pd.cut(d.dalys.fillna(0), [-np.inf] + [b for b, _ in NEED_BANDS], labels=False)
+    a["band"] = pd.cut(a.dalys, edges, labels=False)
+    d["band"] = pd.cut(d.dalys.fillna(0), edges, labels=False)
     rows, ticks = [], []
     for i, (_, name) in enumerate(NEED_BANDS):
-        x = d[d.band.eq(i)]
+        x = a[a.band.eq(i)]
         k, n = int(x.tried.sum()), len(x)
         lo, hi = wilson(k, n)
-        ax.bar(i, k / n * 100, width=0.75, color=journal.LIGHT, linewidth=0)
+        ax.bar(i, k / n * 100, width=0.75, color=journal.LIGHT, linewidth=0,
+               label="All diseases" if i == 0 else None)
         ax.plot([i, i], [lo * 100, hi * 100], color=journal.INK, linewidth=0.5)
         ax.text(i, hi * 100 + 1.5, share_label(k / n), ha="center", fontsize=journal.FLOOR)
         rows.append({"band": name.replace("\n", " "), "need": "all", "diseases": n, "tried": k})
         for j, (key, label) in enumerate(NEEDS.items()):
-            y = x[x.need.eq(key)]
-            if len(y):
+            y = d[d.band.eq(i) & d.need.eq(key)]
+            if len(y) >= NEED_MIN:
                 ax.plot(i - 0.27 + 0.18 * j, y.tried.mean() * 100, "o", markersize=3.2, color=NEED_COLORS[key],
-                        markeredgewidth=0, label=label if i == 0 else None)
+                        markeredgewidth=0, label=label if key not in ax.get_legend_handles_labels()[1] else None)
                 rows.append({"band": name.replace("\n", " "), "need": key, "diseases": len(y),
                              "tried": int(y.tried.sum())})
-        ticks.append(f"{name}\n({n:,} diseases)")
+        ticks.append(f"{name}\n({n:,})")
     ax.set_xticks(range(len(NEED_BANDS)), ticks)
     ax.tick_params(axis="x", length=0)
-    ax.set_ylim(0, 75)
-    ax.set_yticks([0, 20, 40, 60], ["0%", "20%", "40%", "60%"])
-    ax.set_ylabel("Inherited diseases ever tried")
-    ax.set_xlabel("Disease burden per disease (DALYs, 2021)")
-    ax.legend(loc="upper left", fontsize=journal.FLOOR, handlelength=0.8, frameon=False, title="What a drug must do",
-              title_fontsize=journal.FLOOR)
+    ax.set_ylim(0, 105)
+    ax.set_yticks([0, 25, 50, 75, 100], ["0%", "25%", "50%", "75%", "100%"])
+    ax.set_ylabel("Diseases ever tried")
+    ax.set_xlabel("Disease burden per disease (DALYs, 2021; diseases)")
+    handles, labels = ax.get_legend_handles_labels()
+    needs = [v for v in NEEDS.values() if v in labels]
+    heading = matplotlib.patches.Patch(visible=False)  # a line of the legend with no mark
+    ax.legend([handles[labels.index("All diseases")], heading] + [handles[labels.index(v)] for v in needs],
+              ["All diseases", "With a known causal gene, by what a drug must do:"] + needs, loc="upper left",
+              fontsize=journal.FLOOR, handlelength=0.8, frameon=False)
     return pd.DataFrame(rows)
 
 
@@ -916,10 +928,10 @@ def fig4():
     """Druggability of targets and diseases: (a) the kinds of target programs pick (picked_panel); (b) inherited
     diseases tried by burden and by what a drug must do (need_panel); (c) diseases that approved drugs treat but do not
     solve, and why (figures.not_one_drug_panel)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 190 * journal.MM))
-    a = fig.add_axes((0.2, 0.5, 0.22, 0.47))
-    b = fig.add_axes((0.56, 0.56, 0.42, 0.41))
-    c = fig.add_axes((0.25, 0.2, 0.6, 0.17))
+    fig = plt.figure(figsize=(journal.DOUBLE, 210 * journal.MM))
+    a = fig.add_axes((0.2, 0.43, 0.22, 0.55))
+    b = fig.add_axes((0.56, 0.55, 0.42, 0.43))
+    c = fig.add_axes((0.25, 0.18, 0.6, 0.15))
     parts = {"a": picked_panel(a), "b": need_panel(b), "c": figures.not_one_drug_panel(c)}
     journal.letters(fig, {"a": a, "b": b, "c": c})
     save(fig, 4, parts)

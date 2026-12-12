@@ -9,7 +9,7 @@ preclin.gene_disease_mechanism (pipeline.targets mechanism), the primary targets
 report/output/stop_causes programs.csv with their failure modes (report.engaged_modes), and the distinct diseases of
 report.gene_discovery. Writes report/output/druggability/: genes.csv (each protein-coding gene's family, location and
 LOEUF band, DALYs, whether it causes disease and how, and whether it is a drug target), programs.csv (each Phase 2
-program's fate and target), diseases.csv, numbers.json, the figure and the mechanism figure (PNG, SVG, PDF, values).
+program's fate and target), diseases.csv, burden.csv (every distinct disease with a burden placed: class, tried, DALYs), numbers.json, the figure and the mechanism figure (PNG, SVG, PDF, values).
 
 (a) How over- or under-represented each kind of gene (AXES: family, location, pocket, disorder, expression, burden,
 how its disease-causing variants act, mutation tolerance) is among the targets of drug programs, against among the
@@ -241,6 +241,15 @@ def disease_need(mechanism: str, secreted: bool) -> str:
     if mechanism == "loss_of_function":
         return "replace" if secreted else "restore"
     return "unknown"
+
+
+def burden() -> pd.DataFrame:
+    """Every distinct disease placed under a GHE cause (report.disease_burden distinct_terms, dalys_of) with its class,
+    whether a drug program has reached it, and its DALYs, for the burden bars of Fig. 4b."""
+    t = distinct_terms()
+    dalys = dalys_of(t, causes())
+    t = t[t.mondo_id.isin(dalys.index)]
+    return t[["mondo_id", "genetics", "tried", "approved"]].assign(dalys=t.mondo_id.map(dalys))
 
 
 def diseases(c: pd.DataFrame) -> pd.DataFrame:
@@ -588,6 +597,7 @@ def main() -> None:
     g.to_csv(os.path.join(OUT, "genes.csv"), index=False)
     s.to_csv(os.path.join(OUT, "programs.csv"), index=False)
     d.to_csv(os.path.join(OUT, "diseases.csv"), index=False)
+    burden().to_csv(os.path.join(OUT, "burden.csv"), index=False)
     n = {"genes": len(g), "mendelian_genes": int(g.mendelian.sum()), "target_genes": int(g.target.sum()),
          "programs": len(s), "fate": s.fate.value_counts().to_dict(),
          "fate_by": {col: pd.crosstab(s[col], s.fate, normalize="index").round(4).to_dict(orient="index")
