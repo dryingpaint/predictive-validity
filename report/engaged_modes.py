@@ -10,7 +10,10 @@ top-level groups (GROUPS, GROUP_OF):
 The mode comes first from the target's record, what other drugs on it went on to do (preclin.stop_target_history,
 pipeline.target_history), and where that record leaves the question open, from the verdict read from the program's
 sources. A target that worked only in a related disease is split by RELATED_MODES, a reading of whether that disease
-is a subgroup of this one (wrong patients), a stage of it (wrong time) or a different disease (not causal here).
+is a subgroup of this one (wrong patients), a stage of it (wrong time) or a different disease (not causal here). Where
+another drug on the target worked in this disease but the verdict reads the target as not causal or is unclear, a
+comparison of that success with the program decides (COMPARISON_MODES). A drug with no resolved target takes the
+verdict on its mechanism.
 """
 from __future__ import annotations
 
@@ -35,15 +38,23 @@ GROUP_OF = {"not_causal": "not_causal", "drug_fell_short": "causal", "wrong_pati
 # What a not_causal call rests on: the verdict read from the stop's own sources, or else the target's later record
 NOT_CAUSAL_BASES = ("stop_evidence", "history")
 RELATED_MODES = os.path.join(frame.REPO, "report", "audits", "related_success_modes.csv")
+# The mode a comparison of the success here with the program gives (pipeline.target_history COMPARISONS); None where
+# the success does not show the target works in this disease, which leaves the verdict to decide
+COMPARISON_MODES = {"not_same_disease": None, "not_target_effect": None, "wrong_patients": "wrong_patients",
+                    "wrong_stage_or_timing": "wrong_time", "drug_inadequate": "drug_fell_short",
+                    "trial_inadequate": "trial_could_not_answer", "unclear": "unresolved"}
 
 
-def engaged_mode(fate: str | None, verdict: str | None, related: str | None) -> str:
-    """The failure mode of one engaged-without-benefit stop from its target fate, its verdict and, for a target that
-    worked only in a related disease, the reading of that disease (RELATED_MODES)."""
+def engaged_mode(fate: str | None, verdict: str | None, related: str | None, comparison: str | None = None) -> str:
+    """The failure mode of one engaged-without-benefit stop from its target fate, its verdict, for a target that
+    worked only in a related disease the reading of that disease (RELATED_MODES), and for a target that worked here
+    the comparison of that success with the program (COMPARISON_MODES)."""
     if fate in ("worked_elsewhere_only", "never_worked_tried_again"):
         return "not_causal"
     if verdict == "drug_inadequate":  # the drug falling short is the primary reason, before wrong patients or time
         return "drug_fell_short"
+    if fate == "worked_here" and COMPARISON_MODES.get(comparison):
+        return COMPARISON_MODES[comparison]
     if fate == "worked_related":
         return {"different_disease": "not_causal", "wrong_time": "wrong_time",
                 "wrong_patients": "wrong_patients"}.get(related, "unresolved")
@@ -53,9 +64,9 @@ def engaged_mode(fate: str | None, verdict: str | None, related: str | None) -> 
                   "trial_inadequate": "trial_could_not_answer"}
     if verdict in by_verdict:
         return by_verdict[verdict]
-    if verdict == "target_not_causal" and fate == "never_worked_single":
-        return "not_causal"
-    return "unresolved"  # no target, an unclear verdict, or "not causal" where another drug on the target worked here
+    if verdict == "target_not_causal" and (fate in ("never_worked_single", "no_target") or comparison is not None):
+        return "not_causal"  # a comparison here found the success does not show the target works in this disease
+    return "unresolved"  # an unclear verdict, or "not causal" where another drug on the target worked here
 
 
 def not_causal_basis(mode: str, verdict: str | None) -> str | None:
@@ -67,12 +78,15 @@ def not_causal_basis(mode: str, verdict: str | None) -> str | None:
 
 
 def engaged_modes() -> pd.DataFrame:
-    """Every stop in preclin.stop_target_history with its key, target fate, verdict, failure mode, top-level group and,
+    """Every stop in preclin.stop_target_history with its key, target fate, verdict, comparison, failure mode, top-level group and,
     for a not_causal stop, the basis of the call."""
-    h = frame.query("SELECT moiety_id, mondo_id, phase, target_fate, verdict FROM preclin.stop_target_history")
+    h = frame.query("""SELECT moiety_id, mondo_id, phase, target_fate, verdict, comparison
+                       FROM preclin.stop_target_history""")
     h["key"] = keys(h)
+    h["comparison"] = h.comparison.astype(object).where(h.comparison.notna(), None)  # a missing comparison is None
     related = pd.read_csv(RELATED_MODES).set_index("key").category.to_dict()
-    h["mode"] = [engaged_mode(f, v, related.get(k)) for f, v, k in zip(h.target_fate, h.verdict, h.key)]
+    h["mode"] = [engaged_mode(f, v, related.get(k), c)
+                 for f, v, k, c in zip(h.target_fate, h.verdict, h.key, h.comparison)]
     h["group"] = h["mode"].map(GROUP_OF)
     h["not_causal_basis"] = [not_causal_basis(m, v) for m, v in zip(h["mode"], h.verdict)]
     return h

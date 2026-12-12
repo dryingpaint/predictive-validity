@@ -13,6 +13,12 @@
 - **Result:** 112 `different_disease`, 2 `wrong_patients`, 0 `wrong_time`, 0 `unclear`.
 - **Check:** a 12-row random sample (seed 1) was read by the main session. All 12 were different diseases, for
   example asthma and COPD, rheumatoid arthritis and lupus, glioblastoma and brain metastases.
+- **Addition, 2026-12-11:** 22 headline stops that entered `worked_related` after the first reading
+  (`related_success_pairs.csv` re-exported: 132 rows) were read the same way: one Opus subagent, the prompt below with
+  the 22-row file, no web access, every row decided individually. Result: 21 `different_disease`, 1 `wrong_patients`
+  (tesidolumab in wet macular degeneration, where C5 inhibition worked in dry macular degeneration; the reader flagged
+  it as a close call, since dry is a sibling form of wet rather than a subset). The four rows of the first reading no
+  longer in the export stay in the CSV; they are looked up by key and match no current stop.
 
 ## Prompt
 

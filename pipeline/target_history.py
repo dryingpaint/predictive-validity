@@ -1,7 +1,8 @@
 """Why an efficacy stop failed when the drug engaged its target: what other drugs on the same target went on to do.
 
     python -m pipeline.target_history assess    # target history of every such stop -> preclin.stop_target_history
-    python -m pipeline.target_history label     # LLM with web search: verdict on the stops history leaves open
+    python -m pipeline.target_history label     # LLM with web search: verdict on the stops history leaves open, and
+                                                # where another drug worked here, how that success compares
     python -m pipeline.target_history validate  # the same, blind to target history, on stops history does settle
     python -m pipeline.target_history summary   # shares by target fate and verdict, and the validation agreement
 
@@ -11,8 +12,11 @@ can have failed because the target does not drive the disease, because it was tr
 wrong patients, or because the drug or trial fell short where the target itself is sound. One failure rarely says
 which; the later record of the target does. `assess` reads it from the database (approvals, trials that met or
 missed their primary endpoint, biomarker selection). Where another drug on the target worked in this disease, or
-where no drug on it was tried again, history alone cannot tell the explanations apart, so `label` reads the
-program's sources and searches the web. `validate` checks the reading against history where history settles it.
+where no drug on it was tried again, or where the drug has no resolved target, history alone cannot tell the
+explanations apart, so `label` reads the program's sources and searches the web. Where another drug on the target
+worked in this disease and that reading still finds the target not causal or cannot tell, `label` compares the
+success with the program: the disease, patients, stage, drug and trial. `validate` checks the reading against history
+where history settles it.
 """
 from __future__ import annotations
 
@@ -34,7 +38,7 @@ from report.windows import SECTION1
 PHASES = (2, 3)
 FATES = ["worked_here", "worked_here_selected", "worked_related", "worked_elsewhere_only", "never_worked_tried_again",
          "never_worked_single", "no_target"]
-OPEN = ("worked_here", "worked_here_selected", "never_worked_single")  # fates history leaves open: `label` reads them
+OPEN = ("worked_here", "worked_here_selected", "never_worked_single", "no_target")  # fates history leaves open: `label` reads them
 VERDICTS = ["target_not_causal", "wrong_stage_or_timing", "wrong_patients", "drug_inadequate", "trial_inadequate",
             "unclear"]
 EVIDENCE = ["explicit", "results", "context", "none"]
@@ -270,7 +274,10 @@ def validate_output(p: dict, out: dict) -> None:
 
 
 def render(p: dict) -> str:
-    out = [render_bundle(p), "", "OTHER DRUGS ON THE SAME TARGET:"]
+    out = [render_bundle(p)]
+    if p.get("no_target"):
+        out += ["", "The drug has no single molecular target: read the target as the drug's mechanism of action."]
+    out += ["", "OTHER DRUGS ON THE SAME TARGET:"]
     if p["history"] is None:
         out.append("(not given)")
     else:
@@ -284,9 +291,10 @@ TASK = llm.Task(name="target_failure_verdict", prompt_version="v1", schema_versi
                 render=render, validate=validate_output, subject_type="program_phase", model="claude-opus-5-5",
                 effort="medium", max_tokens=16000, tools=TOOLS)
 
-LABEL_METHOD = "target_failure_verdict@v1"
+LABEL_METHOD = "target_failure_verdict@v2"
 LABEL_DESCRIPTION = f"""Cohort: the stops of {ASSESS_METHOD} whose fate history leaves open ({', '.join(OPEN)}) with a
-phase entry in {SECTION1[0].year}-{SECTION1[1].year}. Input per stop (task {TASK.name} {TASK.prompt_version}, model
+phase entry in {SECTION1[0].year}-{SECTION1[1].year}; for no_target the target is read as the drug's mechanism of
+action. Input per stop (task {TASK.name} {TASK.prompt_version}, model
 {TASK.model}, effort {TASK.effort}): the stop-cause inference bundle (drug, targets, disease, the program's trials with
 posted results, linked papers, signals, the drug's other programs) and the record of up to {MAX_PARTNERS} other drugs on
 the target (approvals and Phase 2/3 trials that met or missed their primary endpoint, by disease and year, with
@@ -324,6 +332,7 @@ def history_lines(h: History, moiety_id: int, mondo_id: str, names: dict, label:
 
 
 def items_for(chosen: pd.DataFrame, h: History, with_history: bool, suffix: str = "") -> dict[str, dict]:
+    no_target = set(chosen.key[chosen.target_fate.eq("no_target")])
     modes = stops()[0]
     m = modes[modes.key.isin(set(chosen.key))]
     names = frame.query("SELECT moiety_id, name FROM preclin.moiety").set_index("moiety_id").name.to_dict()
@@ -333,7 +342,98 @@ def items_for(chosen: pd.DataFrame, h: History, with_history: bool, suffix: str 
     for k, b in bundles(m, load_signals()).items():
         mid, d, _ = k.split("|")
         b["history"] = history_lines(h, int(mid), d, names, label) if with_history else None
+        if k in no_target:
+            b["no_target"] = True
         out[k + suffix] = b
+    return out
+
+
+COMPARISONS = ["not_same_disease", "not_target_effect", "wrong_patients", "wrong_stage_or_timing", "drug_inadequate",
+               "trial_inadequate", "unclear"]
+COMPARE_SYSTEM = """You compare a failed drug program with the successes of other drugs on the same target in what a disease ontology rates as the same disease. A program is one drug developed for one disease; it stopped in the phase given because it did not work, and the evidence says the drug engaged its target. A reading of the program's sources gave the verdict shown: the target does not drive the disease, or unclear. The record seems to say otherwise: other drugs on the same target were FDA-approved or met a Phase 2/3 primary endpoint in a disease the ontology rates the same as this one (listed). You decide what that conflict means.
+
+Search the web for the listed successes and, where it helps, for this program. Use at most a handful of searches.
+
+Give the comparison, the first that applies:
+- not_same_disease: the success is in a different disease from this program's, although the ontology rates them close (e.g. non-small cell vs small cell lung cancer; hepatitis B vs hepatitis D; a generic parent term matched to a specific other disease).
+- not_target_effect: the success does not show that acting on the shared target works in this disease: the successful drug works there through another of its targets that this drug does not share, the benefit came from a combination partner, or it is an isolated result that later trials of drugs on the target contradicted.
+- wrong_patients: the target works in a subgroup of this disease (a genotype, biomarker, subtype or phenotype) that this program did not select.
+- wrong_stage_or_timing: the target works at a different stage, line of therapy or timing of this disease than this program treated.
+- drug_inadequate: the success is in the same patients and setting, so the target works there and this drug fell short: exposure in the diseased tissue, potency, selectivity, duration, or partial engagement.
+- trial_inadequate: the target works in these patients, and this program's trial could not show a benefit that was there: comparator, endpoint, size, duration, dose, placebo response or background therapy.
+- unclear: you cannot tell.
+With several successes, judge the one most like this program (same disease, setting and patients).
+basis: one or two sentences naming the success you compared and what the comparison rests on. Cite only URLs your searches returned, NCT ids and PMIDs from the bundle."""
+
+COMPARE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "comparison": {"type": "string", "enum": COMPARISONS},
+        "basis": {"type": "string"},
+        "sources": {"type": "array", "items": {"type": "string"}},
+    },
+    "required": ["comparison", "basis", "sources"],
+    "additionalProperties": False,
+}
+
+
+def render_comparison(p: dict) -> str:
+    return "\n".join([render_bundle(p), "", f"THE VERDICT READ FROM THE PROGRAM'S SOURCES: {p['verdict']}",
+                      p["verdict_basis"], "", "SUCCESSES OF OTHER DRUGS ON THE SAME TARGET IN THIS DISEASE:",
+                      *[f"- {s}" for s in p["successes"]]])
+
+
+def validate_comparison(p: dict, out: dict) -> None:
+    allowed = {t["nct_id"] for t in p["trials"]} | {f"PMID:{a['pmid']}" for a in p["papers"]}
+    retrieved = {llm.norm_url(u) for u in out.get("retrieved_urls", [])}
+    unknown = [s for s in out["sources"] if s not in allowed and llm.norm_url(s) not in retrieved]
+    if unknown:
+        raise ValueError(f"cites sources it did not retrieve: {unknown[:3]}")
+    if out["comparison"] != "unclear" and not out["basis"].strip():
+        raise ValueError("a comparison without a basis")
+
+
+COMPARE_TASK = llm.Task(name="worked_here_comparison", prompt_version="v1", schema_version="v1", system=COMPARE_SYSTEM,
+                        schema=COMPARE_SCHEMA, render=render_comparison, validate=validate_comparison,
+                        subject_type="program_phase", model="claude-opus-5-5", effort="medium", max_tokens=16000,
+                        tools=TOOLS)
+COMPARE_METHOD = "worked_here_comparison@v1"
+COMPARE_DESCRIPTION = f"""Cohort: the worked_here stops of {LABEL_METHOD} whose verdict is target_not_causal or
+unclear. Input per stop (task {COMPARE_TASK.name} {COMPARE_TASK.prompt_version}, model {COMPARE_TASK.model}, effort
+{COMPARE_TASK.effort}): the stop-cause inference bundle, the verdict and its basis, and each success of another drug on
+the target in this disease (MONDO Lin >= {CLOSE}): the drug, the targets it shares with this one, approved or met
+primary endpoint, the disease, biomarker selection and year. The model searches the web (as {LABEL_METHOD}) and
+returns a comparison ({', '.join(COMPARISONS)}), a basis and sources. Validation rejects a decision citing a URL its
+searches did not return. Stored in preclin.stop_target_history comparison."""
+
+
+def success_lines(h: History, moiety_id: int, mondo_id: str, names: dict, label: dict,
+                  symbols: dict[int, set[str]]) -> list[str]:
+    """Each success of another drug on the target in this disease, with the targets it shares with this drug."""
+    here, _, _, _ = h.split(moiety_id, mondo_id)
+    return [f"{names.get(s.moiety_id, s.moiety_id)} (shared targets: "
+            f"{', '.join(sorted(symbols.get(s.moiety_id, set()) & symbols.get(moiety_id, set()))) or 'none named'}): "
+            f"{'approved' if s.kind == 'approved' else 'met a Phase 2/3 primary endpoint'} in "
+            f"{label.get(s.mondo_id, s.mondo_id)}{', biomarker-selected' if s.selected else ''}"
+            f"{', ' + str(s.ended.year) if s.ended is not None else ''}"
+            for s in sorted(here, key=lambda s: (s.mondo_id != mondo_id, s.kind, names.get(s.moiety_id, "")))]
+
+
+def comparison_items(chosen: pd.DataFrame, h: History) -> dict[str, dict]:
+    names = frame.query("SELECT moiety_id, name FROM preclin.moiety").set_index("moiety_id").name.to_dict()
+    label = frame.query("SELECT term_id, label FROM preclin.ontology_term WHERE ontology = 'MONDO'") \
+        .set_index("term_id").label.to_dict()
+    t = frame.query("""SELECT mt.moiety_id, t.symbol FROM preclin.moiety_target mt
+                       JOIN public.targets t ON t.id = mt.target_id WHERE mt.is_primary
+                       UNION SELECT moiety_id, target_key FROM preclin.pathogen_target WHERE is_primary""")
+    symbols = t.groupby("moiety_id").symbol.apply(set).to_dict()
+    verdicts = chosen.set_index("key")
+    out = {}
+    for k, b in items_for(chosen, h, with_history=False).items():
+        mid, d, _ = k.split("|")
+        b.pop("history")
+        out[k] = {**b, "verdict": verdicts.verdict[k], "verdict_basis": verdicts.verdict_basis[k],
+                  "successes": success_lines(h, int(mid), d, names, label, symbols)}
     return out
 
 
@@ -375,6 +475,38 @@ def label(_args) -> None:
                        template="(%s, %s, %s, %s, %s, %s, %s, %s::text[], %s::bigint, %s)")
         conn.commit()
     print(f"stops={len(items)} decided={len(decided)} run={run_id}")
+    compare(h)
+
+
+def compare(h: History) -> None:
+    """Compare the success here with the program where the verdict reads the target as not causal or cannot tell."""
+    d = stored()
+    chosen = d[d.headline & d.target_fate.eq("worked_here") & d.verdict.isin(["target_not_causal", "unclear"])]
+    items = comparison_items(chosen, h)
+    with llm.connect() as conn, conn.cursor() as cur:
+        llm.record_method(cur, COMPARE_METHOD, "Why an engaged drug failed where another on its target worked",
+                          COMPARE_DESCRIPTION, ["preclin.stop_target_history", "preclin.ctgov_study",
+                                                "preclin.dev_program_approval", "preclin.trial_outcome", "web search"],
+                          {"task": COMPARE_TASK.name, "prompt_version": COMPARE_TASK.prompt_version,
+                           "model": COMPARE_TASK.model, "effort": COMPARE_TASK.effort, "tools": TOOLS,
+                           "comparisons": COMPARISONS})
+        conn.commit()
+    run_id = llm.run(COMPARE_TASK, items)
+    decided = llm.decisions(run_id)
+    with llm.connect() as conn, conn.cursor() as cur:
+        cur.execute("""UPDATE preclin.stop_target_history SET comparison = NULL, comparison_basis = NULL,
+                         comparison_sources = '{}', comparison_decision_id = NULL
+                       WHERE comparison_decision_id IS NOT NULL""")
+        execute_values(cur, """UPDATE preclin.stop_target_history h SET comparison = v.comparison,
+                                 comparison_basis = v.basis, comparison_sources = v.sources,
+                                 comparison_decision_id = v.decision
+                               FROM (VALUES %s) AS v(moiety_id, mondo_id, phase, comparison, basis, sources, decision)
+                               WHERE (h.moiety_id, h.mondo_id, h.phase) = (v.moiety_id, v.mondo_id, v.phase)""",
+                       [(int(k.split("|")[0]), k.split("|")[1], int(k.split("|")[2]), o["comparison"], o["basis"],
+                         o["sources"], i) for k, i, o in decided],
+                       template="(%s, %s, %s, %s, %s, %s::text[], %s::bigint)")
+        conn.commit()
+    print(f"compared={len(items)} decided={len(decided)} run={run_id}")
 
 
 def validate_sample(d: pd.DataFrame) -> list[str]:
@@ -426,6 +558,7 @@ def summary(_args) -> None:
     c = head.target_fate.value_counts().reindex(FATES, fill_value=0)
     print(pd.DataFrame({"n": c, "share": (c / len(head)).round(3)}).to_string())
     print(pd.crosstab(head.target_fate, head.verdict.fillna("(not read)")).to_string())
+    print(pd.crosstab(head.verdict, head.comparison).to_string())
     run = frame.query("SELECT parameters->>'run' AS run FROM preclin.analysis_method WHERE method_id = %s",
                       (VALIDATE_METHOD,))
     if len(run) and run.run[0]:
