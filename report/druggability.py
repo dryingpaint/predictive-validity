@@ -21,7 +21,7 @@ the program is for. numbers.json also holds the Mendelian diseases with one know
 by mechanism. The mechanism figure: the share of the Mendelian diseases with their gene found that a drug program,
 and an FDA-approved drug, has reached (the disease or a subtype), by how the disease's genes act (disease_mechanism),
 with Wilson 95% intervals. diseases.csv also holds what a drug must do in each disease (disease_need: block, restore
-inside the cell, replace a secreted protein, or not established), which Fig. 4b plots against the disease's burden.
+inside the cell, replace a secreted protein, or not established).
 Family and location are read
 from UniProt alone, and LOEUF from population variation, never from whether a drug exists.
 """
@@ -127,11 +127,6 @@ SHOWN_FATE = {"efficacy": "efficacy", "safety": "safety", "sponsor_decision": "b
 MECHANISMS = {"gain_of_function": "Gain of function", "dominant_negative": "Dominant negative",
               "loss_of_function": "Loss of function", "mixed": "Gene acts both ways",
               "unknown": "Not established"}
-# What a drug must do in a Mendelian disease, from its mechanism (disease_need), the order of Fig. 4b
-NEEDS = {"block": "Block a gene that gained function", "restore": "Restore a lost protein inside the cell",
-         "replace": "Replace a lost secreted protein", "unknown": "Mechanism not established or mixed"}
-
-
 def disease_mechanism(ms: set[str]) -> str:
     """One disease's mechanism from those of its genes: the one they share; dominant negative when some genes act so
     and none gains function; mixed when some lose and others gain function (or one acts both ways); unknown when no
@@ -233,7 +228,7 @@ def programs(g: pd.DataFrame) -> pd.DataFrame:
 
 
 def disease_need(mechanism: str, secreted: bool) -> str:
-    """What a drug must do in a disease (NEEDS): block when its genes gain function or act dominant negative, replace
+    """What a drug must do in a disease: block when its genes gain function or act dominant negative, replace
     from outside when they lose function and every such gene's protein is secreted, restore inside the cell when they
     lose function otherwise, and unknown when the mechanism is mixed or not established."""
     if mechanism in ("gain_of_function", "dominant_negative"):
