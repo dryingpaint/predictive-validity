@@ -41,36 +41,36 @@ For 2,979 of the 5,486 Phase 2 and 3 stops among 2008–2019 entries, the regist
 
 **Why drugs that engaged their target still failed.** Of the efficacy stops whose engagement was examined, 48% are drugs that reached and engaged their target while the disease did not respond (1,148 stops). Each falls in one of three groups, and within it one subcategory, first from what other drugs on the same target went on to do and, where that leaves the question open, from the program's own sources:
 
-* **The target is not causal** (61%, 702 stops): the target goes along with the disease but does not drive it. It is a biomarker, readout or surrogate, or the biology routes around it, as with CETP inhibitors, NK1 antagonists, 11β-HSD1 inhibitors in type 2 diabetes and anti-IL-13 antibodies in asthma. Where a drug on the target worked in a "related" disease, that disease was almost always a different one (asthma for COPD, ankylosing spondylitis for osteoarthritis), not a subgroup or stage of this one.
-* **The target is causal, but the program could not show it** (12%, 137 stops). Each stop takes one primary reason, in this order:
-    * *The drug could not be dosed well enough* (6%): too little engagement, or a therapeutic window capped by effects elsewhere, as with BACE inhibitors in Alzheimer's disease and pan-PI3K inhibitors in breast cancer.
-    * *The trial treated the wrong patients* (5%) *or at the wrong time* (10 stops): the target works in a subgroup, often one a biomarker selects, or at another stage of the disease, as in sepsis.
-* **Unclear** (27%, 309 stops):
-    * *The trial could not answer* (6%): too small, too short, or the wrong endpoint.
-    * *Nothing settles it* (21%): no resolved target, no source settles it, or the sources call the target not causal where another drug on it worked in this disease.
+* **The target is not causal** (74%, 847 stops): the target goes along with the disease but does not drive it. It is a biomarker, readout or surrogate, or the biology routes around it, as with CETP inhibitors, NK1 antagonists, 11β-HSD1 inhibitors in type 2 diabetes and anti-IL-13 antibodies in asthma. Where a drug on the target worked in a "related" disease, that disease was almost always a different one (asthma for COPD, ankylosing spondylitis for osteoarthritis), not a subgroup or stage of this one.
+* **The target is causal, but the program could not show it** (15%, 168 stops). Each stop takes one primary reason, in this order:
+    * *The drug could not be dosed well enough* (7%): too little engagement, or a therapeutic window capped by effects elsewhere, as with BACE inhibitors in Alzheimer's disease and pan-PI3K inhibitors in breast cancer.
+    * *The trial treated the wrong patients* (6%) *or at the wrong time* (17 stops): the target works in a subgroup, often one a biomarker selects, or at another stage of the disease, as in sepsis.
+* **Unclear** (12%, 133 stops):
+    * *The trial could not answer* (8%): too small, too short, or the wrong endpoint.
+    * *Nothing settles it* (3%): no resolved target, no source settles it, or the sources call the target not causal where another drug on it worked in this disease.
 
-Most not-causal calls rest on the target never working in the disease afterwards: no drug on it has worked in this disease, though drugs on it work in others or were tried again (82% of the calls). Counting only stops whose own sources show the target is not causal, the share is 11% of these stops rather than 61%.
+Most not-causal calls rest on the target never working in the disease afterwards: no drug on it has worked in this disease, though drugs on it work in others or were tried again (70% of the calls). Counting only stops whose own sources show the target is not causal, the share is 22% of these stops rather than 74%.
 
-Across all Phase 2 and 3 stops, a target that does not drive the disease accounts for 13%, against 11% of efficacy stops for drugs that never engaged their target. The split by disease area is below. Infectious-disease stops are mostly unclear because their drugs act on pathogen proteins, whose record the target history does not follow; every disease with at least ten such stops is in the appendix.
+Across all Phase 2 and 3 stops, a target that does not drive the disease accounts for 16%, against 11% of efficacy stops for drugs that never engaged their target. The split by disease area is below. Infectious-disease stops are mostly unclear because their drugs act on pathogen proteins, whose record the target history does not follow; every disease with at least ten such stops is in the appendix.
 
 | Disease area | Stops | Target not causal | Target causal | Unclear |
 | :---- | :---- | :---- | :---- | :---- |
-| All areas | 1,148 | 61% | 12% | 27% |
-| Oncology | 350 | 57% | 18% | 25% |
-| Autoimmune | 132 | 67% | 9% | 23% |
-| Neurology | 129 | 67% | 9% | 23% |
-| Other | 129 | 83% | 2% | 16% |
-| Respiratory | 81 | 59% | 5% | 36% |
-| Psychiatry | 63 | 56% | 5% | 40% |
-| Cardiovascular | 58 | 55% | 9% | 36% |
-| Infectious disease | 46 | 22% | 33% | 46% |
-| Gastroenterology | 38 | 58% | 11% | 32% |
-| Ophthalmology | 38 | 74% | 8% | 18% |
-| Endocrine | 29 | 38% | 31% | 31% |
-| Metabolic | 20 | 50% | 10% | 40% |
-| Allergy | 14 | 64% | 0% | 36% |
+| All areas | 1,148 | 74% | 15% | 12% |
+| Oncology | 350 | 69% | 23% | 7% |
+| Autoimmune | 132 | 79% | 10% | 11% |
+| Neurology | 129 | 78% | 12% | 9% |
+| Other | 129 | 87% | 2% | 12% |
+| Respiratory | 81 | 79% | 6% | 15% |
+| Psychiatry | 63 | 75% | 5% | 21% |
+| Cardiovascular | 58 | 72% | 12% | 16% |
+| Infectious disease | 46 | 37% | 37% | 26% |
+| Gastroenterology | 38 | 76% | 11% | 13% |
+| Ophthalmology | 38 | 76% | 11% | 13% |
+| Endocrine | 29 | 52% | 34% | 14% |
+| Metabolic | 20 | 80% | 10% | 10% |
+| Allergy | 14 | 86% | 7% | 7% |
 | Urology | 11 | 82% | 9% | 9% |
-| Hematology | 10 | 60% | 20% | 20% |
+| Hematology | 10 | 70% | 20% | 10% |
 
 ![Phase 2 and 3 stops among 2008–2019 entries: by cause; the efficacy stops by what the evidence shows about engagement; and the stops where the drug engaged its target without benefit, by whether the target was causal](report/output/figures/why_stop.png)
 
@@ -163,19 +163,19 @@ Patient selection does not explain the results: holding biomarker-selected enrol
 
 **Evidence that the target is right prevents the efficacy failures where the drug reached its target.** Human genetics went with 38% fewer stops where the drug engaged its target without benefit, mouse genetics resembling the disease 24% fewer, and a drug on the target already approved for the same or a very close disease 55% fewer; an approval for another disease did not (1.15×). None of these clearly changed how often a drug never adequately reached its target; a drug on the target approved for another disease went with 31% fewer such failures, at the edge of chance (0.43–1.10), as later drugs on a target someone has already drugged tend to reach it. A published study of the drug engaging its target in people is not tested against these failures ("not testable"), because they were judged from the same publications.
 
-**Only evidence that the target causes the disease prevents the commonest failure.** Splitting the stops where the drug engaged its target without benefit by failure mode (Section 1), rare-variant human genetics went with 77% fewer stops where the target was not causal, and a tumour mutation matching the drug with 66% fewer. Mouse genetics resembling the disease went with 31% fewer (0.69×, 0.49–0.96), a smaller effect at the edge of chance. Changes in diseased tissue did not clearly lower them (0.87×), and a measured binding affinity did not lower stops where the target was never reached (1.44×). Leaving out entries that stopped for a business, operational or positive-readout reason, which can no longer fail on efficacy, leaves rare-variant genetics at 0.22×. "Not causal" is read mostly from the target's later record, a drug on it that worked only in other diseases; among entries whose target had no approved drug for any disease at entry, where that record cannot be known in advance, rare-variant genetics stays at 0.17× (0.06–0.47), while the tumour-mutation and mouse-genetics ranges reach 1 (0.41× and 0.69×). Rates are per phase entry, adjusted as in the chart above; bold where the 95% range excludes 1.
+**Only evidence that the target causes the disease prevents the commonest failure.** Splitting the stops where the drug engaged its target without benefit by failure mode (Section 1), rare-variant human genetics went with 68% fewer stops where the target was not causal, and a tumour mutation matching the drug with 47% fewer. Mouse genetics resembling the disease went with 29% fewer (0.71×, 0.52–0.95), a smaller effect at the edge of chance. Changes in diseased tissue did not clearly lower them (0.94×), and a measured binding affinity did not lower stops where the target was never reached (1.44×). Leaving out entries that stopped for a business, operational or positive-readout reason, which can no longer fail on efficacy, leaves rare-variant genetics at 0.30×. "Not causal" is read mostly from the target's later record, a drug on it that worked only in other diseases; among entries whose target had no approved drug for any disease at entry, where that record cannot be known in advance, rare-variant genetics stays at 0.28× (0.12–0.68), while the tumour-mutation and mouse-genetics ranges reach 1 (0.54× and 0.73×). Rates are per phase entry, adjusted as in the chart above; bold where the 95% range excludes 1.
 
 | Evidence before entry (entries) | Target never reached | Target not causal | Wrong patients | Drug fell short |
 | :---- | :---- | :---- | :---- | :---- |
-| Human genetics, rare variants (677) | 1.05 (0.52–2.12) | **0.23 (0.09–0.59)** | not testable | 1.56 (0.56–4.35) |
-| Human genetics, GWAS only (194) | **2.40 (1.03–5.57)** | 0.85 (0.40–1.80) | 0.95 (0.14–6.55) | 1.94 (0.45–8.34) |
-| Tumour mutation matching the drug (778) | 1.55 (0.79–3.05) | **0.34 (0.19–0.61)** | 0.91 (0.23–3.56) | 1.47 (0.62–3.48) |
-| Diseased tissue: RNA level differs (942) | **1.69 (1.01–2.83)** | 0.87 (0.61–1.24) | 1.05 (0.46–2.38) | 1.14 (0.45–2.88) |
-| Mouse genetics resembling the disease (1,580) | 1.03 (0.59–1.79) | **0.69 (0.49–0.96)** | 0.67 (0.28–1.62) | 0.92 (0.43–1.95) |
-| Binding to the target measured (1,720) | 1.44 (0.87–2.37) | **1.64 (1.25–2.15)** | 1.24 (0.58–2.64) | **2.54 (1.05–6.10)** |
-| Animal model pharmacology (today the program's own drug) (4,798) | 1.10 (0.75–1.61) | **0.59 (0.47–0.73)** | 1.07 (0.59–1.95) | 1.18 (0.68–2.05) |
-| A drug on the target approved for this disease (validated) (1,436) | 0.72 (0.42–1.20) | not testable | not testable | 1.53 (0.76–3.06) |
-| A drug on the target approved for another disease (3,000) | 0.69 (0.43–1.10) | not testable | not testable | 1.66 (0.79–3.48) |
+| Human genetics, rare variants (677) | 1.05 (0.52–2.12) | **0.32 (0.15–0.65)** | not testable | 1.37 (0.51–3.69) |
+| Human genetics, GWAS only (194) | **2.40 (1.03–5.57)** | 0.97 (0.50–1.89) | 0.87 (0.13–6.03) | 1.81 (0.42–7.83) |
+| Tumour mutation matching the drug (778) | 1.55 (0.79–3.05) | **0.53 (0.32–0.88)** | 1.15 (0.32–4.10) | 1.46 (0.64–3.32) |
+| Diseased tissue: RNA level differs (942) | **1.69 (1.01–2.83)** | 0.94 (0.68–1.29) | 1.28 (0.60–2.72) | 1.55 (0.72–3.33) |
+| Mouse genetics resembling the disease (1,580) | 1.03 (0.59–1.79) | **0.71 (0.52–0.95)** | 0.57 (0.24–1.38) | 1.13 (0.55–2.33) |
+| Binding to the target measured (1,720) | 1.44 (0.87–2.37) | **1.61 (1.26–2.05)** | 1.32 (0.66–2.65) | **2.56 (1.10–5.95)** |
+| Animal model pharmacology (today the program's own drug) (4,798) | 1.10 (0.75–1.61) | **0.72 (0.60–0.88)** | 0.94 (0.55–1.58) | 1.37 (0.81–2.32) |
+| A drug on the target approved for this disease (validated) (1,436) | 0.72 (0.42–1.20) | not testable | not testable | 1.63 (0.87–3.05) |
+| A drug on the target approved for another disease (3,000) | 0.69 (0.43–1.10) | not testable | not testable | 1.44 (0.71–2.92) |
 
 ### What first proposed the target
 
@@ -199,7 +199,7 @@ For every target–disease pair whose first Phase 2 or 3 trial started in 2008�
 
 *The twelve largest disease areas. Each bar is an origin's share of the area's new targets (genes one drug acts on in a disease, counted once) first tested in Phase 2 or 3 in 2008–2019, with a settled origin and not already validated by an approved drug for the disease; n is the area's count. Rows and colours as in the first chart; the scale is shared.*
 
-**Targets first proposed by a biomarker or a tissue change may stop more often as "not causal", but this was not confirmed.** One test was registered before it was run: entries whose target was first proposed by an observational biomarker or a diseased-tissue change stop because the target was not causal more often than entries whose target was first proposed by human genetics. They did so 1.52 times as often per entry (16% against 6%), the direction registered, but the 95% interval (0.76–3.02) includes 1: human genetics first proposed few targets, and only 11 of its 174 entries stopped this way. No registered sensitivity analysis changes the conclusion (appendix).
+**Targets first proposed by a biomarker or a tissue change may stop more often as "not causal", but this was not confirmed.** One test was registered before it was run: entries whose target was first proposed by an observational biomarker or a diseased-tissue change stop because the target was not causal more often than entries whose target was first proposed by human genetics. They did so 1.45 times as often per entry (17% against 7%), the direction registered, but the 95% interval (0.77–2.74) includes 1: human genetics first proposed few targets, and only 12 of its 174 entries stopped this way. No registered sensitivity analysis changes the conclusion (appendix).
 
 ![Share of Phase 2 and 3 entries that stopped because the target was not causal, by what first proposed the target](report/output/figures/target_origin_not_causal.png)
 
@@ -207,7 +207,7 @@ For every target–disease pair whose first Phase 2 or 3 trial started in 2008�
 
 Most "not causal" calls rest on the target never later working in the disease rather than on a trial that showed it, so the comparison is largely about which origins lead to targets that never succeed; an earlier drug approved for another disease is shown apart, because that approval is the record that labels most of its stops "not causal".
 
-**Targets chosen from genetics were approved about twice as often.** Programs whose target was first proposed by human or tumour genetics reached approval 1.81 times as often as programs whose target came by any other settled route (1.37–2.40), and fewer of them stopped because the target was not causal (0.73×), though that difference is not significant (0.44–1.21). Replacement therapies, where the drug is itself the missing protein or gene (enzyme or clotting-factor replacement, gene therapy), account for 59 of the genetics programs; without them the ratio is 1.70 (1.24–2.32).
+**Targets chosen from genetics were approved about twice as often.** Programs whose target was first proposed by human or tumour genetics reached approval 1.81 times as often as programs whose target came by any other settled route (1.37–2.40), and fewer of them stopped because the target was not causal (0.76×), though that difference is not significant (0.47–1.23). Replacement therapies, where the drug is itself the missing protein or gene (enzyme or clotting-factor replacement, gene therapy), account for 59 of the genetics programs; without them the ratio is 1.70 (1.24–2.32).
 
 ![How often programs were approved, and stopped because the target was not causal, by what first proposed the target, relative to every other route](report/output/figures/target_origin_routes.png)
 
@@ -546,25 +546,25 @@ Sources that encode clinical outcomes or literature co-mention (ChEMBL clinical 
 
 **Counting by drug group.** The origin counts, their shares and the charts count targets, not pairs: within each disease, the genes one drug acting on the disease carries as primary targets are one target, so a receptor complex, a multi-kinase inhibitor's kinases or the chains of a bispecific count once. 5,412 pairs make 3,243 targets, 957 of them of more than one gene (the largest 16). A target takes the earliest settled origin among its pairs, else unclear, disputed or unanswered in that order. The registered test keeps its entry rule; with entries taking their target's origin instead, so fewer multi-target entries are mixed, genetics-first programs reached approval 1.22 times as often as programs of every other settled route (0.98–1.52). That is weaker than the registered rule's 1.81, and the grouping rule is the likely reason: the earliest origin of a multi-gene target is often an old genetic link to one of its genes, so multi-target drugs, which more often fail, move into the genetics group. It is reported as a description of how much the count depends on the unit, not as a test.
 
-**The registered test (O1).** Registered before it was run: among Phase 2 and 3 entries of 2008–2019 developed in the US (5,864 entries, 538 stops where the target was not causal), entries whose origin is an observational biomarker or a diseased-tissue change stop because the target was not causal more often than entries whose origin is human genetics; each of the two exposed origins is also compared alone. Only origins a stated or pattern label settles enter the comparison. The outcome is a stop in the "target not causal" failure mode of Section 1, per entry. The risk ratio comes from a modified Poisson model adjusted for disease area, modality, entry period, novelty and phase, with intervals clustered by the entry's set of primary targets, as for the other stop analyses. Phase 1 entries are left out, because no Phase 1 stop has the target's later record that the failure mode is read from.
+**The registered test (O1).** Registered before it was run: among Phase 2 and 3 entries of 2008–2019 developed in the US (5,864 entries, 646 stops where the target was not causal), entries whose origin is an observational biomarker or a diseased-tissue change stop because the target was not causal more often than entries whose origin is human genetics; each of the two exposed origins is also compared alone. Only origins a stated or pattern label settles enter the comparison. The outcome is a stop in the "target not causal" failure mode of Section 1, per entry. The risk ratio comes from a modified Poisson model adjusted for disease area, modality, entry period, novelty and phase, with intervals clustered by the entry's set of primary targets, as for the other stop analyses. Phase 1 entries are left out, because no Phase 1 stop has the target's later record that the failure mode is read from.
 
 **Which entries enter.** An entry's pairs are each of its primary targets with its disease. An entry takes an origin only when all its pairs share one: of 1,300 entries with more than one primary target, 300 do, 462 have pairs with different origins and 325 have a pair without a label; these are left out. Drugs acting on a pathogen have no human target and no pair (357 entries); infectious-disease entries whose drug acts on a human target enter as any other (25). Entries with no single human target (714), whose target was already validated for the disease by an approved drug at entry (511), or whose pairs were never labelled (211 without a pair, 961 first tested before 2008 or unlabelled) are left out too.
 
 **An earlier drug as origin.** An entry whose target was first proposed by a drug approved for another disease is reported alone, compared with the other routes on approval only, and left out of every group a not-causal comparison draws on. That approval is itself the record the failure mode reads: a target that worked only in another disease is "not causal" for this one. Of its 220 entries, 35 stopped as not causal, 25 of them because the target had worked only elsewhere.
 
-**Sensitivity and descriptive analyses.** The registered sensitivities add the unclear origins, and then also the disputed and unanswered ones, to each compared group in turn; keep Phase 2 entries only; and admit labels whose source was dated in or after the entry year (29 labels, moving 19 entries). Two descriptive outcomes, not registered, replace the failure mode: a stop whose own sources call the target not causal (97 stops, against 538 by the failure mode), and a stop whose target never worked in this disease, whatever the failure mode (618). A third descriptive comparison sets each route against every other settled origin, pooling human and tumour genetics as one route, for two outcomes: approval of the program for its disease, and a stop because the target was not causal; it is adjusted as the registered test is. A circularity check, not registered, repeats the registered contrasts and the route comparison among entries whose target had no FDA-approved drug for any disease at entry (3,143 entries, 317 not-causal stops): there no origin can carry the approval for another disease that the not-causal rule reads. Biomarker or tissue against genetics gives 1.52 (0.72–3.21), and genetics as a route is approved 1.73 times as often (1.20–2.51). Risk ratios with 95% intervals; "of entries" counts the O1 groups' not-causal stops and entries.
+**Sensitivity and descriptive analyses.** The registered sensitivities add the unclear origins, and then also the disputed and unanswered ones, to each compared group in turn; keep Phase 2 entries only; and admit labels whose source was dated in or after the entry year (29 labels, moving 19 entries). Two descriptive outcomes, not registered, replace the failure mode: a stop whose own sources call the target not causal (189 stops, against 646 by the failure mode), and a stop whose target never worked in this disease, whatever the failure mode (618). A third descriptive comparison sets each route against every other settled origin, pooling human and tumour genetics as one route, for two outcomes: approval of the program for its disease, and a stop because the target was not causal; it is adjusted as the registered test is. A circularity check, not registered, repeats the registered contrasts and the route comparison among entries whose target had no FDA-approved drug for any disease at entry (3,143 entries, 371 not-causal stops): there no origin can carry the approval for another disease that the not-causal rule reads. Biomarker or tissue against genetics gives 1.34 (0.69–2.63), and genetics as a route is approved 1.73 times as often (1.20–2.51). Risk ratios with 95% intervals; "of entries" counts the O1 groups' not-causal stops and entries.
 
 | Analysis | Kind | Biomarker or tissue: stops of entries | Human genetics: stops of entries | Biomarker or tissue vs genetics | Biomarker alone | Tissue alone |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| As registered | registered | 123 of 780 | 11 of 174 | 1.52 (0.76–3.02) | 1.16 (0.56–2.42) | 1.97 (0.93–4.16) |
-| Unclear origins added to the biomarker or tissue group | registered | 174 of 1,118 | 11 of 174 | 1.47 (0.74–2.90) | 1.23 (0.64–2.39) | 1.47 (0.74–2.95) |
-| Unclear origins added to the human genetics group | registered | 123 of 780 | 62 of 512 | 1.19 (0.84–1.70) | 1.20 (0.70–2.06) | 1.21 (0.83–1.77) |
-| Unclear, disputed and unanswered origins added to the biomarker or tissue group | registered | 175 of 1,133 | 11 of 174 | 1.52 (0.76–3.03) | 1.30 (0.65–2.57) | 1.52 (0.75–3.07) |
-| Unclear, disputed and unanswered origins added to the human genetics group | registered | 123 of 780 | 63 of 527 | 1.21 (0.85–1.72) | 1.23 (0.72–2.13) | 1.22 (0.84–1.78) |
-| Phase 2 entries only | registered | 102 of 598 | 9 of 118 | 1.72 (0.82–3.59) | 1.09 (0.48–2.46) | 2.07 (0.96–4.45) |
-| Labels from sources of any date, including those dated in or after the entry year | registered | 125 of 782 | 11 of 174 | 1.54 (0.78–3.05) | 1.21 (0.59–2.47) | 1.98 (0.94–4.17) |
-| Targets with no approved drug for any disease at entry | circularity check | 82 of 501 | 8 of 125 | 1.52 (0.72–3.21) | 1.18 (0.48–2.93) | 1.90 (0.88–4.12) |
-| Outcome: the stop's own sources call the target not causal | descriptive | 24 of 780 | 3 of 174 | 0.91 (0.24–3.47) | 0.70 (0.09–5.31) | 1.32 (0.31–5.55) |
+| As registered | registered | 130 of 780 | 12 of 174 | 1.45 (0.77–2.74) | 1.24 (0.57–2.70) | 1.79 (0.91–3.55) |
+| Unclear origins added to the biomarker or tissue group | registered | 186 of 1,118 | 12 of 174 | 1.44 (0.77–2.71) | 1.27 (0.67–2.42) | 1.45 (0.77–2.74) |
+| Unclear origins added to the human genetics group | registered | 130 of 780 | 68 of 512 | 1.15 (0.83–1.60) | 1.13 (0.66–1.91) | 1.17 (0.82–1.65) |
+| Unclear, disputed and unanswered origins added to the biomarker or tissue group | registered | 188 of 1,133 | 12 of 174 | 1.48 (0.78–2.80) | 1.34 (0.69–2.58) | 1.49 (0.78–2.83) |
+| Unclear, disputed and unanswered origins added to the human genetics group | registered | 130 of 780 | 70 of 527 | 1.15 (0.83–1.60) | 1.16 (0.69–1.97) | 1.16 (0.81–1.65) |
+| Phase 2 entries only | registered | 107 of 598 | 10 of 118 | 1.54 (0.79–3.03) | 0.98 (0.45–2.13) | 1.85 (0.91–3.73) |
+| Labels from sources of any date, including those dated in or after the entry year | registered | 132 of 782 | 12 of 174 | 1.47 (0.78–2.76) | 1.28 (0.60–2.73) | 1.81 (0.92–3.56) |
+| Targets with no approved drug for any disease at entry | circularity check | 83 of 501 | 9 of 125 | 1.34 (0.69–2.63) | 1.04 (0.44–2.44) | 1.67 (0.83–3.38) |
+| Outcome: the stop's own sources call the target not causal | descriptive | 30 of 780 | 4 of 174 | 0.85 (0.27–2.71) | 1.23 (0.11–13.97) | 1.03 (0.31–3.40) |
 | Outcome: the target never worked in this disease, whatever the failure mode | descriptive | 139 of 780 | 11 of 174 | 1.78 (0.89–3.55) | 1.43 (0.66–3.09) | 2.27 (1.08–4.78) |
 
 

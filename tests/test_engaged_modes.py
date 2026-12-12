@@ -1,6 +1,8 @@
 import pandas as pd
 
-from report.engaged_modes import ENGAGED_MODES, GROUP_OF, GROUPS, RELATED_MODES, engaged_mode, not_causal_basis
+from pipeline.target_history import COMPARISONS
+from report.engaged_modes import (COMPARISON_MODES, ENGAGED_MODES, GROUP_OF, GROUPS, RELATED_MODES, engaged_mode,
+                                  not_causal_basis)
 
 
 def test_a_target_that_never_worked_in_this_disease_is_not_causal():
@@ -34,10 +36,30 @@ def test_where_the_record_leaves_it_open_the_verdict_decides():
     assert engaged_mode("never_worked_single", "target_not_causal", None) == "not_causal"
 
 
-def test_a_not_causal_verdict_the_record_contradicts_stays_unresolved():
+def test_a_not_causal_verdict_the_record_contradicts_stays_unresolved_until_compared():
     assert engaged_mode("worked_here", "target_not_causal", None) == "unresolved"
     assert engaged_mode("never_worked_single", "unclear", None) == "unresolved"
     assert engaged_mode("no_target", None, None) == "unresolved"
+
+
+def test_a_success_here_that_does_not_show_the_target_works_leaves_the_verdict_to_decide():
+    assert engaged_mode("worked_here", "target_not_causal", None, "not_same_disease") == "not_causal"
+    assert engaged_mode("worked_here", "target_not_causal", None, "not_target_effect") == "not_causal"
+    assert engaged_mode("worked_here", "unclear", None, "not_same_disease") == "unresolved"
+
+
+def test_a_success_here_like_the_program_gives_the_causal_mode_it_names():
+    assert engaged_mode("worked_here", "target_not_causal", None, "wrong_patients") == "wrong_patients"
+    assert engaged_mode("worked_here", "unclear", None, "wrong_stage_or_timing") == "wrong_time"
+    assert engaged_mode("worked_here", "target_not_causal", None, "drug_inadequate") == "drug_fell_short"
+    assert engaged_mode("worked_here", "unclear", None, "trial_inadequate") == "trial_could_not_answer"
+    assert engaged_mode("worked_here", "target_not_causal", None, "unclear") == "unresolved"
+
+
+def test_a_drug_with_no_target_takes_the_verdict_on_its_mechanism():
+    assert engaged_mode("no_target", "target_not_causal", None) == "not_causal"
+    assert engaged_mode("no_target", "trial_inadequate", None) == "trial_could_not_answer"
+    assert engaged_mode("no_target", "unclear", None) == "unresolved"
 
 
 def test_the_modes_fall_under_three_groups():
@@ -56,3 +78,7 @@ def test_the_related_reading_uses_known_categories():
     r = pd.read_csv(RELATED_MODES)
     assert r.key.is_unique
     assert set(r.category) <= {"different_disease", "wrong_patients", "wrong_time", "unclear"}
+
+
+def test_every_comparison_has_a_mode_rule():
+    assert set(COMPARISON_MODES) == set(COMPARISONS)
