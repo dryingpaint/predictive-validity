@@ -39,7 +39,7 @@ import numpy as np
 import pandas as pd
 import statsmodels.formula.api as smf
 
-from pipeline.disease_burden import NONE, causes
+from pipeline.disease_burden import causes
 from pipeline.disease_genetics import DESCENDANTS_SQL
 from pipeline.gene_discovery import CLASSES, PAIRS_SQL
 from report import frame
