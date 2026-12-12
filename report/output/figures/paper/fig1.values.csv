@@ -28,16 +28,16 @@ phase,cause,stops,share,bar,segment,n,panel,class
 ,,,,efficacy,trial_design,155.0,a,
 ,,,,efficacy,no_engagement_data,898.0,a,
 ,,,,efficacy,not_examined,34.0,a,
-,,,,engaged,not_causal,847.0,a,
+,,,,engaged,not_causal,846.0,a,
 ,,,,engaged,wrong_patients,74.0,a,
 ,,,,engaged,drug_fell_short,77.0,a,
 ,,,,engaged,wrong_time,17.0,a,
 ,,,,engaged,trial_could_not_answer,95.0,a,
-,,,,engaged,unresolved,38.0,a,
-,,847.0,0.15972091269092967,,Target does not cause the disease,,b,All classes
+,,,,engaged,unresolved,39.0,a,
+,,846.0,0.15953234018480106,,Target does not cause the disease,,b,All classes
 ,,354.0,0.06675466716952669,,Drug never reached its target or fell short,,b,All classes
 ,,91.0,0.017160098057703188,,Wrong patients or wrong time,,b,All classes
-,,1220.0,0.23005845747689987,,"Efficacy, reason not resolved",,b,All classes
+,,1221.0,0.23024702998302848,,"Efficacy, reason not resolved",,b,All classes
 ,,215.0,0.04054308881765039,,Safety,,b,All classes
 ,,1114.0,0.21006977182726758,,Sponsor decision,,b,All classes
 ,,965.0,0.18197246841410522,,"Positive result, not taken forward",,b,All classes

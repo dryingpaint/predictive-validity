@@ -143,7 +143,7 @@ By disease area, each failure mode as a share of the area's stops.
 | Metabolic | 20 | 80% | 0% | 10% | 0% | 10% | 0% |
 | Allergy | 14 | 86% | 7% | 0% | 0% | 0% | 7% |
 | Urology | 11 | 82% | 0% | 9% | 0% | 9% | 0% |
-| Hematology | 10 | 70% | 20% | 0% | 0% | 0% | 10% |
+| Hematology | 10 | 60% | 20% | 0% | 0% | 0% | 20% |
 
 Every disease with at least ten such stops, by group and then by failure mode.
 

@@ -83,6 +83,7 @@ def engaged_modes() -> pd.DataFrame:
     h = frame.query("""SELECT moiety_id, mondo_id, phase, target_fate, verdict, comparison
                        FROM preclin.stop_target_history""")
     h["key"] = keys(h)
+    h["comparison"] = h.comparison.astype(object).where(h.comparison.notna(), None)  # a missing comparison is None
     related = pd.read_csv(RELATED_MODES).set_index("key").category.to_dict()
     h["mode"] = [engaged_mode(f, v, related.get(k), c)
                  for f, v, k, c in zip(h.target_fate, h.verdict, h.key, h.comparison)]
