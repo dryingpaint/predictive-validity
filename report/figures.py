@@ -700,7 +700,7 @@ DRILL = [
         ("no_engagement_data", "Engagement never measured", journal.EFFICACY[3], True),
         ("not_examined", "Not examined", journal.LIGHT, False)]),
     ("engaged", "Engaged the target, no benefit", [
-        ("not_causal", "The target goes along with the disease but does not cause it", journal.EFFICACY[0], False),
+        ("not_causal", "Target never validated in the disease", journal.EFFICACY[0], False),
         ("wrong_patients", "Causal, wrong patients", journal.EFFICACY[2], False),
         ("drug_fell_short", "Causal, the drug fell short", journal.EFFICACY[1], False),
         ("wrong_time", "Causal, wrong time", journal.EFFICACY[2], False),
