@@ -1,8 +1,8 @@
-"""The paper's five main figures and two Extended Data figures, each drawn at Nature's final size from the report outputs.
+"""The paper's five main figures and its Extended Data figures, each drawn at Nature's final size from the report outputs.
 
     python -m report.paper_figures
 
-Reads report/output/<step>/ (no database access) and writes fig1 to fig4 as PNG, SVG, PDF and the plotted values as
+Reads report/output/<step>/ (no database access) and writes fig1 to fig5 as PNG, SVG, PDF and the plotted values as
 CSV to report/output/figures/paper/ (Extended Data as extended_*). Each panel sits in its own subfigure, lettered at the subfigure's top left.
 """
 from __future__ import annotations
@@ -10,6 +10,7 @@ from __future__ import annotations
 import importlib.util
 import json
 import os
+import shutil
 
 import matplotlib
 matplotlib.use("Agg")
@@ -411,15 +412,57 @@ def cumulative_panel(ax) -> pd.DataFrame:
     return by.reset_index().melt(id_vars="year", var_name="heading", value_name="cumulative_targets")
 
 
+# Fig. 4a: the kinds of target drug programs pick, against the genes that cause disease (report.druggability panel a)
+PICKED_AXES = [("Protein family", "family"), ("Location", "location"), ("How the gene's variants act", "mechanism")]
+PICKED_LIM = (0.25, 8)
+
+
+def picked_panel(ax) -> pd.DataFrame:
+    """Each protein family, location and way the gene's disease-causing variants act: its share among drug-program targets relative to among the genes that cause
+    disease, with its 95% interval (report/output/druggability figure.values.csv, panel a), filled where the interval
+    excludes 1 as in Fig. 2b."""
+    from report.druggability import FAMILIES, GENE_MECHANISMS, LOCATIONS
+    names = {"family": FAMILIES, "location": LOCATIONS, "mechanism": GENE_MECHANISMS}
+    v = pd.read_csv(os.path.join(OUT, "druggability", "figure.values.csv"))
+    v = v[v.panel.eq("a")].set_index(["axis", "level"])
+    y, ticks, rows = 0.0, [], []
+    for heading, col in PICKED_AXES:
+        ticks.append((y, heading, True))
+        y -= 1
+        for level, label in names[col].items():
+            r = v.loc[(col, level)]
+            clear = r.lo > 1 or r.hi < 1
+            ax.plot([np.log2(max(r.lo, PICKED_LIM[0])), np.log2(min(r.hi, PICKED_LIM[1]))], [y, y], color=journal.INK,
+                    linewidth=0.9)
+            ax.plot(np.log2(r.ratio), y, "o", markersize=4, color=journal.INK,
+                    markerfacecolor=journal.INK if clear else "white", markeredgewidth=0.8)
+            ticks.append((y, label, False))
+            rows.append({"axis": col, "level": level, "ratio": r.ratio, "lo": r.lo, "hi": r.hi})
+            y -= 1
+        y -= 0.4
+    ax.set_yticks([t[0] for t in ticks], [t[1] for t in ticks], fontsize=journal.FLOOR)
+    for t, (_, _, bold) in zip(ax.get_yticklabels(), ticks):
+        if bold:
+            t.set_fontweight("bold")
+    ax.set_ylim(y + 0.6, 0.6)
+    ax.axvline(0, color=journal.INK, linewidth=0.5)
+    xt = [0.25, 0.5, 1, 2, 4, 8]
+    ax.set_xticks(np.log2(xt), ["0.25", "0.5", "1", "2", "4", "8"])
+    ax.set_xlim(*np.log2(PICKED_LIM))
+    ax.set_xlabel("Drug targets against\ngenes that cause disease")
+    bare_y(ax)
+    return pd.DataFrame(rows)
+
+
 @styled
 def fig2():
     """Where targets came from and how they fared: (a, b) one row per origin across aligned columns (origin_columns),
     (c) cumulative new targets by year (cumulative_panel)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 215 * journal.MM))
-    top, h = 0.975, 0.63
+    fig = plt.figure(figsize=(journal.DOUBLE, journal.MAX_HEIGHT))
+    top, h = 0.98, 0.55
     cols = [(0.27, 0.27), (0.62, 0.33)]
     a, b = (fig.add_axes((x, top - h, w, h)) for x, w in cols)
-    c = fig.add_axes((0.08, 0.045, 0.56, 0.19))
+    c = fig.add_axes((0.08, 0.05, 0.58, 0.3))
     parts = {"a-b": origin_columns(a, b), "c": cumulative_panel(c)}
     journal.letters(fig, {"a": a, "b": b, "c": c})
     save(fig, 2, parts)
@@ -755,6 +798,15 @@ def extended_model_fidelity():
 
 
 @styled
+def extended_druggability():
+    """The kinds of target drug programs pick and what became of them, and the modalities that reach each kind and how
+    they changed: report.druggability's figure and modality figure, drawn there at final size, published as Extended
+    Data."""
+    for source, name in (("figure", "extended_druggability"), ("modalities", "extended_modalities")):
+        for ext in ("png", "svg", "pdf", "values.csv"):
+            shutil.copyfile(os.path.join(OUT, "druggability", f"{source}.{ext}"), os.path.join(PAPER, f"{name}.{ext}"))
+
+
 def extended_atlas():
     """Extended Data: the efficacy headline of every disease-mechanism pair of the atlas (figures.atlas_headline_panel,
     all pairs only)."""
@@ -779,19 +831,19 @@ def extended_entry():
     journal.save(fig, os.path.join(PAPER, "extended_entry"), entry_evidence_panel(ax))
 
 
-# Fig. 4 ------------------------------------------------------------------------------------------------------------
+# Fig. 5 ------------------------------------------------------------------------------------------------------------
 
 # The four groups of disease classes by the step that limits progress: (name, colour, classes of figures.CLASS_NAMES)
 BOTTLENECKS = [
     ("Inherited, gene not yet found", journal.GREEN, ("mendelian_gene_unknown",)),
-    ("Target known, the drug is the limit", journal.ORANGE, ("monogenic", "mendelian_heterogeneous", "chromosomal")),
+    ("Target known", journal.ORANGE, ("monogenic", "mendelian_heterogeneous", "chromosomal")),
     ("Choosing the target is the limit", journal.VERMILION, ("complex_with_monogenic_forms", "complex", "acquired")),
     ("Target in a tumour or pathogen: resistance (cancer) or access (infection)", journal.PURPLE, ("cancer", "infectious")),
 ]
 
 
 # Short names of the limiting steps for headings; every class's row label is its figures.CLASS_NAMES name
-STEP_NAMES = {"Inherited, gene not yet found": "The cause", "Target known, the drug is the limit": "The drug",
+STEP_NAMES = {"Inherited, gene not yet found": "The cause", "Target known": "Target known",
               "Choosing the target is the limit": "Choosing the target",
               "Target in a tumour or pathogen: resistance (cancer) or access (infection)": "Target in a tumour or pathogen"}
 
@@ -924,19 +976,64 @@ def extended_therapy_types():
     journal.save(fig, os.path.join(PAPER, "extended_therapy_types"), pd.DataFrame(values))
 
 
+# Fig. 4b: burden bands of a distinct disease (report.druggability burden.csv dalys), upper edges
+NEED_BANDS = [(1e3, "Under\n1,000"), (1e4, "1,000–\n10,000"), (1e5, "10,000–\n100,000"), (1e6, "100,000–\n1 million"),
+              (np.inf, "1 million\nor more")]
+
+
+def share_label(p: float) -> str:
+    return f"{p:.0%}" if p >= 0.1 else f"{p:.1%}"
+
+
+def burden_tried_panel(ax) -> pd.DataFrame:
+    """Every distinct disease with a burden placed (report/output/druggability burden.csv) by burden band
+    (NEED_BANDS): the share ever tried in each band, with its Wilson 95% interval."""
+    from report.gene_discovery import wilson
+    a = pd.read_csv(os.path.join(OUT, "druggability", "burden.csv"))
+    a["band"] = pd.cut(a.dalys, [-np.inf] + [b for b, _ in NEED_BANDS], labels=False)
+    rows, ticks = [], []
+    for i, (_, name) in enumerate(NEED_BANDS):
+        x = a[a.band.eq(i)]
+        k, n = int(x.tried.sum()), len(x)
+        lo, hi = wilson(k, n)
+        ax.bar(i, k / n * 100, width=0.75, color=journal.SKY, linewidth=0)
+        ax.plot([i, i], [lo * 100, hi * 100], color=journal.INK, linewidth=0.5)
+        ax.text(i, hi * 100 + 1.5, share_label(k / n), ha="center", fontsize=journal.FLOOR)
+        rows.append({"band": name.replace("\n", " "), "diseases": n, "tried": k})
+        ticks.append(f"{name}\n({n:,})")
+    ax.set_xticks(range(len(NEED_BANDS)), ticks)
+    ax.tick_params(axis="x", length=0)
+    ax.set_ylim(0, 100)
+    ax.set_yticks([0, 25, 50, 75, 100], ["0%", "25%", "50%", "75%", "100%"])
+    ax.set_ylabel("Diseases ever tried")
+    ax.set_xlabel("Disease burden per disease (DALYs, 2021; diseases)")
+    return pd.DataFrame(rows)
+
+
 @styled
 def fig4():
-    """What remains: (a) every class of disease under the step that limits it, by distinct diseases and by burden, split
-    by how far drugs have got (remaining_panel); (b) diseases that approved drugs treat but do not solve, and why
-    (figures.not_one_drug_panel)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 200 * journal.MM))
-    a1 = fig.add_axes((0.25, 0.5, 0.4, 0.48))
-    a2 = fig.add_axes((0.67, 0.5, 0.3, 0.48), sharey=a1)
-    b = fig.add_axes((0.25, 0.15, 0.6, 0.2))
-    parts = {"a": remaining_panel(a1, a2), "b": figures.not_one_drug_panel(b)}
-    a2.tick_params(axis="y", labelleft=False)  # the rows are named once, left of a's first half
-    journal.letters(fig, {"a": [a1, a2], "b": b})
+    """Druggability of targets and diseases: (a) the kinds of target programs pick (picked_panel); (b) diseases
+    tried by burden (burden_tried_panel); (c) diseases that approved drugs treat but do not
+    solve, and why (figures.not_one_drug_panel)."""
+    fig = plt.figure(figsize=(journal.DOUBLE, 210 * journal.MM))
+    a = fig.add_axes((0.2, 0.43, 0.22, 0.55))
+    b = fig.add_axes((0.56, 0.55, 0.42, 0.43))
+    c = fig.add_axes((0.25, 0.18, 0.6, 0.15))
+    parts = {"a": picked_panel(a), "b": burden_tried_panel(b), "c": figures.not_one_drug_panel(c)}
+    journal.letters(fig, {"a": a, "b": b, "c": c})
     save(fig, 4, parts)
+
+
+@styled
+def fig5():
+    """What remains: every class of disease under the step that limits it, by distinct diseases and by burden, split by
+    how far drugs have got (remaining_panel)."""
+    fig = plt.figure(figsize=(journal.DOUBLE, 120 * journal.MM))
+    a1 = fig.add_axes((0.25, 0.2, 0.4, 0.77))
+    a2 = fig.add_axes((0.67, 0.2, 0.3, 0.77), sharey=a1)
+    parts = {"a": remaining_panel(a1, a2)}
+    a2.tick_params(axis="y", labelleft=False)  # the rows are named once, left of the first half
+    save(fig, 5, parts)
 
 
 @styled
@@ -982,9 +1079,10 @@ def supplementary_area_stops():
 
 
 def main():
-    for draw in (fig1, fig2, fig3, fig4, extended_entry, extended_six_year, extended_atlas,
+    for draw in (fig1, fig2, fig3, fig4, fig5, extended_entry, extended_six_year, extended_atlas,
                  extended_burden_route, extended_target_role, supplementary_map, supplementary_phases,
-                 extended_model_fidelity, table1, extended_therapy_types, supplementary_area_stops):
+                 extended_model_fidelity, table1, extended_therapy_types, supplementary_area_stops,
+                 extended_druggability):
         draw()
 
 
