@@ -4,8 +4,8 @@
 
 Reads report/output/<step>/ (no database access) and writes fig1 to fig5 as PNG, SVG, PDF and the plotted values as
 CSV to report/output/figures/paper/, the Extended Data figures as extended_data_fig1 to extended_data_fig9, and
-Supplementary Tables 5 and 6 as CSV and Markdown. An Extended Data figure fits one page with its legend: at most
-EXTENDED_DEPTH mm deep. Extended Data Table 1 is extended_data_table1.html beside them, drawn to PNG with
+Supplementary Tables 5 and 6 as CSV and Markdown. A figure fits one page with its legend: a main figure is at most
+MAIN_DEPTH mm deep, an Extended Data figure at most EXTENDED_DEPTH. Extended Data Table 1 is extended_data_table1.html beside them, drawn to PNG with
 
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars \
         --force-device-scale-factor=1.25 --window-size=1760,1250 --screenshot=extended_data_table1.png \
@@ -49,6 +49,22 @@ def panels(fig, layout: list[list[str]], **kw) -> dict:
 
 def new(height_mm: float):
     return plt.figure(figsize=(journal.DOUBLE, height_mm * journal.MM), layout="constrained")
+
+
+MAIN_DEPTH = 170  # mm: the deepest a main figure can be and share its page with its legend
+
+
+def main_figure(depth_mm: float):
+    """A double-column main figure depth_mm deep, its axes placed by hand (place); refused over MAIN_DEPTH."""
+    if depth_mm > MAIN_DEPTH:
+        raise ValueError(f"a main figure {depth_mm:g} mm deep, over {MAIN_DEPTH} mm")
+    return plt.figure(figsize=(journal.DOUBLE, depth_mm * journal.MM))
+
+
+def place(fig, left: float, top: float, width: float, height: float, **kw):
+    """Axes in the box of the figure given in mm from its top left corner."""
+    w, h = fig.get_size_inches() / journal.MM
+    return fig.add_axes((left / w, 1 - (top + height) / h, width / w, height / h), **kw)
 
 
 def bare_y(ax) -> None:
@@ -134,10 +150,11 @@ def stratum_rows(by: str, t: pd.DataFrame) -> dict[str, str]:
     return {a: figures.stratum_name(a) for a in stops[stops >= AREA_MIN_STOPS].index}
 
 
-def stops_panel(ax, by: str = "class") -> pd.DataFrame:
+def stops_panel(ax, by: str = "class", legend_beside: bool = False) -> pd.DataFrame:
     """Every Phase 2 and 3 stop, then the stops of each disease class or area (stratum_rows), as one 100% bar split by
     FAILURE_SEGMENTS (report.stop_causes numbers.json drilldown and by_<by>.csv), families labelled over the top bar
-    and stops at right."""
+    and stops at right. The legend is three columns under the axis, or one column right of the stops when
+    legend_beside."""
     d = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))["drilldown"]
     t = pd.read_csv(os.path.join(OUT, "stop_causes", f"by_{by}.csv"))
     n_of = lambda part: {k: v["n"] for k, v in part.items() if isinstance(v, dict) and "n" in v}
@@ -176,8 +193,13 @@ def stops_panel(ax, by: str = "class") -> pd.DataFrame:
         facecolor=color, hatch="////" if hatched else None, edgecolor="white", label=label)
     blank = matplotlib.patches.Patch(color="none", label="")
     columns = [FAILURE_SEGMENTS[0:4], [FAILURE_SEGMENTS[4], *FAILURE_SEGMENTS[7:9]], FAILURE_SEGMENTS[5:7]]
-    ax.legend(handles=[patch(*seg) if seg else blank for col in columns for seg in col + [None] * (4 - len(col))],
-              loc="upper left", bbox_to_anchor=(0, -0.22), ncols=3, fontsize=journal.FLOOR, handlelength=1.0)
+    if legend_beside:
+        right = matplotlib.transforms.ScaledTranslation(10 * journal.MM, 0, ax.get_figure(root=True).dpi_scale_trans)
+        ax.legend(handles=[patch(*seg) for seg in FAILURE_SEGMENTS], loc="center left", bbox_to_anchor=(1, 0.5),
+                  bbox_transform=ax.transAxes + right, fontsize=journal.FLOOR, handlelength=1.0, borderaxespad=0)
+    else:
+        ax.legend(handles=[patch(*seg) if seg else blank for col in columns for seg in col + [None] * (4 - len(col))],
+                  loc="upper left", bbox_to_anchor=(0, -0.22), ncols=3, fontsize=journal.FLOOR, handlelength=1.0)
     bare_y(ax)
     return pd.DataFrame(values)
 
@@ -220,13 +242,15 @@ def fig1():
     """Why programs fail: (a) every stop of each phase by cause (phase_stops_panel), then the Phase 2 and 3 stop
     drill-down (figures.drill_panel), its scientific causes also given as shares of all stops (OF_ALL); (b) every
     stop of each disease class by failure mode (stops_panel)."""
-    fig = new(215)
-    p = panels(fig, [["a"], ["b"]], height_ratios=[1.3, 0.85])
-    top, drill = p["a"].subplots(2, 1, height_ratios=[0.3, 1])
-    parts = {"a": pd.concat([phase_stops_panel(top).assign(bar="by_phase"), figures.drill_panel(drill, OF_ALL)],
-                            ignore_index=True),
-             "b": stops_panel(p["b"].subplots())}
-    journal.letters(fig, p)
+    fig = main_figure(170)
+    top = place(fig, 12, 4, 161, 15)
+    drill = place(fig, 12, 30, 163, 80)
+    b = place(fig, 40, 118, 82, 42)
+    parts = {"a": pd.concat([phase_stops_panel(top).assign(bar="by_phase"),
+                             figures.drill_panel(drill, OF_ALL, gap=1.75)], ignore_index=True),
+             "b": stops_panel(b, legend_beside=True)}
+    legend_below(top, 8)
+    journal.letters(fig, {"a": [top, drill], "b": b})
     save(fig, 1, parts)
 
 
@@ -411,7 +435,7 @@ def cumulative_panel(ax) -> pd.DataFrame:
         ends.append([float(by[title].iloc[-1]), title, color])
     # labels at the right end, nudged apart so none overlap
     ends.sort()
-    gap = by.to_numpy().max() * 0.045
+    gap = by.to_numpy().max() * 0.055
     for k in range(1, len(ends)):
         ends[k][0] = max(ends[k][0], ends[k - 1][0] + gap)
     last = by.index[-1]
@@ -472,11 +496,9 @@ def picked_panel(ax) -> pd.DataFrame:
 def fig2():
     """Where targets came from and how they fared: (a, b) one row per origin across aligned columns (origin_columns),
     (c) cumulative new targets by year (cumulative_panel)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, journal.MAX_HEIGHT))
-    top, h = 0.98, 0.55
-    cols = [(0.27, 0.27), (0.62, 0.33)]
-    a, b = (fig.add_axes((x, top - h, w, h)) for x, w in cols)
-    c = fig.add_axes((0.08, 0.05, 0.58, 0.3))
+    fig = main_figure(170)
+    a, b = (place(fig, left, 4, width, 90) for left, width in ((49, 49), (113, 60)))
+    c = place(fig, 15, 112, 106, 48)
     parts = {"a-b": origin_columns(a, b), "c": cumulative_panel(c)}
     journal.letters(fig, {"a": a, "b": b, "c": c})
     save(fig, 2, parts)
@@ -802,7 +824,7 @@ def content_family_panel(ax) -> pd.DataFrame:
 def fig3():
     """What model systems predicted: the share of positive efficacy predictions that held by how much of the
     patients' disease the model contains, each group's model families beneath it (content_family_panel)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 125 * journal.MM))
+    fig = main_figure(125)
     ax = fig.add_axes((0.46, 0.09, 0.44, 0.80))
     journal.save(fig, os.path.join(PAPER, "fig3"), content_family_panel(ax))
 
@@ -984,7 +1006,7 @@ def fig4():
     """Target selection is biased towards druggable proteins and the diseases with most burden: (a) the kinds of
     target programs pick (picked_panel); (b) diseases tried by burden and its high-income share (burden_tried_panel);
     (c) rare diseases tried by prevalence (prevalence_tried_panel)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 150 * journal.MM))
+    fig = main_figure(150)
     a = fig.add_axes((0.2, 0.12, 0.22, 0.86))
     b = fig.add_axes((0.56, 0.62, 0.42, 0.36))
     c = fig.add_axes((0.56, 0.14, 0.42, 0.3))
@@ -998,11 +1020,13 @@ def fig5():
     """What remains: (a) every class of disease under the step that limits it, by distinct diseases and by burden, split
     by how far drugs have got (remaining_panel); (b) diseases that approved drugs treat but do not solve, and why
     (figures.not_one_drug_panel)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 200 * journal.MM))
-    a1 = fig.add_axes((0.25, 0.5, 0.4, 0.48))
-    a2 = fig.add_axes((0.67, 0.5, 0.3, 0.48), sharey=a1)
-    b = fig.add_axes((0.25, 0.15, 0.6, 0.2))
+    fig = main_figure(160)
+    a1 = place(fig, 46, 4, 73, 78)
+    a2 = place(fig, 123, 4, 55, 78, sharey=a1)
+    b = place(fig, 46, 103, 110, 32)
     parts = {"a": remaining_panel(a1, a2), "b": figures.not_one_drug_panel(b)}
+    legend_below(a1, 9)
+    legend_below(b, 9)
     a2.tick_params(axis="y", labelleft=False)  # the rows are named once, left of a's first half
     journal.letters(fig, {"a": [a1, a2], "b": b})
     save(fig, 5, parts)
