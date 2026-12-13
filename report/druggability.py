@@ -115,7 +115,7 @@ AXES = [("Protein family", "family", FAMILIES), ("Location", "location", LOCATIO
         ("Mutation tolerance (LOEUF)", "constraint", CONSTRAINTS)]
 # What became of a program that entered Phase 2, in the order and colours of panel b; a stop's cause as Fig. 1 shows it
 FATES = {"approved": ("Approved", journal.GREEN),
-         "not_causal": ("Stopped, target not causal", journal.EFFICACY[0]),
+         "not_causal": ("Stopped, target never validated", journal.EFFICACY[0]),
          "efficacy": ("Stopped, other efficacy", journal.EFFICACY[2]),
          "safety": ("Stopped, safety", journal.CAUSES["safety"]),
          "business": ("Stopped, sponsor decision", journal.CAUSES["sponsor_decision"]),
@@ -351,7 +351,9 @@ def label_rows(ax, layout) -> None:
 
 
 @styled
-def figure(g: pd.DataFrame, s: pd.DataFrame) -> None:
+def figure(g: pd.DataFrame, s: pd.DataFrame, stem: str = os.path.join(OUT, "figure")) -> None:
+    """(a) and (b) of the module docstring on shared rows, from genes() and programs() or their saved CSVs, written to
+    stem."""
     fig = plt.figure(figsize=(journal.DOUBLE, journal.MAX_HEIGHT))
     a = fig.add_axes((0.22, 0.12, 0.28, 0.87))
     b = fig.add_axes((0.54, 0.12, 0.38, 0.87), sharey=a)
@@ -411,7 +413,7 @@ def figure(g: pd.DataFrame, s: pd.DataFrame) -> None:
     b.spines["left"].set_visible(False)
     a.set_ylim(layout[-1][0] - 0.6, layout[0][0] + 0.6)
 
-    journal.save(fig, os.path.join(OUT, "figure"), pd.DataFrame(values))
+    journal.save(fig, stem, pd.DataFrame(values))
 
 
 @styled
@@ -504,17 +506,10 @@ def drugs(g: pd.DataFrame) -> pd.DataFrame:
                     year=pd.to_datetime(d.first_trial).dt.year).reset_index()
 
 
-@styled
-def modality_figure(dr: pd.DataFrame) -> None:
-    """(a) The modalities of the drugs against each kind of target; (b) the share of new drugs against each of
-    TREND_KINDS by year of first trial, 3-year averages with Wilson 95% bands; (c) the modalities of new drugs by year
-    of first trial, 3-year averages; both over TREND_YEARS."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 125 * journal.MM))
-    a = fig.add_axes((0.22, 0.2, 0.27, 0.77))
-    b = fig.add_axes((0.6, 0.62, 0.22, 0.35))
-    c = fig.add_axes((0.6, 0.2, 0.22, 0.3))
-    for x, y, letter in ((0.005, 0.995, "a"), (0.54, 0.995, "b"), (0.54, 0.555, "c")):
-        fig.text(x, y, letter, fontsize=journal.PANEL, fontweight="bold", va="top")
+def modality_panels(a, b, c, dr: pd.DataFrame) -> pd.DataFrame:
+    """On three axes, from drugs() or its saved CSV: (a) the modalities of the drugs against each kind of target; (b)
+    the share of new drugs against each of TREND_KINDS by year of first trial, 3-year averages with Wilson 95% bands;
+    (c) the modalities of new drugs by year of first trial, 3-year averages; both over TREND_YEARS."""
     values, y, ticks = [], 0.0, []
     for heading, members in MODALITY_ROWS:
         ticks.append((y, heading, True))
@@ -581,7 +576,19 @@ def modality_figure(dr: pd.DataFrame) -> None:
         ax.set_xlim(*TREND_YEARS)
         ax.set_xticks(range(TREND_YEARS[0], TREND_YEARS[1] + 1, 5))
         ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}"))
-    journal.save(fig, os.path.join(OUT, "modalities"), pd.DataFrame(values))
+    return pd.DataFrame(values)
+
+
+@styled
+def modality_figure(dr: pd.DataFrame) -> None:
+    """The modalities that reach each kind of target and how they changed (modality_panels)."""
+    fig = plt.figure(figsize=(journal.DOUBLE, 125 * journal.MM))
+    a = fig.add_axes((0.22, 0.2, 0.27, 0.77))
+    b = fig.add_axes((0.6, 0.62, 0.22, 0.35))
+    c = fig.add_axes((0.6, 0.2, 0.22, 0.3))
+    for x, y, letter in ((0.005, 0.995, "a"), (0.54, 0.995, "b"), (0.54, 0.555, "c")):
+        fig.text(x, y, letter, fontsize=journal.PANEL, fontweight="bold", va="top")
+    journal.save(fig, os.path.join(OUT, "modalities"), modality_panels(a, b, c, dr))
 
 
 def main() -> None:
