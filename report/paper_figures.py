@@ -939,28 +939,28 @@ def prevalence_tried_panel(ax) -> pd.DataFrame:
 def fig4():
     """Target selection is biased towards druggable proteins and the diseases with most burden: (a) the kinds of
     target programs pick (picked_panel); (b) diseases tried by burden and its high-income share (burden_tried_panel);
-    (c) rare diseases tried by prevalence (prevalence_tried_panel); (d) diseases that approved drugs treat but do not
-    solve, and why (figures.not_one_drug_panel)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 235 * journal.MM))
-    a = fig.add_axes((0.2, 0.42, 0.22, 0.56))
-    b = fig.add_axes((0.56, 0.74, 0.42, 0.24))
-    c = fig.add_axes((0.56, 0.44, 0.42, 0.2))
-    d = fig.add_axes((0.25, 0.17, 0.6, 0.14))
-    parts = {"a": picked_panel(a), "b": burden_tried_panel(b), "c": prevalence_tried_panel(c),
-             "d": figures.not_one_drug_panel(d)}
-    journal.letters(fig, {"a": a, "b": b, "c": c, "d": d})
+    (c) rare diseases tried by prevalence (prevalence_tried_panel)."""
+    fig = plt.figure(figsize=(journal.DOUBLE, 150 * journal.MM))
+    a = fig.add_axes((0.2, 0.12, 0.22, 0.86))
+    b = fig.add_axes((0.56, 0.62, 0.42, 0.36))
+    c = fig.add_axes((0.56, 0.14, 0.42, 0.3))
+    parts = {"a": picked_panel(a), "b": burden_tried_panel(b), "c": prevalence_tried_panel(c)}
+    journal.letters(fig, {"a": a, "b": b, "c": c})
     save(fig, 4, parts)
 
 
 @styled
 def fig5():
-    """What remains: every class of disease under the step that limits it, by distinct diseases and by burden, split by
-    how far drugs have got (remaining_panel)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 120 * journal.MM))
-    a1 = fig.add_axes((0.25, 0.2, 0.4, 0.77))
-    a2 = fig.add_axes((0.67, 0.2, 0.3, 0.77), sharey=a1)
-    parts = {"a": remaining_panel(a1, a2)}
-    a2.tick_params(axis="y", labelleft=False)  # the rows are named once, left of the first half
+    """What remains: (a) every class of disease under the step that limits it, by distinct diseases and by burden, split
+    by how far drugs have got (remaining_panel); (b) diseases that approved drugs treat but do not solve, and why
+    (figures.not_one_drug_panel)."""
+    fig = plt.figure(figsize=(journal.DOUBLE, 200 * journal.MM))
+    a1 = fig.add_axes((0.25, 0.5, 0.4, 0.48))
+    a2 = fig.add_axes((0.67, 0.5, 0.3, 0.48), sharey=a1)
+    b = fig.add_axes((0.25, 0.15, 0.6, 0.2))
+    parts = {"a": remaining_panel(a1, a2), "b": figures.not_one_drug_panel(b)}
+    a2.tick_params(axis="y", labelleft=False)  # the rows are named once, left of a's first half
+    journal.letters(fig, {"a": [a1, a2], "b": b})
     save(fig, 5, parts)
 
 
