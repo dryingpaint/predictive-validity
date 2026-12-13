@@ -875,54 +875,92 @@ def share_label(p: float) -> str:
     return f"{p:.0%}" if p >= 0.1 else f"{p:.1%}"
 
 
+def tried_bar(ax, x: float, d: pd.DataFrame, color, width: float, label: str | None = None) -> dict:
+    """One bar of the share of diseases d ever tried at x, with its Wilson 95% interval and its share above."""
+    from report.gene_discovery import wilson
+    k, n = int(d.tried.sum()), len(d)
+    lo, hi = wilson(k, n)
+    ax.bar(x, k / n * 100, width=width, color=color, linewidth=0, label=label)
+    ax.plot([x, x], [lo * 100, hi * 100], color=journal.INK, linewidth=0.5)
+    ax.text(x, hi * 100 + 1.5, share_label(k / n), ha="center", fontsize=journal.FLOOR)
+    return {"diseases": n, "tried": k}
+
+
 def burden_tried_panel(ax) -> pd.DataFrame:
     """Every distinct disease with a burden placed (report/output/druggability burden.csv) by burden band
-    (NEED_BANDS): the share ever tried in each band, with its Wilson 95% interval."""
-    from report.gene_discovery import wilson
+    (NEED_BANDS), split at the median share of its burden that falls in high-income countries: the share ever tried
+    in each half of each band, with its Wilson 95% interval."""
     a = pd.read_csv(os.path.join(OUT, "druggability", "burden.csv"))
     a["band"] = pd.cut(a.dalys, [-np.inf] + [b for b, _ in NEED_BANDS], labels=False)
+    high = a.high_share >= a.high_share.median()
     rows, ticks = [], []
     for i, (_, name) in enumerate(NEED_BANDS):
-        x = a[a.band.eq(i)]
-        k, n = int(x.tried.sum()), len(x)
-        lo, hi = wilson(k, n)
-        ax.bar(i, k / n * 100, width=0.75, color=journal.SKY, linewidth=0)
-        ax.plot([i, i], [lo * 100, hi * 100], color=journal.INK, linewidth=0.5)
-        ax.text(i, hi * 100 + 1.5, share_label(k / n), ha="center", fontsize=journal.FLOOR)
-        rows.append({"band": name.replace("\n", " "), "diseases": n, "tried": k})
-        ticks.append(f"{name}\n({n:,})")
+        for j, (part, color, label) in enumerate([(~high, journal.LIGHT, "Below median"),
+                                                  (high, journal.SKY, "Above median")]):
+            r = tried_bar(ax, i + (j - 0.5) * 0.38, a[a.band.eq(i) & part], color, 0.36, label if i == 0 else None)
+            rows.append({"band": name.replace("\n", " "), "high_income_share": label, **r})
+        ticks.append(f"{name}\n({int(a.band.eq(i).sum()):,})")
     ax.set_xticks(range(len(NEED_BANDS)), ticks)
     ax.tick_params(axis="x", length=0)
     ax.set_ylim(0, 100)
     ax.set_yticks([0, 25, 50, 75, 100], ["0%", "25%", "50%", "75%", "100%"])
     ax.set_ylabel("Diseases ever tried")
     ax.set_xlabel("Disease burden per disease (DALYs, 2021; diseases)")
+    ax.legend(loc="upper left", fontsize=journal.FLOOR, handlelength=1.0, frameon=False,
+              title="Share of burden in high-income countries", title_fontsize=journal.FLOOR)
+    return pd.DataFrame(rows)
+
+
+# Fig. 4c: Orphanet prevalence classes (report.druggability PREVALENCE), the commonest pooled
+PREVALENCE_BARS = [(("<1 / 1 000 000",), "Under 1 in\na million"), (("1-9 / 1 000 000",), "1–9 in\na million"),
+                   (("1-9 / 100 000",), "1–9 in\n100,000"),
+                   (("1-5 / 10 000", "6-9 / 10 000", ">1 / 1000"), "1 in 10,000\nor more")]
+
+
+def prevalence_tried_panel(ax) -> pd.DataFrame:
+    """The distinct diseases with an Orphanet prevalence class (report/output/druggability burden.csv prevalence) by
+    class (PREVALENCE_BARS): the share ever tried, with its Wilson 95% interval."""
+    a = pd.read_csv(os.path.join(OUT, "druggability", "burden.csv")).dropna(subset=["prevalence"])
+    rows, ticks = [], []
+    for i, (classes, name) in enumerate(PREVALENCE_BARS):
+        d = a[a.prevalence.isin(classes)]
+        rows.append({"prevalence": name.replace("\n", " "), **tried_bar(ax, i, d, journal.SKY, 0.7)})
+        ticks.append(f"{name}\n({len(d):,})")
+    ax.set_xticks(range(len(PREVALENCE_BARS)), ticks)
+    ax.tick_params(axis="x", length=0)
+    ax.set_ylim(0, 75)
+    ax.set_yticks([0, 25, 50, 75], ["0%", "25%", "50%", "75%"])
+    ax.set_ylabel("Diseases ever tried")
+    ax.set_xlabel("Prevalence (Orphanet; diseases)")
     return pd.DataFrame(rows)
 
 
 @styled
 def fig4():
-    """Druggability of targets and diseases: (a) the kinds of target programs pick (picked_panel); (b) diseases
-    tried by burden (burden_tried_panel); (c) diseases that approved drugs treat but do not
-    solve, and why (figures.not_one_drug_panel)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 210 * journal.MM))
-    a = fig.add_axes((0.2, 0.43, 0.22, 0.55))
-    b = fig.add_axes((0.56, 0.55, 0.42, 0.43))
-    c = fig.add_axes((0.25, 0.18, 0.6, 0.15))
-    parts = {"a": picked_panel(a), "b": burden_tried_panel(b), "c": figures.not_one_drug_panel(c)}
+    """Target selection is biased towards druggable proteins and the diseases with most burden: (a) the kinds of
+    target programs pick (picked_panel); (b) diseases tried by burden and its high-income share (burden_tried_panel);
+    (c) rare diseases tried by prevalence (prevalence_tried_panel)."""
+    fig = plt.figure(figsize=(journal.DOUBLE, 150 * journal.MM))
+    a = fig.add_axes((0.2, 0.12, 0.22, 0.86))
+    b = fig.add_axes((0.56, 0.62, 0.42, 0.36))
+    c = fig.add_axes((0.56, 0.14, 0.42, 0.3))
+    parts = {"a": picked_panel(a), "b": burden_tried_panel(b), "c": prevalence_tried_panel(c)}
     journal.letters(fig, {"a": a, "b": b, "c": c})
     save(fig, 4, parts)
 
 
 @styled
 def fig5():
-    """What remains: every class of disease under the step that limits it, by distinct diseases and by burden, split by
-    how far drugs have got (remaining_panel)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 120 * journal.MM))
-    a1 = fig.add_axes((0.25, 0.2, 0.4, 0.77))
-    a2 = fig.add_axes((0.67, 0.2, 0.3, 0.77), sharey=a1)
-    parts = {"a": remaining_panel(a1, a2)}
-    a2.tick_params(axis="y", labelleft=False)  # the rows are named once, left of the first half
+    """What remains: (a) every class of disease under the step that limits it, by distinct diseases and by burden, split
+    by how far drugs have got (remaining_panel); (b) diseases that approved drugs treat but do not solve, and why
+    (figures.not_one_drug_panel)."""
+    fig = plt.figure(figsize=(journal.DOUBLE, 200 * journal.MM))
+    a1 = fig.add_axes((0.25, 0.5, 0.4, 0.48))
+    a2 = fig.add_axes((0.67, 0.5, 0.3, 0.48), sharey=a1)
+    b = fig.add_axes((0.25, 0.15, 0.6, 0.2))
+    parts = {"a": remaining_panel(a1, a2), "b": figures.not_one_drug_panel(b)}
+    a2.tick_params(axis="y", labelleft=False)  # the rows are named once, left of a's first half
+    journal.letters(fig, {"a": [a1, a2], "b": b})
     save(fig, 5, parts)
 
 
