@@ -327,11 +327,11 @@ def within_area(s: pd.DataFrame, rng: np.random.Generator) -> dict:
     return out
 
 
-def rows() -> list[tuple[float, str | None, str | None, str]]:
+def rows(axes=AXES) -> list[tuple[float, str | None, str | None, str]]:
     """(y, column, level, label) down the shared rows of panels a and b: every program first (column None, level
-    "all"), then each of AXES under its heading (level None)."""
+    "all"), then each of axes under its heading (level None)."""
     out, y = [(0.0, None, "all", "All programs")], -1.4
-    for heading, col, names in AXES:
+    for heading, col, names in axes:
         out.append((y, col, None, heading))
         y -= 1
         for k, lab in names.items():
@@ -351,15 +351,17 @@ def label_rows(ax, layout) -> None:
 
 
 @styled
-def figure(g: pd.DataFrame, s: pd.DataFrame, stem: str = os.path.join(OUT, "figure")) -> None:
-    """(a) and (b) of the module docstring on shared rows, from genes() and programs() or their saved CSVs, written to
-    stem."""
-    fig = plt.figure(figsize=(journal.DOUBLE, journal.MAX_HEIGHT))
-    a = fig.add_axes((0.22, 0.12, 0.28, 0.87))
-    b = fig.add_axes((0.54, 0.12, 0.38, 0.87), sharey=a)
+def figure(g: pd.DataFrame, s: pd.DataFrame, stem: str = os.path.join(OUT, "figure"), axes=AXES,
+           depth: float = journal.MAX_HEIGHT) -> None:
+    """(a) and (b) of the module docstring on shared rows for the kinds of gene in axes, from genes() and programs()
+    or their saved CSVs, drawn depth inches deep and written to stem."""
+    fig = plt.figure(figsize=(journal.DOUBLE, depth))
+    foot = 0.12 * journal.MAX_HEIGHT / depth  # the axis title and legend below the rows keep their depth
+    a = fig.add_axes((0.22, foot, 0.28, 0.99 - foot))
+    b = fig.add_axes((0.54, foot, 0.38, 0.99 - foot), sharey=a)
     for x, y, letter in ((0.005, 0.997, "a"), (0.52, 0.997, "b")):
         fig.text(x, y, letter, fontsize=journal.PANEL, fontweight="bold", va="top")
-    layout = rows()
+    layout = rows(axes)
     values = []
 
     # (a) how over- or under-represented each kind of protein is among drug targets, against among the genes that

@@ -1158,11 +1158,17 @@ def saved(step: str, name: str) -> pd.DataFrame:
     return pd.read_csv(os.path.join(OUT, step, name), low_memory=False)
 
 
+# Extended Data Fig. 7: the kinds of gene of report.druggability AXES drawn; disorder, expression level and breadth,
+# and mutation tolerance are in the report's figure only
+PAGE_AXES = ("family", "location", "pocket", "burden", "mechanism")
+
+
 def extended_data_fig7():
     """The kinds of target drug programs pick and what became of them (report.druggability figure, from its saved
-    genes and programs)."""
+    genes and programs), for the kinds of gene in PAGE_AXES so that the figure fits its page."""
     druggability.figure(saved("druggability", "genes.csv"), saved("druggability", "programs.csv"),
-                        os.path.join(PAPER, f"{EXTENDED}7"))
+                        os.path.join(PAPER, f"{EXTENDED}7"),
+                        axes=[x for x in druggability.AXES if x[1] in PAGE_AXES], depth=EXTENDED_DEPTH * journal.MM)
 
 
 @styled
