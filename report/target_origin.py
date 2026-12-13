@@ -46,6 +46,10 @@ pooled, the crude risk ratio of approval (APPROVED) and of a not-causal stop (OU
 origin, CIRCULAR_ORIGINS left out of the not-causal comparisons, and as a robustness check the same ratio adjusted
 for COVARS; a program that stopped although its target was causal counts as not stopping for a non-causal target.
 How each route's entries and those of its comparison spread over the levels of COVARS is route_composition.
+The same contrasts are fitted on every Phase 2 and 3 entry of the window, developed in the US or not
+(route_contrasts_all_programs.csv): the programs the counts of targets below are drawn from, since a target is counted
+wherever it was first tested. Programs not developed in the US seldom seek FDA approval, so approval is rarer in this
+cohort; the ratios compare routes within it.
 
 What first proposed the target (origin_counts): counted per target, not per gene. Within each disease, the
 genes one drug acting on the disease carries as primary targets form one drug group (drug_groups: a receptor complex,
@@ -62,7 +66,8 @@ empty when it has too few exposed targets or no events in an arm.
 Writes report/output/target_origin/: by_origin.csv, tests.csv, origin_counts.csv, origin_by_area.csv,
 origin_by_period.csv, origin_trend.csv, origin_trend_by_year.csv, trend_targets.csv (the drug groups behind the
 trend, one row each with disease, origin, year and approval), route_by_area.csv, route_by_period.csv, route_contrasts.csv,
-route_composition.csv, route_contrasts_by_class.csv, route_contrasts_by_area.csv and numbers.json.
+route_contrasts_all_programs.csv, route_composition.csv, route_contrasts_by_class.csv, route_contrasts_by_area.csv
+and numbers.json.
 """
 from __future__ import annotations
 
@@ -501,13 +506,19 @@ def china(current: pd.DataFrame, grouped: pd.DataFrame) -> dict:
             "groups_only": int(only.sum()), "groups": int(len(only))}
 
 
-def main() -> None:
-    os.makedirs(OUT, exist_ok=True)
-    d = us(build())
+def phase_entries(d: pd.DataFrame) -> pd.DataFrame:
+    """The Phase 2 and 3 entries of a build, or of its US-developed entries, with what entry_origin and the contrasts
+    read: an entity without a target as its own primary-target set, traced stops, failure modes and the entity's
+    target kind."""
     d = d.assign(target=d.target.fillna("entity " + d.moiety_id.astype(str)))
     d = with_modes(traced_stops(d[d.phase.between(2, 3)]))
-    kind = frame.query("SELECT moiety_id, target_kind FROM preclin.moiety")
-    d = d.merge(kind, on="moiety_id", how="left")
+    return d.merge(frame.query("SELECT moiety_id, target_kind FROM preclin.moiety"), on="moiety_id", how="left")
+
+
+def main() -> None:
+    os.makedirs(OUT, exist_ok=True)
+    full = build()
+    d = phase_entries(us(full))
     t = targets()[["moiety_id", "ens"]].drop_duplicates()
     genes = t.groupby("moiety_id").ens.apply(lambda s: sorted(set(s))).to_dict()
     pairs = frame.query(ORIGINS_SQL)
@@ -526,6 +537,11 @@ def main() -> None:
         os.path.join(OUT, "tests.csv"), index=False)
     routes = route_contrasts(e)
     routes.to_csv(os.path.join(OUT, "route_contrasts.csv"), index=False)
+    e_all = entry_origin(phase_entries(full), genes, pairs, supporting)
+    e_all = e_all.assign(**{APPROVED: e_all.approval_date.notna().astype(float)})
+    routes_all = route_contrasts(e_all)
+    settled_all = e_all[e_all.origin.isin(settled_origins(e_all))]
+    routes_all.to_csv(os.path.join(OUT, "route_contrasts_all_programs.csv"), index=False)
     composition = route_composition(e)
     composition.to_csv(os.path.join(OUT, "route_composition.csv"), index=False)
     route_contrasts_by(e, "bio_area").to_csv(os.path.join(OUT, "route_contrasts_by_area.csv"), index=False)
@@ -602,8 +618,11 @@ def main() -> None:
          **{name: {route: {o: {k: v for k, v in r.items() if k not in ("route", "outcome")}
                                  for o, r in g.set_index("outcome").to_dict("index").items()}
                          for route, g in t_.groupby("route")}
-            for name, t_ in (("routes", routes), ("routes_first_in_class", routes_fic),
+            for name, t_ in (("routes", routes), ("routes_all_programs", routes_all),
+                             ("routes_first_in_class", routes_fic),
                              ("routes_drug_groups", routes_grp), ("routes_without_replacement", routes_norep))},
+         "all_programs": {"entries": int(len(e_all)), "not_us": int((~e_all.us_site).sum()),
+                          "settled": int(len(settled_all)), "approved": int(settled_all[APPROVED].sum())},
          "trend": {"years": TREND_YEARS,
                    **{period: {"targets": int(t_.targets.sum()), "approved": int(t_.approved.sum()),
                                **{r["origin"]: {k: r[k] for k in ("targets", "share", "approved", "approved_share",

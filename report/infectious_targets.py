@@ -21,7 +21,9 @@ pathogen, modality, entity novelty and entry period. Stops are the report's trac
 origins (preclin.pathogen_molecule_origin); a molecule worked when any infectious-disease program on it was later
 FDA-approved for its disease. Origins are compared among drug groups new at entry (drug_groups: the molecules one
 drug was first tested on together count once, as human targets are counted by drug group): each settled origin
-against every other, crude and adjusted for vaccine and kind of pathogen (modified Poisson, robust errors).
+against every other, crude and adjusted for vaccine and kind of pathogen (modified Poisson, robust errors). For the
+paper's Fig. 2 the groups are also counted with the molecules established at entry kept in (origin_groups) and, for
+the groups new at entry, by year of first entry (new_targets_by_year).
 
 Writes report/output/infectious_targets/: numbers.json and one CSV per table.
 """
@@ -275,17 +277,31 @@ def origin_table(m: pd.DataFrame) -> pd.DataFrame:
 ORIGIN_COVARIATES = "vaccine + C(pathogen)"  # pathogen: virus, bacterium or other (fungus, parasite, other)
 
 
-def drug_groups(m: pd.DataFrame) -> pd.DataFrame:
+def drug_groups(m: pd.DataFrame, established: bool = False) -> pd.DataFrame:
     """The molecules new at entry with a settled origin, one row per drug group: the molecules first entered by the same
     drug, which one program tests together (avibactam's three beta-lactamases are one group), as human targets are
     grouped by drug in report.target_origin. A group takes the earliest settled origin of its molecules (by origin
     year, then name), worked when any of its molecules did, is a vaccine when any is, and takes its first molecule's
-    kind of pathogen."""
-    x = m[~m.established_at_entry & m.origin.notna() & ~m.origin.isin(UNSETTLED)]
-    x = x.sort_values(["first_moiety_id", "origin_year", "origin"])
+    kind of pathogen; `year` is the year its molecules first entered. With established=True the molecules established
+    at entry are grouped in too, under their record origin (earlier_drug_on_target), as report.target_origin counts the
+    human targets validated at entry."""
+    x = m[m.origin.notna() & ~m.origin.isin(UNSETTLED) & (established | ~m.established_at_entry)]
+    x = x.assign(year=pd.to_datetime(x.first_entry).dt.year).sort_values(["first_moiety_id", "origin_year", "origin"])
     return x.groupby("first_moiety_id").agg(origin=("origin", "first"), molecules=("target_key", "size"),
                                             worked=("worked", "any"), vaccine=("vaccine", "any"),
-                                            kind=("kind", "first")).reset_index()
+                                            kind=("kind", "first"), year=("year", "min")).reset_index()
+
+
+def origin_groups(m: pd.DataFrame) -> pd.DataFrame:
+    """Per origin, the drug groups it first proposed, established molecules included (drug_groups), and how many
+    worked: the pathogen rows of Fig. 2a-b."""
+    g = drug_groups(m, established=True)
+    return g.groupby("origin").agg(targets=("worked", "size"), approved=("worked", "sum")).reset_index()
+
+
+def new_targets_by_year(m: pd.DataFrame) -> pd.DataFrame:
+    """Per year of first entry, the drug groups new at entry (drug_groups): the pathogen line of Fig. 2c."""
+    return drug_groups(m).groupby("year").size().rename("targets").reset_index()
 
 
 def origin_contrasts(m: pd.DataFrame) -> pd.DataFrame:
@@ -354,6 +370,8 @@ def main() -> None:
     tables["molecules"] = m.drop(columns=["sources"])
     tables["origins"] = origin_table(m)
     tables["origin_contrasts"] = origin_contrasts(m)
+    tables["origin_groups"] = origin_groups(m)
+    tables["new_targets_by_year"] = new_targets_by_year(m)
     tables["host_targets"] = host_targets(rows)
     for name, t in tables.items():
         t.to_csv(os.path.join(OUT, f"{name}.csv"), index=False)

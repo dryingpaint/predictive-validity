@@ -245,50 +245,52 @@ def ratio_axis(ax, label: str) -> None:
     ax.set_xlabel(label)
 
 
-# Pathogen-molecule origins (preclin.pathogen_molecule_origin), each under the heading of ORIGIN_ROWS whose test it
-# matches, for the rows Fig. 2a-b adds under PATHOGEN_HEADING
-PATHOGEN_ORIGINS = [("resistance_or_escape", "Resistance or escape variants", "Tests causation in people"),
-                    ("pathogen_genetics", "Gene knocked out in the pathogen", "Tests causation in people"),
-                    ("protective_immunity", "Immunity that goes with protection", "Shows association in patients"),
-                    ("target_biochemistry", "Function or structure of the molecule", "Perturbs the target outside the patient"),
-                    ("whole_cell_screen", "Screen against the organism", "Perturbs the target outside the patient"),
-                    ("animal_infection_model", "Protects animals from infection", "Tests it in another species"),
-                    ("earlier_drug_elsewhere", "Drug on it in another organism", "Borrows a drug from another disease")]
+# The rows Fig. 2a-b adds under PATHOGEN_HEADING, as (label, origins): the pathogen-molecule origins
+# (preclin.pathogen_molecule_origin) pooled so that each row is the counterpart of one heading of ORIGIN_ROWS, in order
+PATHOGEN_ROWS = [("Resistance or escape variants", ("resistance_or_escape",)),
+                 ("Immune response linked to protection", ("protective_immunity",)),
+                 ("Lab studies of the pathogen", ("pathogen_genetics", "target_biochemistry", "whole_cell_screen")),
+                 ("Protects animals from infection", ("animal_infection_model",)),
+                 ("Earlier drug on the target", ("earlier_drug_on_target", "earlier_drug_elsewhere"))]
 PATHOGEN_HEADING = "Pathogen targets (infectious disease)"
+PATHOGEN_LINE = "Pathogen targets"
+PATHOGEN_COLOR = journal.VERMILION  # one colour for the pathogen rows of Fig. 2a and the pathogen line of Fig. 2c
 
 
 def pathogen_rows(a, b, top: float, values: list) -> float:
-    """Under PATHOGEN_HEADING from y=top: per PATHOGEN_ORIGINS, (a) the drug groups of pathogen molecules new at entry
-    it first proposed, in its heading's colour, and (b) how many of them led to an approved drug, written as a count
-    (report.infectious_targets origin_contrasts.csv): the groups are too few for a stable ratio. Appends to values and
-    returns the last row's y."""
-    t = pd.read_csv(os.path.join(OUT, "infectious_targets", "origin_contrasts.csv")).set_index("origin")
+    """Under PATHOGEN_HEADING from y=top: per PATHOGEN_ROWS, (a) the drug groups of pathogen molecules its origins
+    first proposed, those established at entry included as the human targets validated at entry are, and (b) how many
+    of them led to an approved drug, written as a count (report.infectious_targets origin_groups.csv): the groups are
+    too few for a stable ratio, and they include vaccines, which the entries behind the ratios of (b) leave out.
+    Appends to values and returns the last row's y."""
+    t = pd.read_csv(os.path.join(OUT, "infectious_targets", "origin_groups.csv")).set_index("origin")
+    unplaced = set(t.index) - {o for _, origins in PATHOGEN_ROWS for o in origins}
+    if unplaced:
+        raise ValueError(f"pathogen origins in no row of PATHOGEN_ROWS: {sorted(unplaced)}")
     for ax in (a, b):
         ax.axhline(top + 0.68, color=journal.LIGHT, linewidth=0.5, zorder=0)
     a.text(-0.04, top, PATHOGEN_HEADING, transform=a.get_yaxis_transform(), ha="right", va="center",
            fontweight="bold")
     y = top
-    for origin, label, heading in PATHOGEN_ORIGINS:
-        if origin not in t.index:
-            continue
+    for label, origins in PATHOGEN_ROWS:
         y -= 1
-        r, color = t.loc[origin], GROUP_COLORS[heading]
+        n, k = (int(v) for v in t.reindex(list(origins))[["targets", "approved"]].fillna(0).sum())
         a.text(-0.04, y, label, transform=a.get_yaxis_transform(), ha="right", va="center")
-        a.barh(y, r.worked_n, height=0.6, color=color, linewidth=0)
-        a.text(r.worked_n + 12, y, str(int(r.worked_n)), va="center", fontsize=journal.FLOOR)
-        b.text(np.log2(figures.ROUTE_LIM[0]) + 0.1, y, f"{int(r.worked_k)} of {int(r.worked_n)} approved",
-               va="center", fontsize=journal.FLOOR)
-        values.append({"origin": f"pathogen: {origin}", "targets": int(r.worked_n), "approved": int(r.worked_k)})
+        a.barh(y, n, height=0.6, color=PATHOGEN_COLOR, linewidth=0)
+        a.text(n + 12, y, str(n), va="center", fontsize=journal.FLOOR)
+        b.text(np.log2(figures.ROUTE_LIM[0]) + 0.1, y, f"{k} of {n} approved", va="center", fontsize=journal.FLOOR)
+        values.append({"origin": f"pathogen: {label}", "targets": n, "approved": k})
     return y
 
 
 def origin_columns(a, b) -> pd.DataFrame:
     """One row per origin across two aligned columns: (a) settled targets first proposed by it (report.target_origin
-    origin_counts); (b) the unadjusted risk ratio of approval against targets chosen any other way (route_contrasts);
-    then the pathogen targets of infectious disease (pathogen_rows)."""
+    origin_counts); (b) the unadjusted risk ratio of approval against targets chosen any other way, among every Phase 2
+    and 3 entry, developed in the US or not, as the targets of (a) are counted (route_contrasts_all_programs); then the
+    pathogen targets of infectious disease (pathogen_rows)."""
     counts = pd.read_csv(os.path.join(OUT, "target_origin", "origin_counts.csv")).set_index("origin")
     settled = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["origins"]["settled"]
-    rr = pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts.csv"))
+    rr = pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts_all_programs.csv"))
     rr = rr[rr.outcome.eq("approved")].set_index("route")
     rows = origin_rows()
     values = []
@@ -363,7 +365,8 @@ def six_year_column(ax) -> pd.DataFrame:
 def cumulative_panel(ax) -> pd.DataFrame:
     """Targets new to a disease that entered Phase 2 or 3, summed from 2008 to each year of first entry, one line per
     heading of ORIGIN_ROWS in its colour, human genetics drawn apart from the rest of its heading, each line labelled
-    at its end with its total (report.target_origin origin_trend_by_year.csv)."""
+    at its end with its total (report.target_origin origin_trend_by_year.csv), and one line for the pathogen targets
+    new at entry (report.infectious_targets new_targets_by_year.csv)."""
     t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
     t = t[t.origin.ne("curated_pathway")]  # left out of Fig. 2a-b too
     heading = {o: title for title, origins in ORIGIN_ROWS for o in origins}
@@ -373,8 +376,12 @@ def cumulative_panel(ax) -> pd.DataFrame:
     t.loc[t.origin.eq("human_genetics"), "heading"] = "Human genetics"
     styles = {**{title: (GROUP_COLORS[title], "-") for title, _ in ORIGIN_ROWS},
               "Human genetics": (journal.BLACK, "-"), others: (journal.BLACK, (0, (3, 1.5)))}
-    by = t.pivot_table(index="year", columns="heading", values="targets", aggfunc="sum").fillna(0).cumsum()
-    order = ["Human genetics", others, *(title for title, _ in ORIGIN_ROWS[1:])]
+    by = t.pivot_table(index="year", columns="heading", values="targets", aggfunc="sum").fillna(0)
+    pathogen = pd.read_csv(os.path.join(OUT, "infectious_targets", "new_targets_by_year.csv")).set_index("year")
+    by[PATHOGEN_LINE] = pathogen.targets.reindex(by.index, fill_value=0)
+    by = by.cumsum()
+    styles[PATHOGEN_LINE] = (PATHOGEN_COLOR, "-")
+    order = ["Human genetics", others, *(title for title, _ in ORIGIN_ROWS[1:]), PATHOGEN_LINE]
     ends = []
     for title in order:
         color, dash = styles[title]
@@ -401,11 +408,11 @@ def cumulative_panel(ax) -> pd.DataFrame:
 def fig2():
     """Where targets came from and how they fared: (a, b) one row per origin across aligned columns (origin_columns),
     (c) cumulative new targets by year (cumulative_panel)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, 215 * journal.MM))
-    top, h = 0.975, 0.63
+    fig = plt.figure(figsize=(journal.DOUBLE, 205 * journal.MM))
+    top, h = 0.974, 0.613
     cols = [(0.27, 0.27), (0.62, 0.33)]
     a, b = (fig.add_axes((x, top - h, w, h)) for x, w in cols)
-    c = fig.add_axes((0.08, 0.045, 0.56, 0.19))
+    c = fig.add_axes((0.08, 0.047, 0.56, 0.199))
     parts = {"a-b": origin_columns(a, b), "c": cumulative_panel(c)}
     journal.letters(fig, {"a": a, "b": b, "c": c})
     save(fig, 2, parts)
