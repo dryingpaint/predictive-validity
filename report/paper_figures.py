@@ -992,7 +992,7 @@ GOAL_COLORS = [(("solved_by_one_drug",), "One drug reaches the goal", journal.BL
                (("several_targets",), "Each patient needs several targets", journal.PURPLE),
                (("cant_tell", "not_assessed"), "Reason not established", journal.MID)]
 # Disease names too long for a row of Fig. 5b
-ROW_NAMES = {"anti-neutrophil cytoplasmic antibody-associated vasculitis": "ANCA-associated vasculitis"}
+GOAL_NAMES = {"anti-neutrophil cytoplasmic antibody-associated vasculitis": "ANCA-associated vasculitis"}
 
 
 def goal_rows() -> pd.DataFrame:
@@ -1039,7 +1039,7 @@ def goal_panel(axes) -> pd.DataFrame:
         ticks, labels = [], []
         for y, (head, r) in enumerate(part):
             ticks.append(-y)
-            labels.append(head or ROW_NAMES.get(r.disease, r.disease[0].upper() + r.disease[1:]))
+            labels.append(head or GOAL_NAMES.get(r.disease, r.disease[0].upper() + r.disease[1:]))
             if head:
                 continue
             c = color[r.key]
