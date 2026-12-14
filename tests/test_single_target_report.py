@@ -13,7 +13,7 @@ ENDPOINTS = pd.DataFrame([{"mondo_id": PSORIASIS, "disease": "psoriasis", "origi
 
 
 def test_an_entity_without_a_resolved_target_counts_as_labelled_but_adds_no_pathway():
-    out = approved_pathways([(PSORIASIS, 1), (PSORIASIS, 2)], {1: ("specific", ["IL-17"])})
+    out = approved_pathways({(PSORIASIS, 1): ("specific", ["IL-17"]), (PSORIASIS, 2): ("unresolved", [])})
     assert out.set_index("moiety_id").loc[1, "pathways"] == ["IL-17"]
     assert out.set_index("moiety_id").loc[2, "kind"] == "unresolved"
 

@@ -48,26 +48,41 @@ from report import frame
 from report.section3 import CLOSE
 
 # Disease areas whose target lies in a tumour or a pathogen (preclin.atlas_indication.area). Their labels are mapped
-# against their own disease list (indications), their trials are read against the control arm (CONTROL), and a drug
-# acting on a pathogen takes the pathogen molecule as its pathway (pathogen_pathways).
+# against their own disease list (indications), their trials are read against the control arm (CONTROL), and in an
+# infection a drug acting on the pathogen takes the pathogen molecule as its pathway (pathogen_pathways).
 EVOLVING_AREAS = ("oncology", "infectious_disease")
 # How the estimate and endpoint tasks read a disease of EVOLVING_AREAS, shown with the disease (#198, amended
-# 2026-12-13): placebo-controlled trials are rare where withholding treatment is not ethical.
-CONTROL = (
-    "Control. This is a cancer or an infection, where withholding active treatment is often not ethical. Wherever "
-    "these instructions say placebo, read the control arm of the randomised trial: placebo, best supportive care or "
-    "no treatment, cytotoxic chemotherapy alone, or the standard regimen that both arms received with the tested "
-    "drug added to it. A share is the tested arm's share minus the control arm's; a hazard or rate ratio is against "
-    "the control arm. Cytotoxic chemotherapy, radiotherapy, surgery and supportive care are background care, not "
-    "drugs of a specific pathway. A trial of a drug against an active drug on another specific pathway, with no "
-    "shared background, does not give the drug's effect and is left out. For a cancer the event is death (overall "
-    "survival), or progression or death where survival is not what the pivotal trials share, in first-line treatment "
-    "of advanced disease unless most approved pathways treat another setting. For an infection the goal is cure or "
-    "sustained suppression of the pathogen (sustained virologic response, clinical or microbiological cure, viral "
-    "load below detection), and a drug acting on the pathogen is a drug of a specific pathway: its pathway is the "
-    "pathogen molecule it acts on, written as in the canonical list where one is given."
+# 2026-12-13): placebo-controlled trials are rare where withholding treatment is not ethical, and a tumour that
+# progresses later is not a patient brought to the goal.
+CONTROL_ARM = (
+    "Control. Withholding active treatment is often not ethical in this disease. Wherever these instructions say "
+    "placebo, read the control arm of the randomised trial: placebo, best supportive care or no treatment, cytotoxic "
+    "chemotherapy alone, or the standard regimen that both arms received with the tested drug added to it. A share "
+    "is the tested arm's share minus the control arm's; a hazard or rate ratio is against the control arm. Cytotoxic "
+    "chemotherapy, radiotherapy, surgery and supportive care are background care, not drugs of a specific pathway. A "
+    "trial of a drug against an active drug on another specific pathway, with no shared background, does not give "
+    "the drug's effect against control. Where every pivotal trial compares active regimens because an effective "
+    "treatment already existed, and the goal does not happen without treatment, the endpoint is that goal as a "
+    "responder endpoint and a regimen's effect is the share of patients reaching it on the regimen, the control "
+    "share taken as zero and derivation saying so: a single drug given alone is one_drug true, a regimen of several "
+    "drugs on specific pathways one_drug false. Read the disease as named, in previously untreated patients where "
+    "trials in them exist, not a marker-selected or later-line subgroup unless the disease as named is that subgroup."
 )
-
+CONTROL = {
+    "oncology": CONTROL_ARM + (
+        " This is a cancer. Its endpoint is the event death (overall survival) wherever pivotal trials report it "
+        "against a control arm, in first-line treatment of advanced disease unless most approved pathways treat "
+        "another setting. Progression-free survival, disease-free survival and tumour response are not the goal: "
+        "never give them in place of death, and leave out a drug with no survival result against control. Only a "
+        "cancer whose treatment is judged on a response that does not happen untreated and that survival follows "
+        "(major molecular response in chronic myeloid leukaemia, complete remission in acute promyelocytic "
+        "leukaemia) takes that response as a responder endpoint."),
+    "infectious_disease": CONTROL_ARM + (
+        " This is an infection. The goal is cure or sustained suppression of the pathogen (sustained virologic "
+        "response, clinical or microbiological cure, viral load below detection), or for a preventive drug the "
+        "infection or its recurrence as an event. A drug acting on the pathogen is a drug of a specific pathway: its "
+        "pathway is the pathogen molecule it acts on, written as in the canonical list where one is given."),
+}
 # What counts as a combination when a later success on a target is read (#194). For the two-pathway evidence of #195
 # and #196, a randomised add-on trial also counts: a drug on a new pathway added to a fixed background on another,
 # against background alone, in the same patients.
@@ -447,9 +462,9 @@ def atlas_diseases(cur) -> dict[str, tuple[str, int]]:
 
 
 def controls(cur) -> dict[str, str]:
-    """Disease -> CONTROL for every disease of EVOLVING_AREAS, to go in its items."""
+    """Disease -> the CONTROL text of its area for every disease of EVOLVING_AREAS, to go in its items."""
     u = universe_diseases(cur)
-    return {m: CONTROL for m in u.mondo_id[u.area.isin(EVOLVING_AREAS)]}
+    return {m: CONTROL[a] for m, a in zip(u.mondo_id, u.area) if a in CONTROL}
 
 
 def indications(_args) -> None:
@@ -489,16 +504,6 @@ def indications(_args) -> None:
     print(f"labels={len(labels)} texts={len(texts)} rows={len(rows)} diseases={len({r[1] for r in rows})}")
 
 
-def approved_pathways(labelled: list[tuple[str, int]], pathways: dict[int, tuple[str, list[str]]]) -> pd.DataFrame:
-    """One row per disease and labelled entity (labelled: (mondo_id, moiety_id) pairs; pathways: entity -> (kind,
-    pathways)): its pathways, empty when its target is unresolved or not specific."""
-    rows = []
-    for mondo_id, moiety_id in labelled:
-        kind, ps = pathways.get(moiety_id, ("unresolved", []))
-        rows.append({"mondo_id": mondo_id, "moiety_id": moiety_id, "kind": kind, "pathways": ps})
-    return pd.DataFrame(rows, columns=["mondo_id", "moiety_id", "kind", "pathways"])
-
-
 def pathogen_pathways(cur) -> dict[int, list[str]]:
     """Entity -> the pathogen molecules it acts on (preclin.pathogen_target, primary), for every entity acting on at
     most MAX_PATHWAYS_ONE_DRUG of them: the pathways of a drug whose target lies in the pathogen."""
@@ -508,15 +513,30 @@ def pathogen_pathways(cur) -> dict[int, list[str]]:
 
 
 def entity_pathways(cur) -> dict[int, tuple[str, list[str]]]:
-    """Entity -> (kind, pathways) for every entity with a current FDA label and a mechanism: the pathways of its
-    mechanism (preclin.mechanism_pathway), or, where that names none, the pathogen molecules it acts on
-    (pathogen_pathways)."""
+    """Entity -> (kind, pathways) of its mechanism (preclin.mechanism_pathway), for every entity with a current FDA
+    label and a mechanism."""
     cur.execute("SELECT mechanism_key, kind, pathways FROM preclin.mechanism_pathway")
     of_mechanism = {k: (kind, ps) for k, kind, ps in cur.fetchall()}
-    out = {mid: of_mechanism[key] for mid, (key, _, _) in mechanism_keys(cur).items() if key in of_mechanism}
-    for mid, molecules in pathogen_pathways(cur).items():
-        if not out.get(mid, ("", []))[1]:
-            out[mid] = ("specific", molecules)
+    return {mid: of_mechanism[key] for mid, (key, _, _) in mechanism_keys(cur).items() if key in of_mechanism}
+
+
+def disease_pathways(cur) -> dict[tuple[str, int], tuple[str, list[str]]]:
+    """(disease, entity) -> (kind, pathways) for every entity with a current FDA label indicated for the disease: the
+    pathways of its mechanism (entity_pathways), or, in an infection where that names none, the pathogen molecules it
+    acts on (pathogen_pathways); unresolved with no pathways when neither names any. An antibiotic labelled for a
+    disease that is not an infection keeps no pathway there."""
+    cur.execute("""SELECT DISTINCT li.mondo_id, m.moiety_id FROM preclin.label_indication li
+                   JOIN preclin.fda_label l USING (set_id) JOIN preclin.moiety m ON m.unii = ANY(l.unii)""")
+    labelled = cur.fetchall()
+    human, pathogen = entity_pathways(cur), pathogen_pathways(cur)
+    u = universe_diseases(cur)
+    infections = set(u.mondo_id[u.area.eq("infectious_disease")])
+    out = {}
+    for mondo_id, moiety_id in labelled:
+        kind, ps = human.get(moiety_id, ("unresolved", []))
+        if not ps and mondo_id in infections and moiety_id in pathogen:
+            kind, ps = "specific", pathogen[moiety_id]
+        out[mondo_id, moiety_id] = (kind, ps)
     return out
 
 
@@ -530,11 +550,17 @@ def canonical_names(cur) -> list[str]:
     return names + [m for m in molecules if m.lower() not in known]
 
 
+def approved_pathways(pathways: dict[tuple[str, int], tuple[str, list[str]]]) -> pd.DataFrame:
+    """One row per disease and labelled entity (pathways: (mondo_id, moiety_id) -> (kind, pathways)): its pathways,
+    empty when its target is unresolved or not specific."""
+    rows = [{"mondo_id": mondo_id, "moiety_id": moiety_id, "kind": kind, "pathways": ps}
+            for (mondo_id, moiety_id), (kind, ps) in pathways.items()]
+    return pd.DataFrame(rows, columns=["mondo_id", "moiety_id", "kind", "pathways"])
+
+
 def labelled_pathways(cur) -> pd.DataFrame:
     """approved_pathways() of every disease and entity with a current FDA label indicated for it."""
-    cur.execute("""SELECT DISTINCT li.mondo_id, m.moiety_id FROM preclin.label_indication li
-                   JOIN preclin.fda_label l USING (set_id) JOIN preclin.moiety m ON m.unii = ANY(l.unii)""")
-    return approved_pathways(cur.fetchall(), entity_pathways(cur))
+    return approved_pathways(disease_pathways(cur))
 
 
 def pathway_counts(approved: pd.DataFrame) -> dict[str, int]:
@@ -1720,13 +1746,13 @@ def drug_mechanisms(cur) -> dict[str, set[str]]:
 
 def labelled_drugs(cur) -> dict[str, list[str]]:
     """Disease -> 'drug (pathways)' for every entity with a current FDA label indicated for it."""
-    pathways = entity_pathways(cur)
+    pathways = disease_pathways(cur)
     cur.execute("""SELECT DISTINCT li.mondo_id, m.moiety_id, m.name FROM preclin.label_indication li
                    JOIN preclin.fda_label l USING (set_id) JOIN preclin.moiety m ON m.unii = ANY(l.unii)
                    ORDER BY 1, 3""")
     out: dict[str, list[str]] = {}
     for mondo, mid, name in cur.fetchall():
-        ps = pathways.get(mid, ("", []))[1]
+        ps = pathways[mondo, mid][1]
         out.setdefault(mondo, []).append(f"{name} ({', '.join(ps) or UNRESOLVED})")
     return out
 
