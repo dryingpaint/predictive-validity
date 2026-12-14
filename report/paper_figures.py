@@ -1015,20 +1015,100 @@ def fig4():
     save(fig, 4, parts)
 
 
+# Fig. 5b: the colour of a disease by its report.single_target outcome_50, or by why_not_one_drug where no drug reaches
+# the goal: (keys, legend label, colour)
+GOAL_COLORS = [(("solved_by_one_drug",), "One drug reaches the goal", journal.BLUE),
+               (("solved_by_stacking",), "Only a combination reaches the goal", journal.SKY),
+               (("different_patients",), "No drug reaches it: different patients need different targets", journal.ORANGE),
+               (("several_targets",), "No drug reaches it: each patient needs several targets", journal.PURPLE),
+               (("cant_tell", "not_assessed"), "No drug reaches it: reason not established", journal.MID)]
+# Disease names too long for a row of Fig. 5b
+ROW_NAMES = {"anti-neutrophil cytoplasmic antibody-associated vasculitis": "ANCA-associated vasculitis"}
+
+
+def goal_rows() -> pd.DataFrame:
+    """The diseases judged solved or not (report.single_target universe.csv outcome_50) that have approved drugs on
+    three or more pathways, each with its best single drug's effect and generic name (estimates.csv drugs) and, where
+    a combination goes further than that drug, the combination's effect; areas with most diseases first, the
+    unclassified last, and within an area the disease brought furthest first."""
+    u = pd.read_csv(os.path.join(OUT, "single_target", "universe.csv"))
+    u = u[u.outcome_50.isin(figures.SUPPLY_OUTCOMES) & u.tier.eq("three_or_more")].copy()
+    e = pd.read_csv(os.path.join(OUT, "single_target", "estimates.csv")).drop_duplicates(["mondo_id", "regimen"])
+    e = e.rename(columns={"regimen": "best_one_drug"})[["mondo_id", "best_one_drug", "drugs"]]
+    u = u.merge(e, on=["mondo_id", "best_one_drug"], how="left")
+    u["drug"] = [" + ".join(json.loads(d.replace("'", '"'))) if isinstance(d, str) else "" for d in u.drugs]
+    u["single"] = u.best_one_drug_effect
+    u["combination"] = u.stack_effect.where(u.stack_effect > u.single.fillna(0))
+    u["key"] = u.why_not_one_drug.where(u.outcome_50.eq("unsolved_with_drugs"), u.outcome_50)
+    u["furthest"] = u[["single", "combination"]].max(axis=1).fillna(-1)
+    size = u.groupby("area").size()
+    u["order"] = [(a == "other", -size[a], a) for a in u.area]
+    return u.sort_values(["order", "furthest"], ascending=[True, False])
+
+
+def goal_panel(axes) -> pd.DataFrame:
+    """Every disease of goal_rows as a row under its area, over two columns of rows (axes): how far its best single
+    drug brings patients (filled dot, named at right) and, where a combination goes further, how far that goes (open
+    dot), against the goal at SOLVED_AT, coloured by GOAL_COLORS."""
+    from pipeline.single_target import SOLVED_AT
+    t = goal_rows()
+    color = {k: c for keys, _, c in GOAL_COLORS for k in keys}
+    rows = []  # (area heading or None, disease row or None)
+    for area, g in t.groupby("area", sort=False):
+        rows.append((area.replace("_", " ").capitalize(), None))
+        rows += [(None, r) for r in g.itertuples()]
+    heads = [i for i, (h, _) in enumerate(rows) if h]
+    split = min(heads, key=lambda i: abs(i - len(rows) / 2))  # the second column starts at the heading nearest half way
+    depth = max(split, len(rows) - split)
+    for ax, part in zip(axes, (rows[:split], rows[split:])):
+        ticks, labels = [], []
+        for y, (head, r) in enumerate(part):
+            ticks.append(-y)
+            labels.append(head or ROW_NAMES.get(r.disease, r.disease[0].upper() + r.disease[1:]))
+            if head:
+                continue
+            c = color[r.key]
+            if not pd.isna(r.combination):
+                ax.plot([r.single, r.combination], [-y, -y], color=c, linewidth=0.8, zorder=2)
+                ax.plot(r.combination, -y, "o", markersize=3.2, markerfacecolor="white", markeredgecolor=c,
+                        markeredgewidth=0.8, zorder=3)
+            if not pd.isna(r.single):
+                ax.plot(r.single, -y, "o", markersize=3.4, color=c, markeredgewidth=0, zorder=4)
+            ax.text(1.06, -y, r.drug or "no estimate", transform=ax.get_yaxis_transform(), va="center",
+                    fontsize=journal.FLOOR)
+        ax.set_yticks(ticks, labels, fontsize=journal.FLOOR)
+        for tick, (head, _) in zip(ax.get_yticklabels(), part):
+            tick.set_fontweight("bold" if head else "normal")
+        ax.axvline(SOLVED_AT, color=journal.INK, linewidth=0.5, linestyle=(0, (3, 2)), zorder=1)
+        ax.set_xlim(0, 1)
+        ax.set_xticks([0, 0.25, 0.5, 0.75, 1], ["0%", "25%", "50%", "75%", "100%"])
+        ax.set_ylim(-depth + 0.4, 0.6)
+        bare_y(ax)
+    axes[0].set_xlabel("Patients brought to the treatment goal beyond placebo, or events prevented", loc="left")
+    handles = [matplotlib.lines.Line2D([], [], marker="o", linestyle="", markersize=3.4, color=c, markeredgewidth=0,
+                                       label=label) for _, label, c in GOAL_COLORS]
+    handles.append(matplotlib.lines.Line2D([], [], marker="o", linestyle="", markersize=3.2, markerfacecolor="white",
+                                           markeredgecolor=journal.INK, markeredgewidth=0.8,
+                                           label="Best combination, where it goes further than the best single drug"))
+    axes[0].legend(handles=handles, loc="lower left", bbox_to_anchor=(-0.02, 1.0), ncols=2, fontsize=journal.FLOOR,
+                   handletextpad=0.2, columnspacing=1.5, borderaxespad=0.2)
+    return t[["area", "disease", "outcome_50", "why_not_one_drug", "drug", "single", "combination"]]
+
+
 @styled
 def fig5():
     """What remains: (a) every class of disease under the step that limits it, by distinct diseases and by burden, split
-    by how far drugs have got (remaining_panel); (b) diseases that approved drugs treat but do not solve, and why
-    (figures.not_one_drug_panel)."""
-    fig = main_figure(160)
-    a1 = place(fig, 46, 4, 73, 78)
-    a2 = place(fig, 123, 4, 55, 78, sharey=a1)
-    b = place(fig, 46, 103, 110, 32)
-    parts = {"a": remaining_panel(a1, a2), "b": figures.not_one_drug_panel(b)}
-    legend_below(a1, 9)
-    legend_below(b, 9)
+    by how far drugs have got (remaining_panel); (b) how far the best single drug and the best combination bring each
+    disease that has drugs on three or more pathways (goal_panel)."""
+    fig = main_figure(170)
+    a1 = place(fig, 46, 3, 73, 44)
+    a2 = place(fig, 123, 3, 55, 44, sharey=a1)
+    b1 = place(fig, 42, 73, 26, 88)
+    b2 = place(fig, 132, 73, 26, 88)
+    parts = {"a": remaining_panel(a1, a2), "b": goal_panel([b1, b2])}
+    legend_below(a1, 8)
     a2.tick_params(axis="y", labelleft=False)  # the rows are named once, left of a's first half
-    journal.letters(fig, {"a": [a1, a2], "b": b})
+    journal.letters(fig, {"a": [a1, a2], "b": [b1, b2]})
     save(fig, 5, parts)
 
 
