@@ -13,8 +13,7 @@ ENDPOINTS = pd.DataFrame([{"mondo_id": PSORIASIS, "disease": "psoriasis", "origi
 
 
 def test_an_entity_without_a_resolved_target_counts_as_labelled_but_adds_no_pathway():
-    out = approved_pathways([(PSORIASIS, 1), (PSORIASIS, 2)], {1: ("IL17A|binder_neutralizer", "IL17A", "binder_neutralizer")},
-                            {"IL17A|binder_neutralizer": ("specific", ["IL-17"])})
+    out = approved_pathways([(PSORIASIS, 1), (PSORIASIS, 2)], {1: ("specific", ["IL-17"])})
     assert out.set_index("moiety_id").loc[1, "pathways"] == ["IL-17"]
     assert out.set_index("moiety_id").loc[2, "kind"] == "unresolved"
 
@@ -36,12 +35,12 @@ def test_a_disease_with_two_approved_pathways_has_fewer_than_three_today():
     assert row.tier_today == "fewer_than_three"
 
 
-def test_oncology_and_infectious_disease_are_flagged_apart():
-    tried = pd.DataFrame({"area": ["oncology", "autoimmune", "autoimmune"], "mondo_id": ["a", "b", "b"],
+def test_areas_are_listed_by_how_many_diseases_they_hold():
+    tried = pd.DataFrame({"area": ["oncology", "autoimmune", "autoimmune"], "mondo_id": ["a", "b", "c"],
                           "pathway": ["EGFR", "TNF", "IL-17"]})
-    t = tried_by_area(tried).set_index("area")
-    assert t.loc["oncology", "reported_apart"] and not t.loc["autoimmune", "reported_apart"]
-    assert t.loc["autoimmune", "median_pathways"] == 2
+    t = tried_by_area(tried)
+    assert list(t.area) == ["autoimmune", "oncology"]
+    assert t.set_index("area").loc["autoimmune", "diseases"] == 2
 
 
 def estimate(**kw):

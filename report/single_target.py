@@ -10,7 +10,7 @@ the disease when an FDA-labelled entity acting through it is indicated for the d
 
 Pathways approved: every pathway of an entity whose current FDA label is indicated for the disease, any approval
 year. An entity with no resolvable target counts toward the disease's labelled entities but no pathway, and the share
-is reported. Every atlas disease outside oncology and infectious disease with an FDA-labelled entity must have a row in
+is reported. Every atlas disease with an FDA-labelled entity must have a row in
 preclin.disease_endpoint (pipeline.single_target endpoints) whose tier matches its approved pathways today; the 18
 diseases registered by hand keep their registered tier (original_set), and the outputs flag them. An atlas disease with
 no FDA-labelled entity is tier no_approved_drug and unsolved.
@@ -31,7 +31,7 @@ preclin.combination_trial rows. Each risk factor -> outcome pair is read across 
 Sensitivity, not part of the registered rule: how_solved at SOLVED_AT using only estimates whose drugs all have an FDA
 approval (an entity of preclin.fda_application_moiety, matched by name or alias).
 
-Universe: every atlas disease outside oncology and infectious disease, counted once (a same_patients row under the
+Universe: every atlas disease, counted once (a same_patients row under the
 disease counted in its place, an umbrella row under its atlas parts) as solved by one drug, solved by stacking,
 unsolved with approved drugs, unsolved with no approved drug, no controlled evidence, or can't compare (not
 comparable, or mean changes with no estimated share), at SOLVED_AT; numbers.json gives the counts with the estimated
@@ -51,7 +51,7 @@ import os
 
 import pandas as pd
 
-from pipeline.single_target import (AREAS_APART, CROSSOVER_QUESTIONS, PAIRS, SOLVED_AT, SOLVED_SENSITIVITY, TIERS,
+from pipeline.single_target import (CROSSOVER_QUESTIONS, PAIRS, SOLVED_AT, SOLVED_SENSITIVITY, TIERS,
                                     Endpoint, combination_beats_single, how_solved, labelled_diseases,
                                     labelled_pathways, pathway_counts, stacked_rrr, tier, universe_diseases,
                                     why_not_one_drug)
@@ -112,13 +112,12 @@ def shortlist_table(tried: pd.DataFrame, approved: pd.DataFrame, endpoints: pd.D
 
 
 def tried_by_area(tried: pd.DataFrame) -> pd.DataFrame:
-    """Per disease area: diseases, and the median and range of distinct pathways tried per disease in 2008-2019, with
-    AREAS_APART flagged."""
+    """Per disease area: diseases, and the median and range of distinct pathways tried per disease in 2008-2019, areas with
+    most diseases first."""
     per = tried.groupby(["area", "mondo_id"]).pathway.nunique().rename("pathways").reset_index()
     g = per.groupby("area").pathways
     t = pd.DataFrame({"diseases": g.size(), "median_pathways": g.median(), "max_pathways": g.max()}).reset_index()
-    t["reported_apart"] = t.area.isin(AREAS_APART)
-    return t.sort_values(["reported_apart", "diseases"], ascending=[True, False])
+    return t.sort_values("diseases", ascending=False)
 
 
 def effect(measure: str, estimate: float) -> float:
@@ -293,7 +292,7 @@ def universe_outcome(disease_tier: str, status: str | None, how: str | None, sou
 
 def universe_table(universe: pd.DataFrame, approved: pd.DataFrame, short: pd.DataFrame,
                    labels: pd.DataFrame) -> pd.DataFrame:
-    """universe.csv: every disease of the single-drug set (atlas and older, outside AREAS_APART) with its source, area,
+    """universe.csv: every disease of the single-drug set (atlas and older) with its source, area,
     programs, approved pathways, tier, status,
     the diseases it is counted under (same_patients, umbrella), its labels and best drug, whether its label is
     estimated, and its universe outcome at each threshold (outcome_50 at SOLVED_AT). A disease without a preclin.disease_endpoint row has no FDA-labelled entity."""
