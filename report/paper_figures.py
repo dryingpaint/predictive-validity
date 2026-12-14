@@ -987,9 +987,9 @@ def fig4():
 # the goal: (keys, legend label, colour)
 GOAL_COLORS = [(("solved_by_one_drug",), "One drug reaches the goal", journal.BLUE),
                (("solved_by_stacking",), "Only a combination reaches the goal", journal.SKY),
-               (("different_patients",), "No drug reaches it: different patients need different targets", journal.ORANGE),
-               (("several_targets",), "No drug reaches it: each patient needs several targets", journal.PURPLE),
-               (("cant_tell", "not_assessed"), "No drug reaches it: reason not established", journal.MID)]
+               (("different_patients",), "Different patients need different targets", journal.ORANGE),
+               (("several_targets",), "Each patient needs several targets", journal.PURPLE),
+               (("cant_tell", "not_assessed"), "Reason not established", journal.MID)]
 # Disease names too long for a row of Fig. 5b
 ROW_NAMES = {"anti-neutrophil cytoplasmic antibody-associated vasculitis": "ANCA-associated vasculitis"}
 
