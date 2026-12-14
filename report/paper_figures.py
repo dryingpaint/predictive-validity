@@ -992,7 +992,8 @@ GOAL_COLORS = [(("solved_by_one_drug",), "One drug reaches the goal", journal.BL
                (("several_targets",), "Each patient needs several targets", journal.PURPLE),
                (("cant_tell", "not_assessed"), "Reason not established", journal.MID)]
 # Disease names too long for a row of Fig. 5b
-GOAL_NAMES = {"anti-neutrophil cytoplasmic antibody-associated vasculitis": "ANCA-associated vasculitis"}
+GOAL_NAMES = {"anti-neutrophil cytoplasmic antibody-associated vasculitis": "ANCA-associated vasculitis",
+              "chronic lymphocytic leukemia/small lymphocytic lymphoma": "Chronic lymphocytic leukemia"}
 
 
 def goal_rows() -> pd.DataFrame:
@@ -1055,7 +1056,7 @@ def goal_panel(axes) -> pd.DataFrame:
             tick.set_fontweight("bold" if head else "normal")
         ax.axvline(SOLVED_AT, color=journal.INK, linewidth=0.5, linestyle=(0, (3, 2)), zorder=1)
         ax.set_xlim(0, 1)
-        ax.set_xticks([0, 0.25, 0.5, 0.75, 1], ["0%", "25%", "50%", "75%", "100%"])
+        ax.set_xticks([0, 0.5, 1], ["0%", "50%", "100%"])
         ax.set_ylim(-depth + 0.4, 0.6)
         bare_y(ax)
     axes[0].set_xlabel("Patients brought to the treatment goal beyond placebo, or events prevented", loc="left")
