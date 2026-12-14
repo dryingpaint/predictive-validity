@@ -1011,7 +1011,9 @@ def goal_rows() -> pd.DataFrame:
     u["single"] = u.best_one_drug_effect.where(other, u.best_labelled_effect)
     u["drug"] = pd.Series(any_label, index=u.index).where(other, u.best_labelled_drug.fillna(""))
     u["combination"] = u.stack_effect.where(u.stack_effect > u.single.fillna(0))
-    u["drug"] = u.drug.where(u.single.notna(), u.stack_drugs.fillna(""))
+    several = u.stack_drugs.fillna("").str.split(" + ", regex=False)  # a combination of more than two is cut short
+    u["drug"] = u.drug.where(u.single.notna(), [" + ".join(d) if len(d) <= 2 else f"{d[0]} + {len(d) - 1} others"
+                                                for d in several])
     u = u[u.single.notna() | u.combination.notna()]
     u["key"] = u.why_not_one_drug.where(u.outcome_50.eq("unsolved_with_drugs"), u.outcome_50)
     u["furthest"] = u[["single", "combination"]].max(axis=1)
