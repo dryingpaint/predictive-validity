@@ -1371,12 +1371,13 @@ RESPONSE_SCHEMA = {
     "additionalProperties": False,
 }
 
-# What each question may return: (measures, populations)
+# What each question may return: (measures, populations). An events or rates trial in patients who failed an earlier
+# pathway (a later line of cancer treatment) is still that drug's effect against its control.
 QUESTION_ROWS = {
     "response": ({"share"}, {"naive", "on_background"}),
     "crossover": ({"share"}, {"naive", "prior_failure"}),
-    "events": ({"hazard_ratio"}, {"naive", "on_background"}),
-    "rates": ({"rate_ratio"}, {"naive", "on_background"}),
+    "events": ({"hazard_ratio"}, {"naive", "on_background", "prior_failure"}),
+    "rates": ({"rate_ratio"}, {"naive", "on_background", "prior_failure"}),
     "smd": ({"smd"}, {"naive", "on_background"}),
     "smd_crossover": ({"smd"}, {"naive", "prior_failure"}),
     "pair": ({"hazard_ratio", "odds_ratio"}, {"naive", "on_background", "lifelong_genetic"}),
