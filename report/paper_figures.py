@@ -26,7 +26,7 @@ import matplotlib.transforms
 import numpy as np
 import pandas as pd
 
-from report import druggability, figures, frame, render
+from report import druggability, figures, frame, render, target_origin
 from report import style as journal
 from report.figures import OUT, styled
 
@@ -298,50 +298,19 @@ def ratio_axis(ax, label: str) -> None:
     ax.set_xlabel(label)
 
 
-# Pathogen-molecule origins (preclin.pathogen_molecule_origin), each under the heading of ORIGIN_ROWS whose test it
-# matches, for the rows Fig. 2a-b adds under PATHOGEN_HEADING
-PATHOGEN_ORIGINS = [("resistance_or_escape", "Resistance or escape variants", "Tests causation in people"),
-                    ("pathogen_genetics", "Gene knocked out in the pathogen", "Tests causation in people"),
-                    ("protective_immunity", "Immunity that goes with protection", "Shows association in patients"),
-                    ("target_biochemistry", "Function or structure of the molecule", "Perturbs the target outside the patient"),
-                    ("whole_cell_screen", "Screen against the organism", "Perturbs the target outside the patient"),
-                    ("animal_infection_model", "Protects animals from infection", "Tests it in another species"),
-                    ("earlier_drug_elsewhere", "Drug on it in another organism", "Borrows a drug from another disease")]
-PATHOGEN_HEADING = "Pathogen targets (infectious disease)"
-
-
-def pathogen_rows(a, b, top: float, values: list) -> float:
-    """Under PATHOGEN_HEADING from y=top: per PATHOGEN_ORIGINS, (a) the drug groups of pathogen molecules new at entry
-    it first proposed, in its heading's colour, and (b) how many of them led to an approved drug, written as a count
-    (report.infectious_targets origin_contrasts.csv): the groups are too few for a stable ratio. Appends to values and
-    returns the last row's y."""
-    t = pd.read_csv(os.path.join(OUT, "infectious_targets", "origin_contrasts.csv")).set_index("origin")
-    for ax in (a, b):
-        ax.axhline(top + 0.68, color=journal.LIGHT, linewidth=0.5, zorder=0)
-    a.text(-0.04, top, PATHOGEN_HEADING, transform=a.get_yaxis_transform(), ha="right", va="center",
-           fontweight="bold")
-    y = top
-    for origin, label, heading in PATHOGEN_ORIGINS:
-        if origin not in t.index:
-            continue
-        y -= 1
-        r, color = t.loc[origin], GROUP_COLORS[heading]
-        a.text(-0.04, y, label, transform=a.get_yaxis_transform(), ha="right", va="center")
-        a.barh(y, r.worked_n, height=0.6, color=color, linewidth=0)
-        a.text(r.worked_n + 12, y, str(int(r.worked_n)), va="center", fontsize=journal.FLOOR)
-        b.text(np.log2(figures.ROUTE_LIM[0]) + 0.1, y, f"{int(r.worked_k)} of {int(r.worked_n)} approved",
-               va="center", fontsize=journal.FLOOR)
-        values.append({"origin": f"pathogen: {origin}", "targets": int(r.worked_n), "approved": int(r.worked_k)})
-    return y
+def route_file(name: str) -> str:
+    """A route table of report.target_origin as the paper uses it: fitted on every Phase 2 and 3 entry, developed in
+    the US or not (target_origin.ALL_PROGRAMS), the programs its counts of targets are drawn from."""
+    return os.path.join(OUT, "target_origin", f"{name}{target_origin.ALL_PROGRAMS}.csv")
 
 
 def origin_columns(a, b) -> pd.DataFrame:
     """One row per origin across two aligned columns: (a) settled targets first proposed by it (report.target_origin
-    origin_counts); (b) the unadjusted risk ratio of approval against targets chosen any other way (route_contrasts);
-    then the pathogen targets of infectious disease (pathogen_rows)."""
+    origin_counts); (b) the unadjusted risk ratio of approval against targets chosen any other way, among every Phase 2
+    and 3 entry, developed in the US or not, as the targets of (a) are counted (route_file)."""
     counts = pd.read_csv(os.path.join(OUT, "target_origin", "origin_counts.csv")).set_index("origin")
     settled = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["origins"]["settled"]
-    rr = pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts.csv"))
+    rr = pd.read_csv(route_file("route_contrasts"))
     rr = rr[rr.outcome.eq("approved")].set_index("route")
     rows = origin_rows()
     values = []
@@ -366,8 +335,7 @@ def origin_columns(a, b) -> pd.DataFrame:
             ratio_mark(b, y, r.rr, r.lo, r.hi, color)
             row.update(origin_rr=r.rr, origin_lo=r.lo, origin_hi=r.hi)
         values.append(row)
-    bottom = pathogen_rows(a, b, rows[-1][0] - 1.35, values)
-    ylim = (bottom - 0.7, 0.7)
+    ylim = (rows[-1][0] - 0.7, 0.7)
     a.set_xlim(0, counts.targets.drop(["unclear", "not_reached", "disputed"], errors="ignore").max() * 1.35)
     a.set_xticks([0, 300, 600])
     a.set_xlabel("Targets first proposed")
@@ -496,9 +464,9 @@ def picked_panel(ax) -> pd.DataFrame:
 def fig2():
     """Where targets came from and how they fared: (a, b) one row per origin across aligned columns (origin_columns),
     (c) cumulative new targets by year (cumulative_panel)."""
-    fig = main_figure(170)
-    a, b = (place(fig, left, 4, width, 90) for left, width in ((49, 49), (113, 60)))
-    c = place(fig, 15, 112, 106, 48)
+    fig = main_figure(143)
+    a, b = (place(fig, left, 4, width, 63) for left, width in ((49, 49), (113, 60)))
+    c = place(fig, 15, 85, 106, 48)
     parts = {"a-b": origin_columns(a, b), "c": cumulative_panel(c)}
     journal.letters(fig, {"a": a, "b": b, "c": c})
     save(fig, 2, parts)
@@ -1091,7 +1059,7 @@ def composition_panel(ax) -> pd.DataFrame:
     """The share of the Phase 2 and 3 entries of COMPOSITION_ROUTE (filled) and of every other settled route (open) in
     each level of COMPOSITION_ROWS, joined by a line, both shares at right. Disease areas and modalities are those
     holding at least COMPOSITION_MIN_SHARE of either group, the area other left out, largest first."""
-    t = pd.read_csv(os.path.join(OUT, "target_origin", "route_composition.csv"), dtype={"level": str})
+    t = pd.read_csv(route_file("route_composition"), dtype={"level": str})
     t = t[t.route.eq(COMPOSITION_ROUTE)]
     entries = t[t.covariate.eq("phase")].groupby("group").entries.sum()
     values, ticks, labels, y = [], [], [], 0.0
@@ -1270,7 +1238,7 @@ def extended_data_fig9():
 # Supplementary Tables 5 and 6: the routes of report.target_origin ROUTES and its outcomes by their names in the paper
 ROUTE_NAMES = {"genetics": "Genetics, human or tumour", **figures.SHORT_NAMES}
 OUTCOME_NAMES = {"approved": "FDA approval", "mode_not_causal": "Stop, target never validated in the disease"}
-STRATA = (("route_contrasts_by_class.csv", "Disease class"), ("route_contrasts_by_area.csv", "Disease area"))
+STRATA = (("route_contrasts_by_class", "Disease class"), ("route_contrasts_by_area", "Disease area"))
 
 
 def route_rows(t: pd.DataFrame, adjusted: bool) -> tuple[pd.DataFrame, pd.DataFrame]:
@@ -1305,8 +1273,8 @@ def write_table(name: str, title: str, numbers: pd.DataFrame, cells: pd.DataFram
 
 def supplementary_table5() -> None:
     """Supplementary Table 5: each route's unadjusted and adjusted risk ratio of approval and of a stop on a target
-    never validated in the disease, against every other settled route (report.target_origin route_contrasts.csv)."""
-    t = pd.read_csv(os.path.join(OUT, "target_origin", "route_contrasts.csv"))
+    never validated in the disease, against every other settled route (route_file)."""
+    t = pd.read_csv(route_file("route_contrasts"))
     t = t.assign(order=t.outcome.map(list(OUTCOME_NAMES).index)).sort_values("order", kind="stable")
     numbers, cells = route_rows(t, adjusted=True)
     write_table("supplementary_table5", "**Supplementary Table 5 | Route ratios, unadjusted and adjusted.** Risk "
@@ -1317,11 +1285,11 @@ def supplementary_table5() -> None:
 
 def supplementary_table6() -> None:
     """Supplementary Table 6: each route's unadjusted risk ratio within each disease class and each disease area
-    (report.target_origin route_contrasts_by_class.csv and _by_area.csv), classes in figures.CLASS_NAMES order and the
+    (route_file of route_contrasts_by_class and route_contrasts_by_area), classes in figures.CLASS_NAMES order and the
     other strata by entries."""
     numbers, cells = [], []
     for name, kind in STRATA:
-        t = pd.read_csv(os.path.join(OUT, "target_origin", name))
+        t = pd.read_csv(route_file(name))
         for stratum, g in sorted(t.groupby("stratum"), key=figures.stratum_order):
             g = g.assign(order=g.outcome.map(list(OUTCOME_NAMES).index)).sort_values("order", kind="stable")
             n, c = route_rows(g, adjusted=False)
