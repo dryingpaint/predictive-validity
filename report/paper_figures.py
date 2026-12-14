@@ -899,7 +899,7 @@ def remaining_panel(a, b) -> pd.DataFrame:
     b.set_xlim(0, 860)
     a.set_xlabel("Distinct diseases")
     journal.counts(a.xaxis)
-    b.set_xlabel("Disease burden, million DALYs (2021)")
+    b.set_xlabel("Disease burden, million DALYs (2023)")
     for ax in (a, b):
         bare_y(ax)
     a.legend(handles=[matplotlib.patches.Patch(color=c, label=lab) for lab, _, c in figures.MAP_STATUS],
@@ -971,7 +971,7 @@ def burden_tried_panel(ax) -> pd.DataFrame:
     ax.set_ylim(0, 100)
     ax.set_yticks([0, 25, 50, 75, 100], ["0%", "25%", "50%", "75%", "100%"])
     ax.set_ylabel("Diseases ever tried")
-    ax.set_xlabel("Disease burden per disease (DALYs, 2021; diseases)")
+    ax.set_xlabel("Disease burden per disease (DALYs, 2023; diseases)")
     ax.legend(loc="upper left", fontsize=journal.FLOOR, handlelength=1.0, frameon=False,
               title="Share of burden in high-income countries", title_fontsize=journal.FLOOR)
     return pd.DataFrame(rows)
