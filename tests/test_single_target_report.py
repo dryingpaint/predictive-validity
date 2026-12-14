@@ -118,11 +118,12 @@ def test_the_fda_sensitivity_leaves_out_drugs_without_a_label():
     combos = pd.DataFrame(columns=["mondo_id", "relation", "result", "stopped_for_safety"])
     row = label_table(responses, combos, {"bimekizumab"},
                       {PSORIASIS: Endpoint("psoriasis", "responder", "PASI 90", "12-16", True, 3)},
-                      {PSORIASIS: "original"}) \
+                      {PSORIASIS: "original"}, {PSORIASIS: {"bimekizumab"}}) \
         .set_index("mondo_id").loc[PSORIASIS]
     assert bool(row.original_set)
     assert (row.how_solved_50, row.how_solved_50_fda_approved_only) == ("solved_by_one_drug", "unsolved")
     assert row.best_one_drug_fda_approved_only == "bimekizumab"
+    assert (row.best_labelled_drug, row.best_labelled_effect) == ("bimekizumab", 0.34)
 
 
 def test_a_rate_stack_reads_like_an_event_stack_and_cannot_tell_why():
@@ -186,7 +187,8 @@ def test_the_universe_counts_each_atlas_disease_once():
     def label(m, how, estimated):
         return {"mondo_id": m, "how_solved_50": how, "how_solved_40": how, "how_solved_60": "unsolved",
                 "estimated": estimated, "why_not_one_drug": None, "best_one_drug": "x", "best_one_drug_effect": 0.55,
-                "best_smd": None, "stack": None, "stack_effect": None}
+                "best_smd": None, "stack": None, "stack_effect": None, "best_labelled_drug": None,
+                "best_labelled_effect": None, "stack_drugs": None}
     labels = pd.DataFrame([label("pso", "solved_by_one_drug", False), label("ad", "solved_by_one_drug", True)])
     u = universe_table(universe, approved, short, labels).set_index("mondo_id")
     assert u.outcome_50.dropna().to_dict() == {"pso": "solved_by_one_drug", "nc": "cant_compare",

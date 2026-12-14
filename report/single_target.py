@@ -73,6 +73,9 @@ RESPONSES_SQL = """SELECT mondo_id, question, risk_factor_mondo_id, regimen, pat
                    FROM preclin.mechanism_response ORDER BY mondo_id, question, response_id"""
 APPROVED_NAMES_SQL = """SELECT DISTINCT lower(n) AS name FROM preclin.moiety m, unnest(m.name || coalesce(m.aliases, '{}')) n
                         WHERE EXISTS (SELECT 1 FROM preclin.fda_application_moiety a WHERE a.moiety_id = m.moiety_id)"""
+LABELLED_NAMES_SQL = """SELECT DISTINCT li.mondo_id, lower(n) AS name
+                        FROM preclin.label_indication li JOIN preclin.fda_label l USING (set_id)
+                        JOIN preclin.moiety m ON m.unii = ANY(l.unii), unnest(m.name || coalesce(m.aliases, '{}')) n"""
 SOURCE_RANK = {"nma": 0, "pooled_trials": 1, "trial": 2}
 COMBOS_SQL = "SELECT mondo_id, relation, result, stopped_for_safety FROM preclin.combination_trial"
 THRESHOLDS = (SOLVED_AT, *SOLVED_SENSITIVITY)
@@ -216,6 +219,27 @@ def disease_labels(rows: pd.DataFrame, combos: list[dict], kind: str, approved_p
             "why_not_one_drug": None if solved_alone else why_not_one_drug(kind, approved_pathways, retained, beats)}
 
 
+def drug_names(drugs: list[str]) -> str:
+    """How an estimate's drugs are named in a figure: the drugs, or the first with 'class' for a pooled class."""
+    return " + ".join(drugs) if len(drugs) <= 2 else f"{drugs[0]} class"
+
+
+def shown_drugs(rows: pd.DataFrame, labelled: set[str]) -> dict:
+    """What a figure shows for a disease: its best single drug among those with a current FDA label for this
+    disease (labelled: their lower-case names and aliases) with its effect, so that a drug tried in the disease but
+    labelled for another does not stand for it, and the drugs of its stack (stack_effect)."""
+    rows = whole_trial(rows)
+    ones = one_drug_effects(rows)
+    ones = ones[ones.drugs.map(lambda d: fda_approved(d, labelled)).astype(bool)]
+    chain = rows[rows.question.isin(RATIO_QUESTIONS) & rows.stack_position.notna()].sort_values("stack_position")
+    multi = rows[rows.question.eq("response") & rows.population.eq("naive") & ~rows.one_drug]
+    stack = ([d for ds in chain.drugs for d in ds] if len(chain) else
+             list(multi.loc[multi.estimate.idxmax()].drugs) if len(multi) else [])
+    return {"best_labelled_drug": drug_names(list(ones.iloc[0].drugs)) if len(ones) else None,
+            "best_labelled_effect": round(float(ones.iloc[0].effect), 3) if len(ones) else None,
+            "stack_drugs": " + ".join(dict.fromkeys(stack)) or None}
+
+
 def fda_approved(drugs: list[str], approved: set[str]) -> bool:
     """Whether every drug of an estimate has an FDA approval (approved: lower-case names and aliases of approved
     entities)."""
@@ -223,10 +247,12 @@ def fda_approved(drugs: list[str], approved: set[str]) -> bool:
 
 
 def label_table(responses: pd.DataFrame, combos: pd.DataFrame, approved: set[str],
-                diseases: dict[str, Endpoint], cohorts: dict[str, str]) -> pd.DataFrame:
+                diseases: dict[str, Endpoint], cohorts: dict[str, str],
+                labelled: dict[str, set[str]]) -> pd.DataFrame:
     """labels.csv: disease_labels() for every labelled disease, with its tier and cohort and flagged when it is one of
     the 18 registered by hand (original_set), and the sensitivity label at SOLVED_AT from estimates whose drugs all
-    have an FDA approval."""
+    have an FDA approval, and what a figure shows for it (shown_drugs; labelled: disease -> names of its labelled
+    drugs)."""
     out = []
     for mondo_id, e in diseases.items():
         rows = responses[responses.mondo_id.eq(mondo_id) & responses.question.ne("pair")]
@@ -238,7 +264,8 @@ def label_table(responses: pd.DataFrame, combos: pd.DataFrame, approved: set[str
                     "endpoint_name": e.endpoint, "estimates": len(rows),
                     "approved_pathways": e.pathways, **disease_labels(rows, trials, e.kind, e.pathways),
                     "how_solved_50_fda_approved_only": fda["how_solved_50"],
-                    "best_one_drug_fda_approved_only": fda["best_one_drug"]})
+                    "best_one_drug_fda_approved_only": fda["best_one_drug"],
+                    **shown_drugs(rows, labelled.get(mondo_id, set()))})
     return pd.DataFrame(out)
 
 
@@ -318,7 +345,8 @@ def universe_table(universe: pd.DataFrame, approved: pd.DataFrame, short: pd.Dat
             how = lb[col] if lb is not None else None
             rec[col] = how if r is not None else "unsolved"
             rec[f"outcome_{round(t * 100)}"] = universe_outcome(disease_tier, rec["status"], how, u.source)
-        for col in ("why_not_one_drug", "best_one_drug", "best_one_drug_effect", "best_smd", "stack", "stack_effect"):
+        for col in ("why_not_one_drug", "best_one_drug", "best_one_drug_effect", "best_smd", "stack", "stack_effect",
+                    "best_labelled_drug", "best_labelled_effect", "stack_drugs"):
             rec[col] = lb[col] if lb is not None else None
         rec["estimated"] = bool(lb is not None and lb["estimated"])
         out.append(rec)
@@ -381,7 +409,8 @@ def main() -> None:
                          f"{unread} have labelled drugs without a row; run pipeline.single_target endpoints")
     responses = frame.query(RESPONSES_SQL)
     labels = label_table(responses, frame.query(COMBOS_SQL), set(frame.query(APPROVED_NAMES_SQL).name), diseases,
-                         dict(zip(short.mondo_id, short.cohort)))
+                         dict(zip(short.mondo_id, short.cohort)),
+                         frame.query(LABELLED_NAMES_SQL).groupby("mondo_id").name.agg(set).to_dict())
     pairs = pair_table(responses, labels)
     crossover = pd.concat([crossover_pairs(responses[responses.mondo_id.eq(m) & ~responses.subgroup]).assign(mondo_id=m)
                            for m, e in diseases.items() if e.kind == "responder"])

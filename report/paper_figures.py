@@ -26,6 +26,7 @@ import matplotlib.transforms
 import numpy as np
 import pandas as pd
 
+from pipeline.single_target import SOLVED_AT
 from report import druggability, figures, frame, render, target_origin
 from report import style as journal
 from report.figures import OUT, styled
@@ -996,19 +997,24 @@ ROW_NAMES = {"anti-neutrophil cytoplasmic antibody-associated vasculitis": "ANCA
 
 def goal_rows() -> pd.DataFrame:
     """The diseases judged solved or not (report.single_target universe.csv outcome_50) that have approved drugs on
-    three or more pathways, each with its best single drug's effect and generic name (estimates.csv drugs) and, where
-    a combination goes further than that drug, the combination's effect; areas with most diseases first, the
-    unclassified last, and within an area the disease brought furthest first."""
+    three or more pathways and an estimate to draw: each with its best single drug among those labelled for it and
+    that drug's effect (best_labelled_drug; the best single drug of any label where only that one reaches the goal)
+    and, where a combination goes further than that drug, the combination's effect and drugs; areas with most
+    diseases first, the unclassified last, and within an area the disease brought furthest first."""
     u = pd.read_csv(os.path.join(OUT, "single_target", "universe.csv"))
     u = u[u.outcome_50.isin(figures.SUPPLY_OUTCOMES) & u.tier.eq("three_or_more")].copy()
     e = pd.read_csv(os.path.join(OUT, "single_target", "estimates.csv")).drop_duplicates(["mondo_id", "regimen"])
     e = e.rename(columns={"regimen": "best_one_drug"})[["mondo_id", "best_one_drug", "drugs"]]
     u = u.merge(e, on=["mondo_id", "best_one_drug"], how="left")
-    u["drug"] = [" + ".join(json.loads(d.replace("'", '"'))) if isinstance(d, str) else "" for d in u.drugs]
-    u["single"] = u.best_one_drug_effect
+    any_label = [" + ".join(json.loads(d.replace("'", '"'))) if isinstance(d, str) else "" for d in u.drugs]
+    other = u.outcome_50.eq("solved_by_one_drug") & ~(u.best_labelled_effect >= SOLVED_AT)  # reached by a drug of another label
+    u["single"] = u.best_one_drug_effect.where(other, u.best_labelled_effect)
+    u["drug"] = pd.Series(any_label, index=u.index).where(other, u.best_labelled_drug.fillna(""))
     u["combination"] = u.stack_effect.where(u.stack_effect > u.single.fillna(0))
+    u["drug"] = u.drug.where(u.single.notna(), u.stack_drugs.fillna(""))
+    u = u[u.single.notna() | u.combination.notna()]
     u["key"] = u.why_not_one_drug.where(u.outcome_50.eq("unsolved_with_drugs"), u.outcome_50)
-    u["furthest"] = u[["single", "combination"]].max(axis=1).fillna(-1)
+    u["furthest"] = u[["single", "combination"]].max(axis=1)
     size = u.groupby("area").size()
     u["order"] = [(a == "other", -size[a], a) for a in u.area]
     return u.sort_values(["order", "furthest"], ascending=[True, False])
@@ -1018,7 +1024,6 @@ def goal_panel(axes) -> pd.DataFrame:
     """Every disease of goal_rows as a row under its area, over two columns of rows (axes): how far its best single
     drug brings patients (filled dot, named at right) and, where a combination goes further, how far that goes (open
     dot), against the goal at SOLVED_AT, coloured by GOAL_COLORS."""
-    from pipeline.single_target import SOLVED_AT
     t = goal_rows()
     color = {k: c for keys, _, c in GOAL_COLORS for k in keys}
     rows = []  # (area heading or None, disease row or None)
@@ -1042,8 +1047,7 @@ def goal_panel(axes) -> pd.DataFrame:
                         markeredgewidth=0.8, zorder=3)
             if not pd.isna(r.single):
                 ax.plot(r.single, -y, "o", markersize=3.4, color=c, markeredgewidth=0, zorder=4)
-            ax.text(1.06, -y, r.drug or "no estimate", transform=ax.get_yaxis_transform(), va="center",
-                    fontsize=journal.FLOOR)
+            ax.text(1.06, -y, r.drug, transform=ax.get_yaxis_transform(), va="center", fontsize=journal.FLOOR)
         ax.set_yticks(ticks, labels, fontsize=journal.FLOOR)
         for tick, (head, _) in zip(ax.get_yticklabels(), part):
             tick.set_fontweight("bold" if head else "normal")
