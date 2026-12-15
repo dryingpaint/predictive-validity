@@ -192,12 +192,20 @@ remove every phrase that says or implies what was found, in the model or in pati
 what was done. Answer with the rewritten description only, as the design field."""
 
 
-def searched_call(key: str, user: str) -> dict:
-    """One web-search call of SOURCE_READER, kept in .cache/model_fidelity/source_design.jsonl; a paused turn is
-    resumed, and the answer is the JSON object in the last text block."""
+def design_shape(out: dict) -> dict:
+    return {"found": bool(out.get("found")), "source": str(out.get("source", "")), "design": str(out["design"])}
+
+
+NO_DESIGN = {"found": False, "source": "", "design": "not found"}
+
+
+def searched_call(key: str, user: str, name: str = "source_design", system: str = SOURCE_SYSTEM,
+                  shape=design_shape, missing: dict = NO_DESIGN) -> dict:
+    """One web-search call of SOURCE_READER, kept in .cache/model_fidelity/<name>.jsonl; a paused turn is resumed,
+    and the answer is the JSON object in the last text block, passed through shape (missing when it does not parse)."""
     import anthropic
-    path = os.path.join(mf.CACHE, "source_design.jsonl")
-    sig = f"{SOURCE_READER}\n{SOURCE_SYSTEM}\n{user}"
+    path = os.path.join(mf.CACHE, f"{name}.jsonl")
+    sig = f"{SOURCE_READER}\n{system}\n{user}"
     with mf._lock:
         if os.path.exists(path):
             for line in open(path):
@@ -207,7 +215,7 @@ def searched_call(key: str, user: str) -> dict:
     api = anthropic.Anthropic(max_retries=8)
     messages, content, usage = [{"role": "user", "content": user}], [], {"input": 0, "output": 0, "searches": 0}
     for _ in range(5):
-        msg = api.messages.create(model=SOURCE_READER, max_tokens=8000, system=SOURCE_SYSTEM, tools=SOURCE_TOOLS,
+        msg = api.messages.create(model=SOURCE_READER, max_tokens=8000, system=system, tools=SOURCE_TOOLS,
                                   messages=messages)
         content += msg.content
         usage["input"] += msg.usage.input_tokens + (msg.usage.cache_read_input_tokens or 0)
@@ -219,10 +227,9 @@ def searched_call(key: str, user: str) -> dict:
         messages = [messages[0], {"role": "assistant", "content": content}]
     text = next((b.text for b in reversed(content) if b.type == "text"), "")
     try:
-        out = json.loads(text[text.index("{"):text.rindex("}") + 1])
-        out = {"found": bool(out.get("found")), "source": str(out.get("source", "")), "design": str(out["design"])}
+        out = shape(json.loads(text[text.index("{"):text.rindex("}") + 1]))
     except (ValueError, KeyError):
-        out = {"found": False, "source": "", "design": "not found"}
+        out = missing
     r = {"key": key, "sig": sig, "model": SOURCE_READER, "out": out, "usage": usage}
     with mf._lock, open(path, "a") as f:
         f.write(json.dumps(r) + "\n")
