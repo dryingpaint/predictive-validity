@@ -1382,10 +1382,36 @@ def supplementary_table6() -> None:
                 numbers[[*lead, *numbers.columns.drop(lead)]], pd.concat(cells, ignore_index=True))
 
 
+# How Supplementary Data 1 names an origin that is not settled (report.target_origin UNSETTLED)
+UNSETTLED_NAMES = {"unclear": "Unclear", "disputed": "Unclear (the check of the source was disputed)",
+                   "not_reached": "Unclear (the source could not be retrieved)"}
+
+
+def supplementary_data1() -> None:
+    """Supplementary Data 1: every traced pair of a target gene and a disease (report.target_origin pairs.csv), one
+    row each under reader-facing headings, origins named as in Fig. 2."""
+    p = pd.read_csv(os.path.join(OUT, "target_origin", "pairs.csv"))
+    names = {**ROW_NAMES, "curated_pathway": "Pathway database", **UNSETTLED_NAMES}
+    years = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["trend"]["years"]
+    yes_no = {True: "yes", False: "no", "True": "yes", "False": "no"}
+    pd.DataFrame({
+        "Gene": p.symbol, "Ensembl gene": p.ensembl_id, "Disease": p.disease, "MONDO disease": p.mondo_id,
+        "First entry into Phase 2 or 3": p.first_entry,
+        "First entered in 2008 to 2019 (the study's pairs)": p.in_window.map(yes_no),
+        "Evidence that first proposed the target for the disease": p.origin.map(names),
+        "Year of that evidence": p.origin_year.astype("Int64"),
+        "How the source states it": p.grade, "Sources": p.sources, "Supporting quote": p.quote,
+        "Drug on the target already approved for the disease at entry": p.validated_at_entry.map(yes_no),
+        f"Drug on the target approved for the disease within {years} years of entry": p.approved_within_years.map(yes_no),
+        "Drug group": p.group,
+    }).to_csv(os.path.join(PAPER, "supplementary_data1.csv"), index=False)
+
+
 def main():
     for draw in (fig1, fig2, fig3, fig4, fig5, table1, extended_data_fig1, extended_data_fig2, extended_data_fig3,
                  extended_data_fig4, extended_data_fig5, extended_data_fig6, extended_data_fig7, extended_data_fig8,
-                 extended_data_fig9, extended_data_fig10, supplementary_table5, supplementary_table6):
+                 extended_data_fig9, extended_data_fig10, supplementary_table5, supplementary_table6,
+                 supplementary_data1):
         draw()
 
 
