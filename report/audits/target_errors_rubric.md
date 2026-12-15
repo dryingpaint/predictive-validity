@@ -93,3 +93,10 @@ Descriptive: no tests are planned. A label whose kappa in the full run is below 
 kept out of any figure.
 
 Pilot seed: 20261214.
+
+## Pilot outcome (2026-12-14)
+
+40 stops drawn; 38 had a reading. The two coders agreed on `error` no better than chance (kappa 0.09) and on
+`error_support` at 0.16; the adjudicated error was `not_established` for 26 of 38, and a source stated the reason for
+4. `inference` reached kappa 0.54 and `human_evidence` 0.63. The reader found a published explanation for 6 of 40.
+The full run was not started: the label the pass was designed for is not recoverable from the published record.
