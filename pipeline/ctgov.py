@@ -80,7 +80,7 @@ COLUMNS = ("nct_id", "brief_title", "official_title", "overall_status", "why_sto
            "start_date", "start_date_type", "primary_completion_date", "primary_completion_date_type",
            "completion_date", "completion_date_type", "first_posted", "last_update_posted",
            "results_first_posted", "has_results", "lead_sponsor", "lead_sponsor_class", "collaborators",
-           "enrollment", "allocation", "intervention_model", "masking", "primary_purpose",
+           "enrollment", "enrollment_type", "allocation", "intervention_model", "masking", "primary_purpose",
            "healthy_volunteers", "conditions", "keywords", "interventions", "arm_groups", "references_",
            "countries", "brief_summary", "primary_outcomes", "eligibility_criteria", "source_release_id")
 UPSERT = (f"INSERT INTO preclin.ctgov_study ({', '.join(COLUMNS)}) VALUES %s ON CONFLICT (nct_id) DO UPDATE SET "
@@ -112,7 +112,8 @@ def row(study: dict, release: int) -> tuple:
         status.get("overallStatus"), status.get("whyStopped"), design.get("phases") or [],
         start, start_t, pcd, pcd_t, comp, comp_t, first, last, res_first, bool(study.get("hasResults")),
         lead.get("name"), lead.get("class"), Json(sponsor.get("collaborators") or []),
-        (design.get("enrollmentInfo") or {}).get("count"), info.get("allocation"),
+        (design.get("enrollmentInfo") or {}).get("count"), (design.get("enrollmentInfo") or {}).get("type"),
+        info.get("allocation"),
         info.get("interventionModel"), (info.get("maskingInfo") or {}).get("masking"), info.get("primaryPurpose"),
         elig.get("healthyVolunteers"), cond.get("conditions") or [], cond.get("keywords") or [],
         Json(arms.get("interventions") or []), Json(arms.get("armGroups") or []),
