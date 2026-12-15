@@ -47,6 +47,15 @@ from pipeline.target_history import History, stored
 from report import frame
 from report.section3 import CLOSE
 
+# The entities of each current FDA label, as (set_id, moiety_id): those whose substance code the label lists, and the
+# principal ingredients of the label's application. A label lists the code of the salt or ester it contains
+# (atorvastatin calcium), an entity the code of its active moiety, so the code alone misses such a drug.
+LABEL_ENTITY = """(SELECT l.set_id, m.moiety_id FROM preclin.fda_label l JOIN preclin.moiety m ON m.unii = ANY(l.unii)
+                   UNION
+                   SELECT l.set_id, am.moiety_id FROM preclin.fda_label l
+                   JOIN preclin.fda_application ap ON ap.appl_type || ap.appl_no = ANY(l.application_numbers)
+                   JOIN preclin.fda_application_moiety am USING (appl_no))"""
+
 # Disease areas whose target lies in a tumour or a pathogen (preclin.atlas_indication.area). Their labels are mapped
 # against their own disease list (indications), their trials are read against the control arm (CONTROL), and in an
 # infection a drug acting on the pathogen takes the pathogen molecule as its pathway (pathogen_pathways).
@@ -332,7 +341,7 @@ PATHWAY_METHOD = "mechanism_pathway@v1+pathway_names@v2"
 def mechanism_keys(cur) -> dict[int, tuple[str, str, str]]:
     """Entity -> (mechanism_key, target_label, action) for every entity with a current FDA label: its reviewed target
     and action where the atlas reviewed it, else its primary targets and their actions."""
-    cur.execute("""SELECT DISTINCT m.moiety_id FROM preclin.fda_label l JOIN preclin.moiety m ON m.unii = ANY(l.unii)""")
+    cur.execute(f"SELECT DISTINCT moiety_id FROM {LABEL_ENTITY} le")
     labelled = [r[0] for r in cur.fetchall()]
     cur.execute("SELECT moiety_id, target_label, coalesce(action, '') FROM preclin.atlas_moiety_review "
                 "WHERE moiety_id = ANY(%s)", (labelled,))
@@ -525,8 +534,8 @@ def disease_pathways(cur) -> dict[tuple[str, int], tuple[str, list[str]]]:
     pathways of its mechanism (entity_pathways), or, in an infection where that names none, the pathogen molecules it
     acts on (pathogen_pathways); unresolved with no pathways when neither names any. An antibiotic labelled for a
     disease that is not an infection keeps no pathway there."""
-    cur.execute("""SELECT DISTINCT li.mondo_id, m.moiety_id FROM preclin.label_indication li
-                   JOIN preclin.fda_label l USING (set_id) JOIN preclin.moiety m ON m.unii = ANY(l.unii)""")
+    cur.execute(f"SELECT DISTINCT li.mondo_id, le.moiety_id FROM preclin.label_indication li JOIN {LABEL_ENTITY} le "
+                "USING (set_id)")
     labelled = cur.fetchall()
     human, pathogen = entity_pathways(cur), pathogen_pathways(cur)
     u = universe_diseases(cur)
@@ -1747,9 +1756,8 @@ def drug_mechanisms(cur) -> dict[str, set[str]]:
 def labelled_drugs(cur) -> dict[str, list[str]]:
     """Disease -> 'drug (pathways)' for every entity with a current FDA label indicated for it."""
     pathways = disease_pathways(cur)
-    cur.execute("""SELECT DISTINCT li.mondo_id, m.moiety_id, m.name FROM preclin.label_indication li
-                   JOIN preclin.fda_label l USING (set_id) JOIN preclin.moiety m ON m.unii = ANY(l.unii)
-                   ORDER BY 1, 3""")
+    cur.execute(f"""SELECT DISTINCT li.mondo_id, m.moiety_id, m.name FROM preclin.label_indication li
+                    JOIN {LABEL_ENTITY} le USING (set_id) JOIN preclin.moiety m USING (moiety_id) ORDER BY 1, 3""")
     out: dict[str, list[str]] = {}
     for mondo, mid, name in cur.fetchall():
         ps = pathways[mondo, mid][1]
