@@ -1250,7 +1250,8 @@ def validate_combos(_payload: dict, out: dict) -> None:
 def render_combos(p: dict) -> str:
     seeds = "\n".join(f"- {s}" for s in p["seeds"]) or "(none)"
     return (f"Disease: {p['disease']} ({p['mondo_id']})\nEndpoint it is measured on: {p['endpoint']}\n\n"
-            f"Seed trials:\n{seeds}" + (f"\n\n{p['control']}" if "control" in p else ""))
+            f"Seed trials:\n{seeds}" + (f"\n\n{p['control']}" if "control" in p else "")
+            + "\n\nSearch before answering, also when you expect no such trial: an answer without a search is not read.")
 
 
 COMBO_TOOLS = [{"type": "web_search_20260209", "name": "web_search", "max_uses": 25},
