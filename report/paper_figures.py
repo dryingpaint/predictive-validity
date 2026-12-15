@@ -1294,7 +1294,8 @@ def extended_data_fig9():
     parts = {"a": figures.map_panel(a), "b": figures.burden_status_panel(b),
              "c": figures.burden_route_panel(c, available=False), "d": figures.target_role_panel(d)}
     legend_below(d, 9)
-    a.get_legend().set_loc("lower right")  # clear of the longest bar's count
+    a.get_legend().set_loc("lower right")  # below the longest bar's count
+    a.get_legend().set_bbox_to_anchor((1, 0.02), transform=a.transAxes)
     journal.letters(fig, {"a": a, "b": b, "c": c, "d": d})
     save(fig, 9, parts, EXTENDED)
 
