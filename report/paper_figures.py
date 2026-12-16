@@ -961,20 +961,22 @@ GOAL_COLORS = [(("solved_by_one_drug",), "One drug reaches the goal", journal.BL
                (("cant_tell", "not_assessed"), "Reason not established", journal.MID)]
 # Disease names too long for a row of Fig. 5b
 GOAL_NAMES = {"anti-neutrophil cytoplasmic antibody-associated vasculitis": "ANCA-associated vasculitis",
+              "mature T-cell and NK-cell non-Hodgkin lymphoma": "Mature T-cell and NK-cell lymphoma",
               "chronic lymphocytic leukemia/small lymphocytic lymphoma": "Chronic lymphocytic leukemia"}
 
 
-GOAL_SHOWN = 8  # diseases of an area in Fig. 5b; Extended Data Fig. 10 has them all
+GOAL_SHOWN = 8  # diseases of an area in Fig. 5b; Extended Data Fig. 10 has the others
 
 
-def goal_rows(most: int | None = None) -> pd.DataFrame:
+def goal_rows(most: int | None = None, rest: bool = False) -> pd.DataFrame:
     """The diseases judged solved or not (report.single_target universe.csv outcome_50) that have approved drugs on
     three or more pathways and an estimate to draw: each with its best single drug among those labelled for it and
     that drug's effect (best_labelled_drug; the best single drug of any label where only that one reaches the goal)
     and, where a combination goes further than that drug, the combination's effect and drugs; areas with most
     diseases first, the unclassified last, and within an area the disease brought furthest first. Two diseases of an
     area read from the same result (the same drug and effect: a disease and a broader name for it) are one row, under
-    the name with more drug programs. With most, only the most diseases of each area with the most drug programs."""
+    the name with more drug programs. With most, only the most diseases of each area with the most drug programs, or
+    with rest every disease but those."""
     u = pd.read_csv(os.path.join(OUT, "single_target", "universe.csv"))
     u = u[u.outcome_50.isin(figures.SUPPLY_OUTCOMES) & u.tier.eq("three_or_more")].copy()
     e = pd.read_csv(os.path.join(OUT, "single_target", "estimates.csv")).drop_duplicates(["mondo_id", "regimen"])
@@ -995,15 +997,16 @@ def goal_rows(most: int | None = None) -> pd.DataFrame:
     size = u.groupby("area").size()
     u["order"] = [(a == "other", -size[a], a) for a in u.area]
     if most:
-        u = u.groupby("area").head(most)
+        first = u.groupby("area").cumcount() < most
+        u = u[~first if rest else first]
     return u.sort_values(["order", "furthest"], ascending=[True, False])
 
 
-def goal_panel(axes, most: int | None = None) -> pd.DataFrame:
-    """Every disease of goal_rows(most) as a row under its area, over two columns of rows (axes): how far its best single
+def goal_panel(axes, most: int | None = None, rest: bool = False) -> pd.DataFrame:
+    """Every disease of goal_rows(most, rest) as a row under its area, over two columns of rows (axes): how far its best single
     drug brings patients (filled dot, named at right) and, where a combination goes further, how far that goes (open
     dot), against the goal at SOLVED_AT, coloured by GOAL_COLORS."""
-    t = goal_rows(most)
+    t = goal_rows(most, rest)
     color = {k: c for keys, _, c in GOAL_COLORS for k in keys}
     rows = []  # (area heading or None, disease row or None)
     for area, g in t.groupby("area", sort=False):
@@ -1302,11 +1305,11 @@ def extended_data_fig9():
 
 @styled
 def extended_data_fig10():
-    """How far the best single drug and the best combination bring every disease that has drugs on three or more
-    pathways (goal_panel): Fig. 5b with no disease left out."""
+    """How far the best single drug and the best combination bring each disease that has drugs on three or more
+    pathways and is not in Fig. 5b (goal_panel): one page cannot hold a legible row for every disease."""
     fig = plt.figure(figsize=(journal.DOUBLE, EXTENDED_DEPTH * journal.MM))  # axes placed by hand
     axes = [place(fig, 46, 12, 22, EXTENDED_DEPTH - 22), place(fig, 137, 12, 22, EXTENDED_DEPTH - 22)]
-    save(fig, 10, {"a": goal_panel(axes)}, EXTENDED)
+    save(fig, 10, {"a": goal_panel(axes, GOAL_SHOWN, rest=True)}, EXTENDED)
 
 
 # Supplementary Tables 5 and 6: the routes of report.target_origin ROUTES and its outcomes by their names in the paper
