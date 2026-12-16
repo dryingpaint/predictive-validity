@@ -1,0 +1,104 @@
+{
+ "predictions": 315,
+ "failed": 208,
+ "models_failed": 160,
+ "pairs_failed": 83,
+ "kappa": {
+  "reproduced": 0.39393939393939403,
+  "reason": 0.34056104396070974,
+  "group": 0.39687784483630606,
+  "adjudicated": 129
+ },
+ "groups": {
+  "target": 91,
+  "narrower": 66,
+  "drug": 18,
+  "unknown": 33
+ },
+ "reasons": {
+  "drug_not_engaged": 18,
+  "patients_lack_driver": 14,
+  "stage_or_timing": 3,
+  "untested_comparison": 32,
+  "too_small": 17,
+  "measure_off_path": 16,
+  "biology_differs": 75,
+  "trial_could_not_answer": 4,
+  "unclear": 29
+ },
+ "reproduced": {
+  "reproduced": 32,
+  "not_reproduced": 154,
+  "not_measured": 22
+ },
+ "product_specific": 45,
+ "h1": {
+  "event": "failed_target",
+  "group": "carries=False",
+  "k": 56,
+  "n": 137,
+  "share": 0.40875912408759124,
+  "k_rest": 35,
+  "n_rest": 178,
+  "share_rest": 0.19662921348314608,
+  "diff": 0.21212991060444517,
+  "diff_lo": 0.06902209411036556,
+  "diff_hi": 0.3479903080474675,
+  "ratio": 2.078832116788321,
+  "ratio_lo": 1.2776378252355653,
+  "ratio_hi": 3.3348023721952726
+ },
+ "h2": {
+  "event": "failed_off_path",
+  "group": "endpoint_match=proxy",
+  "k": 13,
+  "n": 187,
+  "share": 0.06951871657754011,
+  "k_rest": 3,
+  "n_rest": 128,
+  "share_rest": 0.0234375,
+  "diff": 0.04608121657754011,
+  "diff_lo": -0.005240304182011365,
+  "diff_hi": 0.09594981690427054,
+  "ratio": 2.966131907308378,
+  "ratio_lo": 0.8562643239113826,
+  "ratio_hi": 11.873486991664564
+ },
+ "h3": {
+  "narrower": 37,
+  "target": 35,
+  "failed": 98
+ },
+ "narrower_given_carries": {
+  "event": "failed_narrower",
+  "group": "carries=True",
+  "k": 37,
+  "n": 178,
+  "share": 0.20786516853932585,
+  "k_rest": 29,
+  "n_rest": 137,
+  "share_rest": 0.2116788321167883,
+  "diff": -0.0038136635774624617,
+  "diff_lo": -0.10693146428488715,
+  "diff_hi": 0.08838618523332566,
+  "ratio": 0.9819837272375049,
+  "ratio_lo": 0.6182685708251939,
+  "ratio_hi": 1.58602316243992
+ },
+ "target_among_failed": {
+  "event": "failed_target",
+  "group": "carries=False",
+  "k": 56,
+  "n": 110,
+  "share": 0.509090909090909,
+  "k_rest": 35,
+  "n_rest": 98,
+  "share_rest": 0.35714285714285715,
+  "diff": 0.1519480519480519,
+  "diff_lo": -0.0031385300511957426,
+  "diff_hi": 0.29492395144552813,
+  "ratio": 1.4254545454545453,
+  "ratio_lo": 0.9920068027210884,
+  "ratio_hi": 2.071450455182073
+ }
+}

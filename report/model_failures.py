@@ -20,7 +20,7 @@ import sys
 import numpy as np
 import pandas as pd
 
-from report import figures, frame
+from report import figures, frame, stop_causes
 from report import model_fidelity as mf
 from report import paper_figures as pf
 from report.engaged_modes import engaged_modes
@@ -28,7 +28,6 @@ from report.engaged_modes import engaged_modes
 RUBRIC = os.path.join(frame.REPO, "report", "audits", "model_failure_reasons_rubric.md")
 LABELS = os.path.join(frame.REPO, "report", "audits", "model_failure_reasons.csv")
 OUT = os.path.join(figures.OUT, "model_failures")
-PROGRAMS = os.path.join(figures.OUT, "stop_causes", "programs.csv")
 CLASS_APPROVAL = os.path.join(figures.ATLAS, "class_any_approval.csv")
 SEED = 20261215
 
@@ -189,8 +188,8 @@ def clinic_record() -> pd.Series:
                               FROM preclin.dev_program p JOIN preclin.dev_program_approval a USING (program_id)
                               WHERE a.approved = 'yes'""").assign(approved=True)
     in_db = members.merge(approved, on=["moiety_id", "program_mondo_id"], how="left").groupby("slug").approved.any()
-    listed = pd.read_csv(CLASS_APPROVAL).set_index("slug").mechanism_approved
-    stops = pd.read_csv(PROGRAMS)
+    listed = pd.read_csv(CLASS_APPROVAL).set_index("slug").mechanism_approved.astype(bool)
+    stops = stop_causes.load()
     stops = stops[stops.phase.isin([2, 3]) & stops.shown.eq("efficacy")].merge(
         engaged_modes()[["key", "mode"]], on="key", how="left")
     stops = members.merge(stops, left_on=["moiety_id", "program_mondo_id"], right_on=["moiety_id", "mondo_id"],
@@ -204,7 +203,7 @@ def clinic_record() -> pd.Series:
     counts = counts.reindex(columns=CLINIC[1:4], fill_value=0)
 
     def record(slug: str) -> str:
-        if in_db.get(slug, False) or listed.get(slug, False) is True:
+        if bool(in_db.get(slug, False)) or bool(listed.get(slug, False)):
             return "approved_in_disease"
         return counts.loc[slug].idxmax() if slug in counts.index else "unresolved"
 
