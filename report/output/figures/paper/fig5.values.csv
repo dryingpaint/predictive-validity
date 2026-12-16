@@ -71,35 +71,33 @@ The cause,mendelian_gene_unknown,dalys,Never tried,7.9873095218021435,a,,,,,,,
 The cause,mendelian_gene_unknown,dalys,"Tried, none approved",0.040627459783452856,a,,,,,,,
 The cause,mendelian_gene_unknown,dalys,"Approved, not solved",0.015312104742074407,a,,,,,,,
 The cause,mendelian_gene_unknown,dalys,Solved,0.0,a,,,,,,,
-,,,,,b,oncology,melanoma,solved_by_stacking,cant_tell,nivolumab,0.47,0.618
-,,,,,b,oncology,hepatocellular carcinoma,solved_by_stacking,cant_tell,regorafenib,0.37,0.6
-,,,,,b,oncology,colorectal cancer,solved_by_stacking,cant_tell,bevacizumab,0.39,0.585
-,,,,,b,oncology,plasma cell myeloma,solved_by_stacking,cant_tell,daratumumab,0.4,0.548
-,,,,,b,oncology,breast cancer,solved_by_one_drug,,sacituzumab govitecan,0.52,
-,,,,,b,oncology,acute myeloid leukemia,unsolved_with_drugs,cant_tell,glasdegib,0.47,
-,,,,,b,oncology,prostate cancer,unsolved_with_drugs,cant_tell,lutetium lu-177 vipivotide tetraxetan,0.38,0.459
-,,,,,b,oncology,ovarian cancer,unsolved_with_drugs,cant_tell,relacorilant,0.35,
-,,,,,b,infectious_disease,hepatitis C virus infection,solved_by_stacking,different_patients,sofosbuvir + velpatasvir,,0.99
-,,,,,b,infectious_disease,HIV infectious disease,solved_by_stacking,several_targets,dolutegravir + 2 others,,0.93
-,,,,,b,infectious_disease,skin disease caused by bacterial infection,solved_by_one_drug,,ceftobiprole,0.901,
-,,,,,b,infectious_disease,influenza,solved_by_one_drug,,oseltamivir,0.89,
-,,,,,b,infectious_disease,urinary tract infection,solved_by_one_drug,,plazomicin,0.817,
-,,,,,b,infectious_disease,respiratory syncytial virus infectious disease,solved_by_one_drug,,nirsevimab,0.764,
-,,,,,b,infectious_disease,chronic hepatitis B virus infection,solved_by_one_drug,,tenofovir disoproxil,0.752,
-,,,,,b,infectious_disease,Clostridium difficile colitis,unsolved_with_drugs,cant_tell,bezlotoxumab,0.38,
 ,,,,,b,autoimmune,psoriasis,solved_by_one_drug,,bimekizumab,0.851,
+,,,,,b,autoimmune,juvenile idiopathic arthritis,solved_by_one_drug,,secukinumab,0.72,
 ,,,,,b,autoimmune,psoriatic arthritis,solved_by_one_drug,,netakimab,0.639,
+,,,,,b,autoimmune,transplant rejection,solved_by_one_drug,,mycophenolate mofetil,0.621,
+,,,,,b,autoimmune,alopecia areata,solved_by_one_drug,,upadacitinib,0.521,
+,,,,,b,autoimmune,dermatomyositis,unsolved_with_drugs,cant_tell,human immunoglobulin g,0.452,
+,,,,,b,autoimmune,temporal arteritis,unsolved_with_drugs,cant_tell,tocilizumab,0.42,
+,,,,,b,autoimmune,ankylosing spondylitis,unsolved_with_drugs,cant_tell,upadacitinib,0.364,
 ,,,,,b,autoimmune,rheumatoid arthritis,unsolved_with_drugs,different_patients,etanercept,0.35,
 ,,,,,b,autoimmune,Crohn disease,unsolved_with_drugs,cant_tell,guselkumab,0.347,
 ,,,,,b,autoimmune,graft versus host disease,unsolved_with_drugs,cant_tell,ruxolitinib,0.241,
 ,,,,,b,autoimmune,ulcerative colitis,unsolved_with_drugs,several_targets,infliximab,0.239,
 ,,,,,b,autoimmune,lupus nephritis,unsolved_with_drugs,cant_tell,voclosporin,0.18,
 ,,,,,b,autoimmune,systemic lupus erythematosus,unsolved_with_drugs,different_patients,anifrolumab,0.121,
+,,,,,b,autoimmune,chronic graft versus host disease,unsolved_with_drugs,cant_tell,ibrutinib,0.04,
+,,,,,b,neurology,neuromyelitis optica,solved_by_one_drug,,eculizumab,0.95,
+,,,,,b,neurology,myasthenia gravis,solved_by_one_drug,,telitacicept,0.861,
 ,,,,,b,neurology,stroke disorder,solved_by_one_drug,,aspirin,0.58,0.789
 ,,,,,b,neurology,multiple sclerosis,solved_by_one_drug,,alemtuzumab,0.72,
 ,,,,,b,neurology,fibromyalgia,solved_by_stacking,cant_tell,cyclobenzaprine,0.152,0.5
+,,,,,b,neurology,Lennox-Gastaut syndrome,unsolved_with_drugs,cant_tell,clobazam,0.46,
+,,,,,b,neurology,epilepsy,unsolved_with_drugs,cant_tell,cenobamate,0.39,
+,,,,,b,neurology,cervical dystonia,unsolved_with_drugs,cant_tell,incobotulinumtoxina,0.359,
 ,,,,,b,neurology,Duchenne muscular dystrophy,unsolved_with_drugs,cant_tell,vamorolone,0.322,
 ,,,,,b,neurology,migraine disorder,unsolved_with_drugs,different_patients,atogepant,0.318,
+,,,,,b,neurology,narcolepsy,unsolved_with_drugs,cant_tell,modafinil,0.304,
+,,,,,b,neurology,headache disorder,unsolved_with_drugs,different_patients,sumatriptan,0.27,
 ,,,,,b,neurology,postherpetic neuralgia,unsolved_with_drugs,cant_tell,pregabalin,0.26,
 ,,,,,b,neurology,diabetic neuropathy,unsolved_with_drugs,cant_tell,duloxetine,0.205,
 ,,,,,b,neurology,Alzheimer disease,unsolved_with_drugs,cant_tell,donepezil,0.177,
@@ -109,13 +107,16 @@ The cause,mendelian_gene_unknown,dalys,Solved,0.0,a,,,,,,,
 ,,,,,b,cardiovascular,cardiovascular disorder,solved_by_stacking,cant_tell,semaglutide,0.26,0.576
 ,,,,,b,cardiovascular,myocardial infarction,unsolved_with_drugs,cant_tell,alteplase,0.26,0.47
 ,,,,,b,cardiovascular,coronary artery disorder,unsolved_with_drugs,cant_tell,simvastatin,0.34,0.382
+,,,,,b,cardiovascular,atherosclerotic cardiovascular disease,unsolved_with_drugs,cant_tell,colchicine,0.31,
 ,,,,,b,cardiovascular,essential hypertension,unsolved_with_drugs,cant_tell,telmisartan + 2 others,,0.271
+,,,,,b,cardiovascular,paroxysmal atrial fibrillation,unsolved_with_drugs,cant_tell,dronedarone,0.24,
 ,,,,,b,cardiovascular,peripheral arterial disease,unsolved_with_drugs,cant_tell,rivaroxaban,0.15,
 ,,,,,b,psychiatry,attention deficit-hyperactivity disorder,solved_by_one_drug,,lisdexamfetamine,0.529,
 ,,,,,b,psychiatry,bipolar disorder,unsolved_with_drugs,several_targets,risperidone,0.37,
 ,,,,,b,psychiatry,schizophrenia,unsolved_with_drugs,cant_tell,quetiapine,0.3,
 ,,,,,b,psychiatry,generalized anxiety disorder,unsolved_with_drugs,different_patients,duloxetine,0.27,
 ,,,,,b,psychiatry,social phobia,unsolved_with_drugs,cant_tell,paroxetine,0.266,
+,,,,,b,psychiatry,panic disorder,unsolved_with_drugs,cant_tell,paroxetine,0.26,
 ,,,,,b,psychiatry,insomnia,unsolved_with_drugs,cant_tell,lemborexant,0.242,
 ,,,,,b,psychiatry,major depressive disorder,unsolved_with_drugs,different_patients,quetiapine,0.197,0.2
 ,,,,,b,psychiatry,obsessive-compulsive disorder,unsolved_with_drugs,cant_tell,fluvoxamine,0.14,
@@ -157,9 +158,12 @@ The cause,mendelian_gene_unknown,dalys,Solved,0.0,a,,,,,,,
 ,,,,,b,urology,benign prostatic hyperplasia,unsolved_with_drugs,cant_tell,alfuzosin,0.138,
 ,,,,,b,other,gout,solved_by_one_drug,,febuxostat,0.86,
 ,,,,,b,other,osteoporosis,solved_by_one_drug,,abaloparatide,0.86,
+,,,,,b,other,fibrodysplasia ossificans progressiva,solved_by_one_drug,,zilurgisertib,0.81,
 ,,,,,b,other,uterine corpus leiomyoma,solved_by_one_drug,,elagolix,0.712,
 ,,,,,b,other,atopic eczema,solved_by_one_drug,,upadacitinib,0.634,
 ,,,,,b,other,chronic kidney disease,solved_by_stacking,cant_tell,dapagliflozin,0.39,0.6
 ,,,,,b,other,diabetic kidney disease,solved_by_stacking,cant_tell,canagliflozin,0.3,0.518
+,,,,,b,other,prurigo nodularis,unsolved_with_drugs,cant_tell,dupilumab,0.398,
 ,,,,,b,other,acne,unsolved_with_drugs,cant_tell,norgestimate + ethinyl estradiol,,0.283
 ,,,,,b,other,osteoarthritis,unsolved_with_drugs,cant_tell,meloxicam,0.139,
+,,,,,b,other,nephrotic syndrome,unsolved_with_drugs,cant_tell,obinutuzumab,0.133,
