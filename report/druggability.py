@@ -21,7 +21,10 @@ the program is for. numbers.json also holds the Mendelian diseases with one know
 by mechanism. The mechanism figure: the share of the Mendelian diseases with their gene found that a drug program,
 and an FDA-approved drug, has reached (the disease or a subtype), by how the disease's genes act (disease_mechanism),
 with Wilson 95% intervals. diseases.csv also holds what a drug must do in each disease (disease_need: block, restore
-inside the cell, replace a secreted protein, or not established).
+inside the cell, replace a secreted protein, or not established). numbers.json gaps holds what new modalities have
+not reached: the disease genes that are drug targets by what a drug must do to them and by pocket, which way drugs
+move their targets, and the modalities aimed at intracellular loss-of-function genes over time; approved_target_areas
+holds how many disease areas each approved drug's target is approved in.
 Family and location are read
 from UniProt alone, and LOEUF from population variation, never from whether a drug exists.
 """
@@ -49,6 +52,7 @@ from report.disease_burden import dalys_of, distinct_of, distinct_terms
 from report.engaged_modes import engaged_modes
 from report.figures import styled
 from report.gene_discovery import GENE_FOUND, table, wilson
+from report.section3 import DECREASE, INCREASE
 
 OUT = os.path.join(frame.REPO, "report", "output", "druggability")
 # WHO Global Health Estimates 2023, DALYs by cause and World Bank income group (both sexes, all ages, 2023), the
@@ -85,6 +89,15 @@ TARGETS_SQL = """SELECT DISTINCT mt.moiety_id, t.ensembl_id FROM preclin.moiety_
                  JOIN preclin.moiety m USING (moiety_id) JOIN public.targets t ON t.id = mt.target_id
                  WHERE mt.is_primary AND m.target_kind = 'human_protein'"""
 PROGRAM_MOIETIES_SQL = "SELECT DISTINCT moiety_id FROM preclin.dev_program"
+# Each primary target of a drug approved for a program's disease or a subtype of it, with that disease's area; a
+# disease in the catch-all area 'other' counts towards no area
+APPROVED_AREAS_SQL = """SELECT DISTINCT t.symbol, p.mondo_id, b.bio_area FROM preclin.dev_program p
+                        JOIN preclin.dev_program_approval a USING (program_id)
+                        JOIN preclin.moiety_target mt USING (moiety_id) JOIN preclin.moiety m USING (moiety_id)
+                        JOIN public.targets t ON t.id = mt.target_id
+                        JOIN preclin.mondo_bio_area b ON b.mondo_id = p.mondo_id
+                        WHERE a.approved = 'yes' AND a.relation IN ('same_disease', 'subtype_or_subpopulation')
+                          AND mt.is_primary AND m.target_kind = 'human_protein' AND b.bio_area <> 'other'"""
 MECHANISM_SQL = "SELECT ensembl_id, mondo_id, risk_mechanism FROM preclin.gene_disease_mechanism"
 HGNC_SQL = "SELECT symbol, ensembl_id FROM preclin.hgnc_gene WHERE ensembl_id IS NOT NULL"
 # Gene2Phenotype's curated molecular mechanism of each gene-disease pair, the external check on the LLM's labels
@@ -181,9 +194,10 @@ def genes() -> pd.DataFrame:
     disease (a Mendelian disease with its gene found, or a cancer as an IntOGen driver) and how its disease-causing
     mutations act (disease_mechanism over its Mendelian diseases and its driver role, an oncogene counting as gain of
     function and a tumour suppressor as loss; empty when it causes none or none is established); and whether it is a
-    primary target of any drug program, and of a drug approved for any of its programs' diseases. A Mendelian gene
-    carries the DALYs of its diseases (gene_dalys) and their band; a cancer driver that causes no Mendelian disease has
-    none, since a cancer's burden is not its drivers' to split."""
+    primary target of any drug program, and of a drug approved for any of its programs' diseases; and what a drug must
+    do to it (disease_need from its mechanism and whether its protein is secreted). A Mendelian gene carries the DALYs
+    of its diseases (gene_dalys) and their band; a cancer driver that causes no Mendelian disease has none, since a
+    cancer's burden is not its drivers' to split."""
     g = frame.query(CLASS_SQL).merge(frame.query(CONSTRAINT_SQL), on="ensembl_id", how="left")
     g = g.merge(frame.query(DRIVER_SQL), on="symbol", how="left")
     pairs = frame.query(PAIRS_SQL, (list(CLASSES),)).merge(frame.query(HGNC_SQL), on="symbol")
@@ -203,8 +217,9 @@ def genes() -> pd.DataFrame:
                  approved_target=g.ensembl_id.isin(of(APPROVED_MOIETIES_SQL)))
     acts = [{m for m in (mm, DRIVER_MECHANISM.get(r)) if isinstance(m, str)}
             for mm, r in zip(g.mendelian_mechanism, g.driver_role)]
-    return g.assign(disease_gene=g.mendelian | g.driver,
-                    mechanism=[disease_mechanism(a) if a else "unknown" for a in acts])
+    mechanism = [disease_mechanism(a) if a else "unknown" for a in acts]
+    return g.assign(disease_gene=g.mendelian | g.driver, mechanism=mechanism,
+                    need=[disease_need(m, loc == "secreted") for m, loc in zip(mechanism, g.location)])
 
 
 def programs(g: pd.DataFrame) -> pd.DataFrame:
@@ -580,14 +595,27 @@ MODALITY_ROWS = [("Binding pocket (AlphaFold)", [("Highly druggable (0.8 or more
                                                   ("Loss of function", "mechanism", "loss_of_function")])]
 
 
+def drug_direction(actions: set[str]) -> str:
+    """Which way a drug moves its primary targets: lowers when every action lowers activity (report.section3
+    DECREASE), raises when every action raises it (INCREASE), and mixed otherwise (both ways, or an action that does
+    neither)."""
+    if actions and actions <= DECREASE:
+        return "lowers"
+    if actions and actions <= INCREASE:
+        return "raises"
+    return "mixed"
+
+
 def drugs(g: pd.DataFrame) -> pd.DataFrame:
     """Every drug with a human protein target and a trial: its modality group (MODALITY_GROUPS, a small molecule that
-    degrades its primary target counted as a degrader), the year of its first trial, and the family, location, pocket
-    and mechanism of its primary targets (the one they share, multiple when they differ)."""
+    degrades its primary target counted as a degrader), which way it moves its primary targets (drug_direction), the
+    year of its first trial, and the family, location, pocket and mechanism of its primary targets (the one they share,
+    multiple when they differ)."""
     t = frame.query(DRUGS_SQL).merge(g[["ensembl_id", "family", "location", "pocket", "mechanism"]], on="ensembl_id")
     one = lambda x: x.iat[0] if x.nunique() == 1 else "multiple"
     d = t.groupby("moiety_id").agg(modality=("modality", "first"),
                                    degrades=("action", lambda a: a.eq("degrader").any()),
+                                   direction=("action", lambda a: drug_direction(set(a.dropna()))),
                                    first_trial=("first_trial", "min"), family=("family", one),
                                    location=("location", one), pocket=("pocket", one), mechanism=("mechanism", one))
     group = d.modality.map(MODALITY_GROUPS).fillna("other")
@@ -680,6 +708,39 @@ def modality_figure(dr: pd.DataFrame) -> None:
     journal.save(fig, os.path.join(OUT, "modalities"), modality_panels(a, b, c, dr))
 
 
+# Bands of a drug's first trial year for the modality trend of drugs against intracellular loss-of-function genes
+ERAS = [(1900, 2007, "before_2008"), (2008, 2013, "2008_2013"), (2014, 2019, "2014_2019"), (2020, 2100, "2020_on")]
+
+
+def gaps(g: pd.DataFrame, dr: pd.DataFrame) -> dict:
+    """What new modalities have and have not reached, over the genes that cause disease (g, genes()) and every drug
+    (dr, drugs()): the share of disease genes that are targets of any program, and of an approved drug, by what a drug
+    must do to them (need) and by pocket band; which way the drugs first trialled from 2008 to 2019 move their targets;
+    and the modalities of the drugs against intracellular loss-of-function genes by era of first trial (ERAS)."""
+    z = g[g.disease_gene]
+    cover = lambda col: z.groupby(col).agg(genes=("target", "size"), target=("target", "mean"),
+                                          approved_target=("approved_target", "mean")).to_dict(orient="index")
+    window = dr[dr.year.between(2008, 2019)]
+    inside = dr[dr.mechanism.eq("loss_of_function") & dr.location.eq("intracellular")].dropna(subset=["year"])
+    era = lambda y: next(name for lo, hi, name in ERAS if lo <= y <= hi)
+    return {"disease_genes": int(len(z)), "target": float(z.target.mean()),
+            "approved_target": float(z.approved_target.mean()), "by_need": cover("need"), "by_pocket": cover("pocket"),
+            "drug_direction_2008_2019": {"drugs": int(len(window)),
+                                         **window.direction.value_counts(normalize=True).round(4).to_dict()},
+            "restore_inside_modalities": {e: x.group.value_counts().to_dict()
+                                          for e, x in inside.groupby(inside.year.map(era))}}
+
+
+def approved_areas(a: pd.DataFrame) -> dict:
+    """How many disease areas each target of an approved drug is approved in (a, APPROVED_AREAS_SQL): the number of
+    targets by count of areas, and the five targets approved in the most areas with their diseases."""
+    per = a.groupby("symbol").agg(areas=("bio_area", "nunique"), diseases=("mondo_id", "nunique"))
+    top = per.sort_values(["areas", "diseases"], ascending=False).head(5)
+    return {"targets": int(len(per)), "by_areas": per.areas.value_counts().sort_index().to_dict(),
+            "single_area_share": float(per.areas.eq(1).mean()),
+            "most": {sym: {"areas": int(r.areas), "diseases": int(r.diseases)} for sym, r in top.iterrows()}}
+
+
 def main() -> None:
     os.makedirs(OUT, exist_ok=True)
     g = genes()
@@ -717,10 +778,12 @@ def main() -> None:
                                            ("30_plus", g.driver & g.max_sample_share.ge(0.3)))}
     n["within_area"] = within_area(s, np.random.default_rng(SEED))
     n["g2p"] = g2p_agreement()
-    with open(os.path.join(OUT, "numbers.json"), "w") as f:
-        json.dump(n, f, indent=1)
     dr = drugs(g)
     dr.to_csv(os.path.join(OUT, "drugs.csv"), index=False)
+    n["gaps"] = gaps(g, dr)
+    n["approved_target_areas"] = approved_areas(frame.query(APPROVED_AREAS_SQL))
+    with open(os.path.join(OUT, "numbers.json"), "w") as f:
+        json.dump(n, f, indent=1)
     figure(g, s)
     mechanism_figure(d)
     modality_figure(dr)
