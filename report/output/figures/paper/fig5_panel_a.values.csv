@@ -1,4 +1,14 @@
 group,class,measure,status,value,panel
+All diseases,all,dalys,Never tried,335.51696907462343,a
+All diseases,all,dalys,"Tried, none approved",335.0322102304073,a
+All diseases,all,dalys,"Approved, not judged",521.0686042732984,a
+All diseases,all,dalys,"Approved, not solved",492.8621316633928,a
+All diseases,all,dalys,Solved,493.3322512817234,a
+All diseases,all,diseases,Never tried,12986.0,a
+All diseases,all,diseases,"Tried, none approved",1044.0,a
+All diseases,all,diseases,"Approved, not judged",512.0,a
+All diseases,all,diseases,"Approved, not solved",174.0,a
+All diseases,all,diseases,Solved,134.0,a
 Choosing the target,complex,diseases,Never tried,323.0,a
 Choosing the target,complex,diseases,"Tried, none approved",90.0,a
 Choosing the target,complex,diseases,"Approved, not judged",37.0,a
@@ -89,13 +99,3 @@ The cause,mendelian_gene_unknown,dalys,"Tried, none approved",0.0406274597834528
 The cause,mendelian_gene_unknown,dalys,"Approved, not judged",0.015312104742074407,a
 The cause,mendelian_gene_unknown,dalys,"Approved, not solved",0.0,a
 The cause,mendelian_gene_unknown,dalys,Solved,0.0,a
-All diseases,all,diseases,Never tried,12986.0,a
-All diseases,all,diseases,"Tried, none approved",1044.0,a
-All diseases,all,diseases,"Approved, not judged",512.0,a
-All diseases,all,diseases,"Approved, not solved",174.0,a
-All diseases,all,diseases,Solved,134.0,a
-All diseases,all,dalys,Never tried,335.51696907462343,a
-All diseases,all,dalys,"Tried, none approved",335.0322102304073,a
-All diseases,all,dalys,"Approved, not judged",521.0686042732984,a
-All diseases,all,dalys,"Approved, not solved",492.8621316633928,a
-All diseases,all,dalys,Solved,493.3322512817234,a
