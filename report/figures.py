@@ -154,25 +154,45 @@ CLASS_ROWS = {c: CLASS_NAMES[c] for c in CLASS_NAMES  # classes with at least 50
                        "cancer", "infectious")}
 
 
+def subcause_stops() -> pd.DataFrame:
+    """The stops of report.stop_causes programs.csv in the window that the figures show, each with the part of its
+    cause it falls in (its subcause, or LIKELY_ONLY) and whether that subcause is only likely."""
+    n = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))
+    d = pd.read_csv(os.path.join(OUT, "stop_causes", "programs.csv"))
+    d = d[pd.to_datetime(d.phase_entry).dt.year.between(n["window"]["from"], n["window"]["to"]) & d.shown.notna()]
+    return d.assign(part=d.subcause.where(d.cause.eq(d.shown), LIKELY_ONLY),
+                    likely=d.get("subcause_support", pd.Series(index=d.index, dtype=object)).eq("likely"))
+
+
+def subcause_orders(d: pd.DataFrame, causes) -> dict[str, list[str]]:
+    """The parts of each cause in the order they are listed: named subcauses by size, then the unnamed ones. A part
+    no stop of the cause has is left out."""
+    orders = {}
+    for c in causes:
+        share = d[d.shown.eq(c)].part.value_counts()
+        if c == "efficacy":
+            order = [*EFFICACY_PARTS, LIKELY_ONLY]
+        else:
+            named = [x for x in BREAKDOWN[c] if x not in ("other_stated", "not_stated")]
+            order = sorted(named, key=lambda x: -share.get(x, 0)) + ["other_stated", "not_stated", LIKELY_ONLY]
+        orders[c] = [x for x in order if share.get(x, 0)]
+    return orders
+
+
+# Every part of a cause by its name in the figures and tables
+PART_NAMES = {**SUBCAUSE_NAMES, **{k: v[1] for k, v in SUBCAUSE_LABELS.items()}, "not_attributed": "Not attributed",
+              LIKELY_ONLY: "Cause likely, not sourced"}
+
+
 @styled
 def stop_causes_by_phase():
     """Why Phase 1, 2 and 3 programs stop: each phase's stops by cause (sourced or likely), then each cause's stops by
     subcause in one panel per phase (for efficacy, what the evidence shows about target engagement), solid where the
     text or a source states the subcause and pale where the search finds it only likely. Every panel sums to its
     segment of the cause bar."""
-    n = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))
-    d = pd.read_csv(os.path.join(OUT, "stop_causes", "programs.csv"))
-    d = d[pd.to_datetime(d.phase_entry).dt.year.between(n["window"]["from"], n["window"]["to"]) & d.shown.notna()]
-    d = d.assign(part=d.subcause.where(d.cause.eq(d.shown), LIKELY_ONLY),
-                 likely=d.get("subcause_support", pd.Series(index=d.index, dtype=object)).eq("likely"))
-    orders = {"efficacy": [x for x in [*EFFICACY_PARTS, LIKELY_ONLY] if d[d.shown.eq("efficacy")].part.eq(x).any()]}
-    for c in BROKEN_DOWN[1:]:
-        share = d[d.shown.eq(c)].part.value_counts()
-        named = [x for x in BREAKDOWN[c] if x not in ("other_stated", "not_stated")]
-        orders[c] = [x for x in sorted(named, key=lambda x: -share.get(x, 0)) + ["other_stated", "not_stated", LIKELY_ONLY]
-                     if share.get(x, 0)]  # a subcause no stop of the cause has is left out
-    names = {**SUBCAUSE_NAMES, **{k: v[1] for k, v in SUBCAUSE_LABELS.items()}, "not_attributed": "Not attributed",
-             LIKELY_ONLY: "Cause likely, not sourced"}
+    d = subcause_stops()
+    orders = subcause_orders(d, BROKEN_DOWN)
+    names = PART_NAMES
     sizes = [len(orders[c]) for c in BROKEN_DOWN]
     fig = plt.figure(figsize=(journal.DOUBLE, min(1.2 + 0.13 * sum(sizes) + 0.32 * len(BROKEN_DOWN), journal.MAX_HEIGHT)),
                      layout="constrained")
