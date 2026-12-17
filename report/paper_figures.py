@@ -815,13 +815,54 @@ STEP_NAMES = {"Inherited, gene not yet found": "The cause", "Target known": "Tar
               "Target in a tumour or pathogen: resistance (cancer) or access (infection)": "Target in a tumour or pathogen"}
 
 
+# Fig. 5a's segments of a bar, in the order drawn: (label, family_status, part of it, colour, hatched). An approved
+# disease is split by whether the effect of its approved drugs could be judged (report.disease_landscape
+# family_judged): judged and short of the goal, or not judged, which is drawn hatched as the unknown is elsewhere.
+REMAINING_STATUS = [("Never tried", "never_tried", "all", journal.LIGHT, False),
+                    ("Tried, none approved", "tried_not_approved", "all", journal.NEUTRAL, False),
+                    ("Approved, not judged", "approved", "not_judged", journal.SKY, True),
+                    ("Approved, not solved", "approved", "judged", journal.SKY, False),
+                    ("Solved", "solved", "all", journal.BLUE, False)]
+LANDSCAPE_MEASURES = ["diseases", "dalys", "diseases_judged", "dalys_judged"]
+
+
 def landscape_status() -> pd.DataFrame:
     """Distinct diseases (report.disease_landscape terms.csv) and DALYs (report.disease_burden status.csv) of every
-    class and status."""
+    class and status, and the part of each in diseases with a judged outcome (diseases_judged, dalys_judged)."""
     t = pd.read_csv(os.path.join(OUT, "disease_landscape", "terms.csv"))
-    counts = t[t.distinct].groupby(["genetics", "family_status"]).size().rename("diseases").reset_index()
-    st = pd.read_csv(os.path.join(OUT, "disease_burden", "status.csv")).drop(columns="diseases")
+    counts = (t[t.distinct].groupby(["genetics", "family_status"])
+              .agg(diseases=("mondo_id", "size"), diseases_judged=("family_judged", "sum")).reset_index())
+    st = pd.read_csv(os.path.join(OUT, "disease_burden", "status.csv")).drop(columns=["diseases", "diseases_judged"])
     return st.merge(counts, on=["genetics", "family_status"], how="outer").fillna(0)
+
+
+def remaining_segments(by: pd.DataFrame, col: str) -> list[tuple[str, float, str, bool]]:
+    """The REMAINING_STATUS segments of one bar, from by (LANDSCAPE_MEASURES indexed by family_status): each
+    (label, size in col's units, colour, hatched)."""
+    out = []
+    for label, status, part, color, hatched in REMAINING_STATUS:
+        whole, judged = float(by[col].get(status, 0)), float(by[f"{col}_judged"].get(status, 0))
+        out.append((label, {"all": whole, "judged": judged, "not_judged": whole - judged}[part], color, hatched))
+    return out
+
+
+def remaining_bar(ax, y: float, segments, scale: float, labelled, height: float = 0.7, gap: float = 0.0,
+                  hatch: str = "////") -> float:
+    """One stacked bar of segments at y, each drawn at its size over scale and labelled with its share of the bar
+    where labelled(width, share) allows, with a white line gap points wide between segments; returns the bar's right
+    end."""
+    total, left = sum(w for _, w, _, _ in segments), 0.0
+    for _, w, color, hatched in segments:
+        bar = ax.barh(y, w / scale, left=left, height=height, color=color, hatch=hatch if hatched else None,
+                      edgecolor="white" if hatched or gap else color, linewidth=gap)[0]
+        if labelled(w / scale, w / total):
+            text = ax.text(left + w / scale / 2, y, f"{w / total:.0%}", ha="center", va="center",
+                           fontsize=journal.FLOOR, color="white" if color == journal.BLUE else journal.INK,
+                           bbox=dict(boxstyle="square,pad=0.1", fc=color, ec="none") if hatched else None)
+            if hatched:  # the label's ground hides the hatching behind it and stays within the bar
+                text.get_bbox_patch().set(clip_path=bar, clip_on=True)
+        left += w / scale
+    return left
 
 
 def tried_label(by: pd.DataFrame) -> str:
@@ -831,33 +872,32 @@ def tried_label(by: pd.DataFrame) -> str:
     return f" · {share:.1%} tried" if share < 0.1 else f" · {share:.0%} tried"
 
 
-def remaining_panel(a, b) -> pd.DataFrame:
+def remaining_panel(a, b, all_a=None, all_b=None) -> pd.DataFrame:
     """Every class of disease as a row under the BOTTLENECKS group that limits it, groups and the classes within them
     in order of burden: its distinct human diseases (a) and the DALYs placed on them (b), each bar split by how far
-    drugs have got (figures.MAP_STATUS), with the total at right and, for diseases, the share ever tested
-    (landscape_status)."""
+    drugs have got (REMAINING_STATUS), with the total at right and, for diseases, the share ever tested
+    (landscape_status). With all_a and all_b, every class together is drawn above as one bar of shares in each, as
+    long as the longest bar below it, every segment of at least 5% labelled."""
     st = landscape_status()
     burden = st.groupby("genetics").dalys.sum()
     groups = sorted(BOTTLENECKS, key=lambda g: -burden.reindex(list(g[2])).sum())
+    halves = ((a, all_a, "diseases", 1, 400, 70), (b, all_b, "dalys", 1e6, 60, 12))
     values, ticks, labels, y = [], [], [], 0.0
+    longest = {col: 0.0 for _, _, col, *_ in halves}
     for name, _, gs in groups:
         a.text(-0.02, y, STEP_NAMES[name], transform=a.get_yaxis_transform(), ha="right", va="center",
                fontweight="bold")
         y -= 1
         for g in sorted(gs, key=lambda g: -burden.get(g, 0)):
-            by = st[st.genetics.eq(g)].groupby("family_status")[["diseases", "dalys"]].sum()
-            for ax, col, scale, floor, pad in ((a, "diseases", 1, 400, 70), (b, "dalys", 1e6, 60, 12)):
-                total, left = float(by[col].sum()) / scale, 0.0
-                for label, statuses, color in figures.MAP_STATUS:
-                    w = float(by.reindex(list(statuses))[col].fillna(0).sum()) / scale
-                    ax.barh(y, w, left=left, height=0.7, color=color, linewidth=0)
-                    if w >= floor and w / total >= 0.15:
-                        ax.text(left + w / 2, y, f"{w / total:.0%}", ha="center", va="center", fontsize=journal.FLOOR,
-                                color="white" if color == journal.BLUE else journal.INK)
-                    values.append({"group": STEP_NAMES[name], "class": g, "measure": col, "status": label, "value": w})
-                    left += w
-                ax.text(left + pad, y, f"{total:,.0f}" + (tried_label(by) if col == "diseases" else ""), va="center",
+            by = st[st.genetics.eq(g)].groupby("family_status")[LANDSCAPE_MEASURES].sum()
+            for ax, _, col, scale, floor, pad in halves:
+                segments = remaining_segments(by, col)
+                end = remaining_bar(ax, y, segments, scale, lambda w, share, floor=floor: w >= floor and share >= 0.15)
+                ax.text(end + pad, y, f"{end:,.0f}" + (tried_label(by) if col == "diseases" else ""), va="center",
                         fontsize=journal.FLOOR)
+                values += [{"group": STEP_NAMES[name], "class": g, "measure": col, "status": label, "value": w / scale}
+                           for label, w, _, _ in segments]
+                longest[col] = max(longest[col], end)
             ticks.append(y)
             labels.append(figures.CLASS_NAMES[g])
             y -= 1
@@ -871,8 +911,27 @@ def remaining_panel(a, b) -> pd.DataFrame:
     b.set_xlabel("Disease burden, million DALYs (2023)")
     for ax in (a, b):
         bare_y(ax)
-    a.legend(handles=[matplotlib.patches.Patch(color=c, label=lab) for lab, _, c in figures.MAP_STATUS],
-             loc="upper left", bbox_to_anchor=(0, -0.1), ncols=4, fontsize=journal.FLOOR, handlelength=1.0)
+    if all_a is not None:
+        by = st.groupby("family_status")[LANDSCAPE_MEASURES].sum()
+        for ax, top, col, scale, _, pad in halves:
+            segments = remaining_segments(by, col)
+            total = sum(w for _, w, _, _ in segments)
+            unit = total / longest[col]  # the bar of shares ends where the longest bar below it does
+            end = remaining_bar(top, 0, segments, unit, lambda w, share: share >= 0.05)
+            top.text(end + pad, 0, f"{total / scale:,.0f}" + (tried_label(by) if col == "diseases" else ""),
+                     va="center", fontsize=journal.FLOOR)
+            top.set_xlim(ax.get_xlim())
+            top.set_ylim(-0.5, 0.5)
+            top.axis("off")
+            values += [{"group": "All diseases", "class": "all", "measure": col, "status": label, "value": w / scale}
+                       for label, w, _, _ in segments]
+        all_a.text(-0.02, 0, "All diseases", transform=all_a.get_yaxis_transform(), ha="right", va="center",
+                   fontweight="bold")
+    a.legend(handles=[matplotlib.patches.Patch(facecolor=c, hatch="////" if h else None,
+                                               edgecolor="white" if h else c, linewidth=0, label=lab)
+                      for lab, _, _, c, h in REMAINING_STATUS],
+             loc="upper left", bbox_to_anchor=(0, -0.1), ncols=5, fontsize=journal.FLOOR, handlelength=1.0,
+             columnspacing=1.2)
     return pd.DataFrame(values)
 
 
@@ -1053,19 +1112,120 @@ def goal_panel(axes, invader: bool) -> pd.DataFrame:
 
 @styled
 def fig5():
-    """What remains: (a) every class of disease under the step that limits it, by distinct diseases and by burden, split
-    by how far drugs have got (remaining_panel); (b) how far the best single drug and the best combination bring each
+    """What remains: (a) all diseases together and every class of disease under the step that limits it, by distinct
+    diseases and by burden, split by how far drugs have got, an approved disease by whether the effect of its drugs
+    could be judged (remaining_panel); (b) how far the best single drug and the best combination bring each
     disease that has drugs on three or more pathways, outside cancer and infection (goal_panel)."""
     fig = main_figure(170)
-    a1 = place(fig, 46, 3, 73, 38)
-    a2 = place(fig, 123, 3, 55, 38, sharey=a1)
+    all1, all2 = place(fig, 46, 3, 73, 2.6), place(fig, 123, 3, 55, 2.6)  # every class together, above the classes
+    a1 = place(fig, 46, 7, 73, 34)
+    a2 = place(fig, 123, 7, 55, 34, sharey=a1)
     b1 = place(fig, 46, 67, 22, 92)
     b2 = place(fig, 134, 67, 22, 92)
-    parts = {"a": remaining_panel(a1, a2), "b": goal_panel([b1, b2], invader=False)}
+    parts = {"a": remaining_panel(a1, a2, all1, all2), "b": goal_panel([b1, b2], invader=False)}
     legend_below(a1, 8)
     a2.tick_params(axis="y", labelleft=False)  # the rows are named once, left of a's first half
-    journal.letters(fig, {"a": [a1, a2], "b": [b1, b2]})
+    journal.letters(fig, {"a": [all1, all2, a1, a2], "b": [b1, b2]})
     save(fig, 5, parts)
+
+
+def tried_share(by: pd.DataFrame) -> str:
+    """The share of distinct diseases ever tested, to one decimal below 10%."""
+    share = 1 - by.diseases.get("never_tried", 0) / by.diseases.sum()
+    return f"{share:.1%}" if share < 0.1 else f"{share:.0%}"
+
+
+# fig5_panel_a's layout, mm from the figure's left edge: group names, class names, the right edges of the two columns
+# of numbers, and the bars; and the depth of a row
+LANDSCAPE_COLUMNS = {"group": 2.0, "class": 5.0, "diseases": 66.0, "tried": 80.0, "bars": 85.0, "bars_width": 84.0}
+LANDSCAPE_ROW = 3.9
+
+
+@styled
+def fig5_panel_a():
+    """Fig. 5 as its panel a alone, for a main figure whose panel b moves to Extended Data, drawn as a table: all
+    diseases together as a bar of shares by burden and one by number, then every class of disease under the
+    BOTTLENECKS group that limits it, groups and classes in order of burden, each with its distinct diseases, the
+    share ever tried and a bar of the DALYs placed on it. Every bar is split by how far drugs have got
+    (REMAINING_STATUS)."""
+    st = landscape_status()
+    col, row = LANDSCAPE_COLUMNS, LANDSCAPE_ROW
+    burden = st.groupby("genetics").dalys.sum()
+    groups = sorted(BOTTLENECKS, key=lambda g: -burden.reindex(list(g[2])).sum())
+    rows = sum(1 + len(gs) for _, _, gs in groups) + 0.5 * (len(groups) - 1)
+    top_all, top_classes = 13.0, 13.0 + 3 * row + 3.0
+    fig = main_figure(top_classes + rows * row + 10)
+    width = fig.get_size_inches()[0] / journal.MM
+    everything = place(fig, col["bars"], top_all, col["bars_width"], 3 * row)
+    classes = place(fig, col["bars"], top_classes, col["bars_width"], rows * row)
+
+    def cell(ax, key: str, y: float, text: str, **kw):
+        """text in the column key of the table at the row y of ax, left-aligned for names and right-aligned for
+        numbers."""
+        x = matplotlib.transforms.blended_transform_factory(fig.transFigure, ax.transData)
+        ax.text(col[key] / width, y, text, transform=x, va="center", clip_on=False,
+                ha="left" if key in ("group", "class", "bars") else "right", **kw)
+
+    def labelled(mm_per_unit: float):
+        return lambda w, share: w * mm_per_unit >= 5.0
+
+    values = []
+    with plt.rc_context({"hatch.linewidth": 0.45}):
+        # all diseases together: a bar of shares by burden and one by number, as wide as the axes
+        by = st.groupby("family_status")[LANDSCAPE_MEASURES].sum()
+        cell(everything, "group", 0, "All diseases", fontweight="bold")
+        cell(everything, "diseases", 0, f"{by.diseases.sum():,.0f}")
+        cell(everything, "tried", 0, tried_share(by))
+        cell(everything, "bars", 0, f"{by.dalys.sum() / 1e6:,.0f} million DALYs", fontsize=journal.FLOOR)
+        for y, measure, name, scale in ((-1, "dalys", "Share of burden", 1e6), (-2, "diseases", "Share of diseases", 1)):
+            segments = remaining_segments(by, measure)
+            total = sum(w for _, w, _, _ in segments)
+            remaining_bar(everything, y, segments, total, labelled(col["bars_width"]), height=0.62, gap=0.4,
+                          hatch="//////")
+            cell(everything, "class", y, name)
+            values += [{"group": "All diseases", "class": "all", "measure": measure, "status": label,
+                        "value": w / scale} for label, w, _, _ in segments]
+        everything.set_xlim(0, 1)
+        everything.set_ylim(-2.5, 0.5)
+        everything.axis("off")
+        # every class under the step that limits it: its diseases, the share ever tried, and its burden as a bar
+        limit = 1.04 * burden.max() / 1e6
+        y = 0.0
+        for name, _, gs in groups:
+            by = st[st.genetics.isin(gs)].groupby("family_status")[LANDSCAPE_MEASURES].sum()
+            cell(classes, "group", y, STEP_NAMES[name], fontweight="bold")
+            cell(classes, "diseases", y, f"{by.diseases.sum():,.0f}")
+            cell(classes, "tried", y, tried_share(by))
+            cell(classes, "bars", y, f"{share_label(by.dalys.sum() / burden.sum())} of burden", fontsize=journal.FLOOR)
+            y -= 1
+            for g in sorted(gs, key=lambda g: -burden.get(g, 0)):
+                by = st[st.genetics.eq(g)].groupby("family_status")[LANDSCAPE_MEASURES].sum()
+                segments = remaining_segments(by, "dalys")
+                end = remaining_bar(classes, y, segments, 1e6, labelled(col["bars_width"] / limit), height=0.62,
+                                    gap=0.4, hatch="//////")
+                classes.text(end + limit * 0.012, y, f"{end:,.0f}", va="center", fontsize=journal.FLOOR)
+                cell(classes, "class", y, figures.CLASS_NAMES[g])
+                cell(classes, "diseases", y, f"{by.diseases.sum():,.0f}")
+                cell(classes, "tried", y, tried_share(by))
+                for measure, scale in (("diseases", 1), ("dalys", 1e6)):
+                    values += [{"group": STEP_NAMES[name], "class": g, "measure": measure, "status": label,
+                                "value": w / scale} for label, w, _, _ in remaining_segments(by, measure)]
+                y -= 1
+            y -= 0.5
+        classes.set_xlim(0, limit)
+        classes.set_ylim(-rows + 0.5, 0.5)
+        classes.set_yticks([])
+        classes.spines["left"].set_visible(False)
+        classes.set_xlabel("Disease burden, million DALYs (2023)")
+        cell(everything, "diseases", 1.15, "Distinct\ndiseases", fontsize=journal.FLOOR, linespacing=0.95)
+        cell(everything, "tried", 1.15, "Ever\ntried", fontsize=journal.FLOOR, linespacing=0.95)
+        fig.legend(handles=[matplotlib.patches.Patch(facecolor=c, hatch="//////" if h else None, edgecolor="white",
+                                                     linewidth=0, label=lab) for lab, _, _, c, h in REMAINING_STATUS],
+                   loc="upper left", bbox_to_anchor=(col["bars"] / width, 1 - 1.5 * journal.MM / fig.get_figheight()),
+                   ncols=3, fontsize=journal.FLOOR, handlelength=1.4, handleheight=0.9, columnspacing=1.6,
+                   borderaxespad=0, borderpad=0, labelspacing=0.35)
+        journal.letters(fig, {})
+        journal.save(fig, os.path.join(PAPER, "fig5_panel_a"), pd.DataFrame(values).assign(panel="a"))
 
 
 # Extended Data ------------------------------------------------------------------------------------------------------
@@ -1412,7 +1572,7 @@ def supplementary_data1() -> None:
 
 
 def main():
-    for draw in (fig1, fig2, fig3, fig4, fig5, table1, extended_data_fig1, extended_data_fig2, extended_data_fig3,
+    for draw in (fig1, fig2, fig3, fig4, fig5, fig5_panel_a, table1, extended_data_fig1, extended_data_fig2, extended_data_fig3,
                  extended_data_fig4, extended_data_fig5, extended_data_fig6, extended_data_fig7, extended_data_fig8,
                  extended_data_fig9, extended_data_fig10, supplementary_table5, supplementary_table6,
                  supplementary_data1):

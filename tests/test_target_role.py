@@ -52,13 +52,18 @@ def test_map_burden_gives_each_disease_its_share_of_its_cause():
     from report.disease_burden import by_status
     c = pd.DataFrame({"code": [1], "dalys": [100.0]})
     t = pd.DataFrame({"mondo_id": ["A", "B", "C", "D"], "genetics": ["monogenic", "monogenic", "complex", "complex"],
-                      "family_status": ["never_tried", "approved", "approved", "approved"], "code": [1, 1, 1, 0],
+                      "family_status": ["never_tried", "approved", "approved", "approved"],
+                      "family_judged": [False, False, True, True], "code": [1, 1, 1, 0],
                       "share": [0.05, 0.05, 0.9, None]})
 
     s = by_status(t, c).set_index(["genetics", "family_status"])
 
     assert s.dalys.round(6).to_dict() == {("complex", "approved"): 90.0, ("monogenic", "approved"): 5.0,
                                           ("monogenic", "never_tried"): 5.0}
+    assert s.dalys_judged.round(6).to_dict() == {("complex", "approved"): 90.0, ("monogenic", "approved"): 0.0,
+                                                 ("monogenic", "never_tried"): 0.0}
+    assert s.diseases_judged.to_dict() == {("complex", "approved"): 1, ("monogenic", "approved"): 0,
+                                           ("monogenic", "never_tried"): 0}
 
 
 def test_named_diseases_take_their_share_and_the_rest_is_spread_evenly(monkeypatch):
