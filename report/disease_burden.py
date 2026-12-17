@@ -24,7 +24,7 @@ counted once; an origin with no disease-wide record of its evidence has none.
 
 Writes report/output/disease_burden/: origins.csv (per origin: distinct diseases and their DALYs, tested and with an
 approval), status.csv (per genetics class and family_status: distinct diseases and
-DALYs), roles.csv (per genetics class: DALYs carried, programs weighted, the
+DALYs, and the part of each in diseases with a judged outcome, family_judged), roles.csv (per genetics class: DALYs carried, programs weighted, the
 DALY-weighted share of each target role, and the unweighted share for comparison), causes.csv (per GHE cause: DALYs,
 programs, the classes of its programs) and numbers.json.
 """
@@ -78,12 +78,15 @@ def weighted(p: pd.DataFrame, c: pd.DataFrame) -> pd.DataFrame:
 
 
 def by_status(t: pd.DataFrame, c: pd.DataFrame) -> pd.DataFrame:
-    """Distinct terms t (genetics, family_status, code, share): per genetics class and family_status, the distinct
-    diseases and the DALYs they carry, each its share of its cause's DALYs."""
+    """Distinct terms t (genetics, family_status, family_judged, code, share): per genetics class and family_status,
+    the distinct diseases and the DALYs they carry, each its share of its cause's DALYs, and the part of both in
+    diseases with a judged outcome (diseases_judged, dalys_judged)."""
     t = t[t.code.ne(NONE)].merge(c[["code", "dalys"]], on="code")
-    t = t.assign(weight=t.dalys * t.share)
-    return (t.groupby(["genetics", "family_status"]).agg(diseases=("mondo_id", "size"), dalys=("weight", "sum"))
-            .reset_index())
+    t = t.assign(weight=t.dalys * t.share, judged=t.family_judged.astype(bool))
+    t = t.assign(judged_weight=t.weight.where(t.judged, 0.0))
+    return (t.groupby(["genetics", "family_status"])
+            .agg(diseases=("mondo_id", "size"), dalys=("weight", "sum"), diseases_judged=("judged", "sum"),
+                 dalys_judged=("judged_weight", "sum")).reset_index())
 
 
 def distinct_terms() -> pd.DataFrame:

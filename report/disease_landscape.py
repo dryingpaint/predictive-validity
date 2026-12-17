@@ -54,7 +54,8 @@ Chromosomal: any other term under MONDO's chromosomal disorder or sex chromosome
 (CHROMOSOMAL_ROOTS), an aneuploidy, deletion or duplication of many genes at once, is chromosomal before any genetic
 rule applies; like a Mendelian disease, it folds only into an Orphanet-level disorder.
 Distinct diseases (distinct): a term that does not fold into an ancestor Orphanet places at the level of a single
-disorder, or for a common class into an ancestor of its own class, so subtypes fold into the disease they belong to; its family_status is the furthest status it or any subtype of its class reached.
+disorder, or for a common class into an ancestor of its own class, so subtypes fold into the disease they belong to; its family_status is the furthest status it or any subtype of its class reached,
+and its family_judged whether it or any such subtype has a judged single-drug outcome.
 
 Writes report/output/disease_landscape/: terms.csv (one row per term), counts.csv, programs.csv, drug_kinds.csv
 (programs and approvals by genetics and modality group or target role), genetic_drugs.csv (each disease with a defined
@@ -116,6 +117,7 @@ def targets(outcome: str, why: str | None) -> str | None:
 
 STATUS_RANK = {"never_tried": 0, "tried_not_approved": 1, "approved_not_judged": 2, "unsolved": 2,
                "solved_stacking": 3, "solved_one_drug": 3}
+JUDGED = ("solved_one_drug", "solved_stacking", "unsolved")  # statuses with a single-drug judgement
 COUNTED = ("chromosomal", "monogenic", "mendelian_heterogeneous", "mendelian_gene_unknown",
            "complex_with_monogenic_forms", "complex", "acquired", "cancer", "infectious")
 
@@ -126,7 +128,9 @@ def distinct(t: pd.DataFrame) -> pd.DataFrame:
     complex with monogenic forms, acquired) into ancestors of its own class only, Orphanet disorder or not, so a common
     disease never folds into a rare Mendelian entry above it; a term that folds into none is a
     distinct disease. family_status is the furthest status (STATUS_RANK) the term or any term folded into it reached,
-    so a disease whose subtype has an approved drug counts as approved."""
+    so a disease whose subtype has an approved drug counts as approved. family_judged is whether the term or any term
+    folded into it has a judged outcome (JUDGED), which splits the approved diseases into those whose approved drugs
+    were measured and fall short and those whose effect could not be judged."""
     cls = t.set_index("mondo_id").genetics
     ids = set(t.loc[t.genetics.isin(COUNTED), "mondo_id"])
     disorders = set(frame.query(SUBSET_SQL, ([DISORDER_SUBSET],)).mondo_id) & ids
@@ -140,8 +144,11 @@ def distinct(t: pd.DataFrame) -> pd.DataFrame:
     reached = anc.assign(r=anc.term.map(rank)).groupby("ancestor").r.max()
     best.loc[reached.index] = pd.concat([best.loc[reached.index], reached], axis=1).max(axis=1)
     by_rank = {0: "never_tried", 1: "tried_not_approved", 2: "approved", 3: "solved"}
+    judged = t.set_index("mondo_id").status.isin(JUDGED)
+    folded = anc.assign(j=anc.term.map(judged)).groupby("ancestor").j.any()
+    judged.loc[folded.index] = judged.loc[folded.index] | folded
     return t.assign(distinct=t.mondo_id.isin(ids - set(anc.term)),
-                    family_status=t.mondo_id.map(best).map(by_rank))
+                    family_status=t.mondo_id.map(best).map(by_rank), family_judged=t.mondo_id.map(judged))
 
 
 def drugs(t: pd.DataFrame) -> pd.DataFrame:
