@@ -154,29 +154,87 @@ CLASS_ROWS = {c: CLASS_NAMES[c] for c in CLASS_NAMES  # classes with at least 50
                        "cancer", "infectious")}
 
 
-@styled
-def stop_causes_by_phase():
-    """Why Phase 1, 2 and 3 programs stop: each phase's stops by cause (sourced or likely), then each cause's stops by
-    subcause in one panel per phase (for efficacy, what the evidence shows about target engagement), solid where the
-    text or a source states the subcause and pale where the search finds it only likely. Every panel sums to its
-    segment of the cause bar."""
+PHASE_COLUMNS = [(p, f"Phase {p}", (p,)) for p in (1, 2, 3)]  # the columns of a subcause panel: key, heading, phases
+
+
+def subcause_stops() -> pd.DataFrame:
+    """The stops of report.stop_causes programs.csv in the window that the figures show, each with the part of its
+    cause it falls in (its subcause, or LIKELY_ONLY) and whether that subcause is only likely."""
     n = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))
     d = pd.read_csv(os.path.join(OUT, "stop_causes", "programs.csv"))
     d = d[pd.to_datetime(d.phase_entry).dt.year.between(n["window"]["from"], n["window"]["to"]) & d.shown.notna()]
-    d = d.assign(part=d.subcause.where(d.cause.eq(d.shown), LIKELY_ONLY),
-                 likely=d.get("subcause_support", pd.Series(index=d.index, dtype=object)).eq("likely"))
-    orders = {"efficacy": [x for x in [*EFFICACY_PARTS, LIKELY_ONLY] if d[d.shown.eq("efficacy")].part.eq(x).any()]}
-    for c in BROKEN_DOWN[1:]:
+    return d.assign(part=d.subcause.where(d.cause.eq(d.shown), LIKELY_ONLY),
+                    likely=d.get("subcause_support", pd.Series(index=d.index, dtype=object)).eq("likely"))
+
+
+def subcause_orders(d: pd.DataFrame, causes) -> dict[str, list[str]]:
+    """The parts of each cause in the order its panel lists them: named subcauses by size, then the unnamed ones. A
+    part no stop of the cause has is left out."""
+    orders = {}
+    for c in causes:
         share = d[d.shown.eq(c)].part.value_counts()
-        named = [x for x in BREAKDOWN[c] if x not in ("other_stated", "not_stated")]
-        orders[c] = [x for x in sorted(named, key=lambda x: -share.get(x, 0)) + ["other_stated", "not_stated", LIKELY_ONLY]
-                     if share.get(x, 0)]  # a subcause no stop of the cause has is left out
+        if c == "efficacy":
+            order = [*EFFICACY_PARTS, LIKELY_ONLY]
+        else:
+            named = [x for x in BREAKDOWN[c] if x not in ("other_stated", "not_stated")]
+            order = sorted(named, key=lambda x: -share.get(x, 0)) + ["other_stated", "not_stated", LIKELY_ONLY]
+        orders[c] = [x for x in order if share.get(x, 0)]
+    return orders
+
+
+def subcause_heights(orders: dict[str, list[str]]) -> list[float]:
+    """The height in inches of each cause's row of subcause panels."""
+    return [0.13 * len(order) + 0.35 for order in orders.values()]
+
+
+def subcause_panels(fig, grid, first_row: int, d: pd.DataFrame, orders: dict[str, list[str]],
+                    columns=PHASE_COLUMNS) -> list[dict]:
+    """One row of panels per cause in orders, from first_row of grid, and one panel per column of phases: the stops
+    of the cause in those phases by part, solid where the text or a source states the subcause and pale where the
+    search finds it only likely, grey for the parts that name no subcause. Returns the plotted values."""
     names = {**SUBCAUSE_NAMES, **{k: v[1] for k, v in SUBCAUSE_LABELS.items()}, "not_attributed": "Not attributed",
              LIKELY_ONLY: "Cause likely, not sourced"}
-    sizes = [len(orders[c]) for c in BROKEN_DOWN]
-    fig = plt.figure(figsize=(journal.DOUBLE, min(1.2 + 0.13 * sum(sizes) + 0.32 * len(BROKEN_DOWN), journal.MAX_HEIGHT)),
+    values = []
+    for i, (cause, order) in enumerate(orders.items()):
+        for j, (key, heading, phases) in enumerate(columns):
+            g = d[d.shown.eq(cause) & d.phase.isin(phases)]
+            ax = fig.add_subplot(grid[first_row + i, j])
+            y = np.arange(len(order))[::-1]
+            for yi, x in zip(y, order):
+                part = g[g.part.eq(x)]
+                w, w_likely = len(part) / max(len(g), 1), part.likely.sum() / max(len(g), 1)
+                gray = x in (*GRAY_PARTS, LIKELY_ONLY)
+                ax.add_patch(matplotlib.patches.Rectangle((0, yi - 0.34), w - w_likely, 0.68, linewidth=0,
+                                                          facecolor=journal.LIGHT if gray else journal.CAUSES[cause]))
+                ax.add_patch(matplotlib.patches.Rectangle((w - w_likely, yi - 0.34), w_likely, 0.68, linewidth=0,
+                                                          facecolor=journal.CAUSES[cause], alpha=0.35))
+                ax.text(w + 0.02, yi, f"{w:.0%}  ({len(part):,})", va="center", fontsize=journal.FLOOR)
+                values.append({"phase": key, "cause": cause, "part": x, "programs": len(part), "share": w,
+                               "likely": int(part.likely.sum())})
+            ax.set_yticks(y, [names[x] for x in order] if j == 0 else [""] * len(order), fontsize=journal.FLOOR)
+            ax.set_xlim(0, 1.3)
+            ax.set_ylim(-0.6, len(order) - 0.4)
+            ax.tick_params(length=0)
+            ax.set_xticks([])
+            for side in ax.spines.values():
+                side.set_visible(False)
+            ax.text(0, len(order) - 0.3, (CAUSE_NAMES[cause] if j == 0 else "") + f"\n{heading} ({len(g):,})",
+                    va="bottom", fontsize=journal.FLOOR, fontweight="bold")
+    return values
+
+
+@styled
+def stop_causes_by_phase():
+    """Why Phase 1, 2 and 3 programs stop: each phase's stops by cause (sourced or likely), then each cause's stops by
+    subcause in one panel per phase (subcause_panels; for efficacy, what the evidence shows about target engagement).
+    Every panel sums to its segment of the cause bar."""
+    d = subcause_stops()
+    orders = subcause_orders(d, BROKEN_DOWN)
+    heights = subcause_heights(orders)
+    sizes = sum(len(order) for order in orders.values())
+    fig = plt.figure(figsize=(journal.DOUBLE, min(1.2 + 0.13 * sizes + 0.32 * len(orders), journal.MAX_HEIGHT)),
                      layout="constrained")
-    grid = fig.add_gridspec(1 + len(BROKEN_DOWN), 3, height_ratios=[0.13 * 10, *(0.13 * k + 0.35 for k in sizes)])
+    grid = fig.add_gridspec(1 + len(orders), 3, height_ratios=[0.13 * 10, *heights])
     ax = fig.add_subplot(grid[0, :])
     ax.set_xlim(0, 1)
     ax.set_ylim(-0.4, 3.0)
@@ -195,32 +253,7 @@ def stop_causes_by_phase():
                        for c, col in journal.CAUSES.items()],
               fontsize=journal.FLOOR, loc="upper left", handlelength=1.0, handleheight=1.0, columnspacing=1.2,
               ncol=3, bbox_to_anchor=(0, 0.2))
-    for i, cause in enumerate(BROKEN_DOWN):
-        order = orders[cause]
-        for j, phase in enumerate((1, 2, 3)):
-            g = d[d.shown.eq(cause) & d.phase.eq(phase)]
-            ax = fig.add_subplot(grid[1 + i, j])
-            y = np.arange(len(order))[::-1]
-            for yi, x in zip(y, order):
-                part = g[g.part.eq(x)]
-                w, w_likely = len(part) / max(len(g), 1), part.likely.sum() / max(len(g), 1)
-                gray = x in (*GRAY_PARTS, LIKELY_ONLY)
-                ax.add_patch(matplotlib.patches.Rectangle((0, yi - 0.34), w - w_likely, 0.68, linewidth=0,
-                                                          facecolor=journal.LIGHT if gray else journal.CAUSES[cause]))
-                ax.add_patch(matplotlib.patches.Rectangle((w - w_likely, yi - 0.34), w_likely, 0.68, linewidth=0,
-                                                          facecolor=journal.CAUSES[cause], alpha=0.35))
-                ax.text(w + 0.02, yi, f"{w:.0%}  ({len(part):,})", va="center", fontsize=journal.FLOOR)
-                values.append({"phase": phase, "cause": cause, "part": x, "programs": len(part), "share": w,
-                               "likely": int(part.likely.sum())})
-            ax.set_yticks(y, [names[x] for x in order] if j == 0 else [""] * len(order), fontsize=journal.FLOOR)
-            ax.set_xlim(0, 1.3)
-            ax.set_ylim(-0.6, len(order) - 0.4)
-            ax.tick_params(length=0)
-            ax.set_xticks([])
-            for side in ax.spines.values():
-                side.set_visible(False)
-            ax.text(0, len(order) - 0.3, (CAUSE_NAMES[cause] if j == 0 else "") + f"\nPhase {phase} ({len(g):,})",
-                    va="bottom", fontsize=journal.FLOOR, fontweight="bold")
+    values += subcause_panels(fig, grid, 1, d, orders)
     journal.save(fig, trend_values("stop_causes_by_phase"), pd.DataFrame(values))
 
 

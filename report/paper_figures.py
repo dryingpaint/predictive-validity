@@ -3,8 +3,8 @@
     python -m report.paper_figures
 
 Reads report/output/<step>/ (no database access) and writes fig1 to fig5 as PNG, SVG, PDF and the plotted values as
-CSV to report/output/figures/paper/, the Extended Data figures as extended_data_fig1 to extended_data_fig9, and
-Supplementary Tables 5 and 6 as CSV and Markdown. A figure fits one page with its legend: a main figure is at most
+CSV to report/output/figures/paper/, the Extended Data figures as extended_data_fig1 to extended_data_fig9,
+Supplementary Fig. 1 as supplementary_fig1, and Supplementary Tables 5 and 6 as CSV and Markdown. A figure fits one page with its legend: a main figure is at most
 MAIN_DEPTH mm deep, an Extended Data figure at most EXTENDED_DEPTH. Extended Data Table 1 is extended_data_table1.html beside them, drawn to PNG with
 
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars \
@@ -1313,6 +1313,25 @@ def extended_data_fig10():
     save(fig, 10, {"a": goal_panel(axes, invader=True)}, EXTENDED)
 
 
+SUPPLEMENTARY = "supplementary_fig"
+# Supplementary Fig. 1: the causes broken down (efficacy is Fig. 1b's failure modes) and the phases the text reports
+DETAILED_CAUSES = ("sponsor_decision", "positive_not_advanced", "safety", "operational")
+REPORTED_PHASES = [("1", "Phase 1", (1,)), ("2-3", "Phase 2 and 3", (2, 3))]
+
+
+@styled
+def supplementary_fig1():
+    """Each cause of a stop other than efficacy by its detailed reason, in Phase 1 and in Phase 2 and 3
+    (figures.subcause_panels)."""
+    d = figures.subcause_stops()
+    orders = figures.subcause_orders(d, DETAILED_CAUSES)
+    heights = figures.subcause_heights(orders)
+    fig = plt.figure(figsize=(journal.DOUBLE, sum(heights)), layout="constrained")
+    grid = fig.add_gridspec(len(orders), len(REPORTED_PHASES), height_ratios=heights)
+    journal.save(fig, os.path.join(PAPER, f"{SUPPLEMENTARY}1"),
+                 pd.DataFrame(figures.subcause_panels(fig, grid, 0, d, orders, REPORTED_PHASES)))
+
+
 # Supplementary Tables 5 and 6: the routes of report.target_origin ROUTES and its outcomes by their names in the paper
 ROUTE_NAMES = {"genetics": "Genetics, human or tumour", **figures.SHORT_NAMES}
 OUTCOME_NAMES = {"approved": "FDA approval", "mode_not_causal": "Stop, target never validated in the disease"}
@@ -1414,7 +1433,7 @@ def supplementary_data1() -> None:
 def main():
     for draw in (fig1, fig2, fig3, fig4, fig5, table1, extended_data_fig1, extended_data_fig2, extended_data_fig3,
                  extended_data_fig4, extended_data_fig5, extended_data_fig6, extended_data_fig7, extended_data_fig8,
-                 extended_data_fig9, extended_data_fig10, supplementary_table5, supplementary_table6,
+                 extended_data_fig9, extended_data_fig10, supplementary_fig1, supplementary_table5, supplementary_table6,
                  supplementary_data1):
         draw()
 
