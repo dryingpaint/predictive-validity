@@ -58,7 +58,6 @@ psoriasis-jak1-inhibitors,jak1-rat-monkey-tox,silent,haematological,dose-related
 rheumatoid-arthritis-anti-csf2-antibodies,mouse-gmcsf-null-pap,false_alarm,respiratory,GM-CSF-null mice predicted alveolar proteinosis; none in 2915 patients over 2.5 years
 rheumatoid-arthritis-syk-inhibitors,rat-aia-cia-mk8457,silent,immune,serious infections (16.3 per 100 patient-years one death) ended both trials; rat models flagged nothing
 schizophrenia-pde10a-inhibitors,rat-catalepsy-prolactin,stated_safe,cns,rat catalepsy predicted an EPS advantage over D2 antagonists; akathisia and dystonia at the clinical dose
-small-cell-lung-carcinoma-anti-pdcd1-antibodies,cyno-monkey-ro,silent,immune,fatal pneumonitis and immune-type skin pulmonary and neurologic events in SCLC; monkeys predicted none
 type-1-diabetes-mellitus-slc5a2-inhibitors,stz-rat,stated_safe,metabolic_endocrine_bone,"resolved to coder 2: the rat work with the same drug reported no ketone signal, a null on the exact endpoint; DKA 3-4x placebo in EASE"
 type-2-diabetes-mellitus-dpp4-inhibitors,cyno-repeat-dose-skin-tox,false_alarm,skin,monkey necrotic dermatosis never appeared in patients; PMDA calls it species-specific
 type-2-diabetes-mellitus-gcgr-antagonists,gcgr-ko-mouse,stated_safe,metabolic_endocrine_bone;liver;cardiovascular,knockout lean and steatosis-resistant; six months of LY2409021 raised liver fat weight and blood pressure; cardiovascular added after coder 2
@@ -113,3 +112,8 @@ type-2-diabetes-mellitus-slc5a2-inhibitors,slc5a2-lof-frg,stated_safe,other,"FRG
 ulcerative-colitis-s1pr1-agonists,dog-cv-telemetry-etrasimod,stated_safe,cardiovascular,dog CV safety pharmacology NOEL 350 mg/kg with no cardiovascular effect; UC patients' heart rate fell 7.2 bpm after the first 2 mg dose
 breast-cancer-pan-her-inhibitors,her2-amplified-breast-xenografts,stated_safe,gastrointestinal,discovery paper claimed sufficient animal safety windows; grade 3 diarrhoea was the DLT
 metabolic-dysfunction-associated-steatohepatitis-nr1h4-agonists,stam-amln-mouse-tropifexor,stated_safe,metabolic_endocrine_bone,"LDL rose and HDL fell in FLIGHT-FXR (LDL ratio 1.20 vs 0.97 at 200 ug); STAM mice showed plasma cholesterol falling, the opposite direction (retro contra, confirmed by checker)"
+chronic-obstructive-pulmonary-disease-cxcr2-antagonists,cyno-39wk-host-immunity,stated_safe,immune,more pneumonia and exacerbations on danirixin; the 39-week monkey study reported preserved host defence and no infection
+colorectal-cancer-anti-pdcd1-antibodies,cynomolgus-nivolumab-tox,silent,immune,fatal pneumonitis in patients; monkeys showed no immune-related events
+hyperlipidemia-anti-pcsk9-antibodies,pcsk9-variant-gene-score,false_alarm,metabolic_endocrine_bone,PCSK9 variants predicted more type 2 diabetes; the outcome trials showed no excess
+myasthenia-gravis-anti-fcgrt-antibodies,cyno-repeat-dose-tox,silent,gastrointestinal;other,fever and diarrhoea above placebo in the phase 3; monkeys showed no adverse events
+rheumatoid-arthritis-anti-il6-antibodies,cyno-repeat-dose-tox,silent,haematological;liver;metabolic_endocrine_bone,"falls in neutrophils and platelets, transaminase and lipid rises in patients; none reported in monkeys"

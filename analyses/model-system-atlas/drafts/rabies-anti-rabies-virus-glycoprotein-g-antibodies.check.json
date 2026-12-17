@@ -1,0 +1,232 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/rabies-anti-rabies-virus-glycoprotein-g-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "DOI resolves to Bakker 2005 (PMID 15994800), tier 1. Quote verbatim in abstract (abstract only). Opener, untested is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2007,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date, sponsor press release included)",
+   "note": "Status holds; quote verbatim in abstract (epub 2008-09-17). Crucell release of 2007-10-03 already reported phase 1 'provides the expected neutralizing activity' (biospace.com/crucell-n-v-presents-phase-i-results-rabies-antibody-cocktail-showing-safety-and-ability-to-protect). Year 2007. HRIG magnitude figures not seen.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status same stands; year 2007. Evidence rule 6: the earliest public date includes a sponsor press release. Crucell release of 2007-10-03, re-read, reports phase 1 'provides the expected neutralizing activity'."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "DOI resolves to Chao 2017 (PMID 29261658, published 2017-12-20), tier 1. Quote verbatim in abstract. Opener for the SYN023 track."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ding 2020 (PMID 33091433, epub 2020-10-19); quote verbatim in abstract. Retro holds: in-vitro data 2017 follow CL184 human titres. Year 2020 holds: NCT02956746 results (2019-02-27) carry only day 112 share; McClain phase 1 paper epub 2021-01-25."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Goudsmit 2006 (PMID 16479514, epub 2006-02-06); quote verbatim in abstract (abstract only). No human dose target stated in the abstract; untested, no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chao 2017 full text read. Quote verbatim. The paper says 'The optimal dose for future research will be determined based on a fine balance between potency and interference': it names no human dose."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF step 3: dose `same` on a target the model system never stated (the drafter's arithmetic); DRAFTER_BRIEF dose table row 1 (no stated exposure, occupancy or regimen target: untested)",
+   "note": "McClain 2021 quote verbatim in abstract. The 10- to 30-fold target is the drafter's ratio of 0.3 mg/kg to a hamster titre equivalence; neither Chao paper states a human dose or exposure. Propose untested, no_prediction.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Untested, no_prediction. Dose rule and table row 1: a target scores only when the model system stated it. The Chao papers give a hamster HRIG potency equivalence, no human dose or exposure; the 10- to 30-fold target is drafter arithmetic."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF step 3: dose `same` on a target the model system never stated (the drafter's arithmetic); DRAFTER_BRIEF dose table row 1",
+   "note": "Liu 2025 quote verbatim in abstract; registry NCT04644484 results posted 2023-04-21 (day 8: 4.346 vs 0.232) verified. Same derived target as entry 3; propose untested, no_prediction. Wound infiltration coded im.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Untested, no_prediction, as dose entry 3: dose rule and table row 1. The hamster papers state no human dose, exposure or margin; the titre-ratio target is the drafter's derivation. untested_reason set on the draft entry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Goudsmit 2006 quote verbatim in abstract. NCT00656097, NCT00708084, NCT01228383 all enrol healthy volunteers, safety primary, no results posted. No exposed-patient trial of CL184 found; untested, not_measured stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chao 2017 quote verbatim; full text confirms 0.03 mg/kg matched HRIG (58.3% survival) and 0.3 mg/kg gave 100%. Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Liu 2025 quote verbatim in abstract; composite primary met; registry posted 2023-04-21, 0 rabies cases both arms. Retro holds: Gogtay (PubMed 2017-10-12) precedes Chao 2017 (2017-12-20). The 2013 patent holds only murine-precursor data."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Goudsmit 2006 quote verbatim in abstract (abstract only; species of the interference experiment not seen). Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF status table (untested: no admissible comparison) and evidence rule 5, `unsettled` (patients measured, result inconclusive)",
+   "note": "Abstract confirms open-label CL184 plus vaccine, no HRIG arm; quoted sentence not in abstract, full text not seen. The prediction is relative to HRIG and the draft reports the authors did not investigate interference. Propose untested, unsettled.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: a model prediction framed relative to a comparator (no interference beyond HRIG) meets a single-arm volunteer result whose authors disclaim testing interference: `same` at low confidence, or `untested`, `unsettled`? Safety has no single-arm rule."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Crucell release dated 2009-10-20 read; quote verbatim; it cites a June 2009 announcement, so 2009 holds. NCT00708084 has no results posted. If entry 2 becomes untested, this tier 5 entry sets `same` rather than strengthens it."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "CHECKER_BRIEF step 3: a prospective model marked `retrodiction`; DRAFTER_BRIEF retrodiction rule for safety and evidence rule 6 (paired comparison dated by the later side)",
+   "note": "Chao 2017 (2017-12-20) already states 'some interference with rabies vaccine was noted for SYN023 at a dosage level of 0.3 mg/kg', titres above 0.5 IU/mL. That precedes the 2019-02-27 registry result (94.3-97.1% at day 112), so prospective same, 2019; opener 2017 missing.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Same, year 2019. Safety retrodiction rule: only the drug's own earlier patient result counts. Chao 2017 full text, re-read, reports SYN023 hamster interference at 0.3 mg/kg before the 2019-02-27 registry result; rule 6 dates the pairing 2019."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "McClain 2021 (PMID 34483020, epub 2021-09-03) quote verbatim in abstract. Matches the Chao 2017 statement (interference at 0.3 mg/kg, titres stay above 0.5 IU/mL); model_src should name Chao 2017 as well."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quiambao 2024 quote verbatim in abstract (epub 2024-06-04). Phase 3 registry (2023-04-21) verified: day 99 2.023 vs 5.108; at or above 0.5 IU/mL 97.8 vs 97.5 day 99, 72.8 vs 95.6 day 183. Year rests on the registry record, not the cited paper."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chao 2020 (PMID 32098049, epub 2020-02-21), tier 1, full text read. Quote verbatim. Paper gives beagle HRIG-equivalence at 0.1 mg/kg and names no human dose, exposure or margin; untested, no_prediction stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chao 2020 full text read. Quote verbatim; survival 50/100/75/100% at 0.03-1 mg/kg, all above HRIG, four dogs per group. Paper says SYN023 was then in phase 2b; no exposed-patient result public in 2020. Opener, untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liu 2025 (PMID 40479926) quote verbatim in abstract; composite primary met, no rabies. NCT04644484 results posted 2023-04-21, so 2023 holds. Retro holds: Chao 2020 itself cites Rabishield's efficacy in exposed patients; model_src full text read."
+  }
+ ],
+ "missing": [
+  "Safety, SYN023 track opener: Chao 2017 (doi 10.1371/journal.pntd.0006133, full text) reports the non-challenged hamster vaccine-interference study for SYN023 ('some interference ... at a dosage level of 0.3 mg/kg ... RVNA well above ... 0.5 IU/ml at all time points up to 42 days'). The draft dates this model's first SYN023 use to Chao 2020 and so scores the 2019 registry result as a retrodiction.",
+  "Engagement and safety, CL184: Crucell press release of 2007-10-03 (https://www.biospace.com/crucell-n-v-presents-phase-i-results-rabies-antibody-cocktail-showing-safety-and-ability-to-protect) announcing the US phase 1 result: 'well tolerated, provides the expected neutralizing activity and that it can be administered in combination with rabies vaccine'. The draft says this release was not retrieved.",
+  "Beagle post-exposure challenge model for SYN023 (Chao 2020, doi 10.3390/tropicalmed5010031: street virus BD06, HRIG-equivalent dose 0.1 mg/kg) has no track in efficacy or dose; the draft mentions it only in a confidence_note.",
+  "Mouse/animal challenge with 15 Chinese rabies strains for CTB011/CTB012 (Chao 2017, same DOI) has no track.",
+  "Registry record ISRCTN12693237 ('A phase Ib study to assess safety and tolerability and neutralising activity of CL184 in healthy volunteers') exists; the draft says no registry record was found for the CL184 phase 1 studies. Record contents not read (page returned no text).",
+  "First-in-human SYN023 studies (McClain 2021, Clin Pharmacol Drug Dev, doi 10.1002/cpdd.917, epub 2021-01-25; 0.3, 1.0 and 2.0 mg/kg im, neutralizing activity at or above 0.5 IU/mL by day 1) are cited only in a judgement; they do not change the 2020 engagement year."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Is polyclonal rabies immune globulin (HRIG/ERIG), whose neutralizing activity is against glycoprotein G, 'another drug of the same target and action' for the engagement and efficacy retrodiction rule? If yes, every engagement and efficacy entry here, CL184's included, is a retrodiction.",
+  "Dose: a model states only a potency equivalence with the comparator's standard human dose (hamster titres of HRIG 20 IU/kg comparable to 0.01-0.03 mg/kg SYN023) and no human dose. Is the human titre ratio at the sponsor's chosen dose a scoreable dose prediction, or the drafter's arithmetic (untested)?",
+  "Safety: do healthy volunteers in simulated post-exposure prophylaxis count as this disease's patients, given that real recipients are healthy exposed people and CL184 was never given to exposed patients?",
+  "Safety: the model predicts a harm at the comparator's level ('highly comparable to HRIG') and patients show the harm in the predicted direction but larger than the comparator (day 99 titre ratio 0.40-0.66; 72.8% vs 95.6% at or above 0.5 IU/mL at day 183, beyond the hamsters' 42-90 day window). Same with `partial`, or contra?",
+  "A single-arm human result set against a model prediction framed relative to a comparator (CL184 plus vaccine with no HRIG arm, authors disclaiming the comparison): `same` at low confidence or `untested`, `unsettled`?",
+  "Does a patent publication count as a public date for a model result? Chao 2017 says WO2013174003 (2013) described some of its data; here those figures are murine-precursor and binding data, so the efficacy retro call is unchanged, but the rule is silent.",
+  "Route: wound infiltration (in and around the bite) has no code in the route list; the draft uses im. Should a local-infiltration code exist?",
+  "When an entry's year comes from one trial's registry posting (phase 3, 2023) and its `src` and quote from another trial's later paper (phase 2b, 2024), which should `src` cite?"
+ ]
+}

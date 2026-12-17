@@ -1,0 +1,525 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/hyperlipidemia-anti-pcsk9-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chan 2009 (PMID 19443683) resolves; quote in abstract. Full text (PMC2682542, Fig. 4D) also shows free PCSK9 fell to undetectable in the monkeys, so the engagement readout was public in 2009."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both quotes found in the bundle (ClinPharmR, PharmR). Status holds. Monkey free PCSK9 was public in 2009 (mAb1), so the year may be earlier; no pre-2015 public human unbound-PCSK9 result for evolocumab was found. Retrodiction reading: rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2014,
+   "rule": "What the model is: sibling-drug dosing allowed (product_in_model false); evidence rule 5 (untested_reason) and rule 6 (later of the two sides)",
+   "note": "Chan 2009 full text shows monkey free PCSK9 undetectable (sibling mAb1); alirocumab cut free PCSK9 to about zero in healthy subjects (Lunven 2014, PMID 25256660; FDA ClinPharmR 2015). Model side is public, so not 'unpublished'.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Sibling-drug rule: a sibling antibody in the model is allowed (product_in_model false). Chan 2009 full text shows monkey free PCSK9 below 3%; alirocumab depleted free PCSK9 in people. Paired match, dated by rule 6 (2014)."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "IND 15 May 2009 and the partial-hold sentence found verbatim in the ClinPharmR regulatory-history table."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PharmR. The review itself sets monkey exposure against the recommended human doses. Margin filed before dosing but first public 2015: scored same as the house-style draft does; see rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Proxy opener. The source is evolocumab's review and says nothing of alirocumab; rule 6 opens a track at its own drug's first use. Status untested is right; date and source are a proxy, as the draft says."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in alirocumab PharmR (11-fold rats, 103-fold monkeys against 150 mg Q2W). Same caveat as evolocumab on a margin first public in 2015."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Liang 2012 (PMID 22019884, epub 2011-10-21) resolves; quote in abstract, abstract only. No dose or margin stated there. J16 = bococizumab still not confirmed by a source I read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chan 2009 abstract quote verbatim; opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Dias 2012 (PMID 23083772, epub 2012-10-17) abstract quote verbatim; abstract only. Phase 1 primary was safety; phase 2 trials with LDL-C primary were public in 2012 too, so year and status hold."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chan 2009 abstract closing sentence verbatim; sibling proxy opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Stein 2012 (PMID 22435370) abstract quote verbatim; abstract only. LDL-C was the principal secondary. McKenney 2012 (PMID 22463922, epub 2012-03-28) met an LDL-C primary the same year; status and year unchanged."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Liang 2012 abstract quote verbatim; abstract only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2015,
+   "rule": "Evidence rule 6: year is the earliest date the comparison was public; CHECKER_BRIEF 3, a year later than the earliest public date",
+   "note": "Status holds, year is late. Bococizumab phase 2b (Ballantyne, PMID 25784512, epub 2015-02-12) met its primary endpoint, LDL-C change at week 12 on statins. Model side public 2011. Congress reports in 2014 not verified.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status agreed. Evidence rule 6: year is the earliest public date. Ballantyne 2015 (PMID 25784512, epub 2015-02-12) met the week-12 LDL-C primary endpoint, so the match dates to 2015, not 2017."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Cohen 2005 (PMID 15654334) abstract quote verbatim; abstract only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Stein 2012 quote verbatim (abstract). Endpoint caveat as entry 4. Schmidt 2019 (PMID 31664920) states the genetic-versus-trial comparison (lipids consistent; MI OR 0.53 vs 0.90) and could carry a stated entry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Rashid 2005 (PMID 15805190) abstract quote verbatim; abstract only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Stein 2012 abstract quote verbatim. Added LDL-C lowering on atorvastatin supports direction only, as drafted; synergy itself untested."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hold sentence verbatim in ClinPharmR. PharmR: 6-month monkey study found no significant immune functional effects (mild anti-KLH IgG trend discounted)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Label sentence verbatim (3.2% vs 3.0%); PharmR 'Overall, evolocumab was well tolerated in hamsters and monkeys' found. Same with partial is supported."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Proxy opener on evolocumab's review, as dose entry 3."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Label sentence verbatim (0.2% vs 0.4%; 7.2% vs 5.1% precedes it); PharmR summary found, including decreased humoral immunity in infant monkeys."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Liang 2012 abstract quote verbatim; it makes no tolerability statement, so untested stands. Injection-site 10.4% vs 1.3% confirmed in Ridker 2017 (PMID 28304242) abstract."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhao 2006 (PMID 16909389, epub 2006-07-18) abstract quote verbatim; abstract only."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Stein 2012 abstract quote verbatim; thin support, as the draft says. The track misses a later genetic prediction of diabetes risk that trials did not show (see missing), which would change its latest status."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Schroeder 2015 (PMID 26392590, epub 20 Sep 2015) full text on PMC4617399 holds the quote. Opener, untested, 2015. An ATVB abstract (Beyer, A538) showed the mice in May 2015; the year is unchanged.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Kastelein 2016 full text (PMC4852062): quote verbatim but for a reference marker. The March 2015 congress abstract's text gives LDL-C only, so total PCSK9 is first seen in January 2016. Same rests on a rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ClinPharmR history table: hold 10 June 2009, removed 9 April 2010. MedR adds that the 28-day hamster study was filed 10 March 2010, NOAEL 43x a weekly 420 mg dose. Year 2010 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PharmR quote found. Margin half only; a 43x hamster NOAEL was filed in March 2010, before multiple dosing. Open rule question 1 (filed before dosing, first public 2015) decides same against retro.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the last sentence of the Schroeder 2015 abstract. Opener, untested. The model states a direction (longer interval, lower dose), no exposure or regimen number.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2015,
+   "rule": "Retrodiction: dose and safety, the same drug's own patient result public earlier makes the model a retrodiction; year no later than the earliest public date (congress abstract)",
+   "note": "Phase 2 was an ACC oral on 15 March 2015 (JACC 65:10 suppl, doi 10.1016/S0735-1097(15)61591-1): every-8-week dosing held. The mice were first public in May (ATVB abstract) and September 2015, after the drug's own result.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: retrodiction rule. The mice were run before the trial, which was designed on them, but first public after its March 2015 ACC result. Does 'built or run after' or 'first public after' govern dose?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same ClinPharmR sentence as dose 6. Opener, untested, 2010. The hamster LDL-C result itself was first public in the 2015 review.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "PharmR quote found; 'LDL-C- lowering' spans a line break. The summary review repeats it. The reviewer states the comparison. Open rule question 1 (filed before dosing, first public 2015) decides same against retro; scored as the existing monkey verdicts.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in alirocumab PharmR. Year 2009 holds: IND-opening submission received 12 October 2009; IND opened 12 November 2009 under a hold over liver sinusoidal findings, which the PharmR reports in rats (MedR table 3).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in alirocumab PharmR. The reviewer states the rat against human comparison. Open rule question 1 (filed before dosing, first public 2015) decides same against retro; scored as the existing monkey verdicts.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kuhnast 2014 (PMID 25139399) resolves; epub 19 August 2014. Quote in abstract. Opener, untested.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Stein 2012 quote and the mouse total-cholesterol sentence both in their abstracts. Mouse result (2014) follows patient LDL-C results (2012): retro, dated 2014, is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Schwartz 2018 quote and the Kuhnast lesion-size sentence in their abstracts. No primary outcome result for alirocumab preceded the mouse paper. FOURIER (evolocumab) reported in 2017; the track is alirocumab's. Year 2018 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 18,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Schroeder 2015 full text. Opener, untested with no_prediction; class LDL-C lowering was known in patients from 2012.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 19,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2015,
+   "rule": "A year later than the earliest public date (registry posting, congress abstract, press release, epub, label, print)",
+   "note": "Quote verbatim in Kastelein 2016 abstract. Retro is right. The phase 2 LDL-C result (up to 51%, every 4 or 8 weeks) was an ACC oral on 15 March 2015, so the year is 2015.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Status agreed. Evidence rule 6: year is the earliest public date, congress abstract included. Phase 2 was an ACC oral in March 2015 (JACC 65:10 suppl); the mouse paper followed in 2015, so year 2015."
+  },
+  {
+   "cell": "efficacy",
+   "index": 20,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Schroeder 2015 full text; monkey LDL-C also in the abstract. Opener, untested with no_prediction. Monkeys dosed intravenously, as the entry says.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 21,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2015,
+   "rule": "A year later than the earliest public date (registry posting, congress abstract, press release, epub, label, print)",
+   "note": "Same source and quote as efficacy 19. Retro is right. Phase 2 was public at ACC on 15 March 2015, so the year is 2015.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Status agreed. Evidence rule 6: earliest public date, and a paired comparison takes the later side. ACC oral March 2015, monkey data September 2015, so year 2015."
+  },
+  {
+   "cell": "efficacy",
+   "index": 22,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Schmidt 2017 (PMID 27908689) resolves; epub 29 November 2016. Quote in abstract; it is the diabetes sentence, used here only to open the track. Untested with no_prediction.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 23,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Schmidt 2019 (PMID 31664920) quote in abstract, with MI 0.53 against 0.90. Score (2016) follows the antibody LDL-C results (2012): retro is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same ClinPharmR sentence; the next sentence ties the hold to immune findings in monkeys. Opener, untested, 2010.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Label quote re-read in the bundle (125522s000lbl.txt), verbatim. Hamster side verbatim in PharmR: no significant adverse findings, no drug-related tumors. Open rule question 1 decides same against retro.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Schmidt 2017 quote in abstract; epub 29 November 2016. Opener, untested, 2016.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sabatine 2017 (epub 15 September 2017) quote in abstract. Contra holds. A pooled alirocumab analysis found no diabetes excess before the score was public (Colhoun, epub 26 July 2016, PMID 27460890): contra may date to 2016, rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Schmidt 2019 quote verbatim in abstract. Contra unchanged; the authors still write 'indicating an increased risk of T2DM', so the miss reading is the drafter's, as the entry says.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Human genetics, safety: PCSK9 LDL-lowering variants predicted more type 2 diabetes (OR 1.29; Schmidt 2017, Lancet Diabetes Endocrinol, PMID 27908689, epub 2016-11-29). FOURIER found none (HR 1.05; Sabatine 2017, PMID 28927706), and Schmidt 2019 (doi 10.1186/s12872-019-1187-z) states it: 1.29 genetic vs 1.00 in trials. A predicted harm not seen in patients is contra/opposite under the safety rule; the draft's genetic safety track ends at same (2012).",
+  "Human genetics, efficacy: Schmidt 2019 (doi 10.1186/s12872-019-1187-z) puts the genetic score and 17 PCSK9-inhibitor trials side by side (lipids consistent in direction; MI OR 0.53 vs 0.90), a stated comparison the draft pairs by hand.",
+  "Frovocimab (LY3015014) has a public model source and no track: monkey and human-PCSK9 mouse data in Schroeder 2015 (doi 10.1194/jlr.M061903) predicted longer durability; phase 2 met its LDL-C primary with dosing every 4 or 8 weeks (Kastelein 2016, doi 10.1093/eurheartj/ehv707).",
+  "APOE*3Leiden.CETP mouse dosed with alirocumab (Kuhnast 2014, doi 10.1194/jlr.M051326, epub 2014-08-19): lowered cholesterol and atherosclerosis, alone and on atorvastatin. A retrodiction for LDL-C, prospective for cardiovascular outcomes (ODYSSEY OUTCOMES 2018). No track.",
+  "Hamster (evolocumab) and rat (alirocumab) in the FDA pharmacology reviews, each with a stated potency comparison against humans ('similar or greater LDL-C-lowering potency in hamsters and monkeys compared to humans', BLA 125522 PharmR; same sentence for rats and monkeys, BLA 125559 PharmR). No rodent track, and the monkey efficacy tracks have no 2015 entry with comparison_stated true and product_in_model true.",
+  "Bococizumab phase 2b (Ballantyne 2015, PMID 25784512) and phase 1/2a (NCT01342211, results posted 2017-10-11; Gumbiner 2018, PMID 29078037) are absent from the draft; the first dates the efficacy match two years earlier.",
+  "Not found, not ruled out: a public preclinical source for tafolecimab, ebronucimab or recaticimab (PubMed keyword search only). Each has phase 3 LDL-C results and no track.",
+  "Rat safety and dose for alirocumab: the IND opened on 12 November 2009 under a partial clinical hold for doses above 3 mg/kg over liver sinusoidal findings (BLA 125559 MedR, table 3), which the pharmacology review reports in rats and calls of limited clinical relevance because HDL-C did not fall in humans. A model-predicted harm that capped the clinical dose has no track; the rat track holds efficacy only.",
+  "Frovocimab dates: the earliest public patient result is the ACC oral of 15 March 2015 (Kastelein, JACC 2015;65(10 suppl), doi 10.1016/S0735-1097(15)61591-1), and the earliest public mouse result is an ATVB abstract (Beyer, ATVB 2015;35:A538). Neither is cited; the first moves four entries to 2015."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A model filed with the regulator before human dosing (model_filed true) but first public in the FDA review after the drug's patient results: prospective (same) or retrodiction (retro)? The draft and the cystic fibrosis house-style entry score it same; the 'first public' wording of the retrodiction rule reads the other way. Decides five entries here (evolocumab engagement, dose and safety; alirocumab dose and safety).",
+  "Does endpoint_role poc_gate cover a phase 1 trial whose primary was safety and whose LDL-C readout was secondary but never declared a gate by the sponsor? Here phase 2 trials with an LDL-C primary were public the same year, so only the cited source and the role change.",
+  "Is a sibling antibody from another sponsor (Amgen's mAb1) an admissible model side for alirocumab's engagement, as the draft already uses it for alirocumab's efficacy?",
+  "Human genetics as one system: are later Mendelian-randomisation results on common PCSK9 variants the same model_id as the nonsense-variant carriers, and does a harm they predicted that trials did not show turn a drug: class safety track contra?",
+  "For a drug: class track, which patient result makes a later model result a retrodiction on dose and safety, where the rule speaks of 'the same drug's own' result?",
+  "Should a member with patient results but no public model source (tafolecimab, ebronucimab, recaticimab) get an untested track with untested_reason unpublished, or no track?",
+  "margin_stated: does an exposure multiple the FDA reviewer computed against the dose later marketed count as a margin the model stated before the trial?",
+  "A model the sponsor ran before its trial and the trial was designed on (frovocimab durability in human-PCSK9 mice), first public after that trial's result was presented: a dose retrodiction by the 'first public' wording, or prospective? Decides dose entry 9. The same track's engagement entry 5 is scored same on a drug-specific prediction (no PCSK9 build-up) although patient engagement results for the target were public from 2012.",
+  "Gene-score safety (drug: class): a pooled alirocumab analysis showing no diabetes excess (Colhoun 2016, PMID 27460890, epub 26 July 2016) was public before the score (29 November 2016). Is the score then a safety retrodiction, contra from 2016, or does contra start at FOURIER in 2017?"
+ ],
+ "could_not_verify": [
+  "Europe PMC was down (HTTP 503); PubMed abstracts were used instead. Dias 2012, Stein 2012, Liang 2012, Ridker 2017, Cohen 2005, Rashid 2005 and Zhao 2006 were seen as abstracts only.",
+  "Whether congress abstracts (AHA 2010 Swergold A23251 exists, healthy volunteers; AHA 2011; ACC 2014 for bococizumab) put any patient result in an earlier year.",
+  "Whether a human unbound-PCSK9 result for evolocumab was public before the 2015 FDA review.",
+  "That J16 (Liang 2012) is bococizumab, and that mAb1 (Chan 2009) is or is not evolocumab."
+ ]
+}

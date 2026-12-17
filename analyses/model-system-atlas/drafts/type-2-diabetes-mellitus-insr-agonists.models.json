@@ -12,7 +12,8 @@
   "Europe PMC: DOI:10.1111/dom.12712 (Davies 2016 IMAGINE 2) to verify the HbA1c quote",
   "Europe PMC: (degludec OR icodec OR efsitora OR peglispro) AND (organoid* OR \"patient-derived\" OR \"ex vivo\") AND (predict* OR correlat*): 76 hits, none a patient-level comparison for a member drug",
   "Europe PMC: (icodec OR efsitora) AND (\"PK/PD model\" OR \"model-based\" OR simulation) AND (loading OR titration): 25 hits, all human-data PK/PD or decision-support models",
-  "ClinicalTrials.gov API v2: NCT04450394, NCT05362058, NCT01435616, NCT05463744 (results-first-posted dates)"
+  "ClinicalTrials.gov API v2: NCT04450394, NCT05362058, NCT01435616, NCT05463744 (results-first-posted dates)",
+  "PE0139 (PhaseBio insulin-ELP fusion, 'Insumera'): draft/check/models grep for PE0139, Insumera, PhaseBio, ELP, elastin (no hit); ClinicalTrials.gov API v2 query PE0139 (NCT01835730, NCT02581657, neither with results); PubMed esearch PE0139 OR Insumera OR \"insulin-ELP\" (0 hits); PhaseBio press release 2015-06-07 (ADA 2015 abstracts 100-OR, 168-OR) and Endocrinology Advisor 2015-06-16; Rosenstock & Del Prato 2022 review section 5.4 (Metabolism, pii S0026049521002249); Europe PMC returned 503 and was not searched"
  ],
  "added_models": [
   {
@@ -633,6 +634,11 @@
    "lead": "insulin peglispro",
    "outcome": "tracked",
    "detail": "Mentioned as peglispro/LY2605541: lilly-dog-hepatic-clamp engagement 2016 same; lilly-stz-rat-glucodynamics efficacy 2016 same (IMAGINE 2); rat-dog-chronic-tox safety 2017 contra."
+  },
+  {
+   "lead": "PE0139",
+   "outcome": "none",
+   "detail": "Other names: Insumera, insulin-ELP (PhaseBio elastin-like-polypeptide insulin fusion, weekly SC); the draft tracks it under none of them. No admissible comparison: the only patient result is the phase 1 single-dose study NCT01835730 (ADA 2015 abstract 100-OR and press release 2015-06-07, tier 5; no registry results), phase 2a NCT02581657 is unreported, and the only model data (db/db and STZ mice, ADA 2015 abstract 168-OR, co-formulations with PB1023 or a rapid insulin-ELP) are in the same press release, so no tier 1-3 model_src exists (rule 2); PubMed has 0 records."
   }
  ]
 }

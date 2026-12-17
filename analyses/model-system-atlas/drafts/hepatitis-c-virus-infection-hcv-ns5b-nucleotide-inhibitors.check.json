@@ -263,6 +263,56 @@
    "rule": "retrodiction (dose/safety: own drug)",
    "checked_by": "CHECKER_BRIEF / fields",
    "note": "Feng 2016 abstract quote verbatim. Sofosbuvir's own clean Phase 3 safety record (FDA 2013) precedes the panel: retro 2015. Opener safety 11 (2012) on the track; combination_with, oral, unselected match."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "a `year` later than the earliest public date (congress abstract)",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "McClure 2018 (PMC6191080) quote verbatim; untested opener right. Its ref 11 for the replicon data is Tan, EASL April 2015 (doi 10.1016/S0168-8278(15)30885-0, title read only), earlier than the 2016 poster: year 2015."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "retrodiction (engagement: any drug on the target)",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "McClure 2018 full text: quote verbatim, 4.0-4.8 log10 at 800 mg. Retro holds (sofosbuvir patient data precede any AL-335 replicon result). 2016 rests on the EASL 2016 poster title (Crossref), which names 7-day GT1-4 activity; no earlier date found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "a `year` later than the earliest public date (congress abstract)",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Same quote, verbatim in McClure 2018; untested opener right. Earliest public AL-335 preclinical source is Tan, EASL April 2015 (doi 10.1016/S0168-8278(15)30885-0, McClure ref 11; title read only): year 2015, not 2016."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2017,
+   "rule": "a `year` later than the earliest public date (congress abstract)",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Zeuzem 2019 abstract quote verbatim; NCT02765490 primary SVR12, posted 2019-01-22. Retro, primary and partners right. OMEGA-1 SVR12 (99%/98%) was presented at AASLD Oct 2017, abstract 65, Hepatology 2017;66(S1): year 2017."
   }
  ],
  "missing": [

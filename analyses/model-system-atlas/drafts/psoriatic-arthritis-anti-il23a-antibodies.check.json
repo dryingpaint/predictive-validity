@@ -1,0 +1,446 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/psoriatic-arthritis-anti-il23a-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in bundle text of BLA 761061 review; tier 2 correct. Opener; guselkumab's own assay first public 2017."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in review. Sofen 2014 abstract confirms serum IL-17A fall before the assay was public, so retro holds. Patients are psoriasis; Sweet 2021 (PMID 34011674) confirms the fall in psoriatic arthritis."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in Singh 2015 full text (PMC4622456); DOI resolves, epub 2015-04-23. Review 761105 section 5.3 lists the same splenocyte and ear studies."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Krueger 2015 quote verbatim in abstract (abstract only); epub 2015-03-11, before Singh 2015-04-23, so retro holds. Human readout is skin gene expression, mouse readout tissue cytokine protein."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in review 761061 (across a line break). Proxy year 2009 follows the house examples."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Deodhar 2018 (PMID 29893222) quote verbatim in abstract. NOAEL at top dose held; same with margin_stated fits Decision 16. NCT02319759 results posted 2020-10-14, as recorded."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in review 761105. The review puts the male 5 mg/kg NOAEL at 2 times the human dose by mg/kg, so the margin is thin on that reading."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Mease 2022 (PMID 35931879) quote verbatim in abstract (abstract only). NCT02719171 results posted 2019-05-30. Margin held; year 2019 is when the monkey data became public."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Santostefano 2019 (PMID 31536773, epub 2019-09-16) quote verbatim in abstract (abstract only). Review 761067 is absent from the bundle (404), as the draft says."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Mease 2021 (PMID 33985942) quote verbatim in abstract. EULAR 2019 LB0002 confirmed from a search hit, not read. NCT02980692 results posted 2021-05-19."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Murphy 2003 (PMID 14662908) quote verbatim in abstract. Collagen-induced arthritis is a general arthritis model; whether the class relied on it for psoriatic arthritis is not shown by any source I read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Deodhar quote verbatim in abstract; ACR 2016 abstract exists (acrabstracts.org hit, not read in full), so 2016 holds. Model predates ustekinumab, so not a retrodiction either way."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Sherlock 2012 (PMID 22772566, online 2012-07-01) quote verbatim in abstract (abstract only)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Scored on ACR20, the trial primary, as the efficacy rule requires; partial is fair since Mease 2021 abstract says enthesitis did not improve. Retrodiction status depends on the ustekinumab rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Hüffmeier (PMID 18800148, online 2008-09-18) quote verbatim in abstract. Variants are in IL23R and IL12B, not IL23A."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Deodhar quote verbatim; direction-only match. Admissibility of pathway genetics on another gene is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Sofen 2014 (PMID 24679469) quote verbatim in abstract. An earlier congress report of this phase 1 trial was not searched for; it would move the opener and model_first_use_year earlier."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Deodhar quote verbatim; primary endpoint; 2016 congress date supported by the ACR abstract listing."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Krueger 2015 quote verbatim in abstract (abstract only); epub 2015-03-11."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Mease 2022 quote verbatim in abstract; ACR 2017 abstract of the phase 2 trial exists (search hit), so 2017 holds; prospective relative to risankizumab's 2015 psoriasis result."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Papp 2015 (PMID 26042589) quote verbatim in abstract (abstract only). SUNPG1623 confirmed as tildrakizumab: NCT02980692 is titled 'Efficacy and Safety Study of SUNPG1623'."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Mease 2021 quote verbatim in abstract; EULAR 2019 LB0002 confirmed by search hit. Phase 3 press release (Sun Pharma, July 2025) found: both trials met ACR20; neither has registry results."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in review 761061."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Deodhar quote verbatim in abstract. The 2020 label (761061s007) adds bronchitis and mild neutrophil decreases in psoriatic arthritis, more at every-4-week dosing; no organ toxicity. Same holds for 2017; see rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in review 761105."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Mease 2022 quote verbatim in abstract (abstract only). Testicular readout not measured in patients, as the draft says."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Santostefano 2019 quote verbatim in abstract (abstract only)."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Mease 2021 quote verbatim in abstract; year 2019 holds with either the 2018 label or the September 2019 paper as the model side."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Cornelissen 2013 (PMID 23469022, epub 2013-02-28) quote verbatim in abstract (abstract only). Opener, untested. Prospective unless ustekinumab's earlier human readouts count as the same target (open rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Sofen 2014 (PMID 24679469) quote verbatim in abstract (abstract only). One search found no report of this phase 1 trial before February 2013, so same, not retro. Synovial expression against serum protein: direction only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Sweet 2021 (PMID 34011674) quote verbatim in abstract (abstract only). Mouse 2013 precedes it, so same holds; this disease's own patients. Earlier congress report of the biomarker data not searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "EMA EPAR Ilumetri fetched; quote verbatim, IC50 59 to 187 pM also there. Assay readouts not measured in people, so untested, not_measured holds. Year 2010 is a proxy; assays first public 2018.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Cornelissen 2013 quote verbatim in abstract (abstract only); title says no clinical effect of therapeutic inhibition. Opener, untested. No anti-p19 arthritis patient result was public in February 2013.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Deodhar 2018 (PMID 29893222) quote verbatim in abstract; ACR20 is the primary. Contra holds: the authors predicted no benefit after onset, and patients with established disease responded. Before-onset and flare arms do not match trial patients.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "EPAR quote verbatim (across a line break); three challenges and surrogate SCH 900598 confirmed. Opener, untested. Run date not given; 2010 is a proxy, first public 2018 after tildrakizumab's psoriasis safety data (open rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Mease 2021 quote verbatim in full text (PMC8372392); one serious infection, no systemic candidiasis confirmed. Same holds in direction. Placebo arm ran to week 24 only. EULAR 2019 abstract not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "EPAR quote verbatim. Opener, untested. The report gives no run date or design; tildrakizumab does not bind mouse IL-23, so the xenograft tests little. Year 2010 is an unsupported proxy.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Mease 2021 quote verbatim in full text. Same follows the house precedent (osteoporosis anti-SOST: no tumour signal on one-year data scored same). Weeks 25 to 52 had no placebo arm; see rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in bundle text of BLA 761061 review (lines 2330-2331); risk assessment dated November 25, 2013 confirmed. Literature mice predate any guselkumab patient data, so prospective. Opener, untested.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Rahman 2021 (PMID 33934076) quote verbatim in abstract (abstract only). Same follows the same precedent as safety 10. DISCOVER-1/2 abstracts (March 2020) do not mention malignancy, so 2021 stands unless their full text does.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Anti-IL-23p19 antibody given after onset of collagen-induced arthritis did not reduce arthritis (Cornelissen 2013, PLoS One, doi 10.1371/journal.pone.0057553, PMID 23469022: 'specific neutralization of IL-23p19 after onset of autoimmune arthritis may not be beneficial'). An antibody-treatment track of the arthritis mouse with no entry; against the ACR20 results in patients with established disease it would lean contra, unlike the knockout track.",
+  "No engagement track for SUNPG1623 (tildrakizumab): the draft's engagement cell covers guselkumab and risankizumab only. Tildrakizumab's own pharmacology and human pharmacodynamic data were not searched for in the draft; I did not verify a specific source either.",
+  "Guselkumab pharmacodynamics in psoriatic arthritis patients (Sweet 2021, doi 10.1136/rmdopen-2021-001679, PMID 34011674: serum IL-17A, IL-17F and IL-22 fell versus placebo in DISCOVER-1/2) is cited only in a note; it is the tile's own-disease patient side for engagement entry 2.",
+  "FDA review of BLA 761061 (bundle text near line 2328) discusses anti-mouse-IL-23 antibody and mouse-model findings on tumours; a surrogate-antibody or knockout safety system (infection, malignancy) has no safety track. Only the snippet was read.",
+  "Tremfya label of July 2020 (https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/761061s007lbl.pdf, section 6.1 Psoriatic Arthritis): bronchitis 1.6%/2.9% vs 1.1% and neutrophil count decreased 0.3%/1.6% vs 0% (every 8 weeks/every 4 weeks vs placebo). The safety cell stops at the 2017 phase 2a comparison.",
+  "No failed primary endpoint found for any member in psoriatic arthritis: guselkumab phase 2a and DISCOVER-1/2, risankizumab phase 2 and KEEPsAKE 1/2, tildrakizumab phase 2b and INSPIRE-1/2 (press release) all met ACR20.",
+  "Rat collagen-induced arthritis given an anti-IL-23 antibody after onset, which reduced paw volume (cited in the Cornelissen 2013 abstract, PMID 23469022; I believe the primary is Yago 2007, Arthritis Res Ther, not opened). It is a separate system (rat) whose after-onset result points the other way from the mouse track scored contra, and it has no track."
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "Studies run before first human dosing but first public only in the FDA review, after the same drug's patient data: the draft scores the guselkumab cell assay as a retrodiction by public date (engagement) but the guselkumab and risankizumab monkey toxicology as prospective by proxy year (dose, safety). The house examples do the same. Which date decides retrodiction for sponsor studies filed before the clinic?",
+  "Does a positive patient result for ustekinumab (anti-p40, blocks IL-12 and IL-23; psoriatic arthritis phase 2 in 2009) count as 'a patient result for the same target and action' for IL-23 p19? If yes, the IL-23 overexpression mouse (2012) becomes a retrodiction (retro, not same); the 2003 knockout track is unaffected.",
+  "Is human genetics on IL23R and IL12B an admissible class-level model for an IL23A (p19) class, or must the variant be in the class's own target gene?",
+  "A model whose own readout is a secondary endpoint (enthesitis) is scored on the trial's primary (ACR20) as 'same, partial' while one member (tildrakizumab phase 2b) showed no enthesitis improvement. Is that the intended reading, or does a miss on the model's specific lesion need its own entry?",
+  "Do mild, labelled laboratory or infection adverse reactions seen in this disease's trials (neutrophil decreases, bronchitis on guselkumab every 4 weeks) contradict a monkey study that reported no target organ, or do only organ toxicities count?",
+  "A cross-indication 'model' (the same drug in plaque psoriasis) is given three tracks, one per member; most psoriatic arthritis patients also have psoriasis. Is another disease's patient response an admissible efficacy model when the two diseases overlap in the same patients?",
+  "A model predicted no added cancer risk (mouse tumour work, no two-year study) and the only patient data are about one year long with no comparator after week 24. The added tracks score this same, as the osteoporosis anti-SOST tile does; is that the intended reading, or is a null over a period too short to show the harm untested (unsettled)?",
+  "The collagen-induced arthritis mouse given an anti-p19 antibody had three arms (before onset and flare responded, after onset did not) and its authors addressed the prediction to rheumatoid arthritis. The added track scores the after-onset arm against established psoriatic arthritis as contra. Does a model with arms pointing both ways take the arm that matches the trial population, or same with source_calls_it partial?"
+ ],
+ "could_not_verify": [
+  "Europe PMC search was unavailable (503); PubMed E-utilities were used instead. All 12 DOIs resolve to the named papers.",
+  "Quotes inside patient_trials for DISCOVER-1/2 and KEEPsAKE 1/2 were not re-read (they change no status).",
+  "Congress abstracts (ACR 2016, ACR 2017, EULAR 2019) were confirmed to exist from search hits, not read in full.",
+  "Review of BLA 761067 (tildrakizumab) is missing from the bundle, so model_filed for tildrakizumab rests on the label."
+ ]
+}

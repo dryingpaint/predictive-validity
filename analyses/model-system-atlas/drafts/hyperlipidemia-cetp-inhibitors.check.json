@@ -125,6 +125,76 @@
    "rule": "brief: retrodiction (target claim); efficacy surrogate rule",
    "note": "model_src Brown 1989 resolves; genetic HDL prediction public 1989, before any CETP-inhibitor patient result (JTT-705 2002), so prospective same holds for evacetrapib 2011; Nicholls quote verbatim. Outcome_tested negative (ACCELERATE) correct.",
    "checked_by": "CHECKER_BRIEF / fields"
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2024,
+   "rule": "DRAFTER_BRIEF rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Inia 2026 exists (J Lipid Res, epub 2026-03-25, PMC13122311); quote verbatim. Same mouse data (CETP activity -98%) were public in an EAS congress abstract, 28 May 2024 (https://doi.org/10.1016/j.atherosclerosis.2024.118436). Opener and model_first_use_year should be 2024; untested stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2024,
+   "rule": "DRAFTER_BRIEF rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model; a pair's year is the later side; retrodiction (target claim)",
+   "note": "Ford 2014 quote verbatim in PubMed abstract; model_src resolves. Mouse first public after Ford 2014, so retro holds. Mouse side was public May 2024 (EAS abstract), so the pair's year is 2024, not 2026.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2024,
+   "rule": "DRAFTER_BRIEF rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim in full text. Non-HDL-C -53%, HDL-C +286%, lesion size -90% were already in the EAS congress abstract, 28 May 2024 (https://doi.org/10.1016/j.atherosclerosis.2024.118436) and Am Heart J 2024;278(suppl):5. Opener year should be 2024; untested stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2024,
+   "rule": "DRAFTER_BRIEF rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model; retrodiction scored retro, never same",
+   "note": "Quote verbatim (Discussion). TULIP 2015 and ROSE 2022 abstracts confirm primary LDL-C met before the mouse was public, so retro holds. Both sides public by May 2024 (EAS abstract): year 2024. BROADWAY (2025) then postdates the mouse.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF rule 6: opener at model_first_use_year, proxy allowed",
+   "note": "Nicholls 2024 (epub 2024-10-18, PMC11489133) quote verbatim; study cited as undated sponsor CSR. Earliest public trace found is 2024 too: EAS (27-28 May) and NLA 2024 poster 127, same title. No earlier disclosure found; proxy year stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "brief: safety retrodiction needs the same drug's own earlier patient result; comparison stated by the source",
+   "note": "Quote verbatim; source sets monkey and human washout side by side. Human washout (CSR data) not in Ford 2014, TULIP or ROSE abstracts, so not retro. Match is plasma only: human adipose unmeasured, one monkey kept 0.25% of Cmax. Cell placement is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
   }
  ],
  "missing": [
@@ -132,13 +202,16 @@
   "Rocacetrapib (CKD-519): Choi 2019 (https://doi.org/10.3390/pharmaceutics11070336, abstract) animal allometric PK/PD model predicted a 25 mg efficacious dose with a 'huge difference' from observed phase 1 bioavailability; published after phase 1 (Kim 2016, https://doi.org/10.2147/DDDT.S120387), so likely retrodiction/contra on a different model of a member drug. Drafter noted it in judgement but scored nothing; best-model rule keeps cell same.",
   "Teramoto 2014 (PMID 24786356, Europe PMC abstract) gives patient CETP-activity engagement data in April 2014, ahead of Suico (June 2014).",
   "DRL-17822 patient_trials quote is a paraphrase of the NCT01388816 results table, not a verbatim sentence; numbers (3.2/84.2/122.1/160.6%) verified.",
-  "Prospective pairing for the human-genetics track: Brown 1989 (https://doi.org/10.1038/342448a0) / Inazu 1990 (https://doi.org/10.1056/NEJM199011013231803) CETP deficiency raises HDL-C, confirmed in patients by de Grooth 2002 JTT-705/dalcetrapib phase 2 (https://doi.org/10.1161/01.CIR.0000015857.31889.7B): first class-level same, 2002."
+  "Prospective pairing for the human-genetics track: Brown 1989 (https://doi.org/10.1038/342448a0) / Inazu 1990 (https://doi.org/10.1056/NEJM199011013231803) CETP deficiency raises HDL-C, confirmed in patients by de Grooth 2002 JTT-705/dalcetrapib phase 2 (https://doi.org/10.1161/01.CIR.0000015857.31889.7B): first class-level same, 2002.",
+  "apoe3leiden-cetp-mouse track: earlier public source for the obicetrapib mouse data than Inia 2026. EAS 2024 congress abstract (Inia et al., Atherosclerosis 2024;395 suppl 1:118436, https://doi.org/10.1016/j.atherosclerosis.2024.118436, presented 2024-05-28) and Am Heart J 2024;278(suppl):5 (https://doi.org/10.1016/j.ahj.2024.09.016) report CETP activity -98%, non-HDL-C -53%, HDL-C +286% and lesion size -90%; NewAmsterdam press release 2024-05-21 lists both EAS talks. No further model system found missing for obicetrapib."
  ],
  "overall": "accept",
  "rule_questions": [
   "Decision 16 margin_stated: does a margin count as 'stated before the trial' when the model data were generated pre-IND but first published (Cao 2011) after the human MAD that tested it was run, and before that MAD was published (2014)?",
   "The same rat BP / exposure-multiple datum scores both dose (margin_stated same) and safety (same). 'Count the harm once' covers a harm that occurred; is double scoring allowed when no harm occurred?",
   "Best-model rule vs member-specific dose models: should a different model's dose miss for another member (rocacetrapib PK/PD allometry, Choi 2019) appear as its own entry, and is a model published after phase 1 data a retrodiction even if it set the FIH dose?",
-  "Genetics track (cetp-lof-human-genetics): opener carries drug 'class'/route not_applicable while its comparison carries evacetrapib/oral; a track is model_id x drug x route, so the brief does not say whether these are one track or two."
+  "Genetics track (cetp-lof-human-genetics): opener carries drug 'class'/route not_applicable while its comparison carries evacetrapib/oral; a track is model_id x drug x route, so the brief does not say whether these are one track or two.",
+  "cyno-39wk-toxicokinetics, safety 4: does a model's prediction that a drug is not retained in tissue after stopping (a sibling drug's liability, not a harm seen in patients) belong in safety, and can it score `same` on plasma washout alone when the readout the model was run for (adipose drug level) was never measured in people (otherwise `untested`, not_measured)?",
+  "apoe3leiden-cetp-mouse, efficacy: with the mouse data public in May 2024, obicetrapib's phase 3 LDL-C results (BROOKLYN, TANDEM, BROADWAY; public from mid-2024, NEJM 2025) came after the model. The track is a retrodiction on the target (TULIP 2015), but the brief says a retrodiction's first prospective prediction afterwards is a fresh entry: do these trials make a separate `same` entry, or stay folded into the `retro` entry's patient_trials?"
  ]
 }

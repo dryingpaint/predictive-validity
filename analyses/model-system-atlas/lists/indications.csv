@@ -3,12 +3,13 @@ allergy,1,MONDO:0011786,allergic rhinitis,general,,,,26,3
 allergy,1,MONDO:0011786,allergic rhinitis,seasonal,,seasonal,,20,0
 allergy,3,MONDO:0005271,allergic disease,general,,,,7,0
 allergy,3,MONDO:0005271,allergic disease,Cat allergy,,Cat allergy,,2,0
-autoimmune,1,MONDO:0008383,rheumatoid arthritis,general,,,,94,0
+autoimmune,1,MONDO:0008383,rheumatoid arthritis,general,,,,106,0
 autoimmune,1,MONDO:0008383,rheumatoid arthritis,Seropositive,,Seropositive,,1,0
 autoimmune,1,MONDO:0008383,rheumatoid arthritis,acute,acute,,,1,1
 autoimmune,1,MONDO:0008383,rheumatoid arthritis,early · DMARD-naive · 1L,early,DMARD-naive,1L,1,0
 autoimmune,1,MONDO:0008383,rheumatoid arthritis,moderate to severe,,moderate to severe,,1,0
-autoimmune,2,MONDO:0005083,psoriasis,general,,,,78,1
+autoimmune,2,MONDO:0005083,psoriasis,general,,,,83,1
+autoimmune,2,MONDO:0005083,psoriasis,pustular,,pustular,,1,0
 autoimmune,3,MONDO:0005101,ulcerative colitis,general,,,,66,1
 autoimmune,3,MONDO:0005101,ulcerative colitis,acute,acute,,,5,1
 autoimmune,3,MONDO:0005101,ulcerative colitis,moderate-active,,moderate-active,,1,0
@@ -20,8 +21,9 @@ autoimmune,5,MONDO:0007915,systemic lupus erythematosus,general,,,,36,1
 autoimmune,5,MONDO:0007915,systemic lupus erythematosus,Active,,Active,,1,0
 autoimmune,5,MONDO:0007915,systemic lupus erythematosus,neuropsychiatric,,neuropsychiatric,,1,0
 autoimmune,7,MONDO:0010030,Sjogren syndrome,general,,,,17,0
+autoimmune,10,MONDO:0011849,psoriatic arthritis,general,,,,12,0
 cardiovascular,8,MONDO:0005542,acute coronary syndrome,general,,,,9,9
-endocrine,1,MONDO:0005148,type 2 diabetes mellitus,general,,,,125,1
+endocrine,1,MONDO:0005148,type 2 diabetes mellitus,general,,,,126,1
 endocrine,1,MONDO:0005148,type 2 diabetes mellitus,obese,,obese,,2,0
 endocrine,1,MONDO:0005148,type 2 diabetes mellitus,poorly controlled,,poorly controlled,,1,0
 endocrine,2,MONDO:0005147,type 1 diabetes mellitus,general,,,,31,3
@@ -29,7 +31,7 @@ endocrine,3,MONDO:0005133,endometriosis,general,,,,13,0
 endocrine,3,MONDO:0005133,endometriosis,relapsed,relapsed,,,1,1
 endocrine,4,MONDO:0005152,hypopituitarism,general,,,,6,0
 endocrine,5,MONDO:0006964,secondary hyperparathyroidism,general,,,,6,0
-endocrine,10,MONDO:0006909,pituitary dwarfism,general,,,,3,0
+endocrine,11,MONDO:0006909,pituitary dwarfism,general,,,,3,0
 gastroenterology,1,MONDO:0007027,metabolic dysfunction-associated steatohepatitis,general,,,,76,2
 gastroenterology,1,MONDO:0007027,metabolic dysfunction-associated steatohepatitis,PCOS,,PCOS,,1,0
 gastroenterology,1,MONDO:0007027,metabolic dysfunction-associated steatohepatitis,"non-cirrhotic, fibrotic",,"non-cirrhotic, fibrotic",,1,0
@@ -59,8 +61,19 @@ infectious_disease,1,MONDO:0005231,hepatitis C virus infection,relapsed,relapsed
 infectious_disease,2,MONDO:0005109,HIV infectious disease,general,,,,32,1
 infectious_disease,3,MONDO:0005366,chronic hepatitis B virus infection,general,,,,32,1
 infectious_disease,3,MONDO:0005366,chronic hepatitis B virus infection,atypical,,atypical,,1,0
-metabolic,1,MONDO:0021187,hyperlipidemia,general,,,,33,3
-metabolic,1,MONDO:0021187,hyperlipidemia,heterozygous,,heterozygous,,1,0
+infectious_disease,4,MONDO:0005812,influenza,general,,,,19,19
+infectious_disease,4,MONDO:0005812,influenza,H3N2,,H3N2,,2,2
+infectious_disease,4,MONDO:0005812,influenza,H1N1,,H1N1,,1,1
+infectious_disease,6,MONDO:0100338,urinary tract infection,general,,,,12,12
+infectious_disease,6,MONDO:0100338,urinary tract infection,acute,acute,,,5,1
+infectious_disease,6,MONDO:0100338,urinary tract infection,complicated,,complicated,,2,2
+infectious_disease,7,MONDO:0001577,respiratory syncytial virus infectious disease,general,,,,13,12
+infectious_disease,7,MONDO:0001577,respiratory syncytial virus infectious disease,lower respiratory tract,,lower respiratory tract,,1,1
+infectious_disease,20,MONDO:0005984,tinea pedis,general,,,,6,0
+infectious_disease,27,MONDO:0019173,rabies,general,,,,4,4
+metabolic,1,MONDO:0021187,hyperlipidemia,general,,,,41,3
+metabolic,1,MONDO:0021187,hyperlipidemia,heterozygous,,heterozygous,,6,0
+metabolic,1,MONDO:0021187,hyperlipidemia,homozygous,,homozygous,,1,0
 metabolic,4,MONDO:0001586,mucopolysaccharidosis type 1,general,,,,6,2
 metabolic,6,MONDO:0009290,glycogen storage disease II,general,,,,5,0
 metabolic,6,MONDO:0009290,glycogen storage disease II,late-onset,,late-onset,,2,0
@@ -85,14 +98,15 @@ neurology,6,MONDO:0005301,multiple sclerosis,relapsed · RRMS,relapsed,RRMS,,1,0
 neurology,7,MONDO:0010679,Duchenne muscular dystrophy,general,,,,24,0
 neurology,11,MONDO:0007739,Huntington disease,general,,,,15,0
 neurology,16,MONDO:0010383,fragile X syndrome,general,,,,8,0
+neurology,22,MONDO:0009688,myasthenia gravis,general,,,,6,1
 neurology,31,MONDO:0007571,primary erythermalgia,general,,,,3,3
 neurology,31,MONDO:0007571,primary erythermalgia,Primary inherited,,Primary inherited,,1,0
-oncology,1,MONDO:0005233,non-small cell lung carcinoma,general,,,,175,6
-oncology,1,MONDO:0005233,non-small cell lung carcinoma,metastatic,metastatic,,,75,12
-oncology,1,MONDO:0005233,non-small cell lung carcinoma,locally advanced,locally advanced,,,35,9
+oncology,1,MONDO:0005233,non-small cell lung carcinoma,general,,,,176,6
+oncology,1,MONDO:0005233,non-small cell lung carcinoma,metastatic,metastatic,,,76,12
+oncology,1,MONDO:0005233,non-small cell lung carcinoma,locally advanced,locally advanced,,,36,9
 oncology,1,MONDO:0005233,non-small cell lung carcinoma,advanced,advanced,,,34,9
-oncology,1,MONDO:0005233,non-small cell lung carcinoma,relapsed,relapsed,,,31,18
-oncology,1,MONDO:0005233,non-small cell lung carcinoma,non-squamous,,non-squamous,,30,9
+oncology,1,MONDO:0005233,non-small cell lung carcinoma,relapsed,relapsed,,,32,19
+oncology,1,MONDO:0005233,non-small cell lung carcinoma,non-squamous,,non-squamous,,31,9
 oncology,1,MONDO:0005233,non-small cell lung carcinoma,EGFR+,,EGFR+,,16,10
 oncology,1,MONDO:0005233,non-small cell lung carcinoma,squamous,,squamous,,14,3
 oncology,1,MONDO:0005233,non-small cell lung carcinoma,early,early,,,8,8
@@ -121,144 +135,157 @@ oncology,1,MONDO:0005233,non-small cell lung carcinoma,metastatic · BRAF V600E,
 oncology,1,MONDO:0005233,non-small cell lung carcinoma,metastatic · squamous,metastatic,squamous,,1,1
 oncology,1,MONDO:0005233,non-small cell lung carcinoma,relapsed · EGFR+,relapsed,EGFR+,,1,1
 oncology,1,MONDO:0005233,non-small cell lung carcinoma,relapsed · KRAS-mutant,relapsed,KRAS-mutant,,1,0
-oncology,2,MONDO:0007254,breast cancer,general,,,,95,0
-oncology,2,MONDO:0007254,breast cancer,metastatic,metastatic,,,84,2
-oncology,2,MONDO:0007254,breast cancer,TNBC,,TNBC,,44,3
-oncology,2,MONDO:0007254,breast cancer,locally advanced,locally advanced,,,39,14
-oncology,2,MONDO:0007254,breast cancer,relapsed,relapsed,,,32,15
-oncology,2,MONDO:0007254,breast cancer,HER2-,,HER2-,,29,5
-oncology,2,MONDO:0007254,breast cancer,HER2+,,HER2+,,28,2
-oncology,2,MONDO:0007254,breast cancer,early,early,,,28,6
-oncology,2,MONDO:0007254,breast cancer,advanced,advanced,,,20,1
-oncology,2,MONDO:0007254,breast cancer,ER+,,ER+,,18,0
-oncology,2,MONDO:0007254,breast cancer,HR+,,HR+,,13,0
-oncology,2,MONDO:0007254,breast cancer,metastatic · HER2-,metastatic,HER2-,,13,11
-oncology,2,MONDO:0007254,breast cancer,metastatic · TNBC,metastatic,TNBC,,12,9
-oncology,2,MONDO:0007254,breast cancer,male,,male,,9,0
+oncology,2,MONDO:0007254,breast cancer,general,,,,98,0
+oncology,2,MONDO:0007254,breast cancer,metastatic,metastatic,,,87,2
+oncology,2,MONDO:0007254,breast cancer,TNBC,,TNBC,,47,4
+oncology,2,MONDO:0007254,breast cancer,locally advanced,locally advanced,,,41,14
+oncology,2,MONDO:0007254,breast cancer,relapsed,relapsed,,,34,16
+oncology,2,MONDO:0007254,breast cancer,HER2-,,HER2-,,32,5
+oncology,2,MONDO:0007254,breast cancer,HER2+,,HER2+,,30,2
+oncology,2,MONDO:0007254,breast cancer,early,early,,,29,6
+oncology,2,MONDO:0007254,breast cancer,advanced,advanced,,,22,1
+oncology,2,MONDO:0007254,breast cancer,ER+,,ER+,,20,0
+oncology,2,MONDO:0007254,breast cancer,metastatic · TNBC,metastatic,TNBC,,15,12
+oncology,2,MONDO:0007254,breast cancer,HR+,,HR+,,14,0
+oncology,2,MONDO:0007254,breast cancer,metastatic · HER2-,metastatic,HER2-,,14,12
+oncology,2,MONDO:0007254,breast cancer,metastatic · HR+,metastatic,HR+,,11,8
+oncology,2,MONDO:0007254,breast cancer,male,,male,,10,0
 oncology,2,MONDO:0007254,breast cancer,metastatic · HER2+,metastatic,HER2+,,9,1
-oncology,2,MONDO:0007254,breast cancer,metastatic · HR+,metastatic,HR+,,9,6
-oncology,2,MONDO:0007254,breast cancer,ER-,,ER-,,6,0
+oncology,2,MONDO:0007254,breast cancer,ER-,,ER-,,7,0
+oncology,2,MONDO:0007254,breast cancer,early · HER2+,early,HER2+,,6,1
+oncology,2,MONDO:0007254,breast cancer,"HR+, HER2-",,"HR+, HER2-",,5,0
+oncology,2,MONDO:0007254,breast cancer,PR-,,PR-,,5,0
+oncology,2,MONDO:0007254,breast cancer,"advanced · ER+, HER2-",advanced,"ER+, HER2-",,5,0
 oncology,2,MONDO:0007254,breast cancer,advanced · HER2+,advanced,HER2+,,5,5
-oncology,2,MONDO:0007254,breast cancer,early · HER2+,early,HER2+,,5,0
-oncology,2,MONDO:0007254,breast cancer,"HR+, HER2-",,"HR+, HER2-",,4,0
+oncology,2,MONDO:0007254,breast cancer,metastatic · ER+,metastatic,ER+,,5,5
 oncology,2,MONDO:0007254,breast cancer,HR+/HER2-,,HR+/HER2-,,4,0
-oncology,2,MONDO:0007254,breast cancer,PR-,,PR-,,4,0
-oncology,2,MONDO:0007254,breast cancer,"advanced · ER+, HER2-",advanced,"ER+, HER2-",,4,0
 oncology,2,MONDO:0007254,breast cancer,advanced · TNBC,advanced,TNBC,,4,2
-oncology,2,MONDO:0007254,breast cancer,metastatic · ER+,metastatic,ER+,,4,4
 oncology,2,MONDO:0007254,breast cancer,PR+,,PR+,,3,0
+oncology,2,MONDO:0007254,breast cancer,advanced · HR+,advanced,HR+,,3,3
 oncology,2,MONDO:0007254,breast cancer,locally advanced · HER2+,locally advanced,HER2+,,3,3
-oncology,2,MONDO:0007254,breast cancer,advanced · HR+,advanced,HR+,,2,2
 oncology,2,MONDO:0007254,breast cancer,"advanced · HR+, HER2-",advanced,"HR+, HER2-",,2,0
 oncology,2,MONDO:0007254,breast cancer,ductal carcinoma,,ductal carcinoma,,2,0
+oncology,2,MONDO:0007254,breast cancer,early · TNBC,early,TNBC,,2,2
 oncology,2,MONDO:0007254,breast cancer,early · adjuvant,early,,adjuvant,2,0
+oncology,2,MONDO:0007254,breast cancer,locally advanced · HER2-,locally advanced,HER2-,,2,2
 oncology,2,MONDO:0007254,breast cancer,relapsed · HER2+,relapsed,HER2+,,2,2
 oncology,2,MONDO:0007254,breast cancer,relapsed · HER2-,relapsed,HER2-,,2,2
 oncology,2,MONDO:0007254,breast cancer,relapsed · HR+,relapsed,HR+,,2,2
+oncology,2,MONDO:0007254,breast cancer,relapsed · TNBC,relapsed,TNBC,,2,2
+oncology,2,MONDO:0007254,breast cancer,BRCA-mutant,,BRCA-mutant,,1,0
+oncology,2,MONDO:0007254,breast cancer,"ER+, AR+",,"ER+, AR+",,1,0
 oncology,2,MONDO:0007254,breast cancer,HER2+/HR+,,HER2+/HR+,,1,0
+oncology,2,MONDO:0007254,breast cancer,"HR-, GFR-",,"HR-, GFR-",,1,0
 oncology,2,MONDO:0007254,breast cancer,advanced · HER2-,advanced,HER2-,,1,1
 oncology,2,MONDO:0007254,breast cancer,advanced · squamous,advanced,squamous,,1,1
 oncology,2,MONDO:0007254,breast cancer,early · HR+,early,HR+,,1,1
-oncology,2,MONDO:0007254,breast cancer,early · TNBC,early,TNBC,,1,1
-oncology,2,MONDO:0007254,breast cancer,locally advanced · HER2-,locally advanced,HER2-,,1,1
 oncology,2,MONDO:0007254,breast cancer,locally advanced · HR+,locally advanced,HR+,,1,1
+oncology,2,MONDO:0007254,breast cancer,locally advanced · TNBC,locally advanced,TNBC,,1,1
 oncology,2,MONDO:0007254,breast cancer,"metastatic · ER+, HER2-",metastatic,"ER+, HER2-",,1,0
-oncology,2,MONDO:0007254,breast cancer,relapsed · TNBC,relapsed,TNBC,,1,1
-oncology,3,MONDO:0008315,prostate cancer,general,,,,64,3
-oncology,3,MONDO:0008315,prostate cancer,metastatic,metastatic,,,33,10
-oncology,3,MONDO:0008315,prostate cancer,metastatic · castration-resistant,metastatic,castration-resistant,,31,1
-oncology,3,MONDO:0008315,prostate cancer,advanced · castration-resistant,advanced,castration-resistant,,22,0
-oncology,3,MONDO:0008315,prostate cancer,relapsed,relapsed,,,20,18
-oncology,3,MONDO:0008315,prostate cancer,castration-resistant,,castration-resistant,,16,13
-oncology,3,MONDO:0008315,prostate cancer,locally advanced,locally advanced,,,9,6
-oncology,3,MONDO:0008315,prostate cancer,metastatic · hormone-sensitive,metastatic,hormone-sensitive,,8,0
-oncology,3,MONDO:0008315,prostate cancer,advanced,advanced,,,6,2
-oncology,3,MONDO:0008315,prostate cancer,high-risk,,high-risk,,5,5
-oncology,3,MONDO:0008315,prostate cancer,adenocarcinoma,,adenocarcinoma,,4,0
-oncology,3,MONDO:0008315,prostate cancer,HR+,,HR+,,3,3
-oncology,3,MONDO:0008315,prostate cancer,early,early,,,3,3
-oncology,3,MONDO:0008315,prostate cancer,advanced · androgen-resistant,advanced,androgen-resistant,,1,0
-oncology,3,MONDO:0008315,prostate cancer,advanced · metastatic castration-resistant,advanced,metastatic castration-resistant,,1,0
-oncology,3,MONDO:0008315,prostate cancer,early · castration-resistant,early,castration-resistant,,1,0
-oncology,3,MONDO:0008315,prostate cancer,metastatic · castration-sensitive · 1L,metastatic,castration-sensitive,1L,1,0
-oncology,3,MONDO:0008315,prostate cancer,relapsed · 2L,relapsed,,2L,1,0
-oncology,3,MONDO:0008315,prostate cancer,relapsed · castration-resistant,relapsed,castration-resistant,,1,0
-oncology,4,MONDO:0005575,colorectal cancer,general,,,,62,3
-oncology,4,MONDO:0005575,colorectal cancer,metastatic,metastatic,,,53,5
-oncology,4,MONDO:0005575,colorectal cancer,relapsed,relapsed,,,16,4
-oncology,4,MONDO:0005575,colorectal cancer,locally advanced,locally advanced,,,9,5
-oncology,4,MONDO:0005575,colorectal cancer,advanced,advanced,,,8,1
-oncology,4,MONDO:0005575,colorectal cancer,early,early,,,4,4
-oncology,4,MONDO:0005575,colorectal cancer,mismatch repair-proficient,,mismatch repair-proficient,,3,0
-oncology,4,MONDO:0005575,colorectal cancer,relapsed · 2L,relapsed,,2L,3,0
-oncology,4,MONDO:0005575,colorectal cancer,HER2+,,HER2+,,2,2
-oncology,4,MONDO:0005575,colorectal cancer,metastatic · BRAF V600E,metastatic,BRAF V600E,,2,0
-oncology,4,MONDO:0005575,colorectal cancer,microsatellite stable,,microsatellite stable,,2,0
-oncology,4,MONDO:0005575,colorectal cancer,BRAF V600E,,BRAF V600E,,1,0
-oncology,4,MONDO:0005575,colorectal cancer,MSS,,MSS,,1,0
-oncology,4,MONDO:0005575,colorectal cancer,RAS-mutant,,RAS-mutant,,1,0
-oncology,4,MONDO:0005575,colorectal cancer,TNBC,,TNBC,,1,0
-oncology,4,MONDO:0005575,colorectal cancer,relapsed · microsatellite stable,relapsed,microsatellite stable,,1,0
-oncology,5,MONDO:0018874,acute myeloid leukemia,general,,,,78,76
-oncology,5,MONDO:0018874,acute myeloid leukemia,relapsed,relapsed,,,29,8
-oncology,5,MONDO:0018874,acute myeloid leukemia,ambiguous lineage,,ambiguous lineage,,3,3
-oncology,5,MONDO:0018874,acute myeloid leukemia,relapsed · 2L,relapsed,,2L,3,0
-oncology,5,MONDO:0018874,acute myeloid leukemia,FLT3-mutant,,FLT3-mutant,,2,2
+oncology,3,MONDO:0005575,colorectal cancer,general,,,,69,2
+oncology,3,MONDO:0005575,colorectal cancer,metastatic,metastatic,,,62,5
+oncology,3,MONDO:0005575,colorectal cancer,relapsed,relapsed,,,23,6
+oncology,3,MONDO:0005575,colorectal cancer,locally advanced,locally advanced,,,15,9
+oncology,3,MONDO:0005575,colorectal cancer,advanced,advanced,,,11,3
+oncology,3,MONDO:0005575,colorectal cancer,mismatch repair-proficient,,mismatch repair-proficient,,8,0
+oncology,3,MONDO:0005575,colorectal cancer,early,early,,,7,7
+oncology,3,MONDO:0005575,colorectal cancer,microsatellite stable,,microsatellite stable,,7,0
+oncology,3,MONDO:0005575,colorectal cancer,squamous,,squamous,,5,5
+oncology,3,MONDO:0005575,colorectal cancer,relapsed · 2L,relapsed,,2L,4,0
+oncology,3,MONDO:0005575,colorectal cancer,HER2+,,HER2+,,3,2
+oncology,3,MONDO:0005575,colorectal cancer,MSI-H,,MSI-H,,3,0
+oncology,3,MONDO:0005575,colorectal cancer,RAS-mutant,,RAS-mutant,,3,0
+oncology,3,MONDO:0005575,colorectal cancer,MSS,,MSS,,2,0
+oncology,3,MONDO:0005575,colorectal cancer,metastatic · BRAF V600E,metastatic,BRAF V600E,,2,0
+oncology,3,MONDO:0005575,colorectal cancer,relapsed · microsatellite stable,relapsed,microsatellite stable,,2,0
+oncology,3,MONDO:0005575,colorectal cancer,squamous cell carcinoma,,squamous cell carcinoma,,2,0
+oncology,3,MONDO:0005575,colorectal cancer,BRAF V600E,,BRAF V600E,,1,0
+oncology,3,MONDO:0005575,colorectal cancer,DMMR,,DMMR,,1,0
+oncology,3,MONDO:0005575,colorectal cancer,TNBC,,TNBC,,1,0
+oncology,4,MONDO:0008315,prostate cancer,general,,,,64,3
+oncology,4,MONDO:0008315,prostate cancer,metastatic,metastatic,,,33,10
+oncology,4,MONDO:0008315,prostate cancer,metastatic · castration-resistant,metastatic,castration-resistant,,31,1
+oncology,4,MONDO:0008315,prostate cancer,advanced · castration-resistant,advanced,castration-resistant,,22,0
+oncology,4,MONDO:0008315,prostate cancer,relapsed,relapsed,,,20,18
+oncology,4,MONDO:0008315,prostate cancer,castration-resistant,,castration-resistant,,16,13
+oncology,4,MONDO:0008315,prostate cancer,locally advanced,locally advanced,,,9,6
+oncology,4,MONDO:0008315,prostate cancer,metastatic · hormone-sensitive,metastatic,hormone-sensitive,,8,0
+oncology,4,MONDO:0008315,prostate cancer,advanced,advanced,,,6,2
+oncology,4,MONDO:0008315,prostate cancer,high-risk,,high-risk,,5,5
+oncology,4,MONDO:0008315,prostate cancer,adenocarcinoma,,adenocarcinoma,,4,0
+oncology,4,MONDO:0008315,prostate cancer,HR+,,HR+,,3,3
+oncology,4,MONDO:0008315,prostate cancer,early,early,,,3,3
+oncology,4,MONDO:0008315,prostate cancer,advanced · androgen-resistant,advanced,androgen-resistant,,1,0
+oncology,4,MONDO:0008315,prostate cancer,advanced · metastatic castration-resistant,advanced,metastatic castration-resistant,,1,0
+oncology,4,MONDO:0008315,prostate cancer,early · castration-resistant,early,castration-resistant,,1,0
+oncology,4,MONDO:0008315,prostate cancer,metastatic · castration-sensitive · 1L,metastatic,castration-sensitive,1L,1,0
+oncology,4,MONDO:0008315,prostate cancer,relapsed · 2L,relapsed,,2L,1,0
+oncology,4,MONDO:0008315,prostate cancer,relapsed · castration-resistant,relapsed,castration-resistant,,1,0
+oncology,5,MONDO:0018874,acute myeloid leukemia,general,,,,85,81
+oncology,5,MONDO:0018874,acute myeloid leukemia,relapsed,relapsed,,,34,9
+oncology,5,MONDO:0018874,acute myeloid leukemia,ambiguous lineage,,ambiguous lineage,,5,5
+oncology,5,MONDO:0018874,acute myeloid leukemia,FLT3-mutant,,FLT3-mutant,,4,4
+oncology,5,MONDO:0018874,acute myeloid leukemia,relapsed · 2L,relapsed,,2L,4,0
 oncology,5,MONDO:0018874,acute myeloid leukemia,NPM1-mutant,,NPM1-mutant,,2,2
 oncology,5,MONDO:0018874,acute myeloid leukemia,early · FLT3-mutant · 1L,early,FLT3-mutant,1L,1,0
 oncology,5,MONDO:0018874,acute myeloid leukemia,relapsed · FLT3-mutant · 3L+,relapsed,FLT3-mutant,3L+,1,0
-oncology,6,MONDO:0009831,malignant pancreatic neoplasm,general,,,,58,2
-oncology,6,MONDO:0009831,malignant pancreatic neoplasm,metastatic,metastatic,,,43,3
-oncology,6,MONDO:0009831,malignant pancreatic neoplasm,locally advanced,locally advanced,,,13,3
-oncology,6,MONDO:0009831,malignant pancreatic neoplasm,early,early,,,9,9
-oncology,6,MONDO:0009831,malignant pancreatic neoplasm,advanced,advanced,,,8,0
-oncology,6,MONDO:0009831,malignant pancreatic neoplasm,relapsed,relapsed,,,7,7
-oncology,6,MONDO:0009831,malignant pancreatic neoplasm,metastatic · adenocarcinoma,metastatic,adenocarcinoma,,1,0
-oncology,6,MONDO:0009831,malignant pancreatic neoplasm,squamous,,squamous,,1,1
-oncology,7,MONDO:0007256,hepatocellular carcinoma,general,,,,64,2
-oncology,7,MONDO:0007256,hepatocellular carcinoma,advanced,advanced,,,31,4
-oncology,7,MONDO:0007256,hepatocellular carcinoma,locally advanced,locally advanced,,,10,4
-oncology,7,MONDO:0007256,hepatocellular carcinoma,metastatic,metastatic,,,10,5
+oncology,6,MONDO:0009693,plasma cell myeloma,general,,,,73,0
+oncology,6,MONDO:0009693,plasma cell myeloma,relapsed,relapsed,,,41,5
+oncology,6,MONDO:0009693,plasma cell myeloma,smoldering,,smoldering,,8,8
+oncology,6,MONDO:0009693,plasma cell myeloma,relapsed · 2L,relapsed,,2L,7,0
+oncology,6,MONDO:0009693,plasma cell myeloma,early · 1L,early,,1L,6,0
+oncology,6,MONDO:0009693,plasma cell myeloma,early,early,,,5,5
+oncology,6,MONDO:0009693,plasma cell myeloma,locally advanced,locally advanced,,,5,5
+oncology,6,MONDO:0009693,plasma cell myeloma,advanced,advanced,,,3,1
+oncology,7,MONDO:0007256,hepatocellular carcinoma,general,,,,67,2
+oncology,7,MONDO:0007256,hepatocellular carcinoma,advanced,advanced,,,34,4
+oncology,7,MONDO:0007256,hepatocellular carcinoma,locally advanced,locally advanced,,,13,4
+oncology,7,MONDO:0007256,hepatocellular carcinoma,metastatic,metastatic,,,13,5
+oncology,7,MONDO:0007256,hepatocellular carcinoma,relapsed,relapsed,,,5,3
+oncology,7,MONDO:0007256,hepatocellular carcinoma,relapsed · 2L,relapsed,,2L,5,0
 oncology,7,MONDO:0007256,hepatocellular carcinoma,early,early,,,3,3
-oncology,7,MONDO:0007256,hepatocellular carcinoma,relapsed,relapsed,,,3,2
-oncology,7,MONDO:0007256,hepatocellular carcinoma,relapsed · 2L,relapsed,,2L,3,0
-oncology,8,MONDO:0009693,plasma cell myeloma,general,,,,67,0
-oncology,8,MONDO:0009693,plasma cell myeloma,relapsed,relapsed,,,36,5
-oncology,8,MONDO:0009693,plasma cell myeloma,smoldering,,smoldering,,7,7
-oncology,8,MONDO:0009693,plasma cell myeloma,relapsed · 2L,relapsed,,2L,6,0
-oncology,8,MONDO:0009693,plasma cell myeloma,early,early,,,4,4
-oncology,8,MONDO:0009693,plasma cell myeloma,early · 1L,early,,1L,4,0
-oncology,8,MONDO:0009693,plasma cell myeloma,locally advanced,locally advanced,,,4,4
-oncology,8,MONDO:0009693,plasma cell myeloma,advanced,advanced,,,3,1
-oncology,9,MONDO:0008170,ovarian cancer,general,,,,49,0
-oncology,9,MONDO:0008170,ovarian cancer,relapsed,relapsed,,,19,3
-oncology,9,MONDO:0008170,ovarian cancer,advanced · platinum-resistant · 2L,advanced,platinum-resistant,2L,9,0
-oncology,9,MONDO:0008170,ovarian cancer,locally advanced,locally advanced,,,8,8
-oncology,9,MONDO:0008170,ovarian cancer,advanced,advanced,,,7,5
-oncology,9,MONDO:0008170,ovarian cancer,metastatic,metastatic,,,7,3
-oncology,9,MONDO:0008170,ovarian cancer,clear cell,,clear cell,,4,0
-oncology,9,MONDO:0008170,ovarian cancer,serous,,serous,,3,0
-oncology,9,MONDO:0008170,ovarian cancer,high-grade serous,,high-grade serous,,2,1
-oncology,9,MONDO:0008170,ovarian cancer,Epithelial,,Epithelial,,1,0
-oncology,9,MONDO:0008170,ovarian cancer,TP53-mutant,,TP53-mutant,,1,0
-oncology,9,MONDO:0008170,ovarian cancer,advanced · high-grade,advanced,high-grade,,1,0
-oncology,9,MONDO:0008170,ovarian cancer,early,early,,,1,1
-oncology,9,MONDO:0008170,ovarian cancer,high grade,,high grade,,1,1
-oncology,9,MONDO:0008170,ovarian cancer,platinum-sensitive,,platinum-sensitive,,1,1
-oncology,9,MONDO:0008170,ovarian cancer,relapsed · 2L,relapsed,,2L,1,0
-oncology,9,MONDO:0008170,ovarian cancer,relapsed · platinum-resistant,relapsed,platinum-resistant,,1,0
-oncology,9,MONDO:0008170,ovarian cancer,relapsed · platinum-resistant · 3L+,relapsed,platinum-resistant,3L+,1,0
-oncology,9,MONDO:0008170,ovarian cancer,relapsed · platinum-sensitive,relapsed,platinum-sensitive,,1,0
-oncology,9,MONDO:0008170,ovarian cancer,squamous,,squamous,,1,1
-oncology,10,MONDO:0005105,melanoma,general,,,,44,1
-oncology,10,MONDO:0005105,melanoma,metastatic,metastatic,,,33,7
-oncology,10,MONDO:0005105,melanoma,locally advanced,locally advanced,,,20,8
-oncology,10,MONDO:0005105,melanoma,advanced,advanced,,,10,4
-oncology,10,MONDO:0005105,melanoma,relapsed,relapsed,,,5,5
-oncology,10,MONDO:0005105,melanoma,acral lentiginous,,acral lentiginous,,1,0
-oncology,10,MONDO:0005105,melanoma,cutaneous,,cutaneous,,1,0
-oncology,10,MONDO:0005105,melanoma,metastatic · BRAF V600E,metastatic,BRAF V600E,,1,0
-oncology,10,MONDO:0005105,melanoma,mucosal,,mucosal,,1,0
+oncology,8,MONDO:0009831,malignant pancreatic neoplasm,general,,,,58,2
+oncology,8,MONDO:0009831,malignant pancreatic neoplasm,metastatic,metastatic,,,43,3
+oncology,8,MONDO:0009831,malignant pancreatic neoplasm,locally advanced,locally advanced,,,13,3
+oncology,8,MONDO:0009831,malignant pancreatic neoplasm,early,early,,,9,9
+oncology,8,MONDO:0009831,malignant pancreatic neoplasm,advanced,advanced,,,8,0
+oncology,8,MONDO:0009831,malignant pancreatic neoplasm,relapsed,relapsed,,,7,7
+oncology,8,MONDO:0009831,malignant pancreatic neoplasm,metastatic · adenocarcinoma,metastatic,adenocarcinoma,,1,0
+oncology,8,MONDO:0009831,malignant pancreatic neoplasm,squamous,,squamous,,1,1
+oncology,9,MONDO:0005105,melanoma,general,,,,53,1
+oncology,9,MONDO:0005105,melanoma,metastatic,metastatic,,,42,8
+oncology,9,MONDO:0005105,melanoma,locally advanced,locally advanced,,,28,11
+oncology,9,MONDO:0005105,melanoma,advanced,advanced,,,15,4
+oncology,9,MONDO:0005105,melanoma,relapsed,relapsed,,,11,10
+oncology,9,MONDO:0005105,melanoma,mucosal,,mucosal,,5,0
+oncology,9,MONDO:0005105,melanoma,cutaneous,,cutaneous,,4,0
+oncology,9,MONDO:0005105,melanoma,acral lentiginous,,acral lentiginous,,3,0
+oncology,9,MONDO:0005105,melanoma,uveal,,uveal,,2,0
+oncology,9,MONDO:0005105,melanoma,BRAF V600E,,BRAF V600E,,1,0
+oncology,9,MONDO:0005105,melanoma,advanced · PD-L1+ · 2L,advanced,PD-L1+,2L,1,0
+oncology,9,MONDO:0005105,melanoma,early,early,,,1,1
+oncology,9,MONDO:0005105,melanoma,metastatic · BRAF V600E,metastatic,BRAF V600E,,1,0
+oncology,9,MONDO:0005105,melanoma,neoadjuvant,,,neoadjuvant,1,0
+oncology,10,MONDO:0008170,ovarian cancer,general,,,,49,0
+oncology,10,MONDO:0008170,ovarian cancer,relapsed,relapsed,,,19,3
+oncology,10,MONDO:0008170,ovarian cancer,advanced · platinum-resistant · 2L,advanced,platinum-resistant,2L,9,0
+oncology,10,MONDO:0008170,ovarian cancer,locally advanced,locally advanced,,,8,8
+oncology,10,MONDO:0008170,ovarian cancer,advanced,advanced,,,7,5
+oncology,10,MONDO:0008170,ovarian cancer,metastatic,metastatic,,,7,3
+oncology,10,MONDO:0008170,ovarian cancer,clear cell,,clear cell,,4,0
+oncology,10,MONDO:0008170,ovarian cancer,serous,,serous,,3,0
+oncology,10,MONDO:0008170,ovarian cancer,high-grade serous,,high-grade serous,,2,1
+oncology,10,MONDO:0008170,ovarian cancer,Epithelial,,Epithelial,,1,0
+oncology,10,MONDO:0008170,ovarian cancer,TP53-mutant,,TP53-mutant,,1,0
+oncology,10,MONDO:0008170,ovarian cancer,advanced · high-grade,advanced,high-grade,,1,0
+oncology,10,MONDO:0008170,ovarian cancer,early,early,,,1,1
+oncology,10,MONDO:0008170,ovarian cancer,high grade,,high grade,,1,1
+oncology,10,MONDO:0008170,ovarian cancer,platinum-sensitive,,platinum-sensitive,,1,1
+oncology,10,MONDO:0008170,ovarian cancer,relapsed · 2L,relapsed,,2L,1,0
+oncology,10,MONDO:0008170,ovarian cancer,relapsed · platinum-resistant,relapsed,platinum-resistant,,1,0
+oncology,10,MONDO:0008170,ovarian cancer,relapsed · platinum-resistant · 3L+,relapsed,platinum-resistant,3L+,1,0
+oncology,10,MONDO:0008170,ovarian cancer,relapsed · platinum-sensitive,relapsed,platinum-sensitive,,1,0
+oncology,10,MONDO:0008170,ovarian cancer,squamous,,squamous,,1,1
 oncology,12,MONDO:0018881,myelodysplastic syndrome,general,,,,42,2
 oncology,12,MONDO:0018881,myelodysplastic syndrome,relapsed,relapsed,,,7,4
 oncology,12,MONDO:0018881,myelodysplastic syndrome,advanced,advanced,,,3,2
@@ -272,69 +299,72 @@ oncology,13,MONDO:0001056,gastric cancer,HER2+,,HER2+,,7,0
 oncology,13,MONDO:0001056,gastric cancer,locally advanced,locally advanced,,,7,7
 oncology,13,MONDO:0001056,gastric cancer,relapsed,relapsed,,,7,7
 oncology,13,MONDO:0001056,gastric cancer,early,early,,,3,3
-oncology,13,MONDO:0001056,gastric cancer,EBV+,,EBV+,,1,0
 oncology,13,MONDO:0001056,gastric cancer,HER2-,,HER2-,,1,1
 oncology,13,MONDO:0001056,gastric cancer,locally advanced · HER2+,locally advanced,HER2+,,1,1
 oncology,13,MONDO:0001056,gastric cancer,relapsed · 2L,relapsed,,2L,1,0
 oncology,13,MONDO:0001056,gastric cancer,squamous,,squamous,,1,0
-oncology,14,MONDO:0008433,small cell lung carcinoma,general,,,,33,2
-oncology,14,MONDO:0008433,small cell lung carcinoma,metastatic,metastatic,,,18,1
-oncology,14,MONDO:0008433,small cell lung carcinoma,relapsed,relapsed,,,11,6
-oncology,14,MONDO:0008433,small cell lung carcinoma,advanced,advanced,,,6,0
-oncology,14,MONDO:0008433,small cell lung carcinoma,locally advanced,locally advanced,,,6,1
-oncology,14,MONDO:0008433,small cell lung carcinoma,relapsed · Platinum refractory,relapsed,Platinum refractory,,5,0
-oncology,15,MONDO:0018906,follicular lymphoma,general,,,,33,1
-oncology,15,MONDO:0018906,follicular lymphoma,relapsed,relapsed,,,16,4
-oncology,15,MONDO:0018906,follicular lymphoma,locally advanced,locally advanced,,,8,8
-oncology,15,MONDO:0018906,follicular lymphoma,metastatic,metastatic,,,8,8
-oncology,15,MONDO:0018906,follicular lymphoma,early,early,,,7,7
-oncology,15,MONDO:0018906,follicular lymphoma,grade 3b,,grade 3b,,2,0
-oncology,15,MONDO:0018906,follicular lymphoma,follicular B cell,,follicular B cell,,1,0
-oncology,16,MONDO:0018905,diffuse large B-cell lymphoma,general,,,,28,2
-oncology,16,MONDO:0018905,diffuse large B-cell lymphoma,relapsed,relapsed,,,13,0
-oncology,16,MONDO:0018905,diffuse large B-cell lymphoma,relapsed · Refractory · 3L+,relapsed,Refractory,3L+,10,0
-oncology,16,MONDO:0018905,diffuse large B-cell lymphoma,Non-GCB/ABC,,Non-GCB/ABC,,2,0
-oncology,16,MONDO:0018905,diffuse large B-cell lymphoma,ALK+,,ALK+,,1,1
-oncology,16,MONDO:0018905,diffuse large B-cell lymphoma,EBV+,,EBV+,,1,0
-oncology,16,MONDO:0018905,diffuse large B-cell lymphoma,locally advanced,locally advanced,,,1,1
-oncology,16,MONDO:0018905,diffuse large B-cell lymphoma,metastatic,metastatic,,,1,1
-oncology,16,MONDO:0018905,diffuse large B-cell lymphoma,relapsed · transformed follicular lymphoma,relapsed,transformed follicular lymphoma,,1,0
-oncology,17,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,general,,,,23,0
-oncology,17,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,B-cell,,B-cell,,11,0
-oncology,17,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,relapsed,relapsed,,,9,3
+oncology,14,MONDO:0018905,diffuse large B-cell lymphoma,general,,,,37,2
+oncology,14,MONDO:0018905,diffuse large B-cell lymphoma,relapsed,relapsed,,,22,1
+oncology,14,MONDO:0018905,diffuse large B-cell lymphoma,relapsed · Refractory · 3L+,relapsed,Refractory,3L+,17,0
+oncology,14,MONDO:0018905,diffuse large B-cell lymphoma,locally advanced,locally advanced,,,5,5
+oncology,14,MONDO:0018905,diffuse large B-cell lymphoma,metastatic,metastatic,,,5,5
+oncology,14,MONDO:0018905,diffuse large B-cell lymphoma,early,early,,,3,3
+oncology,14,MONDO:0018905,diffuse large B-cell lymphoma,ALK+,,ALK+,,2,2
+oncology,14,MONDO:0018905,diffuse large B-cell lymphoma,Non-GCB/ABC,,Non-GCB/ABC,,2,0
+oncology,14,MONDO:0018905,diffuse large B-cell lymphoma,relapsed · transformed follicular lymphoma,relapsed,transformed follicular lymphoma,,2,0
+oncology,14,MONDO:0018905,diffuse large B-cell lymphoma,EBV+,,EBV+,,1,0
+oncology,14,MONDO:0018905,diffuse large B-cell lymphoma,high-risk,,high-risk,,1,1
+oncology,16,MONDO:0018906,follicular lymphoma,general,,,,33,1
+oncology,16,MONDO:0018906,follicular lymphoma,relapsed,relapsed,,,16,4
+oncology,16,MONDO:0018906,follicular lymphoma,locally advanced,locally advanced,,,8,8
+oncology,16,MONDO:0018906,follicular lymphoma,metastatic,metastatic,,,8,8
+oncology,16,MONDO:0018906,follicular lymphoma,early,early,,,7,7
+oncology,16,MONDO:0018906,follicular lymphoma,grade 3b,,grade 3b,,2,0
+oncology,16,MONDO:0018906,follicular lymphoma,follicular B cell,,follicular B cell,,1,0
+oncology,17,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,general,,,,27,0
+oncology,17,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,B-cell,,B-cell,,14,0
+oncology,17,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,relapsed,relapsed,,,13,3
+oncology,17,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,early,early,,,2,2
+oncology,17,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,locally advanced,locally advanced,,,2,2
+oncology,17,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,metastatic,metastatic,,,2,2
 oncology,17,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,1L,,,1L,1,0
-oncology,17,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,early,early,,,1,1
-oncology,17,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,locally advanced,locally advanced,,,1,1
-oncology,17,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,metastatic,metastatic,,,1,1
-oncology,18,MONDO:0005086,renal cell carcinoma,general,,,,19,2
-oncology,18,MONDO:0005086,renal cell carcinoma,metastatic,metastatic,,,16,4
-oncology,18,MONDO:0005086,renal cell carcinoma,advanced,advanced,,,7,3
-oncology,18,MONDO:0005086,renal cell carcinoma,clear cell,,clear cell,,6,0
-oncology,18,MONDO:0005086,renal cell carcinoma,locally advanced,locally advanced,,,5,5
-oncology,18,MONDO:0005086,renal cell carcinoma,metastatic · clear-cell,metastatic,clear-cell,,3,0
-oncology,18,MONDO:0005086,renal cell carcinoma,non-clear cell,,non-clear cell,,2,0
-oncology,18,MONDO:0005086,renal cell carcinoma,papillary,,papillary,,2,0
-oncology,18,MONDO:0005086,renal cell carcinoma,relapsed,relapsed,,,2,2
-oncology,22,MONDO:0004952,Hodgkins lymphoma,general,,,,20,4
-oncology,22,MONDO:0004952,Hodgkins lymphoma,relapsed,relapsed,,,12,2
-oncology,22,MONDO:0004952,Hodgkins lymphoma,classical,,classical,,8,0
+oncology,18,MONDO:0004967,acute lymphoblastic leukemia,general,,,,27,18
+oncology,18,MONDO:0004967,acute lymphoblastic leukemia,relapsed,relapsed,,,11,3
+oncology,18,MONDO:0004967,acute lymphoblastic leukemia,B-cell,,B-cell,,10,6
+oncology,18,MONDO:0004967,acute lymphoblastic leukemia,early · maintenance,early,,maintenance,4,0
+oncology,18,MONDO:0004967,acute lymphoblastic leukemia,relapsed · B-precursor,relapsed,B-precursor,,2,0
+oncology,18,MONDO:0004967,acute lymphoblastic leukemia,B-precursor,,B-precursor,,1,1
+oncology,18,MONDO:0004967,acute lymphoblastic leukemia,Ph+,,Ph+,,1,1
+oncology,18,MONDO:0004967,acute lymphoblastic leukemia,Ph-like,,Ph-like,,1,1
+oncology,18,MONDO:0004967,acute lymphoblastic leukemia,T-cell,,T-cell,,1,1
+oncology,18,MONDO:0004967,acute lymphoblastic leukemia,locally advanced,locally advanced,,,1,1
+oncology,18,MONDO:0004967,acute lymphoblastic leukemia,metastatic,metastatic,,,1,1
+oncology,19,MONDO:0005086,renal cell carcinoma,general,,,,21,2
+oncology,19,MONDO:0005086,renal cell carcinoma,metastatic,metastatic,,,18,5
+oncology,19,MONDO:0005086,renal cell carcinoma,advanced,advanced,,,9,4
+oncology,19,MONDO:0005086,renal cell carcinoma,clear cell,,clear cell,,9,0
+oncology,19,MONDO:0005086,renal cell carcinoma,locally advanced,locally advanced,,,6,5
+oncology,19,MONDO:0005086,renal cell carcinoma,metastatic · clear-cell,metastatic,clear-cell,,4,0
+oncology,19,MONDO:0005086,renal cell carcinoma,non-clear cell,,non-clear cell,,4,0
+oncology,19,MONDO:0005086,renal cell carcinoma,papillary,,papillary,,3,0
+oncology,19,MONDO:0005086,renal cell carcinoma,relapsed,relapsed,,,3,2
+oncology,19,MONDO:0005086,renal cell carcinoma,advanced · clear cell,advanced,clear cell,,1,0
+oncology,19,MONDO:0005086,renal cell carcinoma,early,early,,,1,1
+oncology,22,MONDO:0004952,Hodgkins lymphoma,general,,,,21,4
+oncology,22,MONDO:0004952,Hodgkins lymphoma,relapsed,relapsed,,,13,2
+oncology,22,MONDO:0004952,Hodgkins lymphoma,classical,,classical,,9,0
 oncology,22,MONDO:0004952,Hodgkins lymphoma,metastatic,metastatic,,,7,7
 oncology,22,MONDO:0004952,Hodgkins lymphoma,locally advanced,locally advanced,,,6,6
 oncology,22,MONDO:0004952,Hodgkins lymphoma,relapsed · 2L,relapsed,,2L,5,0
 oncology,22,MONDO:0004952,Hodgkins lymphoma,classic,,classic,,4,0
 oncology,22,MONDO:0004952,Hodgkins lymphoma,advanced,advanced,,,2,2
 oncology,22,MONDO:0004952,Hodgkins lymphoma,early,early,,,2,2
-oncology,23,MONDO:0044903,myelofibrosis,general,,,,21,2
-oncology,23,MONDO:0044903,myelofibrosis,Post-treated,,Post-treated,,3,0
-oncology,23,MONDO:0044903,myelofibrosis,post-essential thrombocythemia,,post-essential thrombocythemia,,2,0
-oncology,23,MONDO:0044903,myelofibrosis,Post-ET,,Post-ET,,1,1
-oncology,23,MONDO:0044903,myelofibrosis,Post-PV,,Post-PV,,1,1
-oncology,23,MONDO:0044903,myelofibrosis,post-polycythemia vera,,post-polycythemia vera,,1,0
-oncology,26,MONDO:0004967,acute lymphoblastic leukemia,general,,,,12,12
-oncology,26,MONDO:0004967,acute lymphoblastic leukemia,B-cell,,B-cell,,4,4
-oncology,26,MONDO:0004967,acute lymphoblastic leukemia,relapsed,relapsed,,,4,1
-oncology,26,MONDO:0004967,acute lymphoblastic leukemia,early · maintenance,early,,maintenance,3,0
-oncology,26,MONDO:0004967,acute lymphoblastic leukemia,relapsed · B-precursor,relapsed,B-precursor,,1,0
+oncology,24,MONDO:0044903,myelofibrosis,general,,,,21,2
+oncology,24,MONDO:0044903,myelofibrosis,Post-treated,,Post-treated,,3,0
+oncology,24,MONDO:0044903,myelofibrosis,post-essential thrombocythemia,,post-essential thrombocythemia,,2,0
+oncology,24,MONDO:0044903,myelofibrosis,Post-ET,,Post-ET,,1,1
+oncology,24,MONDO:0044903,myelofibrosis,Post-PV,,Post-PV,,1,1
+oncology,24,MONDO:0044903,myelofibrosis,post-polycythemia vera,,post-polycythemia vera,,1,0
 oncology,27,MONDO:0018876,mantle cell lymphoma,general,,,,14,1
 oncology,27,MONDO:0018876,mantle cell lymphoma,relapsed,relapsed,,,10,2
 oncology,27,MONDO:0018876,mantle cell lymphoma,early,early,,,2,2
@@ -345,33 +375,33 @@ oncology,31,MONDO:0011719,gastrointestinal stromal tumor,advanced,advanced,,,1,1
 oncology,35,MONDO:0011996,chronic myeloid leukemia,general,,,,11,3
 oncology,35,MONDO:0011996,chronic myeloid leukemia,relapsed,relapsed,,,2,1
 oncology,35,MONDO:0011996,chronic myeloid leukemia,advanced,advanced,,,1,1
-oncology,39,MONDO:0017604,marginal zone lymphoma,general,,,,9,0
-oncology,39,MONDO:0017604,marginal zone lymphoma,relapsed,relapsed,,,6,6
-oncology,39,MONDO:0017604,marginal zone lymphoma,B-cell,,B-cell,,2,0
-oncology,39,MONDO:0017604,marginal zone lymphoma,early,early,,,1,1
-oncology,39,MONDO:0017604,marginal zone lymphoma,locally advanced,locally advanced,,,1,1
-oncology,39,MONDO:0017604,marginal zone lymphoma,metastatic,metastatic,,,1,1
-oncology,40,MONDO:0002974,cervical cancer,general,,,,8,1
-oncology,40,MONDO:0002974,cervical cancer,relapsed,relapsed,,,3,3
-oncology,40,MONDO:0002974,cervical cancer,locally advanced,locally advanced,,,2,1
-oncology,40,MONDO:0002974,cervical cancer,early,early,,,1,1
-oncology,40,MONDO:0002974,cervical cancer,metastatic,metastatic,,,1,1
-oncology,44,MONDO:0015759,B-cell non-Hodgkin lymphoma,general,,,,7,1
-oncology,44,MONDO:0015759,B-cell non-Hodgkin lymphoma,relapsed,relapsed,,,2,0
-oncology,46,MONDO:0100280,Waldenstrom macroglobulinemia,general,,,,7,1
-oncology,46,MONDO:0100280,Waldenstrom macroglobulinemia,relapsed,relapsed,,,2,1
-oncology,53,MONDO:0019472,extranodal nasal NK/T cell lymphoma,general,,,,6,3
-oncology,53,MONDO:0019472,extranodal nasal NK/T cell lymphoma,nasal type,,nasal type,,2,0
-oncology,53,MONDO:0019472,extranodal nasal NK/T cell lymphoma,relapsed,relapsed,,,1,1
-oncology,66,MONDO:0968974,large B-cell lymphoma,general,,,,4,4
-oncology,66,MONDO:0968974,large B-cell lymphoma,relapsed,relapsed,,,2,0
+oncology,40,MONDO:0017604,marginal zone lymphoma,general,,,,9,0
+oncology,40,MONDO:0017604,marginal zone lymphoma,relapsed,relapsed,,,6,6
+oncology,40,MONDO:0017604,marginal zone lymphoma,B-cell,,B-cell,,2,0
+oncology,40,MONDO:0017604,marginal zone lymphoma,early,early,,,1,1
+oncology,40,MONDO:0017604,marginal zone lymphoma,locally advanced,locally advanced,,,1,1
+oncology,40,MONDO:0017604,marginal zone lymphoma,metastatic,metastatic,,,1,1
+oncology,41,MONDO:0002974,cervical cancer,general,,,,8,1
+oncology,41,MONDO:0002974,cervical cancer,relapsed,relapsed,,,3,3
+oncology,41,MONDO:0002974,cervical cancer,locally advanced,locally advanced,,,2,1
+oncology,41,MONDO:0002974,cervical cancer,early,early,,,1,1
+oncology,41,MONDO:0002974,cervical cancer,metastatic,metastatic,,,1,1
+oncology,45,MONDO:0015759,B-cell non-Hodgkin lymphoma,general,,,,7,1
+oncology,45,MONDO:0015759,B-cell non-Hodgkin lymphoma,relapsed,relapsed,,,2,0
+oncology,47,MONDO:0100280,Waldenstrom macroglobulinemia,general,,,,7,1
+oncology,47,MONDO:0100280,Waldenstrom macroglobulinemia,relapsed,relapsed,,,2,1
+oncology,54,MONDO:0019472,extranodal nasal NK/T cell lymphoma,general,,,,6,3
+oncology,54,MONDO:0019472,extranodal nasal NK/T cell lymphoma,nasal type,,nasal type,,2,0
+oncology,54,MONDO:0019472,extranodal nasal NK/T cell lymphoma,relapsed,relapsed,,,1,1
+oncology,67,MONDO:0968974,large B-cell lymphoma,general,,,,4,4
+oncology,67,MONDO:0968974,large B-cell lymphoma,relapsed,relapsed,,,2,0
 ophthalmology,1,MONDO:0005150,age-related macular degeneration,general,,,,43,2
 ophthalmology,1,MONDO:0005150,age-related macular degeneration,neovascular,,neovascular,,16,0
 ophthalmology,1,MONDO:0005150,age-related macular degeneration,exudative,,exudative,,8,0
 ophthalmology,1,MONDO:0005150,age-related macular degeneration,wet,,wet,,8,0
 ophthalmology,1,MONDO:0005150,age-related macular degeneration,dry,,dry,,3,0
 ophthalmology,1,MONDO:0005150,age-related macular degeneration,advanced,advanced,,,1,1
-ophthalmology,2,MONDO:0006733,dry eye syndrome,general,,,,51,1
+ophthalmology,2,MONDO:0006733,dry eye syndrome,general,,,,52,1
 ophthalmology,2,MONDO:0006733,dry eye syndrome,meibomian gland dysfunction,,meibomian gland dysfunction,,1,0
 ophthalmology,3,MONDO:0005338,open-angle glaucoma,general,,,,27,0
 ophthalmology,3,MONDO:0005338,open-angle glaucoma,Primary open angle,,Primary open angle,,2,0
@@ -381,13 +411,13 @@ ophthalmology,4,MONDO:0004728,diabetic macular edema,center-involved,,center-inv
 ophthalmology,5,MONDO:0019200,retinitis pigmentosa,general,,,,12,3
 ophthalmology,5,MONDO:0019200,retinitis pigmentosa,X-linked,,X-linked,,3,0
 ophthalmology,5,MONDO:0019200,retinitis pigmentosa,advanced,advanced,,,1,0
-other,1,MONDO:0004980,atopic eczema,general,,,,81,0
+other,1,MONDO:0004980,atopic eczema,general,,,,85,0
 other,2,MONDO:0005178,osteoarthritis,general,,,,65,1
 other,2,MONDO:0005178,osteoarthritis,erosive,,erosive,,1,0
 other,2,MONDO:0005178,osteoarthritis,primary,,primary,,1,0
 other,5,MONDO:0005016,diabetic kidney disease,general,,,,26,2
-other,6,MONDO:0005393,gout,general,,,,19,2
-other,6,MONDO:0005393,gout,acute,acute,,,2,0
+other,7,MONDO:0005393,gout,general,,,,18,2
+other,7,MONDO:0005393,gout,acute,acute,,,2,0
 other,15,MONDO:0009179,recessive dystrophic epidermolysis bullosa,general,,,,6,0
 other,15,MONDO:0009179,recessive dystrophic epidermolysis bullosa,Dominant,,Dominant,,1,0
 other,15,MONDO:0009179,recessive dystrophic epidermolysis bullosa,Dominant dystrophic,,Dominant dystrophic,,1,0
@@ -400,14 +430,14 @@ psychiatry,2,MONDO:0005090,schizophrenia,cognitive impairment,,cognitive impairm
 psychiatry,2,MONDO:0005090,schizophrenia,comorbid cerebellar ataxia,,comorbid cerebellar ataxia,,1,0
 psychiatry,2,MONDO:0005090,schizophrenia,maintenance,,,maintenance,1,0
 psychiatry,4,MONDO:0013600,insomnia,general,,,,11,3
-respiratory,1,MONDO:0004979,asthma,general,,,,83,2
-respiratory,1,MONDO:0004979,asthma,allergic,,allergic,,7,0
+respiratory,1,MONDO:0004979,asthma,general,,,,84,2
+respiratory,1,MONDO:0004979,asthma,allergic,,allergic,,8,0
 respiratory,1,MONDO:0004979,asthma,eosinophilic,,eosinophilic,,4,0
 respiratory,1,MONDO:0004979,asthma,atopic,,atopic,,3,0
 respiratory,1,MONDO:0004979,asthma,severe,,severe,,2,0
 respiratory,1,MONDO:0004979,asthma,moderate to severe,,moderate to severe,,1,0
 respiratory,1,MONDO:0004979,asthma,severe uncontrolled,,severe uncontrolled,,1,0
-respiratory,2,MONDO:0005002,chronic obstructive pulmonary disease,general,,,,46,2
+respiratory,2,MONDO:0005002,chronic obstructive pulmonary disease,general,,,,53,2
 respiratory,3,MONDO:0009061,cystic fibrosis,general,,,,43,0
 respiratory,5,MONDO:0015924,pulmonary arterial hypertension,general,,,,14,0
 urology,2,MONDO:0018301,interstitial cystitis,general,,,,10,0

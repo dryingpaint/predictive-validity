@@ -18,7 +18,6 @@ crohn-disease-anti-il23a-antibodies,cynomolgus-toxicology,silent,liver,Monkeys a
 endometriosis-gnrhr-antagonists,monkey-repeat-dose-tox,silent,metabolic_endocrine_bone,Monkeys can lose bone under GnRH antagonism; tox silent; liver prediction held
 diabetic-macular-edema-anti-vegfa-antibodies,ivt-repeat-dose-toxicology,false_alarm,other,Monkey nasal erosions predicted; no nasomucosal signal in PHOTON/PULSAR
 type-2-diabetes-mellitus-gck-activators,gck-gckr-drug-target-mr,stated_safe,metabolic_endocrine_bone,Genetic proxy explicitly predicted no dyslipidaemia; triglycerides rose
-small-cell-lung-carcinoma-anti-pdcd1-antibodies,cyno-monkey-ro,silent,immune;respiratory;skin;cns,Monkeys showed nothing; fatal pneumonitis and immune events in SCLC
 non-small-cell-lung-carcinoma-anti-ctla4-antibodies,cynomolgus-toxicology,silent,immune;gastrointestinal;liver;metabolic_endocrine_bone,Minimal monkey infiltrates did not reflect fatal autoimmune events
 non-small-cell-lung-carcinoma-egfr-inhibitors,herg-rat-dog-tox,stated_safe,cardiovascular,hERG margin over free drug explicitly claimed; QTc prolongation labelled
 endometriosis-gnrhr-antagonists,hgnrhr-knockin-mouse,stated_safe,metabolic_endocrine_bone,Mouse BMD explicitly measured null with OVX controls; women lost BMD
@@ -112,3 +111,8 @@ type-2-diabetes-mellitus-slc5a2-inhibitors,slc5a2-lof-frg,stated_safe,other,FRG 
 ulcerative-colitis-s1pr1-agonists,dog-cv-telemetry-etrasimod,stated_safe,cardiovascular,dog CV safety pharmacology stated no cardiovascular effect (NOEL 350 mg/kg); UC patients' heart rate fell 7.2 bpm after the first 2 mg dose
 breast-cancer-pan-her-inhibitors,her2-amplified-breast-xenografts,stated_safe,gastrointestinal,Paper explicitly claimed sufficient animal safety windows; diarrhoea DLT
 metabolic-dysfunction-associated-steatohepatitis-nr1h4-agonists,stam-amln-mouse-tropifexor,stated_safe,metabolic_endocrine_bone,"LDL rose and HDL fell in FLIGHT-FXR (LDL ratio 1.20 vs 0.97 at 200 ug); STAM mice showed plasma cholesterol falling, the opposite direction (retro contra, confirmed by checker)"
+chronic-obstructive-pulmonary-disease-cxcr2-antagonists,cyno-39wk-host-immunity,stated_safe,immune;respiratory,"Patients on danirixin had more pneumonia and exacerbations, while the 39-week monkey study reported preserved host defence and no infection."
+colorectal-cancer-anti-pdcd1-antibodies,cynomolgus-nivolumab-tox,silent,immune;respiratory,"Patients had immune-related events including a fatal pneumonitis, while the monkey toxicology showed no immune-related events."
+hyperlipidemia-anti-pcsk9-antibodies,pcsk9-variant-gene-score,false_alarm,metabolic_endocrine_bone,"PCSK9 variants predicted more type 2 diabetes (odds ratio 1.29), while the inhibitor trials showed no excess (1.00)."
+myasthenia-gravis-anti-fcgrt-antibodies,cyno-repeat-dose-tox,silent,other;gastrointestinal;cns,"Patients had fever and diarrhoea above placebo plus labelled aseptic meningitis, while monkeys showed no adverse effects."
+rheumatoid-arthritis-anti-il6-antibodies,cyno-repeat-dose-tox,silent,haematological;liver;metabolic_endocrine_bone;immune,"Patients had falls in neutrophils and platelets, rises in liver enzymes and cholesterol, and serious infections, while monkeys showed no laboratory toxicity."

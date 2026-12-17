@@ -12,7 +12,11 @@
   "Europe PMC: DOI 10.1016/j.ophtha.2014.03.026 (AURORA, PMID 24793528) abstract",
   "Europe PMC: DOI 10.1172/JCI129085 (Ding 2019, PMID 31408444) abstract: NHP/pig arms used AAV8.GFP, not RGX-314",
   "Europe PMC: (RGX-314 OR ABBV-RGX-314) AND suprachoroidal; AAVIATE OR ALTITUDE; 'surabgene lomparvovec' (reviews only, no primary suprachoroidal patient paper)",
-  "Europe PMC: abicipar AND (model OR preclinical OR rabbit OR monkey) (MAPLE 2023 is a patient study; no further model-patient comparison)"
+  "Europe PMC: abicipar AND (model OR preclinical OR rabbit OR monkey) (MAPLE 2023 is a patient study; no further model-patient comparison)",
+  "LMG324: ClinicalTrials.gov API term LMG324 (only NCT02398500, Alcon phase 1/2, 25 enrolled, terminated 2016 'Management decision', no results posted)",
+  "LMG324: PubMed 'LMG324 OR LMG-324 OR NCT02398500' (0 hits); ChEMBL molecule search LMG324 (0 hits); draft and models file grep LMG324/LAVA/TSG-6/hyaluronan/Ghosh/NCT02398500 (0 hits)",
+  "LMG324: fc.py search 'LMG324' (AdisInsight profile, originator Alcon, no other names; Bioshares 2015 'long-acting anti-VEGF Ab'; patent WO2022081835A1 background); Europe PMC search unavailable (503)",
+  "LMG324: Europe PMC full text PMC5376645 (Ghosh 2017, PMID 28332616, DOI 10.1038/ncomms14837): rabbit VEGF-challenge and cynomolgus laser-CNV for prototype LAVA1; LMG324 not named, no patient data"
  ],
  "added_models": [
   {
@@ -471,7 +475,8 @@
   "Brolucizumab population PK / clinical pharmacology modelling: ClinPharmR not in the bundle; not verified.",
   "NT-503 encapsulated cell therapy: no admissible preclinical model source with a patient comparison found.",
   "RGX-314 NHP/pig suprachoroidal expression (Ding 2019) and suprachoroidal phase 2 (ALTITUDE/AAVIATE): not searched within budget; subretinal rat track added instead.",
-  "RGX-314 suprachoroidal NHP/pig (Ding 2019): those arms used reporter AAV8.GFP, not RGX-314, and read GFP coverage of RPE; patient aqueous protein from AAVIATE/ALTITUDE is only in sponsor releases. No comparable readout."
+  "RGX-314 suprachoroidal NHP/pig (Ding 2019): those arms used reporter AAV8.GFP, not RGX-314, and read GFP coverage of RPE; patient aqueous protein from AAVIATE/ALTITUDE is only in sponsor releases. No comparable readout.",
+  "LMG324 (Novartis/Alcon long-acting anti-VEGF antibody, an anti-VEGF Fab fused to the TSG-6 hyaluronan-binding domain) rabbit VEGF-challenge leakage and cynomolgus laser CNV (Ghosh 2017, prototype LAVA1): the only patient study, NCT02398500, was terminated with no registry results, paper, regulator document or sponsor release; the halt for inflammation is stated only in the background of a third-party patent (WO2022081835A1), not an admissible source tier. No comparison."
  ],
  "gaps": [
   {
@@ -508,6 +513,11 @@
    "lead": "surabgene lomparvovec",
    "outcome": "tracked",
    "detail": "named RGX-314 (ABBV-RGX-314) in rgx314-rat-vegf-leakage engagement/efficacy"
+  },
+  {
+   "lead": "LMG324",
+   "outcome": "none",
+   "detail": "Distinct drug, not tracked under another name: Novartis/Alcon long-acting anti-VEGF antibody (anti-VEGF Fab fused to TSG-6 hyaluronan-binding domain; no other public names). Models exist (Ghosh 2017 rabbit VEGF-challenge, cynomolgus laser CNV, prototype LAVA1) but its only trial NCT02398500 was terminated 2016 with no results posted or published; no admissible patient result (rule 2), so no model-to-patient comparison"
   }
  ]
 }

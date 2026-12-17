@@ -1,0 +1,406 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/myasthenia-gravis-anti-fcgrt-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kiessling 2017 (PMID 29093180) abstract carries the quote. Opener; monkey data unpublished before 2017. FDA review confirms monkey pharmacology was filed."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in abstract. Monkey and volunteer IgG lowering first public together, Nov 2017, after a human result on the target, so retro is right. Efgartigimod June 2016 release not re-opened."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Smith 2018 (PMID 30130439, epub 12 Sep 2018) abstract carries the quote. Opener."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract only; the volunteer sentence is from the full text, not re-read. Retro holds on dates alone: mouse data public 2018, volunteer result 2017."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in FDA integrated review 761430 (monkey pharmacokinetics). Opener."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Seth 2025 (PMID 39936406) abstract carries the quote. Retro right: monkey data public 2025, human IgG lowering 2018. Magnitude is the drafter's pairing, as declared."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in FDA review 761430, with 'not tested in an in vivo animal model of gMG' following. Opener."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Retro right. readout_tier 'direct' is doubtful for the mouse: the FDA review gives only IgG in Tg32 mice, which is proximal. Field only, status unchanged."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Smith 2018 abstract carries the 13-week toxicology quote. Opener."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bril 2021 abstract carries the quote; registry date 2021-08-03 and UCB release 18 Oct 2018 confirmed. '100-fold' margin sentence not re-read. Margin became public after MG0002 started (May 2017): rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and 26-week NOAEL of 300 mg/kg found in FDA review 761430. Opener."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ling 2019 (PMID 30402880, epub 4 Dec 2018) abstract says well tolerated, no serious or severe AEs; the quoted sentence is full text, not re-read. Low confidence is right (data not shown)."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Antozzi 2024 abstract carries the quote; registry date 2021-10-27 and Momenta topline 15 June 2020 confirmed. Tolerability half only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Liu 2007 (PMID 17404325) abstract carries the quote. Neither FDA review lists an in vivo MG model, so product_in_model false and model_filed false are right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2018,
+   "rule": "CHECKER_BRIEF 3, first bullet: contra from a pairing whose trial source attributes the result to conditions the model never tested should be untested",
+   "note": "Quote and numbers verified (QMG -1.8 vs -1.2, p = 0.221). Bril 2021 full text blames 3 weeks of dosing and a readout 2 weeks after the last dose. Proposed untested, reason unsettled.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: does CHECKER_BRIEF 3's 'conditions the model never tested' cover a primary-endpoint miss its authors blame on three doses and readout timing, when the rat model stated no regimen? The primary-endpoint rule and dose-table row say contra."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2021,
+   "rule": "Status table, contra: a later entry turns the track back only when a tier 1-4 source shows the early patient signal attenuated to background (patient_signal_reversed)",
+   "note": "MycarinG result, registry date and Dec 2021 topline verified. Bril 2023 shows a new positive trial, not a signal attenuating to background: flag should be false. If entry 2 stays contra, this track stays contra.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: if entry 2 stays contra, may a positive phase 3 turn the track back? Dose table says 'contra, then same'; status table requires attenuation to background, not shown here. If entry 2 is untested, same, flag false."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text: the study was powered for the linear trend test on MG-ADL at day 57, and it was met (p = 0.031); pairwise tests not powered. Momenta said primary endpoint met. Same/partial holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Yan 2022 abstract carries the quote; Harbour BioMed topline July 2021 found. NCT04346888 and NCT05039190 have no registry results. Phase 2 significance rests on the release, as the draft says."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kiessling 2017 abstract carries the quote. FDA review: 'There was no serious toxicity', a trend to slightly reduced albumin. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same/partial holds on controlled data: infections 15.6% and 30.4% vs 19.4%, none serious (FDA review). Draft omits pyrexia 13-20% vs 1% and diarrhoea, which a monkey could show: rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote, tremors, reddened skin and placental infarcts all found in FDA review 761430. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Antozzi 2024 quote verified; phase 3 infections 43% vs 43%. Cholesterol rise (24% vs 2%) confirmed in label and review; monkey lipid data are not in the public review, so contra cannot be shown."
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lledo-Garcia 2022 full text (PMC8752106) carries the quote. Opener for the model that chose the first-in-human doses; 2014 proxy matches the existing rozanolixizumab openers.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in abstract; full text gives observed falls of 14.5, 33.4 and 47.6% and under 10% predicted at 1 mg/kg. First public 2021, after the 2017 volunteer result, so retro is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Li 2019 (PMID 30471293, epub 22 Nov 2018) abstract carries the quote. Opener in the year the model was published; untested_reason 'unpublished' does not fit a published model. Field only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract carries the quote and the prediction errors (-8.50%, 3.33%, 6.85%). Evaluated against volunteer data public in 2017, so retro is right. Route not stated in the abstract.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Wani 2006 (PMID 16549777, epub 20 Mar 2006) abstract carries the quote and the low IgG and albumin in both siblings. Opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kiessling 2017 abstract carries the quote. The 2006 genetics predate every human result, so same, not retro. Lledo-Garcia does cite 'humans lacking FcRn'. Earlier congress report of the volunteer data not searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 15,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2015,
+   "rule": "Dating (rule 6): a track opens at its own drug's first use in the model; year is the earliest public date",
+   "note": "Quote in Yap 2021 full text. Its reference 20 is a HanAll talk at the 2015 Protein and Antibody Engineering Summit, so the track opens by 2015. Monkey IgG numbers are public in an SEC filing (see missing).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status not in dispute: opener stays untested (rule 5). Rule 6 allows a proxy year; 2015 rests on a congress talk known only by citation, the rule question raised under engagement 16."
+  },
+  {
+   "cell": "engagement",
+   "index": 16,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Retrodiction: only a model result first public after a patient result on the target is one; rule 6: year is the later of the two sides' earliest public dates",
+   "note": "Quote verified. Yap cites the monkey result to a 2015 congress talk, before any human FcRn result (2016), and the volunteer result to AAN 2019. On those dates: same, 2019. If the unseen talk is not admitted: retro, 2020.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: does a congress talk known only from a later paper's citation, never found, set the model's first public date (rule 6, rule 4)? If yes, same, 2019; if no, retro on the 2016 human FcRn result."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in full text, followed by 'rozanolixizumab was halted at 7 mg/kg because the adverse event profile did not support further i.v. escalations'. Opener; no margin stated by the model.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in abstract; the full text ties the 1 mg/kg underprediction to the human-fitted final model, as the draft says. Retro on dates. within_2x compares a 50-60% target with a truncated escalation: direction_only is safer. Field only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract carries the quote. A prospective statement about patients; no matched volunteer-patient comparison found by me either. Untested, not measured, holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2020,
+   "rule": "Dose table and Decision 16: a stated tolerability margin (NOAEL) that held is same with margin_stated true; untested_reason 'unpublished' needs the model's data not to be public",
+   "note": "Margin is public: Immunovant's 10-K (June 2020) gives a 26-week monkey NOAEL of 100 mg/kg per dose, '3-fold safety margin' over 680 mg. MG patients took 340-680 mg weekly without serious events (Aug 2020 topline). Track should end same.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 2: tiers 4-5 are patient-side only, so the 10-K cannot state the model's margin. No tier 1-3 source gives a margin or dose target, so no admissible comparison: untested, reason unpublished kept."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener holds. Its note is wrong that no doses or findings are public: the Immunovant 10-K lists the 6-, 12- and 26-week monkey studies, doses and NOAEL. Monkey albumin and lipids are not given. 2018 proxy not verified.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2020,
+   "rule": "Dating (rule 6): year is the earliest date the comparison was public, sponsor press release included",
+   "note": "Yan 2022 quote verified; same, partial holds. Earlier public: Immunovant's MG phase 2a topline, 25 Aug 2020, 'generally safe and well-tolerated with no SAEs'; monkey NOAEL public June 2020. Cholesterol was not measured in MG trials before 2021.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: status same is agreed, but the model's first public date (2015 talk, 2020 10-K or Yap 2021) against the drug's own 2019 volunteer and 2020 patient results decides same or retro, and the year."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2022,
+   "rule": "Dating (rule 6): year is the earliest date the comparison was public, sponsor press release or congress included",
+   "note": "Quote, label rates and FDA review sentence verified. Contra follows the brief's wording but rests on open rule question 3. UCB's 10 May 2022 release already named diarrhoea and pyrexia with more TEAEs than placebo (81-83% vs 67%); Dec 2021 topline gave none.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Safety rule: monkey silence contradicted on harms the species could show (pyrexia, diarrhoea) is contra; both agree. Rule 6: year 2022, the UCB release of 10 May 2022 naming both events."
+  }
+ ],
+ "missing": [
+  "Cynomolgus PK/PD model translated to humans to choose rozanolixizumab's first-in-human doses, with predicted and observed human IgG reductions compared (good alignment; PK underpredicted at 1 mg/kg IV): Lledo-Garcia 2022, doi:10.1002/psp4.12739, PMID 34735735, epub 23 Nov 2021. No track. It is a model-stated human dose and IgG prediction, which the dose cell says no model gave; published after the 2017 volunteer result, so a retrodiction for dose.",
+  "Rozanolixizumab safety track has no entry after 2018: MycarinG (Bril 2023, doi:10.1016/S1474-4422(23)00077-7) and the 2023 label report pyrexia 13-20% vs 1%, diarrhoea 25%/16% vs 13%, and serious drug-induced aseptic meningitis, against monkeys with 'no adverse events observed'. Whether that changes the status is rule question 2.",
+  "Batoclimab global phase 3 (NCT05403541, terminated, no registry results): the draft leaves it unscored from a news report; I did not verify it either. No failure of a member drug in MG found in the searches run.",
+  "Batoclimab monkey or mouse source: PubMed search found none (reviews and clinical papers only), agreeing with the draft.",
+  "Batoclimab monkey data are public in a tier 5 source the added tracks do not use: Immunovant 10-K for the year to 31 Mar 2020 (sec.gov/Archives/edgar/data/1764013/000095012320006444/d919375d10k.htm). It lists HanAll's and Immunovant's cynomolgus studies, trough IgG falls of 53-78% at 0.5-20 mg/kg, and a 26-week NOAEL of 100 mg/kg per dose with a '3-fold safety margin' over the 680 mg clinical dose. It gives no monkey albumin or lipid values. Earlier filings (2019 merger proxy) were not checked. Use it as model_src for the batoclimab engagement, dose and safety entries. Checked by CHECKER_BRIEF / models.",
+  "Batoclimab dose track has no comparison entry: MG patients were dosed at 340 and 680 mg weekly, inside the stated monkey margin, without serious events or withdrawals (Immunovant ASCEND MG topline, 25 Aug 2020, sec.gov/Archives/edgar/data/1764013/000119312520229289/d904718dex991.htm; Yan 2022, doi:10.1007/s40120-022-00345-9). Checked by CHECKER_BRIEF / models.",
+  "Batoclimab's own volunteer result predates Yap 2021: Collins et al., AAN 2019 (Yap's reference 21), and the Immunovant 10-K (78% mean maximum IgG fall after four weekly 680 mg doses; albumin down 20% and 31%). The cholesterol and LDL rise was first public on 2 Feb 2021, in thyroid eye disease patients (Immunovant voluntary pause); cholesterol 'not measured in prior clinical trials' in MG. Checked by CHECKER_BRIEF / models."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A powered phase 2a misses its primary endpoint in the predicted direction and its authors blame treatment length and readout timing. Is that contra (primary endpoint rule) or untested/unsettled (conditions the model never tested)? A rat model with a surrogate antibody tested no human regimen at all, so the second reading could excuse most misses.",
+  "If such a miss is contra, can a later positive phase 3 of the same drug turn the track back? The dose table says efficacy 'contra, then same' when a higher dose later worked, the status table allows it only on attenuation to background, and the lint accepts it only with patient_signal_reversed. Here the same 7 mg/kg dose worked with six doses instead of three, and no model stated a regimen target, so the dose-table row does not fit either.",
+  "Safety: a monkey study reports no adverse events at 100 times human exposure; patients have common non-serious events the species could show (pyrexia, diarrhoea) and a label infection warning without a clear excess in the controlled trial. Is 'well tolerated' held (same, partial) or contradicted?",
+  "Safety: is a laboratory change (cholesterol normal to high in 24% vs 2%) a harm, and how is it scored when the model's clinical chemistry is not public?",
+  "margin_stated requires the model source to state the margin 'before the trial'. Rozanolixizumab's monkey margin was filed before MG0002 but public only after it started (Nov 2017, Sep 2018) and before its result (Oct 2018). Which date governs?",
+  "Models check: a model result is known to have been presented at a congress (HanAll, Protein and Antibody Engineering Summit 2015) only because a later paper cites it for the result; the presentation itself was not found. Does that set the model's first public date? For batoclimab it decides same against retro in engagement (first human FcRn result 2016) and in safety (the drug's own volunteer result 2019).",
+  "Models check: for dose and safety, does a healthy-volunteer result of the same drug count as the 'patient result' that makes a later-published model a retrodiction? The Lledo-Garcia dose entry assumes it does."
+ ]
+}

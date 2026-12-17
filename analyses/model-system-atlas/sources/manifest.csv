@@ -179,9 +179,14 @@ Waldenstrom macroglobulinemia / MS4A1-directed depleters,8701,,,,,,,,,no NDA/BLA
 acute coronary syndrome / APOA1 replacement / gene therapy,8816,,,,,,,,,no NDA/BLA
 acute coronary syndrome / APOA1 replacement / gene therapy,9867,,,,,,,,,no NDA/BLA
 acute coronary syndrome / APOA1 replacement / gene therapy,11859,,,,,,,,,no NDA/BLA
+acute lymphoblastic leukemia / CD19-directed depleters,2332,761163,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2020/761163s000lbl.pdf,sources/761163/761163s000lbl.pdf,sources/761163/761163s000lbl.txt,663938,55835,False,
+acute lymphoblastic leukemia / CD19-directed depleters,2332,761163,MultidisciplineR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/761163Orig1s000MultidisciplineR.pdf,sources/761163/761163Orig1s000MultidisciplineR.pdf,sources/761163/761163Orig1s000MultidisciplineR.txt,5408177,831195,False,
 acute lymphoblastic leukemia / CD19-directed depleters,3527,125703,,,,,,,,not_in_openfda
+acute lymphoblastic leukemia / CD19-directed depleters,3887,125646,,,,,,,,not_in_openfda
 acute lymphoblastic leukemia / CD19-directed depleters,8287,,,,,,,,,no NDA/BLA
 acute lymphoblastic leukemia / CD19-directed depleters,12924,,,,,,,,,no NDA/BLA
+acute lymphoblastic leukemia / CD19-directed depleters,27027,,,,,,,,,no NDA/BLA
+acute lymphoblastic leukemia / CD19-directed depleters,28780,,,,,,,,,no NDA/BLA
 acute lymphoblastic leukemia / CD19-directed depleters,30077,,,,,,,,,no NDA/BLA
 acute lymphoblastic leukemia / CD19-directed depleters,30247,,,,,,,,,no NDA/BLA
 acute lymphoblastic leukemia / CD19-directed depleters,30744,,,,,,,,,no NDA/BLA
@@ -202,6 +207,7 @@ age-related macular degeneration / anti-VEGFA antibodies,2315,761125,SumR,https:
 age-related macular degeneration / anti-VEGFA antibodies,2315,761125,ClinPharmR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/761125_Orig1_ClinPharmR.pdf,sources/761125/761125_Orig1_ClinPharmR.pdf,sources/761125/761125_Orig1_ClinPharmR.txt,,,False,HTTPError: HTTP Error 404: Not Found
 age-related macular degeneration / anti-VEGFA antibodies,4515,,,,,,,,,no NDA/BLA
 age-related macular degeneration / anti-VEGFA antibodies,7480,,,,,,,,,no NDA/BLA
+age-related macular degeneration / anti-VEGFA antibodies,14624,,,,,,,,,no NDA/BLA
 age-related macular degeneration / anti-VEGFA antibodies,28726,,,,,,,,,no NDA/BLA
 age-related macular degeneration / anti-VEGFA antibodies,30574,,,,,,,,,no NDA/BLA
 allergic disease / allergen (immunotherapy),11441,,,,,,,,,no NDA/BLA
@@ -348,14 +354,45 @@ cervical cancer / anti-PDCD1 antibodies,4766,,,,,,,,,no NDA/BLA
 cervical cancer / anti-PDCD1 antibodies,5545,,,,,,,,,no NDA/BLA
 cervical cancer / anti-PDCD1 antibodies,26898,,,,,,,,,no NDA/BLA
 chronic hepatitis B virus infection / HBV RNA antisense / siRNA,4456,,,,,,,,,no NDA/BLA
+chronic hepatitis B virus infection / HBV RNA antisense / siRNA,4983,221276,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221276Orig1s000lbl.pdf,sources/221276/221276Orig1s000lbl.pdf,sources/221276/221276Orig1s000lbl.txt,1180410,137864,False,
+chronic hepatitis B virus infection / HBV RNA antisense / siRNA,4983,221276,IntegratedR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/221276Orig1s000IntegratedR.pdf,sources/221276/221276Orig1s000IntegratedR.pdf,sources/221276/221276Orig1s000IntegratedR.txt,30246361,1592644,False,
+chronic hepatitis B virus infection / HBV RNA antisense / siRNA,6852,,,,,,,,,no NDA/BLA
+chronic hepatitis B virus infection / HBV RNA antisense / siRNA,7017,,,,,,,,,no NDA/BLA
 chronic hepatitis B virus infection / HBV RNA antisense / siRNA,12368,,,,,,,,,no NDA/BLA
+chronic hepatitis B virus infection / HBV RNA antisense / siRNA,29456,,,,,,,,,no NDA/BLA
 chronic hepatitis B virus infection / HBV RNA antisense / siRNA,29457,,,,,,,,,no NDA/BLA
+chronic hepatitis B virus infection / HBV core (CAM) inhibitors,4972,,,,,,,,,no NDA/BLA
+chronic hepatitis B virus infection / HBV core (CAM) inhibitors,5359,,,,,,,,,no NDA/BLA
+chronic hepatitis B virus infection / HBV core (CAM) inhibitors,5633,,,,,,,,,no NDA/BLA
 chronic hepatitis B virus infection / HBsAg release (NAP) inhibitors,13509,,,,,,,,,no NDA/BLA
 chronic hepatitis B virus infection / HBsAg release (NAP) inhibitors,13822,,,,,,,,,no NDA/BLA
 chronic hepatitis B virus infection / HBsAg release (NAP) inhibitors,32004,,,,,,,,,no NDA/BLA
 chronic hepatitis B virus infection / TLR7 agonists,7871,,,,,,,,,no NDA/BLA
 chronic hepatitis B virus infection / TLR7 agonists,9534,,,,,,,,,no NDA/BLA
 chronic hepatitis B virus infection / TLR7 agonists,11032,,,,,,,,,no NDA/BLA
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,205552,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2013/205552s000lbl.pdf,sources/205552/205552s000lbl.pdf,sources/205552/205552s000lbl.txt,884522,49682,False,
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,205552,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2014/205552Orig2lbl.pdf,sources/205552/205552Orig2lbl.pdf,sources/205552/205552Orig2lbl.txt,1134269,58077,False,
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,205552,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/205552Orig2s000ClinPharmR.pdf,sources/205552/205552Orig2s000ClinPharmR.pdf,sources/205552/205552Orig2s000ClinPharmR.txt,3077680,282387,False,
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,205552,CrossR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/205552Orig2s000CrossR.pdf,sources/205552/205552Orig2s000CrossR.pdf,sources/205552/205552Orig2s000CrossR.txt,855883,18436,False,
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,205552,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/205552Orig2s000MedR.pdf,sources/205552/205552Orig2s000MedR.pdf,sources/205552/205552Orig2s000MedR.txt,2469308,191685,False,
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,205552,ODMemo,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/205552Orig2s000ODMemo.pdf,sources/205552/205552Orig2s000ODMemo.pdf,sources/205552/205552Orig2s000ODMemo.txt,597248,10356,False,
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,205552,PharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/205552Orig2s000PharmR.pdf,sources/205552/205552Orig2s000PharmR.pdf,sources/205552/205552Orig2s000PharmR.txt,7520861,301903,False,
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,205552,StatR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/205552Orig2s000StatR.pdf,sources/205552/205552Orig2s000StatR.pdf,sources/205552/205552Orig2s000StatR.txt,614491,41442,False,
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,205552,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/205552Orig2s000SumR.pdf,sources/205552/205552Orig2s000SumR.pdf,sources/205552/205552Orig2s000SumR.txt,802867,17511,False,
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,210563,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2018/210563s000lbl.pdf,sources/210563/210563s000lbl.pdf,sources/210563/210563s000lbl.txt,965611,141149,False,
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,210563,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2018/210563-orig2lbl.pdf,sources/210563/210563-orig2lbl.pdf,sources/210563/210563-orig2lbl.txt,964857,141149,False,
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,210563,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210563Orig2s000ClinPharmR.pdf,sources/210563/210563Orig2s000ClinPharmR.pdf,sources/210563/210563Orig2s000ClinPharmR.txt,,,False,HTTPError: HTTP Error 404: Not Found
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,210563,CrossR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210563Orig2s000CrossR.pdf,sources/210563/210563Orig2s000CrossR.pdf,sources/210563/210563Orig2s000CrossR.txt,,,False,HTTPError: HTTP Error 404: Not Found
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,210563,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210563Orig2s000MedR.pdf,sources/210563/210563Orig2s000MedR.pdf,sources/210563/210563Orig2s000MedR.txt,,,False,HTTPError: HTTP Error 404: Not Found
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,210563,PharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210563Orig2s000PharmR.pdf,sources/210563/210563Orig2s000PharmR.pdf,sources/210563/210563Orig2s000PharmR.txt,,,False,HTTPError: HTTP Error 404: Not Found
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,210563,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210563Orig2s000SumR.pdf,sources/210563/210563Orig2s000SumR.pdf,sources/210563/210563Orig2s000SumR.txt,,,False,HTTPError: HTTP Error 404: Not Found
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,210563,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210563Orig2s000ClinPharmR.pdf,sources/210563/210563Orig2s000ClinPharmR.pdf,sources/210563/210563Orig2s000ClinPharmR.txt,,,False,HTTPError: HTTP Error 404: Not Found
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,210563,CrossR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210563Orig2s000CrossR.pdf,sources/210563/210563Orig2s000CrossR.pdf,sources/210563/210563Orig2s000CrossR.txt,,,False,HTTPError: HTTP Error 404: Not Found
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,210563,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210563Orig2s000MedR.pdf,sources/210563/210563Orig2s000MedR.pdf,sources/210563/210563Orig2s000MedR.txt,,,False,HTTPError: HTTP Error 404: Not Found
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,210563,PharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210563Orig2s000PharmR.pdf,sources/210563/210563Orig2s000PharmR.pdf,sources/210563/210563Orig2s000PharmR.txt,,,False,HTTPError: HTTP Error 404: Not Found
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,210563,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210563Orig2s000SumR.pdf,sources/210563/210563Orig2s000SumR.pdf,sources/210563/210563Orig2s000SumR.txt,,,False,HTTPError: HTTP Error 404: Not Found
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,217003,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/217003s000lbl.pdf,sources/217003/217003s000lbl.pdf,sources/217003/217003s000lbl.txt,3973088,250514,False,
+chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1811,217003,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/217003Orig1s000MultidisciplineR.pdf,sources/217003/217003Orig1s000MultidisciplineR.pdf,sources/217003/217003Orig1s000MultidisciplineR.txt,17188112,493130,False,
 chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1952,210259,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2017/210259s000lbl.pdf,sources/210259/210259s000lbl.pdf,sources/210259/210259s000lbl.txt,1010782,54355,False,
 chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1952,210259,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2017/210259Orig1s000MultidisciplineR.pdf,sources/210259/210259Orig1s000MultidisciplineR.pdf,sources/210259/210259Orig1s000MultidisciplineR.txt,4444674,527803,False,
 chronic lymphocytic leukemia/small lymphocytic lymphoma / BTK inhibitors,1952,216387,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/216387Orig1s000Correctedlbl.pdf,sources/216387/216387Orig1s000Correctedlbl.pdf,sources/216387/216387Orig1s000Correctedlbl.txt,1749865,114976,False,
@@ -427,6 +464,9 @@ chronic obstructive pulmonary disease / CHRM3 antagonists,27296,,,,,,,,,no NDA/B
 chronic obstructive pulmonary disease / CHRM3 antagonists,30895,,,,,,,,,no NDA/BLA
 chronic obstructive pulmonary disease / CHRM3 antagonists,33039,,,,,,,,,no NDA/BLA
 chronic obstructive pulmonary disease / CHRM3 antagonists,39973,,,,,,,,,no NDA/BLA
+chronic obstructive pulmonary disease / CXCR2 antagonists,8764,,,,,,,,,no NDA/BLA
+chronic obstructive pulmonary disease / CXCR2 antagonists,9435,,,,,,,,,no NDA/BLA
+chronic obstructive pulmonary disease / CXCR2 antagonists,10531,,,,,,,,,no NDA/BLA
 chronic obstructive pulmonary disease / MAPK14 inhibitors,3560,,,,,,,,,no NDA/BLA
 chronic obstructive pulmonary disease / MAPK14 inhibitors,4232,,,,,,,,,no NDA/BLA
 chronic obstructive pulmonary disease / MAPK14 inhibitors,5326,,,,,,,,,no NDA/BLA
@@ -442,6 +482,20 @@ colorectal cancer / VEGFR multikinase inhibitors,27200,,,,,,,,,no NDA/BLA
 colorectal cancer / anti-EGFR antibodies,6382,,,,,,,,,no NDA/BLA
 colorectal cancer / anti-EGFR antibodies,8199,,,,,,,,,no NDA/BLA
 colorectal cancer / anti-EGFR antibodies,8758,,,,,,,,,no NDA/BLA
+colorectal cancer / anti-PDCD1 antibodies,1703,125527,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2015/125527s000lbl.pdf,sources/125527/125527s000lbl.pdf,sources/125527/125527s000lbl.txt,403067,87848,False,
+colorectal cancer / anti-PDCD1 antibodies,1703,125527,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125527Orig1s000ClinPharmR.pdf,sources/125527/125527Orig1s000ClinPharmR.pdf,sources/125527/125527Orig1s000ClinPharmR.txt,2337187,85978,False,
+colorectal cancer / anti-PDCD1 antibodies,1703,125527,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125527Orig1s000MedR.pdf,sources/125527/125527Orig1s000MedR.pdf,sources/125527/125527Orig1s000MedR.txt,6499167,220021,False,
+colorectal cancer / anti-PDCD1 antibodies,1703,125527,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125527Orig1s000SumR.pdf,sources/125527/125527Orig1s000SumR.pdf,sources/125527/125527Orig1s000SumR.txt,2281149,50266,False,
+colorectal cancer / anti-PDCD1 antibodies,1703,125554,,,,,,,,openfda: HTTPError: HTTP Error 404: Not Found
+colorectal cancer / anti-PDCD1 antibodies,1703,761234,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761234s000lbl.pdf,sources/761234/761234s000lbl.pdf,sources/761234/761234s000lbl.txt,1233289,88783,False,
+colorectal cancer / anti-PDCD1 antibodies,1703,761234,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/761234Orig1s000MultidisciplineR.pdf,sources/761234/761234Orig1s000MultidisciplineR.pdf,sources/761234/761234Orig1s000MultidisciplineR.txt,30642759,674691,False,
+colorectal cancer / anti-PDCD1 antibodies,1703,761381,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761381Orig1s000correctedlbl.pdf,sources/761381/761381Orig1s000correctedlbl.pdf,sources/761381/761381Orig1s000correctedlbl.txt,8261186,495816,False,
+colorectal cancer / anti-PDCD1 antibodies,1703,761381,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761381Orig1s000MultidisciplineR.pdf,sources/761381/761381Orig1s000MultidisciplineR.pdf,sources/761381/761381Orig1s000MultidisciplineR.txt,19217493,454939,False,
+colorectal cancer / anti-PDCD1 antibodies,1703,761429,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761429s000lbl.pdf,sources/761429/761429s000lbl.pdf,sources/761429/761429s000lbl.txt,7533458,544152,False,
+colorectal cancer / anti-PDCD1 antibodies,1703,761429,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761429Orig1s000MultidisciplineR.pdf,sources/761429/761429Orig1s000MultidisciplineR.pdf,sources/761429/761429Orig1s000MultidisciplineR.txt,19217493,454939,False,
+colorectal cancer / anti-PDCD1 antibodies,2320,761334,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761334Orig1s000correctedlbl.pdf,sources/761334/761334Orig1s000correctedlbl.pdf,sources/761334/761334Orig1s000correctedlbl.txt,2734280,74309,False,
+colorectal cancer / anti-PDCD1 antibodies,2320,761334,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/761334Orig1s000MultidisciplineR.pdf,sources/761334/761334Orig1s000MultidisciplineR.pdf,sources/761334/761334Orig1s000MultidisciplineR.txt,4127716,616478,False,
+colorectal cancer / anti-PDCD1 antibodies,4621,,,,,,,,,no NDA/BLA
 cystic fibrosis / CFTR correctors,1829,206038,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2015/206038Orig1s000lbl.pdf,sources/206038/206038Orig1s000lbl.pdf,sources/206038/206038Orig1s000lbl.txt,842656,86217,False,
 cystic fibrosis / CFTR correctors,1829,206038,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/0206038Orig1s000ClinPharmR.pdf,sources/206038/0206038Orig1s000ClinPharmR.pdf,sources/206038/0206038Orig1s000ClinPharmR.txt,15956847,313672,False,
 cystic fibrosis / CFTR correctors,1829,206038,CrossR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/0206038Orig1s000CrossR.pdf,sources/206038/0206038Orig1s000CrossR.pdf,sources/206038/0206038Orig1s000CrossR.txt,2683665,74086,False,
@@ -514,6 +568,8 @@ diffuse large B-cell lymphoma / CD19-directed depleters,2322,761142,label,http:/
 diffuse large B-cell lymphoma / CD19-directed depleters,2322,761142,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/761142Orig1s000MedR.pdf,sources/761142/761142Orig1s000MedR.pdf,sources/761142/761142Orig1s000MedR.txt,14161368,494481,False,
 diffuse large B-cell lymphoma / CD19-directed depleters,2322,761142,StatR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/761142Orig1s000StatR.pdf,sources/761142/761142Orig1s000StatR.pdf,sources/761142/761142Orig1s000StatR.txt,2502593,33998,False,
 diffuse large B-cell lymphoma / CD19-directed depleters,2322,761142,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/761142Orig1s000SumR.pdf,sources/761142/761142Orig1s000SumR.pdf,sources/761142/761142Orig1s000SumR.txt,656468,97575,False,
+diffuse large B-cell lymphoma / CD19-directed depleters,2332,761163,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2020/761163s000lbl.pdf,sources/761163/761163s000lbl.pdf,sources/761163/761163s000lbl.txt,663938,55835,False,
+diffuse large B-cell lymphoma / CD19-directed depleters,2332,761163,MultidisciplineR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/761163Orig1s000MultidisciplineR.pdf,sources/761163/761163Orig1s000MultidisciplineR.pdf,sources/761163/761163Orig1s000MultidisciplineR.txt,5408177,831195,False,
 diffuse large B-cell lymphoma / CD19-directed depleters,2351,761196,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2021/761196s000lbl.pdf,sources/761196/761196s000lbl.pdf,sources/761196/761196s000lbl.txt,745369,63558,False,
 diffuse large B-cell lymphoma / CD19-directed depleters,2351,761196,MultidisciplineR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/761196Orig1s000MultidisciplineR.pdf,sources/761196/761196Orig1s000MultidisciplineR.pdf,sources/761196/761196Orig1s000MultidisciplineR.txt,10750676,861400,False,
 diffuse large B-cell lymphoma / CD19-directed depleters,3887,125646,,,,,,,,not_in_openfda
@@ -597,6 +653,7 @@ gastric cancer / anti-ERBB2 antibodies,1684,761170,MultidisciplineR,http://www.a
 gastric cancer / anti-ERBB2 antibodies,2327,761150,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2020/761150s000lbl.pdf,sources/761150/761150s000lbl.pdf,sources/761150/761150s000lbl.txt,5119956,54945,False,
 gastric cancer / anti-ERBB2 antibodies,2327,761150,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/761150Orig1s000MultidisciplineR.pdf,sources/761150/761150Orig1s000MultidisciplineR.pdf,sources/761150/761150Orig1s000MultidisciplineR.txt,9813805,784012,False,
 gastric cancer / anti-ERBB2 antibodies,5388,,,,,,,,,no NDA/BLA
+gastroesophageal reflux disease / ATP4A blockers,4587,,,,,,,,,no NDA/BLA
 gastroesophageal reflux disease / ATP4A blockers,5048,,,,,,,,,no NDA/BLA
 gastroesophageal reflux disease / ATP4A blockers,5570,,,,,,,,,no NDA/BLA
 gastroesophageal reflux disease / ATP4A blockers,6955,,,,,,,,,no NDA/BLA
@@ -681,6 +738,7 @@ hepatitis C virus infection / HCV NS3/4A protease inhibitors,1929,209394,SumR,ht
 hepatitis C virus infection / HCV NS3/4A protease inhibitors,1929,215110,label,"http://www.accessdata.fda.gov/drugsatfda_docs/label/2021/215110s000,209394s013lbl.pdf","sources/215110/215110s000,209394s013lbl.pdf","sources/215110/215110s000,209394s013lbl.txt",3095928,171729,False,
 hepatitis C virus infection / HCV NS3/4A protease inhibitors,1929,215110,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215110Orig1s000MultidisciplineR.pdf,sources/215110/215110Orig1s000MultidisciplineR.pdf,sources/215110/215110Orig1s000MultidisciplineR.txt,5419722,204508,False,
 hepatitis C virus infection / HCV NS3/4A protease inhibitors,3943,,,,,,,,,no NDA/BLA
+hepatitis C virus infection / HCV NS3/4A protease inhibitors,4679,,,,,,,,,no NDA/BLA
 hepatitis C virus infection / HCV NS3/4A protease inhibitors,4848,,,,,,,,,no NDA/BLA
 hepatitis C virus infection / HCV NS3/4A protease inhibitors,7626,,,,,,,,,no NDA/BLA
 hepatitis C virus infection / HCV NS3/4A protease inhibitors,8219,,,,,,,,,no NDA/BLA
@@ -762,7 +820,11 @@ hepatitis C virus infection / HCV NS5A inhibitors,1930,209394,SumR,https://www.a
 hepatitis C virus infection / HCV NS5A inhibitors,1930,215110,label,"http://www.accessdata.fda.gov/drugsatfda_docs/label/2021/215110s000,209394s013lbl.pdf","sources/215110/215110s000,209394s013lbl.pdf","sources/215110/215110s000,209394s013lbl.txt",3095928,171729,False,
 hepatitis C virus infection / HCV NS5A inhibitors,1930,215110,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215110Orig1s000MultidisciplineR.pdf,sources/215110/215110Orig1s000MultidisciplineR.pdf,sources/215110/215110Orig1s000MultidisciplineR.txt,5419722,204508,False,
 hepatitis C virus infection / HCV NS5A inhibitors,5187,,,,,,,,,no NDA/BLA
+hepatitis C virus infection / HCV NS5A inhibitors,7014,,,,,,,,,no NDA/BLA
+hepatitis C virus infection / HCV NS5A inhibitors,7076,,,,,,,,,no NDA/BLA
 hepatitis C virus infection / HCV NS5A inhibitors,8009,,,,,,,,,no NDA/BLA
+hepatitis C virus infection / HCV NS5A inhibitors,8274,,,,,,,,,no NDA/BLA
+hepatitis C virus infection / HCV NS5A inhibitors,8294,,,,,,,,,no NDA/BLA
 hepatitis C virus infection / HCV NS5A inhibitors,10316,,,,,,,,,no NDA/BLA
 hepatitis C virus infection / HCV NS5A inhibitors,27388,,,,,,,,,no NDA/BLA
 hepatitis C virus infection / HCV NS5B (non-nucleoside) inhibitors,1844,206619,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2014/206619lbl.pdf,sources/206619/206619lbl.pdf,sources/206619/206619lbl.txt,2020827,165713,False,
@@ -781,6 +843,7 @@ hepatitis C virus infection / HCV NS5B (non-nucleoside) inhibitors,1844,208624,P
 hepatitis C virus infection / HCV NS5B (non-nucleoside) inhibitors,1844,208624,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/208624Orig1s000SumR.pdf,sources/208624/208624Orig1s000SumR.pdf,sources/208624/208624Orig1s000SumR.txt,1268497,10812,False,
 hepatitis C virus infection / HCV NS5B (non-nucleoside) inhibitors,3145,,,,,,,,,no NDA/BLA
 hepatitis C virus infection / HCV NS5B (non-nucleoside) inhibitors,3460,,,,,,,,,no NDA/BLA
+hepatitis C virus infection / HCV NS5B (non-nucleoside) inhibitors,7438,,,,,,,,,no NDA/BLA
 hepatitis C virus infection / HCV NS5B (non-nucleoside) inhibitors,7447,,,,,,,,,no NDA/BLA
 hepatitis C virus infection / HCV NS5B (non-nucleoside) inhibitors,7554,,,,,,,,,no NDA/BLA
 hepatitis C virus infection / HCV NS5B (non-nucleoside) inhibitors,7931,,,,,,,,,no NDA/BLA
@@ -828,6 +891,7 @@ hepatitis C virus infection / HCV NS5B (nucleotide) inhibitors,1792,214187,label
 hepatitis C virus infection / HCV NS5B (nucleotide) inhibitors,1792,214187,ClinPharmR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/214187Orig1s000ClinPharmR.pdf,sources/214187/214187Orig1s000ClinPharmR.pdf,sources/214187/214187Orig1s000ClinPharmR.txt,5023499,53250,False,
 hepatitis C virus infection / HCV NS5B (nucleotide) inhibitors,1792,214187,SumR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/214187Orig1s000SumR.pdf,sources/214187/214187Orig1s000SumR.pdf,sources/214187/214187Orig1s000SumR.txt,916876,130601,False,
 hepatitis C virus infection / HCV NS5B (nucleotide) inhibitors,5186,,,,,,,,,no NDA/BLA
+hepatitis C virus infection / HCV NS5B (nucleotide) inhibitors,7563,,,,,,,,,no NDA/BLA
 hepatitis C virus infection / HCV NS5B (nucleotide) inhibitors,7641,,,,,,,,,no NDA/BLA
 hepatitis C virus infection / HCV NS5B (nucleotide) inhibitors,8095,,,,,,,,,no NDA/BLA
 hepatitis C virus infection / HCV NS5B (nucleotide) inhibitors,21950,,,,,,,,,no NDA/BLA
@@ -836,6 +900,9 @@ hepatitis C virus infection / HCV NS5B (nucleotide) inhibitors,29690,,,,,,,,,no 
 hepatitis C virus infection / IFNAR1/IFNAR2 agonists,30009,,,,,,,,,no NDA/BLA
 hepatitis C virus infection / IFNAR1/IFNAR2 agonists,30030,,,,,,,,,no NDA/BLA
 hepatitis C virus infection / IFNAR1/IFNAR2 agonists,31816,,,,,,,,,no NDA/BLA
+hepatocellular carcinoma / GPC3-directed depleters,4329,,,,,,,,,no NDA/BLA
+hepatocellular carcinoma / GPC3-directed depleters,14619,,,,,,,,,no NDA/BLA
+hepatocellular carcinoma / GPC3-directed depleters,30238,,,,,,,,,no NDA/BLA
 hepatocellular carcinoma / KDR (VEGFR) inhibitors,1729,202324,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2012/202324lbl.pdf,sources/202324/202324lbl.pdf,sources/202324/202324lbl.txt,563795,75940,False,
 hepatocellular carcinoma / KDR (VEGFR) inhibitors,1729,202324,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2012/202324Orig1s000ClinPharmR.pdf,sources/202324/202324Orig1s000ClinPharmR.pdf,sources/202324/202324Orig1s000ClinPharmR.txt,6815719,211713,False,
 hepatocellular carcinoma / KDR (VEGFR) inhibitors,1729,202324,CrossR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2012/202324Orig1s000CrossR.pdf,sources/202324/202324Orig1s000CrossR.pdf,sources/202324/202324Orig1s000CrossR.txt,1394330,73395,False,
@@ -880,21 +947,62 @@ hepatocellular carcinoma / anti-CD274 antibodies,2291,761069,PharmR,http://www.a
 hepatocellular carcinoma / anti-CD274 antibodies,2291,761069,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2017/761069Orig1s000SumR.pdf,sources/761069/761069Orig1s000SumR.pdf,sources/761069/761069Orig1s000SumR.txt,2333879,66048,False,
 hepatocellular carcinoma / anti-CD274 antibodies,5686,,,,,,,,,no NDA/BLA
 hepatocellular carcinoma / anti-CD274 antibodies,10596,,,,,,,,,no NDA/BLA
+hepatocellular carcinoma / anti-PDCD1 antibodies,1703,125527,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2015/125527s000lbl.pdf,sources/125527/125527s000lbl.pdf,sources/125527/125527s000lbl.txt,403067,87848,False,
+hepatocellular carcinoma / anti-PDCD1 antibodies,1703,125527,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125527Orig1s000ClinPharmR.pdf,sources/125527/125527Orig1s000ClinPharmR.pdf,sources/125527/125527Orig1s000ClinPharmR.txt,2337187,85978,False,
+hepatocellular carcinoma / anti-PDCD1 antibodies,1703,125527,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125527Orig1s000MedR.pdf,sources/125527/125527Orig1s000MedR.pdf,sources/125527/125527Orig1s000MedR.txt,6499167,220021,False,
+hepatocellular carcinoma / anti-PDCD1 antibodies,1703,125527,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125527Orig1s000SumR.pdf,sources/125527/125527Orig1s000SumR.pdf,sources/125527/125527Orig1s000SumR.txt,2281149,50266,False,
+hepatocellular carcinoma / anti-PDCD1 antibodies,1703,125554,,,,,,,,openfda: HTTPError: HTTP Error 404: Not Found
+hepatocellular carcinoma / anti-PDCD1 antibodies,1703,761234,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761234s000lbl.pdf,sources/761234/761234s000lbl.pdf,sources/761234/761234s000lbl.txt,1233289,88783,False,
+hepatocellular carcinoma / anti-PDCD1 antibodies,1703,761234,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/761234Orig1s000MultidisciplineR.pdf,sources/761234/761234Orig1s000MultidisciplineR.pdf,sources/761234/761234Orig1s000MultidisciplineR.txt,30642759,674691,False,
+hepatocellular carcinoma / anti-PDCD1 antibodies,1703,761381,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761381Orig1s000correctedlbl.pdf,sources/761381/761381Orig1s000correctedlbl.pdf,sources/761381/761381Orig1s000correctedlbl.txt,8261186,495816,False,
+hepatocellular carcinoma / anti-PDCD1 antibodies,1703,761381,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761381Orig1s000MultidisciplineR.pdf,sources/761381/761381Orig1s000MultidisciplineR.pdf,sources/761381/761381Orig1s000MultidisciplineR.txt,19217493,454939,False,
+hepatocellular carcinoma / anti-PDCD1 antibodies,1703,761429,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761429s000lbl.pdf,sources/761429/761429s000lbl.pdf,sources/761429/761429s000lbl.txt,7533458,544152,False,
+hepatocellular carcinoma / anti-PDCD1 antibodies,1703,761429,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761429Orig1s000MultidisciplineR.pdf,sources/761429/761429Orig1s000MultidisciplineR.pdf,sources/761429/761429Orig1s000MultidisciplineR.txt,19217493,454939,False,
 hepatocellular carcinoma / anti-PDCD1 antibodies,2366,761258,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761258Orig1s000correctedlbl.pdf,sources/761258/761258Orig1s000correctedlbl.pdf,sources/761258/761258Orig1s000correctedlbl.txt,1040201,89570,False,
 hepatocellular carcinoma / anti-PDCD1 antibodies,2366,761258,MultidisciplineR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761258Orig1s000MultidisciplineR.pdf,sources/761258/761258Orig1s000MultidisciplineR.pdf,sources/761258/761258Orig1s000MultidisciplineR.txt,11594118,1557967,False,
 hepatocellular carcinoma / anti-PDCD1 antibodies,4490,,,,,,,,,no NDA/BLA
 hepatocellular carcinoma / anti-PDCD1 antibodies,4621,,,,,,,,,no NDA/BLA
 hepatocellular carcinoma / anti-PDCD1 antibodies,4980,,,,,,,,,no NDA/BLA
 hyperlipidemia / CETP inhibitors,4363,,,,,,,,,no NDA/BLA
+hyperlipidemia / CETP inhibitors,5763,,,,,,,,,no NDA/BLA
 hyperlipidemia / CETP inhibitors,7532,,,,,,,,,no NDA/BLA
 hyperlipidemia / CETP inhibitors,29454,,,,,,,,,no NDA/BLA
 hyperlipidemia / HCAR2 agonists,8062,,,,,,,,,no NDA/BLA
 hyperlipidemia / HCAR2 agonists,28605,,,,,,,,,no NDA/BLA
 hyperlipidemia / HCAR2 agonists,30414,,,,,,,,,no NDA/BLA
+hyperlipidemia / anti-PCSK9 antibodies,1701,125522,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2021/125522orig2s000lbl.pdf,sources/125522/125522orig2s000lbl.pdf,sources/125522/125522orig2s000lbl.txt,1573418,92506,False,
+hyperlipidemia / anti-PCSK9 antibodies,1701,125522,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2015/125522s000lbl.pdf,sources/125522/125522s000lbl.pdf,sources/125522/125522s000lbl.txt,1598954,89414,False,
+hyperlipidemia / anti-PCSK9 antibodies,1701,125522,ClinPharmR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/125522Orig2s000ClinPharmR.pdf,sources/125522/125522Orig2s000ClinPharmR.pdf,sources/125522/125522Orig2s000ClinPharmR.txt,1237333,24076,False,
+hyperlipidemia / anti-PCSK9 antibodies,1701,125522,MedR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/125522Orig2s000MedR.pdf,sources/125522/125522Orig2s000MedR.pdf,sources/125522/125522Orig2s000MedR.txt,2011344,270872,False,
+hyperlipidemia / anti-PCSK9 antibodies,1701,125522,StatR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/125522Orig2s000StatR.pdf,sources/125522/125522Orig2s000StatR.pdf,sources/125522/125522Orig2s000StatR.txt,368733,13140,False,
+hyperlipidemia / anti-PCSK9 antibodies,1701,125522,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125522Orig1s000ClinPharmR.pdf,sources/125522/125522Orig1s000ClinPharmR.pdf,sources/125522/125522Orig1s000ClinPharmR.txt,14480461,307658,False,
+hyperlipidemia / anti-PCSK9 antibodies,1701,125522,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125522Orig1s000MedR.pdf,sources/125522/125522Orig1s000MedR.pdf,sources/125522/125522Orig1s000MedR.txt,22303711,1358235,False,
+hyperlipidemia / anti-PCSK9 antibodies,1701,125522,ODMemo,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125522Orig1s000ODMemo.pdf,sources/125522/125522Orig1s000ODMemo.pdf,sources/125522/125522Orig1s000ODMemo.txt,1268885,36647,False,
+hyperlipidemia / anti-PCSK9 antibodies,1701,125522,PharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125522Orig1s000PharmR.pdf,sources/125522/125522Orig1s000PharmR.pdf,sources/125522/125522Orig1s000PharmR.txt,7573932,364025,False,
+hyperlipidemia / anti-PCSK9 antibodies,1701,125522,StatR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125522Orig1s000StatR.pdf,sources/125522/125522Orig1s000StatR.pdf,sources/125522/125522Orig1s000StatR.txt,1938999,242295,False,
+hyperlipidemia / anti-PCSK9 antibodies,1701,125522,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125522Orig1s000SumR.pdf,sources/125522/125522Orig1s000SumR.pdf,sources/125522/125522Orig1s000SumR.txt,3990122,144157,False,
+hyperlipidemia / anti-PCSK9 antibodies,1706,121559,,,,,,,,no review documents
+hyperlipidemia / anti-PCSK9 antibodies,1706,125559,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2015/125559Orig1s000lbledt.pdf,sources/125559/125559Orig1s000lbledt.pdf,sources/125559/125559Orig1s000lbledt.txt,1558849,98264,False,
+hyperlipidemia / anti-PCSK9 antibodies,1706,125559,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125559Orig1s000ClinPharmR.pdf,sources/125559/125559Orig1s000ClinPharmR.pdf,sources/125559/125559Orig1s000ClinPharmR.txt,17380370,90514,False,
+hyperlipidemia / anti-PCSK9 antibodies,1706,125559,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125559Orig1s000MedR.pdf,sources/125559/125559Orig1s000MedR.pdf,sources/125559/125559Orig1s000MedR.txt,27780517,853899,False,
+hyperlipidemia / anti-PCSK9 antibodies,1706,125559,ODMemo,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125559Orig1s000ODMemo.pdf,sources/125559/125559Orig1s000ODMemo.pdf,sources/125559/125559Orig1s000ODMemo.txt,1848709,39091,False,
+hyperlipidemia / anti-PCSK9 antibodies,1706,125559,PharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125559Orig1s000PharmR.pdf,sources/125559/125559Orig1s000PharmR.pdf,sources/125559/125559Orig1s000PharmR.txt,13644238,206078,False,
+hyperlipidemia / anti-PCSK9 antibodies,1706,125559,StatR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125559Orig1s000StatR.pdf,sources/125559/125559Orig1s000StatR.pdf,sources/125559/125559Orig1s000StatR.txt,7594349,172722,False,
+hyperlipidemia / anti-PCSK9 antibodies,1706,125559,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125559Orig1s000SumR.pdf,sources/125559/125559Orig1s000SumR.pdf,sources/125559/125559Orig1s000SumR.txt,5014590,111628,False,
+hyperlipidemia / anti-PCSK9 antibodies,4302,,,,,,,,,no NDA/BLA
+hyperlipidemia / anti-PCSK9 antibodies,4553,,,,,,,,,no NDA/BLA
+hyperlipidemia / anti-PCSK9 antibodies,5410,,,,,,,,,no NDA/BLA
+hyperlipidemia / anti-PCSK9 antibodies,5653,,,,,,,,,no NDA/BLA
+hyperlipidemia / anti-PCSK9 antibodies,7613,,,,,,,,,no NDA/BLA
 hypopituitarism / GHR agonists,2347,761184,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761184Orig1s000Corrected_lbl.pdf,sources/761184/761184Orig1s000Corrected_lbl.pdf,sources/761184/761184Orig1s000Corrected_lbl.txt,4199548,114444,False,
 hypopituitarism / GHR agonists,2347,761184,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/761184Orig1s000MultidisciplineR.pdf,sources/761184/761184Orig1s000MultidisciplineR.pdf,sources/761184/761184Orig1s000MultidisciplineR.txt,100039205,293339,False,
 hypopituitarism / GHR agonists,9565,,,,,,,,,no NDA/BLA
 hypopituitarism / GHR agonists,31735,,,,,,,,,no NDA/BLA
+influenza / anti-influenza HA stem antibodies,4626,,,,,,,,,no NDA/BLA
+influenza / anti-influenza HA stem antibodies,5150,,,,,,,,,no NDA/BLA
+influenza / anti-influenza HA stem antibodies,5521,,,,,,,,,no NDA/BLA
+influenza / anti-influenza HA stem antibodies,12136,,,,,,,,,no NDA/BLA
+influenza / anti-influenza HA stem antibodies,30021,,,,,,,,,no NDA/BLA
 insomnia / HCRTR1/2 antagonists,1789,204569,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2014/204569s000lbledt.pdf,sources/204569/204569s000lbledt.pdf,sources/204569/204569s000lbledt.txt,645804,74595,False,
 insomnia / HCRTR1/2 antagonists,1789,204569,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/204569Orig1s000ClinPharmR.pdf,sources/204569/204569Orig1s000ClinPharmR.pdf,sources/204569/204569Orig1s000ClinPharmR.txt,17040470,611997,False,
 insomnia / HCRTR1/2 antagonists,1789,204569,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/204569Orig1s000MedR.pdf,sources/204569/204569Orig1s000MedR.pdf,sources/204569/204569Orig1s000MedR.txt,9382169,981024,False,
@@ -989,6 +1097,10 @@ melanoma / BRAF inhibitors,1743,217514,label,http://www.accessdata.fda.gov/drugs
 melanoma / BRAF inhibitors,1743,217514,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/217514Orig1s000MultidisciplineR.pdf,sources/217514/217514Orig1s000MultidisciplineR.pdf,sources/217514/217514Orig1s000MultidisciplineR.txt,8954054,776061,False,
 melanoma / BRAF inhibitors,1959,210496,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2018/210496lbl.pdf,sources/210496/210496lbl.pdf,sources/210496/210496lbl.txt,751542,75754,False,
 melanoma / BRAF inhibitors,1959,210496,MultidisciplineR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210496Orig1s000MultidisciplineR.pdf,sources/210496/210496Orig1s000MultidisciplineR.pdf,sources/210496/210496Orig1s000MultidisciplineR.txt,7484713,906758,False,
+melanoma / anti-PDCD1 antibodies,1698,125514,,,,,,,,openfda: HTTPError: HTTP Error 404: Not Found
+melanoma / anti-PDCD1 antibodies,1698,761467,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761467s000lblOrig1.pdf,sources/761467/761467s000lblOrig1.pdf,sources/761467/761467s000lblOrig1.txt,6994526,842108,False,
+melanoma / anti-PDCD1 antibodies,1698,761467,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761467s000lblOrig2.pdf,sources/761467/761467s000lblOrig2.pdf,sources/761467/761467s000lblOrig2.txt,6993298,842108,False,
+melanoma / anti-PDCD1 antibodies,1698,761495,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761495s000lbl.pdf,sources/761495/761495s000lbl.pdf,sources/761495/761495s000lbl.txt,3382148,791677,False,
 melanoma / anti-PDCD1 antibodies,2363,761240,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761240s000lbl.pdf,sources/761240/761240s000lbl.pdf,sources/761240/761240s000lbl.txt,1599747,104302,False,
 melanoma / anti-PDCD1 antibodies,2363,761240,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/761240Orig1s000MultidisciplineR.pdf,sources/761240/761240Orig1s000MultidisciplineR.pdf,sources/761240/761240Orig1s000MultidisciplineR.txt,4428633,1122688,False,
 melanoma / anti-PDCD1 antibodies,5542,,,,,,,,,no NDA/BLA
@@ -1058,6 +1170,11 @@ multiple sclerosis / MS4A1-directed depleters,2362,761238,PharmR,https://www.acc
 multiple sclerosis / MS4A1-directed depleters,2362,761238,StatR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/761238Orig1s000StatR.pdf,sources/761238/761238Orig1s000StatR.pdf,sources/761238/761238Orig1s000StatR.txt,1758101,56750,False,
 multiple sclerosis / MS4A1-directed depleters,2362,761238,SumR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/761238Orig1s000SumR.pdf,sources/761238/761238Orig1s000SumR.pdf,sources/761238/761238Orig1s000SumR.txt,1527230,147887,False,
 multiple sclerosis / MS4A1-directed depleters,10391,,,,,,,,,no NDA/BLA
+myasthenia gravis / anti-FCGRT antibodies,2373,761286,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761286s000lbl.pdf,sources/761286/761286s000lbl.pdf,sources/761286/761286s000lbl.txt,659605,45123,False,
+myasthenia gravis / anti-FCGRT antibodies,2373,761286,IntegratedR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/761286Orig1s000IntegratedR.pdf,sources/761286/761286Orig1s000IntegratedR.pdf,sources/761286/761286Orig1s000IntegratedR.txt,10230202,889720,False,
+myasthenia gravis / anti-FCGRT antibodies,2403,761430,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761430s000lbl.pdf,sources/761430/761430s000lbl.pdf,sources/761430/761430s000lbl.txt,771947,57713,False,
+myasthenia gravis / anti-FCGRT antibodies,2403,761430,IntegratedR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761430Orig1s000IntegratedR.pdf,sources/761430/761430Orig1s000IntegratedR.pdf,sources/761430/761430Orig1s000IntegratedR.txt,8449423,946474,False,
+myasthenia gravis / anti-FCGRT antibodies,5210,,,,,,,,,no NDA/BLA
 myelodysplastic syndrome / HDAC (pan) inhibitors,1806,205353,,,,,,,,openfda: HTTPError: HTTP Error 404: Not Found
 myelodysplastic syndrome / HDAC (pan) inhibitors,6020,,,,,,,,,no NDA/BLA
 myelodysplastic syndrome / HDAC (pan) inhibitors,12555,,,,,,,,,no NDA/BLA
@@ -1242,6 +1359,20 @@ pituitary dwarfism / GHR agonists,2330,761156,StatR,http://www.accessdata.fda.go
 pituitary dwarfism / GHR agonists,2330,761156,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/761156Orig1s000SumR.pdf,sources/761156/761156Orig1s000SumR.pdf,sources/761156/761156Orig1s000SumR.txt,4507507,179209,False,
 pituitary dwarfism / GHR agonists,9565,,,,,,,,,no NDA/BLA
 pituitary dwarfism / GHR agonists,31735,,,,,,,,,no NDA/BLA
+plasma cell myeloma / CD38-directed depleters,2273,761036,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2015/761036Orig1s000lbledt.pdf,sources/761036/761036Orig1s000lbledt.pdf,sources/761036/761036Orig1s000lbledt.txt,900875,57597,False,
+plasma cell myeloma / CD38-directed depleters,2273,761036,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/761036Orig1s000ClinPharmR.pdf,sources/761036/761036Orig1s000ClinPharmR.pdf,sources/761036/761036Orig1s000ClinPharmR.txt,6028321,117882,False,
+plasma cell myeloma / CD38-directed depleters,2273,761036,CrossR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/761036Orig1s000CrossR.pdf,sources/761036/761036Orig1s000CrossR.pdf,sources/761036/761036Orig1s000CrossR.txt,3268151,76382,False,
+plasma cell myeloma / CD38-directed depleters,2273,761036,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/761036Orig1s000MedR.pdf,sources/761036/761036Orig1s000MedR.pdf,sources/761036/761036Orig1s000MedR.txt,7585532,182474,False,
+plasma cell myeloma / CD38-directed depleters,2273,761036,ODMemo,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/761036Orig1s000ODMemo.pdf,sources/761036/761036Orig1s000ODMemo.pdf,sources/761036/761036Orig1s000ODMemo.txt,1978390,19707,False,
+plasma cell myeloma / CD38-directed depleters,2273,761036,PharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/761036Orig1s000PharmR.pdf,sources/761036/761036Orig1s000PharmR.pdf,sources/761036/761036Orig1s000PharmR.txt,5729296,113216,False,
+plasma cell myeloma / CD38-directed depleters,2273,761036,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/761036Orig1s000SumR.pdf,sources/761036/761036Orig1s000SumR.pdf,sources/761036/761036Orig1s000SumR.txt,2774332,29947,False,
+plasma cell myeloma / CD38-directed depleters,2273,761145,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2020/761145s000lbl.pdf,sources/761145/761145s000lbl.pdf,sources/761145/761145s000lbl.txt,1391596,107970,False,
+plasma cell myeloma / CD38-directed depleters,2273,761145,MultidisciplineR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/761145Orig1s000MultidisciplineR.pdf,sources/761145/761145Orig1s000MultidisciplineR.pdf,sources/761145/761145Orig1s000MultidisciplineR.txt,6802311,572586,False,
+plasma cell myeloma / CD38-directed depleters,2309,761113,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2020/761113s000lbl.pdf,sources/761113/761113s000lbl.pdf,sources/761113/761113s000lbl.txt,717201,68200,False,
+plasma cell myeloma / CD38-directed depleters,2309,761113,MultidisciplineR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/761113Orig1s000MultidisciplineR.pdf,sources/761113/761113Orig1s000MultidisciplineR.pdf,sources/761113/761113Orig1s000MultidisciplineR.txt,20684791,881434,False,
+plasma cell myeloma / CD38-directed depleters,2309,761445,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761445Orig1s000lbl.pdf,sources/761445/761445Orig1s000lbl.pdf,sources/761445/761445Orig1s000lbl.txt,1612766,130489,False,
+plasma cell myeloma / CD38-directed depleters,4755,,,,,,,,,no NDA/BLA
+plasma cell myeloma / CD38-directed depleters,4816,,,,,,,,,no NDA/BLA
 plasma cell myeloma / PSMB5 inhibitors,1897,208462,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2015/208462lbl.pdf,sources/208462/208462lbl.pdf,sources/208462/208462lbl.txt,937447,78043,False,
 plasma cell myeloma / PSMB5 inhibitors,1897,208462,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/208462Orig1s000ClinPharmR.pdf,sources/208462/208462Orig1s000ClinPharmR.pdf,sources/208462/208462Orig1s000ClinPharmR.txt,7625459,165313,False,
 plasma cell myeloma / PSMB5 inhibitors,1897,208462,CrossR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/208462Orig1s000CrossR.pdf,sources/208462/208462Orig1s000CrossR.pdf,sources/208462/208462Orig1s000CrossR.txt,964649,45321,False,
@@ -1254,6 +1385,7 @@ plasma cell myeloma / PSMB5 inhibitors,7799,,,,,,,,,no NDA/BLA
 plasma cell myeloma / PSMB5 inhibitors,30201,,,,,,,,,no NDA/BLA
 plasma cell myeloma / TNFRSF17-directed depleters,2406,761440,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761440s000lbl.pdf,sources/761440/761440s000lbl.pdf,sources/761440/761440s000lbl.txt,1094302,86790,False,
 plasma cell myeloma / TNFRSF17-directed depleters,3795,125736,,,,,,,,not_in_openfda
+plasma cell myeloma / TNFRSF17-directed depleters,3886,125746,,,,,,,,not_in_openfda
 plasma cell myeloma / TNFRSF17-directed depleters,11605,,,,,,,,,no NDA/BLA
 plasma cell myeloma / TNFRSF17-directed depleters,12248,,,,,,,,,no NDA/BLA
 plasma cell myeloma / TNFRSF17-directed depleters,26857,,,,,,,,,no NDA/BLA
@@ -1327,6 +1459,7 @@ psoriasis / RORC inverse agonists,4581,,,,,,,,,no NDA/BLA
 psoriasis / RORC inverse agonists,6212,,,,,,,,,no NDA/BLA
 psoriasis / RORC inverse agonists,11257,,,,,,,,,no NDA/BLA
 psoriasis / RORC inverse agonists,13054,,,,,,,,,no NDA/BLA
+psoriasis / RORC inverse agonists,13361,,,,,,,,,no NDA/BLA
 psoriasis / anti-IL17A antibodies,1700,125521,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2016/125521s000lbl.pdf,sources/125521/125521s000lbl.pdf,sources/125521/125521s000lbl.txt,1440341,82758,False,
 psoriasis / anti-IL17A antibodies,1700,125521,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/125521Orig1s000ClinPharmR.pdf,sources/125521/125521Orig1s000ClinPharmR.pdf,sources/125521/125521Orig1s000ClinPharmR.txt,5831535,242147,False,
 psoriasis / anti-IL17A antibodies,1700,125521,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/125521Orig1s000MedR.pdf,sources/125521/125521Orig1s000MedR.pdf,sources/125521/125521Orig1s000MedR.txt,10669113,672963,False,
@@ -1337,14 +1470,32 @@ psoriasis / anti-IL17A antibodies,1700,125521,SumR,http://www.accessdata.fda.gov
 psoriasis / anti-IL17A antibodies,4887,,,,,,,,,no NDA/BLA
 psoriasis / anti-IL17A antibodies,5360,,,,,,,,,no NDA/BLA
 psoriasis / anti-IL17A antibodies,5368,,,,,,,,,no NDA/BLA
+psoriasis / anti-IL23A antibodies,2285,761061,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/761061s000lbl.pdf,sources/761061/761061s000lbl.pdf,sources/761061/761061s000lbl.txt,958977,59845,False,
+psoriasis / anti-IL23A antibodies,2285,761061,MultidisciplineR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2017/761061Orig1s000MultidisciplineR.pdf,sources/761061/761061Orig1s000MultidisciplineR.pdf,sources/761061/761061Orig1s000MultidisciplineR.txt,23351225,892028,False,
 psoriasis / anti-IL23A antibodies,2289,761067,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2018/761067s000lbl.pdf,sources/761067/761067s000lbl.pdf,sources/761067/761067s000lbl.txt,547898,41646,False,
 psoriasis / anti-IL23A antibodies,2289,761067,MultidisciplineR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/761067Orig1s000MultidisciplineR.pdf,sources/761067/761067Orig1s000MultidisciplineR.pdf,sources/761067/761067Orig1s000MultidisciplineR.txt,,,False,HTTPError: HTTP Error 404: Not Found
+psoriasis / anti-IL23A antibodies,2304,761105,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2019/761105s000lbl.pdf,sources/761105/761105s000lbl.pdf,sources/761105/761105s000lbl.txt,1401339,58280,False,
+psoriasis / anti-IL23A antibodies,2304,761105,MultidisciplineR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/761105Orig1s000MultidisciplineR.pdf,sources/761105/761105Orig1s000MultidisciplineR.pdf,sources/761105/761105Orig1s000MultidisciplineR.txt,5839375,658552,False,
+psoriasis / anti-IL23A antibodies,2304,761262,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761262s000lblUpdated.pdf,sources/761262/761262s000lblUpdated.pdf,sources/761262/761262s000lblUpdated.txt,2289835,199265,False,
+psoriasis / anti-IL23A antibodies,2304,761262,IntegratedR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/761262Orig1s000IntegratedR.pdf,sources/761262/761262Orig1s000IntegratedR.pdf,sources/761262/761262Orig1s000IntegratedR.txt,16246665,800785,False,
 psoriasis / anti-IL23A antibodies,2372,761279,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761279s000lbl.pdf,sources/761279/761279s000lbl.pdf,sources/761279/761279s000lbl.txt,1521190,93832,False,
 psoriasis / anti-IL23A antibodies,2372,761279,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/761279Orig1s000MultidisciplineR.pdf,sources/761279/761279Orig1s000MultidisciplineR.pdf,sources/761279/761279Orig1s000MultidisciplineR.txt,21805071,1189183,False,
 psoriasis / anti-IL23A antibodies,35182,,,,,,,,,no NDA/BLA
+psoriatic arthritis / anti-IL23A antibodies,2285,761061,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/761061s000lbl.pdf,sources/761061/761061s000lbl.pdf,sources/761061/761061s000lbl.txt,958977,59845,False,
+psoriatic arthritis / anti-IL23A antibodies,2285,761061,MultidisciplineR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2017/761061Orig1s000MultidisciplineR.pdf,sources/761061/761061Orig1s000MultidisciplineR.pdf,sources/761061/761061Orig1s000MultidisciplineR.txt,23351225,892028,False,
+psoriatic arthritis / anti-IL23A antibodies,2289,761067,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2018/761067s000lbl.pdf,sources/761067/761067s000lbl.pdf,sources/761067/761067s000lbl.txt,547898,41646,False,
+psoriatic arthritis / anti-IL23A antibodies,2289,761067,MultidisciplineR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/761067Orig1s000MultidisciplineR.pdf,sources/761067/761067Orig1s000MultidisciplineR.pdf,sources/761067/761067Orig1s000MultidisciplineR.txt,,,False,HTTPError: HTTP Error 404: Not Found
+psoriatic arthritis / anti-IL23A antibodies,2304,761105,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2019/761105s000lbl.pdf,sources/761105/761105s000lbl.pdf,sources/761105/761105s000lbl.txt,1401339,58280,False,
+psoriatic arthritis / anti-IL23A antibodies,2304,761105,MultidisciplineR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/761105Orig1s000MultidisciplineR.pdf,sources/761105/761105Orig1s000MultidisciplineR.pdf,sources/761105/761105Orig1s000MultidisciplineR.txt,5839375,658552,False,
+psoriatic arthritis / anti-IL23A antibodies,2304,761262,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761262s000lblUpdated.pdf,sources/761262/761262s000lblUpdated.pdf,sources/761262/761262s000lblUpdated.txt,2289835,199265,False,
+psoriatic arthritis / anti-IL23A antibodies,2304,761262,IntegratedR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/761262Orig1s000IntegratedR.pdf,sources/761262/761262Orig1s000IntegratedR.pdf,sources/761262/761262Orig1s000IntegratedR.txt,16246665,800785,False,
 pulmonary arterial hypertension / PTGIR agonists,7504,,,,,,,,,no NDA/BLA
 pulmonary arterial hypertension / PTGIR agonists,14397,,,,,,,,,no NDA/BLA
 pulmonary arterial hypertension / PTGIR agonists,27273,,,,,,,,,no NDA/BLA
+rabies / anti-rabies virus glycoprotein G antibodies,7624,,,,,,,,,no NDA/BLA
+rabies / anti-rabies virus glycoprotein G antibodies,7625,,,,,,,,,no NDA/BLA
+rabies / anti-rabies virus glycoprotein G antibodies,11244,,,,,,,,,no NDA/BLA
+rabies / anti-rabies virus glycoprotein G antibodies,11245,,,,,,,,,no NDA/BLA
 recessive dystrophic epidermolysis bullosa / COL7A1 replacement / gene therapy,2829,125807,,,,,,,,not_in_openfda
 recessive dystrophic epidermolysis bullosa / COL7A1 replacement / gene therapy,3678,125774,,,,,,,,not_in_openfda
 recessive dystrophic epidermolysis bullosa / COL7A1 replacement / gene therapy,9761,,,,,,,,,no NDA/BLA
@@ -1374,6 +1525,16 @@ renal cell carcinoma / VEGFR multikinase inhibitors,1851,206947,StatR,http://www
 renal cell carcinoma / VEGFR multikinase inhibitors,1851,206947,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206947Orig1s000SumR.pdf,sources/206947/206947Orig1s000SumR.pdf,sources/206947/206947Orig1s000SumR.txt,1525493,53310,False,
 renal cell carcinoma / VEGFR multikinase inhibitors,4772,,,,,,,,,no NDA/BLA
 renal cell carcinoma / VEGFR multikinase inhibitors,34651,,,,,,,,,no NDA/BLA
+respiratory syncytial virus infectious disease / RSV F protein inhibitors,4844,,,,,,,,,no NDA/BLA
+respiratory syncytial virus infectious disease / RSV F protein inhibitors,4966,,,,,,,,,no NDA/BLA
+respiratory syncytial virus infectious disease / RSV F protein inhibitors,5433,,,,,,,,,no NDA/BLA
+respiratory syncytial virus infectious disease / RSV F protein inhibitors,7661,,,,,,,,,no NDA/BLA
+respiratory syncytial virus infectious disease / RSV F protein inhibitors,9912,,,,,,,,,no NDA/BLA
+respiratory syncytial virus infectious disease / anti-RSV F protein antibodies,2382,761328,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761328s000lbl.pdf,sources/761328/761328s000lbl.pdf,sources/761328/761328s000lbl.txt,811126,62661,False,
+respiratory syncytial virus infectious disease / anti-RSV F protein antibodies,2382,761328,IntegratedR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/761328Orig1s000IntegratedR.pdf,sources/761328/761328Orig1s000IntegratedR.pdf,sources/761328/761328Orig1s000IntegratedR.txt,11241028,1601918,False,
+respiratory syncytial virus infectious disease / anti-RSV F protein antibodies,2404,761432,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761432s000lbledt.pdf,sources/761432/761432s000lbledt.pdf,sources/761432/761432s000lbledt.txt,371308,48865,False,
+respiratory syncytial virus infectious disease / anti-RSV F protein antibodies,2404,761432,IntegratedR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761432Orig1s000IntegratedR.pdf,sources/761432/761432Orig1s000IntegratedR.pdf,sources/761432/761432Orig1s000IntegratedR.txt,8485934,1469374,False,
+respiratory syncytial virus infectious disease / anti-RSV F protein antibodies,4663,,,,,,,,,no NDA/BLA
 retinitis pigmentosa / RPGR replacement / gene therapy,6937,,,,,,,,,no NDA/BLA
 retinitis pigmentosa / RPGR replacement / gene therapy,11009,,,,,,,,,no NDA/BLA
 retinitis pigmentosa / RPGR replacement / gene therapy,34066,,,,,,,,,no NDA/BLA
@@ -1392,12 +1553,27 @@ rheumatoid arthritis / BTK inhibitors,8727,,,,,,,,,no NDA/BLA
 rheumatoid arthritis / BTK inhibitors,8742,,,,,,,,,no NDA/BLA
 rheumatoid arthritis / BTK inhibitors,11561,,,,,,,,,no NDA/BLA
 rheumatoid arthritis / BTK inhibitors,27467,,,,,,,,,no NDA/BLA
+rheumatoid arthritis / JAK1 inhibitors,1996,211675,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2019/211675s000lbl.pdf,sources/211675/211675s000lbl.pdf,sources/211675/211675s000lbl.txt,485707,114646,False,
+rheumatoid arthritis / JAK1 inhibitors,1996,211675,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/211675Orig1s000ClinPharmR.pdf,sources/211675/211675Orig1s000ClinPharmR.pdf,sources/211675/211675Orig1s000ClinPharmR.txt,11484323,296336,False,
+rheumatoid arthritis / JAK1 inhibitors,1996,211675,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/211675Orig1s000MedR.pdf,sources/211675/211675Orig1s000MedR.pdf,sources/211675/211675Orig1s000MedR.txt,3244806,756774,False,
+rheumatoid arthritis / JAK1 inhibitors,1996,211675,PharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/211675Orig1s000PharmR.pdf,sources/211675/211675Orig1s000PharmR.pdf,sources/211675/211675Orig1s000PharmR.txt,6575955,238539,False,
+rheumatoid arthritis / JAK1 inhibitors,1996,211675,StatR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/211675Orig1s000StatR.pdf,sources/211675/211675Orig1s000StatR.pdf,sources/211675/211675Orig1s000StatR.txt,21264700,810050,False,
+rheumatoid arthritis / JAK1 inhibitors,1996,211675,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/211675Orig1s000SumR.pdf,sources/211675/211675Orig1s000SumR.pdf,sources/211675/211675Orig1s000SumR.txt,5184204,215739,False,
+rheumatoid arthritis / JAK1 inhibitors,1996,218347,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2024/218347s000lbl.pdf,sources/218347/218347s000lbl.pdf,sources/218347/218347s000lbl.txt,2425767,306344,False,
+rheumatoid arthritis / JAK1 inhibitors,1996,218347,MultidisciplineR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/218347Orig1s000MultidisciplineR.pdf,sources/218347/218347Orig1s000MultidisciplineR.pdf,sources/218347/218347Orig1s000MultidisciplineR.txt,5439285,563184,False,
+rheumatoid arthritis / JAK1 inhibitors,5279,,,,,,,,,no NDA/BLA
+rheumatoid arthritis / JAK1 inhibitors,5373,,,,,,,,,no NDA/BLA
+rheumatoid arthritis / JAK1 inhibitors,7328,,,,,,,,,no NDA/BLA
+rheumatoid arthritis / JAK1 inhibitors,7930,,,,,,,,,no NDA/BLA
 rheumatoid arthritis / SYK inhibitors,5800,,,,,,,,,no NDA/BLA
 rheumatoid arthritis / SYK inhibitors,9233,,,,,,,,,no NDA/BLA
 rheumatoid arthritis / SYK inhibitors,33301,,,,,,,,,no NDA/BLA
 rheumatoid arthritis / anti-CSF2 antibodies,6731,,,,,,,,,no NDA/BLA
 rheumatoid arthritis / anti-CSF2 antibodies,7412,,,,,,,,,no NDA/BLA
 rheumatoid arthritis / anti-CSF2 antibodies,8567,,,,,,,,,no NDA/BLA
+rheumatoid arthritis / anti-IL6 antibodies,6609,,,,,,,,,no NDA/BLA
+rheumatoid arthritis / anti-IL6 antibodies,7384,,,,,,,,,no NDA/BLA
+rheumatoid arthritis / anti-IL6 antibodies,8497,,,,,,,,,no NDA/BLA
 schizophrenia / CHRNA7 agonists,7899,,,,,,,,,no NDA/BLA
 schizophrenia / CHRNA7 agonists,8493,,,,,,,,,no NDA/BLA
 schizophrenia / CHRNA7 agonists,8515,,,,,,,,,no NDA/BLA
@@ -1420,23 +1596,20 @@ secondary hyperparathyroidism / CASR positive modulators,1890,208325,SumR,http:/
 secondary hyperparathyroidism / CASR positive modulators,4834,,,,,,,,,no NDA/BLA
 secondary hyperparathyroidism / CASR positive modulators,5847,,,,,,,,,no NDA/BLA
 secondary hyperparathyroidism / CASR positive modulators,8080,,,,,,,,,no NDA/BLA
-small cell lung carcinoma / anti-PDCD1 antibodies,1703,125527,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2015/125527s000lbl.pdf,sources/125527/125527s000lbl.pdf,sources/125527/125527s000lbl.txt,403067,87848,False,
-small cell lung carcinoma / anti-PDCD1 antibodies,1703,125527,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125527Orig1s000ClinPharmR.pdf,sources/125527/125527Orig1s000ClinPharmR.pdf,sources/125527/125527Orig1s000ClinPharmR.txt,2337187,85978,False,
-small cell lung carcinoma / anti-PDCD1 antibodies,1703,125527,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125527Orig1s000MedR.pdf,sources/125527/125527Orig1s000MedR.pdf,sources/125527/125527Orig1s000MedR.txt,6499167,220021,False,
-small cell lung carcinoma / anti-PDCD1 antibodies,1703,125527,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125527Orig1s000SumR.pdf,sources/125527/125527Orig1s000SumR.pdf,sources/125527/125527Orig1s000SumR.txt,2281149,50266,False,
-small cell lung carcinoma / anti-PDCD1 antibodies,1703,125554,,,,,,,,openfda: HTTPError: HTTP Error 404: Not Found
-small cell lung carcinoma / anti-PDCD1 antibodies,1703,761234,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761234s000lbl.pdf,sources/761234/761234s000lbl.pdf,sources/761234/761234s000lbl.txt,1233289,88783,False,
-small cell lung carcinoma / anti-PDCD1 antibodies,1703,761234,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/761234Orig1s000MultidisciplineR.pdf,sources/761234/761234Orig1s000MultidisciplineR.pdf,sources/761234/761234Orig1s000MultidisciplineR.txt,30642759,674691,False,
-small cell lung carcinoma / anti-PDCD1 antibodies,1703,761381,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761381Orig1s000correctedlbl.pdf,sources/761381/761381Orig1s000correctedlbl.pdf,sources/761381/761381Orig1s000correctedlbl.txt,8261186,495816,False,
-small cell lung carcinoma / anti-PDCD1 antibodies,1703,761381,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761381Orig1s000MultidisciplineR.pdf,sources/761381/761381Orig1s000MultidisciplineR.pdf,sources/761381/761381Orig1s000MultidisciplineR.txt,19217493,454939,False,
-small cell lung carcinoma / anti-PDCD1 antibodies,1703,761429,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761429s000lbl.pdf,sources/761429/761429s000lbl.pdf,sources/761429/761429s000lbl.txt,7533458,544152,False,
-small cell lung carcinoma / anti-PDCD1 antibodies,1703,761429,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761429Orig1s000MultidisciplineR.pdf,sources/761429/761429Orig1s000MultidisciplineR.pdf,sources/761429/761429Orig1s000MultidisciplineR.txt,19217493,454939,False,
-small cell lung carcinoma / anti-PDCD1 antibodies,2363,761240,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761240s000lbl.pdf,sources/761240/761240s000lbl.pdf,sources/761240/761240s000lbl.txt,1599747,104302,False,
-small cell lung carcinoma / anti-PDCD1 antibodies,2363,761240,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/761240Orig1s000MultidisciplineR.pdf,sources/761240/761240Orig1s000MultidisciplineR.pdf,sources/761240/761240Orig1s000MultidisciplineR.txt,4428633,1122688,False,
-small cell lung carcinoma / anti-PDCD1 antibodies,4621,,,,,,,,,no NDA/BLA
 systemic lupus erythematosus / BTK inhibitors,5470,,,,,,,,,no NDA/BLA
 systemic lupus erythematosus / BTK inhibitors,7659,,,,,,,,,no NDA/BLA
 systemic lupus erythematosus / BTK inhibitors,8742,,,,,,,,,no NDA/BLA
+tinea pedis / fungal CYP51 (azole) inhibitors,1780,204153,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2013/204153s000lbl.pdf,sources/204153/204153s000lbl.pdf,sources/204153/204153s000lbl.txt,260149,24583,False,
+tinea pedis / fungal CYP51 (azole) inhibitors,1780,204153,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2013/204153Orig1s000ClinPharmR.pdf,sources/204153/204153Orig1s000ClinPharmR.pdf,sources/204153/204153Orig1s000ClinPharmR.txt,5644123,120119,False,
+tinea pedis / fungal CYP51 (azole) inhibitors,1780,204153,CrossR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2013/204153Orig1s000CrossR.pdf,sources/204153/204153Orig1s000CrossR.pdf,sources/204153/204153Orig1s000CrossR.txt,1122059,32155,False,
+tinea pedis / fungal CYP51 (azole) inhibitors,1780,204153,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2013/204153Orig1s000MedR.pdf,sources/204153/204153Orig1s000MedR.pdf,sources/204153/204153Orig1s000MedR.txt,3522091,239906,False,
+tinea pedis / fungal CYP51 (azole) inhibitors,1780,204153,ODMemo,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2013/204153Orig1s000ODMemo.pdf,sources/204153/204153Orig1s000ODMemo.pdf,sources/204153/204153Orig1s000ODMemo.txt,193045,16819,False,
+tinea pedis / fungal CYP51 (azole) inhibitors,1780,204153,PharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2013/204153Orig1s000PharmR.pdf,sources/204153/204153Orig1s000PharmR.pdf,sources/204153/204153Orig1s000PharmR.txt,1278671,84133,False,
+tinea pedis / fungal CYP51 (azole) inhibitors,1780,204153,StatR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2013/204153Orig1s000StatR.pdf,sources/204153/204153Orig1s000StatR.pdf,sources/204153/204153Orig1s000StatR.txt,795959,68144,False,
+tinea pedis / fungal CYP51 (azole) inhibitors,1780,204153,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2013/204153Orig1s000SumR.pdf,sources/204153/204153Orig1s000SumR.pdf,sources/204153/204153Orig1s000SumR.txt,530460,19176,False,
+tinea pedis / fungal CYP51 (azole) inhibitors,2127,215888,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215888s000lbl.pdf,sources/215888/215888s000lbl.pdf,sources/215888/215888s000lbl.txt,807740,58284,False,
+tinea pedis / fungal CYP51 (azole) inhibitors,2127,215888,IntegratedR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215888Orig1s000IntegratedR.pdf,sources/215888/215888Orig1s000IntegratedR.pdf,sources/215888/215888Orig1s000IntegratedR.txt,16760821,1278453,False,
+tinea pedis / fungal CYP51 (azole) inhibitors,3599,,,,,,,,,no NDA/BLA
 type 1 diabetes mellitus / SLC5A2 inhibitors,1733,202293,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2014/202293s000lbl.pdf,sources/202293/202293s000lbl.pdf,sources/202293/202293s000lbl.txt,1803876,132975,False,
 type 1 diabetes mellitus / SLC5A2 inhibitors,1733,202293,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/202293Orig1s000ClinPharmR.pdf,sources/202293/202293Orig1s000ClinPharmR.pdf,sources/202293/202293Orig1s000ClinPharmR.txt,6991392,244094,False,
 type 1 diabetes mellitus / SLC5A2 inhibitors,1733,202293,CrossR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/202293Orig1s000CrossR.pdf,sources/202293/202293Orig1s000CrossR.pdf,sources/202293/202293Orig1s000CrossR.txt,1346721,80438,False,
@@ -1518,6 +1691,20 @@ type 2 diabetes mellitus / GCK activators,28803,,,,,,,,,no NDA/BLA
 type 2 diabetes mellitus / GCK activators,28883,,,,,,,,,no NDA/BLA
 type 2 diabetes mellitus / GCK activators,32752,,,,,,,,,no NDA/BLA
 type 2 diabetes mellitus / GCK activators,34943,,,,,,,,,no NDA/BLA
+type 2 diabetes mellitus / GIPR/GLP1R agonists,2125,215866,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215866s000lbl.pdf,sources/215866/215866s000lbl.pdf,sources/215866/215866s000lbl.txt,1824165,114904,False,
+type 2 diabetes mellitus / GIPR/GLP1R agonists,2125,215866,ClinPharmR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215866Orig1s000ClinPharmR.pdf,sources/215866/215866Orig1s000ClinPharmR.pdf,sources/215866/215866Orig1s000ClinPharmR.txt,14373478,239805,False,
+type 2 diabetes mellitus / GIPR/GLP1R agonists,2125,215866,MedR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215866Orig1s000MedR.pdf,sources/215866/215866Orig1s000MedR.pdf,sources/215866/215866Orig1s000MedR.txt,30671918,509901,False,
+type 2 diabetes mellitus / GIPR/GLP1R agonists,2125,215866,PharmR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215866Orig1s000PharmR.pdf,sources/215866/215866Orig1s000PharmR.pdf,sources/215866/215866Orig1s000PharmR.txt,4496830,94302,False,
+type 2 diabetes mellitus / GIPR/GLP1R agonists,2125,215866,StatR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215866Orig1s000StatR.pdf,sources/215866/215866Orig1s000StatR.pdf,sources/215866/215866Orig1s000StatR.txt,5893377,359956,False,
+type 2 diabetes mellitus / GIPR/GLP1R agonists,2125,215866,SumR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215866Orig1s000SumR.pdf,sources/215866/215866Orig1s000SumR.pdf,sources/215866/215866Orig1s000SumR.txt,3484729,198610,False,
+type 2 diabetes mellitus / GIPR/GLP1R agonists,2125,217806,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/217806s000lbl.pdf,sources/217806/217806s000lbl.pdf,sources/217806/217806s000lbl.txt,3615916,117086,False,
+type 2 diabetes mellitus / GIPR/GLP1R agonists,2125,217806,ClinPharmR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/217806Orig1s000ClinPharmR.pdf,sources/217806/217806Orig1s000ClinPharmR.pdf,sources/217806/217806Orig1s000ClinPharmR.txt,5934686,92133,False,
+type 2 diabetes mellitus / GIPR/GLP1R agonists,2125,217806,MedR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/217806Orig1s000MedR.pdf,sources/217806/217806Orig1s000MedR.pdf,sources/217806/217806Orig1s000MedR.txt,24918171,519496,False,
+type 2 diabetes mellitus / GIPR/GLP1R agonists,2125,217806,PharmR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/217806Orig1s000PharmR.pdf,sources/217806/217806Orig1s000PharmR.pdf,sources/217806/217806Orig1s000PharmR.txt,1916786,15548,False,
+type 2 diabetes mellitus / GIPR/GLP1R agonists,2125,217806,StatR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/217806Orig1s000StatR.pdf,sources/217806/217806Orig1s000StatR.pdf,sources/217806/217806Orig1s000StatR.txt,3982573,164991,False,
+type 2 diabetes mellitus / GIPR/GLP1R agonists,2125,217806,SumR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/217806Orig1s000SumR.pdf,sources/217806/217806Orig1s000SumR.pdf,sources/217806/217806Orig1s000SumR.txt,2931615,110390,False,
+type 2 diabetes mellitus / GIPR/GLP1R agonists,27127,,,,,,,,,no NDA/BLA
+type 2 diabetes mellitus / GIPR/GLP1R agonists,27513,,,,,,,,,no NDA/BLA
 type 2 diabetes mellitus / GLP1R agonists,1688,125469,label,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/125469Orig1s000Lbl.pdf,sources/125469/125469Orig1s000Lbl.pdf,sources/125469/125469Orig1s000Lbl.txt,4313449,130372,False,
 type 2 diabetes mellitus / GLP1R agonists,1688,125469,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/125469Orig1s000ClinPharmR.pdf,sources/125469/125469Orig1s000ClinPharmR.pdf,sources/125469/125469Orig1s000ClinPharmR.txt,5455218,214383,False,
 type 2 diabetes mellitus / GLP1R agonists,1688,125469,CrossR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/125469Orig1s000CrossR.pdf,sources/125469/125469Orig1s000CrossR.pdf,sources/125469/125469Orig1s000CrossR.txt,1814406,111439,False,
@@ -1573,6 +1760,7 @@ type 2 diabetes mellitus / HSD11B1 inhibitors,8344,,,,,,,,,no NDA/BLA
 type 2 diabetes mellitus / HSD11B1 inhibitors,13425,,,,,,,,,no NDA/BLA
 type 2 diabetes mellitus / HSD11B1 inhibitors,26924,,,,,,,,,no NDA/BLA
 type 2 diabetes mellitus / HSD11B1 inhibitors,29271,,,,,,,,,no NDA/BLA
+type 2 diabetes mellitus / HSD11B1 inhibitors,29865,,,,,,,,,no NDA/BLA
 type 2 diabetes mellitus / HSD11B1 inhibitors,29967,,,,,,,,,no NDA/BLA
 type 2 diabetes mellitus / HSD11B1 inhibitors,33684,,,,,,,,,no NDA/BLA
 type 2 diabetes mellitus / HSD11B1 inhibitors,35129,,,,,,,,,no NDA/BLA
@@ -1603,6 +1791,7 @@ type 2 diabetes mellitus / INSR agonists,2399,761408,label,https://www.accessdat
 type 2 diabetes mellitus / INSR agonists,2399,761408,IntegratedR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/761408Orig1s000IntegratedR.pdf,sources/761408/761408Orig1s000IntegratedR.pdf,sources/761408/761408Orig1s000IntegratedR.txt,9605551,951845,False,
 type 2 diabetes mellitus / INSR agonists,8243,,,,,,,,,no NDA/BLA
 type 2 diabetes mellitus / INSR agonists,9079,,,,,,,,,no NDA/BLA
+type 2 diabetes mellitus / INSR agonists,11351,,,,,,,,,no NDA/BLA
 type 2 diabetes mellitus / INSR agonists,34083,,,,,,,,,no NDA/BLA
 type 2 diabetes mellitus / SLC5A2 inhibitors,1777,204042,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2013/204042s000lbl.pdf,sources/204042/204042s000lbl.pdf,sources/204042/204042s000lbl.txt,1458487,143567,False,
 type 2 diabetes mellitus / SLC5A2 inhibitors,1777,204042,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2013/204042Orig1s000ClinPharmR.pdf,sources/204042/204042Orig1s000ClinPharmR.pdf,sources/204042/204042Orig1s000ClinPharmR.txt,15907544,251658,False,
@@ -1624,6 +1813,31 @@ type 2 diabetes mellitus / SLC5A2 inhibitors,1777,205879,MedR,http://www.accessd
 type 2 diabetes mellitus / SLC5A2 inhibitors,1777,205879,PharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/205879Orig1s000PharmR.pdf,sources/205879/205879Orig1s000PharmR.pdf,sources/205879/205879Orig1s000PharmR.txt,1719680,26351,False,
 type 2 diabetes mellitus / SLC5A2 inhibitors,1777,205879,StatR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/205879Orig1s000StatR.pdf,sources/205879/205879Orig1s000StatR.pdf,sources/205879/205879Orig1s000StatR.txt,33219,6995,False,
 type 2 diabetes mellitus / SLC5A2 inhibitors,1777,205879,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/205879Orig1s000SumR.pdf,sources/205879/205879Orig1s000SumR.pdf,sources/205879/205879Orig1s000SumR.txt,361711,30850,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,204629,,,,,,,,openfda: HTTPError: HTTP Error 404: Not Found
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,206073,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2015/206073s000lbl.pdf,sources/206073/206073s000lbl.pdf,sources/206073/206073s000lbl.txt,1245491,100474,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,206073,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206073Orig1s000ClinPharmR.pdf,sources/206073/206073Orig1s000ClinPharmR.pdf,sources/206073/206073Orig1s000ClinPharmR.txt,7324023,106549,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,206073,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206073Orig1s000MedR.pdf,sources/206073/206073Orig1s000MedR.pdf,sources/206073/206073Orig1s000MedR.txt,92330,15350,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,206073,PharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206073Orig1s000PharmR.pdf,sources/206073/206073Orig1s000PharmR.pdf,sources/206073/206073Orig1s000PharmR.txt,2646714,96475,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,206073,StatR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206073Orig1s000StatR.pdf,sources/206073/206073Orig1s000StatR.pdf,sources/206073/206073Orig1s000StatR.txt,2561262,86260,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,206073,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206073Orig1s000SumR.pdf,sources/206073/206073Orig1s000SumR.pdf,sources/206073/206073Orig1s000SumR.txt,9456985,406037,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,206111,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2015/206111lbl.pdf,sources/206111/206111lbl.pdf,sources/206111/206111lbl.txt,1652269,134709,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,206111,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206111Orig1s000ClinPharmR.pdf,sources/206111/206111Orig1s000ClinPharmR.pdf,sources/206111/206111Orig1s000ClinPharmR.txt,17014308,64251,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,206111,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206111Orig1s000MedR.pdf,sources/206111/206111Orig1s000MedR.pdf,sources/206111/206111Orig1s000MedR.txt,4263913,221511,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,206111,PharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206111Orig1s000PharmR.pdf,sources/206111/206111Orig1s000PharmR.pdf,sources/206111/206111Orig1s000PharmR.txt,12641512,87907,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,206111,StatR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206111Orig1s000StatR.pdf,sources/206111/206111Orig1s000StatR.pdf,sources/206111/206111Orig1s000StatR.txt,1922130,38162,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,206111,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206111Orig1s000SumR.pdf,sources/206111/206111Orig1s000SumR.pdf,sources/206111/206111Orig1s000SumR.txt,541011,4241,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,208658,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2016/208658s000lbl.pdf,sources/208658/208658s000lbl.pdf,sources/208658/208658s000lbl.txt,1718432,155318,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,208658,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/208658Orig1s000ClinPharmR.pdf,sources/208658/208658Orig1s000ClinPharmR.pdf,sources/208658/208658Orig1s000ClinPharmR.txt,6858954,28002,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,208658,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/208658Orig1s000MedR.pdf,sources/208658/208658Orig1s000MedR.pdf,sources/208658/208658Orig1s000MedR.txt,649261,66819,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,208658,PharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/208658Orig1s000PharmR.pdf,sources/208658/208658Orig1s000PharmR.pdf,sources/208658/208658Orig1s000PharmR.txt,1370298,36276,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,208658,StatR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/208658Orig1s000StatR.pdf,sources/208658/208658Orig1s000StatR.pdf,sources/208658/208658Orig1s000StatR.txt,415873,8901,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,208658,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/208658Orig1s000SumR.pdf,sources/208658/208658Orig1s000SumR.pdf,sources/208658/208658Orig1s000SumR.txt,1791482,14824,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,212614,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2020/212614s000lbl.pdf,sources/212614/212614s000lbl.pdf,sources/212614/212614s000lbl.txt,5617710,175023,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,212614,ClinPharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/212614Orig1s000ClinPharmR.pdf,sources/212614/212614Orig1s000ClinPharmR.pdf,sources/212614/212614Orig1s000ClinPharmR.txt,3944421,76302,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,212614,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/212614Orig1s000MedR.pdf,sources/212614/212614Orig1s000MedR.pdf,sources/212614/212614Orig1s000MedR.txt,35707238,1309977,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,212614,StatR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/212614Orig1s000StatR.pdf,sources/212614/212614Orig1s000StatR.pdf,sources/212614/212614Orig1s000StatR.txt,1691656,40304,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,212614,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/212614Orig1s000SumR.pdf,sources/212614/212614Orig1s000SumR.pdf,sources/212614/212614Orig1s000SumR.txt,2330826,30557,False,
+type 2 diabetes mellitus / SLC5A2 inhibitors,1790,220758,,,,,,,,no review documents
 type 2 diabetes mellitus / SLC5A2 inhibitors,1944,209764,,,,,,,,no review documents
 type 2 diabetes mellitus / SLC5A2 inhibitors,1944,209803,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2017/209803s000lbl.pdf,sources/209803/209803s000lbl.pdf,sources/209803/209803s000lbl.txt,1200340,111061,False,
 type 2 diabetes mellitus / SLC5A2 inhibitors,1944,209805,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2017/209805s000lbl.pdf,sources/209805/209805s000lbl.pdf,sources/209805/209805s000lbl.txt,1601984,153332,False,
@@ -1645,3 +1859,17 @@ ulcerative colitis / S1PR1 agonists,1942,209899,SumR,http://www.accessdata.fda.g
 ulcerative colitis / S1PR1 agonists,2153,216956,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216956s000lbl.pdf,sources/216956/216956s000lbl.pdf,sources/216956/216956s000lbl.txt,1112298,102200,False,
 ulcerative colitis / S1PR1 agonists,2153,216956,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/216956Orig1s000MultidisciplineR.pdf,sources/216956/216956Orig1s000MultidisciplineR.pdf,sources/216956/216956Orig1s000MultidisciplineR.txt,23650021,1193099,False,
 ulcerative colitis / S1PR1 agonists,8132,,,,,,,,,no NDA/BLA
+urinary tract infection / bacterial beta-lactamase (diazabicyclooctane) inhibitors,1842,206494,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2015/206494s000lbl.pdf,sources/206494/206494s000lbl.pdf,sources/206494/206494s000lbl.txt,810299,72685,False,
+urinary tract infection / bacterial beta-lactamase (diazabicyclooctane) inhibitors,1842,206494,PharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206494Orig1s000CllinPharmR.pdf,sources/206494/206494Orig1s000CllinPharmR.pdf,sources/206494/206494Orig1s000CllinPharmR.txt,3579366,222616,False,
+urinary tract infection / bacterial beta-lactamase (diazabicyclooctane) inhibitors,1842,206494,CrossR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206494Orig1s000CrossR.pdf,sources/206494/206494Orig1s000CrossR.pdf,sources/206494/206494Orig1s000CrossR.txt,4778499,53414,False,
+urinary tract infection / bacterial beta-lactamase (diazabicyclooctane) inhibitors,1842,206494,MedR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206494Orig1s000MedR.pdf,sources/206494/206494Orig1s000MedR.pdf,sources/206494/206494Orig1s000MedR.txt,7610593,450642,False,
+urinary tract infection / bacterial beta-lactamase (diazabicyclooctane) inhibitors,1842,206494,ODMemo,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206494Orig1s000ODMemo.pdf,sources/206494/206494Orig1s000ODMemo.pdf,sources/206494/206494Orig1s000ODMemo.txt,1262960,21311,False,
+urinary tract infection / bacterial beta-lactamase (diazabicyclooctane) inhibitors,1842,206494,PharmR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206494Orig1s000PharmR.pdf,sources/206494/206494Orig1s000PharmR.pdf,sources/206494/206494Orig1s000PharmR.txt,4344206,137854,False,
+urinary tract infection / bacterial beta-lactamase (diazabicyclooctane) inhibitors,1842,206494,StatR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206494Orig1s000StatR.pdf,sources/206494/206494Orig1s000StatR.pdf,sources/206494/206494Orig1s000StatR.txt,1168283,244604,False,
+urinary tract infection / bacterial beta-lactamase (diazabicyclooctane) inhibitors,1842,206494,SumR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/206494Orig1s000SumR.pdf,sources/206494/206494Orig1s000SumR.pdf,sources/206494/206494Orig1s000SumR.txt,1909425,98043,False,
+urinary tract infection / bacterial beta-lactamase (diazabicyclooctane) inhibitors,1842,217906,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/217906Orig1s000lbl.pdf,sources/217906/217906Orig1s000lbl.pdf,sources/217906/217906Orig1s000lbl.txt,1224842,86389,False,
+urinary tract infection / bacterial beta-lactamase (diazabicyclooctane) inhibitors,1842,217906,MultidisciplineR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/217906Orig1s000MultidisciplineR.pdf,sources/217906/217906Orig1s000MultidisciplineR.pdf,sources/217906/217906Orig1s000MultidisciplineR.txt,17216919,835143,False,
+urinary tract infection / bacterial beta-lactamase (diazabicyclooctane) inhibitors,2027,212819,label,http://www.accessdata.fda.gov/drugsatfda_docs/label/2019/212819s000lbl.pdf,sources/212819/212819s000lbl.pdf,sources/212819/212819s000lbl.txt,1415316,80683,False,
+urinary tract infection / bacterial beta-lactamase (diazabicyclooctane) inhibitors,2027,212819,MultidisciplineR,http://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/212819Orig1s000MultidisciplineR.pdf,sources/212819/212819Orig1s000MultidisciplineR.pdf,sources/212819/212819Orig1s000MultidisciplineR.txt,17625411,975551,False,
+urinary tract infection / bacterial beta-lactamase (diazabicyclooctane) inhibitors,2157,216974,label,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216974Orig1s000Correctedlbl.pdf,sources/216974/216974Orig1s000Correctedlbl.pdf,sources/216974/216974Orig1s000Correctedlbl.txt,1935427,93526,False,
+urinary tract infection / bacterial beta-lactamase (diazabicyclooctane) inhibitors,2157,216974,IntegratedR,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/216974Orig1s000IntegratedR.pdf,sources/216974/216974Orig1s000IntegratedR.pdf,sources/216974/216974Orig1s000IntegratedR.txt,11416207,840484,False,

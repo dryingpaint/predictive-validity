@@ -15,7 +15,14 @@
   "PubMed: ravidasvir OR PPI-668 (24 hits; discovery BMCL 2016, STORM-C-1 2021, phase 2/3 trials, popPK 2024 titles screened)",
   "PubMed: ruzasvir OR MK-8408 (19 hits; in-vitro profile AAC 2018, C-CREST trials, Zitzmann 2026 CPT multiscale model PMID 42693517 read)",
   "PubMed: ledipasvir sofosbuvir retreatment daclatasvir asunaprevir failure NS5A (6 hits) plus checker PMIDs 26208695, 28315983, 28815329, 29504692, 28332272, 28884930 (abstracts read)",
-  "Apply pass: PubMed efetch abstracts for PMIDs 23322441 (Shi 2013), 24428467 (Sulkowski 2014), 26208695 (Kan 2015), 28315983 (Suda 2017), 28815329 (Kawakami 2018); FDA bundle sources/205834/205834s000lbl.txt section 12.4 (Harvoni Oct 2014, baseline NS5A polymorphisms vs relapse)"
+  "Apply pass: PubMed efetch abstracts for PMIDs 23322441 (Shi 2013), 24428467 (Sulkowski 2014), 26208695 (Kan 2015), 28315983 (Suda 2017), 28815329 (Kawakami 2018); FDA bundle sources/205834/205834s000lbl.txt section 12.4 (Harvoni Oct 2014, baseline NS5A polymorphisms vs relapse)",
+  "Member drugs never mentioned (gap pass 2): grep of the draft, check, dates, fields and models files for coblopasvir/KW-136, odalasvir/ACH-3102, samatasvir/IDX719, yimitasvir/emitasvir/DAG181: no hit, so none is tracked under another name",
+  "PubMed: coblopasvir OR KW-136 (7 hits; phase 2 Rao 2020 PMID 31520460, phase 3 Gao 2020 PMID 33047868, real-world cohorts, mouse-plasma LC-MS/MS PK method PMID 42298904; abstracts read)",
+  "PubMed: odalasvir OR ACH-3102 (12 hits; phase IIa Gane 2018 PMID 30070722, OMEGA-1 PMID 30693573, popPK papers, HCVcc full-genome infectious clones Murayama 2018 PMID 30118732; abstracts read)",
+  "PubMed: samatasvir OR IDX719 OR IDX-719 (3 hits; replicon profile Bilello 2014 PMID 24867983, 3-day monotherapy Vince 2014 PMID 24434503; abstracts read)",
+  "PubMed: yimitasvir OR emitasvir OR DAG181 OR DAG-181 (6 hits; 7-day monotherapy Zhang 2018 PMID 29630721, popPK Guan 2021 PMID 33584296, phase 3 Rao 2020 PMID 33083247; abstracts read)",
+  "PubMed: (odalasvir OR ACH-3102 OR samatasvir OR IDX719 OR coblopasvir OR yimitasvir OR emitasvir) AND (chimeric mice OR humanized mouse OR viral kinetic model OR mathematical model OR predict*) (4 hits, none a model-to-patient comparison)",
+  "FDA text bundle grep for the four drugs and their codes: one file, sources/209195/209195Orig1s000StatR.txt (Vosevi statistical review), listing samatasvir only as prior NS5A-inhibitor exposure of 4 patients; no model data (none of the four is FDA-reviewed). Europe PMC returned HTTP 503 and was not searched; ClinicalTrials.gov not queried for these four"
  ],
  "added_models": [
   {
@@ -275,6 +282,26 @@
    "lead": "ruzasvir",
    "outcome": "none",
    "detail": "Replicon/RAS profile (AAC 2018) is the existing hcv-replicon-huh7 system; Zitzmann 2026 multiscale model is a fit to patient kinetics on the existing hcv-viral-kinetic-model system with no prediction compared"
+  },
+  {
+   "lead": "coblopasvir",
+   "outcome": "none",
+   "detail": "Not tracked under KW-136 either. Published record is patient-only (phase 2 PMID 31520460, phase 3 PMID 33047868, real-world cohorts) plus a mouse-plasma PK assay (PMID 42298904); no preclinical efficacy model paper and no model-to-patient comparison found (PubMed; Europe PMC down)"
+  },
+  {
+   "lead": "odalasvir",
+   "outcome": "none",
+   "detail": "Not tracked under ACH-3102 either. Phase IIa/IIb SVR trials (PMIDs 30070722, 30693573) and popPK only; Murayama 2018 (PMID 30118732) ran odalasvir derivatives in HCVcc infectious clones with no patient comparison, so no system to add"
+  },
+  {
+   "lead": "samatasvir",
+   "outcome": "none",
+   "detail": "Not tracked under IDX719 either. Only pairing is replicon potency/resistance loci (Bilello 2014, PMID 24867983) with 3-day monotherapy viral-load declines incl. GT2 M31 non-response (Vince 2014, PMID 24434503): the existing hcv-replicon-huh7 / hcv-replicon-ns5a-ras systems, so no new system (MODELS_TASK: skip systems the draft tracks)"
+  },
+  {
+   "lead": "yimitasvir",
+   "outcome": "none",
+   "detail": "Not tracked under emitasvir or DAG181 either. Patient-only record (7-day monotherapy PMID 29630721, phase 3 PMID 33083247) and a popPK model fitted to volunteer and patient PK (PMID 33584296) with no prediction compared; no preclinical model paper and no model-to-patient comparison found"
   }
  ]
 }

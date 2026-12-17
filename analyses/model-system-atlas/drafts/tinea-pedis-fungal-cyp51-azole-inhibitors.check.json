@@ -1,0 +1,279 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/tinea-pedis-fungal-cyp51-azole-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PubMed 9559824 abstract carries the quote; DOI resolves to Niwano 1998. Opener untested is right. Abstract only."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PubMed 16681817 abstract carries the quote; 76.1% vs 75.9% microscopy-negative. Retro follows the target-level retrodiction rule. Japanese approval was 2005, so an earlier Japanese-language report may exist; not checked."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same Niwano 1998 abstract sentence. Opener untested stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF 3: dose `same` on a target the model system never stated (the drafter's arithmetic); DRAFTER_BRIEF dose table row 1 and rule 5 (`not_measured`)",
+   "note": "Quote is in the Watanabe 2006 abstract. The model's regimen was 3 to 7 days; patients got 14, and no trial ran the shorter course. 'Half the comparator's course' is the drafter's construction; Niwano's comparators were not bifonazole.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "DRAFTER_BRIEF dose: the drafter's own arithmetic is not a stated target. 'Half bifonazole's course' is not in Niwano 1998; its 3 to 7 day course was never run in patients. Rule 5: not_measured."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in bundle PharmR text (NDA 204153). 2005 proxy for the Japanese approval is not sourced in the bundle; untested/unpublished opener is reasonable."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the ODMemo text; CrossR repeats the >14-fold margin. One sentence holds both sides, so comparison_stated true stands. Margin first public in the same 2013 review as the patient result; see rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PubMed 25605358 abstract; NCT01891305 first posted 2013-07-03 confirmed at the registry. Opener stands; the model was unpublished until 2015-01-20."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Label sentence and Table 1 (Cmin 2.5 µg/mL, RVVC regimen) found in bundle. Target read from Garvey is plasma and tissue at or above MIC; skin never measured in people; PK is another indication's. Earlier public human PK not searched."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Niwano 1998 abstract sentence; opener untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Watanabe 2006 abstract; both US phase 3 quotes match PubMed 25007368 and 25371767; NCT01396811/NCT01396785 have no posted results. Abstract names no primary endpoint. Retro follows the target-level rule."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "note": "DOI resolves to Koga 2012, epub 2012-03-05. Full text fetch failed; the abstract supports 'half or less of the treatment time' but the quoted sentence was not seen. Earlier bifonazole runs in this model exist (see missing)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PubMed 20370362 abstract. Retro correct: run after Watanabe 2006. model_first_use_year 2010 is too late for this system: bifonazole was run in guinea pig T. mentagrophytes skin infection in 1984 (PMID 6526090)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Garvey 2015 abstract; registry first-post date confirmed. Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in abstract. Retro stands, but on firmer ground than the draft gives: Viamet reported the drug's own tinea pedis interim results by 2014-07-11, before the 2015-01-20 epub, and Garvey's discussion states the comparison itself (comparison_stated true)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2014,
+   "rule": "CHECKER_BRIEF 3: a `year` later than the earliest public date (press release); DRAFTER_BRIEF rule 6; rule 2 (higher-tier record sets the status)",
+   "note": "Registry counts confirmed (2/12, 1/12, 3/14 vs 0/12; no analysis; results posted 2018-07-06). But the trial's result was public in a sponsor press release dated 2014-07-11, so the year is 2014; the registry record still sets the status.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status agreed: rule 2, the registry record (6/38 vs 0/12, no analysis) sets it; rule 5 unsettled. Rule 6 dates it 2014: sponsor press release of 2014-07-11 re-opened and confirmed."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and the 'weak skin irritant in rabbits' sentence both found in bundle PharmR text. Opener stands; 2005 proxy unsourced."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "MedR quote verbatim; the two patch-test-proven contact dermatitis reports are in the same review, and both DOIs resolve (Shono 2007, Tanaka 2007). Same is defensible on the measured populations; strict reading is contra. See rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Label quote verbatim in bundle. Registry adverse events confirmed: no serious events in any arm. Untested/not_measured is right for an offspring eye finding."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PubMed 9559824 abstract carries the quote; DOI is Niwano 1998. Opener untested stands. Abstract only. model_first_use_year 1991 is too late: bifonazole in-vitro studies date from 1983 (PMID 6683531).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PubMed 16681817 abstract (76.1% vs 75.9%); model_src Niwano 1998 re-read. Model public after azoles cleared dermatophytes in patients, so retro, not same. Abstract only; earlier Japanese report not searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same Niwano 1998 abstract sentence, verbatim. Opener untested/not_measured stands. Abstract only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Watanabe 2006 abstract (91.5% vs 91.7%); model_src re-read. Retro is right under the target-level rule. Abstract names no primary endpoint and the trial had no vehicle arm; endpoint_role primary is unsupported.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Garvey 2015 abstract (PMID 25605358, epub 2015-01-20). NCT01891305 first-post 2013-07-03 taken from the earlier check. Opener untested/unpublished at 2013 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in full text (PMC4356789 discussion). MICs first public 2015, after the 2014 interim press release and other azoles' patient results: retro, never same. Track lacks the inconclusive 2018 registry record; see existing rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "2013 label PDF fetched; quote verbatim in section 7, which also says no in-vivo interaction trial had been run. Opener untested stands. Tier 2 correct.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "2017 label (s002) fetched; quote verbatim, with 'most sensitive enzyme' and 'weak inhibitor'. Assay public 2013, trial completed 2015 (NCT02394340, posted 2015-03-20): prospective, same stands. Cohort mixes tinea pedis and cruris; R values not re-read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Sponsor press release of 2014-07-11 (and an earlier interim release it calls 'additional' to) reporting positive interim results of the oteseconazole tinea pedis phase 2a, plus the 2014 Viamet S-1: https://www.biospace.com/viamet-pharmaceuticals-reports-additional-positive-interim-results-of-phase-2-studies-of-vt-1161-with-moderate-to-severe-interdigital-tinea-pedis ; https://www.sec.gov/Archives/edgar/data/1538928/000119312514256344/d721802ds1.htm (S-1 not opened). The draft dates this trial's result 2018.",
+  "Garvey 2015 full text (https://pmc.ncbi.nlm.nih.gov/articles/PMC4356789/) states the model-to-patient comparison for oteseconazole itself: 'We have in fact demonstrated such proof-of-concept efficacy in an ongoing phase 2a clinical study of interdigital tinea pedis'. The draft read the abstract only and paired the model with itraconazole instead.",
+  "Bifonazole in the plantar tinea pedis model in 1991: Ohmi 1991 (PMID 1781809) ran bifonazole as a reference drug and reports that the model was 'considerably resistant to the therapeutic treatment of all of the reference drugs'. This opens the bifonazole track 21 years before the draft's only bifonazole entry and may be a retrodiction that failed to reproduce bifonazole's patient efficacy.",
+  "Bifonazole in a guinea pig interdigital tinea pedis model: Arika 1992 (PMID 1489197, doi 10.1128/AAC.36.11.2523), relapse in 11 of 12 bifonazole-treated feet after 20 days of 1% cream. No track.",
+  "Bifonazole's own original model: 'In vivo activity of bifonazole in guinea pigs' 1984 (PMID 6526090), topical treatment of T. mentagrophytes skin infection for 14 or 21 days. No track, and it predates the 2010 model_first_use_year given to the dorsal dermatophytosis system.",
+  "Engagement has no track for oteseconazole (fungal burden in the dorsal model against mycological cure in NCT01891305) or for bifonazole.",
+  "Garvey 2015 discussion cites phase 1 human skin and nail levels at or above plasma levels (unpublished data): the human counterpart of the model's tissue-level target, which the dose entry says was never measured in people.",
+  "Oteseconazole general toxicology (NDA 215888 integrated review, in the bundle) was not read by the drafter; no dose margin or safety track beyond the rat offspring eye finding.",
+  "In-vitro dermatophyte MIC track for bifonazole (models check): bifonazole's in-vitro work was public in 1983 (Plempel et al., Arzneimittelforschung 1983, PMID 6683530 and 6683531; titles only, abstracts not read), before its tinea pedis patient results. The added track dermatophyte-isolate-mic-in-vitro has no bifonazole entries and its model_first_use_year of 1991 postdates these."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A patient result is first public in a sponsor press release (2014) and the model is first public afterwards (2015); the registry record (2018) is inconclusive. Is the retrodiction scored `retro` against the sponsor's reading, or `untested`/`unsettled` on the registry record, and which is the track's latest status?",
+  "A retrodiction under the target-level rule (other azoles worked in patients before 1998): is its `retro` entry dated at the model's own publication, against the earlier drugs' results, or at the member drug's own later trial (2006), as the draft has it? And is that later own-drug trial the 'first prospective prediction afterwards', to be scored `same`?",
+  "Does a treatment duration found in the animal (cure in 3 to 7 days) count as a stated regimen target when patients were given a longer course (14 days) and the shorter one was never tried?",
+  "Guinea pig tests said no sensitization potential; a 224-volunteer patch study agreed, but two patch-test-proven allergic contact dermatitis case reports and a postmarketing label line exist. Do case reports with no denominator contradict a 'no sensitization' prediction?",
+  "A systemic safety margin that is first public in the same FDA review that reports the phase 3 safety: does it count as a margin the model 'stated' for `margin_stated: true`, given the toxicology was filed but unpublished before the trials?",
+  "For dose, does label pharmacokinetics from another indication's patients at a different regimen settle an exposure target for this disease's track, as healthy-volunteer PK does?",
+  "When an abstract says a model was 'considerably resistant' to a reference member drug that already worked in patients, with no number, is that a failed retrodiction (`contra`) that keeps the drug's track failed?"
+ ]
+}

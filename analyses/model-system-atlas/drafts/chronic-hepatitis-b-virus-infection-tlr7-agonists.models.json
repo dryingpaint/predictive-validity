@@ -12,7 +12,10 @@
   "ClinicalTrials.gov API: GS-9620 / vesatolimod studies and start dates",
   "Europe PMC core records: Herschke 2021 (PMID 34718044), JNJ-4964 FIH (PMID 35485332), TQ-A3334 HV (PMID 33405993), Boni 2018 (PMID 29378197)",
   "Full text Herschke 2021 via fc.py scrape (ScienceDirect): plasma cytokines, ALT, histology, human references",
-  "Europe PMC: ANA773 OR RG7795 OR RO6864018 (56 hits; only HCV patient trials and reviews), with woodchuck/mouse/chimpanzee/hepatocyte"
+  "Europe PMC: ANA773 OR RG7795 OR RO6864018 (56 hits; only HCV patient trials and reviews), with woodchuck/mouse/chimpanzee/hepatocyte",
+  "PubMed [tw]: RG7795 OR ANA773 OR RO6864018 OR RG-7795 OR ANA-773 OR RO-6864018 (3 hits, all HCV: PMID 21707679, 22301364, 21473061); NCT02391805 (0 hits)",
+  "ClinicalTrials.gov API: RO6864018 OR RG7795 OR ANA773 (NCT01211626 HCV, NCT02015715 healthy volunteers, NCT02391805 CHB n=31, completed 2017-10-16, no results posted, no linked publication)",
+  "fc.py search: RG7795/RO6864018 CHB phase 2 results; RG7795/RO6864018 TLR7 hepatitis B woodchuck/mouse/preclinical (only RG7854, APR002 and pipeline reviews)"
  ],
  "added_models": [
   {
@@ -347,6 +350,11 @@
    "lead": "RG7795 (ANA773) preclinical-vs-patient comparison",
    "outcome": "none",
    "detail": "Europe PMC ANA773/RG7795/RO6864018: patient data only in HCV (Bergmann 2011, 2012) and HV of a different prodrug; no HBV model compared with CHB patients"
+  },
+  {
+   "lead": "rg-7795",
+   "outcome": "none",
+   "detail": "Not tracked under any alias (draft names RG7795 only in its context note). No published HBV model for RG7795/ANA773/RO6864018, and its one CHB trial NCT02391805 (n=31, completed 2017) has no posted results or paper: no model-to-patient comparison (PubMed, ClinicalTrials.gov, web)"
   }
  ]
 }
