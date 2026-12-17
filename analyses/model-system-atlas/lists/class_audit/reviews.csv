@@ -1632,3 +1632,265 @@ same_entity_as,moiety_id,drug,verified_target,verified_action,selectivity,modali
 ,27540,UISH001,unknown,,,small molecule,,,https://clinicaltrials.gov/study/NCT01340066,Beech Tree Labs sublingual drops; composition and mechanism not disclosed.
 ,30238,GPC3-CAR-T cells,GPC3,depleter,selective,cell therapy,,,https://pubmed.ncbi.nlm.nih.gov/?term=glypican-3+CAR-T+hepatocellular+carcinoma,generic GPC3-directed CAR-T product
 ,4329,codrituzumab,GPC3,depleter,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/?term=codrituzumab+GC33,anti-glypican-3 antibody acting by ADCC
+,1690,ramucirumab,KDR (VEGFR),binder_neutralizer,selective,antibody,2014-04-21,,https://pubmed.ncbi.nlm.nih.gov/32034692/,anti-VEGFR-2 IgG1 antibody that blocks ligand binding
+,1990,brexanolone,GABR (pan),positive_modulator,pan,small molecule,2019-03-19,,https://pubmed.ncbi.nlm.nih.gov/31006078/,allopregnanolone IV formulation; neurosteroid GABA-A positive allosteric modulator (synaptic and extrasynaptic)
+,2174,mavorixafor,CXCR4,antagonist,selective,small molecule,2024-04-26,,https://pubmed.ncbi.nlm.nih.gov/39004659/,"oral CXCR4 antagonist, approved for WHIM syndrome"
+,2310,sacituzumab govitecan,TACSTD2,depleter,selective,ADC,2020-04-22,,https://pubmed.ncbi.nlm.nih.gov/33741442/,Trop-2-directed ADC with SN-38 (topoisomerase I inhibitor) payload
+,3552,letaxaban,F10,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/24671450/,"TAK-442, oral direct factor Xa inhibitor; discontinued"
+,4654,relamorelin,GHSR,agonist,selective,peptide,,,https://pubmed.ncbi.nlm.nih.gov/27283792/,synthetic pentapeptide ghrelin receptor agonist
+,5153,lazucirnon,CCR3,antagonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/41939890/,"AKST4290 (ALK4290, BI 144807), oral CCR3 (eotaxin receptor) antagonist"
+,5547,tolebrutinib,BTK,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/40202696/,brain-penetrant covalent BTK inhibitor; not FDA-approved
+,6888,sobi-003,SGSH,replacement,selective,protein,,,https://pubmed.ncbi.nlm.nih.gov/35835061/,chemically modified recombinant human sulfamidase (enzyme replacement for MPS IIIA)
+,7478,navtemadlin,MDM2,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/36416118/,"AMG 232/KRT-232, MDM2-p53 interaction inhibitor"
+,7716,pf-03654764,HRH3,antagonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/21928839/,Pfizer histamine H3 receptor antagonist
+,8105,naratuximab emtansine,CD37,depleter,selective,ADC,,,https://pubmed.ncbi.nlm.nih.gov/29453628/,"IMGN529, anti-CD37 antibody conjugated to DM1 (maytansinoid)"
+,8458,alvelestat,ELANE,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/21791628/,"AZD9668, oral reversible neutrophil elastase inhibitor"
+,9304,efpegsomatropin,GHR,agonist,selective,protein,,,https://pubmed.ncbi.nlm.nih.gov/29973375/,long-acting recombinant human growth hormone (Fc-fused/LAPS rhGH); code names span Hanmi HM10560A and Genexine GX-H9
+,11519,ucasareotide dasaroxetan cu-64,SSTR2,agonist,selective,peptide,,,https://pubmed.ncbi.nlm.nih.gov/30442752/,"64Cu-SARTATE, radiolabelled octreotate PET imaging agent (diagnostic)"
+,14553,OH2,oncolytic virus (HSV-2),other,no target,gene therapy,,,https://pubmed.ncbi.nlm.nih.gov/38537773/,oncolytic HSV-2 expressing GM-CSF (CSF2 transgene)
+,28472,azd-8529,GRM2,positive_modulator,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/26922656/,mGluR2 positive allosteric modulator
+,31908,ProSavin,TH/GCH1/DDC,gene_expression_increase,selective,gene therapy,,,https://pubmed.ncbi.nlm.nih.gov/24412048/,lentiviral (EIAV) vector delivering three dopamine-synthesis enzyme genes to the striatum
+,35489,OrienX010,oncolytic virus (HSV-1),other,no target,gene therapy,,,https://pubmed.ncbi.nlm.nih.gov/35383116/,oncolytic HSV-1 expressing GM-CSF (CSF2 transgene)
+,1694,secukinumab,IL17A,binder_neutralizer,selective,antibody,2015-01-21,,https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/125504s000lbl.pdf,human IgG1 anti-IL-17A antibody (Cosentyx)
+,2051,risdiplam,SMN2,gene_expression_increase,selective,small molecule,2020-08-07,,https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/213535s000lbl.pdf,oral SMN2 pre-mRNA splicing modifier raising SMN protein (Evrysdi)
+,2182,resmetirom,THRB,agonist,selective,small molecule,2024-03-14,,https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/217785s000lbl.pdf,liver-directed thyroid hormone receptor beta agonist (Rezdiffra)
+,2311,tagraxofusp,IL3RA,depleter,selective,protein,2018-12-21,,https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/761116s000lbl.pdf,IL-3 fused to truncated diphtheria toxin; kills CD123-expressing cells (Elzonris)
+,3729,serlopitant,TACR1,antagonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/31272246/,oral NK1 receptor antagonist
+,4669,vibostolimab,TIGIT,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/40829901/,humanized IgG1 anti-TIGIT blocking antibody
+,5192,mufemilast,PDE4,inhibitor,selective,small molecule,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC10819567/,"oral PDE4 inhibitor, not subtype-selective (Hemay005)"
+,5572,tiragolumab,TIGIT,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/40567374/,human IgG1 anti-TIGIT blocking antibody with intact Fc
+,6891,firsocostat,ACACA/ACACB,inhibitor,dual,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/31519114/,liver-directed allosteric inhibitor of ACC1 and ACC2
+,7497,volixibat,SLC10A2,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/31233523/,minimally absorbed ileal bile acid transporter (ASBT) inhibitor
+,7728,vistusertib,MTOR,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/26358751/,ATP-competitive mTOR kinase inhibitor (mTORC1 and mTORC2)
+,8114,dolcanatide,GUCY2C,agonist,selective,peptide,,,https://pubmed.ncbi.nlm.nih.gov/29740204/,"uroguanylin analogue, guanylate cyclase-C agonist"
+,8461,encenicline,CHRNA7,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/22085888/,alpha7 nicotinic receptor partial agonist
+,9490,umikibart,HGF,binder_neutralizer,selective,antibody,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC7268171/,humanized IgG4 neutralizing anti-HGF antibody (YYB101)
+,11520,ucasareotide dasaroxetan cu-67,SSTR2,depleter,selective,other,,,https://pubmed.ncbi.nlm.nih.gov/36460344/,copper-67 radiolabelled octreotate (SSTR2 agonist peptide) delivering radiation to SSTR2-expressing tumour cells
+,26858,setileuton,ALOX5,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/21945511/,oral 5-lipoxygenase inhibitor (MK-0633)
+,28501,cp-547632,KDR (VEGFR),inhibitor,selective,small molecule,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC11753178/,"VEGFR2 kinase inhibitor, given as topical eye drop PAN-90806; also inhibits FGF receptor kinase in vitro"
+,32676,TriCAR-T-CD19,CD19,depleter,selective,cell therapy,,,https://clinicaltrials.gov/study/NCT03497533,autologous tri-functional anti-CD19 CAR-T (Timmune Biotech)
+,35564,9-(n-methyl-l-isoleucine)-cyclosporin a,PPIA,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/18591281/,"non-immunosuppressive cyclosporin analogue NIM811, cyclophilin inhibitor; also binds other cyclophilins (PPIB, PPIF)"
+,1702,mepolizumab,IL5,binder_neutralizer,selective,antibody,2015-11-04,,https://pubmed.ncbi.nlm.nih.gov/25199059/,"anti-IL-5 antibody (Nucala), severe eosinophilic asthma"
+,2057,pemigatinib,FGFR1/FGFR2/FGFR3,inhibitor,pan,small molecule,2020-04-17,,https://pubmed.ncbi.nlm.nih.gov/32472305/,selective FGFR1-3 kinase inhibitor (Pemazyre)
+,2185,deuruxolitinib,JAK1/JAK2,inhibitor,dual,small molecule,2024-07-25,,https://pubmed.ncbi.nlm.nih.gov/39053611/,"deuterated ruxolitinib, JAK1/JAK2 inhibitor (Leqselvi) for alopecia areata"
+,2361,relatlimab,LAG3,binder_neutralizer,selective,antibody,2022-03-18,,https://pubmed.ncbi.nlm.nih.gov/34986285/,"LAG-3 blocking antibody, approved with nivolumab (Opdualag)"
+,4006,ladarixin,CXCR1/CXCR2,negative_modulator,dual,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/40874335/,non-competitive allosteric inhibitor of CXCR1 and CXCR2 (Dompe)
+,4741,favezelimab,LAG3,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/36493599/,"anti-LAG-3 blocking antibody (MK-4280), given with pembrolizumab"
+,5197,jaktinib,JAK1/JAK2,inhibitor,dual,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/36057765/,"deuterated momelotinib, JAK1/JAK2 inhibitor (also ACVR1); Zelgen"
+,5598,cnv-2197944,CACNA1B,blocker,selective,small molecule,,,https://www.fiercebiotech.com/biotech/convergence-pharmaceuticals-announces-start-of-phase-ii-study-for-cav2-2-selective-blocker,state-dependent Cav2.2 (N-type) calcium channel blocker (Convergence)
+,6901,placulumab,TNF,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/20930515/,anti-TNF domain antibody-Fc construct (CEP-37247/ART621)
+,7506,patritumab,ERBB3,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/25474137/,naked anti-HER3 antibody blocking heregulin signalling (not the deruxtecan ADC)
+,7770,jnj-40411813,GRM2,positive_modulator,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/25692015/,mGlu2 positive allosteric modulator (ADX71149)
+,8118,bms-817399,CCR1,antagonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/25101488/,oral CCR1 antagonist for rheumatoid arthritis
+,8490,anrukinzumab,IL13,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/25567115/,anti-IL-13 antibody (IMA-638)
+,9641,lonodelestat,ELANE,inhibitor,selective,peptide,,,https://pubmed.ncbi.nlm.nih.gov/31501052/,inhaled macrocyclic peptide inhibitor of neutrophil elastase (POL6014)
+,11591,palsucibep pegol,HAMP,binder_neutralizer,selective,protein,,,https://pubmed.ncbi.nlm.nih.gov/30917125/,PEGylated Anticalin hepcidin antagonist (PRS-080)
+,26869,conatumumab,TNFRSF10B,agonist,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/20150762/,agonist antibody to death receptor 5 (AMG 655)
+,28532,ceralifimod,S1PR1/S1PR5,agonist,dual,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/23199323/,selective S1P1/S1P5 receptor agonist (ONO-4641)
+,32803,ASB17061,CMA1,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/31128093/,oral chymase inhibitor (Asubio)
+,35620,JTT-851,FFAR1,agonist,selective,small molecule,,,https://clinicaltrials.gov/study/NCT01699737,"Japan Tobacco GPR40 (FFAR1) agonist for type 2 diabetes; target per company pipeline, not stated in the trial record"
+,1773,pomalidomide,CRBN,degrader,selective,small molecule,2013-02-08,,https://pubmed.ncbi.nlm.nih.gov/30385546/,thalidomide-analog molecular glue; binds cereblon and drives degradation of IKZF1/IKZF3
+,2064,inclisiran,PCSK9,gene_expression_reduction,selective,oligo,2021-12-22,,https://pubmed.ncbi.nlm.nih.gov/32187462/,GalNAc-conjugated siRNA against PCSK9 mRNA
+,2189,capivasertib,AKT1/AKT2/AKT3,inhibitor,pan,small molecule,2023-11-16,,https://pubmed.ncbi.nlm.nih.gov/22294718/,ATP-competitive pan-AKT kinase inhibitor
+,2364,spesolimab,IL1RL2,binder_neutralizer,selective,antibody,2022-09-01,,https://pubmed.ncbi.nlm.nih.gov/36960829/,anti-IL-36 receptor monoclonal antibody
+,4057,vk-2809,THRB,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/31337282/,liver-targeted prodrug thyroid hormone receptor beta agonist
+,4749,idasanutlin,MDM2,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/34933330/,nutlin-class MDM2 antagonist blocking the p53-MDM2 interaction
+,5236,revamilast,PDE4,inhibitor,selective,small molecule,,,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297527,oral PDE4 inhibitor (Glenmark)
+,5849,tranimilast,PDE4,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/30851246/,inhaled PDE4 inhibitor CHF6001 (tanimilast)
+,6989,burixafor,CXCR4,antagonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/37539772/,CXCR4 antagonist stem-cell mobiliser (one report describes inverse agonism)
+,7511,vodobatinib,ABL1,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/39929221/,third-generation BCR-ABL1 tyrosine kinase inhibitor
+,7778,lunacalcipol,VDR/CYP24A1,agonist,dual,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/20347976/,vitamin D analogue that activates VDR and inhibits CYP24
+,8156,belotecan,TOP1,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/20566426/,"camptothecin-analogue topoisomerase I inhibitor (approved in Korea, not FDA)"
+,8523,ceralasertib,ATR,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/35078817/,oral ATR kinase inhibitor
+,9688,tildacerfont,CRHR1,antagonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/34146101/,oral CRF1 receptor antagonist
+,11925,timrepigene emparvovec,CHM,replacement,selective,gene therapy,,,https://pubmed.ncbi.nlm.nih.gov/37814062/,AAV2 vector delivering REP1 (CHM) by subretinal injection
+,26947,figitumumab,IGF1R,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/21177764/,fully human IgG2 anti-IGF-1R monoclonal antibody
+,28591,NNC 0151-0000-0000,C5AR1,binder_neutralizer,selective,antibody,,,https://clinicaltrials.gov/study/NCT02151409,Novo Nordisk anti-C5a receptor blocking antibody
+,32941,octahydroaminoacridine,ACHE,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/28419192/,tacrine-analogue acetylcholinesterase inhibitor
+,35690,WL8713,CHRM1;CHRM2;CHRM3;CHRM4;CHRM5,antagonist,pan,small molecule,,,https://clinicaltrials.gov/study/NCT02193139,"undisclosed oral anticholinergic for axillary hyperhidrosis; registry gives class only, no subtype"
+,1805,sonidegib,SMO,antagonist,selective,small molecule,2015-07-24,,https://pubmed.ncbi.nlm.nih.gov/27695345/,"oral Smoothened (Hedgehog pathway) antagonist, approved for basal cell carcinoma"
+,2066,berotralstat,KLKB1,inhibitor,selective,small molecule,2020-12-03,,https://pubmed.ncbi.nlm.nih.gov/35188140/,oral plasma kallikrein inhibitor for hereditary angioedema prophylaxis
+,2207,revumenib,MEN1,inhibitor,selective,small molecule,2024-11-15,,https://pubmed.ncbi.nlm.nih.gov/36922593/,menin inhibitor blocking the menin-KMT2A interaction in acute leukaemia
+,2378,mirvetuximab soravtansine,FOLR1,depleter,selective,ADC,2022-11-14,,https://pubmed.ncbi.nlm.nih.gov/38055253/,folate receptor alpha antibody-drug conjugate carrying the maytansinoid DM4 (tubulin payload)
+,4184,timapiprant,PTGDR2,antagonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/23379537/,oral CRTH2 (DP2) antagonist OC000459
+,4843,gsk-2245035,TLR7,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/26861551/,intranasal selective TLR7 agonist for allergic airway disease
+,5305,imaradenant,ADORA2A,antagonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/36044531/,oral adenosine A2A receptor antagonist AZD4635 for immuno-oncology
+,5961,denifanstat,FASN,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/34310978/,oral fatty acid synthase inhibitor TVB-2640
+,7019,QBW276,SCNN1A/SCNN1B/SCNN1G,blocker,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/38851923/,inhaled epithelial sodium channel (ENaC) blocker for cystic fibrosis
+,7519,tigatuzumab,TNFRSF10B,agonist,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/20187792/,agonistic humanized antibody to death receptor 5 (CS-1008)
+,7815,etirinotecan pegol,TOP1,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/24445499/,"PEG-conjugated long-acting irinotecan (NKTR-102), topoisomerase I inhibitor"
+,8185,osoresnontrine,PDE9A,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/29718385/,oral phosphodiesterase 9 inhibitor BI 409306
+,8534,barusiban,OXTR,antagonist,selective,peptide,,,https://pubmed.ncbi.nlm.nih.gov/32307542/,selective peptide oxytocin receptor antagonist
+,9872,orismilast,PDE4,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/36527389/,oral PDE4 inhibitor selective for the PDE4B and PDE4D subtypes
+,12133,OXB-102,TH/GCH1/DDC,gene_expression_increase,selective,gene therapy,,,https://pubmed.ncbi.nlm.nih.gov/42206679/,"lentiviral vector delivering three dopamine-synthesis enzyme genes (TH, GCH1, AADC) to the striatum"
+,27016,emibetuzumab,MET,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/31622732/,bivalent humanized IgG4 anti-MET antibody that blocks HGF binding and internalises MET
+,28966,CNTO 6785,IL17A,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/28753067/,human anti-IL-17A monoclonal antibody
+,32951,SBI-087,MS4A1,depleter,selective,protein,,,https://pubmed.ncbi.nlm.nih.gov/27112532/,CD20-directed small modular immunopharmaceutical (SMIP) for B-cell depletion
+,35790,SSR411298,FAAH,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/29403000/,selective reversible fatty acid amide hydrolase inhibitor
+,1809,apremilast,PDE4,inhibitor,selective,small molecule,2014-03-21,,https://pubmed.ncbi.nlm.nih.gov/20050849/,oral PDE4 inhibitor (Otezla)
+,2076,vadadustat,EGLN1/EGLN2/EGLN3,inhibitor,pan,small molecule,2024-03-27,,https://pubmed.ncbi.nlm.nih.gov/40314830/,oral HIF prolyl hydroxylase inhibitor (Vafseo)
+,2220,sebetralstat,KLKB1,inhibitor,selective,small molecule,2025-07-03,,https://pubmed.ncbi.nlm.nih.gov/41014446/,oral plasma kallikrein inhibitor for HAE attacks (Ekterly)
+,2396,datopotamab deruxtecan,TACSTD2,depleter,selective,ADC,2025-01-17,,https://pubmed.ncbi.nlm.nih.gov/34413126/,TROP2-directed ADC with topoisomerase I inhibitor payload (Datroway)
+,4228,tetomilast,PDE4,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/23043390/,"oral PDE4 inhibitor (Otsuka), not approved"
+,4916,idrevloride,SCNN1A/SCNN1B/SCNN1G,blocker,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/37660715/,inhaled epithelial sodium channel (ENaC) blocker
+,5314,reldesemtiv,TNNC2/TNNI2/TNNT3,activator,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/36959428/,fast skeletal muscle troponin activator
+,6034,AAV2-hCHM,CHM,replacement,selective,gene therapy,,,https://pubmed.ncbi.nlm.nih.gov/35714735/,subretinal AAV2 carrying human CHM (REP1) for choroideremia
+,7046,larotinib,pan-HER,inhibitor,pan,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/33679419/,"broad-spectrum ErbB family tyrosine kinase inhibitor, developed for EGFR-overexpressing oesophageal cancer"
+,7540,scy-635,PPIA,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/22585215/,"non-immunosuppressive cyclosporin analogue, cyclophilin A inhibitor for HCV"
+,7844,dezapelisib,PIK3CD,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/29127109/,selective PI3K delta inhibitor (INCB040093)
+,8264,ciforadenant,ADORA2A,antagonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/30131376/,oral adenosine A2A receptor antagonist
+,8570,pegdinetanib,KDR (VEGFR),binder_neutralizer,selective,protein,,,https://pubmed.ncbi.nlm.nih.gov/19038046/,PEGylated adnectin that binds and blocks VEGFR-2
+,9887,AAV-RPE65,RPE65,replacement,selective,gene therapy,,,https://pubmed.ncbi.nlm.nih.gov/27653967/,subretinal AAV carrying human RPE65 for Leber congenital amaurosis
+,12450,BIM23B065,DRD2/SSTR2,agonist,dual,peptide,,,https://pubmed.ncbi.nlm.nih.gov/30371791/,somatostatin-dopamine chimeric agonist
+,27203,firtecan pegol,TOP1,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/24105075/,PEGylated SN-38 (topoisomerase I inhibitor conjugate)
+,29242,tlc-388,TOP1,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/33799527/,camptothecin-analogue topoisomerase I inhibitor (Lipotecan)
+,33516,CD123 CAR-T cells,IL3RA,depleter,selective,cell therapy,,,https://pubmed.ncbi.nlm.nih.gov/36769040/,CD123-directed CAR-T cells for AML
+,39304,enerisant,HRH3,inverse_agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/32862143/,selective histamine H3 receptor antagonist/inverse agonist
+,1833,cobimetinib,MAP2K1/2,inhibitor,selective,small molecule,2015-11-10,,https://pubmed.ncbi.nlm.nih.gov/31836141/,allosteric MEK1/2 kinase inhibitor (Cotellic)
+,2101,pegcetacoplan,C3,inhibitor,selective,peptide,2021-05-14,,https://pubmed.ncbi.nlm.nih.gov/34342834/,"PEGylated compstatin-analogue peptide that binds complement C3/C3b (Empaveli, Syfovre)"
+,2244,tradipitant,TACR1,antagonist,selective,small molecule,2025-12-30,,https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/220152Orig1s000lbl.pdf,"neurokinin-1 receptor antagonist (Nereus, motion-induced vomiting)"
+,2511,ssr-180711,CHRNA7,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/17019409/,"selective alpha7 nicotinic receptor partial agonist (Sanofi), discontinued"
+,4370,Ad-RTS-hIL-12,IL12A/IL12B,gene_expression_increase,selective,gene therapy,,,https://pubmed.ncbi.nlm.nih.gov/31413142/,"adenoviral vector expressing human IL-12 under the veledimex-regulated RheoSwitch promoter, injected into tumour"
+,4962,tomuzotuximab,EGFR,depleter,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/34482179/,glyco-optimized anti-EGFR antibody (cetuximab sequence) with enhanced ADCC; also blocks EGFR signalling
+,5329,azd-8848,TLR7,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/26933507/,selective TLR7 agonist antedrug given intranasally or inhaled
+,6176,relenopride,HTR4,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/25148765/,"5-HT4 receptor (partial) agonist prokinetic, YKP10811"
+,7101,icotinib,EGFR,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/34280355/,"first-generation EGFR tyrosine kinase inhibitor approved in China (Conmana), not FDA approved"
+,7546,jnj-42165279,FAAH,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/26713105/,"covalent, slowly reversible fatty acid amide hydrolase inhibitor"
+,7888,landogrozumab,MSTN,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/26516121/,humanized anti-myostatin monoclonal antibody (LY2495655)
+,8361,vobarilizumab,IL6R,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/25994180/,bispecific Nanobody binding IL-6 receptor and serum albumin (half-life extension)
+,8611,tovetumab,PDGFRA,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/26223436/,human IgG2 antibody blocking PDGFR-alpha (MEDI-575)
+,9929,azemiglitazone,MPC1/MPC2,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/36801448/,PPARgamma-sparing thiazolidinedione that inhibits the mitochondrial pyruvate carrier (MSDC-0602K)
+,12468,davamotecan pegadexamer,TOP1,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/24768630/,cyclodextrin-PEG polymer nanoparticle conjugate of camptothecin (CRLX101)
+,27944,lexaptepid pegol,HAMP,binder_neutralizer,selective,oligo,,,https://pubmed.ncbi.nlm.nih.gov/26773325/,PEGylated L-RNA Spiegelmer aptamer that binds and neutralises hepcidin
+,29274,OPB-31121,STAT3,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/25777967/,oral STAT3 inhibitor binding the SH2 domain (Otsuka)
+,33534,AD-35,ACHE,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/28157092/,donepezil-derived multifunctional compound; moderate acetylcholinesterase inhibitor that also chelates metals and inhibits A-beta aggregation (Zhejiang Hisun)
+,40329,SGT-001,DMD,replacement,selective,gene therapy,,,https://clinicaltrials.gov/study/NCT03368742,AAV9 microdystrophin gene transfer with a muscle-specific promoter (Solid Biosciences)
+,1873,obeticholic acid,NR1H4,agonist,selective,small molecule,2016-05-27,,https://pubmed.ncbi.nlm.nih.gov/41011291/,"semisynthetic bile acid FXR agonist (Ocaliva), approved for primary biliary cholangitis"
+,2116,belzutifan,EPAS1,inhibitor,selective,small molecule,2021-08-13,,https://pubmed.ncbi.nlm.nih.gov/39670660/,HIF-2alpha inhibitor (Welireg) blocking HIF-2alpha/ARNT dimerisation
+,2247,ziftomenib,MEN1,inhibitor,selective,small molecule,2025-11-13,,https://pubmed.ncbi.nlm.nih.gov/39362248/,menin-KMT2A interaction inhibitor (Komzifti) for NPM1-mutated AML
+,2849,z-160,CACNA1B,blocker,selective,small molecule,,,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL604710,"oral state-dependent N-type (Cav2.2) calcium channel blocker from Zalicus, failed in postherpetic neuralgia"
+,4391,bi-836826,CD37,depleter,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/32172489/,Fc-engineered chimeric anti-CD37 antibody with enhanced ADCC for B-cell malignancies
+,4981,radotinib,ABL1,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/24705186/,"second-generation BCR-ABL1 tyrosine kinase inhibitor (Supect), approved in South Korea only"
+,5364,nomacopan,C5/LTB4,binder_neutralizer,dual,protein,,,https://pubmed.ncbi.nlm.nih.gov/34116700/,recombinant tick protein (Coversin) that binds complement C5 and sequesters leukotriene B4
+,6256,cebsulfase alfa,ARSA,replacement,selective,protein,,,https://pubmed.ncbi.nlm.nih.gov/32792226/,intrathecal recombinant human arylsulfatase A enzyme replacement for metachromatic leukodystrophy
+,7117,azd-7268,OPRD1,agonist,selective,small molecule,,,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1946618,AstraZeneca oral delta opioid receptor agonist tested in major depressive disorder
+,7574,elobixibat,SLC10A2,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/30204504/,"minimally absorbed ileal bile acid transporter inhibitor, approved in Japan for chronic constipation"
+,7907,fasiglifam,FFAR1,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/27433346/,"GPR40 ago-allosteric partial agonist, stopped in Phase 3 for liver toxicity"
+,8371,asapiprant,PTGDR,antagonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/26277322/,potent selective prostaglandin D2 DP1 receptor antagonist from Shionogi
+,8641,naronapride,HTR4,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/21447732/,"gut-restricted 5-HT4 receptor agonist prokinetic, cisapride analogue"
+,10002,pt-2385,EPAS1,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/29363499/,"first-in-class HIF-2alpha inhibitor from Peloton, predecessor of belzutifan"
+,13226,melrilimab,IL1RL1,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/32415720/,anti-IL-33 receptor (ST2) monoclonal antibody blocking IL-33 signalling
+,28085,azd-2327,OPRD1,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/21444630/,highly selective delta opioid receptor agonist tested in anxious depression
+,29667,dp-001,VDR,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/27096733/,"2MD, oral calcitriol analogue vitamin D receptor agonist for secondary hyperparathyroidism"
+,33721,totrombopag,MPL,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/20188141/,oral non-peptide thrombopoietin receptor agonist binding the c-Mpl transmembrane domain
+,40357,SAF-301,SGSH,replacement,selective,gene therapy,,,https://pubmed.ncbi.nlm.nih.gov/24524415/,intracerebral AAVrh.10 vector carrying human SGSH with SUMF1 to restore sulfamidase in MPS IIIA
+,1913,plecanatide,GUCY2C,agonist,selective,peptide,2017-01-19,,https://pubmed.ncbi.nlm.nih.gov/23625291/,uroguanylin-analogue guanylate cyclase-C agonist peptide (Trulance)
+,2128,ganaxolone,GABR (pan),positive_modulator,pan,small molecule,2022-03-18,,https://pubmed.ncbi.nlm.nih.gov/41033234/,synthetic neurosteroid GABA-A positive allosteric modulator (Ztalmy)
+,2264,atezolizumab,CD274,binder_neutralizer,selective,antibody,2016-05-18,,https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/761034s000lbl.pdf,Fc-engineered anti-PD-L1 IgG1 blocking antibody (Tecentriq)
+,2993,atidarsagene autotemcel,ARSA,replacement,selective,gene therapy,2024-03-18,,https://pubmed.ncbi.nlm.nih.gov/40642388/,autologous CD34+ cells transduced ex vivo with lentiviral ARSA gene (Lenmeldy); ex vivo cell-based gene therapy
+,4396,onzigolide,DRD2/SSTR2,agonist,dual,peptide,,,https://pubmed.ncbi.nlm.nih.gov/32591776/,"dopamine-somatostatin chimeric agonist (BIM-23A760/TBR-760), D2 and SSTR2 with weaker SSTR5"
+,5042,ocedurenone,NR3C2,antagonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/38329646/,non-steroidal mineralocorticoid receptor antagonist (KBP-5074)
+,5404,clesacostat,ACACA/ACACB,inhibitor,dual,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/32065514/,liver-targeted acetyl-CoA carboxylase 1/2 inhibitor (PF-05221304)
+,6284,diclofenac etalhyaluronate,PTGS1/PTGS2,inhibitor,dual,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/40314594/,diclofenac covalently linked to hyaluronic acid for intra-articular injection (SI-613/ONO-5704); approved in Japan only
+,7187,ibuprofen trelamine,PTGS1/PTGS2,inhibitor,dual,small molecule,,,https://clinicaltrials.gov/study/NCT03691818,"skin-penetrating ibuprofen prodrug topical spray (X0002, Techfields); non-selective COX inhibitor via ibuprofen"
+,7599,aldoxorubicin,TOP2A,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/30936721/,acid-sensitive albumin-binding prodrug of doxorubicin (INNO-206)
+,7934,rilotumumab,HGF,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/36672409/,fully human anti-HGF neutralising IgG2 antibody (AMG 102)
+,8372,ozarelix,GNRHR,antagonist,selective,peptide,,,https://pubmed.ncbi.nlm.nih.gov/20623634/,fourth-generation GnRH antagonist peptide (D-63153)
+,8644,ipatasertib,AKT1/AKT2/AKT3,inhibitor,pan,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/40577532/,ATP-competitive pan-AKT inhibitor (GDC-0068)
+,10222,bay-85-8501,ELANE,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/30917927/,oral human neutrophil elastase inhibitor
+,13819,acrizanib,KDR (VEGFR),inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/29400470/,topical ocular VEGFR-2 tyrosine kinase inhibitor (LHA510)
+,28117,adl-5747,OPRD1,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/19694468/,spirocyclic delta opioid receptor agonist (Adolor)
+,30596,mitoglitazone,MPC1/MPC2,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/41519796/,"PPARgamma-sparing thiazolidinedione, mitochondrial pyruvate carrier inhibitor (MSDC-0160)"
+,33723,revexepride,HTR4,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/25693609/,5-HT4 receptor agonist prokinetic (SSP-002358)
+,40434,ADVM-043,SERPINA1,replacement,selective,gene therapy,,,https://pubmed.ncbi.nlm.nih.gov/24191907/,AAVrh.10 vector delivering human alpha-1 antitrypsin gene
+,1936,nusinersen,SMN2,gene_expression_increase,selective,oligo,2016-12-23,,https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/209531lbl.pdf,splice-switching antisense oligo that raises full-length SMN from SMN2 (Spinraza)
+,2150,zilucoplan,C5,inhibitor,selective,peptide,2023-10-17,,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216834s000lbl.pdf,macrocyclic peptide complement C5 inhibitor (Zilbrysq)
+,2265,iberdomide,CRBN,degrader,selective,small molecule,2026-08-13,,https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-iberdomide-daratumumab-and-hyaluronidase-fihj-and-dexamethasone,cereblon E3 ligase modulator (CELMoD) that degrades Ikaros and Aiolos (Zenbexus)
+,3021,reparixin,CXCR1/CXCR2,negative_modulator,dual,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/31924241/,non-competitive allosteric inhibitor of the IL-8 receptors CXCR1 and CXCR2
+,4536,ccx-354,CCR1,antagonist,selective,small molecule,,,https://clinicaltrials.gov/study/NCT01242917,oral CCR1 antagonist (ChemoCentryx) tested in rheumatoid arthritis
+,5045,imsidolimab,IL1RL2,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/37079741/,anti-IL-36 receptor monoclonal antibody
+,5424,cjm-112,IL17A,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/33617042/,anti-IL-17A monoclonal antibody (Novartis)
+,6385,cepadacursen sodium,PCSK9,gene_expression_reduction,selective,oligo,,,https://clinicaltrials.gov/study/NCT04164888,LNA antisense oligonucleotide against PCSK9 mRNA (CiVi 007)
+,7257,fazirsiran,SERPINA1,gene_expression_reduction,selective,oligo,,,https://pubmed.ncbi.nlm.nih.gov/35748699/,hepatocyte-targeted siRNA that silences mutant alpha-1 antitrypsin; not FDA approved
+,7611,darexaban,F10,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/22040919/,"oral direct factor Xa inhibitor (YM150), discontinued"
+,7967,ozoralizumab,TNF,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/36509938/,trivalent anti-TNF Nanobody with an albumin-binding domain; approved in Japan only
+,8377,APN1125,CHRNA7,agonist,selective,small molecule,,,https://www.biospace.com/comentis-inc-and-b-anvyl-b-announce-the-initiation-of-clinical-trials-for-apn1125-for-the-treatment-of-schizophrenia,alpha-7 nicotinic acetylcholine receptor partial agonist (CoMentis)
+,8651,samelisant,HRH3,inverse_agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/33550481/,histamine H3 receptor inverse agonist for narcolepsy (Suven)
+,10329,zelquistinel,GRIN (pan),positive_modulator,pan,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/35882204/,"oral NMDA receptor positive allosteric modulator, not subunit-selective"
+,13929,camsirubicin,TOP2A,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/31016866/,"13-deoxy-5-iminodoxorubicin, anthracycline analogue topoisomerase II alpha inhibitor"
+,28280,maxacalcitol,VDR,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/12617040/,"vitamin D3 analogue (22-oxacalcitriol); marketed in Japan, not FDA approved"
+,30617,ONO-4053,PTGDR,antagonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/28378369/,oral prostaglandin D2 DP1 receptor antagonist (Ono)
+,33845,bemfivastatin,HMGCR,inhibitor,selective,small molecule,,,https://clinicaltrials.gov/study/NCT01279590,statin (PPD10558) developed for statin-associated myalgia
+,41129,NNC109-0012,IL20,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/25707477/,anti-IL-20 monoclonal antibody (Novo Nordisk)
+,1946,siponimod,S1PR1/S1PR5,agonist,dual,small molecule,2019-03-26,,https://pmc.ncbi.nlm.nih.gov/articles/PMC4746808/,"S1P1/S1P5-selective receptor modulator (functional antagonist of S1P1), Mayzent"
+,2152,daprodustat,EGLN1/EGLN2/EGLN3,inhibitor,pan,small molecule,2023-02-01,,https://pubmed.ncbi.nlm.nih.gov/34739194/,"oral HIF prolyl hydroxylase (PHD1-3) inhibitor, Jesduvroq"
+,2271,reslizumab,IL5,binder_neutralizer,selective,antibody,2016-03-23,,https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/761033lbl.pdf,"humanized IgG4 anti-IL-5 antibody, Cinqair"
+,3195,patidegib,SMO,antagonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/19460966/,"cyclopamine-derived Smoothened inhibitor (IPI-926), later topical gel"
+,4608,efepoetin alfa,EPOR,agonist,selective,protein,,,http://www.genexine.com/en/pipeline/gx-e4,long-acting erythropoietin-hybrid Fc fusion protein
+,5078,pf-4191834,ALOX5,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/20378715/,selective non-redox 5-lipoxygenase inhibitor
+,5431,tunlametinib,MAP2K1/2,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/39034326/,"selective MEK1/2 inhibitor, approved in China 2024, not FDA"
+,6438,dusigitumab,IGF1/IGF2,binder_neutralizer,dual,antibody,,,https://pubmed.ncbi.nlm.nih.gov/21245093/,human antibody neutralizing both IGF-I and IGF-II ligands
+,7432,trevogrumab,MSTN,binder_neutralizer,selective,antibody,,,https://clinicaltrials.gov/study/NCT01963598,human anti-myostatin (GDF8) antibody
+,7636,ly-2623091,NR3C2,antagonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/28144958/,nonsteroidal competitive mineralocorticoid receptor antagonist
+,7979,vintafolide,FOLR1,depleter,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/17551919/,folate-vinca alkaloid (DAVLBH) small-molecule drug conjugate delivering a tubulin poison to folate receptor-positive cells
+,8387,nimotuzumab,EGFR,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/30318080/,"humanized IgG1 anti-EGFR antibody, approved outside the US only"
+,8672,onartuzumab,MET,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/29893934/,one-armed monovalent anti-MET antibody blocking HGF binding
+,10340,emestedastat,HSD11B1,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/38250767/,brain-penetrant 11beta-HSD1 inhibitor (Xanamem)
+,14208,albusomatropin,GHR,agonist,selective,protein,,,https://pubmed.ncbi.nlm.nih.gov/27489211/,"albumin-fused recombinant human growth hormone, long-acting GH replacement"
+,28287,KHK6188,CNR2,agonist,off-class,small molecule,,,https://adisinsight.springer.com/drugs/800033182,"oral cannabinoid CB2 receptor agonist for neuropathic pain, not a Nav1.7 blocker"
+,30853,rESP,EPOR,agonist,selective,protein,,,https://clinicaltrials.gov/study/NCT03950687,recombinant erythropoiesis stimulating protein injection (long-acting ESA) for renal anemia
+,34716,SUN13834,CMA1,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/21642018/,oral mast cell chymase inhibitor
+,1957,elagolix,GNRHR,antagonist,selective,small molecule,2018-07-23,,https://pubmed.ncbi.nlm.nih.gov/28525302/,oral non-peptide GnRH receptor antagonist (Orilissa)
+,2161,motixafortide,CXCR4,antagonist,selective,peptide,2023-09-08,,https://pubmed.ncbi.nlm.nih.gov/37069359/,cyclic peptide CXCR4 antagonist for stem cell mobilisation (Aphexda)
+,2275,olaratumab,PDGFRA,binder_neutralizer,selective,antibody,2016-10-19,,https://pubmed.ncbi.nlm.nih.gov/27995580/,"human IgG1 antibody blocking PDGFR-alpha (Lartruvo, later withdrawn)"
+,3397,adl-5859,OPRD1,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/22700431/,oral selective delta opioid receptor agonist (Adolor)
+,4609,xentuzumab,IGF1/IGF2,binder_neutralizer,dual,antibody,,,https://pubmed.ncbi.nlm.nih.gov/33451345/,antibody neutralising the ligands IGF-1 and IGF-2
+,5121,levilimab,IL6R,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/39196526/,"anti-IL-6 receptor antibody (BIOCAD; approved in Russia, not by FDA)"
+,5435,tzp-102,GHSR,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/23848826/,oral macrocyclic ghrelin receptor agonist (Tranzyme)
+,6530,ridaforolimus,MTOR,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/38584599/,rapamycin analogue mTOR inhibitor; not FDA approved as a drug
+,7435,ramatercept,MSTN/GDF11/INHBA (ACVR2B ligands),binder_neutralizer,pan,protein,,,https://pubmed.ncbi.nlm.nih.gov/27462804/,soluble activin receptor IIB-Fc trap for myostatin and related ligands (ACE-031)
+,7638,domagrozumab,MSTN,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/28881472/,anti-myostatin monoclonal antibody (PF-06252616)
+,8020,aqw-051,CHRNA7,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/25363835/,selective alpha7 nicotinic receptor partial agonist (Novartis)
+,8389,azd-2066,GRM5,negative_modulator,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/33904154/,mGluR5 negative allosteric modulator (AstraZeneca); source is a review listing
+,8716,edelinontrine,PDE9A,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/24801218/,selective PDE9A inhibitor (PF-04447943)
+,10714,tavokinogene telseplasmid,IL12A/IL12B,gene_expression_increase,selective,gene therapy,,,https://pubmed.ncbi.nlm.nih.gov/32147213/,IL-12 plasmid given intratumorally by electroporation
+,14282,FT-4101,FASN,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/33289350/,oral fatty acid synthase inhibitor (Forma)
+,28344,SCH 497079,HRH3,antagonist,selective,small molecule,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC3136748/,"Schering-Plough histamine H3 antagonist for obesity; review found by full-text search, passage not read"
+,30997,MP-435,C5AR1,antagonist,selective,small molecule,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC5725830/,"Mitsubishi Tanabe oral C5a receptor antagonist; review found by full-text search, passage not read"
+,34719,lasmecabtagene timgedleucel,CD22,depleter,selective,cell therapy,,,https://clinicaltrials.gov/study/NCT04150497,"allogeneic anti-CD22 CAR-T (UCART22, Cellectis)"
+,1960,binimetinib,MAP2K1/2,inhibitor,selective,small molecule,2018-06-27,,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3187723,allosteric MEK1/2 kinase inhibitor (Mektovi)
+,2165,sofpironium,CHRM1;CHRM2;CHRM3;CHRM4;CHRM5,antagonist,pan,small molecule,2024-06-18,,https://api.fda.gov/drug/label.json?search=openfda.brand_name:sofdra&limit=1,"topical soft anticholinergic (Sofdra); label names muscarinic receptors without subtype, M3 is the sweat-gland subtype"
+,2301,cemiplimab,PDCD1,binder_neutralizer,selective,antibody,2018-09-28,,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297723,anti-PD-1 blocking antibody (Libtayo)
+,3467,jnj-39220675,HRH3,antagonist,selective,small molecule,,,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1171754,oral histamine H3 receptor antagonist
+,4642,apraglutide,GLP2R,agonist,selective,peptide,,,https://pubmed.ncbi.nlm.nih.gov/39461299/,"long-acting GLP-2 analogue, once weekly"
+,5132,pacibekitug,IL6,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/29776017/,anti-IL-6 ligand antibody (PF-04236921)
+,5467,astegolimab,IL1RL1,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/33872652/,anti-ST2 (IL-33 receptor) blocking antibody
+,6744,YH12852,HTR4,agonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/34085769/,highly selective 5-HT4 receptor agonist prokinetic
+,7464,fasinumab,NGF,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/24686255/,anti-nerve growth factor antibody
+,7639,derazantinib,FGFR1/FGFR2/FGFR3,inhibitor,pan,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/38627238/,FGFR1-3 kinase inhibitor (ARQ 087)
+,8060,fletikumab,IL20,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/25707477/,anti-IL-20 antibody (NNC0109-0012)
+,8428,toreforant,HRH4,antagonist,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/30739130/,oral histamine H4 receptor antagonist
+,8737,nolasiban,OXTR,antagonist,selective,small molecule,,,https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1254025,oral oxytocin receptor antagonist for embryo transfer
+,10907,camonsertib,ATR,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/38299539/,potent selective ATR kinase inhibitor (RP-3500)
+,14325,ly-2510924,CXCR4,antagonist,selective,peptide,,,https://pubmed.ncbi.nlm.nih.gov/31653903/,cyclic peptide CXCR4 antagonist
+,28364,rAAV1-CB-hAAT,SERPINA1,replacement,selective,gene therapy,,,https://clinicaltrials.gov/study/NCT01054339,intramuscular AAV1 vector delivering the alpha-1 antitrypsin gene
+,31749,autologous CD19-targeting CAR T cells,CD19,depleter,selective,cell therapy,,,https://www.cancer.gov/about-cancer/treatment/research/car-t-cells,"generic autologous anti-CD19 CAR-T; no specific product named, so no approval date assigned"
+,34892,rAAV2tYF-PR1.7-hCNGB3,CNGB3,replacement,selective,gene therapy,,,https://pubmed.ncbi.nlm.nih.gov/27003752/,subretinal AAV vector delivering CNGB3 to cones (AGTC-401)
+,1977,lusutrombopag,MPL,agonist,selective,small molecule,2018-07-31,,https://pubmed.ncbi.nlm.nih.gov/32550846/,oral small-molecule thrombopoietin receptor agonist (Mulpleta)
+,2166,zuranolone,GABR (pan),positive_modulator,pan,small molecule,2023-08-04,,https://pubmed.ncbi.nlm.nih.gov/37491938/,"oral neuroactive steroid, positive allosteric modulator of synaptic and extrasynaptic GABA-A receptors (Zurzuvae)"
+,2303,moxetumomab pasudotox,CD22,depleter,selective,ADC,2018-09-13,,https://pubmed.ncbi.nlm.nih.gov/30371998/,"anti-CD22 Fv fused to Pseudomonas exotoxin PE38 (recombinant immunotoxin, Lumoxiti)"
+,3486,delandistrogene moxeparvovec,DMD,replacement,selective,gene therapy,2023-06-22,,https://pubmed.ncbi.nlm.nih.gov/37566211/,AAVrh74 micro-dystrophin gene therapy (Elevidys)
+,4653,glepaglutide,GLP2R,agonist,selective,peptide,,,https://pubmed.ncbi.nlm.nih.gov/36811175/,long-acting GLP-2 analogue for short bowel syndrome; not FDA approved
+,5151,tru-015,MS4A1,depleter,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/20140823/,anti-CD20 small modular immunopharmaceutical (scFv-Fc fusion) that depletes B cells
+,5508,napabucasin,NQO1 (bioactivated quinone; STAT3 claimed),other,off-class,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/31527169/,naphthoquinone redox-cycled by NQO1 to generate ROS; STAT3 inhibition is downstream of ROS
+,6876,xuezhikang,HMGCR,inhibitor,selective,other,,,https://pubmed.ncbi.nlm.nih.gov/32278069/,red yeast rice extract whose active statin is lovastatin (monacolin K); not FDA approved
+,7470,sapanisertib,MTOR,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/36590793/,ATP-competitive mTOR kinase inhibitor (TORC1 and TORC2)
+,7673,tirasemtiv,TNNC2/TNNI2/TNNT3,activator,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/23512724/,fast skeletal muscle troponin activator (calcium sensitiser)
+,8086,abt-384,HSD11B1,inhibitor,selective,small molecule,,,https://pubmed.ncbi.nlm.nih.gov/24418055/,selective 11-beta-HSD1 inhibitor tested in Alzheimer disease
+,8448,rapastinel,GRIN (pan),positive_modulator,pan,peptide,,,https://pubmed.ncbi.nlm.nih.gov/30544218/,tetrapeptide positive modulator of NMDA receptors (formerly called glycine-site partial agonist)
+,8772,seribantumab,ERBB3,binder_neutralizer,selective,antibody,,,https://pubmed.ncbi.nlm.nih.gov/33824166/,anti-HER3 monoclonal antibody that blocks heregulin/NRG1 binding
+,11124,AAV-CNGB3,CNGB3,replacement,selective,gene therapy,,,https://pubmed.ncbi.nlm.nih.gov/37172884/,subretinal AAV8-hCARp.hCNGB3 gene therapy for CNGB3 achromatopsia (MeiraGTx)
+,14425,ALN-AAT02,SERPINA1,gene_expression_reduction,selective,oligo,,,https://clinicaltrials.gov/study/NCT03767829,GalNAc-conjugated siRNA against alpha-1 antitrypsin mRNA (Alnylam)
+,28411,TeaRx,F10,inhibitor,selective,small molecule,,,https://clinicaltrials.gov/study/NCT03088358,oral direct factor Xa inhibitor (TeaRxaban) developed in Russia; structure and selectivity data not published
+,31797,al-78898a,C3,inhibitor,selective,peptide,,,https://pubmed.ncbi.nlm.nih.gov/32815311/,"compstatin-analogue cyclic peptide C3 inhibitor (POT-4), intravitreal"
+,35205,rAAV2-CB-hRPE65,RPE65,replacement,selective,gene therapy,,,https://pubmed.ncbi.nlm.nih.gov/27102010/,"subretinal AAV2 vector expressing human RPE65 (AGTC); distinct from voretigene, not FDA approved"

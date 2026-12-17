@@ -1,0 +1,4604 @@
+[
+ {
+  "slug": "achromatopsia-cngb3-replacement-gene-therapy",
+  "area": "ophthalmology",
+  "disease": "achromatopsia",
+  "mondo_id": "MONDO:0018852",
+  "mechanism_key": "CNGB3|replacement",
+  "mechanism": "CNGB3 replacement / gene therapy",
+  "class_programs": 2,
+  "class_share": 0.667,
+  "modality_groups": [
+   "gene therapy"
+  ],
+  "members": [
+   "AAV-CNGB3",
+   "rAAV2tYF-PR1.7-hCNGB3"
+  ],
+  "furthest_phase": 2,
+  "order": 1001
+ },
+ {
+  "slug": "acquired-polycythemia-vera-mdm2-inhibitors",
+  "area": "oncology",
+  "disease": "acquired polycythemia vera",
+  "mondo_id": "MONDO:0009891",
+  "mechanism_key": "MDM2|inhibitor",
+  "mechanism": "MDM2 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.25,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "idasanutlin",
+   "navtemadlin"
+  ],
+  "furthest_phase": 2,
+  "order": 1002
+ },
+ {
+  "slug": "acromegaly-drd2-sstr2-agonists",
+  "area": "endocrine",
+  "disease": "acromegaly",
+  "mondo_id": "MONDO:0019933",
+  "mechanism_key": "DRD2/SSTR2|agonist",
+  "mechanism": "DRD2/SSTR2 agonists",
+  "class_programs": 2,
+  "class_share": 0.333,
+  "modality_groups": [
+   "peptide"
+  ],
+  "members": [
+   "BIM23B065",
+   "onzigolide"
+  ],
+  "furthest_phase": 2,
+  "order": 1003
+ },
+ {
+  "slug": "acute-coronary-syndrome-f10-inhibitors",
+  "area": "cardiovascular",
+  "disease": "acute coronary syndrome",
+  "mondo_id": "MONDO:0005542",
+  "mechanism_key": "F10|inhibitor",
+  "mechanism": "F10 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.222,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "darexaban",
+   "letaxaban"
+  ],
+  "furthest_phase": 2,
+  "order": 1004
+ },
+ {
+  "slug": "acute-lymphoblastic-leukemia-cd22-directed-depleters",
+  "area": "oncology",
+  "disease": "acute lymphoblastic leukemia",
+  "mondo_id": "MONDO:0004967",
+  "mechanism_key": "CD22|depleter",
+  "mechanism": "CD22-directed depleters",
+  "class_programs": 2,
+  "class_share": 0.062,
+  "modality_groups": [
+   "ADC",
+   "cell therapy"
+  ],
+  "members": [
+   "lasmecabtagene timgedleucel",
+   "moxetumomab pasudotox"
+  ],
+  "furthest_phase": 2,
+  "order": 1005
+ },
+ {
+  "slug": "acute-lymphoblastic-leukemia-men1-inhibitors",
+  "area": "oncology",
+  "disease": "acute lymphoblastic leukemia",
+  "mondo_id": "MONDO:0004967",
+  "mechanism_key": "MEN1|inhibitor",
+  "mechanism": "MEN1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.062,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "revumenib",
+   "ziftomenib"
+  ],
+  "furthest_phase": 4,
+  "order": 1006
+ },
+ {
+  "slug": "acute-myeloid-leukemia-hdac-pan-inhibitors",
+  "area": "oncology",
+  "disease": "acute myeloid leukemia",
+  "mondo_id": "MONDO:0018874",
+  "mechanism_key": "HDAC (pan)|inhibitor",
+  "mechanism": "HDAC (pan) inhibitors",
+  "class_programs": 2,
+  "class_share": 0.023,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "panobinostat",
+   "pracinostat"
+  ],
+  "furthest_phase": 3,
+  "order": 1007
+ },
+ {
+  "slug": "acute-myeloid-leukemia-idh1-inhibitors",
+  "area": "oncology",
+  "disease": "acute myeloid leukemia",
+  "mondo_id": "MONDO:0018874",
+  "mechanism_key": "IDH1|inhibitor",
+  "mechanism": "IDH1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.023,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "ivosidenib",
+   "olutasidenib"
+  ],
+  "furthest_phase": 4,
+  "order": 1008
+ },
+ {
+  "slug": "acute-myeloid-leukemia-il3ra-directed-depleters",
+  "area": "oncology",
+  "disease": "acute myeloid leukemia",
+  "mondo_id": "MONDO:0018874",
+  "mechanism_key": "IL3RA|depleter",
+  "mechanism": "IL3RA-directed depleters",
+  "class_programs": 2,
+  "class_share": 0.023,
+  "modality_groups": [
+   "cell therapy",
+   "protein"
+  ],
+  "members": [
+   "CD123 CAR-T cells",
+   "tagraxofusp"
+  ],
+  "furthest_phase": 2,
+  "order": 1009
+ },
+ {
+  "slug": "acute-myeloid-leukemia-men1-inhibitors",
+  "area": "oncology",
+  "disease": "acute myeloid leukemia",
+  "mondo_id": "MONDO:0018874",
+  "mechanism_key": "MEN1|inhibitor",
+  "mechanism": "MEN1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.023,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "revumenib",
+   "ziftomenib"
+  ],
+  "furthest_phase": 4,
+  "order": 1010
+ },
+ {
+  "slug": "acute-myeloid-leukemia-plk1-inhibitors",
+  "area": "oncology",
+  "disease": "acute myeloid leukemia",
+  "mondo_id": "MONDO:0018874",
+  "mechanism_key": "PLK1|inhibitor",
+  "mechanism": "PLK1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.023,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "onvansertib",
+   "volasertib"
+  ],
+  "furthest_phase": 3,
+  "order": 1011
+ },
+ {
+  "slug": "age-related-macular-degeneration-c3-inhibitors",
+  "area": "ophthalmology",
+  "disease": "age-related macular degeneration",
+  "mondo_id": "MONDO:0005150",
+  "mechanism_key": "C3|inhibitor",
+  "mechanism": "C3 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.038,
+  "modality_groups": [
+   "peptide"
+  ],
+  "members": [
+   "al-78898a",
+   "pegcetacoplan"
+  ],
+  "furthest_phase": 2,
+  "order": 1012
+ },
+ {
+  "slug": "age-related-macular-degeneration-ccr3-antagonists",
+  "area": "ophthalmology",
+  "disease": "age-related macular degeneration",
+  "mondo_id": "MONDO:0005150",
+  "mechanism_key": "CCR3|antagonist",
+  "mechanism": "CCR3 antagonists",
+  "class_programs": 2,
+  "class_share": 0.038,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "MT-0814",
+   "lazucirnon"
+  ],
+  "furthest_phase": 2,
+  "order": 1013
+ },
+ {
+  "slug": "age-related-macular-degeneration-kdr-vegfr-inhibitors",
+  "area": "ophthalmology",
+  "disease": "age-related macular degeneration",
+  "mondo_id": "MONDO:0005150",
+  "mechanism_key": "KDR (VEGFR)|inhibitor",
+  "mechanism": "KDR (VEGFR) inhibitors",
+  "class_programs": 2,
+  "class_share": 0.038,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "acrizanib",
+   "cp-547632"
+  ],
+  "furthest_phase": 2,
+  "order": 1014
+ },
+ {
+  "slug": "alcohol-dependence-tacr1-antagonists",
+  "area": "psychiatry",
+  "disease": "alcohol dependence",
+  "mondo_id": "MONDO:0007079",
+  "mechanism_key": "TACR1|antagonist",
+  "mechanism": "TACR1 antagonists",
+  "class_programs": 2,
+  "class_share": 0.25,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "serlopitant",
+   "tradipitant"
+  ],
+  "furthest_phase": 2,
+  "order": 1015
+ },
+ {
+  "slug": "allergic-disease-anti-allergen-fel-d-1-antibodies",
+  "area": "allergy",
+  "disease": "allergic disease",
+  "mondo_id": "MONDO:0005271",
+  "mechanism_key": "allergen Fel d 1|binder_neutralizer",
+  "mechanism": "anti-allergen Fel d 1 antibodies",
+  "class_programs": 2,
+  "class_share": 0.286,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "freneslerbart",
+   "mevonlerbart"
+  ],
+  "furthest_phase": 3,
+  "order": 1016
+ },
+ {
+  "slug": "allergic-rhinitis-hrh1-antagonists",
+  "area": "allergy",
+  "disease": "allergic rhinitis",
+  "mondo_id": "MONDO:0011786",
+  "mechanism_key": "HRH1|antagonist",
+  "mechanism": "HRH1 antagonists",
+  "class_programs": 2,
+  "class_share": 0.051,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "gsk-835726",
+   "norketotifen"
+  ],
+  "furthest_phase": 2,
+  "order": 1017
+ },
+ {
+  "slug": "allergic-rhinitis-hrh3-antagonists",
+  "area": "allergy",
+  "disease": "allergic rhinitis",
+  "mondo_id": "MONDO:0011786",
+  "mechanism_key": "HRH3|antagonist",
+  "mechanism": "HRH3 antagonists",
+  "class_programs": 2,
+  "class_share": 0.051,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "jnj-39220675",
+   "pf-03654764"
+  ],
+  "furthest_phase": 2,
+  "order": 1018
+ },
+ {
+  "slug": "allergic-rhinitis-ptgdr-antagonists",
+  "area": "allergy",
+  "disease": "allergic rhinitis",
+  "mondo_id": "MONDO:0011786",
+  "mechanism_key": "PTGDR|antagonist",
+  "mechanism": "PTGDR antagonists",
+  "class_programs": 2,
+  "class_share": 0.051,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "ONO-4053",
+   "asapiprant"
+  ],
+  "furthest_phase": 2,
+  "order": 1019
+ },
+ {
+  "slug": "allergic-rhinitis-tlr7-agonists",
+  "area": "allergy",
+  "disease": "allergic rhinitis",
+  "mondo_id": "MONDO:0011786",
+  "mechanism_key": "TLR7|agonist",
+  "mechanism": "TLR7 agonists",
+  "class_programs": 2,
+  "class_share": 0.051,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "azd-8848",
+   "gsk-2245035"
+  ],
+  "furthest_phase": 2,
+  "order": 1020
+ },
+ {
+  "slug": "alopecia-areata-jak1-jak2-inhibitors",
+  "area": "autoimmune",
+  "disease": "alopecia areata",
+  "mondo_id": "MONDO:0005340",
+  "mechanism_key": "JAK1/JAK2|inhibitor",
+  "mechanism": "JAK1/JAK2 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.25,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "deuruxolitinib",
+   "jaktinib"
+  ],
+  "furthest_phase": 4,
+  "order": 1021
+ },
+ {
+  "slug": "alpha-1-antitrypsin-deficiency-serpina1-antisense-sirna",
+  "area": "respiratory",
+  "disease": "alpha 1-antitrypsin deficiency",
+  "mondo_id": "MONDO:0013282",
+  "mechanism_key": "SERPINA1|gene_expression_reduction",
+  "mechanism": "SERPINA1 antisense / siRNA",
+  "class_programs": 2,
+  "class_share": 0.5,
+  "modality_groups": [
+   "oligo"
+  ],
+  "members": [
+   "ALN-AAT02",
+   "fazirsiran"
+  ],
+  "furthest_phase": 3,
+  "order": 1022
+ },
+ {
+  "slug": "alpha-1-antitrypsin-deficiency-serpina1-replacement-gene-therapy",
+  "area": "respiratory",
+  "disease": "alpha 1-antitrypsin deficiency",
+  "mondo_id": "MONDO:0013282",
+  "mechanism_key": "SERPINA1|replacement",
+  "mechanism": "SERPINA1 replacement / gene therapy",
+  "class_programs": 2,
+  "class_share": 0.5,
+  "modality_groups": [
+   "gene therapy"
+  ],
+  "members": [
+   "ADVM-043",
+   "rAAV1-CB-hAAT"
+  ],
+  "furthest_phase": 2,
+  "order": 1023
+ },
+ {
+  "slug": "alzheimer-disease-ache-inhibitors",
+  "area": "neurology",
+  "disease": "Alzheimer disease",
+  "mondo_id": "MONDO:0004975",
+  "mechanism_key": "ACHE|inhibitor",
+  "mechanism": "ACHE inhibitors",
+  "class_programs": 2,
+  "class_share": 0.026,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "AD-35",
+   "octahydroaminoacridine"
+  ],
+  "furthest_phase": 2,
+  "order": 1024
+ },
+ {
+  "slug": "alzheimer-disease-hsd11b1-inhibitors",
+  "area": "neurology",
+  "disease": "Alzheimer disease",
+  "mondo_id": "MONDO:0004975",
+  "mechanism_key": "HSD11B1|inhibitor",
+  "mechanism": "HSD11B1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.026,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "abt-384",
+   "emestedastat"
+  ],
+  "furthest_phase": 3,
+  "order": 1025
+ },
+ {
+  "slug": "alzheimer-disease-pde9a-inhibitors",
+  "area": "neurology",
+  "disease": "Alzheimer disease",
+  "mondo_id": "MONDO:0004975",
+  "mechanism_key": "PDE9A|inhibitor",
+  "mechanism": "PDE9A inhibitors",
+  "class_programs": 2,
+  "class_share": 0.026,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "edelinontrine",
+   "osoresnontrine"
+  ],
+  "furthest_phase": 2,
+  "order": 1026
+ },
+ {
+  "slug": "amyotrophic-lateral-sclerosis-tnnc2-tnni2-tnnt3-activators",
+  "area": "neurology",
+  "disease": "amyotrophic lateral sclerosis",
+  "mondo_id": "MONDO:0004976",
+  "mechanism_key": "TNNC2/TNNI2/TNNT3|activator",
+  "mechanism": "TNNC2/TNNI2/TNNT3 activators",
+  "class_programs": 2,
+  "class_share": 0.074,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "reldesemtiv",
+   "tirasemtiv"
+  ],
+  "furthest_phase": 3,
+  "order": 1027
+ },
+ {
+  "slug": "anemia-due-to-chronic-disorder-anti-hamp-antibodies",
+  "area": "hematology",
+  "disease": "anemia due to chronic disorder",
+  "mondo_id": "MONDO:0020725",
+  "mechanism_key": "HAMP|binder_neutralizer",
+  "mechanism": "anti-HAMP antibodies",
+  "class_programs": 2,
+  "class_share": 0.222,
+  "modality_groups": [
+   "oligo",
+   "protein"
+  ],
+  "members": [
+   "lexaptepid pegol",
+   "palsucibep pegol"
+  ],
+  "furthest_phase": 2,
+  "order": 1028
+ },
+ {
+  "slug": "anemia-due-to-chronic-disorder-egln1-egln2-egln3-inhibitors",
+  "area": "hematology",
+  "disease": "anemia due to chronic disorder",
+  "mondo_id": "MONDO:0020725",
+  "mechanism_key": "EGLN1/EGLN2/EGLN3|inhibitor",
+  "mechanism": "EGLN1/EGLN2/EGLN3 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.222,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "daprodustat",
+   "vadadustat"
+  ],
+  "furthest_phase": 4,
+  "order": 1029
+ },
+ {
+  "slug": "anemia-due-to-chronic-disorder-epor-agonists",
+  "area": "hematology",
+  "disease": "anemia due to chronic disorder",
+  "mondo_id": "MONDO:0020725",
+  "mechanism_key": "EPOR|agonist",
+  "mechanism": "EPOR agonists",
+  "class_programs": 2,
+  "class_share": 0.222,
+  "modality_groups": [
+   "protein"
+  ],
+  "members": [
+   "efepoetin alfa",
+   "rESP"
+  ],
+  "furthest_phase": 3,
+  "order": 1030
+ },
+ {
+  "slug": "anterior-uveitis-anti-tnf-antibodies",
+  "area": "ophthalmology",
+  "disease": "anterior uveitis",
+  "mondo_id": "MONDO:0006651",
+  "mechanism_key": "TNF|binder_neutralizer",
+  "mechanism": "anti-TNF antibodies",
+  "class_programs": 2,
+  "class_share": 1.0,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "ESBA105",
+   "licaminlimab"
+  ],
+  "furthest_phase": 2,
+  "order": 1031
+ },
+ {
+  "slug": "asthma-alox5-inhibitors",
+  "area": "respiratory",
+  "disease": "asthma",
+  "mondo_id": "MONDO:0004979",
+  "mechanism_key": "ALOX5|inhibitor",
+  "mechanism": "ALOX5 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.023,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "pf-4191834",
+   "setileuton"
+  ],
+  "furthest_phase": 2,
+  "order": 1032
+ },
+ {
+  "slug": "asthma-anti-il17a-antibodies",
+  "area": "respiratory",
+  "disease": "asthma",
+  "mondo_id": "MONDO:0004979",
+  "mechanism_key": "IL17A|binder_neutralizer",
+  "mechanism": "anti-IL17A antibodies",
+  "class_programs": 2,
+  "class_share": 0.023,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "cjm-112",
+   "secukinumab"
+  ],
+  "furthest_phase": 2,
+  "order": 1033
+ },
+ {
+  "slug": "asthma-anti-il1rl1-antibodies",
+  "area": "respiratory",
+  "disease": "asthma",
+  "mondo_id": "MONDO:0004979",
+  "mechanism_key": "IL1RL1|binder_neutralizer",
+  "mechanism": "anti-IL1RL1 antibodies",
+  "class_programs": 2,
+  "class_share": 0.023,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "astegolimab",
+   "melrilimab"
+  ],
+  "furthest_phase": 2,
+  "order": 1034
+ },
+ {
+  "slug": "asthma-anti-il33-antibodies",
+  "area": "respiratory",
+  "disease": "asthma",
+  "mondo_id": "MONDO:0004979",
+  "mechanism_key": "IL33|binder_neutralizer",
+  "mechanism": "anti-IL33 antibodies",
+  "class_programs": 2,
+  "class_share": 0.023,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "etokimab",
+   "itepekimab"
+  ],
+  "furthest_phase": 2,
+  "order": 1035
+ },
+ {
+  "slug": "asthma-anti-il5-antibodies",
+  "area": "respiratory",
+  "disease": "asthma",
+  "mondo_id": "MONDO:0004979",
+  "mechanism_key": "IL5|binder_neutralizer",
+  "mechanism": "anti-IL5 antibodies",
+  "class_programs": 2,
+  "class_share": 0.023,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "mepolizumab",
+   "reslizumab"
+  ],
+  "furthest_phase": 4,
+  "order": 1036
+ },
+ {
+  "slug": "asthma-chrm3-antagonists",
+  "area": "respiratory",
+  "disease": "asthma",
+  "mondo_id": "MONDO:0004979",
+  "mechanism_key": "CHRM3|antagonist",
+  "mechanism": "CHRM3 antagonists",
+  "class_programs": 2,
+  "class_share": 0.023,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "TRN-157",
+   "umeclidinium"
+  ],
+  "furthest_phase": 4,
+  "order": 1037
+ },
+ {
+  "slug": "asthma-hrh4-antagonists",
+  "area": "respiratory",
+  "disease": "asthma",
+  "mondo_id": "MONDO:0004979",
+  "mechanism_key": "HRH4|antagonist",
+  "mechanism": "HRH4 antagonists",
+  "class_programs": 2,
+  "class_share": 0.023,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "jnj-39758979",
+   "toreforant"
+  ],
+  "furthest_phase": 2,
+  "order": 1038
+ },
+ {
+  "slug": "asthma-pde4-inhibitors",
+  "area": "respiratory",
+  "disease": "asthma",
+  "mondo_id": "MONDO:0004979",
+  "mechanism_key": "PDE4|inhibitor",
+  "mechanism": "PDE4 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.023,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "revamilast",
+   "tranimilast"
+  ],
+  "furthest_phase": 2,
+  "order": 1039
+ },
+ {
+  "slug": "asthma-tlr7-agonists",
+  "area": "respiratory",
+  "disease": "asthma",
+  "mondo_id": "MONDO:0004979",
+  "mechanism_key": "TLR7|agonist",
+  "mechanism": "TLR7 agonists",
+  "class_programs": 2,
+  "class_share": 0.023,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "azd-8848",
+   "gsk-2245035"
+  ],
+  "furthest_phase": 2,
+  "order": 1040
+ },
+ {
+  "slug": "atopic-conjunctivitis-nr3c1-agonists",
+  "area": "allergy",
+  "disease": "atopic conjunctivitis",
+  "mondo_id": "MONDO:0005642",
+  "mechanism_key": "NR3C1|agonist",
+  "mechanism": "NR3C1 agonists",
+  "class_programs": 2,
+  "class_share": 0.143,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "AL-38583",
+   "mapracorat"
+  ],
+  "furthest_phase": 3,
+  "order": 1041
+ },
+ {
+  "slug": "atopic-eczema-anti-il13-antibodies",
+  "area": "other",
+  "disease": "atopic eczema",
+  "mondo_id": "MONDO:0004980",
+  "mechanism_key": "IL13|binder_neutralizer",
+  "mechanism": "anti-IL13 antibodies",
+  "class_programs": 2,
+  "class_share": 0.024,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "lebrikizumab",
+   "tralokinumab"
+  ],
+  "furthest_phase": 4,
+  "order": 1042
+ },
+ {
+  "slug": "atopic-eczema-cma1-inhibitors",
+  "area": "other",
+  "disease": "atopic eczema",
+  "mondo_id": "MONDO:0004980",
+  "mechanism_key": "CMA1|inhibitor",
+  "mechanism": "CMA1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.024,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "ASB17061",
+   "SUN13834"
+  ],
+  "furthest_phase": 2,
+  "order": 1043
+ },
+ {
+  "slug": "atopic-eczema-jak1-inhibitors",
+  "area": "other",
+  "disease": "atopic eczema",
+  "mondo_id": "MONDO:0004980",
+  "mechanism_key": "JAK1|inhibitor",
+  "mechanism": "JAK1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.024,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "abrocitinib",
+   "upadacitinib"
+  ],
+  "furthest_phase": 4,
+  "order": 1044
+ },
+ {
+  "slug": "atopic-eczema-nr3c1-agonists",
+  "area": "other",
+  "disease": "atopic eczema",
+  "mondo_id": "MONDO:0004980",
+  "mechanism_key": "NR3C1|agonist",
+  "mechanism": "NR3C1 agonists",
+  "class_programs": 2,
+  "class_share": 0.024,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "gw-870086",
+   "mapracorat"
+  ],
+  "furthest_phase": 2,
+  "order": 1045
+ },
+ {
+  "slug": "atopic-eczema-ptgdr2-antagonists",
+  "area": "other",
+  "disease": "atopic eczema",
+  "mondo_id": "MONDO:0004980",
+  "mechanism_key": "PTGDR2|antagonist",
+  "mechanism": "PTGDR2 antagonists",
+  "class_programs": 2,
+  "class_share": 0.024,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "fevipiprant",
+   "timapiprant"
+  ],
+  "furthest_phase": 2,
+  "order": 1046
+ },
+ {
+  "slug": "atrial-fibrillation-cacna1c-kcnh2-scn5a-multichannel-blockers",
+  "area": "cardiovascular",
+  "disease": "atrial fibrillation",
+  "mondo_id": "MONDO:0004981",
+  "mechanism_key": "CACNA1C/KCNH2/SCN5A (multichannel)|blocker",
+  "mechanism": "CACNA1C/KCNH2/SCN5A (multichannel) blockers",
+  "class_programs": 2,
+  "class_share": 0.125,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "azd-1305",
+   "vanoxerine"
+  ],
+  "furthest_phase": 3,
+  "order": 1047
+ },
+ {
+  "slug": "attention-deficit-hyperactivity-disorder-slc6a2-3-4-triple-inhibitors",
+  "area": "psychiatry",
+  "disease": "attention deficit-hyperactivity disorder",
+  "mondo_id": "MONDO:0007743",
+  "mechanism_key": "SLC6A2/3/4 (triple)|inhibitor",
+  "mechanism": "SLC6A2/3/4 (triple) inhibitors",
+  "class_programs": 2,
+  "class_share": 0.095,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "OPC-64005",
+   "centanafadine"
+  ],
+  "furthest_phase": 4,
+  "order": 1048
+ },
+ {
+  "slug": "attention-deficit-hyperactivity-disorder-slc6a2-inhibitors",
+  "area": "psychiatry",
+  "disease": "attention deficit-hyperactivity disorder",
+  "mondo_id": "MONDO:0007743",
+  "mechanism_key": "SLC6A2|inhibitor",
+  "mechanism": "SLC6A2 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.095,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "ampreloxetine",
+   "viloxazine"
+  ],
+  "furthest_phase": 4,
+  "order": 1049
+ },
+ {
+  "slug": "autoimmune-thrombocytopenic-purpura-mpl-agonists",
+  "area": "hematology",
+  "disease": "autoimmune thrombocytopenic purpura",
+  "mondo_id": "MONDO:0008558",
+  "mechanism_key": "MPL|agonist",
+  "mechanism": "MPL agonists",
+  "class_programs": 2,
+  "class_share": 0.25,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "lusutrombopag",
+   "totrombopag"
+  ],
+  "furthest_phase": 3,
+  "order": 1050
+ },
+ {
+  "slug": "b-cell-non-hodgkin-lymphoma-cd19-directed-depleters",
+  "area": "oncology",
+  "disease": "B-cell non-Hodgkin lymphoma",
+  "mondo_id": "MONDO:0015759",
+  "mechanism_key": "CD19|depleter",
+  "mechanism": "CD19-directed depleters",
+  "class_programs": 2,
+  "class_share": 0.25,
+  "modality_groups": [
+   "cell therapy"
+  ],
+  "members": [
+   "TriCAR-T-CD19",
+   "autologous CD19-targeting CAR T cells"
+  ],
+  "furthest_phase": 2,
+  "order": 1051
+ },
+ {
+  "slug": "basal-cell-carcinoma-smo-antagonists",
+  "area": "oncology",
+  "disease": "basal cell carcinoma",
+  "mondo_id": "MONDO:0020804",
+  "mechanism_key": "SMO|antagonist",
+  "mechanism": "SMO antagonists",
+  "class_programs": 2,
+  "class_share": 0.4,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "patidegib",
+   "sonidegib"
+  ],
+  "furthest_phase": 4,
+  "order": 1052
+ },
+ {
+  "slug": "benign-prostatic-hyperplasia-esr2-agonists",
+  "area": "urology",
+  "disease": "benign prostatic hyperplasia",
+  "mondo_id": "MONDO:0010811",
+  "mechanism_key": "ESR2|agonist",
+  "mechanism": "ESR2 agonists",
+  "class_programs": 2,
+  "class_share": 0.25,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "equol",
+   "erteberel"
+  ],
+  "furthest_phase": 2,
+  "order": 1053
+ },
+ {
+  "slug": "breast-cancer-anti-erbb2-antibodies",
+  "area": "oncology",
+  "disease": "breast cancer",
+  "mondo_id": "MONDO:0007254",
+  "mechanism_key": "ERBB2|binder_neutralizer",
+  "mechanism": "anti-ERBB2 antibodies",
+  "class_programs": 2,
+  "class_share": 0.015,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "anbenitamab",
+   "margetuximab"
+  ],
+  "furthest_phase": 4,
+  "order": 1054
+ },
+ {
+  "slug": "breast-cancer-anti-erbb3-antibodies",
+  "area": "oncology",
+  "disease": "breast cancer",
+  "mondo_id": "MONDO:0007254",
+  "mechanism_key": "ERBB3|binder_neutralizer",
+  "mechanism": "anti-ERBB3 antibodies",
+  "class_programs": 2,
+  "class_share": 0.015,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "patritumab",
+   "seribantumab"
+  ],
+  "furthest_phase": 2,
+  "order": 1055
+ },
+ {
+  "slug": "breast-cancer-anti-igf1-igf2-antibodies",
+  "area": "oncology",
+  "disease": "breast cancer",
+  "mondo_id": "MONDO:0007254",
+  "mechanism_key": "IGF1/IGF2|binder_neutralizer",
+  "mechanism": "anti-IGF1/IGF2 antibodies",
+  "class_programs": 2,
+  "class_share": 0.015,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "dusigitumab",
+   "xentuzumab"
+  ],
+  "furthest_phase": 2,
+  "order": 1056
+ },
+ {
+  "slug": "breast-cancer-anti-pdcd1-antibodies",
+  "area": "oncology",
+  "disease": "breast cancer",
+  "mondo_id": "MONDO:0007254",
+  "mechanism_key": "PDCD1|binder_neutralizer",
+  "mechanism": "anti-PDCD1 antibodies",
+  "class_programs": 2,
+  "class_share": 0.015,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "retifanlimab",
+   "spartalizumab"
+  ],
+  "furthest_phase": 3,
+  "order": 1057
+ },
+ {
+  "slug": "breast-cancer-fgfr-vegfr-multikinase-inhibitors",
+  "area": "oncology",
+  "disease": "breast cancer",
+  "mondo_id": "MONDO:0007254",
+  "mechanism_key": "FGFR/VEGFR multikinase|inhibitor",
+  "mechanism": "FGFR/VEGFR multikinase inhibitors",
+  "class_programs": 2,
+  "class_share": 0.015,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "dovitinib",
+   "lucitanib"
+  ],
+  "furthest_phase": 3,
+  "order": 1058
+ },
+ {
+  "slug": "breast-cancer-mtor-inhibitors",
+  "area": "oncology",
+  "disease": "breast cancer",
+  "mondo_id": "MONDO:0007254",
+  "mechanism_key": "MTOR|inhibitor",
+  "mechanism": "MTOR inhibitors",
+  "class_programs": 2,
+  "class_share": 0.015,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "ridaforolimus",
+   "sapanisertib"
+  ],
+  "furthest_phase": 2,
+  "order": 1059
+ },
+ {
+  "slug": "breast-cancer-top1-inhibitors",
+  "area": "oncology",
+  "disease": "breast cancer",
+  "mondo_id": "MONDO:0007254",
+  "mechanism_key": "TOP1|inhibitor",
+  "mechanism": "TOP1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.015,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "etirinotecan pegol",
+   "firtecan pegol"
+  ],
+  "furthest_phase": 3,
+  "order": 1060
+ },
+ {
+  "slug": "bronchiectasis-elane-inhibitors",
+  "area": "respiratory",
+  "disease": "bronchiectasis",
+  "mondo_id": "MONDO:0004822",
+  "mechanism_key": "ELANE|inhibitor",
+  "mechanism": "ELANE inhibitors",
+  "class_programs": 2,
+  "class_share": 0.2,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "alvelestat",
+   "bay-85-8501"
+  ],
+  "furthest_phase": 2,
+  "order": 1061
+ },
+ {
+  "slug": "choroideremia-chm-replacement-gene-therapy",
+  "area": "ophthalmology",
+  "disease": "choroideremia",
+  "mondo_id": "MONDO:0010557",
+  "mechanism_key": "CHM|replacement",
+  "mechanism": "CHM replacement / gene therapy",
+  "class_programs": 2,
+  "class_share": 1.0,
+  "modality_groups": [
+   "gene therapy"
+  ],
+  "members": [
+   "AAV2-hCHM",
+   "timrepigene emparvovec"
+  ],
+  "furthest_phase": 3,
+  "order": 1062
+ },
+ {
+  "slug": "chronic-hepatitis-b-virus-infection-ifnar1-ifnar2-agonists",
+  "area": "infectious_disease",
+  "disease": "chronic hepatitis B virus infection",
+  "mondo_id": "MONDO:0005366",
+  "mechanism_key": "IFNAR1/IFNAR2|agonist",
+  "mechanism": "IFNAR1/IFNAR2 agonists",
+  "class_programs": 2,
+  "class_share": 0.062,
+  "modality_groups": [
+   "protein"
+  ],
+  "members": [
+   "albinterferon alfa-2b",
+   "recombinant human serum albumin/interferon alpha-2a fusion protein"
+  ],
+  "furthest_phase": 2,
+  "order": 1063
+ },
+ {
+  "slug": "chronic-kidney-disease-nr3c2-antagonists",
+  "area": "other",
+  "disease": "chronic kidney disease",
+  "mondo_id": "MONDO:0005300",
+  "mechanism_key": "NR3C2|antagonist",
+  "mechanism": "NR3C2 antagonists",
+  "class_programs": 2,
+  "class_share": 0.095,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "ly-2623091",
+   "ocedurenone"
+  ],
+  "furthest_phase": 3,
+  "order": 1064
+ },
+ {
+  "slug": "chronic-obstructive-pulmonary-disease-adrb2-chrm3-maba-agonists",
+  "area": "respiratory",
+  "disease": "chronic obstructive pulmonary disease",
+  "mondo_id": "MONDO:0005002",
+  "mechanism_key": "ADRB2/CHRM3 (MABA)|agonist",
+  "mechanism": "ADRB2/CHRM3 (MABA) agonists",
+  "class_programs": 2,
+  "class_share": 0.038,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "AZD2115",
+   "navafenterol"
+  ],
+  "furthest_phase": 2,
+  "order": 1065
+ },
+ {
+  "slug": "chronic-obstructive-pulmonary-disease-pde4-inhibitors",
+  "area": "respiratory",
+  "disease": "chronic obstructive pulmonary disease",
+  "mondo_id": "MONDO:0005002",
+  "mechanism_key": "PDE4|inhibitor",
+  "mechanism": "PDE4 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.038,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "tetomilast",
+   "tranimilast"
+  ],
+  "furthest_phase": 3,
+  "order": 1066
+ },
+ {
+  "slug": "chronic-obstructive-pulmonary-disease-ptgdr2-antagonists",
+  "area": "respiratory",
+  "disease": "chronic obstructive pulmonary disease",
+  "mondo_id": "MONDO:0005002",
+  "mechanism_key": "PTGDR2|antagonist",
+  "mechanism": "PTGDR2 antagonists",
+  "class_programs": 2,
+  "class_share": 0.038,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "azd-1981",
+   "fevipiprant"
+  ],
+  "furthest_phase": 2,
+  "order": 1067
+ },
+ {
+  "slug": "clear-cell-renal-carcinoma-cxcr4-antagonists",
+  "area": "oncology",
+  "disease": "clear cell renal carcinoma",
+  "mondo_id": "MONDO:0005005",
+  "mechanism_key": "CXCR4|antagonist",
+  "mechanism": "CXCR4 antagonists",
+  "class_programs": 2,
+  "class_share": 0.5,
+  "modality_groups": [
+   "peptide",
+   "small molecule"
+  ],
+  "members": [
+   "ly-2510924",
+   "mavorixafor"
+  ],
+  "furthest_phase": 2,
+  "order": 1068
+ },
+ {
+  "slug": "colorectal-cancer-anti-hgf-antibodies",
+  "area": "oncology",
+  "disease": "colorectal cancer",
+  "mondo_id": "MONDO:0005575",
+  "mechanism_key": "HGF|binder_neutralizer",
+  "mechanism": "anti-HGF antibodies",
+  "class_programs": 2,
+  "class_share": 0.02,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "rilotumumab",
+   "umikibart"
+  ],
+  "furthest_phase": 2,
+  "order": 1069
+ },
+ {
+  "slug": "colorectal-cancer-anti-kdr-vegfr-antibodies",
+  "area": "oncology",
+  "disease": "colorectal cancer",
+  "mondo_id": "MONDO:0005575",
+  "mechanism_key": "KDR (VEGFR)|binder_neutralizer",
+  "mechanism": "anti-KDR (VEGFR) antibodies",
+  "class_programs": 2,
+  "class_share": 0.02,
+  "modality_groups": [
+   "antibody",
+   "protein"
+  ],
+  "members": [
+   "pegdinetanib",
+   "ramucirumab"
+  ],
+  "furthest_phase": 4,
+  "order": 1070
+ },
+ {
+  "slug": "colorectal-cancer-cd38-directed-depleters",
+  "area": "oncology",
+  "disease": "colorectal cancer",
+  "mondo_id": "MONDO:0005575",
+  "mechanism_key": "CD38|depleter",
+  "mechanism": "CD38-directed depleters",
+  "class_programs": 2,
+  "class_share": 0.02,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "daratumumab",
+   "isatuximab"
+  ],
+  "furthest_phase": 2,
+  "order": 1071
+ },
+ {
+  "slug": "colorectal-cancer-parp1-2-inhibitors",
+  "area": "oncology",
+  "disease": "colorectal cancer",
+  "mondo_id": "MONDO:0005575",
+  "mechanism_key": "PARP1/2|inhibitor",
+  "mechanism": "PARP1/2 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.02,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "olaparib",
+   "veliparib"
+  ],
+  "furthest_phase": 3,
+  "order": 1072
+ },
+ {
+  "slug": "colorectal-cancer-top1-inhibitors",
+  "area": "oncology",
+  "disease": "colorectal cancer",
+  "mondo_id": "MONDO:0005575",
+  "mechanism_key": "TOP1|inhibitor",
+  "mechanism": "TOP1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.02,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "etirinotecan pegol",
+   "firtecan pegol"
+  ],
+  "furthest_phase": 2,
+  "order": 1073
+ },
+ {
+  "slug": "congenital-adrenal-hyperplasia-crhr1-antagonists",
+  "area": "endocrine",
+  "disease": "congenital adrenal hyperplasia",
+  "mondo_id": "MONDO:0018479",
+  "mechanism_key": "CRHR1|antagonist",
+  "mechanism": "CRHR1 antagonists",
+  "class_programs": 2,
+  "class_share": 0.667,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "crinecerfont",
+   "tildacerfont"
+  ],
+  "furthest_phase": 4,
+  "order": 1074
+ },
+ {
+  "slug": "constipation-disorder-gucy2c-agonists",
+  "area": "gastroenterology",
+  "disease": "constipation disorder",
+  "mondo_id": "MONDO:0002203",
+  "mechanism_key": "GUCY2C|agonist",
+  "mechanism": "GUCY2C agonists",
+  "class_programs": 2,
+  "class_share": 0.222,
+  "modality_groups": [
+   "peptide"
+  ],
+  "members": [
+   "dolcanatide",
+   "plecanatide"
+  ],
+  "furthest_phase": 4,
+  "order": 1075
+ },
+ {
+  "slug": "constipation-disorder-htr4-agonists",
+  "area": "gastroenterology",
+  "disease": "constipation disorder",
+  "mondo_id": "MONDO:0002203",
+  "mechanism_key": "HTR4|agonist",
+  "mechanism": "HTR4 agonists",
+  "class_programs": 2,
+  "class_share": 0.222,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "YH12852",
+   "relenopride"
+  ],
+  "furthest_phase": 2,
+  "order": 1076
+ },
+ {
+  "slug": "coronary-artery-disorder-p2ry12-antagonists",
+  "area": "cardiovascular",
+  "disease": "coronary artery disorder",
+  "mondo_id": "MONDO:0005010",
+  "mechanism_key": "P2RY12|antagonist",
+  "mechanism": "P2RY12 antagonists",
+  "class_programs": 2,
+  "class_share": 0.133,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "selatogrel",
+   "sumecigrel"
+  ],
+  "furthest_phase": 2,
+  "order": 1077
+ },
+ {
+  "slug": "crohn-disease-anti-il6-antibodies",
+  "area": "autoimmune",
+  "disease": "Crohn disease",
+  "mondo_id": "MONDO:0005011",
+  "mechanism_key": "IL6|binder_neutralizer",
+  "mechanism": "anti-IL6 antibodies",
+  "class_programs": 2,
+  "class_share": 0.056,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "clazakizumab",
+   "pacibekitug"
+  ],
+  "furthest_phase": 2,
+  "order": 1078
+ },
+ {
+  "slug": "crohn-disease-jak1-inhibitors",
+  "area": "autoimmune",
+  "disease": "Crohn disease",
+  "mondo_id": "MONDO:0005011",
+  "mechanism_key": "JAK1|inhibitor",
+  "mechanism": "JAK1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.056,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "filgotinib",
+   "ivarmacitinib"
+  ],
+  "furthest_phase": 3,
+  "order": 1079
+ },
+ {
+  "slug": "cystic-fibrosis-elane-inhibitors",
+  "area": "respiratory",
+  "disease": "cystic fibrosis",
+  "mondo_id": "MONDO:0009061",
+  "mechanism_key": "ELANE|inhibitor",
+  "mechanism": "ELANE inhibitors",
+  "class_programs": 2,
+  "class_share": 0.047,
+  "modality_groups": [
+   "peptide",
+   "small molecule"
+  ],
+  "members": [
+   "alvelestat",
+   "lonodelestat"
+  ],
+  "furthest_phase": 2,
+  "order": 1080
+ },
+ {
+  "slug": "cystic-fibrosis-scnn1a-scnn1b-scnn1g-blockers",
+  "area": "respiratory",
+  "disease": "cystic fibrosis",
+  "mondo_id": "MONDO:0009061",
+  "mechanism_key": "SCNN1A/SCNN1B/SCNN1G|blocker",
+  "mechanism": "SCNN1A/SCNN1B/SCNN1G blockers",
+  "class_programs": 2,
+  "class_share": 0.047,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "QBW276",
+   "idrevloride"
+  ],
+  "furthest_phase": 2,
+  "order": 1081
+ },
+ {
+  "slug": "cytomegalovirus-infection-anti-cmv-pentameric-complex-antibodies",
+  "area": "infectious_disease",
+  "disease": "cytomegalovirus infection",
+  "mondo_id": "MONDO:0005132",
+  "mechanism_key": "CMV pentameric complex|binder_neutralizer",
+  "mechanism": "anti-CMV pentameric complex antibodies",
+  "class_programs": 2,
+  "class_share": 0.333,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "LJP539",
+   "mcmv-3068a"
+  ],
+  "furthest_phase": 2,
+  "order": 1082
+ },
+ {
+  "slug": "diabetic-neuropathy-anti-ngf-antibodies",
+  "area": "neurology",
+  "disease": "diabetic neuropathy",
+  "mondo_id": "MONDO:0006626",
+  "mechanism_key": "NGF|binder_neutralizer",
+  "mechanism": "anti-NGF antibodies",
+  "class_programs": 2,
+  "class_share": 0.062,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "fulranumab",
+   "tanezumab"
+  ],
+  "furthest_phase": 2,
+  "order": 1083
+ },
+ {
+  "slug": "diffuse-large-b-cell-lymphoma-btk-inhibitors",
+  "area": "oncology",
+  "disease": "diffuse large B-cell lymphoma",
+  "mondo_id": "MONDO:0018905",
+  "mechanism_key": "BTK|inhibitor",
+  "mechanism": "BTK inhibitors",
+  "class_programs": 2,
+  "class_share": 0.05,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "ibrutinib",
+   "zanubrutinib"
+  ],
+  "furthest_phase": 3,
+  "order": 1084
+ },
+ {
+  "slug": "diffuse-large-b-cell-lymphoma-cd37-directed-depleters",
+  "area": "oncology",
+  "disease": "diffuse large B-cell lymphoma",
+  "mondo_id": "MONDO:0018905",
+  "mechanism_key": "CD37|depleter",
+  "mechanism": "CD37-directed depleters",
+  "class_programs": 2,
+  "class_share": 0.05,
+  "modality_groups": [
+   "ADC",
+   "antibody"
+  ],
+  "members": [
+   "bi-836826",
+   "naratuximab emtansine"
+  ],
+  "furthest_phase": 2,
+  "order": 1085
+ },
+ {
+  "slug": "digestive-system-neuroendocrine-neoplasm-vegfr-multikinase-inhibitors",
+  "area": "oncology",
+  "disease": "digestive system neuroendocrine neoplasm",
+  "mondo_id": "MONDO:0024503",
+  "mechanism_key": "VEGFR multikinase|inhibitor",
+  "mechanism": "VEGFR multikinase inhibitors",
+  "class_programs": 2,
+  "class_share": 1.0,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "catequentinib",
+   "famitinib"
+  ],
+  "furthest_phase": 2,
+  "order": 1086
+ },
+ {
+  "slug": "dry-age-related-macular-degeneration-c3-inhibitors",
+  "area": "ophthalmology",
+  "disease": "dry age related macular degeneration",
+  "mondo_id": "MONDO:0100114",
+  "mechanism_key": "C3|inhibitor",
+  "mechanism": "C3 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.286,
+  "modality_groups": [
+   "peptide"
+  ],
+  "members": [
+   "al-78898a",
+   "pegcetacoplan"
+  ],
+  "furthest_phase": 4,
+  "order": 1087
+ },
+ {
+  "slug": "dry-eye-syndrome-nr3c1-agonists",
+  "area": "ophthalmology",
+  "disease": "dry eye syndrome",
+  "mondo_id": "MONDO:0006733",
+  "mechanism_key": "NR3C1|agonist",
+  "mechanism": "NR3C1 agonists",
+  "class_programs": 2,
+  "class_share": 0.038,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "AL-38583",
+   "mapracorat"
+  ],
+  "furthest_phase": 3,
+  "order": 1088
+ },
+ {
+  "slug": "duchenne-muscular-dystrophy-dmd-replacement-gene-therapy",
+  "area": "neurology",
+  "disease": "Duchenne muscular dystrophy",
+  "mondo_id": "MONDO:0010679",
+  "mechanism_key": "DMD|replacement",
+  "mechanism": "DMD replacement / gene therapy",
+  "class_programs": 2,
+  "class_share": 0.083,
+  "modality_groups": [
+   "gene therapy"
+  ],
+  "members": [
+   "SGT-001",
+   "delandistrogene moxeparvovec"
+  ],
+  "furthest_phase": 4,
+  "order": 1089
+ },
+ {
+  "slug": "dyspepsia-htr4-agonists",
+  "area": "gastroenterology",
+  "disease": "dyspepsia",
+  "mondo_id": "MONDO:0002268",
+  "mechanism_key": "HTR4|agonist",
+  "mechanism": "HTR4 agonists",
+  "class_programs": 2,
+  "class_share": 0.333,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "YH12852",
+   "naronapride"
+  ],
+  "furthest_phase": 2,
+  "order": 1090
+ },
+ {
+  "slug": "endometrial-cancer-pi3k-pan-inhibitors",
+  "area": "oncology",
+  "disease": "endometrial cancer",
+  "mondo_id": "MONDO:0011962",
+  "mechanism_key": "PI3K (pan)|inhibitor",
+  "mechanism": "PI3K (pan) inhibitors",
+  "class_programs": 2,
+  "class_share": 0.167,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "buparlisib",
+   "pilaralisib"
+  ],
+  "furthest_phase": 2,
+  "order": 1091
+ },
+ {
+  "slug": "esophageal-cancer-vegfr-multikinase-inhibitors",
+  "area": "oncology",
+  "disease": "esophageal cancer",
+  "mondo_id": "MONDO:0007576",
+  "mechanism_key": "VEGFR multikinase|inhibitor",
+  "mechanism": "VEGFR multikinase inhibitors",
+  "class_programs": 2,
+  "class_share": 0.2,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "catequentinib",
+   "donafenib"
+  ],
+  "furthest_phase": 3,
+  "order": 1092
+ },
+ {
+  "slug": "essential-tremor-gabr-pan-positive-modulators",
+  "area": "neurology",
+  "disease": "essential tremor",
+  "mondo_id": "MONDO:0003233",
+  "mechanism_key": "GABR (pan)|positive_modulator",
+  "mechanism": "GABR (pan) positive modulators",
+  "class_programs": 2,
+  "class_share": 0.333,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "brexanolone",
+   "zuranolone"
+  ],
+  "furthest_phase": 2,
+  "order": 1093
+ },
+ {
+  "slug": "gastric-cancer-anti-met-antibodies",
+  "area": "oncology",
+  "disease": "gastric cancer",
+  "mondo_id": "MONDO:0001056",
+  "mechanism_key": "MET|binder_neutralizer",
+  "mechanism": "anti-MET antibodies",
+  "class_programs": 2,
+  "class_share": 0.05,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "emibetuzumab",
+   "onartuzumab"
+  ],
+  "furthest_phase": 3,
+  "order": 1094
+ },
+ {
+  "slug": "gastric-cancer-anti-pdcd1-antibodies",
+  "area": "oncology",
+  "disease": "gastric cancer",
+  "mondo_id": "MONDO:0001056",
+  "mechanism_key": "PDCD1|binder_neutralizer",
+  "mechanism": "anti-PDCD1 antibodies",
+  "class_programs": 2,
+  "class_share": 0.05,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "camrelizumab",
+   "tislelizumab"
+  ],
+  "furthest_phase": 4,
+  "order": 1095
+ },
+ {
+  "slug": "gastric-cancer-vegfr-multikinase-inhibitors",
+  "area": "oncology",
+  "disease": "gastric cancer",
+  "mondo_id": "MONDO:0001056",
+  "mechanism_key": "VEGFR multikinase|inhibitor",
+  "mechanism": "VEGFR multikinase inhibitors",
+  "class_programs": 2,
+  "class_share": 0.05,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "donafenib",
+   "telatinib"
+  ],
+  "furthest_phase": 2,
+  "order": 1096
+ },
+ {
+  "slug": "gastroesophageal-reflux-disease-htr4-agonists",
+  "area": "gastroenterology",
+  "disease": "gastroesophageal reflux disease",
+  "mondo_id": "MONDO:0007186",
+  "mechanism_key": "HTR4|agonist",
+  "mechanism": "HTR4 agonists",
+  "class_programs": 2,
+  "class_share": 0.182,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "PF-00885706",
+   "revexepride"
+  ],
+  "furthest_phase": 2,
+  "order": 1097
+ },
+ {
+  "slug": "gastrointestinal-stromal-tumor-vegfr-multikinase-inhibitors",
+  "area": "oncology",
+  "disease": "gastrointestinal stromal tumor",
+  "mondo_id": "MONDO:0011719",
+  "mechanism_key": "VEGFR multikinase|inhibitor",
+  "mechanism": "VEGFR multikinase inhibitors",
+  "class_programs": 2,
+  "class_share": 0.167,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "catequentinib",
+   "famitinib"
+  ],
+  "furthest_phase": 3,
+  "order": 1098
+ },
+ {
+  "slug": "gastroparesis-ghsr-agonists",
+  "area": "gastroenterology",
+  "disease": "gastroparesis",
+  "mondo_id": "MONDO:0006769",
+  "mechanism_key": "GHSR|agonist",
+  "mechanism": "GHSR agonists",
+  "class_programs": 2,
+  "class_share": 0.182,
+  "modality_groups": [
+   "peptide",
+   "small molecule"
+  ],
+  "members": [
+   "relamorelin",
+   "tzp-102"
+  ],
+  "furthest_phase": 3,
+  "order": 1099
+ },
+ {
+  "slug": "generalized-pustular-psoriasis-anti-il1rl2-antibodies",
+  "area": "autoimmune",
+  "disease": "generalized pustular psoriasis",
+  "mondo_id": "MONDO:0100491",
+  "mechanism_key": "IL1RL2|binder_neutralizer",
+  "mechanism": "anti-IL1RL2 antibodies",
+  "class_programs": 2,
+  "class_share": 1.0,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "imsidolimab",
+   "spesolimab"
+  ],
+  "furthest_phase": 4,
+  "order": 1100
+ },
+ {
+  "slug": "glioblastoma-pi3k-mtor-inhibitors",
+  "area": "oncology",
+  "disease": "glioblastoma",
+  "mondo_id": "MONDO:0018177",
+  "mechanism_key": "PI3K/MTOR|inhibitor",
+  "mechanism": "PI3K/MTOR inhibitors",
+  "class_programs": 2,
+  "class_share": 0.039,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "bimiralisib",
+   "paxalisib"
+  ],
+  "furthest_phase": 3,
+  "order": 1101
+ },
+ {
+  "slug": "glioblastoma-tubulin-inhibitors",
+  "area": "oncology",
+  "disease": "glioblastoma",
+  "mondo_id": "MONDO:0018177",
+  "mechanism_key": "tubulin|inhibitor",
+  "mechanism": "tubulin inhibitors",
+  "class_programs": 2,
+  "class_share": 0.039,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "lexibulin",
+   "verubulin"
+  ],
+  "furthest_phase": 2,
+  "order": 1102
+ },
+ {
+  "slug": "head-and-neck-squamous-cell-carcinoma-pan-her-inhibitors",
+  "area": "oncology",
+  "disease": "head and neck squamous cell carcinoma",
+  "mondo_id": "MONDO:0010150",
+  "mechanism_key": "pan-HER|inhibitor",
+  "mechanism": "pan-HER inhibitors",
+  "class_programs": 2,
+  "class_share": 0.077,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "dacomitinib",
+   "tarloxotinib"
+  ],
+  "furthest_phase": 2,
+  "order": 1103
+ },
+ {
+  "slug": "hepatitis-c-virus-infection-ppia-inhibitors",
+  "area": "infectious_disease",
+  "disease": "hepatitis C virus infection",
+  "mondo_id": "MONDO:0005231",
+  "mechanism_key": "PPIA|inhibitor",
+  "mechanism": "PPIA inhibitors",
+  "class_programs": 2,
+  "class_share": 0.029,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "9-(n-methyl-l-isoleucine)-cyclosporin a",
+   "scy-635"
+  ],
+  "furthest_phase": 2,
+  "order": 1104
+ },
+ {
+  "slug": "hepatocellular-carcinoma-fgfr-vegfr-multikinase-inhibitors",
+  "area": "oncology",
+  "disease": "hepatocellular carcinoma",
+  "mondo_id": "MONDO:0007256",
+  "mechanism_key": "FGFR/VEGFR multikinase|inhibitor",
+  "mechanism": "FGFR/VEGFR multikinase inhibitors",
+  "class_programs": 2,
+  "class_share": 0.026,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "brivanib alaninate",
+   "dovitinib"
+  ],
+  "furthest_phase": 3,
+  "order": 1105
+ },
+ {
+  "slug": "hepatocellular-carcinoma-met-inhibitors",
+  "area": "oncology",
+  "disease": "hepatocellular carcinoma",
+  "mondo_id": "MONDO:0007256",
+  "mechanism_key": "MET|inhibitor",
+  "mechanism": "MET inhibitors",
+  "class_programs": 2,
+  "class_share": 0.026,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "capmatinib",
+   "tepotinib"
+  ],
+  "furthest_phase": 3,
+  "order": 1106
+ },
+ {
+  "slug": "hereditary-angioedema-klkb1-inhibitors",
+  "area": "allergy",
+  "disease": "hereditary angioedema",
+  "mondo_id": "MONDO:0019623",
+  "mechanism_key": "KLKB1|inhibitor",
+  "mechanism": "KLKB1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.667,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "berotralstat",
+   "sebetralstat"
+  ],
+  "furthest_phase": 4,
+  "order": 1107
+ },
+ {
+  "slug": "herpes-zoster-vzv-dna-polymerase-nucleoside-inhibitors",
+  "area": "infectious_disease",
+  "disease": "herpes zoster",
+  "mondo_id": "MONDO:0005609",
+  "mechanism_key": "VZV DNA polymerase (nucleoside)|inhibitor",
+  "mechanism": "VZV DNA polymerase (nucleoside) inhibitors",
+  "class_programs": 2,
+  "class_share": 1.0,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "sorivudine",
+   "valnivudine"
+  ],
+  "furthest_phase": 3,
+  "order": 1108
+ },
+ {
+  "slug": "hiv-infectious-disease-ccr5-gene-editing-antisense-sirna",
+  "area": "infectious_disease",
+  "disease": "HIV infectious disease",
+  "mondo_id": "MONDO:0005109",
+  "mechanism_key": "CCR5 (gene editing)|gene_expression_reduction",
+  "mechanism": "CCR5 (gene editing) antisense / siRNA",
+  "class_programs": 2,
+  "class_share": 0.062,
+  "modality_groups": [
+   "cell therapy"
+  ],
+  "members": [
+   "SB-728-T",
+   "SB-728mR-T"
+  ],
+  "furthest_phase": 2,
+  "order": 1109
+ },
+ {
+  "slug": "hodgkins-lymphoma-pik3cd-inhibitors",
+  "area": "oncology",
+  "disease": "Hodgkins lymphoma",
+  "mondo_id": "MONDO:0004952",
+  "mechanism_key": "PIK3CD|inhibitor",
+  "mechanism": "PIK3CD inhibitors",
+  "class_programs": 2,
+  "class_share": 0.087,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "dezapelisib",
+   "idelalisib"
+  ],
+  "furthest_phase": 2,
+  "order": 1110
+ },
+ {
+  "slug": "huntington-disease-pde10a-inhibitors",
+  "area": "neurology",
+  "disease": "Huntington disease",
+  "mondo_id": "MONDO:0007739",
+  "mechanism_key": "PDE10A|inhibitor",
+  "mechanism": "PDE10A inhibitors",
+  "class_programs": 2,
+  "class_share": 0.133,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "OMS824",
+   "mardepodect"
+  ],
+  "furthest_phase": 2,
+  "order": 1111
+ },
+ {
+  "slug": "hyperlipidemia-hmgcr-inhibitors",
+  "area": "metabolic",
+  "disease": "hyperlipidemia",
+  "mondo_id": "MONDO:0021187",
+  "mechanism_key": "HMGCR|inhibitor",
+  "mechanism": "HMGCR inhibitors",
+  "class_programs": 2,
+  "class_share": 0.049,
+  "modality_groups": [
+   "other",
+   "small molecule"
+  ],
+  "members": [
+   "bemfivastatin",
+   "xuezhikang"
+  ],
+  "furthest_phase": 2,
+  "order": 1112
+ },
+ {
+  "slug": "hyperlipidemia-hsd11b1-inhibitors",
+  "area": "metabolic",
+  "disease": "hyperlipidemia",
+  "mondo_id": "MONDO:0021187",
+  "mechanism_key": "HSD11B1|inhibitor",
+  "mechanism": "HSD11B1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.049,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "bms-770767",
+   "bms-823778"
+  ],
+  "furthest_phase": 2,
+  "order": 1113
+ },
+ {
+  "slug": "hyperlipidemia-pcsk9-antisense-sirna",
+  "area": "metabolic",
+  "disease": "hyperlipidemia",
+  "mondo_id": "MONDO:0021187",
+  "mechanism_key": "PCSK9|gene_expression_reduction",
+  "mechanism": "PCSK9 antisense / siRNA",
+  "class_programs": 2,
+  "class_share": 0.049,
+  "modality_groups": [
+   "oligo"
+  ],
+  "members": [
+   "cepadacursen sodium",
+   "inclisiran"
+  ],
+  "furthest_phase": 4,
+  "order": 1114
+ },
+ {
+  "slug": "hypertriglyceridemia-apoc3-antisense-sirna",
+  "area": "metabolic",
+  "disease": "hypertriglyceridemia",
+  "mondo_id": "MONDO:0005347",
+  "mechanism_key": "APOC3|gene_expression_reduction",
+  "mechanism": "APOC3 antisense / siRNA",
+  "class_programs": 2,
+  "class_share": 0.222,
+  "modality_groups": [
+   "oligo"
+  ],
+  "members": [
+   "olezarsen",
+   "volanesorsen"
+  ],
+  "furthest_phase": 4,
+  "order": 1115
+ },
+ {
+  "slug": "idiopathic-pulmonary-fibrosis-anti-il13-antibodies",
+  "area": "respiratory",
+  "disease": "idiopathic pulmonary fibrosis",
+  "mondo_id": "MONDO:0800504",
+  "mechanism_key": "IL13|binder_neutralizer",
+  "mechanism": "anti-IL13 antibodies",
+  "class_programs": 2,
+  "class_share": 0.083,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "lebrikizumab",
+   "tralokinumab"
+  ],
+  "furthest_phase": 2,
+  "order": 1116
+ },
+ {
+  "slug": "infertility-disorder-oxtr-antagonists",
+  "area": "endocrine",
+  "disease": "infertility disorder",
+  "mondo_id": "MONDO:0005047",
+  "mechanism_key": "OXTR|antagonist",
+  "mechanism": "OXTR antagonists",
+  "class_programs": 2,
+  "class_share": 0.667,
+  "modality_groups": [
+   "peptide",
+   "small molecule"
+  ],
+  "members": [
+   "barusiban",
+   "nolasiban"
+  ],
+  "furthest_phase": 3,
+  "order": 1117
+ },
+ {
+  "slug": "influenza-tlr3-agonists",
+  "area": "infectious_disease",
+  "disease": "influenza",
+  "mondo_id": "MONDO:0005812",
+  "mechanism_key": "TLR3|agonist",
+  "mechanism": "TLR3 agonists",
+  "class_programs": 2,
+  "class_share": 0.095,
+  "modality_groups": [
+   "oligo"
+  ],
+  "members": [
+   "prep-001",
+   "rintatolimod"
+  ],
+  "furthest_phase": 2,
+  "order": 1118
+ },
+ {
+  "slug": "irritable-bowel-syndrome-tph1-inhibitors",
+  "area": "gastroenterology",
+  "disease": "irritable bowel syndrome",
+  "mondo_id": "MONDO:0005052",
+  "mechanism_key": "TPH1|inhibitor",
+  "mechanism": "TPH1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.111,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "LX1033",
+   "lx-1031"
+  ],
+  "furthest_phase": 2,
+  "order": 1119
+ },
+ {
+  "slug": "leber-congenital-amaurosis-rpe65-replacement-gene-therapy",
+  "area": "ophthalmology",
+  "disease": "Leber congenital amaurosis",
+  "mondo_id": "MONDO:0018998",
+  "mechanism_key": "RPE65|replacement",
+  "mechanism": "RPE65 replacement / gene therapy",
+  "class_programs": 2,
+  "class_share": 0.5,
+  "modality_groups": [
+   "gene therapy"
+  ],
+  "members": [
+   "AAV-RPE65",
+   "rAAV2-CB-hRPE65"
+  ],
+  "furthest_phase": 2,
+  "order": 1120
+ },
+ {
+  "slug": "major-depressive-disorder-avpr1b-antagonists",
+  "area": "psychiatry",
+  "disease": "major depressive disorder",
+  "mondo_id": "MONDO:0002009",
+  "mechanism_key": "AVPR1B|antagonist",
+  "mechanism": "AVPR1B antagonists",
+  "class_programs": 2,
+  "class_share": 0.032,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "abt-436",
+   "brezivaptan"
+  ],
+  "furthest_phase": 2,
+  "order": 1121
+ },
+ {
+  "slug": "major-depressive-disorder-crhr1-antagonists",
+  "area": "psychiatry",
+  "disease": "major depressive disorder",
+  "mondo_id": "MONDO:0002009",
+  "mechanism_key": "CRHR1|antagonist",
+  "mechanism": "CRHR1 antagonists",
+  "class_programs": 2,
+  "class_share": 0.032,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "crinecerfont",
+   "verucerfont"
+  ],
+  "furthest_phase": 2,
+  "order": 1122
+ },
+ {
+  "slug": "major-depressive-disorder-faah-inhibitors",
+  "area": "psychiatry",
+  "disease": "major depressive disorder",
+  "mondo_id": "MONDO:0002009",
+  "mechanism_key": "FAAH|inhibitor",
+  "mechanism": "FAAH inhibitors",
+  "class_programs": 2,
+  "class_share": 0.032,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "SSR411298",
+   "jnj-42165279"
+  ],
+  "furthest_phase": 2,
+  "order": 1123
+ },
+ {
+  "slug": "major-depressive-disorder-grin-pan-positive-modulators",
+  "area": "psychiatry",
+  "disease": "major depressive disorder",
+  "mondo_id": "MONDO:0002009",
+  "mechanism_key": "GRIN (pan)|positive_modulator",
+  "mechanism": "GRIN (pan) positive modulators",
+  "class_programs": 2,
+  "class_share": 0.032,
+  "modality_groups": [
+   "peptide",
+   "small molecule"
+  ],
+  "members": [
+   "rapastinel",
+   "zelquistinel"
+  ],
+  "furthest_phase": 3,
+  "order": 1124
+ },
+ {
+  "slug": "major-depressive-disorder-grin2b-antagonists",
+  "area": "psychiatry",
+  "disease": "major depressive disorder",
+  "mondo_id": "MONDO:0002009",
+  "mechanism_key": "GRIN2B|antagonist",
+  "mechanism": "GRIN2B antagonists",
+  "class_programs": 2,
+  "class_share": 0.032,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "evt-101",
+   "rislenemdaz"
+  ],
+  "furthest_phase": 2,
+  "order": 1125
+ },
+ {
+  "slug": "major-depressive-disorder-grm5-negative-modulators",
+  "area": "psychiatry",
+  "disease": "major depressive disorder",
+  "mondo_id": "MONDO:0002009",
+  "mechanism_key": "GRM5|negative_modulator",
+  "mechanism": "GRM5 negative modulators",
+  "class_programs": 2,
+  "class_share": 0.032,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "azd-2066",
+   "basimglurant"
+  ],
+  "furthest_phase": 2,
+  "order": 1126
+ },
+ {
+  "slug": "major-depressive-disorder-oprd1-agonists",
+  "area": "psychiatry",
+  "disease": "major depressive disorder",
+  "mondo_id": "MONDO:0002009",
+  "mechanism_key": "OPRD1|agonist",
+  "mechanism": "OPRD1 agonists",
+  "class_programs": 2,
+  "class_share": 0.032,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "azd-2327",
+   "azd-7268"
+  ],
+  "furthest_phase": 2,
+  "order": 1127
+ },
+ {
+  "slug": "mantle-cell-lymphoma-ms4a1-directed-depleters",
+  "area": "oncology",
+  "disease": "mantle cell lymphoma",
+  "mondo_id": "MONDO:0018876",
+  "mechanism_key": "MS4A1|depleter",
+  "mechanism": "MS4A1-directed depleters",
+  "class_programs": 2,
+  "class_share": 0.133,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "epcoritamab",
+   "imvotamab"
+  ],
+  "furthest_phase": 2,
+  "order": 1128
+ },
+ {
+  "slug": "marginal-zone-lymphoma-btk-inhibitors",
+  "area": "oncology",
+  "disease": "marginal zone lymphoma",
+  "mondo_id": "MONDO:0017604",
+  "mechanism_key": "BTK|inhibitor",
+  "mechanism": "BTK inhibitors",
+  "class_programs": 2,
+  "class_share": 0.222,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "orelabrutinib",
+   "zanubrutinib"
+  ],
+  "furthest_phase": 4,
+  "order": 1129
+ },
+ {
+  "slug": "marginal-zone-lymphoma-pik3cd-inhibitors",
+  "area": "oncology",
+  "disease": "marginal zone lymphoma",
+  "mondo_id": "MONDO:0017604",
+  "mechanism_key": "PIK3CD|inhibitor",
+  "mechanism": "PIK3CD inhibitors",
+  "class_programs": 2,
+  "class_share": 0.222,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "idelalisib",
+   "zandelisib"
+  ],
+  "furthest_phase": 3,
+  "order": 1130
+ },
+ {
+  "slug": "melanoma-il12a-il12b-gene-therapy",
+  "area": "oncology",
+  "disease": "melanoma",
+  "mondo_id": "MONDO:0005105",
+  "mechanism_key": "IL12A/IL12B|gene_expression_increase",
+  "mechanism": "IL12A/IL12B gene therapy",
+  "class_programs": 2,
+  "class_share": 0.033,
+  "modality_groups": [
+   "gene therapy"
+  ],
+  "members": [
+   "Ad-RTS-hIL-12",
+   "tavokinogene telseplasmid"
+  ],
+  "furthest_phase": 2,
+  "order": 1131
+ },
+ {
+  "slug": "melanoma-vegfr-multikinase-inhibitors",
+  "area": "oncology",
+  "disease": "melanoma",
+  "mondo_id": "MONDO:0005105",
+  "mechanism_key": "VEGFR multikinase|inhibitor",
+  "mechanism": "VEGFR multikinase inhibitors",
+  "class_programs": 2,
+  "class_share": 0.033,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "catequentinib",
+   "lenvatinib"
+  ],
+  "furthest_phase": 3,
+  "order": 1132
+ },
+ {
+  "slug": "metabolic-dysfunction-associated-steatohepatitis-acaca-acacb-inhibitors",
+  "area": "gastroenterology",
+  "disease": "metabolic dysfunction-associated steatohepatitis",
+  "mondo_id": "MONDO:0007027",
+  "mechanism_key": "ACACA/ACACB|inhibitor",
+  "mechanism": "ACACA/ACACB inhibitors",
+  "class_programs": 2,
+  "class_share": 0.026,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "clesacostat",
+   "firsocostat"
+  ],
+  "furthest_phase": 2,
+  "order": 1133
+ },
+ {
+  "slug": "metabolic-dysfunction-associated-steatohepatitis-fasn-inhibitors",
+  "area": "gastroenterology",
+  "disease": "metabolic dysfunction-associated steatohepatitis",
+  "mondo_id": "MONDO:0007027",
+  "mechanism_key": "FASN|inhibitor",
+  "mechanism": "FASN inhibitors",
+  "class_programs": 2,
+  "class_share": 0.026,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "FT-4101",
+   "denifanstat"
+  ],
+  "furthest_phase": 2,
+  "order": 1134
+ },
+ {
+  "slug": "metabolic-dysfunction-associated-steatohepatitis-slc10a2-inhibitors",
+  "area": "gastroenterology",
+  "disease": "metabolic dysfunction-associated steatohepatitis",
+  "mondo_id": "MONDO:0007027",
+  "mechanism_key": "SLC10A2|inhibitor",
+  "mechanism": "SLC10A2 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.026,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "elobixibat",
+   "volixibat"
+  ],
+  "furthest_phase": 2,
+  "order": 1135
+ },
+ {
+  "slug": "metabolic-dysfunction-associated-steatohepatitis-thrb-agonists",
+  "area": "gastroenterology",
+  "disease": "metabolic dysfunction-associated steatohepatitis",
+  "mondo_id": "MONDO:0007027",
+  "mechanism_key": "THRB|agonist",
+  "mechanism": "THRB agonists",
+  "class_programs": 2,
+  "class_share": 0.026,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "resmetirom",
+   "vk-2809"
+  ],
+  "furthest_phase": 4,
+  "order": 1136
+ },
+ {
+  "slug": "metachromatic-leukodystrophy-arsa-replacement-gene-therapy",
+  "area": "metabolic",
+  "disease": "metachromatic leukodystrophy",
+  "mondo_id": "MONDO:0018868",
+  "mechanism_key": "ARSA|replacement",
+  "mechanism": "ARSA replacement / gene therapy",
+  "class_programs": 2,
+  "class_share": 1.0,
+  "modality_groups": [
+   "gene therapy",
+   "protein"
+  ],
+  "members": [
+   "atidarsagene autotemcel",
+   "cebsulfase alfa"
+  ],
+  "furthest_phase": 4,
+  "order": 1137
+ },
+ {
+  "slug": "mucopolysaccharidosis-type-2-ids-replacement-gene-therapy",
+  "area": "metabolic",
+  "disease": "mucopolysaccharidosis type 2",
+  "mondo_id": "MONDO:0010674",
+  "mechanism_key": "IDS|replacement",
+  "mechanism": "IDS replacement / gene therapy",
+  "class_programs": 2,
+  "class_share": 0.667,
+  "modality_groups": [
+   "gene therapy",
+   "protein"
+  ],
+  "members": [
+   "pabinafusp alfa",
+   "tefidsogene civaparvovec"
+  ],
+  "furthest_phase": 3,
+  "order": 1138
+ },
+ {
+  "slug": "mucopolysaccharidosis-type-3a-sgsh-replacement-gene-therapy",
+  "area": "metabolic",
+  "disease": "mucopolysaccharidosis type 3A",
+  "mondo_id": "MONDO:0009655",
+  "mechanism_key": "SGSH|replacement",
+  "mechanism": "SGSH replacement / gene therapy",
+  "class_programs": 2,
+  "class_share": 1.0,
+  "modality_groups": [
+   "gene therapy",
+   "protein"
+  ],
+  "members": [
+   "SAF-301",
+   "sobi-003"
+  ],
+  "furthest_phase": 2,
+  "order": 1139
+ },
+ {
+  "slug": "multiple-sclerosis-btk-inhibitors",
+  "area": "neurology",
+  "disease": "multiple sclerosis",
+  "mondo_id": "MONDO:0005301",
+  "mechanism_key": "BTK|inhibitor",
+  "mechanism": "BTK inhibitors",
+  "class_programs": 2,
+  "class_share": 0.077,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "evobrutinib",
+   "tolebrutinib"
+  ],
+  "furthest_phase": 3,
+  "order": 1140
+ },
+ {
+  "slug": "multiple-sclerosis-s1pr1-s1pr5-agonists",
+  "area": "neurology",
+  "disease": "multiple sclerosis",
+  "mondo_id": "MONDO:0005301",
+  "mechanism_key": "S1PR1/S1PR5|agonist",
+  "mechanism": "S1PR1/S1PR5 agonists",
+  "class_programs": 2,
+  "class_share": 0.077,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "ceralifimod",
+   "siponimod"
+  ],
+  "furthest_phase": 4,
+  "order": 1141
+ },
+ {
+  "slug": "muscular-atrophy-anti-mstn-antibodies",
+  "area": "neurology",
+  "disease": "muscular atrophy",
+  "mondo_id": "MONDO:0004323",
+  "mechanism_key": "MSTN|binder_neutralizer",
+  "mechanism": "anti-MSTN antibodies",
+  "class_programs": 2,
+  "class_share": 0.5,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "landogrozumab",
+   "trevogrumab"
+  ],
+  "furthest_phase": 2,
+  "order": 1142
+ },
+ {
+  "slug": "myelodysplastic-syndrome-cd33-directed-depleters",
+  "area": "oncology",
+  "disease": "myelodysplastic syndrome",
+  "mondo_id": "MONDO:0018881",
+  "mechanism_key": "CD33|depleter",
+  "mechanism": "CD33-directed depleters",
+  "class_programs": 2,
+  "class_share": 0.045,
+  "modality_groups": [
+   "ADC",
+   "antibody"
+  ],
+  "members": [
+   "bi-836858",
+   "vadastuximab talirine"
+  ],
+  "furthest_phase": 2,
+  "order": 1143
+ },
+ {
+  "slug": "narcolepsy-hrh3-inverse-agonists",
+  "area": "neurology",
+  "disease": "narcolepsy",
+  "mondo_id": "MONDO:0021107",
+  "mechanism_key": "HRH3|inverse_agonist",
+  "mechanism": "HRH3 inverse agonists",
+  "class_programs": 2,
+  "class_share": 0.4,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "enerisant",
+   "samelisant"
+  ],
+  "furthest_phase": 2,
+  "order": 1144
+ },
+ {
+  "slug": "nasopharyngeal-carcinoma-anti-pdcd1-antibodies",
+  "area": "oncology",
+  "disease": "nasopharyngeal carcinoma",
+  "mondo_id": "MONDO:0015459",
+  "mechanism_key": "PDCD1|binder_neutralizer",
+  "mechanism": "anti-PDCD1 antibodies",
+  "class_programs": 2,
+  "class_share": 0.25,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "penpulimab",
+   "spartalizumab"
+  ],
+  "furthest_phase": 4,
+  "order": 1145
+ },
+ {
+  "slug": "nasopharyngeal-carcinoma-vegfr-multikinase-inhibitors",
+  "area": "oncology",
+  "disease": "nasopharyngeal carcinoma",
+  "mondo_id": "MONDO:0015459",
+  "mechanism_key": "VEGFR multikinase|inhibitor",
+  "mechanism": "VEGFR multikinase inhibitors",
+  "class_programs": 2,
+  "class_share": 0.25,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "donafenib",
+   "famitinib"
+  ],
+  "furthest_phase": 2,
+  "order": 1146
+ },
+ {
+  "slug": "neuroblastoma-gd2-ganglioside-directed-depleters",
+  "area": "oncology",
+  "disease": "neuroblastoma",
+  "mondo_id": "MONDO:0005072",
+  "mechanism_key": "GD2 ganglioside|depleter",
+  "mechanism": "GD2 ganglioside-directed depleters",
+  "class_programs": 2,
+  "class_share": 0.667,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "anti-gd2 monoclonal antibody 3f8",
+   "naxitamab"
+  ],
+  "furthest_phase": 4,
+  "order": 1147
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-adora2a-antagonists",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "ADORA2A|antagonist",
+  "mechanism": "ADORA2A antagonists",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "ciforadenant",
+   "imaradenant"
+  ],
+  "furthest_phase": 2,
+  "order": 1148
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-anti-cd274-antibodies",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "CD274|binder_neutralizer",
+  "mechanism": "anti-CD274 antibodies",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "atezolizumab",
+   "durvalumab"
+  ],
+  "furthest_phase": 4,
+  "order": 1149
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-anti-egfr-antibodies",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "EGFR|binder_neutralizer",
+  "mechanism": "anti-EGFR antibodies",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "imgatuzumab",
+   "nimotuzumab"
+  ],
+  "furthest_phase": 2,
+  "order": 1150
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-anti-kdr-vegfr-antibodies",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "KDR (VEGFR)|binder_neutralizer",
+  "mechanism": "anti-KDR (VEGFR) antibodies",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "antibody",
+   "protein"
+  ],
+  "members": [
+   "pegdinetanib",
+   "ramucirumab"
+  ],
+  "furthest_phase": 4,
+  "order": 1151
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-anti-lag3-antibodies",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "LAG3|binder_neutralizer",
+  "mechanism": "anti-LAG3 antibodies",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "favezelimab",
+   "relatlimab"
+  ],
+  "furthest_phase": 3,
+  "order": 1152
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-anti-met-antibodies",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "MET|binder_neutralizer",
+  "mechanism": "anti-MET antibodies",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "emibetuzumab",
+   "onartuzumab"
+  ],
+  "furthest_phase": 3,
+  "order": 1153
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-anti-pdgfra-antibodies",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "PDGFRA|binder_neutralizer",
+  "mechanism": "anti-PDGFRA antibodies",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "olaratumab",
+   "tovetumab"
+  ],
+  "furthest_phase": 2,
+  "order": 1154
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-anti-tigit-antibodies",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "TIGIT|binder_neutralizer",
+  "mechanism": "anti-TIGIT antibodies",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "tiragolumab",
+   "vibostolimab"
+  ],
+  "furthest_phase": 3,
+  "order": 1155
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-atr-inhibitors",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "ATR|inhibitor",
+  "mechanism": "ATR inhibitors",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "camonsertib",
+   "ceralasertib"
+  ],
+  "furthest_phase": 3,
+  "order": 1156
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-kdr-vegfr-inhibitors",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "KDR (VEGFR)|inhibitor",
+  "mechanism": "KDR (VEGFR) inhibitors",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "fruquintinib",
+   "rivoceranib"
+  ],
+  "furthest_phase": 3,
+  "order": 1157
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-map2k1-2-inhibitors",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "MAP2K1/2|inhibitor",
+  "mechanism": "MAP2K1/2 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "binimetinib",
+   "trametinib"
+  ],
+  "furthest_phase": 4,
+  "order": 1158
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-mtor-inhibitors",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "MTOR|inhibitor",
+  "mechanism": "MTOR inhibitors",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "ridaforolimus",
+   "vistusertib"
+  ],
+  "furthest_phase": 2,
+  "order": 1159
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-pi3k-pan-inhibitors",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "PI3K (pan)|inhibitor",
+  "mechanism": "PI3K (pan) inhibitors",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "buparlisib",
+   "pictilisib"
+  ],
+  "furthest_phase": 2,
+  "order": 1160
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-tacstd2-directed-depleters",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "TACSTD2|depleter",
+  "mechanism": "TACSTD2-directed depleters",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "ADC"
+  ],
+  "members": [
+   "datopotamab deruxtecan",
+   "sacituzumab govitecan"
+  ],
+  "furthest_phase": 4,
+  "order": 1161
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-tnfrsf10b-agonists",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "TNFRSF10B|agonist",
+  "mechanism": "TNFRSF10B agonists",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "conatumumab",
+   "tigatuzumab"
+  ],
+  "furthest_phase": 2,
+  "order": 1162
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-top1-inhibitors",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "TOP1|inhibitor",
+  "mechanism": "TOP1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "belotecan",
+   "davamotecan pegadexamer"
+  ],
+  "furthest_phase": 2,
+  "order": 1163
+ },
+ {
+  "slug": "obesity-disorder-gcgr-glp1r-agonists",
+  "area": "metabolic",
+  "disease": "obesity disorder",
+  "mondo_id": "MONDO:0011122",
+  "mechanism_key": "GCGR/GLP1R|agonist",
+  "mechanism": "GCGR/GLP1R agonists",
+  "class_programs": 2,
+  "class_share": 0.077,
+  "modality_groups": [
+   "peptide"
+  ],
+  "members": [
+   "cotadutide",
+   "efinopegdutide"
+  ],
+  "furthest_phase": 2,
+  "order": 1164
+ },
+ {
+  "slug": "obesity-disorder-glp1r-agonists",
+  "area": "metabolic",
+  "disease": "obesity disorder",
+  "mondo_id": "MONDO:0011122",
+  "mechanism_key": "GLP1R|agonist",
+  "mechanism": "GLP1R agonists",
+  "class_programs": 2,
+  "class_share": 0.077,
+  "modality_groups": [
+   "peptide"
+  ],
+  "members": [
+   "efpeglenatide",
+   "semaglutide"
+  ],
+  "furthest_phase": 4,
+  "order": 1165
+ },
+ {
+  "slug": "obesity-disorder-hrh3-antagonists",
+  "area": "metabolic",
+  "disease": "obesity disorder",
+  "mondo_id": "MONDO:0011122",
+  "mechanism_key": "HRH3|antagonist",
+  "mechanism": "HRH3 antagonists",
+  "class_programs": 2,
+  "class_share": 0.077,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "HPP404",
+   "SCH 497079"
+  ],
+  "furthest_phase": 2,
+  "order": 1166
+ },
+ {
+  "slug": "open-angle-glaucoma-adora2a-agonists",
+  "area": "ophthalmology",
+  "disease": "open-angle glaucoma",
+  "mondo_id": "MONDO:0005338",
+  "mechanism_key": "ADORA2A|agonist",
+  "mechanism": "ADORA2A agonists",
+  "class_programs": 2,
+  "class_share": 0.074,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "OPA-6566",
+   "evodenoson"
+  ],
+  "furthest_phase": 2,
+  "order": 1167
+ },
+ {
+  "slug": "osteoarthritis-anti-ngf-antibodies",
+  "area": "other",
+  "disease": "osteoarthritis",
+  "mondo_id": "MONDO:0005178",
+  "mechanism_key": "NGF|binder_neutralizer",
+  "mechanism": "anti-NGF antibodies",
+  "class_programs": 2,
+  "class_share": 0.031,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "fasinumab",
+   "fulranumab"
+  ],
+  "furthest_phase": 3,
+  "order": 1168
+ },
+ {
+  "slug": "osteoarthritis-oprd1-agonists",
+  "area": "other",
+  "disease": "osteoarthritis",
+  "mondo_id": "MONDO:0005178",
+  "mechanism_key": "OPRD1|agonist",
+  "mechanism": "OPRD1 agonists",
+  "class_programs": 2,
+  "class_share": 0.031,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "adl-5747",
+   "adl-5859"
+  ],
+  "furthest_phase": 2,
+  "order": 1169
+ },
+ {
+  "slug": "osteoarthritis-ptgs1-ptgs2-inhibitors",
+  "area": "other",
+  "disease": "osteoarthritis",
+  "mondo_id": "MONDO:0005178",
+  "mechanism_key": "PTGS1/PTGS2|inhibitor",
+  "mechanism": "PTGS1/PTGS2 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.031,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "diclofenac etalhyaluronate",
+   "ibuprofen trelamine"
+  ],
+  "furthest_phase": 3,
+  "order": 1170
+ },
+ {
+  "slug": "ovarian-cancer-akt1-akt2-akt3-inhibitors",
+  "area": "oncology",
+  "disease": "ovarian cancer",
+  "mondo_id": "MONDO:0008170",
+  "mechanism_key": "AKT1/AKT2/AKT3|inhibitor",
+  "mechanism": "AKT1/AKT2/AKT3 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.034,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "afuresertib",
+   "triciribine"
+  ],
+  "furthest_phase": 2,
+  "order": 1171
+ },
+ {
+  "slug": "ovarian-cancer-folr1-directed-depleters",
+  "area": "oncology",
+  "disease": "ovarian cancer",
+  "mondo_id": "MONDO:0008170",
+  "mechanism_key": "FOLR1|depleter",
+  "mechanism": "FOLR1-directed depleters",
+  "class_programs": 2,
+  "class_share": 0.034,
+  "modality_groups": [
+   "ADC",
+   "small molecule"
+  ],
+  "members": [
+   "mirvetuximab soravtansine",
+   "vintafolide"
+  ],
+  "furthest_phase": 4,
+  "order": 1172
+ },
+ {
+  "slug": "ovarian-cancer-top1-inhibitors",
+  "area": "oncology",
+  "disease": "ovarian cancer",
+  "mondo_id": "MONDO:0008170",
+  "mechanism_key": "TOP1|inhibitor",
+  "mechanism": "TOP1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.034,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "davamotecan pegadexamer",
+   "etirinotecan pegol"
+  ],
+  "furthest_phase": 2,
+  "order": 1173
+ },
+ {
+  "slug": "overactive-bladder-adrb3-agonists",
+  "area": "urology",
+  "disease": "overactive bladder",
+  "mondo_id": "MONDO:0006624",
+  "mechanism_key": "ADRB3|agonist",
+  "mechanism": "ADRB3 agonists",
+  "class_programs": 2,
+  "class_share": 0.182,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "ritobegron",
+   "vibegron"
+  ],
+  "furthest_phase": 4,
+  "order": 1174
+ },
+ {
+  "slug": "overactive-bladder-ptger1-antagonists",
+  "area": "urology",
+  "disease": "overactive bladder",
+  "mondo_id": "MONDO:0006624",
+  "mechanism_key": "PTGER1|antagonist",
+  "mechanism": "PTGER1 antagonists",
+  "class_programs": 2,
+  "class_share": 0.182,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "ONO-8577",
+   "ono-8539"
+  ],
+  "furthest_phase": 2,
+  "order": 1175
+ },
+ {
+  "slug": "palmoplantar-pustulosis-anti-il1rl2-antibodies",
+  "area": "autoimmune",
+  "disease": "palmoplantar pustulosis",
+  "mondo_id": "MONDO:0015597",
+  "mechanism_key": "IL1RL2|binder_neutralizer",
+  "mechanism": "anti-IL1RL2 antibodies",
+  "class_programs": 2,
+  "class_share": 0.4,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "imsidolimab",
+   "spesolimab"
+  ],
+  "furthest_phase": 2,
+  "order": 1176
+ },
+ {
+  "slug": "parkinson-disease-anti-snca-antibodies",
+  "area": "neurology",
+  "disease": "Parkinson disease",
+  "mondo_id": "MONDO:0005180",
+  "mechanism_key": "SNCA|binder_neutralizer",
+  "mechanism": "anti-SNCA antibodies",
+  "class_programs": 2,
+  "class_share": 0.049,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "cinpanemab",
+   "prasinezumab"
+  ],
+  "furthest_phase": 3,
+  "order": 1177
+ },
+ {
+  "slug": "parkinson-disease-comt-inhibitors",
+  "area": "neurology",
+  "disease": "Parkinson disease",
+  "mondo_id": "MONDO:0005180",
+  "mechanism_key": "COMT|inhibitor",
+  "mechanism": "COMT inhibitors",
+  "class_programs": 2,
+  "class_share": 0.049,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "ODM-104",
+   "opicapone"
+  ],
+  "furthest_phase": 4,
+  "order": 1178
+ },
+ {
+  "slug": "parkinson-disease-th-gch1-ddc-gene-therapy",
+  "area": "neurology",
+  "disease": "Parkinson disease",
+  "mondo_id": "MONDO:0005180",
+  "mechanism_key": "TH/GCH1/DDC|gene_expression_increase",
+  "mechanism": "TH/GCH1/DDC gene therapy",
+  "class_programs": 2,
+  "class_share": 0.049,
+  "modality_groups": [
+   "gene therapy"
+  ],
+  "members": [
+   "OXB-102",
+   "ProSavin"
+  ],
+  "furthest_phase": 2,
+  "order": 1179
+ },
+ {
+  "slug": "paroxysmal-nocturnal-hemoglobinuria-cfd-inhibitors",
+  "area": "hematology",
+  "disease": "paroxysmal nocturnal hemoglobinuria",
+  "mondo_id": "MONDO:0100244",
+  "mechanism_key": "CFD|inhibitor",
+  "mechanism": "CFD inhibitors",
+  "class_programs": 2,
+  "class_share": 0.222,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "danicopan",
+   "vemircopan"
+  ],
+  "furthest_phase": 4,
+  "order": 1180
+ },
+ {
+  "slug": "phenylketonuria-phenylalanine-enzymatic-degradation",
+  "area": "metabolic",
+  "disease": "phenylketonuria",
+  "mondo_id": "MONDO:0009861",
+  "mechanism_key": "phenylalanine (enzymatic degradation)|other",
+  "mechanism": "phenylalanine (enzymatic degradation)",
+  "class_programs": 2,
+  "class_share": 1.0,
+  "modality_groups": [
+   "other",
+   "protein"
+  ],
+  "members": [
+   "escherichia coli strain synb1618",
+   "pegvaliase"
+  ],
+  "furthest_phase": 4,
+  "order": 1181
+ },
+ {
+  "slug": "plasma-cell-myeloma-anti-pdcd1-antibodies",
+  "area": "oncology",
+  "disease": "plasma cell myeloma",
+  "mondo_id": "MONDO:0009693",
+  "mechanism_key": "PDCD1|binder_neutralizer",
+  "mechanism": "anti-PDCD1 antibodies",
+  "class_programs": 2,
+  "class_share": 0.025,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "cemiplimab",
+   "dostarlimab"
+  ],
+  "furthest_phase": 2,
+  "order": 1182
+ },
+ {
+  "slug": "plasma-cell-myeloma-crbn-degrader",
+  "area": "oncology",
+  "disease": "plasma cell myeloma",
+  "mondo_id": "MONDO:0009693",
+  "mechanism_key": "CRBN|degrader",
+  "mechanism": "CRBN degrader",
+  "class_programs": 2,
+  "class_share": 0.025,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "iberdomide",
+   "pomalidomide"
+  ],
+  "furthest_phase": 4,
+  "order": 1183
+ },
+ {
+  "slug": "plasma-cell-myeloma-cxcr4-antagonists",
+  "area": "oncology",
+  "disease": "plasma cell myeloma",
+  "mondo_id": "MONDO:0009693",
+  "mechanism_key": "CXCR4|antagonist",
+  "mechanism": "CXCR4 antagonists",
+  "class_programs": 2,
+  "class_share": 0.025,
+  "modality_groups": [
+   "peptide",
+   "small molecule"
+  ],
+  "members": [
+   "burixafor",
+   "motixafortide"
+  ],
+  "furthest_phase": 4,
+  "order": 1184
+ },
+ {
+  "slug": "plasma-cell-myeloma-dna-alkylating-agent",
+  "area": "oncology",
+  "disease": "plasma cell myeloma",
+  "mondo_id": "MONDO:0009693",
+  "mechanism_key": "DNA (alkylating agent)|other",
+  "mechanism": "DNA (alkylating agent)",
+  "class_programs": 2,
+  "class_share": 0.025,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "evofosfamide",
+   "melphalan flufenamide"
+  ],
+  "furthest_phase": 4,
+  "order": 1185
+ },
+ {
+  "slug": "pneumonia-bacterial-pbp-beta-lactam-inhibitors",
+  "area": "infectious_disease",
+  "disease": "pneumonia",
+  "mondo_id": "MONDO:0005249",
+  "mechanism_key": "bacterial PBP (beta-lactam)|inhibitor",
+  "mechanism": "bacterial PBP (beta-lactam) inhibitors",
+  "class_programs": 2,
+  "class_share": 0.286,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "faropenem",
+   "sulopenem"
+  ],
+  "furthest_phase": 3,
+  "order": 1186
+ },
+ {
+  "slug": "postherpetic-neuralgia-cacna1b-blockers",
+  "area": "neurology",
+  "disease": "postherpetic neuralgia",
+  "mondo_id": "MONDO:0041052",
+  "mechanism_key": "CACNA1B|blocker",
+  "mechanism": "CACNA1B blockers",
+  "class_programs": 2,
+  "class_share": 0.095,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "cnv-2197944",
+   "z-160"
+  ],
+  "furthest_phase": 2,
+  "order": 1187
+ },
+ {
+  "slug": "postpartum-depression-gabr-pan-positive-modulators",
+  "area": "psychiatry",
+  "disease": "postpartum depression",
+  "mondo_id": "MONDO:0005929",
+  "mechanism_key": "GABR (pan)|positive_modulator",
+  "mechanism": "GABR (pan) positive modulators",
+  "class_programs": 2,
+  "class_share": 1.0,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "brexanolone",
+   "ganaxolone"
+  ],
+  "furthest_phase": 4,
+  "order": 1188
+ },
+ {
+  "slug": "primary-sclerosing-cholangitis-nr1h4-agonists",
+  "area": "gastroenterology",
+  "disease": "primary sclerosing cholangitis",
+  "mondo_id": "MONDO:0013433",
+  "mechanism_key": "NR1H4|agonist",
+  "mechanism": "NR1H4 agonists",
+  "class_programs": 2,
+  "class_share": 0.222,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "cilofexor",
+   "obeticholic acid"
+  ],
+  "furthest_phase": 3,
+  "order": 1189
+ },
+ {
+  "slug": "progressive-supranuclear-palsy-anti-mapt-antibodies",
+  "area": "neurology",
+  "disease": "progressive supranuclear palsy",
+  "mondo_id": "MONDO:0019037",
+  "mechanism_key": "MAPT|binder_neutralizer",
+  "mechanism": "anti-MAPT antibodies",
+  "class_programs": 2,
+  "class_share": 0.5,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "gosuranemab",
+   "tilavonemab"
+  ],
+  "furthest_phase": 2,
+  "order": 1190
+ },
+ {
+  "slug": "prostate-cancer-akt1-akt2-akt3-inhibitors",
+  "area": "oncology",
+  "disease": "prostate cancer",
+  "mondo_id": "MONDO:0008315",
+  "mechanism_key": "AKT1/AKT2/AKT3|inhibitor",
+  "mechanism": "AKT1/AKT2/AKT3 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.022,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "afuresertib",
+   "ipatasertib"
+  ],
+  "furthest_phase": 3,
+  "order": 1191
+ },
+ {
+  "slug": "prostate-cancer-gnrhr-antagonists",
+  "area": "oncology",
+  "disease": "prostate cancer",
+  "mondo_id": "MONDO:0008315",
+  "mechanism_key": "GNRHR|antagonist",
+  "mechanism": "GNRHR antagonists",
+  "class_programs": 2,
+  "class_share": 0.022,
+  "modality_groups": [
+   "peptide",
+   "small molecule"
+  ],
+  "members": [
+   "ozarelix",
+   "relugolix"
+  ],
+  "furthest_phase": 4,
+  "order": 1192
+ },
+ {
+  "slug": "psoriasis-egfr-inhibitors",
+  "area": "autoimmune",
+  "disease": "psoriasis",
+  "mondo_id": "MONDO:0005083",
+  "mechanism_key": "EGFR|inhibitor",
+  "mechanism": "EGFR inhibitors",
+  "class_programs": 2,
+  "class_share": 0.024,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "CD10367",
+   "icotinib"
+  ],
+  "furthest_phase": 2,
+  "order": 1193
+ },
+ {
+  "slug": "psoriasis-hrh4-antagonists",
+  "area": "autoimmune",
+  "disease": "psoriasis",
+  "mondo_id": "MONDO:0005083",
+  "mechanism_key": "HRH4|antagonist",
+  "mechanism": "HRH4 antagonists",
+  "class_programs": 2,
+  "class_share": 0.024,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "adriforant",
+   "toreforant"
+  ],
+  "furthest_phase": 2,
+  "order": 1194
+ },
+ {
+  "slug": "psoriasis-jak-pan-inhibitors",
+  "area": "autoimmune",
+  "disease": "psoriasis",
+  "mondo_id": "MONDO:0005083",
+  "mechanism_key": "JAK (pan)|inhibitor",
+  "mechanism": "JAK (pan) inhibitors",
+  "class_programs": 2,
+  "class_share": 0.024,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "peficitinib",
+   "tofacitinib"
+  ],
+  "furthest_phase": 3,
+  "order": 1195
+ },
+ {
+  "slug": "psoriasis-tyk2-inhibitors",
+  "area": "autoimmune",
+  "disease": "psoriasis",
+  "mondo_id": "MONDO:0005083",
+  "mechanism_key": "TYK2|inhibitor",
+  "mechanism": "TYK2 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.024,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "deucravacitinib",
+   "ropsacitinib"
+  ],
+  "furthest_phase": 4,
+  "order": 1196
+ },
+ {
+  "slug": "psoriasis-vdr-agonists",
+  "area": "autoimmune",
+  "disease": "psoriasis",
+  "mondo_id": "MONDO:0005083",
+  "mechanism_key": "VDR|agonist",
+  "mechanism": "VDR agonists",
+  "class_programs": 2,
+  "class_share": 0.024,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "COL-121",
+   "maxacalcitol"
+  ],
+  "furthest_phase": 3,
+  "order": 1197
+ },
+ {
+  "slug": "renal-cell-carcinoma-anti-pdcd1-antibodies",
+  "area": "oncology",
+  "disease": "renal cell carcinoma",
+  "mondo_id": "MONDO:0005086",
+  "mechanism_key": "PDCD1|binder_neutralizer",
+  "mechanism": "anti-PDCD1 antibodies",
+  "class_programs": 2,
+  "class_share": 0.062,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "cemiplimab",
+   "nivolumab"
+  ],
+  "furthest_phase": 4,
+  "order": 1198
+ },
+ {
+  "slug": "renal-cell-carcinoma-epas1-inhibitors",
+  "area": "oncology",
+  "disease": "renal cell carcinoma",
+  "mondo_id": "MONDO:0005086",
+  "mechanism_key": "EPAS1|inhibitor",
+  "mechanism": "EPAS1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.062,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "belzutifan",
+   "pt-2385"
+  ],
+  "furthest_phase": 4,
+  "order": 1199
+ },
+ {
+  "slug": "renal-cell-carcinoma-top1-inhibitors",
+  "area": "oncology",
+  "disease": "renal cell carcinoma",
+  "mondo_id": "MONDO:0005086",
+  "mechanism_key": "TOP1|inhibitor",
+  "mechanism": "TOP1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.062,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "davamotecan pegadexamer",
+   "tlc-388"
+  ],
+  "furthest_phase": 2,
+  "order": 1200
+ },
+ {
+  "slug": "rheumatoid-arthritis-anti-il17a-antibodies",
+  "area": "autoimmune",
+  "disease": "rheumatoid arthritis",
+  "mondo_id": "MONDO:0008383",
+  "mechanism_key": "IL17A|binder_neutralizer",
+  "mechanism": "anti-IL17A antibodies",
+  "class_programs": 2,
+  "class_share": 0.019,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "CNTO 6785",
+   "ixekizumab"
+  ],
+  "furthest_phase": 2,
+  "order": 1201
+ },
+ {
+  "slug": "rheumatoid-arthritis-anti-il20-antibodies",
+  "area": "autoimmune",
+  "disease": "rheumatoid arthritis",
+  "mondo_id": "MONDO:0008383",
+  "mechanism_key": "IL20|binder_neutralizer",
+  "mechanism": "anti-IL20 antibodies",
+  "class_programs": 2,
+  "class_share": 0.019,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "NNC109-0012",
+   "fletikumab"
+  ],
+  "furthest_phase": 2,
+  "order": 1202
+ },
+ {
+  "slug": "rheumatoid-arthritis-anti-il6r-antibodies",
+  "area": "autoimmune",
+  "disease": "rheumatoid arthritis",
+  "mondo_id": "MONDO:0008383",
+  "mechanism_key": "IL6R|binder_neutralizer",
+  "mechanism": "anti-IL6R antibodies",
+  "class_programs": 2,
+  "class_share": 0.019,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "levilimab",
+   "vobarilizumab"
+  ],
+  "furthest_phase": 3,
+  "order": 1203
+ },
+ {
+  "slug": "rheumatoid-arthritis-anti-tnf-antibodies",
+  "area": "autoimmune",
+  "disease": "rheumatoid arthritis",
+  "mondo_id": "MONDO:0008383",
+  "mechanism_key": "TNF|binder_neutralizer",
+  "mechanism": "anti-TNF antibodies",
+  "class_programs": 2,
+  "class_share": 0.019,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "ozoralizumab",
+   "placulumab"
+  ],
+  "furthest_phase": 2,
+  "order": 1204
+ },
+ {
+  "slug": "rheumatoid-arthritis-ccr1-antagonists",
+  "area": "autoimmune",
+  "disease": "rheumatoid arthritis",
+  "mondo_id": "MONDO:0008383",
+  "mechanism_key": "CCR1|antagonist",
+  "mechanism": "CCR1 antagonists",
+  "class_programs": 2,
+  "class_share": 0.019,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "bms-817399",
+   "ccx-354"
+  ],
+  "furthest_phase": 2,
+  "order": 1205
+ },
+ {
+  "slug": "rheumatoid-arthritis-ms4a1-directed-depleters",
+  "area": "autoimmune",
+  "disease": "rheumatoid arthritis",
+  "mondo_id": "MONDO:0008383",
+  "mechanism_key": "MS4A1|depleter",
+  "mechanism": "MS4A1-directed depleters",
+  "class_programs": 2,
+  "class_share": 0.019,
+  "modality_groups": [
+   "antibody",
+   "protein"
+  ],
+  "members": [
+   "SBI-087",
+   "tru-015"
+  ],
+  "furthest_phase": 2,
+  "order": 1206
+ },
+ {
+  "slug": "rheumatoid-arthritis-pde4-inhibitors",
+  "area": "autoimmune",
+  "disease": "rheumatoid arthritis",
+  "mondo_id": "MONDO:0008383",
+  "mechanism_key": "PDE4|inhibitor",
+  "mechanism": "PDE4 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.019,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "apremilast",
+   "revamilast"
+  ],
+  "furthest_phase": 2,
+  "order": 1207
+ },
+ {
+  "slug": "richter-transformation-btk-inhibitors",
+  "area": "oncology",
+  "disease": "Richter transformation",
+  "mondo_id": "MONDO:0002083",
+  "mechanism_key": "BTK|inhibitor",
+  "mechanism": "BTK inhibitors",
+  "class_programs": 2,
+  "class_share": 0.5,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "acalabrutinib",
+   "ibrutinib"
+  ],
+  "furthest_phase": 2,
+  "order": 1208
+ },
+ {
+  "slug": "schizophrenia-grm2-positive-modulators",
+  "area": "psychiatry",
+  "disease": "schizophrenia",
+  "mondo_id": "MONDO:0005090",
+  "mechanism_key": "GRM2|positive_modulator",
+  "mechanism": "GRM2 positive modulators",
+  "class_programs": 2,
+  "class_share": 0.044,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "azd-8529",
+   "jnj-40411813"
+  ],
+  "furthest_phase": 2,
+  "order": 1209
+ },
+ {
+  "slug": "schizophrenia-hrh3-antagonists",
+  "area": "psychiatry",
+  "disease": "schizophrenia",
+  "mondo_id": "MONDO:0005090",
+  "mechanism_key": "HRH3|antagonist",
+  "mechanism": "HRH3 antagonists",
+  "class_programs": 2,
+  "class_share": 0.044,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "abt-288",
+   "gsk-239512"
+  ],
+  "furthest_phase": 2,
+  "order": 1210
+ },
+ {
+  "slug": "short-bowel-syndrome-glp2r-agonists",
+  "area": "gastroenterology",
+  "disease": "short bowel syndrome",
+  "mondo_id": "MONDO:0015183",
+  "mechanism_key": "GLP2R|agonist",
+  "mechanism": "GLP2R agonists",
+  "class_programs": 2,
+  "class_share": 0.667,
+  "modality_groups": [
+   "peptide"
+  ],
+  "members": [
+   "apraglutide",
+   "glepaglutide"
+  ],
+  "furthest_phase": 3,
+  "order": 1211
+ },
+ {
+  "slug": "sickle-cell-disease-hbb-replacement-gene-therapy",
+  "area": "hematology",
+  "disease": "sickle cell disease",
+  "mondo_id": "MONDO:0011382",
+  "mechanism_key": "HBB|replacement",
+  "mechanism": "HBB replacement / gene therapy",
+  "class_programs": 2,
+  "class_share": 0.105,
+  "modality_groups": [
+   "gene therapy"
+  ],
+  "members": [
+   "betibeglogene autotemcel",
+   "lovotibeglogene autotemcel"
+  ],
+  "furthest_phase": 4,
+  "order": 1212
+ },
+ {
+  "slug": "skin-disease-caused-by-bacterial-infection-bacterial-50s-ribosome-oxazolidinone-inhibitors",
+  "area": "infectious_disease",
+  "disease": "skin disease caused by bacterial infection",
+  "mondo_id": "MONDO:0024295",
+  "mechanism_key": "bacterial 50S ribosome (oxazolidinone)|inhibitor",
+  "mechanism": "bacterial 50S ribosome (oxazolidinone) inhibitors",
+  "class_programs": 2,
+  "class_share": 0.154,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "contezolid",
+   "contezolid acefosamil",
+   "tedizolid"
+  ],
+  "furthest_phase": 4,
+  "order": 1213
+ },
+ {
+  "slug": "skin-disease-caused-by-bacterial-infection-bacterial-50s-ribosome-streptogramin-inhibitors",
+  "area": "infectious_disease",
+  "disease": "skin disease caused by bacterial infection",
+  "mondo_id": "MONDO:0024295",
+  "mechanism_key": "bacterial 50S ribosome (streptogramin)|inhibitor",
+  "mechanism": "bacterial 50S ribosome (streptogramin) inhibitors",
+  "class_programs": 2,
+  "class_share": 0.154,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "flopristin",
+   "linopristin"
+  ],
+  "furthest_phase": 2,
+  "order": 1214
+ },
+ {
+  "slug": "small-cell-lung-carcinoma-anti-ctla4-antibodies",
+  "area": "oncology",
+  "disease": "small cell lung carcinoma",
+  "mondo_id": "MONDO:0008433",
+  "mechanism_key": "CTLA4|binder_neutralizer",
+  "mechanism": "anti-CTLA4 antibodies",
+  "class_programs": 2,
+  "class_share": 0.051,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "ipilimumab",
+   "tremelimumab"
+  ],
+  "furthest_phase": 3,
+  "order": 1215
+ },
+ {
+  "slug": "small-cell-lung-carcinoma-anti-igf1r-antibodies",
+  "area": "oncology",
+  "disease": "small cell lung carcinoma",
+  "mondo_id": "MONDO:0008433",
+  "mechanism_key": "IGF1R|binder_neutralizer",
+  "mechanism": "anti-IGF1R antibodies",
+  "class_programs": 2,
+  "class_share": 0.051,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "figitumumab",
+   "ganitumab"
+  ],
+  "furthest_phase": 2,
+  "order": 1216
+ },
+ {
+  "slug": "small-cell-lung-carcinoma-anti-pdcd1-antibodies",
+  "area": "oncology",
+  "disease": "small cell lung carcinoma",
+  "mondo_id": "MONDO:0008433",
+  "mechanism_key": "PDCD1|binder_neutralizer",
+  "mechanism": "anti-PDCD1 antibodies",
+  "class_programs": 2,
+  "class_share": 0.051,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "camrelizumab",
+   "toripalimab"
+  ],
+  "furthest_phase": 3,
+  "order": 1217
+ },
+ {
+  "slug": "small-cell-lung-carcinoma-vegfr-multikinase-inhibitors",
+  "area": "oncology",
+  "disease": "small cell lung carcinoma",
+  "mondo_id": "MONDO:0008433",
+  "mechanism_key": "VEGFR multikinase|inhibitor",
+  "mechanism": "VEGFR multikinase inhibitors",
+  "class_programs": 2,
+  "class_share": 0.051,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "catequentinib",
+   "vorolanib"
+  ],
+  "furthest_phase": 3,
+  "order": 1218
+ },
+ {
+  "slug": "soft-tissue-sarcoma-top2a-inhibitors",
+  "area": "oncology",
+  "disease": "soft tissue sarcoma",
+  "mondo_id": "MONDO:0018078",
+  "mechanism_key": "TOP2A|inhibitor",
+  "mechanism": "TOP2A inhibitors",
+  "class_programs": 2,
+  "class_share": 0.2,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "aldoxorubicin",
+   "camsirubicin"
+  ],
+  "furthest_phase": 3,
+  "order": 1219
+ },
+ {
+  "slug": "spinal-muscular-atrophy-smn2-gene-therapy",
+  "area": "neurology",
+  "disease": "spinal muscular atrophy",
+  "mondo_id": "MONDO:0001516",
+  "mechanism_key": "SMN2|gene_expression_increase",
+  "mechanism": "SMN2 gene therapy",
+  "class_programs": 2,
+  "class_share": 0.286,
+  "modality_groups": [
+   "oligo",
+   "small molecule"
+  ],
+  "members": [
+   "nusinersen",
+   "risdiplam"
+  ],
+  "furthest_phase": 4,
+  "order": 1220
+ },
+ {
+  "slug": "spondyloarthropathy-jak1-inhibitors",
+  "area": "autoimmune",
+  "disease": "spondyloarthropathy",
+  "mondo_id": "MONDO:0005095",
+  "mechanism_key": "JAK1|inhibitor",
+  "mechanism": "JAK1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.25,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "filgotinib",
+   "upadacitinib"
+  ],
+  "furthest_phase": 4,
+  "order": 1221
+ },
+ {
+  "slug": "staphylococcus-aureus-infection-s-aureus-peptidoglycan-lysin",
+  "area": "infectious_disease",
+  "disease": "staphylococcus aureus infection",
+  "mondo_id": "MONDO:0005545",
+  "mechanism_key": "S. aureus peptidoglycan (lysin)|other",
+  "mechanism": "S. aureus peptidoglycan (lysin)",
+  "class_programs": 2,
+  "class_share": 0.5,
+  "modality_groups": [
+   "protein"
+  ],
+  "members": [
+   "exebacase",
+   "tonabacase"
+  ],
+  "furthest_phase": 3,
+  "order": 1222
+ },
+ {
+  "slug": "sweat-gland-disorder-chrm1-chrm2-chrm3-chrm4-chrm5-antagonists",
+  "area": "other",
+  "disease": "sweat gland disorder",
+  "mondo_id": "MONDO:0006615",
+  "mechanism_key": "CHRM1;CHRM2;CHRM3;CHRM4;CHRM5|antagonist",
+  "mechanism": "CHRM1;CHRM2;CHRM3;CHRM4;CHRM5 antagonists",
+  "class_programs": 2,
+  "class_share": 0.4,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "WL8713",
+   "sofpironium"
+  ],
+  "furthest_phase": 4,
+  "order": 1223
+ },
+ {
+  "slug": "systemic-lupus-erythematosus-jak1-inhibitors",
+  "area": "autoimmune",
+  "disease": "systemic lupus erythematosus",
+  "mondo_id": "MONDO:0007915",
+  "mechanism_key": "JAK1|inhibitor",
+  "mechanism": "JAK1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.056,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "solcitinib",
+   "upadacitinib"
+  ],
+  "furthest_phase": 3,
+  "order": 1224
+ },
+ {
+  "slug": "tinea-unguium-fungal-cyp51-azole-inhibitors",
+  "area": "infectious_disease",
+  "disease": "tinea unguium",
+  "mondo_id": "MONDO:0001628",
+  "mechanism_key": "fungal CYP51 (azole)|inhibitor",
+  "mechanism": "fungal CYP51 (azole) inhibitors",
+  "class_programs": 2,
+  "class_share": 0.25,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "luliconazole",
+   "oteseconazole"
+  ],
+  "furthest_phase": 3,
+  "order": 1225
+ },
+ {
+  "slug": "type-1-diabetes-mellitus-cxcr1-cxcr2-negative-modulators",
+  "area": "endocrine",
+  "disease": "type 1 diabetes mellitus",
+  "mondo_id": "MONDO:0005147",
+  "mechanism_key": "CXCR1/CXCR2|negative_modulator",
+  "mechanism": "CXCR1/CXCR2 negative modulators",
+  "class_programs": 2,
+  "class_share": 0.065,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "ladarixin",
+   "reparixin"
+  ],
+  "furthest_phase": 3,
+  "order": 1226
+ },
+ {
+  "slug": "type-1-diabetes-mellitus-insr-agonists",
+  "area": "endocrine",
+  "disease": "type 1 diabetes mellitus",
+  "mondo_id": "MONDO:0005147",
+  "mechanism_key": "INSR|agonist",
+  "mechanism": "INSR agonists",
+  "class_programs": 2,
+  "class_share": 0.065,
+  "modality_groups": [
+   "protein"
+  ],
+  "members": [
+   "insulin degludec",
+   "insulin peglispro"
+  ],
+  "furthest_phase": 4,
+  "order": 1227
+ },
+ {
+  "slug": "type-2-diabetes-mellitus-ffar1-agonists",
+  "area": "endocrine",
+  "disease": "type 2 diabetes mellitus",
+  "mondo_id": "MONDO:0005148",
+  "mechanism_key": "FFAR1|agonist",
+  "mechanism": "FFAR1 agonists",
+  "class_programs": 2,
+  "class_share": 0.016,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "JTT-851",
+   "fasiglifam"
+  ],
+  "furthest_phase": 3,
+  "order": 1228
+ },
+ {
+  "slug": "type-2-diabetes-mellitus-mpc1-mpc2-inhibitors",
+  "area": "endocrine",
+  "disease": "type 2 diabetes mellitus",
+  "mondo_id": "MONDO:0005148",
+  "mechanism_key": "MPC1/MPC2|inhibitor",
+  "mechanism": "MPC1/MPC2 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.016,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "azemiglitazone",
+   "mitoglitazone"
+  ],
+  "furthest_phase": 2,
+  "order": 1229
+ },
+ {
+  "slug": "type-2-diabetes-mellitus-sglt1-2-inhibitors",
+  "area": "endocrine",
+  "disease": "type 2 diabetes mellitus",
+  "mondo_id": "MONDO:0005148",
+  "mechanism_key": "SGLT1/2|inhibitor",
+  "mechanism": "SGLT1/2 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.016,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "licogliflozin",
+   "sotagliflozin"
+  ],
+  "furthest_phase": 4,
+  "order": 1230
+ },
+ {
+  "slug": "ulcerative-colitis-anti-il13-antibodies",
+  "area": "autoimmune",
+  "disease": "ulcerative colitis",
+  "mondo_id": "MONDO:0005101",
+  "mechanism_key": "IL13|binder_neutralizer",
+  "mechanism": "anti-IL13 antibodies",
+  "class_programs": 2,
+  "class_share": 0.029,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "anrukinzumab",
+   "tralokinumab"
+  ],
+  "furthest_phase": 2,
+  "order": 1231
+ },
+ {
+  "slug": "ulcerative-colitis-anti-il23a-antibodies",
+  "area": "autoimmune",
+  "disease": "ulcerative colitis",
+  "mondo_id": "MONDO:0005101",
+  "mechanism_key": "IL23A|binder_neutralizer",
+  "mechanism": "anti-IL23A antibodies",
+  "class_programs": 2,
+  "class_share": 0.029,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "brazikumab",
+   "mirikizumab"
+  ],
+  "furthest_phase": 4,
+  "order": 1232
+ },
+ {
+  "slug": "ulcerative-colitis-jak-pan-inhibitors",
+  "area": "autoimmune",
+  "disease": "ulcerative colitis",
+  "mondo_id": "MONDO:0005101",
+  "mechanism_key": "JAK (pan)|inhibitor",
+  "mechanism": "JAK (pan) inhibitors",
+  "class_programs": 2,
+  "class_share": 0.029,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "peficitinib",
+   "tofacitinib"
+  ],
+  "furthest_phase": 4,
+  "order": 1233
+ },
+ {
+  "slug": "urinary-bladder-cancer-anti-tigit-antibodies",
+  "area": "oncology",
+  "disease": "urinary bladder cancer",
+  "mondo_id": "MONDO:0001187",
+  "mechanism_key": "TIGIT|binder_neutralizer",
+  "mechanism": "anti-TIGIT antibodies",
+  "class_programs": 2,
+  "class_share": 0.091,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "tiragolumab",
+   "vibostolimab"
+  ],
+  "furthest_phase": 3,
+  "order": 1234
+ },
+ {
+  "slug": "urinary-tract-infection-bacterial-pbp-beta-lactam-inhibitors",
+  "area": "infectious_disease",
+  "disease": "urinary tract infection",
+  "mondo_id": "MONDO:0100338",
+  "mechanism_key": "bacterial PBP (beta-lactam)|inhibitor",
+  "mechanism": "bacterial PBP (beta-lactam) inhibitors",
+  "class_programs": 2,
+  "class_share": 0.143,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "cefiderocol",
+   "ceftolozane"
+  ],
+  "furthest_phase": 4,
+  "order": 1235
+ },
+ {
+  "slug": "urothelial-carcinoma-anti-pdcd1-antibodies",
+  "area": "oncology",
+  "disease": "urothelial carcinoma",
+  "mondo_id": "MONDO:0040679",
+  "mechanism_key": "PDCD1|binder_neutralizer",
+  "mechanism": "anti-PDCD1 antibodies",
+  "class_programs": 2,
+  "class_share": 0.08,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "tislelizumab",
+   "zimberelimab"
+  ],
+  "furthest_phase": 3,
+  "order": 1236
+ },
+ {
+  "slug": "urothelial-carcinoma-fgfr1-fgfr2-fgfr3-inhibitors",
+  "area": "oncology",
+  "disease": "urothelial carcinoma",
+  "mondo_id": "MONDO:0040679",
+  "mechanism_key": "FGFR1/FGFR2/FGFR3|inhibitor",
+  "mechanism": "FGFR1/FGFR2/FGFR3 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.08,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "derazantinib",
+   "pemigatinib"
+  ],
+  "furthest_phase": 2,
+  "order": 1237
+ },
+ {
+  "slug": "uterine-corpus-leiomyoma-gnrhr-antagonists",
+  "area": "other",
+  "disease": "uterine corpus leiomyoma",
+  "mondo_id": "MONDO:0007886",
+  "mechanism_key": "GNRHR|antagonist",
+  "mechanism": "GNRHR antagonists",
+  "class_programs": 2,
+  "class_share": 0.667,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "elagolix",
+   "relugolix"
+  ],
+  "furthest_phase": 4,
+  "order": 1238
+ },
+ {
+  "slug": "venous-thromboembolism-f10-inhibitors",
+  "area": "cardiovascular",
+  "disease": "venous thromboembolism",
+  "mondo_id": "MONDO:0005399",
+  "mechanism_key": "F10|inhibitor",
+  "mechanism": "F10 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.25,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "TeaRx",
+   "darexaban"
+  ],
+  "furthest_phase": 3,
+  "order": 1239
+ },
+ {
+  "slug": "von-hippel-lindau-disease-epas1-inhibitors",
+  "area": "oncology",
+  "disease": "von Hippel-Lindau disease",
+  "mondo_id": "MONDO:0008667",
+  "mechanism_key": "EPAS1|inhibitor",
+  "mechanism": "EPAS1 inhibitors",
+  "class_programs": 2,
+  "class_share": 1.0,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "belzutifan",
+   "pt-2385"
+  ],
+  "furthest_phase": 4,
+  "order": 1240
+ },
+ {
+  "slug": "waldenstrom-macroglobulinemia-btk-inhibitors",
+  "area": "oncology",
+  "disease": "Waldenstrom macroglobulinemia",
+  "mondo_id": "MONDO:0100280",
+  "mechanism_key": "BTK|inhibitor",
+  "mechanism": "BTK inhibitors",
+  "class_programs": 2,
+  "class_share": 0.25,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "acalabrutinib",
+   "orelabrutinib"
+  ],
+  "furthest_phase": 2,
+  "order": 1241
+ }
+]

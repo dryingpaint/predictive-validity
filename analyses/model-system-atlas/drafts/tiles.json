@@ -118,17 +118,19 @@
   "mondo_id": "MONDO:0005083",
   "mechanism_key": "PDE4|inhibitor",
   "mechanism": "PDE4 inhibitors",
-  "class_programs": 3,
-  "class_share": 0.036,
+  "class_programs": 5,
+  "class_share": 0.06,
   "modality_groups": [
    "small molecule"
   ],
   "members": [
    "DRM02",
    "crisaborole",
-   "leo-29102"
+   "leo-29102",
+   "mufemilast",
+   "orismilast"
   ],
-  "furthest_phase": 2,
+  "furthest_phase": 3,
   "order": 36
  },
  {
@@ -1686,12 +1688,14 @@
   "mondo_id": "MONDO:0005090",
   "mechanism_key": "CHRNA7|agonist",
   "mechanism": "CHRNA7 agonists",
-  "class_programs": 3,
-  "class_share": 0.067,
+  "class_programs": 5,
+  "class_share": 0.111,
   "modality_groups": [
    "small molecule"
   ],
   "members": [
+   "APN1125",
+   "aqw-051",
    "azd-0328",
    "bradanicline",
    "nelonicline"
@@ -2213,15 +2217,17 @@
   "mondo_id": "MONDO:0011996",
   "mechanism_key": "ABL1|inhibitor",
   "mechanism": "ABL1 inhibitors",
-  "class_programs": 3,
-  "class_share": 0.273,
+  "class_programs": 5,
+  "class_share": 0.455,
   "modality_groups": [
    "small molecule"
   ],
   "members": [
    "flumbatinib",
    "ponatinib",
-   "vamotinib"
+   "radotinib",
+   "vamotinib",
+   "vodobatinib"
   ],
   "furthest_phase": 4,
   "order": 136
@@ -2680,12 +2686,14 @@
   "mondo_id": "MONDO:0005152",
   "mechanism_key": "GHR|agonist",
   "mechanism": "GHR agonists",
-  "class_programs": 3,
-  "class_share": 0.5,
+  "class_programs": 5,
+  "class_share": 0.833,
   "modality_groups": [
    "protein"
   ],
   "members": [
+   "albusomatropin",
+   "efpegsomatropin",
    "somatrogon",
    "somatropin pegol",
    "somavaratan"
@@ -3923,5 +3931,86 @@
   ],
   "furthest_phase": 4,
   "order": 214
+ },
+ {
+  "slug": "alzheimer-disease-chrna7-agonists",
+  "area": "neurology",
+  "disease": "Alzheimer disease",
+  "mondo_id": "MONDO:0004975",
+  "mechanism_key": "CHRNA7|agonist",
+  "mechanism": "CHRNA7 agonists",
+  "class_programs": 3,
+  "class_share": 0.039,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "encenicline",
+   "nelonicline",
+   "ssr-180711"
+  ],
+  "furthest_phase": 3,
+  "order": 215
+ },
+ {
+  "slug": "breast-cancer-akt1-akt2-akt3-inhibitors",
+  "area": "oncology",
+  "disease": "breast cancer",
+  "mondo_id": "MONDO:0007254",
+  "mechanism_key": "AKT1/AKT2/AKT3|inhibitor",
+  "mechanism": "AKT1/AKT2/AKT3 inhibitors",
+  "class_programs": 3,
+  "class_share": 0.023,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "capivasertib",
+   "ipatasertib",
+   "triciribine"
+  ],
+  "furthest_phase": 4,
+  "order": 216
+ },
+ {
+  "slug": "colorectal-cancer-map2k1-2-inhibitors",
+  "area": "oncology",
+  "disease": "colorectal cancer",
+  "mondo_id": "MONDO:0005575",
+  "mechanism_key": "MAP2K1/2|inhibitor",
+  "mechanism": "MAP2K1/2 inhibitors",
+  "class_programs": 3,
+  "class_share": 0.031,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "binimetinib",
+   "cobimetinib",
+   "pimasertib"
+  ],
+  "furthest_phase": 3,
+  "order": 217
+ },
+ {
+  "slug": "melanoma-map2k1-2-inhibitors",
+  "area": "oncology",
+  "disease": "melanoma",
+  "mondo_id": "MONDO:0005105",
+  "mechanism_key": "MAP2K1/2|inhibitor",
+  "mechanism": "MAP2K1/2 inhibitors",
+  "class_programs": 4,
+  "class_share": 0.066,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "binimetinib",
+   "pimasertib",
+   "trametinib",
+   "tunlametinib"
+  ],
+  "furthest_phase": 4,
+  "order": 218
  }
 ]

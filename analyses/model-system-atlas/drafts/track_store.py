@@ -3,7 +3,8 @@
     .venv/bin/python analyses/model-system-atlas/drafts/track_store.py DRAFT.json [...] [--drafted-by TEXT]
 
 A draft is stored only if lint.py finds nothing but empty cells in it, every entry key is one the brief lists,
-and its (mondo_id, mechanism_key) is a tracked row of preclin.atlas_register. A track is one model system for
+and its (mondo_id, mechanism_key) is a row of preclin.atlas_register with at least MIN_STORED programs (the tracked
+tiles and the second tier, drafts/tiles_two.json). A track is one model system for
 one member drug by one route (model_id x drug x route); its drug is linked to the member's moiety through
 lists/class_audit/class_members.csv. Storing a draft replaces its tile: every track, entry and verdict of that
 tile is deleted and rewritten in one transaction. The verdict file is the draft's sibling <id>.check.json
@@ -25,6 +26,7 @@ from psycopg2.extras import Json, execute_values  # noqa: E402
 
 QUESTIONS = ("engagement", "dose", "efficacy", "safety")
 MEMBERS = os.path.join(HERE, "..", "lists", "class_audit", "class_members.csv")
+MIN_STORED = 2
 TRACK = ("model_id", "model", "model_kind", "prediction_level", "model_first_use_year", "drug", "route")
 # draft key -> entry column; the track's own fields live on atlas_track
 ENTRY = {"year": "year", "status": "status", "src": "src", "srcLabel": "src_label", "quote": "quote",
@@ -87,10 +89,10 @@ def store(path: str, drafted_by: str, cur) -> int:
     if unknown:
         raise SystemExit(f"{path}: not stored, keys the brief does not list: {unknown}")
     key = (d["mondo_id"], d["mechanism_key"])
-    cur.execute("SELECT tracked FROM preclin.atlas_register WHERE mondo_id = %s AND mechanism_key = %s", key)
+    cur.execute("SELECT n_entities FROM preclin.atlas_register WHERE mondo_id = %s AND mechanism_key = %s", key)
     hit = cur.fetchone()
-    if not hit or not hit[0]:
-        raise SystemExit(f"{path}: {key} is not a tracked tile of preclin.atlas_register")
+    if not hit or hit[0] < MIN_STORED:
+        raise SystemExit(f"{path}: {key} has fewer than {MIN_STORED} programs in preclin.atlas_register")
     moiety = moieties(key)
     tracks = {track_id(e): e for *_, e in entries}
     missing = sorted({e["drug"] for e in tracks.values() if e["drug"] != "class" and e["drug"].lower() not in moiety})
