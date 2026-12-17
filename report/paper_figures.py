@@ -305,10 +305,13 @@ def route_file(name: str) -> str:
     return os.path.join(OUT, "target_origin", f"{name}{target_origin.ALL_PROGRAMS}.csv")
 
 
+RATIO_COLUMN = 1.52  # right edge of the written ratios of Fig. 2b, in widths of its axes
+
+
 def origin_columns(a, b) -> pd.DataFrame:
     """One row per origin across two aligned columns: (a) settled targets first proposed by it (report.target_origin
     origin_counts); (b) the unadjusted risk ratio of approval against targets chosen any other way, among every Phase 2
-    and 3 entry, developed in the US or not, as the targets of (a) are counted (route_file)."""
+    and 3 entry, developed in the US or not, as the targets of (a) are counted (route_file), drawn and written out."""
     counts = pd.read_csv(os.path.join(OUT, "target_origin", "origin_counts.csv")).set_index("origin")
     settled = json.load(open(os.path.join(OUT, "target_origin", "numbers.json")))["origins"]["settled"]
     rr = pd.read_csv(route_file("route_contrasts"))
@@ -334,6 +337,8 @@ def origin_columns(a, b) -> pd.DataFrame:
         if origin in rr.index:
             r = rr.loc[origin]
             ratio_mark(b, y, r.rr, r.lo, r.hi, color)
+            b.text(RATIO_COLUMN, y, f"{r.rr:.2f} ({r.lo:.2f}–{r.hi:.2f})", transform=b.get_yaxis_transform(),
+                   ha="right", va="center", fontsize=journal.FLOOR)
             row.update(origin_rr=r.rr, origin_lo=r.lo, origin_hi=r.hi)
         values.append(row)
     ylim = (rows[-1][0] - 0.7, 0.7)
@@ -341,6 +346,8 @@ def origin_columns(a, b) -> pd.DataFrame:
     a.set_xticks([0, 300, 600])
     a.set_xlabel("Targets first proposed")
     ratio_axis(b, "When it first proposed the target\n(approval ratio)")
+    b.text(RATIO_COLUMN, 0, "Ratio (95% CI)", transform=b.get_yaxis_transform(), ha="right", va="center",
+           fontsize=journal.FLOOR, fontweight="bold")
     for ax in (a, b):
         ax.set_ylim(*ylim)
         ax.set_yticks([])
@@ -380,43 +387,6 @@ def six_year_column(ax) -> pd.DataFrame:
     ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
     ax.set_xlabel(f"Targets new to a disease with an approved drug for it within {years} years")
     return pd.DataFrame(values)
-
-
-def cumulative_panel(ax) -> pd.DataFrame:
-    """Targets new to a disease that entered Phase 2 or 3, summed from 2008 to each year of first entry, one line per
-    heading of ORIGIN_ROWS in its colour, human genetics drawn apart from the rest of its heading, each line labelled
-    at its end with its total (report.target_origin origin_trend_by_year.csv)."""
-    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend_by_year.csv"))
-    t = t[t.origin.ne("curated_pathway")]  # left out of Fig. 2a-b too
-    heading = {o: title for title, origins in ORIGIN_ROWS for o in origins}
-    causal = ORIGIN_ROWS[0][0]
-    others = "Tumour genetics or clinical observation"
-    t["heading"] = t.origin.map(heading).fillna(ORIGIN_ROWS[-1][0]).replace({causal: others})
-    t.loc[t.origin.eq("human_genetics"), "heading"] = "Human genetics"
-    styles = {**{title: (GROUP_COLORS[title], "-") for title, _ in ORIGIN_ROWS},
-              "Human genetics": (journal.BLACK, "-"), others: (journal.BLACK, (0, (3, 1.5)))}
-    by = t.pivot_table(index="year", columns="heading", values="targets", aggfunc="sum").fillna(0).cumsum()
-    order = ["Human genetics", others, *(title for title, _ in ORIGIN_ROWS[1:])]
-    ends = []
-    for title in order:
-        color, dash = styles[title]
-        ax.plot(by.index, by[title], color=color, linestyle=dash, linewidth=1.2 if title == "Human genetics" else 1.0)
-        ends.append([float(by[title].iloc[-1]), title, color])
-    # labels at the right end, nudged apart so none overlap
-    ends.sort()
-    gap = by.to_numpy().max() * 0.055
-    for k in range(1, len(ends)):
-        ends[k][0] = max(ends[k][0], ends[k - 1][0] + gap)
-    last = by.index[-1]
-    for (y, title, color), total in zip(ends, [by[e[1]].iloc[-1] for e in ends]):
-        ax.text(last + 0.25, y, f"{title} ({int(total)})", va="center", fontsize=journal.FLOOR, color=journal.INK)
-        ax.plot([last + 0.05, last + 0.2], [by[title].iloc[-1], y], color=color, linewidth=0.5)
-    ax.set_xlim(by.index[0] - 0.3, last + 0.2)
-    ax.set_ylim(0, max(e[0] for e in ends) * 1.05)
-    ax.set_xticks(list(by.index)[::2], [str(y) for y in list(by.index)[::2]])
-    ax.set_xlabel("Year of first Phase 2 or 3 entry")
-    ax.set_ylabel("New targets, cumulative")
-    return by.reset_index().melt(id_vars="year", var_name="heading", value_name="cumulative_targets")
 
 
 # Fig. 4a: the kinds of target drug programs pick, against the genes that cause disease (report.druggability panel a)
@@ -463,14 +433,11 @@ def picked_panel(ax) -> pd.DataFrame:
 
 @styled
 def fig2():
-    """Where targets came from and how they fared: (a, b) one row per origin across aligned columns (origin_columns),
-    (c) cumulative new targets by year (cumulative_panel)."""
-    fig = main_figure(143)
-    a, b = (place(fig, left, 4, width, 63) for left, width in ((49, 49), (113, 60)))
-    c = place(fig, 15, 85, 106, 48)
-    parts = {"a-b": origin_columns(a, b), "c": cumulative_panel(c)}
-    journal.letters(fig, {"a": a, "b": b, "c": c})
-    save(fig, 2, parts)
+    """Where targets came from and how they fared: one row per origin across two aligned columns (origin_columns)."""
+    fig = main_figure(80)
+    a, b = (place(fig, left, 4, width, 63) for left, width in ((49, 49), (107, 48)))
+    journal.letters(fig, {"a": a, "b": b})
+    save(fig, 2, {"a-b": origin_columns(a, b)})
 
 
 # Fig. 3 ------------------------------------------------------------------------------------------------------------
@@ -1386,6 +1353,39 @@ def supplementary_table6() -> None:
                 numbers[[*lead, *numbers.columns.drop(lead)]], pd.concat(cells, ignore_index=True))
 
 
+PERIOD_NAMES = {"2008-11": "2008–2011", "2012-15": "2012–2015", "2016-19": "2016–2019"}
+
+
+def supplementary_table8() -> None:
+    """Supplementary Table 8: the new targets first tested in each period by the evidence that first proposed them,
+    with their share of the period's new targets (report.target_origin origin_trend), under the headings of Fig. 2
+    with each heading's total, pathway databases last."""
+    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_trend.csv"))
+    t = t[t.period.isin(PERIOD_NAMES)]
+    n = t.pivot(index="origin", columns="period", values="targets").reindex(columns=list(PERIOD_NAMES)).fillna(0)
+    total = n.sum()
+    numbers, cells = [], []
+
+    def add(group: str, evidence: str, origins) -> None:
+        k = n.reindex(list(origins)).fillna(0).sum().astype(int)
+        cells.append({"Group": group, "Evidence that first proposed the target": evidence,
+                      **{PERIOD_NAMES[q]: f"{k[q]:,} ({k[q] / total[q]:.1%})" for q in PERIOD_NAMES}})
+        numbers.extend({"group": group, "evidence": evidence, "period": q, "targets": k[q],
+                        "share": k[q] / total[q]} for q in PERIOD_NAMES)
+
+    for group, origins in [*ORIGIN_ROWS, ("Pathway database", ("curated_pathway",))]:
+        for origin in origins:
+            add(group, {**ROW_NAMES, "curated_pathway": "Pathway database"}.get(origin, origin), (origin,))
+        if len(origins) > 1:
+            add(group, "All in the group", origins)
+    add("All new targets", "", n.index)
+    write_table("supplementary_table8", "**Supplementary Table 8 | Where new targets came from, by period of first "
+                "entry.** Targets with no drug yet approved for the disease when first tested in a Phase 2 or 3 trial "
+                "from 2008 to 2019, by the evidence that first proposed them and the period of that first entry. Cells "
+                "give the number of targets and their share of the period's new targets.",
+                pd.DataFrame(numbers), pd.DataFrame(cells))
+
+
 # How Supplementary Data 1 names an origin that is not settled (report.target_origin UNSETTLED)
 UNSETTLED_NAMES = {"unclear": "Unclear", "disputed": "Unclear (the check of the source was disputed)",
                    "not_reached": "Unclear (the source could not be retrieved)"}
@@ -1415,7 +1415,7 @@ def main():
     for draw in (fig1, fig2, fig3, fig4, fig5, table1, extended_data_fig1, extended_data_fig2, extended_data_fig3,
                  extended_data_fig4, extended_data_fig5, extended_data_fig6, extended_data_fig7, extended_data_fig8,
                  extended_data_fig9, extended_data_fig10, supplementary_table5, supplementary_table6,
-                 supplementary_data1):
+                 supplementary_table8, supplementary_data1):
         draw()
 
 
