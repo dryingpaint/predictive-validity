@@ -3,8 +3,8 @@
     python -m report.paper_figures
 
 Reads report/output/<step>/ (no database access) and writes fig1 to fig5 as PNG, SVG, PDF and the plotted values as
-CSV to report/output/figures/paper/, the Extended Data figures as extended_data_fig1 to extended_data_fig9,
-Supplementary Fig. 1 as supplementary_fig1, and Supplementary Tables 5 and 6 as CSV and Markdown. A figure fits one page with its legend: a main figure is at most
+CSV to report/output/figures/paper/, the Extended Data figures as extended_data_fig1 to extended_data_fig9, and
+Supplementary Tables 5, 6 and 7 as CSV and Markdown. A figure fits one page with its legend: a main figure is at most
 MAIN_DEPTH mm deep, an Extended Data figure at most EXTENDED_DEPTH. Extended Data Table 1 is extended_data_table1.html beside them, drawn to PNG with
 
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars \
@@ -1313,25 +1313,6 @@ def extended_data_fig10():
     save(fig, 10, {"a": goal_panel(axes, invader=True)}, EXTENDED)
 
 
-SUPPLEMENTARY = "supplementary_fig"
-# Supplementary Fig. 1: the causes broken down (efficacy is Fig. 1b's failure modes) and the phases the text reports
-DETAILED_CAUSES = ("sponsor_decision", "positive_not_advanced", "safety", "operational")
-REPORTED_PHASES = [("1", "Phase 1", (1,)), ("2-3", "Phase 2 and 3", (2, 3))]
-
-
-@styled
-def supplementary_fig1():
-    """Each cause of a stop other than efficacy by its detailed reason, in Phase 1 and in Phase 2 and 3
-    (figures.subcause_panels)."""
-    d = figures.subcause_stops()
-    orders = figures.subcause_orders(d, DETAILED_CAUSES)
-    heights = figures.subcause_heights(orders)
-    fig = plt.figure(figsize=(journal.DOUBLE, sum(heights)), layout="constrained")
-    grid = fig.add_gridspec(len(orders), len(REPORTED_PHASES), height_ratios=heights)
-    journal.save(fig, os.path.join(PAPER, f"{SUPPLEMENTARY}1"),
-                 pd.DataFrame(figures.subcause_panels(fig, grid, 0, d, orders, REPORTED_PHASES)))
-
-
 # Supplementary Tables 5 and 6: the routes of report.target_origin ROUTES and its outcomes by their names in the paper
 ROUTE_NAMES = {"genetics": "Genetics, human or tumour", **figures.SHORT_NAMES}
 OUTCOME_NAMES = {"approved": "FDA approval", "mode_not_causal": "Stop, target never validated in the disease"}
@@ -1410,6 +1391,36 @@ UNSETTLED_NAMES = {"unclear": "Unclear", "disputed": "Unclear (the check of the 
                    "not_reached": "Unclear (the source could not be retrieved)"}
 
 
+# Supplementary Table 7: the causes broken down (efficacy is Fig. 1b's failure modes) and the phases the text reports
+DETAILED_CAUSES = ("sponsor_decision", "positive_not_advanced", "safety", "operational")
+REPORTED_PHASES = (("Phase 1", (1,)), ("Phase 2 and 3", (2, 3)))
+
+
+def supplementary_table7() -> None:
+    """Each cause of a stop other than efficacy by its detailed reason (figures.subcause_stops), in Phase 1 and in
+    Phase 2 and 3: the programs with each reason and their share of the cause's stops in those phases."""
+    d = figures.subcause_stops()
+    numbers, cells = [], []
+    for cause, order in figures.subcause_orders(d, DETAILED_CAUSES).items():
+        stops = {heading: d[d.shown.eq(cause) & d.phase.isin(phases)] for heading, phases in REPORTED_PHASES}
+        cells.append({"Cause": figures.CAUSE_NAMES[cause], "Detailed reason": "All stops of the cause",
+                      **{heading: f"{len(g):,}" for heading, g in stops.items()}})
+        for part in order:
+            row = {"cause": figures.CAUSE_NAMES[cause], "reason": figures.PART_NAMES[part]}
+            cell = {"Cause": "", "Detailed reason": row["reason"]}
+            for heading, g in stops.items():
+                k = int(g.part.eq(part).sum())
+                key = heading.lower().replace(" ", "_")
+                row |= {f"{key}_programs": k, f"{key}_stops": len(g), f"{key}_share": k / len(g)}
+                cell[heading] = f"{k:,} ({k / len(g):.0%})"
+            numbers.append(row)
+            cells.append(cell)
+    write_table("supplementary_table7", "**Supplementary Table 7 | The detailed reasons behind each cause of a stop "
+                "other than efficacy.** Programs that entered a phase from 2008 to 2019 and stopped, by cause and by "
+                "the detailed reason the tracing found. Each cell is the number of programs and, in parentheses, "
+                "their share of the cause's stops in those phases.", pd.DataFrame(numbers), pd.DataFrame(cells))
+
+
 def supplementary_data1() -> None:
     """Supplementary Data 1: every traced pair of a target gene and a disease (report.target_origin pairs.csv), one
     row each under reader-facing headings, origins named as in Fig. 2."""
@@ -1433,8 +1444,8 @@ def supplementary_data1() -> None:
 def main():
     for draw in (fig1, fig2, fig3, fig4, fig5, table1, extended_data_fig1, extended_data_fig2, extended_data_fig3,
                  extended_data_fig4, extended_data_fig5, extended_data_fig6, extended_data_fig7, extended_data_fig8,
-                 extended_data_fig9, extended_data_fig10, supplementary_fig1, supplementary_table5, supplementary_table6,
-                 supplementary_data1):
+                 extended_data_fig9, extended_data_fig10, supplementary_table5, supplementary_table6,
+                 supplementary_table7, supplementary_data1):
         draw()
 
 
