@@ -1,0 +1,319 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/hepatocellular-carcinoma-gpc3-directed-depleters.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ishiguro 2008 abstract (PMID 19047163) carries the quote. Zhu 2013 full text: no tumour PD, no post-treatment biopsy; Ikeda 2014 says the same. Untested, not_measured holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Yang 2014 (PMID 24836949, epub 2014-05-16) is the 1G12 Zr-89 paper; abstract writes '(89)Zr-DFO-1G12 ... It also delineated orthotopic xenografts', otherwise as quoted. Opener, product_in_model false is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6 (dating): a paired comparison exists once both sides are public; the year is the earliest date the comparison was public.",
+   "note": "Quote verbatim in PMC5838028. Patient uptake was public earlier: Abou-Alfa 2017 (doi:10.1007/s00280-017-3241-9, 2017-01-24), '13 out of 14 patients showed 124I radiolabeled codrituzumab uptake in tumor'. Status same stands; year 2017.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: a paired comparison is dated once both sides are public. Yang 2014 and Abou-Alfa 2017 (tumour uptake in 13 of 14 patients) were both public in 2017. Status same stands; year 2017."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gao 2014 full text (scraped by DOI) carries the sentence; epub 2014-10-15, received 2014-05-12. Opener."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shi 2020 full text carries the quote, peak 360.4 copies/µg, P=0.0606. ASCO 2017 abstract 3049 reports no CAR kinetics, so 2020 holds. Whether blood cell kinetics is engagement is a rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Ishiguro 2008 full text dosed 1 and 5 mg/kg weekly but states no serum trough or 30 µg/mL figure; the entry's note attributes the trough to this paper, which only the trial papers do."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhu 2013 (PMID 23362325) quote verbatim; its ref 18 is Ishiguro 2008, which does not state 30 µg/mL. ASCO 2011 abstract 4085 gives no target comparison, so 2013 holds. Confidence should be medium; see rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gao 2014 abstract carries the quote; full text states no human cell dose, exposure or margin. Untested, no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Singh 2020 abstract (PMID 32678919, epub 2020-08-19) carries the quote. NCT02828124: started 2016-08-23, results posted 2019-01-30, stopped for business objectives. Drug identity is inferred; an earlier congress abstract was not found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ishiguro 2008 abstract carries the quote. Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abou-Alfa 2016 abstract: primary PFS 2.6 v 1.5 months, HR 0.97, p=0.87; quote verbatim. ASCO abstract 4102 read, published 2014-05-20, its quote verbatim. Contra, 2014, primary endpoint all hold."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gao 2014 abstract carries the quote. Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gao 2014 online 2014-10-15, after ASCO 4102 (2014-05-20): a retrodiction by the literal rule, contra for not reproducing another drug's failure. The patients compared received codrituzumab, not the entry's drug; see rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6 (dating): congress abstract is the earliest public date. Status table: a failed model stays failed on its track.",
+   "note": "Safety primary confirmed (Shi 2020; NCT02395250, NCT03146234). First public at ASCO 2017 abstract 3049 (13 patients, 1 PR), so 2017. An untested entry after the track's contra resets its latest status; see rule question.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does an untested prospective entry after a retrodiction contra return the track to untested, or does 'a failed model stays failed' bar it? Safety-primary trial is untested either way; rule 6 dates it 2017."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jiang 2017 (PMID 28123387, published 2017-01-11) abstract carries the quote. Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PDX result (January 2017) post-dates the codrituzumab phase II failure (2014); literal retrodiction rule gives contra. Same cross-modality question as efficacy 4."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Singh 2020 abstract carries the quote; registry withholds outcomes. Untested, unsettled holds. The 2016 opener year is a proxy from trial start."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Model side first found public 2020-08-19, after the 2014 failure; literal rule gives contra. An earlier congress abstract of the ADC's PDX data was not found, which would only move the year. Same cross-modality question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhang 2026 (PMID 42121900, Cells 15:799) abstract carries the quote; it reports no comparison with the donors' clinical response. Untested, not_measured holds."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhu 2013 full text carries the sentence, the only public statement about the monkeys. Opener with a proxy year."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Evidence rules 3 and 5: a status needs a quotable model prediction; toxicology that is not public is untested with untested_reason unpublished.",
+   "note": "No-DLT quote verbatim (also ASCO 2011 abstract 4085). But no monkey finding, no-effect level or tolerability statement is public; the only sentence appears in the trial paper itself. Propose untested, unpublished.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rules 3 and 5: no monkey finding, no-effect level or tolerability statement is public, so there is no quotable model prediction. Untested, untested_reason unpublished; the dose rule likewise refuses a margin no model source stated."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gao 2014 full text carries the quote and makes no tolerability statement for its mice. Shi 2020: CRS in 9 of 13, one grade 5. Untested, no_prediction holds."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim bar the draft keeping the source's 'tumurostatic'. Registry results posted 2019-01-30. Monkey toxicology not public; untested, unpublished holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Parmar 2025 abstract (PMID 41145896, published 2025-10-27) carries the quote verbatim. Opener of an in-silico track with no stated prediction; untested, no_prediction holds. Full text paywalled.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim. Model 'developed based on digitized' kinetics of 13 GPC3 CAR-T HCC patients, so it post-dates and was fitted to them: retro, not same. That the cohort is Shi 2020 is the drafter's inference; not shown in the abstract.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nakano 2009 abstract (PMID 19022220, epub 2008-11-18) carries the quote verbatim; year 2008 is right. Ishiguro 2008 abstract names NK-cell ADCC in humans. Prospective opener, untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chen 2018 full text (PMC5828203): quote verbatim, CD16 above median OS HR 0.33, below 0.82. ASCO 2014 abstract 4102 (2014-05-20) carries the CD16 sentence; year 2014 holds. Model predates patients, so not retro. Post-hoc, exposure-restricted subgroup: see rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ishiguro 2008 abstract (PMID 19047163, Cancer Res 2008 Dec 1) carries the quote verbatim. Prospective opener of the patient-level GPC3-dependence prediction; untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2011,
+   "rule": "a `year` later than the earliest public date (registry posting, congress abstract, press release, epub, label, print)",
+   "note": "Zhu 2013 abstract carries the quote verbatim. ASCO 2011 abstract 4085 (2011-05-20, read): 'An exploratory analysis revealed longer SD in pts with positive GPC3 membranous staining'. Year 2011, status same kept. Abou-Alfa 2016 and 2017 not re-opened.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: the year is the earliest public date; ASCO 2011 abstract 4085 reported the GPC3 association, so 2011. Status same as both sides have it; subgroup scoring stays with the checker's rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Combination track: Ishiguro 2008 (doi:10.1158/0008-5472.CAN-08-1973, Fig. 4) dosed Hep G2 xenografts with GC33 plus sorafenib, 'tumor growth inhibition became more profound when mice received both'. Patients: phase Ib NCT00976170 (ASCO 2014 abstract 4100, doi:10.1200/jco.2014.32.15_suppl.4100; Abou-Alfa 2017, doi:10.1007/s00280-017-3241-9), safety primary, no confirmed responses, 'did not show any added benefit over sorafenib single agent'. No track with combination_with sorafenib.",
+  "Stated comparison on GPC3 dependence (patient-level prediction of the GC33 xenografts): Abou-Alfa 2017, 'Preclinical data of codrituzumab suggested that the higher the tumor expression of GPC3, the more likely tumor would benefit ... We found the contrary'; the phase II (Abou-Alfa 2016) and ASCO 2011 abstract 4085 report the opposite association. The draft notes it did not score this.",
+  "Safety statement of the GC33 xenograft system: Ishiguro 2008 reports body weight in dosed mice and concludes 'GC33 can be safely combined with chemotherapeutic agents'; no safety entry on hcc-cell-line-xenograft-gc33 (whether GC33 binds mouse GPC3 was not checked).",
+  "Earlier public dates the draft did not find: ASCO 2011 abstract 4085 (doi:10.1200/jco.2011.29.15_suppl.4085, 2011-05-20), GC33 phase I, no DLT to 20 mg/kg; ASCO 2017 abstract 3049 (doi:10.1200/JCO.2017.35.15_suppl.3049), first GPC3 CAR-T patient results.",
+  "Takai 2009 (doi:10.4161/cbt.8.10.8149), histopathology of GC33-treated xenografts, a tumour PD readout of the same model; seen as a search hit only.",
+  "Later GPC3 CAR-T patient reports not in patient_trials (C-CAR031 phase I, ASCO 2024; NCT06641453 with objective response rate as primary, unreported). Seen as search hits only; none found with a reported efficacy primary.",
+  "No press release, SEC filing or regulator document reporting a further failure was found; no FDA or EMA review exists for a member (manifest.csv has no row for this class).",
+  "Safety model with no track (models check): mice given GPC3 CAR-T cells whose binder cross-reacts with mouse GPC3 (Giardino Torchia 2022, doi:10.1016/j.jcyt.2022.03.008), the low-affinity CAR 'did not show toxicity against normal tissues'; patients: C-CAR031 phase I (Zhang 2026, doi:10.1038/s41586-026-10786-z), body paywalled, on-target off-tumour toxicity not confirmed either way. Would open untested in safety (cell therapy). Not re-opened by this check; taken from the models search log."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Cross-modality retrodiction: efficacy 4, 7 and 9 are contra because CAR-T and ADC models were first public after the naked antibody's phase II failure. Does 'same target and action' reach across modalities of one mechanism_key, and should such an entry carry the track's drug when the patients compared received another member?",
+  "After a retrodiction contra, the brief allows a fresh prospective entry. When that entry is untested (efficacy 5, safety-primary phase I), does the track's latest status return to untested, or does 'a failed model stays failed' hold?",
+  "Dose 2: the 30 µg/mL target is called the model's by the trial papers (Zhu 2013, Ikeda 2014), but the cited model paper does not state it. Is a target attributed to the model only in the trial paper a model-stated target or a sponsor trough?",
+  "Safety 2: is a safety margin from unpublished monkey toxicology, mentioned only in the trial paper, a scoreable model prediction? The dose rule refuses a margin no model source stated before the trial.",
+  "Engagement 5: is CAR-T cell expansion in blood (cell kinetics) an engagement readout, or exposure that belongs to dose?",
+  "Engagement 3: the mouse imaging used a non-member antibody and, per Carrasquillo 2018, was done after the patient imaging trial began though published first. Is public date alone enough to call it prospective?",
+  "Models check, efficacy 12 and 14 (patient-level tracks): the only patient comparison is a post-hoc exploratory subgroup analysis (Chen 2018: overall survival, not the PFS primary, in the 57 high-exposure patients; Zhu 2013: time to progression in a 20-patient single-arm phase I). The rules bar efficacy scored on a secondary endpoint without endpoint_role poc_gate but do not say what endpoint a patient-level prediction is scored on, or whether an unplanned subgroup association can score same rather than untested. Confirmed as drafted pending a ruling.",
+  "Models check, efficacy 14: Abou-Alfa 2017 (codrituzumab plus sorafenib, phase Ib) states the comparison and reports the contrary trend ('longer PFS associated with low expression of GPC3'). Does a stated contrary result from a combination trial with a safety primary end a monotherapy patient-level track contra, or belong only on a combination_with sorafenib track?"
+ ],
+ "could_not_verify": [
+  "Singh 2020 and Abou-Alfa 2016 full texts (abstracts only).",
+  "Ikeda 2014 epub date; Nakamura 2018 exposure claim in the dose 2 judgement.",
+  "Any AACR abstract of BMS-986183 preclinical data before 2020.",
+  "Whether GC33 or the CAR binder cross-reacts with cynomolgus or mouse GPC3."
+ ]
+}

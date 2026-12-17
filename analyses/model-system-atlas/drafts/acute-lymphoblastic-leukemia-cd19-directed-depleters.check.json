@@ -243,13 +243,61 @@
    "note": "Ma 2024 (PMID 39380843, Oct 2024) abstract quote verbatim; r/r B-ALL post hoc ssCART vs cCART, same 2024, drug/iv/stage_or_line correct. Only cites mouse work: set comparison_stated false, model_src Kang 2020.",
    "adjudicated_status": "same",
    "adjudication_note": "Evidence rule 1: Ma 2024 only cites the mouse IL-6 work, so a pairing: comparison_stated false, model_src Kang 2020. Status same (2024) unchanged; retro-vs-prospective dating left in checker's rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "DRAFTER_BRIEF: a track opens at model_first_use_year with status untested; retrodiction needs a patient result for the same target and action",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Rafiq quote verbatim (PMC3676652). Not retro: blinatumomab is classed CD19;CD3E|other. But Horton 2008 (PMID 18829563, abstract) already showed XmAb5574 ADCC on patient-derived ALL cells: open the track at 2008."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Klisovic quote verbatim (PMC9292493; epub 3 Aug 2021); median depletion 91.8% by day 8. Registry results (2018) carry no B-cell readout, so 2021 holds. Klisovic cites Kellner 2013 and Horton 2008, not Rafiq: a pairing."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "DRAFTER_BRIEF: a track opens at model_first_use_year with status untested; retrodiction needs a patient result for the same target and action",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Rafiq quote verbatim; it cites blinatumomab's 16 of 21 MRD responses (Topp 2011), a CD19;CD3E|other drug, so not retro. System first public in Horton 2008 (abstract only), before any ALL patient result: opener year 2008."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Both quotes verbatim; primary ORR 9% (2 of 22), single arm, no bar set, stopped 28 Feb 2015. Registry: results submitted 2016-03-04, first posted 2018-02-22. Two searches found no earlier disclosure. Contra 2018 holds."
   }
  ],
  "missing": [
   "JCAR015 ROCKET phase 2 (NCT02535364): halted Jul 2016 and terminated Mar 2017 after 5 cerebral-edema deaths (Juno press releases; AJMC/BioPharma Dive; PMID 29208604). Not a scorable mouse miss (SCID mice cannot show it), but the trial outcome belongs in a dated safety note on the nalm6 track.",
   "CRS/neurotoxicity mouse models built with the class's own CAR: Giavridis 2018 Nat Med (doi:10.1038/s41591-018-0041-7; 19-28z CAR T in SCID-beige, IL-1/IL-6 CRS) and Norelli 2018 Nat Med (doi:10.1038/s41591-018-0036-4; humanized mice, CRS and neurotoxicity). Both reproduce known patient CRS, so they would be retrodiction tracks (retro) for safety.",
   "Davila 2014 Sci Transl Med (doi:10.1126/scitranslmed.3008226; 16 adults, 19-28z, 88% CR) is an intermediate patient source for the nalm6 track (no status change).",
-  "No data were searched or shown for members TBI-1501, BinD19 or 'CD19 CAR-T with CRS suppression technology'; not verified by checker either."
+  "No data were searched or shown for members TBI-1501, BinD19 or 'CD19 CAR-T with CRS suppression technology'; not verified by checker either.",
+  "Schewe 2017 Blood (doi:10.1182/blood-2017-01-764316): an Fc-engineered CD19 antibody clearing MRD in patient-derived MLL-rearranged ALL xenografts. Title only seen; whether the antibody is tafasitamab or a sibling with the same Fc changes was not verified. Possible PDX track for the antibody members.",
+  "Horton 2008 Cancer Res (doi:10.1158/0008-5472.CAN-08-2268; PMID 18829563): XmAb5574 ADCC against patient-derived ALL cells, the first public use of the exvivo-nk-adcc-primary-all-xmab5574 system; not a new system, but the track's opener and model_first_use_year (2008, not 2012)."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -257,6 +305,7 @@
   "Engagement for a cell-depleting class: is clearance of the target-bearing malignant cells (MRD) an engagement readout at all, given it is also the efficacy endpoint, or should engagement use normal B-cell aplasia?",
   "Safety for an ADC track where the mouse tolerability study dosed below the human-equivalent of the clinical dose: does 'no obvious side effects' count as a stated prediction (scorable same/contra) or as no_prediction?",
   "A nonclinical package filed for one indication (Tecartus MCL SBRA) and carried to another (B-ALL supplement): should model_filed be true for the second indication without the supplement review being opened?",
-  "safety 11 (nsg-raji-ssCART19-il6kd): all patient infusions (Dec 2015-Feb 2019) preceded Kang 2020 submission (Mar 2020), but the ssCART-vs-cCART comparison was first analysed post hoc in 2024 and the mouse run date is not stated. Is a model published after patients were dosed, but before the comparative result was analysed, prospective (same) or retro?"
+  "safety 11 (nsg-raji-ssCART19-il6kd): all patient infusions (Dec 2015-Feb 2019) preceded Kang 2020 submission (Mar 2020), but the ssCART-vs-cCART comparison was first analysed post hoc in 2024 and the mouse run date is not stated. Is a model published after patients were dosed, but before the comparative result was analysed, prospective (same) or retro?",
+  "exvivo-nk-adcc-primary-all-xmab5574: blinatumomab cleared MRD in ALL patients (Topp 2011, epub May 2011; first B-cell depletion in NHL, Bargou, Science Aug 2008) before Rafiq 2012 and is registered as CD19;CD3E|other, not a CD19 depleter. Does a T-cell engager on CD19 count as 'the same target and action' for retrodiction? If yes, engagement 4 and efficacy 9 turn on whether the track opens at Horton Oct 2008 (before any ALL patient result) or Rafiq 2012 (after)."
  ]
 }

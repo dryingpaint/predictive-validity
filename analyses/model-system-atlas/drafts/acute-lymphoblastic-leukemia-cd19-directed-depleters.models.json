@@ -13,7 +13,10 @@
   "ClinicalTrials.gov NCT03275493 (Shanghai Unicar-Therapy; ssCART-19 = CRS suppression arm)",
   "Europe PMC: ssCART-19 / IL-6 knockdown / IL-6 shRNA CD19 CAR",
   "PubMed efetch 39380843 (Ma 2024 Hemasphere), 41145445 (Xue 2025 Blood Cancer J); BioC full text PMC11456753",
-  "Europe PMC title search: Kang 2020 Exp Hematol Oncol (PMID 32523801) IL-6-knockdown CAR T xenograft"
+  "Europe PMC title search: Kang 2020 Exp Hematol Oncol (PMID 32523801) IL-6-knockdown CAR T xenograft",
+  "Gap pass (tafasitamab, anti-CD19 CAR-T cells): PubMed esearch (tafasitamab OR MOR208 OR XmAb5574 OR MOR00208) AND (acute lymphoblastic leukemia OR B-ALL), 61 hits; abstracts of the first 7 read",
+  "PubMed efetch 23277329 (Kellner 2013 Leukemia), 22333878 (Rafiq 2012 Leukemia); Rafiq full text PMC3676652",
+  "Klisovic 2021 Cancer full text (PMC9292493); ClinicalTrials.gov API NCT01685021 (terminated, results first posted 2018-02-22)"
  ],
  "added_models": [
   {
@@ -237,6 +240,169 @@
      }
     ]
    }
+  },
+  {
+   "model_id": "exvivo-nk-adcc-primary-all-xmab5574",
+   "model": "NK-cell ADCC by XmAb5574 (MOR208, tafasitamab) against primary ALL patient blasts ex vivo",
+   "model_kind": "ex_vivo",
+   "model_first_use_year": 2012,
+   "prediction_level": "class",
+   "cells": {
+    "engagement": [
+     {
+      "subjects": null,
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": 2012,
+      "print_year": 2012,
+      "registry_date": null,
+      "model_filed": null,
+      "imported_from": null,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "population": "Adult relapsed/refractory B-precursor ALL",
+      "confidence": "medium",
+      "confidence_note": "Full text read (PMC3676652); a letter, no abstract. Kellner 2013 (doi 10.1038/leu.2012.373, epub 1 Jan 2013) repeated it with pediatric and adult blasts; title only read.",
+      "judgement": "Rafiq 2012 (epub 15 Feb 2012) postdates and cites blinatumomab's MRD responses in ALL; blinatumomab is a T-cell engager outside this class's members, and the track compares with tafasitamab's own trial (first public 2018), so it is kept prospective, as the draft does for Carol 2013.",
+      "year": 2012,
+      "status": "untested",
+      "retrodiction": false,
+      "product_in_model": true,
+      "note": "XmAb5574 (tafasitamab) drove NK-cell lysis of primary adult ALL blasts in culture, before any ALL patient was dosed with it.",
+      "short": "Ex vivo: NK cells lyse ALL blasts",
+      "src": "https://doi.org/10.1038/leu.2012.40",
+      "srcLabel": "Rafiq 2012",
+      "quote": "Herein, we have demonstrated that XmAb-5574, an Fc region-engineered antibody, mediates potent ADCC toward human ALL cells at low effector-to-target cell numbers and modest direct killing of these cells with a cross-linking antibody.",
+      "drug": "tafasitamab",
+      "route": "iv",
+      "population_group": "stage_or_line",
+      "combination_with": null,
+      "readout_tier": "direct"
+     },
+     {
+      "subjects": "patients",
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": "https://doi.org/10.1038/leu.2012.40",
+      "model_src_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": 2021,
+      "print_year": 2021,
+      "registry_date": null,
+      "model_filed": null,
+      "imported_from": null,
+      "magnitude": "direction_only",
+      "magnitude_basis": "lysis of CD19+ ALL blasts ex vivo vs peripheral B-cell/blast depletion in patients",
+      "source_calls_it": null,
+      "population": "Adult relapsed/refractory B-precursor ALL",
+      "confidence": "medium",
+      "confidence_note": "Open-access full text read (PMC9292493). Klisovic 2021 cites the ex vivo NK-lysis finding in its introduction only, so a pairing. Registry results (posted 2018-02-22) not checked for the blast-depletion readout.",
+      "judgement": "Depletion of CD19+ blasts counted as a direct engagement readout, as on the draft's CAR T track; the same trial feeds efficacy through ORR, a separate endpoint.",
+      "year": 2021,
+      "status": "same",
+      "retrodiction": false,
+      "product_in_model": true,
+      "note": "Peripheral B cells and blasts fell in 21 of 22 adults within 1 to 2 weeks of the first tafasitamab dose, as blasts were lysed ex vivo.",
+      "short": "Patients: blasts depleted in 21 of 22",
+      "src": "https://doi.org/10.1002/cncr.33796",
+      "srcLabel": "Klisovic 2021",
+      "quote": "Tafasitamab produced rapid B-cell/blast depletion in 21 of 22 patients within 1 to 2 weeks of first administration.",
+      "drug": "tafasitamab",
+      "route": "iv",
+      "population_group": "stage_or_line",
+      "combination_with": null,
+      "readout_tier": "direct",
+      "reason": "Blasts depleted in patients"
+     }
+    ],
+    "efficacy": [
+     {
+      "subjects": null,
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": 2012,
+      "print_year": 2012,
+      "registry_date": null,
+      "model_filed": null,
+      "imported_from": null,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "population": "Adult relapsed/refractory B-precursor ALL",
+      "confidence": "medium",
+      "confidence_note": "Full text read (PMC3676652); a letter, no abstract.",
+      "judgement": "Rafiq 2012 (epub 15 Feb 2012) postdates and cites blinatumomab's MRD responses in ALL; blinatumomab is a T-cell engager outside this class's members, and the track compares with tafasitamab's own trial (first public 2018), so it is kept prospective, as the draft does for Carol 2013.",
+      "year": 2012,
+      "status": "untested",
+      "retrodiction": false,
+      "product_in_model": true,
+      "note": "Ex vivo ADCC against primary adult ALL blasts, stronger than rituximab, ofatumumab or alemtuzumab, was read as predicting clinical activity in ALL.",
+      "short": "Ex vivo ADCC: activity predicted",
+      "src": "https://doi.org/10.1038/leu.2012.40",
+      "srcLabel": "Rafiq 2012",
+      "quote": "The finding that XmAb-5574 mediates significantly better effector cell-mediated killing than these antibodies raises promise that this new antibody will have clinical activity in the disease.",
+      "drug": "tafasitamab",
+      "route": "iv",
+      "population_group": "stage_or_line",
+      "combination_with": null
+     },
+     {
+      "subjects": "patients",
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": "https://doi.org/10.1038/leu.2012.40",
+      "model_src_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": 2021,
+      "print_year": 2021,
+      "registry_date": "2018-02-22",
+      "model_filed": null,
+      "imported_from": null,
+      "magnitude": "direction_only",
+      "magnitude_basis": "potent ex vivo blast lysis vs ORR 9% (2 of 22) in adults",
+      "source_calls_it": null,
+      "population": "Adult relapsed/refractory B-precursor ALL",
+      "confidence": "medium",
+      "confidence_note": "Open-access full text read (PMC9292493). Year 2018: ClinicalTrials.gov NCT01685021 results first posted 2018-02-22 (ORR count 2); the trial ended 28 Feb 2015 and an earlier sponsor disclosure was not searched. Klisovic 2021 only cites the ex vivo work, so a pairing.",
+      "judgement": "Scored contra, as the draft scores coltuximab (25.5%): the primary ORR was 9%, both responses lasted 4 to 8 weeks, and the sponsor stopped for too few responses, against ex vivo killing read as predicting clinical activity.",
+      "year": 2018,
+      "status": "contra",
+      "retrodiction": false,
+      "product_in_model": true,
+      "note": "Single-arm phase 2a monotherapy with no success bar reported, primary endpoint ORR: 9% (2 of 22), 73% progressed before first assessment, stopped early for low response.",
+      "short": "ORR 9%, trial stopped",
+      "src": "https://doi.org/10.1002/cncr.33796",
+      "srcLabel": "Klisovic 2021",
+      "quote": "Six patients completed 2 cycles, and 2 of these patients responded for an ORR of 9%; 16 patients (73%) progressed before their first response assessment.",
+      "drug": "tafasitamab",
+      "route": "iv",
+      "population_group": "stage_or_line",
+      "combination_with": null,
+      "endpoint_role": "primary",
+      "outcome_tested": null,
+      "patient_trials": [
+       {
+        "nct": "NCT01685021",
+        "registry_date": "2018-02-22",
+        "doi": "10.1002/cncr.33796",
+        "quote": "The study was terminated before the planned recruitment was complete because of a low proportion of responses to single-agent therapy and a low likelihood of meeting the protocol-specified sample size."
+       }
+      ],
+      "reason": "Low adult response; trial stopped"
+     }
+    ]
+   }
   }
  ],
  "considered_not_added": [
@@ -274,6 +440,16 @@
    "lead": "CD19 CAR-T cells with CRS suppression technology",
    "outcome": "added",
    "detail": "nsg-raji-ssCART19-il6kd: Kang 2020 NSG-Raji ssCART-19 lower serum IL-6 (untested 2020) -> Ma 2024 Hemasphere grade>=3 CRS 14.9% vs 37.5% (same 2024)"
+  },
+  {
+   "lead": "anti-CD19 CAR-T cells",
+   "outcome": "tracked",
+   "detail": "Generic register entry for an unnamed CD19 CAR-T product; CD19 CAR T cells as a kind are tracked by nalm6-scid-beige-19-28z (engagement, dose, efficacy, safety), syngeneic-mcd19-car-mouse (dose, efficacy, safety) and the CRS models scid-beige-raji-ip-1928z-crs and husgm3-humanized-car-crs-neurotox (safety); no product of its own to search"
+  },
+  {
+   "lead": "tafasitamab",
+   "outcome": "added",
+   "detail": "exvivo-nk-adcc-primary-all-xmab5574: Rafiq 2012 ex vivo NK ADCC on primary ALL blasts (untested 2012) -> Klisovic 2021 / NCT01685021: blast depletion 21 of 22 (engagement same 2021), ORR 9% and early stop (efficacy contra 2018)"
   }
  ]
 }

@@ -655,6 +655,11 @@
    "lead": "Monroe 2020 MK-3207 GLP toxicology contra (doi 10.1093/toxsci/kfaa088)",
    "outcome": "tracked",
    "detail": "mk3207-glp-tox, safety cell, 2020 contra entry already in added_models (merged draft safety #10)."
+  },
+  {
+   "lead": "bi-44370 (BI 44370 TA), member drug named as never mentioned",
+   "outcome": "tracked",
+   "detail": "Draft holds it as 'BI 44370' / 'BI 44370 TA': rhesus-cidv, efficacy cell, 2010 retro entry lists its phase 2 trial (NCT00751803, Diener 2011, doi 10.1177/0333102410388435) in patient_trials as a class-level patient result; no model of its own is published, so no new system."
   }
  ]
 }

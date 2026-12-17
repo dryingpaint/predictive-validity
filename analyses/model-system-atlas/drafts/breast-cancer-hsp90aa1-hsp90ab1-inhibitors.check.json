@@ -272,6 +272,42 @@
    "rule": "DRAFTER_BRIEF rule 6: each cell opens at model_first_use_year with status untested",
    "note": "Friedland 2014 quote verbatim (epub 2013-05-18), MDA-MB-231 named. Ganetespib iv, TNBC xenograft biomarker_selected; ganetespib track opener 2013 correct.",
    "checked_by": "CHECKER_BRIEF / fields"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF rule 6: a track opens at its own drug's first use in the model, status untested",
+   "note": "Lundgren 2009 full text (PMID 19372565, Apr 2009, no epub): quote verbatim. BIIB021 oral, BT474; opener 2009 right. System itself dates to Zhang 2006 (17-AAG, PMID 16731758); post-dates patient results, so retrodiction should be true.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF retrodiction: engagement model first public after a patient result on the same target is retro, never same; year is the later side",
+   "note": "Saif 2014 quote verbatim; ASCO 2008 abstract 2503 (20 May 2008) states dose-related serum Her-2 ECD fall, before Lundgren. Retro, 2009 hold. Eiseman 2007 (17-AAG patients, no consistent fall) was not reproduced: source_calls_it should be partial; imported_from unset.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "CHECKER_BRIEF step 3: a retrodiction scored same should be retro; DRAFTER_BRIEF: a model first public after a patient result for the same target and action is a retrodiction, and only a fresh prospective prediction is scored as usual",
+   "note": "SABCS P3-14-02 (15 Dec 2010) quote verbatim, abstract only. Same drug's serum HER2-ECD fall was public in 2008, before the model; 2010 repeats it, pooled with Hsp70 and under trastuzumab. Retro (partial), retrodiction true; year 2010 holds.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: after a retrodiction, is the same drug's later result on the same readout in the tile's own disease (SABCS 2010, post-dating the model) its 'first prospective prediction afterwards' (same), or a repeat of the known result (retro)?"
   }
  ],
  "missing": [
@@ -281,7 +317,8 @@
   "Ganetespib first-in-human phase 1, Goldman 2013 (10.1186/1471-2407-13-152, PMID 23530663, epub 2013-03-25): plasma HSP70 elevated over a week post dose (engagement, downstream, mixed solid tumours), linear PK, MTD 216 mg/m2, RP2D 200 mg/m2, DLT grade 3 diarrhoea. A patient-side dose and engagement source for the ganetespib tracks the draft does not use.",
   "No patient-derived xenograft or organoid comparison with patient response was found for any member in breast cancer (WebSearch). Jensen 2008 ran patient-derived primary breast tumour clonogenic assays (MAXF lines) for luminespib GI50 but never compared them with patients, so no track is owed.",
   "Tanespimycin patient results that pre-date the HER2 xenograft system (April 2008): HSP70 induction in patient PBL and tumour (Banerji 2005, 10.1200/JCO.2005.00.612) and HSP70 plus HER2-positive breast regressions with trastuzumab (Modi 2007, 10.1200/JCO.2007.11.7960). The her2-breast-xenograft engagement and efficacy tracks are retrodictions.",
-  "Lint finding on the current draft: efficacy retaspimycin track of her2-breast-xenograft is out of year order (efficacy 8, 2009, follows efficacy 2, 2013)."
+  "Lint finding on the current draft: efficacy retaspimycin track of her2-breast-xenograft is out of year order (efficacy 8, 2009, follows efficacy 2, 2013).",
+  "Plasma HER-2 ECD in BT474 xenografts, the her2-ecd-plasma-xenograft system, was first used with tanespimycin (Zhang 2006, 10.1158/1535-7163.MCT-05-0537, PMID 16731758) and compared with patients by Eiseman 2007 (10.1158/1078-0432.CCR-06-2286, PMID 17404095, Clin Cancer Res 1 Apr 2007): 45 patients on 17-AAG, 'In contrast to a mouse model, 17-AAG treatment was not consistently associated with decreases in IGFBP-2 or Her-2 ECD concentrations in patient plasma'. Tanespimycin is not a member, so no track of its own, but it is a patient result on the same target and readout public before Lundgren 2009 that the BIIB021 retrodiction (engagement 6) did not reproduce; the draft does not cite it."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -291,6 +328,8 @@
   "Efficacy: the trial was designed on the model (Grinshpun 2026 cites Friedland 2014) yet attributes its null to the population's defining condition (established endocrine resistance) that the model never represented. Does the brief's 'conditions the model never tested' pattern give 'untested', or does reliance on the model for exactly this question keep 'contra'?",
   "Dose, decision 16: is a toxicology package that states MTDs and a safety-factor phase 1 start, but names no effective exposure, a 'stated margin' (drafter: margin_stated true, same) or no margin (checker: untested)? Alvespimycin dose #4; the trial also never bridged its PK to any animal exposure.",
   "Safety 2 (re-raised): the 'passing tolerability claim is scored' ruling decides that Ying 2012 is a prediction, not how a held stated prediction combines with contradicted silence (diarrhoea) on one track. Resolve with NSCLC HSP90 safety 2.",
-  "Rule 6 says every cell opens untested, while the retrodiction rule says a post-dating model that reproduced the human data is retro: does a retrodictive track open untested (with retrodiction true) or retro?"
+  "Rule 6 says every cell opens untested, while the retrodiction rule says a post-dating model that reproduced the human data is retro: does a retrodictive track open untested (with retrodiction true) or retro?",
+  "Engagement, retrodiction track: when the same drug's patient result for the model's readout was public before the model (BIIB021 serum HER2-ECD, ASCO 2008), is a later result for the same drug and readout in the tile's own disease (SABCS 2010, HER2-positive breast, with trastuzumab) a fresh prospective prediction scored same, or a repeat of the known result scored retro? The safety cell of this tile treats Kong 2016 as confirming a harm already known and adds no entry.",
+  "A congress abstract with a DOI (SABCS 2010 P3-14-02) is carried as source_tier 1; the tier list names no tier for abstracts. An engagement result reported as 'Hsp70 and/or HER2-ECD' in 50% of patients does not give the share for the model's own readout: is that enough for same/retro partial, or is it untested (unsettled)?"
  ]
 }

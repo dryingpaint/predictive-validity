@@ -22,7 +22,10 @@ DEFAULTS = {"retrodiction": False, "patient_signal_reversed": False}
 def merged(slug: str) -> dict:
     d = json.load(open(os.path.join(HERE, f"{slug}.json")))
     added = json.load(open(os.path.join(HERE, f"{slug}.models.json"))).get("added_models") or []
-    have = {(q, e.get("model_id"), e.get("year"), e.get("status")) for q, s in d["cells"].items() for e in s}
+    # A track is model_id x drug x route, so two drugs may share a model, year and status. An added entry
+    # that names no drug is matched on model, year and status alone.
+    have = {(q, e.get("model_id"), e.get("drug"), e.get("route"), e.get("year"), e.get("status")) for q, s in d["cells"].items() for e in s}
+    have_any_drug = {(q, m, y, st) for q, m, _, _, y, st in have}
     for m in added:
         for q, entries in (m.get("cells") or {}).items():
             for e in entries:
@@ -32,7 +35,8 @@ def merged(slug: str) -> dict:
                 e.setdefault("model_kind", m.get("model_kind"))
                 e.setdefault("prediction_level", m.get("prediction_level"))
                 e.setdefault("model_first_use_year", m.get("model_first_use_year"))
-                if (q, e["model_id"], e.get("year"), e.get("status")) not in have:
+                key = (q, e["model_id"], e.get("drug"), e.get("route"), e.get("year"), e.get("status"))
+                if key not in have if e.get("drug") else (q, e["model_id"], e.get("year"), e.get("status")) not in have_any_drug:
                     d["cells"].setdefault(q, []).append(e)
     return d
 

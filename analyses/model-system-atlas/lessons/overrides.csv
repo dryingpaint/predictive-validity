@@ -92,3 +92,11 @@ systemic-lupus-erythematosus-btk-inhibitors,nzbw-lupus-mouse,genetic_disease_mod
 extranodal-nasal-nk-t-cell-lymphoma-anti-pdcd1-antibodies,enktl-biopsy-pdl1-ihc,expression_classifier,PD-L1 IHC on tumour biopsies
 extranodal-nasal-nk-t-cell-lymphoma-anti-pdcd1-antibodies,enktl-biopsy-pdl1-selector,expression_classifier,PD-L1 IHC as a responder selector
 hodgkins-lymphoma-anti-pdcd1-antibodies,chl-9p24-fish-biopsy,pharmacogenetic_stratification,"9p24.1 FISH, as chl-9p24-pdl1-genetics"
+hyperlipidemia-cetp-inhibitors,apoe3leiden-cetp-mouse,genetic_disease_model,transgenic mouse carrying human APOE*3-Leiden and CETP
+myasthenia-gravis-anti-fcgrt-antibodies,eamg-rat-anti-fcrn-1g3,inflammatory_disease_model,induced autoimmune disease (experimental autoimmune myasthenia gravis)
+respiratory-syncytial-virus-infectious-disease-rsv-f-protein-inhibitors,rsv-balbc-mouse,infected_or_chimeric_liver,animal infected with the pathogen
+respiratory-syncytial-virus-infectious-disease-rsv-f-protein-inhibitors,rsv-cotton-rat,infected_or_chimeric_liver,animal infected with the pathogen
+respiratory-syncytial-virus-infectious-disease-rsv-f-protein-inhibitors,rsv-neonatal-lamb,infected_or_chimeric_liver,animal infected with the pathogen
+urinary-tract-infection-bacterial-beta-lactamase-diazabicyclooctane-inhibitors,mouse-disseminated-pulmonary-imi-rel,infected_or_chimeric_liver,animal infected with the pathogen
+urinary-tract-infection-bacterial-beta-lactamase-diazabicyclooctane-inhibitors,mouse-pyelonephritis-kidney-clearance,infected_or_chimeric_liver,animal infected with the pathogen
+urinary-tract-infection-bacterial-beta-lactamase-diazabicyclooctane-inhibitors,neutropenic-mouse-thigh-lung-abc,infected_or_chimeric_liver,animal infected with the pathogen

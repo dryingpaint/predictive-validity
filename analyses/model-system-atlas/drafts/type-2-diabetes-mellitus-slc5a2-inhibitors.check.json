@@ -304,6 +304,77 @@
    "rule": "rule 6: year = earliest date the comparison was public; paired = later side; track opens at its own drug's first use",
    "note": "Zhang 2011 (PMID 21215314) epub 2011-01-05; Rosenstock 2012 epub 2012-04-09 genital infections 3-8% vs 2%. Year 2012 confirmed, contra unchanged; unread ADA 2011 Nyirjesy vulvovaginal abstract could move it to 2011.",
    "checked_by": "CHECKER_BRIEF / dates"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2009,
+   "rule": "rule 6: year = earliest date the comparison was public (congress abstract counts); paired = later side; track opens at its own drug's first use",
+   "note": "Thomas 2012 (PMID 21985693, epub 2011-11-13) quote verbatim in abstract. BI 10773 rodent glucosuria was public at ADA June 2009 (Grempler, Diabetes 2009;58 Suppl 1: 521-P; citation seen, abstract unread). Untested stands; year 2009.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2010,
+   "rule": "rule 6: year = earliest date the comparison was public (congress abstract counts); paired = later side; track opens at its own drug's first use",
+   "note": "Sarashina quote verbatim (PMID 23149871, epub 2012-11-13). Human glucosuria on BI 10773 was public in 2010 (ADA 2010 phase 1; Aires & Calado, PMID 20872321, Oct 2010); rat side 2009. Retro holds (List 2009 earlier); year 2010.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2009,
+   "rule": "rule 6: year = earliest date the comparison was public (congress abstract counts); paired = later side; track opens at its own drug's first use",
+   "note": "Thomas 2012 quote verbatim in abstract; FDA PharmR (read) has the 5-week ZDF study. Rodent glycaemic control on BI 10773 was an EASD 2009 abstract (Diabetologia 2009;52 Suppl 1; citation seen, abstract unread). Untested stands; year 2009.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2010,
+   "rule": "rule 6: year = earliest date the comparison was public (congress abstract counts); paired = later side; track opens at its own drug's first use",
+   "note": "Ferrannini 2013 (PMID 23398530, epub 2013-03-04) and Roden quotes verbatim; HbA1c primary, monotherapy. Phase 2b was at EASD Sept 2010 (Ferrannini, Diabetologia 2010;53 Suppl 1:S351). Retro holds; year 2010, or 2011 if only the rat paper counts.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "safety: track opens at its own drug's first public use; rule 6 dating",
+   "note": "PharmR 204629 downloaded and read (pdftotext): quote verbatim; Leydig tumours at 26-42x and male-mouse renal tumours at 45x as drafted. Toxicology first public in the 2014 approval packages. Untested, 2014 stand.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 12,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2014,
+   "rule": "rule 6: year = earliest date the comparison was public (congress abstract counts); paired = later side; track opens at its own drug's first use",
+   "note": "Kohler quote verbatim (PMID 27085585). FDA MedR 204629 (2014, read) already gave pooled rates: malignancies 'similar frequency', no rise in decreased renal function, 'no direct renal toxicity'. Same holds; year 2014. Not retro: both sides first public together, as canagliflozin.",
+   "checked_by": "CHECKER_BRIEF / models"
   }
  ],
  "missing": [
@@ -328,7 +399,8 @@
   "Decision 10 'known': does a patient result count as known from the sponsor's run (canagliflozin FIH NCT01177150 completed 2007-04) or from publication (Sha 2011-07)? The Sglt2-null engagement pairing is prospective only on the latter; and does a non-member's public UGE result (dapagliflozin, 2009) make a 2011 knockout a class retrodiction?",
   "Safety partial agreement across sources: Ly 2011 named four harms; infection and volume depletion held, weight loss stands in for malnutrition, mortality did not. Decision 11 'partial' is written for one source's readouts; is a drafter-assigned partial admissible when the label never cites the model, or does the mortality miss make it contra?",
   "Dose 'same' dating: when healthy-volunteer PK is reached years before efficacy is shown (ertugliflozin 2011 vs 2017), is the entry dated at the PK or at the first primary-endpoint success?",
-  "Enavogliflozin dose 6: a sponsor model stated before the FIH but first published (2023) after the FIH result (2022) - the brief dates it at publication but does not say whether an unpublished-before-the-result prediction counts as prospective (same) or should be retro; it also stated two dose targets (0.3 mg ZDF, 2 mg normal rat) and the draft scores only the one that matched."
+  "Enavogliflozin dose 6: a sponsor model stated before the FIH but first published (2023) after the FIH result (2022) - the brief dates it at publication but does not say whether an unpublished-before-the-result prediction counts as prospective (same) or should be retro; it also stated two dose targets (0.3 mg ZDF, 2 mg normal rat) and the draft scores only the one that matched.",
+  "Empagliflozin safety 12: the toxicology first became public in the 2014 approval package, where the pooled patient rates of malignancy and renal events also first appeared, but the drug's own phase 2b and phase 3 adverse-event tables were public in 2010-2013. Does 'the same drug's own patient result, public earlier' mean any patient safety report (then retro) or the patient result on the predicted harm (then same, as scored for canagliflozin 2013 and bexagliflozin 2023)? And does the 2014 label's reversible eGFR fall (Warnings 5.2) count against 'would not be a renal toxicant', or is it a functional change outside the prediction, as the medical review read it?"
  ],
  "could_not_verify": [
   "Ertugliflozin combined FDA pharmacology review (2017): accessdata returned an excessive-requests apology page twice; not retried.",

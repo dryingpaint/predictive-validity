@@ -1,0 +1,494 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/influenza-anti-influenza-ha-stem-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "PubMed 28807912 abstract: quote verbatim (sentence truncated). NCT01980966 start 2013-11-25 confirmed. Opener untested is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Lim 2020 full text read: 'Despite these findings' sets rodent and challenge activity beside the null. Registry AUEC p=0.24/0.83, posted 2018-06-18. Lim 2022 monotherapy agrees. Earlier disclosure not found."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "PubMed 26283346 abstract: quote verbatim, cut before '(P = 0.002)'. Mice only; no ferret data for VIS410 under this shared model_id."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Hershberger abstract verbatim; Baranovich abstract says 'improved viral clearance from the lungs'. Press release dated 2018-11-15 found. Culture moved, qRT-PCR did not: same with partial stands, low confidence."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "PubMed 32151645 abstract verbatim. Visterra 2015 challenge press release exists (primary endpoint met); its exact date was not opened. NCT02468115 started May 2015."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Full text discussion claims antiviral effect in both challenge and patients, so stated. Challenge primary readout (qRT-PCR) did not move in patients; culture did. Same/partial fits the partial rule; see rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "PubMed 27453466 abstract verbatim. Abstract gives no viral-load readout; opener untested is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": null,
+   "note": "Ali 2018 abstract matches (PubMed prints 'log10'). Registry results 2018-06-08 confirmed. No untreated arm; unsettled is right. Stray key 'strengthens' on an untested entry."
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "NCT02071914 record: AUC 6.474, 6.974 vs 11.639, SD about 9, no analysis; results posted 2020-03-16. Quote is the outcome description, not a result sentence."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "PubMed 27031797 abstract verbatim. Projection from mouse infection exposure and monkey PK confirmed. Year is a proxy for phase 1 start."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Gupta abstract verbatim; Deng 2018 clearance 152-240 mL/day and Lim 2016 phase 1 doses to 45 mg/kg confirmed. Projection and check first public together; whether human data were at a 2014 congress not verified."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "PubMed 32621543 abstract verbatim; clearance 288-350 mL/day confirmed. CRANE registry 2018-06-18 confirmed. Dosed at and above the projected range; failure is efficacy's."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "PubMed 28639229 abstract verbatim. PubMed lists no epub date; epub_year 2017 not checked. No numeric target stated, as the draft says."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Deng 2020 abstract verbatim. Lim 2020 full text adds that nasopharyngeal exposure 'was also consistent with observations in the human challenge study', which supports same. Regimen-as-target is a rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Tharakaraman abstract verbatim. Wollacott 2016 abstract read: phase 1 PK and epidemic modelling, no animal-derived exposure target. Full text not read, so no_prediction rests on abstracts."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "PubMed 21737702 abstract verbatim; it reports neutralisation only, mouse data are in the full text (not read). NCT01992276 withdrawn confirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "NCT01992276 whyStopped verbatim; NCT01938352 completed 2014-01-22 with no results; NCT02015533 withdrawal reason confirmed. Untested, unpublished is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "PubMed 23870317 abstract verbatim. Lim 2020 cites the animal work for MHAA4549A (survival over oseltamivir, additive with it), consistent with 39.29 being the drug."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Lim 2020 full text: animal models 'supporting coadministration', then 'Despite these findings'. Registry primary p=0.61 and 0.20. Combination noted. A 2017 pipeline or congress disclosure could not be checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "McBride 2017 abstract verbatim. Opener untested is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Lim 2020 abstract verbatim. NCT02623322 record: alleviation 117.3 vs 153.8 and 145.8 h, p=0.79, 0.52. Same record shows score <=7 slower on 3,600 mg (HR 0.63, p=0.03), not in draft."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Tharakaraman abstract verbatim; Baranovich abstract confirms the ARDS mouse data. Opener untested is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "NCT03040141 record: counts as drafted; OR 3.5 (1.08-11.48), p=0.037, direction not stated; ordinal AUC 23.0 vs 21.4 (higher is worse), p=0.49. Unsettled stands. No press release searched for."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Sloan 2020 abstract verbatim. 2015 press release exists (reduced duration of respiratory symptoms). Opener untested is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Same registry record as the animal track. NCT02989194 primary was safety, so its symptom result does not govern. Unsettled stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Kallewaard abstract verbatim. NCT02603952 primaries are solicited-symptom and adverse-event counts (safety). NCT03028909 withdrawal not opened."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Wu 2015 full text (Europe PMC): sentence verbatim. CT149 only, mice only; product_in_model false is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "NCT03511066: medians 3.74, 3.69 vs 5.72 days, CIs as drafted, no analysis, terminated. ECCMID 2019 news quote confirmed. Quote is an outcome title; significance rests on the news report. Low confidence."
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "NCT02071914: completed 2014-06-19, results posted 2020-03-16. Sparrow 2016 confirms nothing published. Opener untested is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Post-dating confirmed (2019 news is the first mention found). It reproduces CT-P27's own result but not gedivumab's earlier patient failure: by the brief this is partial at best; add source_calls_it partial. Rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "McBride 2017 abstract verbatim. Tolerability statement counts as the model's safety prediction."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Lim 2020 abstract verbatim; Lim 2022 abstract confirms similar adverse-event frequency in outpatients. Registry percentages not re-read."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "PubMed 42631684 (Toxicol Sci 2026) verbatim. Retrodiction by date is right. The quoted claim is limited to subtherapeutic doses; the mouse sentence (no exacerbation across a broad dose range) fits patients better. Rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Sloan 2020 abstract verbatim. Hershberger cites an ATS 2016 presentation of the challenge study, an earlier public date for it than 2020."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Full text states both sides: GI events in phase 1 and challenge, mitigated by pretreatment; all patients got the same pretreatment and showed dose-related mild GI events. Prospective same stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PubMed 23870317 abstract: quote verbatim. Culture neutralization only, no patient data in 2013; opener untested is right. Full text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Lim 2020 full text (PMC7318030): quote verbatim; preceding sentences name in-vitro neutralization, then 'Despite these findings'. Stated comparison, combination set. Prospective. Registry date 2018-06-18 taken from the earlier verdict.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PubMed 26283346 abstract: quote verbatim. Opener untested is right. PMC full text returned front matter only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Hershberger 2019 full text: quote verbatim; culture endpoint moved, qRT-PCR did not. In-vitro activity mentioned only in passing, so paired, as flagged. Press release 2018-11-15 read: cites TCID50 culture endpoints. Prospective; same/partial stands, low confidence.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PubMed 26283346 abstract: quote verbatim. No human exposure existed in 2015; opener untested is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "dose: `same` on a target the model system never stated (a sponsor trough, an MTD, the drafter's arithmetic); DRAFTER_BRIEF dose: a target scores on the track of the model system that stated it",
+   "note": "Quote found (source prints 'EC 50'). No model source stated an exposure target before the trial: Wollacott 2016 lists EC50 0.1-60 ug/mL only. The EC50 comparison is the sponsor's, after the fact. Propose untested, no_prediction.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose rule: a target scores only on the model system that stated it. No culture source stated an exposure target before the trial; the EC50 comparison is the sponsor's, after the fact. Untested, no_prediction.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PubMed 23986398 abstract: quote verbatim. Pigs carried vaccine-induced, non-neutralizing polyclonal anti-HA2 sera, and the abstract addresses universal vaccines, not monoclonals. Opener untested is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF unit: do not widen the class; evidence from another drug class is set aside, not scored; CHECKER_BRIEF: a member drug outside the class (another modality)",
+   "note": "Lim 2022 full text: quote verbatim; Khurana is reference 17 under 'raised the possibility'. But the pig antibodies are vaccine-induced non-neutralizing polyclonals, outside the neutralizing-antibody class; the study made no prediction for a member. Propose untested, no_prediction.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Unit rule: do not widen the class; other-class evidence is set aside, not scored. Pig antibodies were vaccine-induced, non-neutralizing polyclonals, so the study predicted nothing for a neutralizing member. Untested, no_prediction.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Ramakrishnan 2016 (PMC5526082): quote verbatim; concluding remarks say no substantial risk a priori and that clinical testing is needed. Generic model, VIS410 named. Published 2016, before VIS410 patient results. Opener untested is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Hershberger 2019 full text: quote verbatim. Model (2016) precedes VIS410's patient result, so prospective same, paired by drafter. 2018-11-15 press release says only 'safe and well tolerated'; the enhancement statement is first in the 2019 paper.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "VIS410 on the human challenge model has no dose track, though gedivumab has one: 2,300 mg was the challenge dose (Sloan 2020, doi 10.1016/j.antiviral.2020.104763) and outpatients got 2,000 and 4,000 mg (Hershberger 2019, doi 10.1016/j.ebiom.2018.12.051).",
+  "CT-P27's own mouse data (therapeutic, prophylactic, synergy with oseltamivir), first public July 2020 after the patient result: a retrodiction on the CT-P27 animal track that has no entry (Yi 2020, doi 10.1371/journal.pone.0236172).",
+  "MEDI8852 has no dose or safety track: phase 1 PK and safety in healthy volunteers (Mallory 2017, doi 10.1016/j.biologicals.2017.08.007) and more adverse events than oseltamivir alone in patients, 41.9% vs 31.3%, bronchitis 11.8% vs 3.1% (Ali 2018, doi 10.1128/AAC.00694-18).",
+  "CT-P27 has no dose or safety track; the challenge study NCT02071914 and the patient trial NCT03511066 both posted results.",
+  "VIS410 challenge study was presented at the American Thoracic Society conference in 2016 (Trevejo et al., reference 9 of Hershberger 2019), an earlier public source for its gastrointestinal events than the 2020 paper.",
+  "Gedivumab outpatient monotherapy registry record NCT02623322 (posted 2019-01-08): time to total symptom score <=7 was longer on 3,600 mg than placebo (74.2 vs 44.5 h, HR 0.63, p=0.03), a patient result against the drug that the draft does not show.",
+  "Not found, because the search tool was rate-limited: any 2017 Roche pipeline or congress disclosure of the CRANE failure (trial completed 2017-05-23), which would move three 2018 entries to 2017, and any 2014 congress report of the gedivumab challenge or phase 1 results."
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "Mice and ferrets share one model_id (mouse-ferret-lethal-influenza-challenge), but only gedivumab and MEDI8852 were tested in ferrets; VIS410, CR8020 and CT149 are mouse-only. One system or two?",
+  "A registry record has no result sentence. Can an outcome-measure title serve as the quote (rule 3)? And can medians with confidence intervals but no test score `same` when the significance claim is only in a news report of a congress talk (CT-P27, NCT03511066)?",
+  "A retrodiction on a target is scored against every earlier patient result. The CT-P27 challenge result reproduces CT-P27's own patient result but not gedivumab's earlier patient failure: `retro`, `retro` with partial, or `contra`?",
+  "The combination exception is written for efficacy. Does it cover engagement when the partner drug itself lowers the readout (gedivumab plus oseltamivir, viral load)? If not, the entry dates to the monotherapy registry results (2019-01-08), not 2018.",
+  "When a trial abstract's background says the drug was active in animal and challenge studies and then reports the trial, is that a stated comparison or a citation? Here the full texts do discuss both, so it does not change these entries.",
+  "A dose projection first published in the same paper that says it was verified, after the human PK existed (Gupta 2016): prospective `same` or `retro`?",
+  "Is the lowest active dose in a dose-ranging challenge study a regimen target for the dose cell when the source names no concentration (gedivumab 3,600 mg)?",
+  "The challenge study's primary readout (qRT-PCR load) did not move in patients while its secondary (culture) did (VIS410): `same` with partial, or `contra`?",
+  "A safety study whose stated conclusion covers subtherapeutic concentrations only, compared with patients dosed at therapeutic levels (gedivumab antibody-dependent enhancement, 2026): `retro` or `untested`?"
+ ]
+}

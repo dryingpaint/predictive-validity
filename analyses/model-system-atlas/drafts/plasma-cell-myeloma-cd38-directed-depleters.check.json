@@ -1,0 +1,369 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/plasma-cell-myeloma-cd38-directed-depleters.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 29864242 resolves; quote in abstract and PMC full text. Opener, untested; 2014 is a proxy for the unpublished monkey work."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 32045493; quote is the abstract conclusion. NK cells fell 93.8% at 0.06 mg/kg IV. Monkey data (2018) post-date daratumumab NK loss in patients (Casneuf, Oct 2017), so retro holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 21187443; quote verbatim in abstract. Study GMB3003-017 is in the FDA pharmacology review, so model_filed true holds. Opener."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle ClinPharmR. 16 mg/kg rests on patient target-saturation modelling; PharmR states no NOAEL/HNSTD or starting-dose margin. untested/no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract and PMC5980133. Opener. Full text does state a human dose target (NK depletion detectable at 0.01 mg/kg IV), which entry 4 should be scored on."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2020,
+   "rule": "Dose scores on the target the model system stated (CHECKER 3: not a sponsor trough, MTD or the drafter's arithmetic); table row 'target reached'; a retrodiction that reproduced the human data is retro; year is the later of the two sides",
+   "note": "Quote verbatim, but it compares observed monkey exposure, not the model's stated target. Roepcke predicted NK depletion detectable at 0.01 mg/kg IV; Fedyk saw it at 0.003-0.06 (ED50 0.02). Target reached; year 2018 conflicts with a 2020 source.",
+   "adjudicated_status": "drop",
+   "adjudication_note": "Dose rule: a target scores on the track of the system that stated it; the exposure gap is no stated target, so contra fails. The 0.01 mg/kg IV NK-depletion target is scored retro on dose 8; dropped to count once."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 21187443; quote verbatim. Opener for the Daudi-luc xenograft, filed as GMB3003-017."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 26778538; quote verbatim, primary endpoint ORR, single arm, value in note. NCT01985126 results posted 2017-02-02 as drafted. Year 2015 holds (ASCO 2015 not re-opened; FDA approval on SIRIUS was Nov 2015)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 21109694; quote verbatim. Opener for patient bone-marrow ex vivo lysis with lenalidomide."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 27705267; quote verbatim; primary endpoint PFS, HR 0.37; combination_with set. NCT02076009 results 2017-02-10. Year 2016 holds on the NEJM date alone."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 25975191; quote verbatim. Opener. An ASH 2014 abstract of the same work may put first use in 2014; not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 27307294; quote verbatim, 102 patients. Status same/partial follows if a patient-level prediction counts as prospective when the class result was already known (rule question 2). Earlier ASH 2015 abstract not found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 24987056 (entrez 2014-07-03); quote verbatim. Retro on daratumumab's earlier responses; that GEN501 was public by 2012-13 was not re-opened. Isatuximab's own monotherapy response has no entry (see missing)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle review of BLA 761113; MOLP-8 T/C 22% vs 56% and 46% confirmed. NCT02990338 results 2019-12-06. Retro holds."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle PharmR; one death at 5 mg/kg from cytokine release confirmed. Study began 16 March 2007, so model_first_use_year could be 2007 rather than 2008."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; the next sentence of the review ties it to the label's infusion-reaction warning, so comparison_stated true holds. Label quote confirmed. Retro by post-dating, as the brief says."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle review; infusion reactions 38.0% in EFC14335 confirmed. Non-binding species made no on-target prediction: untested/no_prediction holds."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Roepcke full text has no tolerability statement at all, as the draft's confidence_note says. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and the monkey no-infusion-reaction sentence both in Fedyk full text (PMC7319013). NCT02219256 results posted 2017-05-03, confirmed. Retro/partial holds."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6: year is the earliest date the comparison was public, a congress abstract included; a paired comparison is dated to the later of its two sides",
+   "note": "PMID 40552138; quote verbatim. The result was public on 13 Nov 2019: ASH abstract doi:10.1182/blood-2019-128007, 'No >= Grade 1 early or late systemic infusion reactions'. Year is 2019 with Korver 2019 as model side, not 2024.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is Korver 2019's 'well tolerated' (arthritic monkeys, IV) a statement of this track's system? If so, rule 6 gives same, 2019; if only Fedyk (epub February 2020) counts, the November 2019 patient result predates it: retro, 2020."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 24987056, epub 2014-07-01; quote verbatim in abstract, 'capase-7' spelling included. Opener for isatuximab's SU-DHL-8 xenograft; the abstract states no human dose target.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle review of BLA 761113. Same review: SU-DHL-8 SCID study at 2.5, 10 or 40 mg/kg with 'a clear dose response', no human exposure target. untested/no_prediction holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC5980133; the paper says the simulation was to justify first-in-human doses (NCT02219256). Opener, 2014 proxy as on the monkey track. Whether the simulation is a system apart from the monkeys is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC7319013; Fedyk cites the monkey PK/PD model and 1000-fold factor. Retro, 2020 matches the earlier checker's proposal for dose entry 4. Same comparison as corrected entry 4: keep this one, entry 4 should go.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 25398450, epub 2014-11-14; quote verbatim in abstract. Opener. Full text says the same mouse had already shown daratumumab monotherapy activity (its reference 8), so first use may precede 2014; see missing.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in full text (publisher page) with italic 'in vitro'. Abstract says 'Prompted with the encouraging results of ongoing clinical phase I/II trials', so the single-agent result post-dates patient responses. Retro holds, subject to the earlier use in missing.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER 3: population_group must match the patients compared; DRAFTER evidence rule 5: untested_reason not_measured (the model made a prediction, but no trial measured its readout)",
+   "note": "POLLUX quote verbatim (PMID 27705267). The mouse carried lenalidomide- and bortezomib-refractory cells; POLLUX excluded lenalidomide-refractory patients. The combination's benefit in non-refractory patients is already scored same on the ex vivo lysis track (efficacy 4).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: efficacy rules score a combination trial on its primary endpoint and set no population-match test (safety has one). Does a trial that excluded the model's lenalidomide-refractory population leave the pairing untested/not_measured, or same on direction?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and medians (151,317 vs 143,408; 15 responders, 45 non-responders) verbatim in PMC7685976; Mikhael cites the daratumumab CD38-level link beside it; FDA review line agrees. Contra holds; patients were not biomarker-selected, so population_group is questionable.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2016,
+   "rule": "Evidence rule 6: year is the earliest date the comparison was public, a congress abstract included; DRAFTER: a retrodiction's first prospective prediction afterwards is a fresh entry scored as usual",
+   "note": "ORR quote in Mikhael full text. ASH 2015 abstract 509 opened: no phase 2 response rates ('will be presented'). First written rates: ASCO 2016 abstract 8005 (ORR 24.3% at >=10 mg/kg; June 2016 report). Same holds as a fresh entry.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6, earliest public date: ASH 2015 abstract gave no phase 2 rates, ASCO 2016 abstract 8005 did, so year 2016. Retrodiction rule: the first prospective prediction after a retro is a fresh entry, scored same."
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 29654274, epub 2018-03-28; quote verbatim in abstract. Opener for the macrophage assay with MOR202.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Assay public March 2018, after POLLUX (October 2016): retro holds. combination_with is null though the comparison is a lenalidomide combination.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 42822478 matches the DOI, Lancet Haematol 2026;13(10), on PubMed 2026-10-01. Quote near-verbatim; primary endpoint PFS, HR 0.62; lenalidomide-refractory excluded. Earliest report found: NMPA approval 13 Aug 2026. Year 2026 and same hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote found across a line break in bundle PharmR; study header gives no. 509809 and initiation 'December 21 2005'. Opener at 2005; untested/unpublished holds until the 2015 review.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle PharmR; 'no mortalities' confirmed; label table gives anaemia 45, thrombocytopenia 48, neutropenia 60, lymphopenia 72. Retro by post-dating, partial, as on the chimpanzee track.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Mezagitamab in myeloma patients was public in Nov 2019: Krishnan et al., Blood 2019;134(Suppl 1):140, doi:10.1182/blood-2019-128007 (no infusion reactions, no DLT, ORR 43%). The draft dates this to the 2024 paper.",
+  "Roepcke 2018 full text (PMC5980133) states a human dose target the draft did not use: 'the minimal dose level of 0.01 mg/kg IV at which we would expect the most sensitive pharmacological effect (NK cell depletion) to be detectable in humans'.",
+  "Cynomolgus monkeys dosed with the surrogate antibody HuMab-CD38 (FDA pharmacology review, BLA 761036): falls in white cells and platelets and lymphoid depletion. A sibling-drug model (product_in_model false) with patient counterparts on the label (thrombocytopenia, lymphopenia); mentioned in a judgement, no track.",
+  "Felzartamab (MOR202) has no track of any kind. Patient side: Raab et al., Lancet Haematol 2020, doi:10.1016/S2352-3026(19)30249-2 (phase 1-2a in relapsed myeloma). Model side found only as ASH abstracts (Boxhammer et al., Blood 2015;126:3015, lenalidomide synergy in vitro and in vivo); neither opened in full.",
+  "Isatuximab single agent: the phase 2 stage of NCT01084252 has overall response as a primary outcome (registry, results 2020-04-15) and is the xenograft's own-drug comparison after its 2014 retro; the draft holds it in a judgement, with no entry. Isatuximab also has no dose track, though the FDA review reports a xenograft dose-response and PK study.",
+  "Not opened, from the draft's own citation: Nijhof et al., Clin Cancer Res 2015, doi:10.1158/1078-0432.CCR-14-1813, daratumumab with lenalidomide or bortezomib in refractory patients' cells and a humanised mouse model; a candidate track against later combination trials.",
+  "No search was made for a failed class trial reported only by press release (for example CD38 antibody plus PD-1/PD-L1 combinations in myeloma).",
+  "Scaffold mouse, earlier use: Nijhof 2015 (doi:10.1158/1078-0432.CCR-14-1813) says 'in this model, we have previously shown that daratumumab monotherapy can mediate significant antitumor activity' (its reference 8, not opened). If that report predates daratumumab's first patient responses, the track opens earlier and efficacy 10 would be a prospective entry, not retro.",
+  "Isatuximab phase 1 single-agent responses (6/19, ORR 32% at >=10 mg/kg) are stated as background in ASH 2015 abstract 509 (ash.confex.com/ash/2015/webprogramscheduler/Paper78548.html); when they were first public relative to Deckert 2014 was not checked. The phase 2 rates by arm first appear in writing at ASCO 2016 (Richter et al., J Clin Oncol 2016;34 suppl, abstr 8005).",
+  "Daratumumab with lenalidomide and dexamethasone in patients before POLLUX (the phase 1/2 study, congress reports of 2014) was not opened. If those responses were public before November 2014, the scaffold mouse's combination result is a retrodiction too."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose, mezagitamab: the volunteers' PK and adverse events were on the registry (2017) before the monkey model was published (2018), but the NK-cell counts the model's dose target is about were first public in 2020. Is the comparison on that target a retrodiction (retro) or a prospective match (same)?",
+  "Efficacy, patient-level models: is a model that predicts which patients respond a retrodiction because the class's efficacy was already public, or prospective because no patient result on who responds preceded it (Nijhof 2015 vs Nijhof 2016)?",
+  "Efficacy, isatuximab: after a xenograft is scored retro on another drug's patient result, is its own drug's later trial a fresh prospective entry (same), or does the same-target rule keep every later entry on that track retro?",
+  "Safety, mezagitamab in myeloma patients: the patient result (Nov 2019) lies between two monkey tolerability statements (Korver, May 2019, 'well tolerated' in arthritic monkeys; Fedyk, Feb 2020, no infusion reaction). Which statement is the model side decides same in 2019 or retro in 2020.",
+  "Are congress abstracts with a DOI (Blood supplement) admissible as a model-side source, or dating evidence only? Felzartamab's models exist only in that form.",
+  "Daratumumab did not bind human red cells in the filed assay and the chimpanzee direct antiglobulin test was unremarkable, yet the label warns of interference with blood-bank antibody screening. Is a laboratory-test interference a harm the safety cell scores?",
+  "A toxicology study run before first dosing but first public in the FDA review after patient data is scored retro by the post-dating rule (chimpanzee, daratumumab). Confirm that a regulator-filed study with a known pre-clinic run date is still dated by publication.",
+  "Efficacy, scaffold mouse vs POLLUX: when a trial excluded the population the model was built from (lenalidomide-refractory), is the pairing untested/not_measured, as this check proposes, or same on direction at low confidence?",
+  "Dose, mezagitamab: is the PK/PD simulation fitted to the monkey studies a model system apart from the dosed monkeys (own model_id), or one system split across two model_ids? The answer decides which of dose entries 4 and 8 goes."
+ ]
+}

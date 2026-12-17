@@ -1,0 +1,341 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/rheumatoid-arthritis-jak1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2013,
+   "rule": "DRAFTER_BRIEF retrodiction: engagement model first public after a patient result on the same target, member or not, is retro",
+   "note": "Quote in Parmentier 2018 abstract. Cell data first public ACR 2013, after filgotinib's dosed-volunteer pSTAT result (ACR 2012): a retrodiction that reproduced it, as the draft's own confidence note anticipates.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (engagement is a target claim): cell data first public ACR 2013, after filgotinib's dosed-volunteer pSTAT result (ACR 2012 abstract, reopened); healthy volunteers count. It agreed, so retro, as on the rat-aia upadacitinib track."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (PMC6390583 full text). Upadacitinib's own dosed-human test, a fresh prospective entry after the 2013 retro. ACR 2013 abstract gives no human pSTAT result; no earlier public date found."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6 (year is the earliest public date, congress abstract included)",
+   "note": "Quote in abstract (PMID 24006460). The 30-fold whole-blood selectivity was already public in the ACR 2012 abstract (Namour), so the track opens in 2012 and model_first_use_year is 2012, not 2013.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: status agreed. ACR 2012 abstract (reopened) already gives the 30-fold whole-blood selectivity, so the opener is 2012; untested holds only as opener in the year the comparison also appears."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6 (year is the earliest public date, congress abstract included)",
+   "note": "Quote verbatim (PMC4513223). ACR 2012 abstract already set whole-blood selectivity beside ex-vivo pSTAT1/pSTAT5 in dosed volunteers (JAK1 suppressed, JAK2 untouched). Same from 2012, direction_only; the IC50 match is 2015.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: status agreed; year is 2012, the ACR 2012 abstract setting whole-blood selectivity beside ex-vivo pSTAT1/pSTAT5 in dosed volunteers. Both sides public together, not after, so no retrodiction. Tofacitinib question stays open."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Methods. ACR 2013 abstract opened: rat AIA and 'predicted efficacious doses' are there. Its healthy-volunteer statement is unscored; see rule question 3."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Year 2015 holds (AbbVie release 25 Sep 2015). The release says ACR20 was missed at the lowest dose in BALANCE-2, so 3 mg BID worked in BALANCE-1 only; BALANCE-1 is NCT01960855, results 2018-06-27. Rule question 4."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in abstract (epub 4 Sep 2013). A 2010 Galapagos phase 1 start release exists (FierceBiotech) but its text was not opened, so the 2010 opening year is unverified."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Vanhoutte 2017 introduction (PMC5656813; epub 2017). No figures given. ACR 2012 abstract and Namour 2015 carry no comparison with animal exposure; no earlier date found."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the bundle's pharmacology review, with the 13-fold chronic rat figure and rat kidney findings. Public 2019, after upadacitinib's own patient results: retro under the dose rule."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in abstract. 2010 opening year rests on a press release not opened (see dose 3)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; November 2011 release and both NCTs (no registry results) confirmed. Status turns on whether the 2010 release, unopened, made the CIA result public: data appeared September 2013, after the patient result. Rule questions 1 and 2."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; ACR 2013 abstract opened (potent in rat AIA). First public after filgotinib's 2011 patient result: retro. FDA review confirms >90% paw-swelling inhibition at 10 mg/kg."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; year 2015 confirmed by AbbVie release of 25 Sep 2015, ACR20 at week 12 primary in both trials. BALANCE-2 and SELECT-NEXT registry dates match. Rule question 1 applies."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (epub 29 Jan 2016), after filgotinib and upadacitinib patient results: retro. The phase 3 primary report does exist (Liu 2025); a prospective entry is owed, see missing."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (epub 28 Aug 2020). NCT01626573 completed, no registry results. ACR 2013 Luchi abstract not opened. Retro stands on other members' earlier patient results."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Parmentier abstract; ACR 2013 abstract confirms rat reticulocyte and NK sparing against tofacitinib, first public 2013."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; source calls it a good translation, partial is fair given NK falls. 2015 press release covers efficacy only; haemoglobin and NK data at ACR 2015 not opened, papers 2016."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle review; 2019 label confirms haemoglobin, lymphocyte, neutrophil and lipid monitoring. Toxicology public 2019 after own patient data: retro, partial."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and 8/120 vs 10/120 verbatim (PMC10359529); RA about 4% of men, so untested/unsettled fits. model_first_use_year 2019 is late: Galapagos F-1 (2015) disclosed the findings and the male dose cap; track lacks its opener."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Jyseleca EPAR non-clinical section (EMA/424374/2020), '200mg/kg' included. Opener in the same year as the retro; no earlier admissible account of the general toxicology found.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Margins public 2020, after filgotinib's own patient results (2011 onward): retro under the dose rule. The EPAR also gives 1.1-fold in dogs once JAK2 changes are included; within_2x holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "F-1 fetched in full from SEC. Quote verbatim; the next sentence names rat and dog male reproductive findings and the FDA's insufficient NOAEL margin at 200 mg. No patient comparison: untested. model_first_use_year should be 2015, not 2019.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in EPAR; rat 2.3-fold and dog 0.9- and 1.7-fold NOAEL margins also there, and MANTA data still awaited by CHMP. Gilead's August 2020 release not reopened. Untested stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC10359529 (reference marks aside). Untested rests on the safety cell's mixed-cohort rule applied to dose; the harm is then counted in neither cell. Year is covered by rule question 6.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF retrodiction: for dose only the same drug's own patient result, public earlier, makes a model a retrodiction; one that reproduced it is retro, never same or untested",
+   "note": "Quote verbatim (PMC4513223). The paper includes the 2011 phase 2a trial, where filgotinib 200 mg daily had already worked in patients, so the model was first public after the drug's own patient result and reproduced it.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule, dose: filgotinib's own 200 mg patient result (2011 release; restated in the ACR 2012 abstract) predates the 2015 model. Post-dating alone makes it a retrodiction; it agreed, so retro, not an untested opener."
+  },
+  {
+   "cell": "dose",
+   "index": 12,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2022,
+   "rule": "DRAFTER_BRIEF retrodiction: for dose only the same drug's own patient result, public earlier, makes a model a retrodiction; one that reproduced it is retro, never same or untested",
+   "note": "Quote verbatim in Meng 2022 abstract; pairing is the drafter's. The model postdates filgotinib's own 200 mg patient result, and no trial dosed above 200 mg, so nothing new was tested. Rule question 7.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: after a dose retrodiction, do later trials of the same drug at the already-known dose (DARWIN, FINCH; none above 200 mg) count as the model's first prospective prediction (same), or is the track still retro?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed abstract; ACR20 at week 24 was primary, so same holds as ivarmacitinib's own prospective test. Year unverified: copyright line is 2024 and an earlier PubMed record (39603709) suggests late-2024 online release; no congress report found.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Parmentier 2018 full text (PMC6390583). No data shown. Opener and retro share the year 2018; no earlier public mention of rat collagen arthritis for upadacitinib found.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; one 'data not shown' sentence, admissible at low confidence. First public 2018, after filgotinib's 2011 and upadacitinib's 2015 patient results: retro by the target rule.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the EPAR non-clinical discussion (spans two sentences' line breaks). Opener in the same year as the retro; the 2015 F-1 names only the male reproductive findings.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim, 'JAK 2' across a line break. Patient-side sentence on lymphocytes, leukocytes and neutrophils also verbatim. Public 2020 after own patient results: retro, partial because the animals' anaemia did not appear in patients.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Ivarmacitinib phase 3 primary report exists: Liu et al., Ann Rheum Dis 2025;84:188 (doi:10.1136/ard-2024-226385, PMID 39919893, NCT04333771): ACR20 at week 24 70.4% (4 mg) and 75.1% (8 mg) vs 40.4% placebo, background csDMARDs. A prospective efficacy entry (same) is owed on the rat-aia / ivarmacitinib track after the 2016 retro; the draft's latest entry says the paper was not located.",
+  "Filgotinib ACR 2012 abstract (Namour et al., https://acrabstracts.org/abstract/once-daily-high-dose-regimens-of-glpg0634-in-healthy-volunteers-are-safe-and-provide-continuous-inhibition-of-jak1-but-not-jak2/): 30-fold whole-blood selectivity beside ex-vivo pSTAT1 (JAK1) and pSTAT5 (JAK2) in dosed healthy volunteers. It dates the filgotinib engagement comparison to 2012 and predates upadacitinib's cellular data.",
+  "Filgotinib rat and dog testicular toxicology as a dose margin and as a track opener: Galapagos Form F-1, 2015 (https://www.sec.gov/Archives/edgar/data/1421876/000119312515131365/d858021df1.htm) states the FDA excluded 200 mg daily for men in DARWIN (maximum 100 mg) on these findings; Gilead release of 18 Aug 2020 (https://www.gilead.com/news/news-details/2020/gilead-receives-complete-response-letter-for-filgotinib-for-the-treatment-of-moderately-to-severely-active-rheumatoid-arthritis) reports the FDA complete response letter asking for MANTA and MANTA-RAy data and questioning the 200 mg dose. The draft shows neither, has no dose entry for this margin, and opens the testis track only in 2023 with model_first_use_year 2019.",
+  "Filgotinib general repeat-dose toxicology (lymphoid and haematology findings) against DARWIN/FINCH patient safety has no track; the EMA EPAR for Jyseleca (2020) is the likely model source and was not opened by me.",
+  "BALANCE-1 registry record: NCT01960855, results first posted 2018-06-27 (the draft says it was not found). The same AbbVie release (https://news.abbvie.com/2015-09-25-AbbVies-ABT-494-Meets-Primary-Endpoint-in-Two-Phase-2-Studies-in-Rheumatoid-Arthritis) says the lowest dose in BALANCE-2 missed ACR20, which the dose entry's magnitude_basis does not show.",
+  "Parmentier 2018 also reports rat collagen-induced arthritis for upadacitinib ('Similar results were observed in the rat collagen induced arthritis (CIA) model', data not shown); the draft gives upadacitinib no rodent-cia track."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "1. Tofacitinib, a pan-JAK drug that inhibits JAK1, had positive RA patient results before any JAK1-selective model was public. Does 'a patient result on the same target (member or not)' include a non-selective drug outside the class? If yes, every efficacy and engagement entry here is a retrodiction; the draft sets tofacitinib aside.",
+  "2. Does a sponsor press release that names a model without data (Galapagos 2010) make the model result public? If not, filgotinib's rodent CIA data (September 2013) post-date its own patient result (November 2011) and efficacy entry 2 is retro, not same.",
+  "3. Can a congress abstract with no DOI or PMID carry a scored status when the later tier 1 paper does not restate that comparison? The ACR 2013 abstract says healthy volunteers dosed 14 days at predicted efficacious doses had no fall in reticulocytes or NK cells, 'consistent with its pharmacodynamic properties in rats', which would be a dose same (margin held) in 2013.",
+  "4. A model's predicted minimally efficacious dose (3 mg BID) met the primary endpoint in one phase 2b trial (BALANCE-1) and missed it in the other (BALANCE-2), where higher doses worked. Is the dose entry same, or contra as 'reached, failed, a higher dose later worked'?",
+  "5. When the in-vitro result and the dosed-human result first become public in the same abstract (filgotinib, ACR 2012), is the entry a prospective same, as I proposed, or a retrodiction?",
+  "6. For the mixed-cohort safety rule, should the year of an untested (unsettled) entry be the first public report of the pooled result, including a sponsor press release, or the paper?",
+  "7. A healthy-volunteer PK/PD model first public after the drug's own patient result at the dose it names (filgotinib 200 mg: phase 2a 2011, model 2015). Is its later agreement with phase 2b and 3 exposure-response a fresh prospective same, as an efficacy track gets after a retro, or still retro because no dose above the known one was tested?"
+ ]
+}

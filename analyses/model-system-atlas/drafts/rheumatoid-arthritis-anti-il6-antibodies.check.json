@@ -1,0 +1,313 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/rheumatoid-arthritis-anti-il6-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Liang 2009 full text (PMC2673212) opened; SAA sentence verbatim. Opener for the surrogate-antibody mouse track; epub 15 Apr 2009 matches the year."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 8474061 abstract carries the quote. Liang 2009 cites the B-E8 pilot as target validation, so the mouse result post-dates a same-target patient result: retro is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Xu 2011 full text (PMC3162657) carries the quote; PubMed entry date 12 Mar 2011. Janssen release of 7 Nov 2011 confirms the >80% CRP fall in patients. Congress abstracts before 2011 not searched."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shaw 2014 full text (PMC4011921) opened; methods sentence verbatim, and the results text reports reduced CRP at 20 mg/kg. Epub 2 Apr 2014."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same 1993 abstract. Retro holds twice over: Genovese 2014 (epub 18 Mar 2014) already reported olokizumab suppressing CRP in RA patients before the monkey paper appeared."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2014,
+   "rule": "CHECKER_BRIEF 3: a retrodiction scored `same` (should be `retro`); DRAFTER_BRIEF: engagement model first public after a patient result on the same target is a retrodiction",
+   "note": "Kretsos is the phase 1 study shown at EULAR 2011 (Hickling, Ann Rheum Dis 70 Suppl 3:471); Genovese 2014 (18 Mar 2014) states olokizumab suppressed CRP. Human result preceded the monkey paper: not a prospective test.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: volunteer CRP result verified public only May 2014, after the monkey paper, but olokizumab's patient CRP fall was public in 2012. Is a pre-model study published afterwards the 'first prospective prediction' or retro?"
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is in Xu 2011's summary box. NCT00718718 first posted 2008-07-21 (registry checked). FDA briefing of 2 Aug 2017 describes the monkey programme, so model_filed true is supported."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote, NOAEL >50 mg/kg and the 54% exposure sentence all found. But volunteers had dose-dependent neutrophil and platelet falls, three markedly low counts; and the margin was first public in the trial paper itself. See rule questions."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shaw 2014 methods sentence verbatim; the paper states no human dose, exposure target or margin, so untested / no_prediction is right. Figure-legend dose discrepancy not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Liang 2009 abstract sentence verbatim. Opener; prophylactic dosing only, as the note says."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "1993 abstract carries the quote; five patients, open pilot, improvement transitory (mean 2 months). Retro follows from post-dating; single-arm rule applied as the brief says."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Smolen 2014 quote verbatim; Janssen release dated 7 Nov 2011 gives 24% vs 3%, P=0.010; registry results 2017-12-04 confirmed. Part A was public 25 May 2011, same year. SIRROUND-H co-primaries are not described (see missing)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2010,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, press release or congress abstract included",
+   "note": "Status holds. BMS/Alder release of 15 Jun 2010 (EULAR, 18 Jun 2010) reported all three doses met the ACR20 week-12 primary endpoint; 2012 is the paper's epub. An ACR 2009 presentation was not confirmed.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status undisputed: phase 2 primary met, scored same on the class track. Evidence rule 6 (dating) sets the year at the earliest public date, the June 2010 release, not the 2012 epub."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shaw 2014 results sentence verbatim in full text. Opener for the monkey arthritis track."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Genovese 2014 conclusion sentence verbatim; epub 18 Mar 2014 precedes Shaw's 2 Apr 2014, so retro is right. NCT01242488 has no posted results (registry checked)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating) and 'first prospective prediction afterwards is a fresh entry'",
+   "note": "Status holds, year is late. Olokizumab's Asian phase 2 (NCT01463059, doi:10.3109/14397595.2015.1074648, epub 10 Sep 2015) met its DAS28(CRP) primary after the monkey paper. CREDO1 at ACR 2019 and CREDO2 registry date 2021-04-30 confirmed.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status undisputed: primary met after the monkey paper, so a prospective same. Evidence rule 6 dates the track's first prospective result from the Asian phase 2 epub, 2015, not 2019."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same Xu 2011 sentence and registry date as the dose opener. Xu full text states no adverse laboratory findings in monkeys at 10 and 50 mg/kg weekly (unpublished data)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; FDA briefing lists globulin and germinal-centre findings only. Year 2011 holds, but the confidence_note is wrong: Xu 2011 reports dose-dependent neutrophil and platelet falls in volunteers, and the 25 May 2011 release reports the patient laboratory changes."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kretsos 2014 full text (PMC4076804): quote verbatim; paper says no olokizumab clinical data existed at study design. Opener by proxy at 2009 is allowed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF retrodiction: post-dating alone makes it one; for dose the same drug's own patient result, public earlier, makes the model a retrodiction; then retro, never same",
+   "note": "Quote verbatim. Model first public 18 Jun 2014; olokizumab's own patient CRP result was a 2012 ACR abstract (Fleischmann, Arthritis Rheum 64:S576, Kretsos ref 10), not 2011. Public post-dating makes it retro.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: retrodiction rule says 'built or run after' but tests 'public earlier'. Model built before any olokizumab clinical data (stated in source), first public 2014, after the 2012 patient abstract. Which governs for dose?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 35066242 abstract carries the quote; epub 14 Jan 2022. Opener for the genetic track; drug 'class' fits a system tied to no drug.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract carries the quote and says the result supports blocking IL-6 treatment. Published decades after anti-IL-6 patient results, so retro is right. Full text not seen.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 21555507 abstract carries the quote; epub 9 May 2011. Antibody is not a member drug, product_in_model false; opener by proxy.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2014,
+   "rule": "DRAFTER_BRIEF dating: year is the earliest public date, congress abstract included",
+   "note": "Zhuang 2015 abstract carries the quote; status same/partial holds (CYP3A matched, caffeine rose). The result was public earlier: ACR 2014 abstract 1529 gives the same AUC changes. Year 2014, not 2015. Pairing with Dickmann is the drafter's.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status undisputed: same with source_calls_it partial (CYP3A matched, CYP1A2 opposite). Evidence rule 6 (dating) puts the year at the ACR 2014 abstract, not the 2015 paper."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Dickmann 2011 abstract and quote; olokizumab track opens by proxy at the system's first use, no member drug in the model.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 38984761 abstract carries the quote; epub 10 Jul 2024, no earlier abstract found. Not retro: for safety only olokizumab's own earlier patient result counts. Partial match as described.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 26961818 abstract carries the quote; epub 9 Mar 2016. Opener for the PBPK track.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract carries the quote. Sirukumab's own cocktail result was public from ACR 2014 (and Zhuang epub Jul 2015), before the model: retro is right. Predicted/observed ratios not seen.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "SIRROUND-H (NCT02019472; Taylor 2018, doi:10.1136/annrheumdis-2017-212496; registry results 2017-09-14): sirukumab monotherapy against adalimumab with two sequential primary endpoints, DAS28(ESR) superior and ACR50 not. The draft's sirukumab efficacy entry does not describe it, though the brief asks for co-primary designs to be written into the note.",
+  "Olokizumab Asian phase 2 (NCT01463059; Takeuchi 2016, doi:10.3109/14397595.2015.1074648, epub 10 Sep 2015): primary endpoint met; the first prospective efficacy result after the monkey arthritis paper, absent from the draft.",
+  "Olokizumab phase 1 and single-dose RA pilot abstracts (Hickling 2011 and Fleischmann 2011, Ann Rheum Dis 70 Suppl 3:471; cited by Genovese 2014): the human C-reactive protein result predates the monkey paper. I read them only through Genovese 2014's citation.",
+  "Xu 2011 (doi:10.1111/j.1365-2125.2011.03964.x) reports neutrophil and platelet decreases in healthy volunteers given sirukumab iv: an earlier, same-drug contradiction of the monkey toxicology's silence, on the iv route, which has no safety entry.",
+  "Sirukumab release of 25 May 2011 (EULAR; https://www.prnewswire.com/news-releases/interleukin-6-inhibitor-sirukumab-cnto-136-phase-2-data-show-promise-in-the-treatment-of-active-rheumatoid-arthritis-122579373.html): first patient efficacy (Part A) and laboratory harms (grade 3 neutropenia, ALT rise, hypercholesterolaemia); the draft dates both from the 7 Nov 2011 release.",
+  "No dose or safety track for olokizumab's or clazakizumab's own toxicology, and no model track of any kind opened for clazakizumab. Not searched for within budget (olokizumab's prescribing information at docs.olokizumab.com and the EMA withdrawal documents for sirukumab were not opened).",
+  "Sirukumab cytochrome P450 cocktail study, ACR/ARHP 2014 abstract 1529 (https://acrabstracts.org/abstract/evaluation-of-the-pharmacokinetics-and-safety-of-the-interactions-between-the-anti-interleukin-6-monoclonal-antibody-sirukumab-and-cytochrome-p450-activities-in-patients-with-rheumatoid-arthritis/): the patient result behind safety entries 4 and 8, public a year before Zhuang 2015.",
+  "A generic PBPK model of inflammation's effect on drug metabolism fitted to the sirukumab midazolam data of the 12 RA patients (PAGE meeting abstract, https://www.page-meeting.org/wp-content/uploads/pdf_abstracts/1300-PAGE%20-%20FS.pdf): a second in-silico system compared with member-drug patient data, no track. Seen as a search snippet only; year not confirmed."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose, sirukumab: the monkey margin (NOAEL above 50 mg/kg) was first public in the same paper that reports the volunteer trial. Does `margin_stated: true` need a model source public before the trial, or does a pre-trial margin reported with the trial count?",
+  "Dose and safety, sirukumab: volunteers showed dose-dependent neutrophil and platelet falls the monkeys did not, below the monkey NOAEL exposure, while the authors call the doses well tolerated. Does the margin hold (`same`) with the harm counted once in safety, as the draft has it?",
+  "Efficacy, clazakizumab: may a member drug be scored on a track built from another sponsor's surrogate-antibody mouse study that its own programme never ran or cited, with no opener for that drug? If not, clazakizumab has no model and its entry leaves the cell.",
+  "Retrodiction, olokizumab monkey track: when a model first appears after its own drug's patient results, is every later trial of that drug a prospective test, or only trials of a new population or regimen? The draft treats later phase 2/3 trials as prospective.",
+  "Efficacy: an entry dated from one trial (CREDO1 congress abstract) while quoting another trial of the same programme (CREDO2) as the status source. Rule 2 covers a higher-tier record of the same trial only.",
+  "Efficacy: does an active-comparator superiority trial (SIRROUND-H against adalimumab) score on a track whose model only predicted benefit over a control antibody, or is it a condition the model never tested?",
+  "Is background methotrexate, continued in both arms, a `combination_with` partner, or is that field for a second investigational or added active drug only?",
+  "Dose 5 (Kretsos 2014): a model run before any patient data, but first made public in the same paper as its confirmation, after the drug's own patient result was already a congress abstract (ACR 2012). The retrodiction rule opens with 'built or run after' and then tests on 'first public after'; the two disagree here. Checked as retro on the public-date test."
+ ]
+}

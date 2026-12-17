@@ -1,17 +1,17 @@
 area,mondo_id,disease,tiles,match,who_codes,who_causes,dalys,note,rank
 cardiovascular,MONDO:0005542,acute coronary syndrome,1,broader,1130,Ischaemic heart disease,212040177.0,Ischaemic heart disease; acute coronary syndrome is its acute presentation,1
-endocrine,MONDO:0005148,type 2 diabetes mellitus,10,broader,800,Diabetes mellitus,93447655.0,Diabetes mellitus; type 2 is about nine tenths of it,2
-respiratory,MONDO:0005002,chronic obstructive pulmonary disease,3,exact,1180,Chronic obstructive pulmonary disease,79762437.0,,3
+endocrine,MONDO:0005148,type 2 diabetes mellitus,11,broader,800,Diabetes mellitus,93447655.0,Diabetes mellitus; type 2 is about nine tenths of it,2
+respiratory,MONDO:0005002,chronic obstructive pulmonary disease,4,exact,1180,Chronic obstructive pulmonary disease,79762437.0,,3
 oncology,MONDO:0005233,non-small cell lung carcinoma,9,broader,680,"Trachea, bronchus, lung cancers",43461011.0,"Trachea, bronchus, lung cancers; NSCLC is about 85% of lung cancer",4
 neurology,MONDO:0005277,migraine disorder,2,exact,990,Migraine,41125581.0,,5
 infectious_disease,MONDO:0005109,HIV infectious disease,4,exact,100,HIV/AIDS,38975824.0,,6
 neurology,MONDO:0004975,Alzheimer disease,5,broader,950,Alzheimer disease and other dementias,37696662.0,Alzheimer disease and other dementias,7
 respiratory,MONDO:0004979,asthma,4,exact,1190,Asthma,26913126.0,,8
 oncology,MONDO:0007254,breast cancer,9,exact,700,Breast cancer,23270210.0,,9
-infectious_disease,MONDO:0005366,chronic hepatitis B virus infection,3,exact,1231;661,Cirrhosis due to hepatitis B; Liver cancer secondary to hepatitis B,22956946.0,cirrhosis and liver cancer secondary to hepatitis B; acute hepatitis B excluded,10
-oncology,MONDO:0005575,colorectal cancer,3,exact,650,Colon and rectum cancers,22447691.0,Colon and rectum cancers,11
+infectious_disease,MONDO:0005366,chronic hepatitis B virus infection,4,exact,1231;661,Cirrhosis due to hepatitis B; Liver cancer secondary to hepatitis B,22956946.0,cirrhosis and liver cancer secondary to hepatitis B; acute hepatitis B excluded,10
+oncology,MONDO:0005575,colorectal cancer,4,exact,650,Colon and rectum cancers,22447691.0,Colon and rectum cancers,11
 other,MONDO:0005178,osteoarthritis,2,exact,1360,Osteoarthritis,22401436.0,,12
-oncology,MONDO:0007256,hepatocellular carcinoma,4,broader,661;662;663;664,Liver cancer secondary to hepatitis B; Liver cancer secondary to hepatitis C; Liver cancer secondary to alcohol use; Other liver cancer,20343541.0,Liver cancer (its four causes); hepatocellular carcinoma is most of it,13
+oncology,MONDO:0007256,hepatocellular carcinoma,5,broader,661;662;663;664,Liver cancer secondary to hepatitis B; Liver cancer secondary to hepatitis C; Liver cancer secondary to alcohol use; Other liver cancer,20343541.0,Liver cancer (its four causes); hepatocellular carcinoma is most of it,13
 psychiatry,MONDO:0005090,schizophrenia,3,exact,850,Schizophrenia,17364800.0,,14
 oncology,MONDO:0001056,gastric cancer,2,exact,640,Stomach cancer,16165096.0,Stomach cancer,15
 infectious_disease,MONDO:0005231,hepatitis C virus infection,5,exact,200;1232;662,Acute hepatitis C; Cirrhosis due to hepatitis C; Liver cancer secondary to hepatitis C,15140603.0,"acute hepatitis C, cirrhosis and liver cancer secondary to hepatitis C",16
@@ -24,19 +24,21 @@ oncology,MONDO:0008315,prostate cancer,5,exact,740,Prostate cancer,8255044.0,,22
 oncology,MONDO:0018906,follicular lymphoma,3,broader,762,Non-Hodgkin lymphoma,7214068.0,"Non-Hodgkin lymphoma, all subtypes",23
 oncology,MONDO:0008170,ovarian cancer,1,exact,730,Ovary cancer,6250230.0,Ovary cancer,24
 oncology,MONDO:0005086,renal cell carcinoma,1,broader,745,Kidney cancer,4108740.0,Kidney cancer; renal cell carcinoma is about nine tenths of it,25
-autoimmune,MONDO:0008383,rheumatoid arthritis,3,exact,1350,Rheumatoid arthritis,3402722.0,,26
-oncology,MONDO:0009693,plasma cell myeloma,2,exact,763,Multiple myeloma,2942692.0,Multiple myeloma,27
+autoimmune,MONDO:0008383,rheumatoid arthritis,5,exact,1350,Rheumatoid arthritis,3402722.0,,26
+oncology,MONDO:0009693,plasma cell myeloma,3,exact,763,Multiple myeloma,2942692.0,Multiple myeloma,27
 other,MONDO:0005393,gout,1,exact,1370,Gout,1802407.0,,28
 oncology,MONDO:0005105,melanoma,2,exact,691,Malignant skin melanoma,1637334.0,Malignant skin melanoma,29
 autoimmune,MONDO:0005011,Crohn disease,1,broader,1244,Inflammatory bowel disease,1405293.0,"Inflammatory bowel disease, with ulcerative colitis",30
 neurology,MONDO:0005301,multiple sclerosis,1,exact,980,Multiple sclerosis,1099127.0,,31
-oncology,MONDO:0004952,Hodgkins lymphoma,2,exact,761,Hodgkin lymphoma,870626.0,,32
-ophthalmology,MONDO:0005338,open-angle glaucoma,2,broader,1030,Glaucoma,672940.0,"Glaucoma, all forms",33
-ophthalmology,MONDO:0005150,age-related macular degeneration,1,exact,1060,Macular degeneration,506361.0,Macular degeneration,34
+infectious_disease,MONDO:0019173,rabies,1,exact,320,Rabies,1089941.0,,32
+oncology,MONDO:0004952,Hodgkins lymphoma,2,exact,761,Hodgkin lymphoma,870626.0,,33
+ophthalmology,MONDO:0005338,open-angle glaucoma,2,broader,1030,Glaucoma,672940.0,"Glaucoma, all forms",34
+ophthalmology,MONDO:0005150,age-related macular degeneration,1,exact,1060,Macular degeneration,506361.0,Macular degeneration,35
 allergy,MONDO:0005271,allergic disease,1,none,,,,allergic disease has no WHO cause,
 allergy,MONDO:0011786,allergic rhinitis,2,none,,,,allergic rhinitis has no WHO cause,
 autoimmune,MONDO:0010030,Sjogren syndrome,2,none,,,,inside Other musculoskeletal disorders,
 autoimmune,MONDO:0005083,psoriasis,5,none,,,,only the Skin diseases aggregate,
+autoimmune,MONDO:0011849,psoriatic arthritis,1,none,,,,inside Other musculoskeletal disorders,
 autoimmune,MONDO:0007915,systemic lupus erythematosus,1,none,,,,inside Other musculoskeletal disorders,
 autoimmune,MONDO:0005101,ulcerative colitis,1,shared,1244,Inflammatory bowel disease,1405293.0,"within Inflammatory bowel disease, held by Crohn disease",
 endocrine,MONDO:0005133,endometriosis,1,none,,,,only the Gynecological diseases aggregate,
@@ -51,14 +53,19 @@ gastroenterology,MONDO:0005388,primary biliary cholangitis,1,none,,,,"inside Oth
 hematology,MONDO:0010602,hemophilia A,1,none,,,,"inside Other endocrine, blood and immune disorders",
 hematology,MONDO:0010604,hemophilia B,1,none,,,,"inside Other endocrine, blood and immune disorders",
 hematology,MONDO:0100244,paroxysmal nocturnal hemoglobinuria,1,none,,,,inside Other haemoglobinopathies and haemolytic anaemias,
+infectious_disease,MONDO:0005812,influenza,1,none,,,,"inside Lower respiratory infections, which covers every pathogen",
+infectious_disease,MONDO:0001577,respiratory syncytial virus infectious disease,2,none,,,,"inside Lower respiratory infections, which covers every pathogen",
+infectious_disease,MONDO:0005984,tinea pedis,1,none,,,,only the Skin diseases aggregate,
+infectious_disease,MONDO:0100338,urinary tract infection,1,none,,,,inside Other urinary diseases,
 metabolic,MONDO:0010526,Fabry disease,1,none,,,,"inside Other endocrine, blood and immune disorders",
 metabolic,MONDO:0009290,glycogen storage disease II,1,none,,,,"inside Other endocrine, blood and immune disorders",
-metabolic,MONDO:0021187,hyperlipidemia,2,none,,,,"a risk factor in the WHO estimates, not a cause",
+metabolic,MONDO:0021187,hyperlipidemia,3,none,,,,"a risk factor in the WHO estimates, not a cause",
 metabolic,MONDO:0001586,mucopolysaccharidosis type 1,1,none,,,,"inside Other endocrine, blood and immune disorders",
 metabolic,MONDO:0009656,mucopolysaccharidosis type 3B,1,none,,,,"inside Other endocrine, blood and immune disorders",
 neurology,MONDO:0010679,Duchenne muscular dystrophy,1,none,,,,inside Other neurological conditions,
 neurology,MONDO:0007739,Huntington disease,1,none,,,,inside Other neurological conditions,
 neurology,MONDO:0010383,fragile X syndrome,1,none,,,,inside Other chromosomal anomalies,
+neurology,MONDO:0009688,myasthenia gravis,1,none,,,,inside Other neurological conditions,
 neurology,MONDO:0007571,primary erythermalgia,1,none,,,,inside Other neurological conditions,
 oncology,MONDO:0015759,B-cell non-Hodgkin lymphoma,1,shared,762,Non-Hodgkin lymphoma,7214068.0,"within Non-Hodgkin lymphoma, held by follicular lymphoma",
 oncology,MONDO:0100280,Waldenstrom macroglobulinemia,1,shared,762,Non-Hodgkin lymphoma,7214068.0,"within Non-Hodgkin lymphoma, held by follicular lymphoma",
@@ -73,7 +80,6 @@ oncology,MONDO:0018876,mantle cell lymphoma,2,shared,762,Non-Hodgkin lymphoma,72
 oncology,MONDO:0017604,marginal zone lymphoma,1,shared,762,Non-Hodgkin lymphoma,7214068.0,"within Non-Hodgkin lymphoma, held by follicular lymphoma",
 oncology,MONDO:0018881,myelodysplastic syndrome,1,none,,,,inside Other malignant neoplasms,
 oncology,MONDO:0044903,myelofibrosis,1,none,,,,inside Other neoplasms,
-oncology,MONDO:0008433,small cell lung carcinoma,1,shared,680,"Trachea, bronchus, lung cancers",43461011.0,"within lung cancers, held by NSCLC",
 ophthalmology,MONDO:0004728,diabetic macular edema,1,none,,,,inside Other vision loss,
 ophthalmology,MONDO:0006733,dry eye syndrome,1,none,,,,no WHO cause,
 ophthalmology,MONDO:0019200,retinitis pigmentosa,1,none,,,,inside Other vision loss,
