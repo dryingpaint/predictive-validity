@@ -1127,6 +1127,21 @@ def fig5():
     save(fig, 5, parts)
 
 
+@styled
+def fig5_panel_a():
+    """Fig. 5 as its panel a alone (remaining_panel), for a main figure whose panel b moves to Extended Data: the same
+    axes as fig5's upper half, with no panel letter."""
+    fig = main_figure(56)
+    all1, all2 = place(fig, 46, 3, 73, 2.6), place(fig, 123, 3, 55, 2.6)
+    a1 = place(fig, 46, 7, 73, 34)
+    a2 = place(fig, 123, 7, 55, 34, sharey=a1)
+    values = remaining_panel(a1, a2, all1, all2)
+    legend_below(a1, 8)
+    a2.tick_params(axis="y", labelleft=False)
+    journal.letters(fig, {})
+    journal.save(fig, os.path.join(PAPER, "fig5_panel_a"), values.assign(panel="a"))
+
+
 # Extended Data ------------------------------------------------------------------------------------------------------
 
 EXTENDED = "extended_data_fig"
@@ -1471,7 +1486,7 @@ def supplementary_data1() -> None:
 
 
 def main():
-    for draw in (fig1, fig2, fig3, fig4, fig5, table1, extended_data_fig1, extended_data_fig2, extended_data_fig3,
+    for draw in (fig1, fig2, fig3, fig4, fig5, fig5_panel_a, table1, extended_data_fig1, extended_data_fig2, extended_data_fig3,
                  extended_data_fig4, extended_data_fig5, extended_data_fig6, extended_data_fig7, extended_data_fig8,
                  extended_data_fig9, extended_data_fig10, supplementary_table5, supplementary_table6,
                  supplementary_data1):

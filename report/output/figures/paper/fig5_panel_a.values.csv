@@ -1,0 +1,101 @@
+group,class,measure,status,value,panel
+Choosing the target,complex,diseases,Never tried,323.0,a
+Choosing the target,complex,diseases,"Tried, none approved",90.0,a
+Choosing the target,complex,diseases,"Approved, not judged",37.0,a
+Choosing the target,complex,diseases,"Approved, not solved",37.0,a
+Choosing the target,complex,diseases,Solved,16.0,a
+Choosing the target,complex,dalys,Never tried,52.29510071531877,a
+Choosing the target,complex,dalys,"Tried, none approved",90.08195450180322,a
+Choosing the target,complex,dalys,"Approved, not judged",77.80295717519945,a
+Choosing the target,complex,dalys,"Approved, not solved",219.20457280994432,a
+Choosing the target,complex,dalys,Solved,98.26712104626209,a
+Choosing the target,acquired,diseases,Never tried,2204.0,a
+Choosing the target,acquired,diseases,"Tried, none approved",251.0,a
+Choosing the target,acquired,diseases,"Approved, not judged",99.0,a
+Choosing the target,acquired,diseases,"Approved, not solved",43.0,a
+Choosing the target,acquired,diseases,Solved,23.0,a
+Choosing the target,acquired,dalys,Never tried,141.22310651668363,a
+Choosing the target,acquired,dalys,"Tried, none approved",133.11909755164837,a
+Choosing the target,acquired,dalys,"Approved, not judged",153.94455381239513,a
+Choosing the target,acquired,dalys,"Approved, not solved",86.03925258486423,a
+Choosing the target,acquired,dalys,Solved,6.351159923497426,a
+Choosing the target,complex_with_monogenic_forms,diseases,Never tried,154.0,a
+Choosing the target,complex_with_monogenic_forms,diseases,"Tried, none approved",68.0,a
+Choosing the target,complex_with_monogenic_forms,diseases,"Approved, not judged",31.0,a
+Choosing the target,complex_with_monogenic_forms,diseases,"Approved, not solved",23.0,a
+Choosing the target,complex_with_monogenic_forms,diseases,Solved,17.0,a
+Choosing the target,complex_with_monogenic_forms,dalys,Never tried,9.72431501100418,a
+Choosing the target,complex_with_monogenic_forms,dalys,"Tried, none approved",33.62171963653184,a
+Choosing the target,complex_with_monogenic_forms,dalys,"Approved, not judged",45.496077247977915,a
+Choosing the target,complex_with_monogenic_forms,dalys,"Approved, not solved",133.1351988076327,a
+Choosing the target,complex_with_monogenic_forms,dalys,Solved,127.61104567541206,a
+Target in a tumour or pathogen,infectious,diseases,Never tried,577.0,a
+Target in a tumour or pathogen,infectious,diseases,"Tried, none approved",93.0,a
+Target in a tumour or pathogen,infectious,diseases,"Approved, not judged",101.0,a
+Target in a tumour or pathogen,infectious,diseases,"Approved, not solved",12.0,a
+Target in a tumour or pathogen,infectious,diseases,Solved,39.0,a
+Target in a tumour or pathogen,infectious,dalys,Never tried,61.33851033355104,a
+Target in a tumour or pathogen,infectious,dalys,"Tried, none approved",38.06219064712946,a
+Target in a tumour or pathogen,infectious,dalys,"Approved, not judged",137.23911177280402,a
+Target in a tumour or pathogen,infectious,dalys,"Approved, not solved",0.7037095610083087,a
+Target in a tumour or pathogen,infectious,dalys,Solved,228.99150181332055,a
+Target in a tumour or pathogen,cancer,diseases,Never tried,1189.0,a
+Target in a tumour or pathogen,cancer,diseases,"Tried, none approved",309.0,a
+Target in a tumour or pathogen,cancer,diseases,"Approved, not judged",179.0,a
+Target in a tumour or pathogen,cancer,diseases,"Approved, not solved",35.0,a
+Target in a tumour or pathogen,cancer,diseases,Solved,20.0,a
+Target in a tumour or pathogen,cancer,dalys,Never tried,28.94340914468382,a
+Target in a tumour or pathogen,cancer,dalys,"Tried, none approved",30.46855507114799,a
+Target in a tumour or pathogen,cancer,dalys,"Approved, not judged",94.32165398655036,a
+Target in a tumour or pathogen,cancer,dalys,"Approved, not solved",46.52605339522543,a
+Target in a tumour or pathogen,cancer,dalys,Solved,31.21800784775555,a
+Target known,monogenic,diseases,Never tried,5299.0,a
+Target known,monogenic,diseases,"Tried, none approved",128.0,a
+Target known,monogenic,diseases,"Approved, not judged",34.0,a
+Target known,monogenic,diseases,"Approved, not solved",17.0,a
+Target known,monogenic,diseases,Solved,9.0,a
+Target known,monogenic,dalys,Never tried,23.12508478044649,a
+Target known,monogenic,dalys,"Tried, none approved",2.4805923593921135,a
+Target known,monogenic,dalys,"Approved, not judged",1.0570516026120698,a
+Target known,monogenic,dalys,"Approved, not solved",6.99136796864303,a
+Target known,monogenic,dalys,Solved,0.5014186651888048,a
+Target known,mendelian_heterogeneous,diseases,Never tried,873.0,a
+Target known,mendelian_heterogeneous,diseases,"Tried, none approved",92.0,a
+Target known,mendelian_heterogeneous,diseases,"Approved, not judged",26.0,a
+Target known,mendelian_heterogeneous,diseases,"Approved, not solved",7.0,a
+Target known,mendelian_heterogeneous,diseases,Solved,10.0,a
+Target known,mendelian_heterogeneous,dalys,Never tried,9.606635633189704,a
+Target known,mendelian_heterogeneous,dalys,"Tried, none approved",4.864127743988161,a
+Target known,mendelian_heterogeneous,dalys,"Approved, not judged",10.868470510411369,a
+Target known,mendelian_heterogeneous,dalys,"Approved, not solved",0.2619765360747356,a
+Target known,mendelian_heterogeneous,dalys,Solved,0.3919963102869765,a
+Target known,chromosomal,diseases,Never tried,367.0,a
+Target known,chromosomal,diseases,"Tried, none approved",7.0,a
+Target known,chromosomal,diseases,"Approved, not judged",2.0,a
+Target known,chromosomal,diseases,"Approved, not solved",0.0,a
+Target known,chromosomal,diseases,Solved,0.0,a
+Target known,chromosomal,dalys,Never tried,1.2734974179435978,a
+Target known,chromosomal,dalys,"Tried, none approved",2.2933452589826717,a
+Target known,chromosomal,dalys,"Approved, not judged",0.32341606060606054,a
+Target known,chromosomal,dalys,"Approved, not solved",0.0,a
+Target known,chromosomal,dalys,Solved,0.0,a
+The cause,mendelian_gene_unknown,diseases,Never tried,2000.0,a
+The cause,mendelian_gene_unknown,diseases,"Tried, none approved",6.0,a
+The cause,mendelian_gene_unknown,diseases,"Approved, not judged",3.0,a
+The cause,mendelian_gene_unknown,diseases,"Approved, not solved",0.0,a
+The cause,mendelian_gene_unknown,diseases,Solved,0.0,a
+The cause,mendelian_gene_unknown,dalys,Never tried,7.9873095218021435,a
+The cause,mendelian_gene_unknown,dalys,"Tried, none approved",0.040627459783452856,a
+The cause,mendelian_gene_unknown,dalys,"Approved, not judged",0.015312104742074407,a
+The cause,mendelian_gene_unknown,dalys,"Approved, not solved",0.0,a
+The cause,mendelian_gene_unknown,dalys,Solved,0.0,a
+All diseases,all,diseases,Never tried,12986.0,a
+All diseases,all,diseases,"Tried, none approved",1044.0,a
+All diseases,all,diseases,"Approved, not judged",512.0,a
+All diseases,all,diseases,"Approved, not solved",174.0,a
+All diseases,all,diseases,Solved,134.0,a
+All diseases,all,dalys,Never tried,335.51696907462343,a
+All diseases,all,dalys,"Tried, none approved",335.0322102304073,a
+All diseases,all,dalys,"Approved, not judged",521.0686042732984,a
+All diseases,all,dalys,"Approved, not solved",492.8621316633928,a
+All diseases,all,dalys,Solved,493.3322512817234,a
