@@ -438,17 +438,9 @@ def label_rows(ax, layout) -> None:
     ax.spines["left"].set_visible(False)
 
 
-@styled
-def figure(g: pd.DataFrame, s: pd.DataFrame, stem: str = os.path.join(OUT, "figure"), axes=AXES,
-           depth: float = journal.MAX_HEIGHT) -> None:
-    """(a) and (b) of the module docstring on shared rows for the kinds of gene in axes, from genes() and programs()
-    or their saved CSVs, drawn depth inches deep and written to stem."""
-    fig = plt.figure(figsize=(journal.DOUBLE, depth))
-    foot = 0.12 * journal.MAX_HEIGHT / depth  # the axis title and legend below the rows keep their depth
-    a = fig.add_axes((0.22, foot, 0.28, 0.99 - foot))
-    b = fig.add_axes((0.54, foot, 0.38, 0.99 - foot), sharey=a)
-    for x, y, letter in ((0.005, 0.997, "a"), (0.52, 0.997, "b")):
-        fig.text(x, y, letter, fontsize=journal.PANEL, fontweight="bold", va="top")
+def panels(a, b, g: pd.DataFrame, s: pd.DataFrame, axes=AXES) -> pd.DataFrame:
+    """(a) and (b) of the module docstring drawn on axes a and b, on shared rows for the kinds of gene in axes, from
+    genes() and programs() or their saved CSVs; returns the plotted values."""
     layout = rows(axes)
     values = []
 
@@ -502,8 +494,18 @@ def figure(g: pd.DataFrame, s: pd.DataFrame, stem: str = os.path.join(OUT, "figu
     b.tick_params(axis="y", labelleft=False, length=0)
     b.spines["left"].set_visible(False)
     a.set_ylim(layout[-1][0] - 0.6, layout[0][0] + 0.6)
+    return pd.DataFrame(values)
 
-    journal.save(fig, stem, pd.DataFrame(values))
+
+@styled
+def figure(g: pd.DataFrame, s: pd.DataFrame) -> None:
+    """panels at the depth of a page, written to OUT as figure."""
+    fig = plt.figure(figsize=(journal.DOUBLE, journal.MAX_HEIGHT))
+    a = fig.add_axes((0.22, 0.12, 0.28, 0.87))
+    b = fig.add_axes((0.54, 0.12, 0.38, 0.87), sharey=a)
+    for x, y, letter in ((0.005, 0.997, "a"), (0.52, 0.997, "b")):
+        fig.text(x, y, letter, fontsize=journal.PANEL, fontweight="bold", va="top")
+    journal.save(fig, os.path.join(OUT, "figure"), panels(a, b, g, s))
 
 
 @styled
