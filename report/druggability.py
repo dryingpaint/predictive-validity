@@ -94,8 +94,8 @@ G2P_MECHANISMS = {"loss of function": "loss_of_function", "gain of function": "g
                   "dominant negative": "dominant_negative"}
 FAMILIES = {"gpcr": "GPCR", "ion_channel": "Ion channel", "nuclear_receptor": "Nuclear receptor", "kinase": "Kinase",
             "enzyme": "Other enzyme", "transporter": "Transporter", "receptor": "Other receptor",
-            "ligand": "Hormone, cytokine, growth factor", "transcription_factor": "Transcription factor",
-            "other": "Scaffold, structural, other"}
+            "ligand": "Hormone, cytokine, growth factor", "surface_protein": "Other cell-surface protein",
+            "transcription_factor": "Transcription factor", "other": "Scaffold, structural, other"}
 LOCATIONS = {"cell_surface": "Cell surface", "secreted": "Secreted", "intracellular": "Inside the cell"}
 # LOEUF bands, most to least constrained: (upper bound, key, label); 0.6 is gnomAD's threshold for intolerance
 CONSTRAINT_BANDS = [(0.35, "strong", "Strongly constrained (< 0.35)"),
@@ -438,17 +438,9 @@ def label_rows(ax, layout) -> None:
     ax.spines["left"].set_visible(False)
 
 
-@styled
-def figure(g: pd.DataFrame, s: pd.DataFrame, stem: str = os.path.join(OUT, "figure"), axes=AXES,
-           depth: float = journal.MAX_HEIGHT) -> None:
-    """(a) and (b) of the module docstring on shared rows for the kinds of gene in axes, from genes() and programs()
-    or their saved CSVs, drawn depth inches deep and written to stem."""
-    fig = plt.figure(figsize=(journal.DOUBLE, depth))
-    foot = 0.12 * journal.MAX_HEIGHT / depth  # the axis title and legend below the rows keep their depth
-    a = fig.add_axes((0.22, foot, 0.28, 0.99 - foot))
-    b = fig.add_axes((0.54, foot, 0.38, 0.99 - foot), sharey=a)
-    for x, y, letter in ((0.005, 0.997, "a"), (0.52, 0.997, "b")):
-        fig.text(x, y, letter, fontsize=journal.PANEL, fontweight="bold", va="top")
+def panels(a, b, g: pd.DataFrame, s: pd.DataFrame, axes=AXES) -> pd.DataFrame:
+    """(a) and (b) of the module docstring drawn on axes a and b, on shared rows for the kinds of gene in axes, from
+    genes() and programs() or their saved CSVs; returns the plotted values."""
     layout = rows(axes)
     values = []
 
@@ -502,8 +494,18 @@ def figure(g: pd.DataFrame, s: pd.DataFrame, stem: str = os.path.join(OUT, "figu
     b.tick_params(axis="y", labelleft=False, length=0)
     b.spines["left"].set_visible(False)
     a.set_ylim(layout[-1][0] - 0.6, layout[0][0] + 0.6)
+    return pd.DataFrame(values)
 
-    journal.save(fig, stem, pd.DataFrame(values))
+
+@styled
+def figure(g: pd.DataFrame, s: pd.DataFrame) -> None:
+    """panels at the depth of a page, written to OUT as figure."""
+    fig = plt.figure(figsize=(journal.DOUBLE, journal.MAX_HEIGHT))
+    a = fig.add_axes((0.22, 0.12, 0.28, 0.87))
+    b = fig.add_axes((0.54, 0.12, 0.38, 0.87), sharey=a)
+    for x, y, letter in ((0.005, 0.997, "a"), (0.52, 0.997, "b")):
+        fig.text(x, y, letter, fontsize=journal.PANEL, fontweight="bold", va="top")
+    journal.save(fig, os.path.join(OUT, "figure"), panels(a, b, g, s))
 
 
 @styled
@@ -544,7 +546,7 @@ MODALITY_GROUPS = {"small_molecule": "small_molecule", "monoclonal_antibody": "a
                    "other_oligonucleotide": "oligonucleotide", "mrna": "oligonucleotide",
                    "gene_therapy": "gene_therapy", "car_t": "cell_therapy", "other_cell_therapy": "cell_therapy"}
 MODALITIES = {"small_molecule": ("Small molecule", journal.INK), "degrader": ("Small-molecule degrader", journal.MID),
-              "protein": ("Protein or peptide", journal.NEUTRAL), "antibody": ("Antibody", journal.BLUE),
+              "protein": ("Protein or peptide", journal.PURPLE), "antibody": ("Antibody", journal.BLUE),
               "conjugate": ("Antibody-drug conjugate or radioligand", journal.SKY),
               "cell_therapy": ("Cell therapy", journal.VERMILION), "gene_therapy": ("Gene therapy", journal.ORANGE),
               "oligonucleotide": ("Oligonucleotide", journal.GREEN), "other": ("Other", journal.LIGHT)}
@@ -575,8 +577,9 @@ MODALITY_ROWS = [("Binding pocket (AlphaFold)", [("Highly druggable (0.8 or more
                  ("Protein family", [("GPCR", "family", "gpcr"), ("Kinase", "family", "kinase"),
                                      ("Ion channel", "family", "ion_channel"),
                                      ("Hormone, cytokine, growth factor", "family", "ligand"),
+                                     (FAMILIES["surface_protein"], "family", "surface_protein"),
                                      ("Transcription factor", "family", "transcription_factor"),
-                                     ("Scaffold, structural, other", "family", "other")]),
+                                     (FAMILIES["other"], "family", "other")]),
                  ("How the gene's variants act", [("Gain of function", "mechanism", "gain_of_function"),
                                                   ("Loss of function", "mechanism", "loss_of_function")])]
 
@@ -596,34 +599,45 @@ def drugs(g: pd.DataFrame) -> pd.DataFrame:
                     year=pd.to_datetime(d.first_trial).dt.year).reset_index()
 
 
+def modality_bars(ax, dr: pd.DataFrame, members: list[tuple[float, str, str]]) -> list[dict]:
+    """For each kind of target of members (the row it is drawn on, the column of drugs() and its level), the modalities
+    of the drugs against it as one stacked bar, with the number of drugs at its right."""
+    values = []
+    for i, (y, col, level) in enumerate(members):
+        x = dr[dr[col].eq(level)]
+        left = 0.0
+        for k, (mlab, colour) in MODALITIES.items():
+            w = x.group.eq(k).mean() * 100
+            ax.barh(y, w, left=left, height=0.7, color=colour, linewidth=0, label=None if i else mlab)
+            values.append({"panel": "a", "axis": col, "level": level, "modality": k, "drugs": len(x),
+                           "share": w / 100})
+            left += w
+        ax.text(101, y, f"{len(x):,}", va="center", fontsize=journal.FLOOR)
+    ax.set_xlim(0, 100)
+    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    return values
+
+
 def modality_panels(a, b, c, dr: pd.DataFrame) -> pd.DataFrame:
-    """On three axes, from drugs() or its saved CSV: (a) the modalities of the drugs against each kind of target; (b)
-    the share of new drugs against each of TREND_KINDS by year of first trial, 3-year averages with Wilson 95% bands;
-    (c) the modalities of new drugs by year of first trial, 3-year averages; both over TREND_YEARS."""
-    values, y, ticks = [], 0.0, []
-    for heading, members in MODALITY_ROWS:
+    """On three axes, from drugs() or its saved CSV: (a) the modalities of the drugs against each kind of target
+    (modality_bars over MODALITY_ROWS); (b) the share of new drugs against each of TREND_KINDS by year of first trial,
+    3-year averages with Wilson 95% bands; (c) the modalities of new drugs by year of first trial, 3-year averages;
+    both over TREND_YEARS."""
+    y, ticks, members = 0.0, [], []
+    for heading, rows in MODALITY_ROWS:
         ticks.append((y, heading, True))
         y -= 1
-        for label, col, level in members:
-            x = dr[dr[col].eq(level)]
-            left = 0.0
-            for k, (mlab, colour) in MODALITIES.items():
-                w = x.group.eq(k).mean() * 100
-                a.barh(y, w, left=left, height=0.7, color=colour, linewidth=0, label=mlab if len(ticks) == 1 else None)
-                values.append({"panel": "a", "axis": col, "level": level, "modality": k, "drugs": len(x),
-                               "share": w / 100})
-                left += w
-            a.text(101, y, f"{len(x):,}", va="center", fontsize=journal.FLOOR)
+        for label, col, level in rows:
+            members.append((y, col, level))
             ticks.append((y, label, False))
             y -= 1
         y -= 0.4
+    values = modality_bars(a, dr, members)
     a.set_yticks([t[0] for t in ticks], [t[1] for t in ticks])
     for t, (_, _, bold) in zip(a.get_yticklabels(), ticks):
         if bold:
             t.set_fontweight("bold")
     a.set_ylim(y + 0.4, 0.6)
-    a.set_xlim(0, 100)
-    a.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
     a.set_xlabel("Drugs against each kind of target (drugs at right)")
     a.tick_params(axis="y", length=0)
     a.spines["left"].set_visible(False)
