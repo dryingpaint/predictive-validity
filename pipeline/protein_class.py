@@ -8,9 +8,9 @@ Downloads UniProt's reviewed human entries and the Human Protein Atlas once into
 .cache/uniprot and .cache/hpa, named by release, which is recorded in
 preclin.evidence_source_release; later loads read the newest cached copy. Each HGNC
 gene takes the first of its UniProt accessions that is a reviewed human entry. The
-family and location follow from UniProt's curated keywords, EC numbers and family
-names alone (FAMILY_RULES, location), so they hold whether or not anyone has made a
-drug for the protein.
+family and location follow from UniProt's curated keywords, EC numbers, family names
+and membrane topology alone (FAMILY_RULES, location), so they hold whether or not
+anyone has made a drug for the protein.
 
 pockets reads the AlphaFold human proteome archive (ALPHAFOLD, downloaded by hand
 into .cache/alphafold: 5 GB; its models are extracted once into MODELS), removes each model's residues of pLDDT below
@@ -43,7 +43,7 @@ from psycopg2.extras import execute_values
 from pipeline import llm
 
 URL = ("https://rest.uniprot.org/uniprotkb/stream?query=organism_id:9606+AND+reviewed:true&format=tsv"
-       "&fields=accession,gene_primary,keywordid,ec,protein_families")
+       "&fields=accession,gene_primary,keywordid,ec,protein_families,ft_topo_dom")
 CACHE = os.path.join(llm.REPO, ".cache", "uniprot")
 HPA_URLS = {"proteinatlas": "https://www.proteinatlas.org/download/proteinatlas.tsv.zip",
             "consensus": "https://www.proteinatlas.org/download/tsv/rna_tissue_consensus.tsv.zip"}
@@ -61,38 +61,43 @@ MIN_RESIDUES = 30  # a model with fewer confident residues has no pocket
 GPCR, ION_CHANNEL, KINASE, TRANSPORT, DNA_BINDING, TRANSCRIPTION, RECEPTOR = (
     "KW-0297", "KW-0407", "KW-0418", "KW-0813", "KW-0238", "KW-0805", "KW-0675")
 LIGANDS = {"KW-0372", "KW-0202", "KW-0339"}  # hormone, cytokine, growth factor
-TRANSMEMBRANE, GPI_ANCHOR, CELL_MEMBRANE, SECRETED = "KW-0812", "KW-0336", "KW-1003", "KW-0964"
+TRANSMEMBRANE, GPI_ANCHOR, CELL_MEMBRANE, SECRETED, SIGNAL = "KW-0812", "KW-0336", "KW-1003", "KW-0964", "KW-0732"
+EXTRACELLULAR = 'note="Extracellular"'  # a topological domain outside the cell, in UniProt's feature text
 
 # The family of a protein is the first rule it meets, from the most specific to the broadest: a receptor tyrosine
-# kinase is a kinase, a nuclear receptor is not counted with the other transcription factors, and a transporter
-# is a membrane protein that carries something across it.
+# kinase is a kinase, a nuclear receptor is not counted with the other transcription factors, a transporter
+# is a membrane protein that carries something across it, and a protein of the cell surface that is none of these
+# (PD-1, CD19) is not counted with the scaffold and structural proteins inside the cell. loc is its location().
 FAMILY_RULES = [
-    ("gpcr", lambda kw, ec, fam: GPCR in kw),
-    ("ion_channel", lambda kw, ec, fam: ION_CHANNEL in kw),
-    ("nuclear_receptor", lambda kw, ec, fam: "nuclear hormone receptor family" in fam),
-    ("kinase", lambda kw, ec, fam: KINASE in kw),
-    ("enzyme", lambda kw, ec, fam: bool(ec)),
-    ("transporter", lambda kw, ec, fam: TRANSPORT in kw and TRANSMEMBRANE in kw),
-    ("transcription_factor", lambda kw, ec, fam: DNA_BINDING in kw and TRANSCRIPTION in kw),
-    ("receptor", lambda kw, ec, fam: RECEPTOR in kw),
-    ("ligand", lambda kw, ec, fam: bool(LIGANDS & kw)),
+    ("gpcr", lambda kw, ec, fam, loc: GPCR in kw),
+    ("ion_channel", lambda kw, ec, fam, loc: ION_CHANNEL in kw),
+    ("nuclear_receptor", lambda kw, ec, fam, loc: "nuclear hormone receptor family" in fam),
+    ("kinase", lambda kw, ec, fam, loc: KINASE in kw),
+    ("enzyme", lambda kw, ec, fam, loc: bool(ec)),
+    ("transporter", lambda kw, ec, fam, loc: TRANSPORT in kw and TRANSMEMBRANE in kw),
+    ("transcription_factor", lambda kw, ec, fam, loc: DNA_BINDING in kw and TRANSCRIPTION in kw),
+    ("receptor", lambda kw, ec, fam, loc: RECEPTOR in kw),
+    ("ligand", lambda kw, ec, fam, loc: bool(LIGANDS & kw)),
+    ("surface_protein", lambda kw, ec, fam, loc: loc == "cell_surface"),
 ]
 
 
-def family(kw: set[str], ec: str, fam: str) -> str:
-    return next((name for name, rule in FAMILY_RULES if rule(kw, ec, fam.lower())), "other")
+def family(kw: set[str], ec: str, fam: str, loc: str) -> str:
+    return next((name for name, rule in FAMILY_RULES if rule(kw, ec, fam.lower(), loc)), "other")
 
 
-def location(kw: set[str]) -> str:
-    """cell_surface: anchored in the plasma membrane by a transmembrane segment or GPI, so an antibody can reach it;
-    secreted: released from the cell and not membrane-bound; intracellular: everything else, including proteins on
-    the inner face of the plasma membrane (KRAS) and in organelle membranes. A DNA-binding protein acts in the nucleus,
+def location(kw: set[str], topology: str) -> str:
+    """cell_surface: anchored in the membrane by a transmembrane segment or GPI and either annotated to the plasma
+    membrane or with a topological domain outside the cell (OX40, which UniProt places only in "Membrane"), so an
+    antibody can reach it; secreted: released from the cell and not membrane-bound, by annotation or as a hormone,
+    cytokine or growth factor with a signal peptide (HGF); intracellular: everything else, including proteins on the
+    inner face of the plasma membrane (KRAS) and in organelle membranes. A DNA-binding protein acts in the nucleus,
     whatever minor isoform reaches the membrane (ESR1)."""
     if DNA_BINDING in kw:
         return "intracellular"
-    if CELL_MEMBRANE in kw and (TRANSMEMBRANE in kw or GPI_ANCHOR in kw):
+    if (TRANSMEMBRANE in kw or GPI_ANCHOR in kw) and (CELL_MEMBRANE in kw or EXTRACELLULAR in topology):
         return "cell_surface"
-    if SECRETED in kw and TRANSMEMBRANE not in kw:
+    if TRANSMEMBRANE not in kw and (SECRETED in kw or (SIGNAL in kw and LIGANDS & kw)):
         return "secreted"
     return "intracellular"
 
@@ -191,7 +196,8 @@ def load(_args) -> None:
             continue
         e = entries[acc]
         kw = set(e["Keyword ID"].split("; ")) - {""}
-        rows.append((symbol, ensembl, acc, family(kw, e["EC number"], e["Protein families"]), location(kw)))
+        loc = location(kw, e["Topological domain"])
+        rows.append((symbol, ensembl, acc, family(kw, e["EC number"], e["Protein families"], loc), loc))
     hpa_release, hpa_path, expression = hpa()
     pocket_of = pd.read_csv(POCKETS).set_index("uniprot_id") if os.path.exists(POCKETS) else None
     with llm.connect() as conn, conn.cursor() as cur:

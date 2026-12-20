@@ -994,33 +994,34 @@ def goal_rows(invader: bool) -> pd.DataFrame:
 
 def goal_columns(t: pd.DataFrame, room: list[int]) -> list[list[tuple]]:
     """The diseases of t (goal_rows) as rows under a heading per area, (heading or None, disease or None), dealt in
-    order into columns that hold room[i] rows each. An area cut by the end of a column goes on in the next under its
-    heading again, marked as continued, and no column ends on a heading."""
+    order into columns that hold room[i] rows each. An area is never cut: one that does not fit under the last starts
+    the next column."""
     columns, i = [[] for _ in room], 0
     for area, g in t.groupby("area", sort=False):
-        name, rows = area_name(area), [(None, r) for r in g.itertuples()]
-        head = name
-        while rows:
-            free = room[i] - len(columns[i]) - 1  # disease rows that fit under a heading here
-            if free < 1:
-                i += 1
-                continue
-            columns[i] += [(head, None), *rows[:free]]
-            rows, head = rows[free:], f"{name} (continued)"
+        block = [(area_name(area), None), *((None, r) for r in g.itertuples())]
+        while len(columns[i]) + len(block) > room[i]:
+            i += 1
+            if i == len(room):
+                raise ValueError(f"no column has room for the {len(block)} rows of {area}")
+        columns[i] += block
     return columns
 
 
 def goal_panel(axes, room: list[int]) -> pd.DataFrame:
-    """Every disease of goal_rows as a row under its area, the areas outside GOAL_INVADER_AREAS first, over the columns
-    of rows axes (goal_columns, room[i] rows in axes[i]): how far its best single drug brings patients (filled dot)
-    and, where a combination goes further, how far that goes (open dot), against the goal at SOLVED_AT, coloured by
-    GOAL_COLORS. The drug or combination of each row is in the returned values, not drawn."""
-    t = pd.concat([goal_rows(invader=False), goal_rows(invader=True)], ignore_index=True)
+    """Every disease of goal_rows as a row under its area over the columns of rows axes (goal_columns, room[i] rows in
+    axes[i]), the areas of GOAL_INVADER_AREAS in the last column and the others in the columns before it: how far its
+    best single drug brings patients (filled dot) and, where a combination goes further, how far that goes (open dot),
+    against the goal at SOLVED_AT, coloured by GOAL_COLORS. The drug or combination of each row is in the returned
+    values, not drawn."""
+    others, invaders = goal_rows(invader=False), goal_rows(invader=True)
+    t = pd.concat([others, invaders], ignore_index=True)
+    parts = goal_columns(others, room[:-1]) + goal_columns(invaders, room[-1:])
     color = {k: c for keys, _, c in GOAL_COLORS for k in keys}
     depth = max(room)
-    for ax, part, rows in zip(axes, goal_columns(t, room), room):
+    for ax, part, rows in zip(axes, parts, room):
         ticks, labels = [], []
-        for y, (head, r) in enumerate(part, start=depth - rows):  # a shorter column ends level with the others
+        first = depth - len(part)  # every column ends level with the others, whatever room it has left
+        for y, (head, r) in enumerate(part, start=first):
             ticks.append(-y)
             labels.append(head or GOAL_NAMES.get(r.disease, r.disease[0].upper() + r.disease[1:]))
             if head:
@@ -1035,7 +1036,8 @@ def goal_panel(axes, room: list[int]) -> pd.DataFrame:
         ax.set_yticks(ticks, labels, fontsize=journal.FLOOR)
         for tick, (head, _) in zip(ax.get_yticklabels(), part):
             tick.set_fontweight("bold" if head else "normal")
-        ax.axvline(SOLVED_AT, color=journal.INK, linewidth=0.5, linestyle=(0, (3, 2)), zorder=1)
+        ax.plot([SOLVED_AT] * 2, [-depth + 0.4, -first + 0.6], color=journal.INK, linewidth=0.5,
+                linestyle=(0, (3, 2)), zorder=1)
         ax.set_xlim(0, 1)
         ax.set_xticks([0, 0.5, 1], ["0%", "50%", "100%"])
         ax.set_ylim(-depth + 0.4, -(depth - rows) + 0.6)
@@ -1307,15 +1309,15 @@ def extended_data_fig10():
     """What approved drugs reach: (a) the diseases judged solved or not, all together and by disease area
     (solved_by_area_panel); (b) how far the best single drug and the best combination bring each disease that has
     drugs on three or more pathways, in every area (goal_panel)."""
-    fig = plt.figure(figsize=(journal.DOUBLE, EXTENDED_DEPTH * journal.MM))  # axes placed by hand
-    top, foot, pitch, lefts = 12, 8.5, 2.2, (44, 105, 166)  # mm; pitch is a row of b
-    full = int((EXTENDED_DEPTH - foot - top) / pitch)
+    depth, foot, pitch, lefts = 170, 15, 2.16, (44, 105, 166)  # mm; pitch is a row of b, foot its axis and legend
+    fig = plt.figure(figsize=(journal.DOUBLE, depth * journal.MM))  # axes placed by hand
+    full = int((depth - foot) / pitch)
     room = [full - 26, full, full]  # the first column starts below a
-    a = place(fig, 27, 10, 20, 38)
-    axes = [place(fig, x, EXTENDED_DEPTH - foot - n * pitch, 13, n * pitch) for x, n in zip(lefts, room)]
+    a = place(fig, 27, 10.5, 20, 38)
+    axes = [place(fig, x, depth - foot - n * pitch, 13, n * pitch) for x, n in zip(lefts, room)]
     parts = {"a": solved_by_area_panel(a), "b": goal_panel(axes, room)}
     axes[1].set_xlabel("Patients brought to the treatment goal beyond the control arm, or events prevented")
-    fig.legend(handles=goal_handles(), loc="upper left", bbox_to_anchor=(66 / 183, 1), ncols=2,  # beside a
+    fig.legend(handles=goal_handles(), loc="lower center", bbox_to_anchor=(0.5, 0), ncols=3,  # under b's axis
                fontsize=journal.FLOOR, handletextpad=0.2, columnspacing=1.5, borderaxespad=0.2)
     journal.letters(fig, {"a": a, "b": axes[0]})
     save(fig, 10, parts, EXTENDED)
