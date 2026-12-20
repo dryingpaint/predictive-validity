@@ -1,0 +1,85 @@
+disease_class,evidence,targets,class_targets,share
+All diseases,Tests causation in people,437,2729,0.16013191645291316
+All diseases,Shows association in patients,827,2729,0.3030414071088311
+All diseases,Perturbs the target outside the patient,314,2729,0.1150604617075852
+All diseases,Tests it in another species,786,2729,0.2880175888603884
+All diseases,Borrows a drug from another disease,307,2729,0.11249541956760718
+All diseases,Other,58,2729,0.021253206302674972
+Monogenic and Mendelian,Tests causation in people,89,211,0.4218009478672986
+Monogenic and Mendelian,Shows association in patients,30,211,0.14218009478672985
+Monogenic and Mendelian,Perturbs the target outside the patient,19,211,0.09004739336492891
+Monogenic and Mendelian,Tests it in another species,53,211,0.25118483412322273
+Monogenic and Mendelian,Borrows a drug from another disease,13,211,0.061611374407582936
+Monogenic and Mendelian,Other,7,211,0.03317535545023697
+Chromosomal,Tests causation in people,2,10,0.2
+Chromosomal,Shows association in patients,2,10,0.2
+Chromosomal,Perturbs the target outside the patient,0,10,0.0
+Chromosomal,Tests it in another species,2,10,0.2
+Chromosomal,Borrows a drug from another disease,4,10,0.4
+Chromosomal,Other,0,10,0.0
+"Mendelian, gene unknown",Tests causation in people,1,3,0.3333333333333333
+"Mendelian, gene unknown",Shows association in patients,0,3,0.0
+"Mendelian, gene unknown",Perturbs the target outside the patient,0,3,0.0
+"Mendelian, gene unknown",Tests it in another species,1,3,0.3333333333333333
+"Mendelian, gene unknown",Borrows a drug from another disease,1,3,0.3333333333333333
+"Mendelian, gene unknown",Other,0,3,0.0
+Monogenic,Tests causation in people,51,117,0.4358974358974359
+Monogenic,Shows association in patients,21,117,0.1794871794871795
+Monogenic,Perturbs the target outside the patient,18,117,0.15384615384615385
+Monogenic,Tests it in another species,20,117,0.17094017094017094
+Monogenic,Borrows a drug from another disease,5,117,0.042735042735042736
+Monogenic,Other,2,117,0.017094017094017096
+"Mendelian, several genes",Tests causation in people,35,81,0.43209876543209874
+"Mendelian, several genes",Shows association in patients,7,81,0.08641975308641975
+"Mendelian, several genes",Perturbs the target outside the patient,1,81,0.012345679012345678
+"Mendelian, several genes",Tests it in another species,30,81,0.37037037037037035
+"Mendelian, several genes",Borrows a drug from another disease,3,81,0.037037037037037035
+"Mendelian, several genes",Other,5,81,0.06172839506172839
+Complex and acquired,Tests causation in people,183,1391,0.13156002875629044
+Complex and acquired,Shows association in patients,372,1391,0.2674335010783609
+Complex and acquired,Perturbs the target outside the patient,86,1391,0.06182602444284687
+Complex and acquired,Tests it in another species,532,1391,0.38245866283249463
+Complex and acquired,Borrows a drug from another disease,194,1391,0.13946800862688713
+Complex and acquired,Other,24,1391,0.017253774263120056
+"Complex, rare monogenic forms",Tests causation in people,74,438,0.1689497716894977
+"Complex, rare monogenic forms",Shows association in patients,123,438,0.2808219178082192
+"Complex, rare monogenic forms",Perturbs the target outside the patient,22,438,0.0502283105022831
+"Complex, rare monogenic forms",Tests it in another species,172,438,0.3926940639269406
+"Complex, rare monogenic forms",Borrows a drug from another disease,41,438,0.09360730593607305
+"Complex, rare monogenic forms",Other,6,438,0.0136986301369863
+Complex,Tests causation in people,68,604,0.11258278145695365
+Complex,Shows association in patients,165,604,0.2731788079470199
+Complex,Perturbs the target outside the patient,43,604,0.07119205298013245
+Complex,Tests it in another species,228,604,0.37748344370860926
+Complex,Borrows a drug from another disease,89,604,0.14735099337748345
+Complex,Other,11,604,0.018211920529801324
+Acquired,Tests causation in people,41,349,0.1174785100286533
+Acquired,Shows association in patients,84,349,0.24068767908309455
+Acquired,Perturbs the target outside the patient,21,349,0.06017191977077364
+Acquired,Tests it in another species,132,349,0.37822349570200575
+Acquired,Borrows a drug from another disease,64,349,0.1833810888252149
+Acquired,Other,7,349,0.02005730659025788
+Cancer,Tests causation in people,85,647,0.13137557959814528
+Cancer,Shows association in patients,266,647,0.41112828438948995
+Cancer,Perturbs the target outside the patient,134,647,0.2071097372488408
+Cancer,Tests it in another species,89,647,0.1375579598145286
+Cancer,Borrows a drug from another disease,57,647,0.08809891808346214
+Cancer,Other,16,647,0.02472952086553323
+Infectious disease,Tests causation in people,5,63,0.07936507936507936
+Infectious disease,Shows association in patients,9,63,0.14285714285714285
+Infectious disease,Perturbs the target outside the patient,17,63,0.2698412698412698
+Infectious disease,Tests it in another species,14,63,0.2222222222222222
+Infectious disease,Borrows a drug from another disease,15,63,0.23809523809523808
+Infectious disease,Other,3,63,0.047619047619047616
+Disease groupings,Tests causation in people,72,406,0.17733990147783252
+Disease groupings,Shows association in patients,150,406,0.3694581280788177
+Disease groupings,Perturbs the target outside the patient,58,406,0.14285714285714285
+Disease groupings,Tests it in another species,93,406,0.229064039408867
+Disease groupings,Borrows a drug from another disease,25,406,0.06157635467980296
+Disease groupings,Other,8,406,0.019704433497536946
+Not classed,Tests causation in people,3,11,0.2727272727272727
+Not classed,Shows association in patients,0,11,0.0
+Not classed,Perturbs the target outside the patient,0,11,0.0
+Not classed,Tests it in another species,5,11,0.45454545454545453
+Not classed,Borrows a drug from another disease,3,11,0.2727272727272727
+Not classed,Other,0,11,0.0

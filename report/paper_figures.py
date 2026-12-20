@@ -4,7 +4,7 @@
 
 Reads report/output/<step>/ (no database access) and writes fig1 to fig3 as PNG, SVG, PDF and the plotted values as
 CSV to report/output/figures/paper/, the Extended Data figures as extended_data_fig1 to extended_data_fig10, and
-Supplementary Tables 5 and 6 as CSV and Markdown. A figure fits one page with its legend: a main figure is at most
+Supplementary Tables 5, 6 and 9 as CSV and Markdown. A figure fits one page with its legend: a main figure is at most
 MAIN_DEPTH mm deep, an Extended Data figure at most EXTENDED_DEPTH. Extended Data Table 1 is extended_data_table1.html beside them, drawn to PNG with
 
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars \
@@ -1396,6 +1396,50 @@ def supplementary_table6() -> None:
                 numbers[[*lead, *numbers.columns.drop(lead)]], pd.concat(cells, ignore_index=True))
 
 
+# Supplementary Table 9: the disease classes pooled into each of its broad rows, and its column for an origin in no
+# figures.FRAMEWORK_GROUPS group
+BROAD_CLASSES = (("Monogenic and Mendelian", ("chromosomal", "mendelian_gene_unknown", "monogenic",
+                                              "mendelian_heterogeneous")),
+                 ("Complex and acquired", ("complex_with_monogenic_forms", "complex", "acquired")),
+                 ("Cancer", ("cancer",)), ("Infectious disease", ("infectious",)),
+                 (figures.STRATUM_NAMES["grouping"], ("grouping",)), ("Not classed", (target_origin.UNCLASSED,)))
+OTHER_ORIGIN = "Other"
+
+
+def supplementary_table9() -> None:
+    """Supplementary Table 9: the targets first tested in Phase 2 or 3 in the window whose first evidence was found
+    (report.target_origin origin_by_class.csv), by disease class and by what that evidence tests
+    (figures.FRAMEWORK_GROUPS); each broad row of BROAD_CLASSES pools the classes listed under it, and a row
+    with no targets is left out."""
+    t = pd.read_csv(os.path.join(OUT, "target_origin", "origin_by_class.csv"))
+    kind = {o: title for title, origins in figures.FRAMEWORK_GROUPS for o in origins}
+    kinds = [title for title, _ in figures.FRAMEWORK_GROUPS] + [OTHER_ORIGIN]
+    c = t.assign(kind=t.origin.map(kind).fillna(OTHER_ORIGIN)).pivot_table(
+        index="genetics", columns="kind", values="targets", aggfunc="sum", fill_value=0).reindex(columns=kinds,
+                                                                                               fill_value=0)
+    rows = [("All diseases", list(c.index))]
+    for broad, classes in BROAD_CLASSES:
+        held = [g for g in classes if g in c.index]
+        if held:
+            rows.append((broad, held))
+        if len(classes) > 1:
+            rows += [(f"\u2003{figures.CLASS_NAMES[g]}", [g]) for g in held]
+    numbers, cells = [], []
+    for name, classes in rows:
+        k = c.loc[classes].sum()
+        n = int(k.sum())
+        numbers += [{"disease_class": name.strip(), "evidence": title, "targets": int(k[title]), "class_targets": n,
+                     "share": k[title] / n} for title in kinds]
+        cells.append({"Disease class": name, "Targets": f"{n:,}",
+                      **{title: f"{int(k[title]):,} ({k[title] / n:.0%})" for title in kinds}})
+    write_table("supplementary_table9", "**Supplementary Table 9 | What first proposed each target, by disease "
+                "class.** Targets first tested in a disease in a Phase 2 or 3 trial from 2008 to 2019 whose first "
+                "evidence was found, by the class of the disease and by what that evidence tests about the link "
+                "between target and disease, grouped as in Fig. 2. Cells give the number of targets and, in "
+                "parentheses, their share of the row. Indented rows are the classes pooled in the row above them.",
+                pd.DataFrame(numbers), pd.DataFrame(cells))
+
+
 # How Supplementary Data 1 names an origin that is not settled (report.target_origin UNSETTLED)
 UNSETTLED_NAMES = {"unclear": "Unclear", "disputed": "Unclear (the check of the source was disputed)",
                    "not_reached": "Unclear (the source could not be retrieved)"}
@@ -1425,7 +1469,7 @@ def main():
     for draw in (fig1, fig2, fig3, table1, extended_data_fig1, extended_data_fig2, extended_data_fig3,
                  extended_data_fig4, extended_data_fig5, extended_data_fig6, extended_data_fig7, extended_data_fig8,
                  extended_data_fig9, extended_data_fig10, supplementary_table5, supplementary_table6,
-                 supplementary_data1):
+                 supplementary_table9, supplementary_data1):
         draw()
 
 
