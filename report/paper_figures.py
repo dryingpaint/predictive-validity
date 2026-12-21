@@ -110,10 +110,6 @@ def phase_panel(ax) -> pd.DataFrame:
     return pd.DataFrame([{"row": label, "share": v, "lo": lo, "hi": hi} for label, v, lo, hi, _ in rows])
 
 
-# The stop-drilldown segments whose share of all stops Fig. 1b carries: the scientific causes of an efficacy stop
-OF_ALL = frozenset({("engaged", "not_causal"), ("efficacy", "not_engaged")})
-
-
 # Every stop as one segment, scientific failures first (shades of the efficacy hue, then safety), business in blues,
 # operational grey: (label, colour, hatched). FAMILIES label them over the top bar: (name, first, last segment).
 FAILURE_SEGMENTS = [("Target never validated in the disease", journal.EFFICACY[0], False),
@@ -205,53 +201,148 @@ def stops_panel(ax, by: str = "class", legend_beside: bool = False) -> pd.DataFr
     return pd.DataFrame(values)
 
 
-def phase_stops_panel(ax) -> pd.DataFrame:
-    """The stops of each phase as one 100% bar by cause (report.stop_causes numbers.json by_phase), in the order and
-    colours of report.style CAUSES, shares in the segments and stops at right."""
-    n = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))["by_phase"]
-    segments = [(k, figures.CAUSE_NAMES[k], color, k == "unknown") for k, color in journal.CAUSES.items()]
-    values = []
-    for i, phase in enumerate(("1", "2", "3")):
-        stops, left = n[phase]["stops"], 0.0
-        for k, _, color, hatched in segments:
-            k_n = n[phase]["shown"][k]["n"]
-            w = k_n / stops * 100
-            ax.barh(-i, w, left=left, height=0.7, color=color, hatch="////" if hatched else None,
+def stop_counts() -> tuple[int, dict, dict, dict]:
+    """The Phase 2 and 3 stops and their counts by cause, by engagement (efficacy stops) and by failure mode (engaged
+    without benefit), from report.stop_causes numbers.json drilldown."""
+    d = json.load(open(os.path.join(OUT, "stop_causes", "numbers.json")))["drilldown"]
+    n_of = lambda part: {k: v["n"] for k, v in part.items() if isinstance(v, dict) and "n" in v}
+    return d["stops"], n_of(d["shown"]), n_of(d["efficacy"]), n_of(d["engaged"])
+
+
+def column(ax, mm: float, y: float, text: str, **kw) -> None:
+    """Text ending mm right of the axes' right edge at data height y, for a column of numbers beside the bars."""
+    right = matplotlib.transforms.ScaledTranslation(mm * journal.MM, 0, ax.get_figure(root=True).dpi_scale_trans)
+    ax.text(1, y, text, transform=ax.get_yaxis_transform() + right, ha="right", va="center", fontsize=journal.FLOOR,
+            **kw)
+
+
+def rows_panel(ax, blocks: list[tuple[str, int, list[tuple[str, int, str, bool]]]], xmax: float,
+               xlabel: str) -> pd.DataFrame:
+    """Blocks of rows under bold headings: (heading, total, [(label, stops, colour, hatched)]). Each row is a bar of
+    its share of the block's total, with the share and the stops written in two columns at right."""
+    ys, names, values, y = [], [], [], 0.0
+    column(ax, 9, 0.95, "Share", fontweight="bold")
+    column(ax, 18, 0.95, "Stops", fontweight="bold")
+    for heading, total, rows in blocks:
+        ys.append(y)
+        names.append(heading)
+        y -= 1
+        for label, k, color, hatched in rows:
+            ax.barh(y, k / total * 100, height=0.66, color=color, hatch="////" if hatched else None,
                     edgecolor="white" if hatched else color, linewidth=0)
-            if w >= 6:
-                ax.text(left + w / 2, -i, f"{w:.0f}%", ha="center", va="center", fontsize=journal.FLOOR,
-                        color="white" if color in DARK_SEGMENTS else journal.INK)
-            values.append({"phase": int(phase), "cause": k, "stops": k_n, "share": k_n / stops})
-            left += w
-        ax.text(101, -i, f"{stops:,}", va="center", fontsize=journal.FLOOR)
-    ax.set_yticks([0, -1, -2], ["Phase 1", "Phase 2", "Phase 3"])
-    ax.set_xlim(0, 100)
-    ax.set_ylim(-2.5, 0.5)
+            column(ax, 9, y, f"{k / total:.1%}")
+            column(ax, 18, y, f"{k:,}")
+            values.append({"block": heading, "row": label, "stops": int(k), "of": int(total), "share": k / total})
+            ys.append(y)
+            names.append(label)
+            y -= 1
+        y -= 0.45
+    ax.set_yticks(ys, names)
+    for tick, name in zip(ax.get_yticklabels(), names):
+        if name in {b[0] for b in blocks}:
+            tick.set_fontweight("bold")
+    ax.set_ylim(ys[-1] - 0.6, 1.3)
+    ax.set_xlim(0, xmax)
     ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    ax.set_xlabel("Share of the phase's stops (stops at right)")
-    ax.legend(handles=[matplotlib.patches.Patch(facecolor=color, hatch="////" if hatched else None,
-                                                edgecolor="white" if hatched else color, label=label)
-                       for _, label, color, hatched in segments],
-              loc="upper left", bbox_to_anchor=(0, -0.32), ncols=len(segments), fontsize=journal.FLOOR,
-              handlelength=1.0, frameon=False)
+    ax.set_xlabel(xlabel)
+    bare_y(ax)
+    return pd.DataFrame(values)
+
+
+# Fig. 1a: FAILURE_SEGMENTS in two blocks, the stops whose scientific cause is resolved and the rest
+RESOLVED = (0, 1, 2, 4)
+
+
+def reasons_panel(ax) -> pd.DataFrame:
+    """Every Phase 2 and 3 stop under one of FAILURE_SEGMENTS, the stops with a resolved scientific cause (RESOLVED)
+    apart from the rest, each block largest first (rows_panel)."""
+    stops, cause, engagement, mode = stop_counts()
+    rows = [(label, k, color, hatched)
+            for (label, color, hatched), k in zip(FAILURE_SEGMENTS, failure_counts(cause, engagement, mode))]
+    largest = lambda block: sorted(block, key=lambda r: -r[1])
+    blocks = [("Resolved scientific failures", stops, largest(rows[i] for i in RESOLVED)),
+              ("Unresolved efficacy and other stops", stops,
+               largest(r for i, r in enumerate(rows) if i not in RESOLVED))]
+    return rows_panel(ax, blocks, 25, "Share of Phase 2 and 3 stops")
+
+
+def engagement_panel(ax) -> pd.DataFrame:
+    """The efficacy stops by what is known of target engagement, then the stops that engaged the target without
+    benefit by reason, each as its share of its own heading's stops (rows_panel). Efficacy stops whose trial could
+    not answer or that were not examined count with those whose engagement was never reported; engaged stops whose
+    trial could not answer count with those left unclear."""
+    _, cause, engagement, mode = stop_counts()
+    engaged = engagement["engaged_no_benefit"]
+    no_data = cause["efficacy"] - engaged - engagement["not_engaged"]
+    unclear = engaged - mode["not_causal"] - mode["drug_fell_short"] - mode["wrong_patients_or_time"]
+    blocks = [(f"Stopped for efficacy ({cause['efficacy']:,})", cause["efficacy"],
+               [("Engaged the target, no benefit", engaged, journal.EFFICACY[0], False),
+                ("Never engaged the target", engagement["not_engaged"], journal.EFFICACY[1], False),
+                ("No usable engagement data", no_data, journal.EFFICACY[3], True)]),
+              (f"Engaged the target, no benefit ({engaged:,})", engaged,
+               [(FAILURE_SEGMENTS[0][0], mode["not_causal"], journal.EFFICACY[0], False),
+                ("Validated target, wrong patients or time", mode["wrong_patients_or_time"], journal.EFFICACY[2],
+                 False),
+                ("Validated target, drug fell short", mode["drug_fell_short"], journal.EFFICACY[1], False),
+                ("Reason not resolved", unclear, journal.EFFICACY[3], True)])]
+    return rows_panel(ax, blocks, 80, "Share of the heading's stops")
+
+
+def class_panel(ax) -> pd.DataFrame:
+    """For all Phase 2 and 3 stops and those of each disease class (figures.CLASS_ROWS), the share with each resolved
+    scientific cause (RESOLVED) stacked, their sum and the class's stops at right; the dashed line is the share of all
+    stops on a target never validated in the disease (report.stop_causes numbers.json drilldown and by_class.csv)."""
+    stops, cause, engagement, mode = stop_counts()
+    t = pd.read_csv(os.path.join(OUT, "stop_causes", "by_class.csv"))
+    rows = [("All classes", stops, failure_counts(cause, engagement, mode))]
+    for c, name in figures.CLASS_ROWS.items():
+        x = t[t["class"].eq(c)]
+        part = {bar: x[x.bar.eq(bar)].set_index("level").n for bar in ("cause", "engagement", "mode")}
+        rows.append((name, int(x.stops.iloc[0]), failure_counts(part["cause"], part["engagement"], part["mode"])))
+    ys = [0.0] + [-i - 0.35 for i in range(1, len(rows))]
+    column(ax, 9, 0.95, "Sum", fontweight="bold")
+    column(ax, 18, 0.95, "Stops", fontweight="bold")
+    values = []
+    for (name, n, ks), y in zip(rows, ys):
+        left = 0.0
+        for i in RESOLVED:
+            label, color, _ = FAILURE_SEGMENTS[i]
+            w = ks[i] / n * 100
+            ax.barh(y, w, left=left, height=0.68, color=color, edgecolor="white", linewidth=0.4)
+            if w >= 3.5:
+                ax.text(left + w / 2, y, f"{w:.0f}", ha="center", va="center", fontsize=journal.FLOOR,
+                        color="white" if color in DARK_SEGMENTS else journal.INK)
+            values.append({"class": name, "segment": label, "stops": int(ks[i]), "of": n, "share": ks[i] / n})
+            left += w
+        column(ax, 9, y, f"{left:.1f}%")
+        column(ax, 18, y, f"{n:,}")
+    ax.axvline(rows[0][2][0] / stops * 100, color=journal.INK, linewidth=0.5, linestyle=(0, (3, 2)), zorder=0)
+    ax.set_yticks(ys, [r[0] for r in rows])
+    ax.get_yticklabels()[0].set_fontweight("bold")
+    ax.set_xlim(0, 40)
+    ax.set_ylim(ys[-1] - 0.5, 1.0)
+    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    ax.set_xlabel("Share of the class's Phase 2 and 3 stops")
+    right = matplotlib.transforms.ScaledTranslation(24 * journal.MM, 0, ax.get_figure(root=True).dpi_scale_trans)
+    ax.legend(handles=[matplotlib.patches.Patch(facecolor=FAILURE_SEGMENTS[i][1], edgecolor="white",
+                                                label=FAILURE_SEGMENTS[i][0]) for i in RESOLVED],
+              loc="center left", bbox_to_anchor=(1, 0.5), bbox_transform=ax.transAxes + right, fontsize=journal.FLOOR,
+              handlelength=1.0, borderaxespad=0)
     bare_y(ax)
     return pd.DataFrame(values)
 
 
 @styled
 def fig1():
-    """Why programs fail: (a) every stop of each phase by cause (phase_stops_panel), then the Phase 2 and 3 stop
-    drill-down (figures.drill_panel), its scientific causes also given as shares of all stops (OF_ALL); (b) every
-    stop of each disease class by failure mode (stops_panel)."""
-    fig = main_figure(170)
-    top = place(fig, 12, 4, 161, 15)
-    drill = place(fig, 12, 30, 163, 80)
-    b = place(fig, 40, 118, 82, 42)
-    parts = {"a": pd.concat([phase_stops_panel(top).assign(bar="by_phase"),
-                             figures.drill_panel(drill, OF_ALL, gap=1.75)], ignore_index=True),
-             "b": stops_panel(b, legend_beside=True)}
-    legend_below(top, 8)
-    journal.letters(fig, {"a": [top, drill], "b": b})
+    """Why programs fail: (a) every Phase 2 and 3 stop by reason, resolved scientific failures apart from the rest
+    (reasons_panel); (b) the efficacy stops by target engagement, then the engaged stops by reason (engagement_panel);
+    (c) the resolved scientific failures of each disease class (class_panel)."""
+    fig = main_figure(114)
+    a = place(fig, 47, 5, 30, 52)
+    b = place(fig, 144, 5, 20, 43)
+    c = place(fig, 47, 70, 68, 32)
+    parts = {"a": reasons_panel(a), "b": engagement_panel(b), "c": class_panel(c)}
+    journal.letters(fig, {"a": a, "b": b, "c": c})
     save(fig, 1, parts)
 
 
@@ -1173,7 +1264,7 @@ def extended_data_fig1():
 @styled
 def extended_data_fig2():
     """Stop causes: (a) as registered and after tracing, per phase (figures.registered_vs_traced_panel); (b) every
-    Phase 2 and 3 stop of each disease area by failure mode, as Fig. 1b (stops_panel)."""
+    Phase 2 and 3 stop of each disease area by failure mode, in the segments of Fig. 1a (stops_panel)."""
     fig = new(170)
     a, b = fig.subplots(2, 1, height_ratios=[8, 15])
     parts = {"a": figures.registered_vs_traced_panel(a), "b": stops_panel(b, "area")}
