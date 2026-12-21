@@ -569,13 +569,18 @@ FIDELITY_LABELS = os.path.join(frame.REPO, "report", "audits", "model_fidelity_l
 # Fig. 3's rows: (title, examples, disease_content levels of the rubric pooled into it, bar shade, subgroups), each
 # subgroup (title, examples, levels); a group with subgroups lists its model families under each subgroup. The
 # rubric's induced-disease and healthy-system levels pool as one group; report.model_fidelity keeps all four
-FIG3_GROUPS = [("Driven by the disease's cause", "", ("patients_disease", "engineered_cause"), journal.MID,
-                [("The patients' own disease", "patient cells and tumours, people with the disease",
-                  ("patients_disease",)),
-                 ("The cause put into a model", "tumour driver mutations, human disease mutations, viral replicons or infections",
-                  ("engineered_cause",))]),
-               ("Driven by another trigger", "collagen, bleomycin, high-fat diet, allergen, scopolamine",
-                ("provoked_disease", "healthy_system_symptom"), journal.NEUTRAL, [])]
+FIG3_GROUPS = [
+    ("Human disease or causal driver", "", ("patients_disease", "engineered_cause"), "#737373",
+     [("Patient-derived disease", "human genetics, patient tissue, PDX", ("patients_disease",)),
+      ("Engineered disease cause", "driver mutations, viral infection, transgenics", ("engineered_cause",))]),
+    ("Artificially induced disease model", "collagen, bleomycin, diet, allergen, scopolamine",
+     ("provoked_disease", "healthy_system_symptom"), "#d6d6d6", []),
+]
+FIG3_KIND_SHORT = {
+    "Tests causation in people": "Human",
+    "Perturbs the target outside the patient": "Cells",
+    "Tests it in another species": "Animal",
+}
 FIG3_UNDRAWN_FAMILIES = {"target_knockout"}  # counted in their group's total, not drawn as a row
 # The atlas cell-line family split for Fig. 3 by what the cells carry, by model_id (the rest stay "cell_line_assay")
 CELL_LINE_ROWS = {**{m: "cell_line_viral" for m in (
@@ -670,90 +675,404 @@ def carries_dumbbells(ax) -> pd.DataFrame:
     return pd.DataFrame(values)
 
 
-def content_family_panel(ax) -> pd.DataFrame:
-    """Each group of FIG3_GROUPS as a bar of the share of Fig. 3's positive predictions that held, with its subgroups
-    as narrower bars beneath it, and under each subgroup (or the group, where it has none) each model family with at
-    least MIN_FAMILY_ROW of its predictions as a dot in its kind's colour of Fig. 2, highest share first; the
-    cell-line family split by CELL_LINE_ROWS, FIG3_UNDRAWN_FAMILIES left out. 95% intervals from resampling
-    disease-mechanism pairs (held_rate)."""
+MARKERS_VALUES = os.path.join(PAPER, "extended_model_markers.values.csv")
+FIG3_FAMILY_NAMES = {
+    "target_lof_genetics": "Human loss-of-function genetics",
+    "patient_material_ex_vivo": "Patient cells or organoids",
+    "xenograft_pdx": "Patient-derived xenograft (PDX)",
+    "cell_line_viral": "Viral replicon or infected culture",
+    "syngeneic_tumour": "Syngeneic mouse tumour",
+    "xenograft_cell_line": "Cell-line xenograft",
+    "cell_line_cancer": "Cancer cell line",
+    "genetic_disease_model": "Transgenic disease model",
+    "metabolic_disease_model": "Rodent metabolic or renal model",
+    "inflammatory_disease_model": "Induced inflammatory model",
+    "allergen_challenge_human": "Human allergen challenge",
+    "behaviour_cns_model": "Rodent behaviour or pain model",
+}
+
+# Shared Swiss-grid horizontal rails in mm across the 183 mm double-column Nature width (8.5-9 pt body, 10 pt panels)
+FIG3_L0 = 4.5      # left-aligned row labels & section headings (Option B)
+FIG3_X0 = 66.0     # 0% / -35 pp axis left edge (Option B, shared across panels a and b)
+FIG3_W = 54.0      # plot width (Option B, ends at 120.0 mm)
+FIG3_C1 = 149.0    # right-aligned tabular column 1 (Option B)
+FIG3_C2 = 180.5    # right-aligned tabular column 2 (Option B)
+
+FIG3_HEAD, FIG3_BODY, FIG3_NUM, FIG3_NOTE, FIG3_PANEL = 9.0, 8.5, 8.0, 7.5, 10.0
+
+# Option B Panel a rows: (section, column in extended_model_markers.values.csv, formal Nature label, primary?)
+FIG3_MARKER_SPEC = [
+    ("Alignment with human disease", [
+        ("carries", "Shares human disease or causal driver", True),
+        ("target_relation", "Drug target is the causal driver†", False),
+        ("conserved_physiology", "Measures conserved physiology‡", False),
+        ("patient_endpoint_type", "Objective endpoint vs. rating scale", False),
+    ]),
+    ("Standard preclinical practices", [
+        ("species_nonrodent", "Non-rodent animal species", False),
+        ("background_therapy", "Tested with standard-of-care therapy", False),
+        ("other_families", "Corroborated in ≥2 other model types", False),
+    ]),
+]
+
+FIG3_INLINE_NOTES = {
+    "metabolic_disease_model": "conserved physiology",
+    "genetic_disease_model": "familial Alzheimer's (7/11)",
+}
+
+
+def _fig3_ax_x(mm_pos: float, x0: float = FIG3_X0, width: float = FIG3_W) -> float:
+    return (mm_pos - x0) / width
+
+
+def _fmt_diff(diff: float, lo: float, hi: float) -> str:
+    def _s(v: float) -> str:
+        iv = int(round(v * 100))
+        return f"−{abs(iv)}" if iv < 0 else (f"+{iv}" if iv > 0 else "0")
+    return f"{_s(diff)} ({_s(lo)} to {_s(hi)})"
+
+
+def fig3_grouped_panel(ax) -> pd.DataFrame:
+    """Fig. 3 (Option A): aesthetically upgraded hierarchical forest plot of the original main-branch structure.
+    Shows pooled group and subgroup confirmation rates (bars + 95% CIs) with every model family (n >= 8) underneath
+    coloured by organism tier (Human / Cells / Animal), on a left-aligned Swiss grid with tabular CI and n/N columns."""
     f = fidelity_predictions()
     f = f.assign(row=[CELL_LINE_ROWS.get(m, fam) if fam == "cell_line_assay" else fam
                       for fam, m in zip(f.family, f.model_id)])
     rng = np.random.default_rng(figures.ATLAS_SEED)
-    names = {**family_names(), **FAMILY_LABELS}
     group_of = {o: title for title, origins in ORIGIN_ROWS for o in origins}
-    values, labels, y = [], [], 0.0
 
-    def bar(title, examples, levels, shade, height, indent):
+    x0, w_mm = 69.0, 61.0
+    x_l0 = _fig3_ax_x(4.0, x0, w_mm)
+    x_l1 = _fig3_ax_x(7.0, x0, w_mm)
+    x_l2 = _fig3_ax_x(10.5, x0, w_mm)
+    x_c1 = _fig3_ax_x(165.5, x0, w_mm)
+    x_c2 = _fig3_ax_x(180.5, x0, w_mm)
+    tr = ax.get_yaxis_transform()
+
+    # Whisper-light vertical gridlines + pooled reference lines at causal (45%) and induced (20%)
+    for gx in (25, 50, 75):
+        ax.axvline(gx, color="#efefef", linewidth=0.55, zorder=0)
+    carries_mean = f[f.disease_content.isin(CARRIES)].held.mean() * 100
+    trigger_mean = f[~f.disease_content.isin(CARRIES)].held.mean() * 100
+    ax.axvline(carries_mean, color="#555555", linewidth=0.65, linestyle=(0, (3, 2.5)), alpha=0.45, zorder=1)
+    ax.axvline(trigger_mean, color=journal.MID, linewidth=0.65, linestyle=(0, (3, 2.5)), alpha=0.55, zorder=1)
+
+    # Column headers
+    ax.text(x_c1, 0.96, "Confirmed (95% CI)", transform=tr, ha="right", va="bottom",
+            fontsize=FIG3_NUM, fontweight="bold")
+    ax.text(x_c2, 0.96, "n / N", transform=tr, ha="right", va="bottom",
+            fontsize=FIG3_NUM, fontweight="bold")
+    ax.plot([_fig3_ax_x(139.0, x0, w_mm), x_c2], [0.74, 0.74], transform=tr,
+            color=journal.INK, linewidth=0.5, clip_on=False)
+
+    values, y = [], 0.0
+
+    def draw_group_bar(title, examples, levels, shade, is_subgroup):
         nonlocal y
         g = f[f.disease_content.isin(levels)]
         k, n, lo, hi = held_rate(g, rng)
-        ax.barh(y, k / n * 100, height=height, color=shade, linewidth=0)
-        ax.errorbar(k / n * 100, y, xerr=[[(k / n - lo) * 100], [(hi - k / n) * 100]], fmt="none",
-                    ecolor=journal.INK, elinewidth=0.4, capsize=1.5, capthick=0.4)
-        ax.text(103, y, f"{k} of {n}", va="center", fontsize=journal.FLOOR, clip_on=False)
-        size = journal.BASE if not indent else journal.FLOOR + 0.5
-        labels.append((y + (0.18 if examples else 0), title, -0.02 - indent, size, "bold", "normal"))
+        pct = k / n * 100
+        if not is_subgroup:
+            band_h = 1.24 if examples else 0.96
+            band_y = y - (0.74 if examples else 0.48)
+            ax.add_patch(matplotlib.patches.Rectangle(
+                (x_l0 - 0.015, band_y), (x_c2 - x_l0) + 0.03, band_h,
+                transform=tr, facecolor="#f4f5f7", edgecolor="none", clip_on=False, zorder=0))
+        bar_h = 0.42 if is_subgroup else 0.62
+        edge = "#8c8c8c" if shade == "#d6d6d6" else shade
+        ax.barh(y, pct, height=bar_h, color=shade, edgecolor=edge, linewidth=0.5, zorder=2)
+        ax.errorbar(pct, y, xerr=[[(pct - lo * 100)], [(hi * 100 - pct)]], fmt="none",
+                    ecolor=journal.INK, elinewidth=0.95 if not is_subgroup else 0.85,
+                    capsize=2.1 if not is_subgroup else 1.7, capthick=0.85, zorder=4)
+        lx = x_l1 if is_subgroup else x_l0
+        fsize = FIG3_BODY if is_subgroup else FIG3_HEAD
+        ax.text(lx, y + (0.08 if examples else 0.0), title, transform=tr, ha="left", va="center",
+                fontsize=fsize, fontweight="bold")
         if examples:
-            labels.append((y - 0.3, examples, -0.02 - indent, journal.FLOOR, "normal", "italic"))
-        values.append({"level": "subgroup" if indent else "group", "group": title,
-                       "disease_content": "+".join(levels), "family": "", "kind_group": "", "held": k,
-                       "predictions": n, "lo": lo, "hi": hi})
-        y -= 1.2 if examples else 1
+            ax.text(lx, y - 0.42, examples, transform=tr, ha="left", va="center",
+                    fontsize=FIG3_NOTE, fontstyle="italic")
+        wt = "bold" if not is_subgroup else "normal"
+        ax.text(x_c1, y, f"{pct:.0f}% ({lo * 100:.0f}–{hi * 100:.0f})", transform=tr, ha="right", va="center",
+                fontsize=FIG3_NUM, fontweight=wt, clip_on=False)
+        ax.text(x_c2, y, f"{k}/{n}", transform=tr, ha="right", va="center",
+                fontsize=FIG3_NUM, fontweight=wt, clip_on=False)
+        values.append({"level": "subgroup" if is_subgroup else "group", "group": title,
+                       "disease_content": "+".join(levels), "family": "", "kind_group": "",
+                       "held": k, "predictions": n, "lo": lo, "hi": hi})
+        y -= 1.24 if examples else 1.02
         return g
 
-    def families(g, group, indent):
+    def draw_families(g, group_name):
         nonlocal y
         fams = [(h.held.mean(), len(h), fam, h) for fam, h in g.groupby("row")
                 if len(h) >= MIN_FAMILY_ROW and fam not in FIG3_UNDRAWN_FAMILIES]
         for _, _, fam, h in sorted(fams, key=lambda x: (-x[0], -x[1])):
             k, n, lo, hi = held_rate(h, rng)
+            pct = k / n * 100
             kind = group_of[h.kind.iloc[0]]
-            ax.plot([lo * 100, hi * 100], [y, y], color=GROUP_COLORS[kind], linewidth=0.75)
-            ax.plot(k / n * 100, y, "o", markersize=3.5, color=GROUP_COLORS[kind], zorder=3, clip_on=False)
-            ax.text(103, y, f"{k} of {n}", va="center", fontsize=journal.FLOOR, clip_on=False)
-            labels.append((y, names.get(fam, fam), -0.07 - indent, journal.FLOOR, "normal", "normal"))
-            values.append({"level": "family", "group": group, "disease_content": "", "family": fam,
+            col = GROUP_COLORS[kind]
+            if hi > lo:
+                ax.plot([lo * 100, hi * 100], [y, y], color=col, linewidth=1.35, zorder=3)
+            ax.plot(pct, y, "o", markersize=5.4, markerfacecolor=col,
+                    markeredgecolor=journal.INK, markeredgewidth=0.55, zorder=4, clip_on=False)
+            if fam in FIG3_INLINE_NOTES:
+                note_x = (hi * 100 + 2.5) if hi > 0 else 3.5
+                ax.text(note_x, y, FIG3_INLINE_NOTES[fam], va="center", ha="left",
+                        fontsize=FIG3_NOTE, fontstyle="italic",
+                        bbox={"facecolor": "#ffffff", "edgecolor": "none", "pad": 0.35}, zorder=5, clip_on=False)
+            ax.text(x_l2, y, FIG3_FAMILY_NAMES[fam], transform=tr, ha="left", va="center", fontsize=FIG3_BODY)
+            ax.text(x_c1, y, f"{pct:.0f}% ({lo * 100:.0f}–{hi * 100:.0f})", transform=tr, ha="right", va="center",
+                    fontsize=FIG3_NUM, clip_on=False)
+            ax.text(x_c2, y, f"{k}/{n}", transform=tr, ha="right", va="center",
+                    fontsize=FIG3_NUM, clip_on=False)
+            values.append({"level": "family", "group": group_name, "disease_content": "", "family": fam,
                            "kind_group": kind, "held": k, "predictions": n, "lo": lo, "hi": hi})
-            y -= 1
+            y -= 0.96
 
-    for i, (title, examples, levels, shade, subgroups) in enumerate(FIG3_GROUPS):
-        if i:
-            ax.axhline(y + 0.55, color=journal.LIGHT, linewidth=0.5, zorder=0)
-            y -= 0.2
-        g = bar(title, examples, levels, shade, 0.75, 0)
-        for sub, sub_examples, sub_levels in subgroups:
-            y -= 0.35
-            families(bar(sub, sub_examples, sub_levels, shade, 0.4, 0.06), sub, 0.06)
-            y -= 0.3
+    for idx, (title, examples, levels, shade, subgroups) in enumerate(FIG3_GROUPS):
+        if idx:
+            ax.plot([x_l0, x_c2], [y + 0.42, y + 0.42], transform=tr, color=journal.LIGHT,
+                    linewidth=0.65, clip_on=False, zorder=0)
+            y -= 0.36
+        g = draw_group_bar(title, examples, levels, shade, is_subgroup=False)
+        for sub_idx, (sub, sub_examples, sub_levels) in enumerate(subgroups):
+            if sub_idx:
+                y -= 0.24
+            else:
+                y -= 0.14
+            sub_g = draw_group_bar(sub, sub_examples, sub_levels, "#b0b0b0", is_subgroup=True)
+            draw_families(sub_g, sub)
         if not subgroups:
-            families(g, title, 0)
-        y -= 0.3
-    for yy, text, x, size, weight, slant in labels:
-        ax.text(x, yy, text, transform=ax.get_yaxis_transform(), ha="right", va="center", fontsize=size,
-                fontweight=weight, fontstyle=slant)
+            draw_families(g, title)
+        y -= 0.18
+
+    # Pooled reference line captions tucked cleanly above x-axis
+    ax.text(trigger_mean - 1.5, y + 0.16, f"{trigger_mean:.0f}%",
+            ha="right", va="bottom", fontsize=FIG3_NOTE, fontstyle="italic",
+            bbox={"facecolor": "#ffffff", "edgecolor": "none", "pad": 0.3}, zorder=5)
+    ax.text(carries_mean + 1.5, y + 0.16, f"Causal {carries_mean:.0f}%",
+            ha="left", va="bottom", fontsize=FIG3_NOTE, fontstyle="italic",
+            bbox={"facecolor": "#ffffff", "edgecolor": "none", "pad": 0.3}, zorder=5)
+
     ax.set_yticks([])
     ax.spines["left"].set_visible(False)
-    ax.set_ylim(y + 0.6, 0.6)
     ax.set_xlim(0, 100)
+    ax.set_ylim(y - 0.12, 0.72)
+    ax.set_xticks([0, 25, 50, 75, 100])
+    ax.tick_params(axis="x", labelsize=FIG3_NUM)
     ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-    ax.set_xlabel("Positive efficacy predictions that held in patients")
-    shown = {v["kind_group"] for v in values}
-    handles = [matplotlib.patches.Patch(color=journal.MID, linewidth=0, label="Group total")]
-    handles += [matplotlib.lines.Line2D([], [], marker="o", linestyle="", color=GROUP_COLORS[t], markersize=3.5,
-                                        label=KIND_LEGEND[t]) for t, _ in ORIGIN_ROWS if t in shown]
-    ax.legend(handles=handles, loc="lower left", bbox_to_anchor=(0, 1.0), ncol=4, fontsize=journal.FLOOR,
-              handletextpad=0.3, borderaxespad=0.2)
+    ax.set_xlabel("Preclinical efficacy predictions confirmed in patients", fontsize=FIG3_BODY)
+
+    shown = {v["kind_group"] for v in values if v["kind_group"]}
+    handles = [matplotlib.patches.Patch(facecolor="#737373", edgecolor="#737373", label="Pooled group (95% CI)")]
+    handles += [
+        matplotlib.lines.Line2D([], [], marker="o", linestyle="", markersize=5.2,
+                                markerfacecolor=GROUP_COLORS[t], markeredgecolor=journal.INK, markeredgewidth=0.55,
+                                label=FIG3_KIND_SHORT[t])
+        for t, _ in ORIGIN_ROWS if t in shown
+    ]
+    ax.legend(handles=handles, loc="lower left", bbox_to_anchor=(x_l0, 1.02), ncol=4,
+              fontsize=FIG3_NUM, handlelength=1.0, handletextpad=0.35, columnspacing=1.1, borderaxespad=0.0)
     return pd.DataFrame(values)
+
+
+def fig3_markers_panel(ax) -> pd.DataFrame:
+    """Fig. 3a (Option B): forest plot of Δ clinical confirmation rate (percentage points, 95% CI) centered on 0
+    for model features that separate predictive from non-predictive preclinical efficacy studies (#276)."""
+    m = pd.read_csv(MARKERS_VALUES).set_index("column")
+    tr = ax.get_yaxis_transform()
+    x_l0 = _fig3_ax_x(FIG3_L0)
+    x_c1 = _fig3_ax_x(FIG3_C1)
+    x_c2 = _fig3_ax_x(FIG3_C2)
+
+    for gx in (-25, 25, 50):
+        ax.axvline(gx, color="#efefef", linewidth=0.55, zorder=0)
+    ax.axvline(0, color="#666666", linewidth=0.75, linestyle=(0, (3, 2.5)), zorder=1)
+
+    ax.text(x_c1, 0.98, "With / without", transform=tr, ha="right", va="bottom",
+            fontsize=FIG3_NUM, fontweight="bold")
+    ax.text(x_c2, 0.98, "Diff. (95% CI)", transform=tr, ha="right", va="bottom",
+            fontsize=FIG3_NUM, fontweight="bold")
+    ax.plot([_fig3_ax_x(FIG3_X0 + FIG3_W + 3.0), x_c2], [0.76, 0.76], transform=tr,
+            color=journal.INK, linewidth=0.5, clip_on=False)
+
+    values, y = [], 0.0
+    for s_idx, (heading, rows) in enumerate(FIG3_MARKER_SPEC):
+        if s_idx:
+            ax.plot([x_l0, x_c2], [y + 0.44, y + 0.44], transform=tr, color=journal.LIGHT,
+                    linewidth=0.55, clip_on=False, zorder=0)
+            y -= 0.36
+        ax.text(x_l0, y, heading, transform=tr, ha="left", va="center",
+                fontsize=FIG3_HEAD, fontweight="bold")
+        y -= 1.04
+        is_align = s_idx == 0
+        line_col = journal.BLUE if is_align else journal.MID
+        dot_col = journal.BLUE if is_align else "#c4c4c4"
+        for col, label, is_primary in rows:
+            r = m.loc[col]
+            d_pp, lo_pp, hi_pp = r.difference * 100, r.lo * 100, r.hi * 100
+            if is_primary:
+                ax.add_patch(matplotlib.patches.Rectangle(
+                    (x_l0 - 0.015, y - 0.46), (x_c2 - x_l0) + 0.03, 0.92,
+                    transform=tr, facecolor="#f4f4f4", edgecolor="none", clip_on=False, zorder=0))
+            ax.plot([lo_pp, hi_pp], [y, y], color=line_col, linewidth=1.45, zorder=2)
+            ax.plot(d_pp, y, "o", markersize=5.5, markerfacecolor=dot_col,
+                    markeredgecolor=journal.INK, markeredgewidth=0.75, zorder=4, clip_on=False)
+            wt = "bold" if is_primary else "normal"
+            ax.text(x_l0 + 0.03, y, label, transform=tr, ha="left", va="center",
+                    fontsize=FIG3_BODY, fontweight=wt)
+            ax.text(x_c1, y, f"{int(r.held_with)}/{int(r.n_with)} · {int(r.held_without)}/{int(r.n_without)}",
+                    transform=tr, ha="right", va="center", fontsize=FIG3_NUM, fontweight=wt, clip_on=False)
+            ax.text(x_c2, y, _fmt_diff(r.difference, r.lo, r.hi), transform=tr, ha="right", va="center",
+                    fontsize=FIG3_NUM, fontweight=wt, clip_on=False)
+            values.append({"section": heading, "column": col, "label": label, "scope": r.scope,
+                           "held_with": int(r.held_with), "n_with": int(r.n_with),
+                           "held_without": int(r.held_without), "n_without": int(r.n_without),
+                           "difference": float(r.difference), "lo": float(r.lo), "hi": float(r.hi)})
+            y -= 1.00
+        y -= 0.22
+
+    ax.set_yticks([])
+    ax.spines["left"].set_visible(False)
+    ax.set_xlim(-35, 65)
+    ax.set_ylim(y + 0.02, 0.74)
+    ax.set_xticks([-25, 0, 25, 50])
+    ax.tick_params(axis="x", labelsize=FIG3_NUM)
+    ax.xaxis.set_major_formatter(plt.FuncFormatter(
+        lambda v, _: f"−{abs(int(v))}" if v < 0 else (f"+{int(v)}" if v > 0 else "0")))
+    ax.set_xlabel("Difference in clinical confirmation, pp (95% CI)", fontsize=FIG3_BODY)
+    ax.text(x_l0, y + 0.28, "†Among causal models; ‡among induced models", transform=tr,
+            ha="left", va="center", fontsize=FIG3_NOTE, fontstyle="italic")
+    handles = [
+        matplotlib.lines.Line2D([], [], marker="o", linestyle="-", markersize=5.4, linewidth=1.3,
+                                color=journal.BLUE, markerfacecolor=journal.BLUE,
+                                markeredgecolor=journal.INK, markeredgewidth=0.75,
+                                label="Disease alignment (95% CI)"),
+        matplotlib.lines.Line2D([], [], marker="o", linestyle="-", markersize=5.4, linewidth=1.3,
+                                color=journal.MID, markerfacecolor="#c4c4c4",
+                                markeredgecolor=journal.INK, markeredgewidth=0.75,
+                                label="Standard practice (95% CI)"),
+    ]
+    ax.legend(handles=handles, loc="lower left", bbox_to_anchor=(x_l0, 1.03), ncol=2,
+              fontsize=FIG3_NUM, handletextpad=0.35, columnspacing=1.0, borderaxespad=0.0)
+    return pd.DataFrame(values)
+
+
+def fig3_ranked_models_panel(ax) -> pd.DataFrame:
+    """Fig. 3b (Option B): ranked horizontal bar chart of all 12 individual model systems (n >= 8 predictions) with
+    95% bootstrap CI whiskers, sorted high to low and coloured by human disease/cause (blue) vs induced (grey)."""
+    f = fidelity_predictions()
+    f = f.assign(row=[CELL_LINE_ROWS.get(m, fam) if fam == "cell_line_assay" else fam
+                      for fam, m in zip(f.family, f.model_id)])
+    rng = np.random.default_rng(figures.ATLAS_SEED)
+    group_of = {o: title for title, origins in ORIGIN_ROWS for o in origins}
+    tr = ax.get_yaxis_transform()
+    x_l0 = _fig3_ax_x(FIG3_L0)
+    x_c1 = _fig3_ax_x(FIG3_C1)
+    x_c2 = _fig3_ax_x(FIG3_C2)
+
+    carries_mean = f[f.disease_content.isin(CARRIES)].held.mean() * 100
+    trigger_mean = f[~f.disease_content.isin(CARRIES)].held.mean() * 100
+    ax.axvline(carries_mean, color=journal.BLUE, linewidth=0.65, linestyle=(0, (3, 2.5)), alpha=0.55, zorder=1)
+    ax.axvline(trigger_mean, color=journal.MID, linewidth=0.65, linestyle=(0, (3, 2.5)), alpha=0.75, zorder=1)
+
+    rows = []
+    for is_cause, levels in (
+        (True, ("patients_disease",)),
+        (True, ("engineered_cause",)),
+        (False, ("provoked_disease", "healthy_system_symptom")),
+    ):
+        g = f[f.disease_content.isin(levels)]
+        for fam, h in g.groupby("row"):
+            if len(h) < MIN_FAMILY_ROW or fam in FIG3_UNDRAWN_FAMILIES:
+                continue
+            k, n, lo, hi = held_rate(h, rng)
+            rows.append({"family": fam, "label": FIG3_FAMILY_NAMES[fam], "carries": is_cause,
+                         "disease_content": "+".join(levels), "kind_group": group_of[h.kind.iloc[0]],
+                         "held": k, "predictions": n, "share": k / n, "lo": lo, "hi": hi})
+    rows.sort(key=lambda r: (-r["share"], not r["carries"], -r["predictions"]))
+
+    ax.text(x_c1, 0.98, "Confirmed", transform=tr, ha="right", va="bottom",
+            fontsize=FIG3_NUM, fontweight="bold")
+    ax.text(x_c2, 0.98, "n / N", transform=tr, ha="right", va="bottom",
+            fontsize=FIG3_NUM, fontweight="bold")
+    ax.plot([_fig3_ax_x(FIG3_X0 + FIG3_W + 3.0), x_c2], [0.76, 0.76], transform=tr,
+            color=journal.INK, linewidth=0.5, clip_on=False)
+
+    y = 0.0
+    for r in rows:
+        pct, lo_pct, hi_pct = r["share"] * 100, r["lo"] * 100, r["hi"] * 100
+        fill = "#4c99c8" if r["carries"] else "#d4d4d4"
+        edge = journal.BLUE if r["carries"] else journal.MID
+        if pct > 0:
+            ax.barh(y, pct, height=0.62, color=fill, edgecolor=edge, linewidth=0.55, zorder=2)
+        else:
+            ax.barh(y, 1.8, height=0.62, color=fill, edgecolor=edge, linewidth=0.55, zorder=2)
+        if hi_pct > lo_pct:
+            eb = ax.errorbar(pct, y, xerr=[[pct - lo_pct], [hi_pct - pct]], fmt="none",
+                             ecolor=journal.INK, elinewidth=0.9, capsize=1.8, capthick=0.8, zorder=4)
+            for artist in (*eb[1], *eb[2]):
+                artist.set_clip_on(False)
+        if r["family"] in FIG3_INLINE_NOTES:
+            note_x = (hi_pct + 2.8) if hi_pct > 0 else 4.2
+            ax.text(note_x, y, FIG3_INLINE_NOTES[r["family"]], va="center", ha="left",
+                    fontsize=FIG3_NOTE, fontstyle="italic",
+                    bbox={"facecolor": "#ffffff", "edgecolor": "none", "pad": 0.35}, zorder=5, clip_on=False)
+        ax.text(x_l0, y, r["label"], transform=tr, ha="left", va="center", fontsize=FIG3_BODY)
+        ax.text(x_c1, y, f"{pct:.0f}%", transform=tr, ha="right", va="center",
+                fontsize=FIG3_NUM, clip_on=False)
+        ax.text(x_c2, y, f"{r['held']}/{r['predictions']}", transform=tr, ha="right", va="center",
+                fontsize=FIG3_NUM, clip_on=False)
+        y -= 1.00
+
+    ax.text(trigger_mean - 1.5, y + 0.42, f"{trigger_mean:.0f}%",
+            ha="right", va="bottom", fontsize=FIG3_NOTE, fontstyle="italic",
+            bbox={"facecolor": "#ffffff", "edgecolor": "none", "pad": 0.35}, zorder=4)
+    ax.text(carries_mean + 1.5, y + 0.42, f"Causal {carries_mean:.0f}%",
+            ha="left", va="bottom", fontsize=FIG3_NOTE, fontstyle="italic",
+            bbox={"facecolor": "#ffffff", "edgecolor": "none", "pad": 0.35}, zorder=4)
+
+    ax.set_yticks([])
+    ax.spines["left"].set_visible(False)
+    ax.set_xlim(0, 100)
+    ax.set_ylim(y + 0.12, 0.74)
+    ax.set_xticks([0, 25, 50, 75, 100])
+    ax.tick_params(axis="x", labelsize=FIG3_NUM)
+    ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    ax.set_xlabel("Preclinical efficacy predictions confirmed in patients (95% CI)", fontsize=FIG3_BODY)
+    handles = [
+        matplotlib.patches.Patch(facecolor="#4c99c8", edgecolor=journal.BLUE, label="Human disease or causal driver"),
+        matplotlib.patches.Patch(facecolor="#d4d4d4", edgecolor=journal.MID, label="Artificially induced disease model"),
+    ]
+    ax.legend(handles=handles, loc="lower left", bbox_to_anchor=(x_l0, 1.03), ncol=2,
+              fontsize=FIG3_NUM, handlelength=1.0, handletextpad=0.4, columnspacing=1.2, borderaxespad=0.0)
+    return pd.DataFrame(rows)
 
 
 @styled
 def fig3():
-    """What model systems predicted: the share of positive efficacy predictions that held by how much of the
-    patients' disease the model contains, each group's model families beneath it (content_family_panel)."""
-    fig = main_figure(125)
-    ax = fig.add_axes((0.46, 0.09, 0.44, 0.80))
-    journal.save(fig, os.path.join(PAPER, "fig3"), content_family_panel(ax))
+    """Fig. 3 (Option A): aesthetically upgraded hierarchical forest plot preserving the original main-branch
+    grouping (causal vs induced, with patient-derived and engineered subgroups) and organism-tier markers."""
+    fig = main_figure(154)
+    ax = place(fig, 69, 12, 61, 129)
+    journal.save(fig, os.path.join(PAPER, "fig3"), fig3_grouped_panel(ax))
+
+
+@styled
+def fig3_option_b():
+    """Fig. 3 (Option B): two-panel layout pairing (a) a 0-centred Δ-confirmation forest plot of #276 model features
+    with (b) ranked model systems with 95% CI whiskers."""
+    fig = main_figure(170)
+    a = place(fig, FIG3_X0, 12, FIG3_W, 55)
+    b = place(fig, FIG3_X0, 89, FIG3_W, 69)
+    parts = {"a": fig3_markers_panel(a), "b": fig3_ranked_models_panel(b)}
+    w, h = fig.get_size_inches() / journal.MM
+    for letter, x_mm, y_mm in (("a", 1.5, 2.0), ("b", 1.5, 79.5)):
+        fig.text(x_mm / w, 1 - y_mm / h, letter, fontsize=FIG3_PANEL, fontweight="bold",
+                 ha="left", va="top", color=journal.INK)
+    journal.save(fig, os.path.join(PAPER, "fig3_option_b"),
+                 pd.concat([df.assign(panel=p) for p, df in parts.items()], ignore_index=True))
 
 
 # The disease landscape and what approved drugs reach (Extended Data Figs 7c, 9a and 10) ---------------------------
