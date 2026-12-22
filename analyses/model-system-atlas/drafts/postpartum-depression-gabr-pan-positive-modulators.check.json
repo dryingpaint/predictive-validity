@@ -20,7 +20,9 @@
    "source_resolves": true,
    "quote_found": "verbatim",
    "status_supported": true,
-   "note": "Quote verbatim in the review's pharmacology section; the source itself sets animal and clinical sedation side by side. Same vs retro turns on run date vs first-public date (rule question 1). Nov 2018 AdCom briefing not checked."
+   "note": "Quote verbatim in the review's pharmacology section; the source itself sets animal and clinical sedation side by side. Same vs retro turns on run date vs first-public date (rule question 1). Nov 2018 AdCom briefing not checked.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: animal data first public after patient sedation (2016, 2017) is retro under the house rule; confirmed same kept. Year 2018 by rule 6: sponsor AdCom briefing of 2018-11-02 states the comparison."
   },
   {
    "cell": "dose",
@@ -59,7 +61,9 @@
    "proposed_status": "same",
    "proposed_year": 2016,
    "rule": "Evidence rule 6 (dating): the year is the earliest public date, a sponsor press release included, even when a later paper is the higher-tier source.",
-   "note": "Sage 8-K filed 2016-07-13 carries the 2016-07-12 release: 'SAGE-547 achieved the primary endpoint of a significant reduction in the HAM-D score compared to placebo at 60 hours (p=0.008)'. Status same; year 2016. Registry date 2021-09-13 confirmed."
+   "note": "Sage 8-K filed 2016-07-13 carries the 2016-07-12 release: 'SAGE-547 achieved the primary endpoint of a significant reduction in the HAM-D score compared to placebo at 60 hours (p=0.008)'. Status same; year 2016. Registry date 2021-09-13 confirmed.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 and house dating rule: Sage 8-K of 2016-07-13 read, primary endpoint met (p=0.008), so year 2016; src stays the published trial (Kanes 2017). Status same as drafted."
   },
   {
    "cell": "efficacy",
@@ -80,7 +84,9 @@
    "proposed_status": "untested",
    "proposed_year": 2018,
    "rule": "Evidence rule 6 (dating): earliest public date is the sponsor press release; rule 5 `unsettled` (patients measured, result inconclusive).",
-   "note": "Marinus 8-K 2018-12-10: 'None of the dose groups were powered to generate statistical significance'; 140 mcg/kg/h was 4.2 points over placebo at 60 h, lower doses were not. Stays unsettled, dated 2018. Registry values differ from the release."
+   "note": "Marinus 8-K 2018-12-10: 'None of the dose groups were powered to generate statistical significance'; 140 mcg/kg/h was 4.2 points over placebo at 60 h, lower doses were not. Stays unsettled, dated 2018. Registry values differ from the release.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: first public in the Marinus 8-K of 2018-12-10, so year 2018. Rule 5 unsettled: cohorts unpowered, no test, release and registry disagree on the top dose. Drafter and checker agree on untested."
   },
   {
    "cell": "efficacy",
@@ -92,7 +98,9 @@
    "proposed_status": "same",
    "proposed_year": 2018,
    "rule": "DRAFTER_BRIEF efficacy: a single-arm trial with no success bar set in advance is scored on its primary endpoint against the direction the model predicted (a response is `same`); rule 6 dating.",
-   "note": "Marinus calls Amaryllis an 'open-label dose-optimization study' with no placebo: HAM-D17 fell 13.2 points at day 28 (Dec 2018 interim), 12.2 and 14.5 (Jul 2019). The single-arm rule gives same, low confidence; see rule question 4."
+   "note": "Marinus calls Amaryllis an 'open-label dose-optimization study' with no placebo: HAM-D17 fell 13.2 points at day 28 (Dec 2018 interim), 12.2 and 14.5 (Jul 2019). The single-arm rule gives same, low confidence; see rule question 4.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Single-arm rule (efficacy): registry and 8-Ks show all 84 on open-label ganaxolone, no placebo, no bar; HAM-D17 fell 12-14 points. Year 2018 by rule 6. Hinges on rule question 4."
   },
   {
    "cell": "safety",
@@ -122,7 +130,9 @@
    "proposed_status": "same",
    "proposed_year": 2022,
    "rule": "Evidence rule 2 (a tier 5 press release is an admissible patient-side source with model_src tier 1-3) and rule 6 (a paired comparison dates from the later side).",
-   "note": "A quotable patient sentence exists: Marinus 8-K 2018-12-10, 'the most common reported adverse events were sedation and dizziness'. Paired with the 2022 FDA review (quote verbatim) it is same, dated 2022; the registry's 6 of 10 vs 0 of 10 agrees."
+   "note": "A quotable patient sentence exists: Marinus 8-K 2018-12-10, 'the most common reported adverse events were sedation and dizziness'. Paired with the 2022 FDA review (quote verbatim) it is same, dated 2022; the registry's 6 of 10 vs 0 of 10 agrees.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 2: 8-K sentence of 2018-12-10 is an admissible patient side, so a comparison exists, dated 2022 (rule 6). House rule: model first public (2022) after the drug's patient result (2018) is retro, not same."
   },
   {
    "cell": "safety",
@@ -131,7 +141,9 @@
    "source_resolves": true,
    "quote_found": "verbatim",
    "status_supported": true,
-   "note": "Model quote verbatim. The oral-only releases say only 'generally safe and well-tolerated'; the sedation sentence of July 2019 is for the IV-then-oral Part 2 of Magnolia. No oral-only patient sentence found, so untested stands but is not settled."
+   "note": "Model quote verbatim. The oral-only releases say only 'generally safe and well-tolerated'; the sedation sentence of July 2019 is for the IV-then-oral Part 2 of Magnolia. No oral-only patient sentence found, so untested stands but is not settled.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 3: both Marinus 8-Ks read; no oral-only sentence names sedation and the registry table has no comparator, so no quotable patient side. Untested, unsettled, year 2023 kept."
   },
   {
    "cell": "efficacy",
@@ -152,6 +164,26 @@
    "status_supported": true,
    "checked_by": "CHECKER_BRIEF / models",
    "note": "DOI resolves to García-Baos 2022 (PMID 36029538), epub 2022-08-25; quote verbatim in the abstract. Retro with partial holds; NCT02942004 results posted 2019-06-13. Dosing time (prevention or after onset) and route in mice not read; no opening entry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "Appended from `missing` item 3: Marinus 8-K 2019-07-23 read, quote verbatim; registry day 29 -11.5 vs -13.6. RULE QUESTION 4: unpowered placebo-controlled cohort with no test, unsettled or contra on direction?"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "Appended with `missing` item 3: Marinus 8-K 2019-07-23 read, quote verbatim; model quote verbatim per the checker's read of the 2022 FDA review. Retro for the reason given on safety 3."
   }
  ],
  "missing": [

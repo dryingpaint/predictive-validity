@@ -1,0 +1,227 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/rheumatoid-arthritis-ccr1-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PubMed abstract (PMID 21451509, epub 2011-03-30). MeSH lists Rabbits and Wistar rats, so an animal model is plausible; species/model still unread. NCT01027728 start 2009-12 confirmed. Proxy opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2010,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (earliest public date); house rule on press-release dating of a published trial",
+   "note": "Quote verbatim in abstract; retro stands (MLN3897 occupancy, Vergunst 2009, PMID 19950299). Coverage result was public 17 Jun 2010: ChemoCentryx release, EULAR Rome, '>90%' at 12 h after 100 mg. Year 2010; keep src.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Year 2010 accepted, retro stands. House dating rule: a press release (17 Jun 2010, read) sets the year of a published trial; the release itself reads coverage against 'required' blockade. src stays Dairaghi 2011."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PubMed abstract (PMID 25101488, epub 2014-09-03). NCT01404585 start 2011-09 confirmed. The model's identity rests only on the EULAR abstract wording; J Med Chem full text not read."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": false,
+   "rule": "CHECKER_BRIEF step 2 (quote must be found in the source)",
+   "note": "ard.bmj.com returned 403 to WebFetch and curl; Europe PMC, Crossref, OpenAlex, Semantic Scholar hold no abstract text. Sentence seen only in a search excerpt. EU register synopsis reports no ligand or IC90 data. See rule questions.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 3: the quote could not be read (abstract 403 again); the EU synopsis, read, reports troughs only. Untested, unsettled; draft entry re-sourced to the synopsis. Checker's model-system and readout questions stay open."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same quote and source as engagement 1; verbatim in abstract. The abstract states the coverage target (>=90% at all times). Proxy opener year 2009 stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2010,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (earliest public date); house rule on press-release dating of a published trial",
+   "note": "Quote verbatim in abstract. 17 Jun 2010 ChemoCentryx release (EULAR Rome) gives '>90%' coverage at 12 h after single 100 mg, which supports same and sets year 2010. 24-h coverage on 200 mg once daily still unread.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Year 2010 accepted, same stands. House dating rule: the 17 Jun 2010 release (read; >90% coverage at 12 h after 100 mg) sets the year of the published trial; src stays Dairaghi 2011."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PubMed abstract (PMID 25101488). Opener only; the abstract states no exposure target, which the draft says."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": false,
+   "rule": "CHECKER_BRIEF step 2; step 3 (same on a target the model system never stated)",
+   "note": "Publisher page 403; ratio sentence seen only in a search excerpt. EU register synopsis confirms steady-state troughs by Day 15 but gives no IC90 ratio. Whether the assay stated a target before the trial is a rule question.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 3 and dose table: the ratio sentence could not be read; the EU synopsis, read, confirms steady-state troughs but states no target. Untested, no_prediction; draft entry re-sourced. Whether an IC90 is a stated target stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Untested opener stands. Vergunst 2009 abstract confirms MLN3897 failed ACR20 with >=90% occupancy in 82% of patients, as the judgement says."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2011,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (earliest public date); house rule on press-release dating of a published trial",
+   "note": "Both quotes verbatim in abstract (PMID 22589376); registry primary outcome is adverse events, so untested/unsettled stands. Topline was public in 2011: BioCentury 14 Nov 2011 (56% vs 30%, p=0.014); ChemoCentryx says first presented at ACR 2011.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Year 2011 accepted, untested (unsettled) stands. Rule 6 and house dating rule: BioCentury 14 Nov 2011 (read) made the topline public; src stays Tak 2013, earlier source in confidence_note."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Contra corroborated by the EU register synopsis (2011-002024-40, posted 2016-12-07): no significant change in DAS28-CRP, ACR20/50/70 or HAQ-DI. Quote itself seen only in a search excerpt (page 403). Pairing is a rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; untested/unpublished stands. model_id is the infiltration model while the note is about toxicology: two systems on one id. Tak 2013 abstract: 'generally well tolerated'."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Untested/unpublished stands. EU register synopsis: 'generally safe and well tolerated'; 3 SAEs on drug, none judged related; marked ALT rises in 5/41, seen in all groups."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Lebre 2011 full text (PMC3128605, epub 2011-07-01), Results, Fig. 4B/4D. Blockers were anti-CCR1 antibody and BX471, no member drug. Untested opener at 2011 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (abstract and full text). Discussion names the CP-481,715 phase II and MLN3897 failures as already known and still says blockade may be effective: a retrodiction that did not reproduce them, so contra.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Synopsis PDF read in full: both quotes verbatim (first is a sentence fragment). Tier 3 fits. Year 2014 rests on Kivitz abstract's Crossref record (title 'Lack of Efficacy...', June 2014); abstract text unread. Synopsis gives no occupancy.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PubMed abstract (PMID 16198561, epub 2005-09-28). Amat 2006 full text confirms compounds A4B7 and A1B1 inhibited paw inflammation in CIA given orally. Untested opener at 2005 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "rule": "DRAFTER_BRIEF retrodiction rule (contra when it did not reproduce patient results public before it, including another drug's failure); efficacy is scored on the clinical primary endpoint",
+   "note": "Haringman quote verbatim in abstract. But Amat 2006 full text itself says CP-481,715 'did not demonstrate significant clinical efficacy in a 6-week phase II clinical trial (Gladue et al., 2004)'. The failure was public before the mouse result.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Retrodiction rule: Amat 2006 full text (read) reports CP-481,715's phase II failure as already known; the mouse benefit did not reproduce it, as efficacy 5 is scored. Draft re-sourced to Amat 2006; efficacy 9 gets strengthens."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same synopsis and quotes as efficacy 6, verbatim. Contra and year 2014 stand; model_src abstract confirms the CIA benefit. If efficacy 8 becomes contra, this entry needs strengthens: true (now null).",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "CCX354 Phase I receptor coverage was public on 17 June 2010 (ChemoCentryx press release, EULAR 2010 Rome poster: 'High levels of receptor coverage (>90%) at the 12-hour time point were achieved after a single dose of 100 mg of CCX354'), https://www.biospace.com/chemocentryx-inc-reports-positive-phase-i-study-results-for-ccx354-at-the-annual-european-congress-of-rheumatology-eular-333917 . It dates engagement 2 and dose 2 to 2010 and gives the percentage the Dairaghi abstract lacks.",
+  "CARAT-2 topline was public in November 2011: BioCentury, 'CCX354: Phase II data', 14 Nov 2011 (https://www.biocentury.com/article/203947), 200 mg once daily 56% vs 30% ACR20, p=0.014, called 'the secondary endpoint'; ChemoCentryx's 8 June 2012 release says the data were first presented at ACR 2011. Dates efficacy 2 to 2011. The ACR 2011 abstract itself was not read (acrabstracts.org 403).",
+  "Model with no track: RA-patient blood monocytes migrating toward pooled RA synovial fluid in vitro, blocked by anti-CCR1 antibodies and the CCR1 antagonist BX471 (Lebre 2011, PLoS One 6:e21772, doi 10.1371/journal.pone.0021772, PMID 21747955, epub 2011-07-01, open access). No member drug in the model (product_in_model false). First public after the MLN3897 failure (2009), so a retrodiction that did not reproduce it ('blockade of CCR1 may be effective'); BMS-817399's 2014 failure is its prospective test. Abstract read only.",
+  "EU Clinical Trials Register results for the BMS-817399 trial, EudraCT 2011-002024-40, synopsis IM126004 posted 2016-12-07 (https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-002024-40/results): primary endpoint not met, research on the compound terminated, report dated 9 Sep 2013. A tier-3 record for efficacy 3 and its registry_date, which the draft leaves null; ClinicalTrials.gov has no results for NCT01404585.",
+  "EU Clinical Trials Register results for CARAT-2, EudraCT 2010-019964-36, synopsis CL004_354 first posted 2022-03-11: a registry_date for efficacy 2 (the draft leaves it null). Synopsis not read.",
+  "CCX354-C 14-day study in RA patients (NCT01027728, Dec 2009 to Jul 2010, primary outcome adverse events): the first patient PK and coverage data for the class would be a dated entry of their own on engagement and dose. No separate report was found; Tak 2013 full text was not read.",
+  "CP-481,715 6-week phase II trial in RA (reformulated, twice daily) failed to show clinical efficacy and was public by 2004: Amat 2006 (doi 10.1038/sj.bjp.0706912, full text read at PMC2014657) writes that it 'did not demonstrate significant clinical efficacy in a 6-week phase II clinical trial (Gladue et al., 2004)', citing Gladue 2004, Curr Opin Investig Drugs 5:499 (PMID 15202722, a review; its abstract does not state the result and its text was not read). Lebre 2011 full text says the same, citing Gladue 2010. No primary report of the trial was found. It is the patient result the mouse-CIA 2005-2006 retrodiction (efficacy 8) has to be scored against."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dating a stated comparison whose human side was public before its model side: the June 2010 press release gives CCX354 coverage (>90%) and says plasma levels 'far exceeded those required for adequate receptor blockade', but names no preclinical study; the preclinical >=90% claim is first found in Dairaghi 2011 (March 2011). Is the year 2010 (the trial result's first public date) or 2011 (both sides public)? Proposed 2010 on engagement 2 and dose 2.",
+  "Is the 'ex vivo functional IC90 for MIP-1alpha' a model system at all? The EULAR abstract may mean an assay run on dosed patients' own blood, which is a clinical PD measurement and not a preclinical model. If so the whole-blood-assay tracks (engagement 3-4, dose 3-4) have no model side.",
+  "Engagement 4: the assay's readout is functional blockade; patients showed a rise in serum ligands (downstream). Is that the assay's readout moving in humans (retro, downstream) or a readout the trial did not measure (untested, not_measured)?",
+  "Dose 4: the IC90 and the trough ratios were first public together, in the trial abstract, and the multiple of IC90 is the sponsor's reading. Does an assay IC90 count as a target 'the model system stated', or is this a sponsor trough (untested, no_prediction)?",
+  "Efficacy 3 pairs the BMS-817399 trial with ChemoCentryx's preclinical infiltration claim, a model never run with BMS-817399 and with no opener on that track. Is a sibling-drug pairing admissible when the source does not make it and the model side is known only from one abstract sentence?",
+  "Efficacy track of the ChemoCentryx preclinical model: its claim was first public in March 2011, after MLN3897 failed ACR20 at >=90% occupancy in 82% of patients (2009). The retrodiction rule would score the 2011 entry contra (did not reproduce a known failure) unless the model's coverage argument counts as reproducing it. The draft keeps it untested for want of a quotable model result.",
+  "Source tier of a congress abstract with a DOI in a journal supplement (Kivitz 2014, Ann Rheum Dis 73 Suppl 2:215): the tier list has no line for it; the draft uses tier 1.",
+  "Efficacy 8 (models check): the patient failure that makes the mouse-CIA result a missed retrodiction (CP-481,715 phase II) is known only through reviews by the sponsor's authors (Gladue 2004, 2010) and through the model paper that cites them (Amat 2006, tier 1); reviews 'may point you to a source but are not one'. Can Amat 2006 serve as src (comparison_stated true, its own sentence as quote)? And is the year 2005, since Revesz 2005 (the opener) already showed benefit in CIA after the failure was public, or 2006, when Amat stated the comparison? Proposed: contra at 2006 with src Amat 2006."
+ ],
+ "lint_after_models": []
+}

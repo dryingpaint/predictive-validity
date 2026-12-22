@@ -1,0 +1,24 @@
+{
+ "tile": "sweat-gland-disorder-chrm1-chrm2-chrm3-chrm4-chrm5-antagonists",
+ "searched": [
+  "FDA Multi-disciplinary review NDA 217347 section 5.3 to 5.5 (bundle): primary, secondary and safety pharmacology models",
+  "PMDA review report, Ecclock gel 5% (2020), section 3 and 5: non-clinical pharmacology and toxicology",
+  "PubMed: sofpironium OR BBI-4000 (30 hits read by title)",
+  "PubMed: sofpironium AND (pharmacokinetic* OR model OR in vitro OR ex vivo OR volunteers)",
+  "PubMed: hyperhidrosis AND anticholinergic AND (animal model OR mouse OR rat) AND (sweat test OR pilocarpine)",
+  "PubMed: (glycopyrrolate OR anticholinergic) AND topical AND sweat AND (iontophoresis OR pilocarpine) AND healthy volunteers AND hyperhidrosis (0 hits)",
+  "PubMed: soft anticholinergics glycopyrrolate Bodor[au] (9 hits, abstracts read)",
+  "Europe PMC: (sofpironium OR BBI-4000) AND (pilocarpine OR rat OR minipig)",
+  "ClinicalTrials.gov: BBI-4000 OR sofpironium (8 studies); NCT02193139 (WL8713)",
+  "WebSearch: WL8713 hyperhidrosis anticholinergic; sofpironium rat pilocarpine sweating model; Japanese pharmacology review of Ecclock"
+ ],
+ "added_models": [],
+ "considered_not_added": [
+  "Guinea pig isolated ileum (carbachol contraction) and muscarinic receptor binding: in-vitro potency only, no patient comparison found",
+  "Mouse colonic propulsion (sc sofpironium, FDA review 5.3): safety pharmacology; constipation in patients was 1 case at 5%, no source compares them, and the route differs",
+  "Telemetered dog iv cardiovascular study: tachycardia at iv doses; no patient comparison found and not the clinical route",
+  "Human plasma and tissue esterase hydrolysis of 2R3'R-SGM (Samir 2019): a different compound (methyl ester), no patient comparison",
+  "WL8713: no model of any kind is public",
+  "Patient-level systems (organoids, ex-vivo cells, genetics, QSP dose models): none found for this class in hyperhidrosis"
+ ]
+}

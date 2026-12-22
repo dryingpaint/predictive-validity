@@ -1,0 +1,410 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/venous-thromboembolism-f10-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASH 2006 abstract (Blood 108:911, 2006-11-16) read in full from Crossref; quote verbatim. Proxy year 2005 holds. untested_reason 'unpublished' sits on a non-latest entry and no longer describes the track (data public 2006)."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2010,
+   "rule": "DRAFTER_BRIEF 'What the model is': a retrodiction is scored against the patient results public before it; 'Its first prospective prediction afterwards is a fresh entry scored as usual'. Evidence rule 6 (dating) for the source.",
+   "note": "Quote verbatim in Kadokura abstract. Animal PD public Nov 2006; darexaban human PD public 2010, after it, so prospective, as the draft scores ONYX-2. Kadokura 2013 is not the ASH 2010 studies; cite van de Meent 2010 for the year.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Brief, 'What the model is': a retrodiction is scored against results public before it; the next prospective result is a fresh entry. Darexaban human PD (2010) followed the animal PD (2006). Source moved to van de Meent 2010."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the ASH 2006 abstract (ED50 0.97 mg/kg, bleeding time unaffected at 30 mg/kg). Opener at proxy year; no human dose or exposure target stated, margin only."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Eriksson 2007 abstract. ASH 2005 abstract 1865 exists (OpenAlex W2536567240, 2005-11-16, title matches the dose-escalation study); its text not read (403). Same drug's own earlier patient result, so retro at 2006."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Eriksson 2010 abstract. ASH 2007 abstract read: pooled preliminary data only (major bleeding 6/1017), by-arm results 'will be presented', so 2007 rests on the December talk. Note should say one major bleed on YM150, one on enoxaparin."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Iwatsuki 2011 abstract (epub 2011-10-21). The 2006 abstract has the rat venous ED50 0.97 but a rabbit A-V shunt (ED50 4.8), so the rat A-V shunt result is first public in 2011."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Eriksson 2007 abstract; VTE was secondary (primary bleeding). Retro holds: ASH 2005 abstract exists, and rivaroxaban primary-endpoint VTE results (Turpie 2005, Eriksson 2006; Crossref dates) preceded the Nov 2006 animal abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote and all three patient_trials quotes verbatim in abstracts. Primary endpoint. ONYX-2 is NCT00353678 (registry cites PMID 20088935); drop the NCT00408239 alternative (knee study). ASH 2007 abstract text has pooled rate only (20.7%)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Kaku 2013 Thromb Res abstract (epub 2013-04-13). No earlier public mouse report found; Saitoh ASH 2007 is rats, not mice. Opener year stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Eriksson 2010 abstract. Mouse data post-date every darexaban trial; retro at 2013 (later side) is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry record read via API: title verbatim, TeaRx LLC, start 2013-08, completed 2015-09, posted 2017-03-23, no results. Cochrane 2025 (PMC11770845) lists NCT03088358 as ongoing without results. No publication found. Tier 3 is a record without results."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the ASH 2006 abstract. No darexaban toxicology found in Europe PMC; ONYX-3 abstract sentence on liver toxicity verbatim. Bleeding scored once under dose. PMDA archive not searched."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Kaku 2013 Thromb Res abstract (PMID 23591155, epub 2013-04-13). Opener at first public year. untested_reason sits on a non-latest entry; harmless.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in ASH 2010 abstract 3323 (Crossref, 2010-11-19), healthy men. Mouse PD public 2013, after darexaban's own human PD, so retro at the later side holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Iwatsuki 2011 abstract (epub 2011-10-21). ASH 2006 abstract carries the same doubling values (1.2 and 0.95 uM) without naming the plasma species. Proxy 2005 as on the draft's tracks. An assay, not a disease model.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Kubitza 2005 abstract (rivaroxaban, healthy men; print Oct 2005). Brief admits 'a member drug or any other drug' for engagement, so retro at 2006 follows; non-member patient side is the open rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in ASH 2010 abstract 3323; INR 1.42-14.1 over 3-720 mg confirmed. First darexaban human PT found after the 2006 plasma data; no earlier one found (ASH 2005 text unread). Direction only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Saitoh ASH 2007 abstract (Crossref, 2007-11-16). 30 mg/kg is 3x the venous and 10x the arterial effective dose, as the note says. No human dose target stated; margin only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Eriksson 2007 abstract. Retro holds without the unread ASH 2005 abstract: the paper itself was public by 2007-07-23 (Crossref created; print Aug 2007), before the rat abstract of 2007-11-16.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Eriksson 2010 abstract; Sakon 9.5% v 3.9% and Fuji wording confirmed. Same holds whether ONYX-2 dates to Dec 2007 or 2010; only the year moves. Pooled bleeding (6/1017) went online the same day as the rat abstract.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in ASH 2006 abstract (Crossref), 36 words. Abstract says no preclinical data were public before it, so 2005 is a proxy as on the rat track. Top dose equals the lowest significant dose, as judged.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Eriksson 2007 abstract. Retro rests on ASH 2005 abstract 1865 (cited by the 2006 animal abstract; OpenAlex 2005-11-16) having reported bleeding, its primary endpoint; that text could not be read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Eriksson 2010 abstract. Rabbit margin public Nov 2006, ONYX-2 after it; scored as the draft's rat margin (same, partial). Year 2007 rests on the December talk, the open rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Kaku 2013 Thromb Res abstract, 36 words. Thrombus cut from 3 mg/kg, mortality at 10 mg/kg, no excess blood loss to 10 mg/kg confirmed. Opener at first public year.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Eriksson 2010 abstract. Darexaban's own patient bleeding results (2007-2012) precede the mouse paper (epub 2013-04-13), so retro at 2013. ONYX-3 (epub 2013-10-17) is later and has no entry; see missing.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Saitoh ASH 2007 abstract (Crossref). Rats, FeCl3 on vena cava with stenosis and on aorta, intraduodenal dosing, as described. Link to Kaku 2013 Eur J Pharmacol full text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Eriksson 2007 abstract (public by July 2007, before the rat abstract). Retro holds on darexaban alone. VTE was secondary in a bleeding-primary study; endpoint_role null, the open rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote and both patient_trials quotes verbatim in abstracts; primary endpoints. ONYX-2 abstract online the same day as the rat abstract gives pooled 20.7% only, so by-arm data came later either way: same holds, year 2007 or 2010.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in ASH 2006 abstract (Crossref). Rabbit shunt, oral, ED50 4.8 mg/kg; distinct from the rat shunt of Iwatsuki 2011. Proxy 2005 as on the draft's rat track.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Eriksson 2007 abstract. ASH 2005 text unread, but retro holds regardless: rivaroxaban VTE results (2005-06) preceded the Nov 2006 rabbit abstract. Secondary endpoint, role null as on the draft.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote and both patient_trials quotes verbatim in abstracts. First darexaban primary-endpoint result after the rabbit data; scored as the draft's rat track. NCT00913120 posted 2009-06-03, NCT00942435 2009-07-20 (registry_date left null).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Kaku 2013 Eur J Pharmacol abstract (PMID 23200896, epub 2012-11-29). Abstract gives no rabbit doses or induction method. No earlier public rabbit venous report found; ASH 2007 is rats only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Fuji abstract (epub 2012-09-04), primary endpoint, before the rabbit paper: retro holds. ONYX-3 first public found is its epub 2013-10-17 (no registry results, no congress abstract found), so a later entry is owed; see missing.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Owed entry from missing. Quote verbatim in Kubitza 2005 abstract (PMID 16198660, Oct 2005), before the animal PD of 2006-11-16; retro at the later side. Non-member patient side, as on the human-plasma track.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Owed entry from missing. Quote verbatim in Funatsu 2012 abstract (PMID 23052641, epub 2012-10-10). Opener at first public year. Readout taken in an arterial model; the models stage had set the model aside.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Owed entry from missing. Quote verbatim in ASH 2010 abstract 3323 (Crossref, read in full). Rabbit PD public 2012, after darexaban's human PD, so retro at the later side.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "dose",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Owed entry from missing. Quote verbatim in Eriksson 2014 abstract (ONYX-3, epub 2013-10-17), after the mouse paper (2013-04-13); no earlier public report found. Prospective same after the track's retro.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Owed entry from missing. Quote verbatim in Eriksson 2014 abstract (ONYX-3, epub 2013-10-17), primary endpoint total VTE or death, similar to enoxaparin; after the mouse paper. No earlier public report found.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Owed entry from missing. Quote verbatim in Eriksson 2014 abstract (ONYX-3, epub 2013-10-17), after the rabbit paper (2012-11-29). No earlier public report found; a May 2012 review was not readable.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Rat FeCl3-induced venous and arterial thrombosis with tail-transection bleeding time (Saitoh, ASH 2007, Blood 110:3155, doi:10.1182/blood.v110.11.3155.3155, 2007-11-16, abstract read; full paper Kaku 2013, doi:10.1016/j.ejphar.2012.11.026, epub 2012-11-29, which adds a rabbit venous model). The draft folds this into the rat thromboplastin track while splitting the mouse FeCl3 model for its different trigger and species; it has no track. The abstract states 'YM150 did not prolong the bleeding time at doses up to 30 mg/kg', a second statement of the margin.",
+  "Engagement, if entry 2 becomes `same`: a 2006 `retro` entry is owed for the animal PD against the human FXa-inhibition result public before it (rivaroxaban single-dose PD, Kubitza 2005, doi:10.1016/j.clpt.2005.06.011, Crossref title and date only; whether the ASH 2005 YM150 abstract reported PD could not be read).",
+  "Mouse ex vivo plasma FXa activity (Kaku 2013, doi:10.1016/j.thromres.2013.03.016: 'In mice, darexaban inhibited FXa activity in plasma with an ED50 value of 24.8 mg/kg') is an engagement model with no track; public after the human PD of ASH 2010, so a retrodiction.",
+  "Darexaban VTE trials with no publication or posted results that the draft does not name: NCT00408239 (knee dose escalation, completed 2009-03), NCT00595426 (knee, started 2008-05), NCT00937911 (hip fracture or lower-extremity surgery), NCT01028950 (acute medical illness), NCT00937820 (recurrence of VTE). None changes a status; no failure report was found for any.",
+  "ONYX-3 (Eriksson 2014, doi:10.1160/TH13-04-0296, PMID 24136153, epub 2013-10-17, abstract read; NCT00902928 has no posted results and no congress abstract was found by web search) is a darexaban patient result first public after the rabbit venous paper (2012-11-29) and the mouse paper (2013-04-13). Tracks that end in `retro` before it owe a later prospective entry: efficacy on rabbit-venous-thrombosis and mouse-pe-fecl3-venous-thrombosis ('Total VTE rates were similar across all groups', enoxaparin control, no placebo), and dose on mouse-tail-transection-blood-loss ('no significant difference in major and/or clinically relevant non-major bleeding ... for any dosing regimen of darexaban vs enoxaparin'). The rat FeCl3 and rabbit shunt tracks would take it as a strengthening `same`.",
+  "Rabbit ex vivo plasma FXa activity and prothrombin time after oral darexaban (Funatsu 2012, doi:10.1160/TH12-04-0267, PMID 23052641, epub 2012-10-10, abstract read: 'Plasma FXa activity correlated with the antithrombotic effects of darexaban and rivaroxaban, while PT only correlated with those of darexaban'). Measured in an arterial plaque-disruption model, but it is a fourth species for the engagement readout; if the mouse readout holds its own track, this one is owed too, as a retrodiction (public after the ASH 2010 human PD)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement and efficacy are scored differently for the same pattern. The animal data (Nov 2006) post-date a known patient result for the target in both cells; the draft scores the next darexaban patient result as `same` in efficacy (ONYX-2, 2007) but as `retro` in engagement (human PD, 2010). The brief's 'first prospective prediction afterwards is a fresh entry scored as usual' gives `same` in both; the house rule 'first made public after the patient result was known is retro, never same' read strictly gives `retro` in both. Which governs once a retrodiction is on record?",
+  "For engagement the only patient result public before the Nov 2006 animal abstract that was confirmed is rivaroxaban's, a drug outside the member list. May a `retro` entry on a darexaban track cite a non-member drug's human result as its patient side?",
+  "An ASH congress abstract is coded source_tier 1 (no congress tier exists). Is that the intended tier for a model-side source and for a patient-side source such as van de Meent 2010?",
+  "Efficacy entry 2 is a `retro` against a secondary endpoint (VTE incidence in a bleeding-primary study) with endpoint_role null; the sponsor later called it proof of concept (ASH 2007 abstract) but no pre-specified gate was found. Does the primary-endpoint rule bind a retrodiction's patient side?",
+  "ONYX-2 by-arm results are not in the ASH 2007 abstract text ('will be presented'); they were given in the talk at the December 2007 meeting. Does a congress presentation whose abstract lacks the result set the year (2007), or does the paper's epub (2010-01-17)?",
+  "NCT03088358 has no results record, yet the TeaRx placeholder is coded source_tier 3 ('registry results record'). Is tier 3 right for a registration-only record with trial_unreported true?",
+  "Rat FeCl3 track (dose 6, efficacy 9): the model abstract and the ONYX-2 abstract went online the same day (2007-11-16) for the same congress; the ONYX-2 abstract carries pooled VTE and major-bleeding rates but no by-arm data. Is a patient result whose pooled figures were public the same day, and whose by-arm figures followed at the meeting, a prospective test (`same`, as coded) or too close to count?",
+  "Human plasma spiked in vitro (engagement 5-7) is an assay whose readout is later measured in dosed people, not a disease model. Does it hold a track?"
+ ],
+ "lint_after_models": []
+}

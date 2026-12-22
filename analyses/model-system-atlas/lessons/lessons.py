@@ -62,7 +62,7 @@ def prediction(question: str, final: str) -> str:
     return "no" if final == "neg" else "yes"
 
 
-def tracks(e: pd.DataFrame, tiles: pd.DataFrame) -> pd.DataFrame:
+def tracks(e: pd.DataFrame, tiles: pd.DataFrame, direction: str = DIRECTION) -> pd.DataFrame:
     """One row per (slug, question, modality, track_id): the latest non-drop entry's status and fields (latest in seq order,
     as glance reads a track), the tile's area and
     outcome, every model text the track used (for the family rules), and the prediction direction."""
@@ -78,15 +78,15 @@ def tracks(e: pd.DataFrame, tiles: pd.DataFrame) -> pd.DataFrame:
     last["matched"] = last.final.isin(MATCHED)
     last["approved"] = class_approved(last.slug, last.furthest_phase)
     last["pred"] = [prediction(q, s) for q, s in zip(last.question, last.final)]
-    if os.path.exists(DIRECTION):  # efficacy tracks take the direction direction.py read from their entry
-        d = pd.read_csv(DIRECTION, keep_default_na=False).set_index(["slug", "modality", "track_id"]).direction
+    if os.path.exists(direction):  # efficacy tracks take the direction direction.py read from their entry
+        d = pd.read_csv(direction, keep_default_na=False).set_index(["slug", "modality", "track_id"]).direction
         read = [d.get((s, m, k)) for s, m, k in zip(last.slug, last.modality, last.track_id)]
         last["pred"] = [r if q == "efficacy" and r else p for q, r, p in zip(last.question, read, last.pred)]
     return last.reset_index(drop=True)
 
 
-def with_families(t: pd.DataFrame) -> pd.DataFrame:
-    ov = load_overrides(INPUTS["overrides"])
+def with_families(t: pd.DataFrame, overrides: str = INPUTS["overrides"]) -> pd.DataFrame:
+    ov = load_overrides(overrides)
     fam = [family_of(s, m, k, f"{x} {m}", ov) for s, m, k, x in zip(t.slug, t.model_id, t.model_kind.fillna(""), t.texts)]
     t = t.copy()
     t["family"], t["family_source"] = zip(*fam)
@@ -104,10 +104,10 @@ def load() -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------- commands
-def cmd_families(t: pd.DataFrame) -> None:
+def cmd_families(t: pd.DataFrame, path: str = OUT["families"]) -> None:
     cols = ["slug", "question", "modality", "model_id", "model_kind", "family", "family_source", "final", "pred", "texts"]
     out = t[cols].sort_values(["family", "slug", "question"])
-    out.to_csv(OUT["families"], index=False)
+    out.to_csv(path, index=False)
     sys_fam = t.groupby(["slug", "model_id"]).family.nunique()
     print(f"tracks {len(t)}, systems {len(sys_fam)}, systems whose tracks fall in more than one family {int((sys_fam > 1).sum())}")
     print(t.groupby("family").agg(tracks=("slug", "size"), tiles=("slug", "nunique"), compared=("compared", "sum"),
@@ -185,9 +185,9 @@ def read_typed(path: str, kind: str) -> pd.DataFrame:
     return pd.read_csv(path, dtype=str).fillna("")
 
 
-def safety_types() -> pd.DataFrame:
-    """The hand-typed safety review, with its types and harm classes checked."""
-    ty = read_typed(INPUTS["safety_types"], "safety review")
+def safety_types(path: str | None = None) -> pd.DataFrame:
+    """The hand-typed safety review (or another tier's, at path), with its types and harm classes checked."""
+    ty = read_typed(path or INPUTS["safety_types"], "safety review")
     bad = ty[~ty.type.isin(SAFETY_TYPES)]
     if len(bad):
         sys.exit(f"safety_types.csv: unknown type(s) {sorted(bad.type.unique())}")
@@ -242,8 +242,8 @@ def explode_harms(s: pd.DataFrame) -> pd.DataFrame:
     return x.assign(harm=x.harm.str.strip())
 
 
-def cmd_safety(t: pd.DataFrame) -> pd.DataFrame:
-    ty = safety_types()
+def cmd_safety(t: pd.DataFrame, types: str | None = None, path: str | None = None) -> pd.DataFrame:
+    ty = safety_types(types)
     sc = t[(t.question == "safety") & (t.final == "contra")]
     merged = sc.merge(ty, on=["slug", "model_id"], how="left", validate="many_to_one")
     missing = merged[merged.type.isna()]
@@ -255,7 +255,7 @@ def cmd_safety(t: pd.DataFrame) -> pd.DataFrame:
         sys.exit("safety_types.csv has rows that are not compared safety contras: " + "; ".join(f"{r.slug} / {r.model_id}" for r in extra.itertuples()))
     cols = ["slug", "area", "approved", "modality", "model_id", "family", "model_kind", "type", "harm_class", "year", "reason", "short", "note_x", "note_y"]
     out = merged[cols].rename(columns={"note_x": "entry_note", "note_y": "review_note"})
-    out.to_csv(OUT["safety_misses"], index=False)
+    out.to_csv(path or OUT["safety_misses"], index=False)
     print(f"safety contras {len(out)}; type counts {out.type.value_counts().to_dict()}")
     x = explode_harms(out)
     print(pd.crosstab(x.harm, x.type).to_string())

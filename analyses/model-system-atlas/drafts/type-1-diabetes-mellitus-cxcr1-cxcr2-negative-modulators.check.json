@@ -1,0 +1,278 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/type-1-diabetes-mellitus-cxcr1-cxcr2-negative-modulators.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "lint_after_models": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "JCI full text (jci.org): sentence present in Results. Maffi 2020 (PMC page) reports no PK and no liver or PMN readout; it says cytokine release was unaffected, data not shown. Untested, no_prediction holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Citro 2015 full text read (Zenodo copy). Piemonti 2022 does report neutrophil count at week 13 (unchanged), three weeks after the last dose, so not on treatment; confidence_note 'baseline only' is inexact. not_measured holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "jci.org full text through WebFetch: 5.4 mg/kg/h s.c. by Alzet pump and 2.772 mg/kg/h i.v. in patients confirmed; no plasma or exposure target stated. Sentence seen in fragments only."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6: year is the earliest public date (online publication before print).",
+   "note": "PubMed record created 2011-07-02 (accepted 2011-06-07); Crossref online 2011-12-16; print January 2012. Opener and model_first_use_year belong at 2011. Quote is the abstract's; PMC3268197 body gives IC50 0.9 nM for human PMN migration.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: online publication precedes print. PubMed record 2011-07-02 and Crossref online 2011-12-16 re-read; opener and model_first_use_year moved to 2011. Status untested unchanged."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2021,
+   "rule": "Evidence rule 6 and house dating rule: registry posting sets the year, the paper stays src.",
+   "note": "The NCT02814838 protocol (v2, 2015), posted on ClinicalTrials.gov with results 2021-01-12, states the same IC50 target and 100-150 ng/mL unbound exposure, from three phase 1 studies in healthy male volunteers. Subjects label confirmed. See rule question.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is a sponsor-written exposure target built on the assay IC50 the model's stated target (same) or a sponsor rationale (untested, no_prediction)? Drafter's same kept. Year 2021 accepted: protocol posted 2021-01-12, paper stays src."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read (Zenodo copy): ladarixin 15 mg/kg/day orally for 14 days; no plasma level, human dose or margin stated. Protocol confirms 28-day toxicology capped the cycles. Mouse course was also 14 days; note could say so."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "jci.org full text through WebFetch: sentence present; 84% vs 50% (150 IEQ) and 100% vs 57% (250 IEQ) confirmed. Online 2012-09-17; pilot NCT01220856 first posted 2010-10-14, so the 2010 proxy is reasonable."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract sentence present; 4 reparixin vs 3 control; day-75 insulin independence not reported in the paper. ClinicalTrials.gov gives 0% in both arms (posted 2021-03-11); EU record posted a synopsis PDF 2019-06-19, not opened. Secondary-only, so untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "EU results first version 2018-04-28 confirmed; ClinicalTrials.gov 2019-12-18; IPITA abstract July 2019. P 0.9863 and 0.7115 confirmed. Placebo day-75 mean: EU 0.231 (SE 0.049), ClinicalTrials.gov 0.321 (SD 0.208); same data, one transposed, no effect on status."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read (Zenodo copy); online 2014-10-14. Ladarixin 15 mg/kg/day oral prevented and reversed diabetes in NOD mice; paper announces the trial. Retrodiction after reparixin's 2012 pilot is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC9540558 full text: quote, P = .122 (ANCOVA) and NOD rationale confirmed. EU results first version 2020-08-09, registry P 0.3303, confirmed; ClinicalTrials.gov results 2021-01-12."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: year is the earliest public date.",
+   "note": "Registry API: terminated for futility, -0.284 vs -0.151, P 0.196, results posted 2026-08-31. Date the termination was first posted unreadable (history API 403; two searches found no release), so 2025 is possible. Status and numbers hold.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Evidence rule 6: 2026-08-31 results posting is the earliest public date that could be read; registry history still returns 403 and no release was found, so 2025 stays possible. Contra and year 2026 kept. Registry phase is 2."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text: reparixin was run only in MLD-STZ mice (s.c. infusion 5.4-8 mg/h/kg, 7 days), never in NOD mice; oral reparixin failed. No reparixin trial in new-onset disease. Untested holds; note should say MLD-STZ only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC12436042 full text, online 2025-03-12: quote is the abstract's conclusion; early treatment helped, late did not; paper calls trials ongoing and cites NCT04628481. Retrodiction by date. Contra follows the paper's own conclusion; partial is a rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMC9540558 Discussion. Protocol posted 2021 confirms it: 4-week rat and dog studies supported at most 28 days of exposure. Toxicology was not public in 2016; 2016 proxy is the trial registration year."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2021,
+   "rule": "Evidence rule 6 and house dating rule: registry posting sets the year, the paper stays src.",
+   "note": "The rat testis finding (Wistar and Sprague-Dawley, 200 mg/kg/day, 6 weeks, judged stress-related) is in the NCT02814838 protocol posted 2021-01-12. No testicular or testosterone term in either trial's registry adverse-event tables. not_measured holds.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6 and house dating rule: the protocol posted 2021-01-12 already describes the rat testis finding; year 2021, Pace 2023 stays src. Untested; the track's later 2021 entry (safety 5) now closes it."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "jci.org raw text: sentence present in Results (P = 0.03), wild-type syngeneic islets into alloxan-diabetic BALB/c knockouts. PubMed epub 2012-09-17; 2010 is the proxy the reparixin track of this paper already uses. Class level fits a knockout."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC7876579 raw page text: quote is one continuous Discussion passage; 'genetic and pharmacological blockade ... in mice' is a later paragraph citing Citro 2012. EU results first version 28 Apr 2018 re-read; Crossref online 2020-02-04. Prospective; contra holds."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Protocol PDF read as text: sentence present, v2 dated 27 August 2015; dog no-effect level 30 mg/kg, 100 mg/kg in the cardiovascular study. Uploaded 2020-11-04, results posted 2021-01-12. 2015 is a proxy; the rat track opens at 2016."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC9540558 raw text: quote present, no ECG data. Both registries' adverse-event tables: no QT term. EU results 09 Aug 2020, protocol public 2021-01-12, so retrodiction. Named harm absent is contra by the safety rule; margin reading stays a rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator (owed entry 2 in missing). Protocol PDF read as text and Piemonti 2022 as full text (PMC9540558); quote present in Results. Registry table: ALT increased 1, AST increased 2 of 50 on ladarixin, 0 of 26 on placebo.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: rat toxicology public 2021-01-12, after the patient safety result (2020-08-09), so a retrodiction; tolerability reproduced, scored retro. Whether hypertrophy against one ALT/AST stop makes it partial or unsettled is open."
+  }
+ ],
+ "missing": [
+  "Dog toxicology for ladarixin has no track. The NCT02814838 protocol (https://cdn.clinicaltrials.gov/large-docs/38/NCT02814838/Prot_001.pdf, section 2.2, public with results 2021-01-12) reports QT prolongation in dogs at 60 and 120 mg/kg in the 4-week study and at 100 mg/kg in the cardiovascular study, dog NOEL 30 mg/kg, and no hERG effect. The trial excluded QTcF above 470 ms and had a QTcF stopping rule; Piemonti 2022 (10.1111/dom.14770) reports no clinically relevant safety observations and the registry adverse-event tables list no QT event. A safety entry for a dog model is owed; its status is a rule question (below).",
+  "The same protocol makes the rat toxicology public in 2021: rat NOAEL 200 mg/kg/day, reversible hepatocellular hypertrophy, male fertility NOEL 100 mg/kg/day. The safety opener's statement that the findings were not public is true only until 2021-01-12. One ladarixin patient stopped treatment for raised ALT/AST (Piemonti 2022).",
+  "Cxcr2-knockout recipient mice in Citro 2012 (10.1172/JCI63089): islet engraftment improved when the recipient lacked CXCR2. This is a target knockout (drug \"class\") compared with the same patients as the reparixin track and has no track.",
+  "Witkowski 2021 post hoc analysis of the phase 3 trial's Chicago patients (10.1177/09636897211001774, PMID 33908301): 5 of 8 on reparixin vs 0 of 4 on placebo insulin independent after one infusion with ATG induction (P = 0.08). It changes no status and belongs in patient_trials of the 2018 entry.",
+  "patient_trials dates: ClinicalTrials.gov shows results first posted 2025-05-14 for NCT04899271 (draft gives 2024-12-18) and 2025-02-03 for NCT05368402. Both are terminated for low recruitment rate, as quoted."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose 3: the exposure target (unbound plasma level above the in-vitro PMN-migration IC50) is written by the sponsor in the trial protocol and paper; the assay paper (Bertini 2012) states only the IC50. Is that a target the model system stated (same), or a sponsor rationale (untested, no_prediction)? Drafter's same kept.",
+  "Efficacy 4: the NOD mouse result was first public in 2014, after reparixin's 2012 pilot in islet recipients on the same target. The retrodiction rule counts any earlier patient result on the target; the drafter treats engraftment and new-onset disease as different questions. Is the 2014 opener, and the 2020 contra that follows, prospective?",
+  "Efficacy 8: the rat paper's early-treatment arm showed benefit and its late arm reproduced the null patient result. Is that contra (the paper's own conclusion is efficacy) or retro with source_calls_it partial?",
+  "Efficacy 2: the 2012 pilot paper calls mouse and patient a match on secondary measures of an open-label interim; the registered primary was unreported then and was 0% in both arms (9 patients) when posted. Untested kept; no appended entry for the primary seems owed because the track was already contra by 2018.",
+  "Efficacy 6 and tile phase: the registry lists NCT04628481 as phase 2. The tile's furthest phase 3 is met by reparixin's NCT01817959, so there is no conflict, but the draft should not call the ladarixin trial phase 3.",
+  "Model identity: nod-mld-stz-mouse pools two systems, spontaneous autoimmune NOD mice and chemically induced MLD-STZ mice. Reparixin was run only in MLD-STZ. Should they be two model_ids?",
+  "Safety, dog QT and rat testis: both toxicology findings became public (2021-01-12) after the drug's own patient safety data (EU register 2020-08-09). If scored, are they retrodictions, and is a QT effect at 60 mg/kg with a 30 mg/kg no-effect level a predicted harm that did not appear (contra) or a margin that held (retro or same)?",
+  "Safety 4 (dog QT, models check): the protocol that first made the dog finding public also reports that phase 1 ECG review in healthy men found no clinically significant QT effect, and the trial ran scheduled 12-lead ECGs with a QTcF stopping rule. Scored contra as a named harm that did not appear; the dog no-effect level (30 mg/kg) against a patient dose of about 11 mg/kg/day is a margin, which the brief scores in the dose cell, and no exposure figures exist to test it. Contra or retro?"
+ ],
+ "could_not_read": [
+  "ClinicalTrials.gov version history for NCT04628481 (HTTP 403), so the first posting of the termination is undated.",
+  "Maffi 2020 full text as raw text (Europe PMC 502, NCBI returned abstract only); read through a WebFetch summary of the PMC page, so the quote is confirmed near-verbatim only.",
+  "Citro 2012 and Bertini 2012 full texts were read through WebFetch summaries, not raw text.",
+  "Pace 2023 beyond the abstract (paywalled).",
+  "EU synopsis PDF for 2010-019424-31; EU register pages were read through WebFetch summaries.",
+  "Piemonti 2022 and Sordi 2023 supplements; the registry adverse-event tables were used instead.",
+  "The ladarixin phase 1 PK studies (MEX0108, MEX0109, MEX0110) are unpublished; they are described only in the posted protocol.",
+  "Models check: Piemonti 2022 Table S1 (supplement) not opened; absence of a QT event in patients rests on the paper's text and the ClinicalTrials.gov (raw API) and EU register (WebFetch summary) adverse-event tables, which list no QT or ECG term. No ECG interval data are public for the trial.",
+  "Models check: EU register pages for 2011-006201-10 and 2014-003968-20 gave their publication dates to curl only in part ('This version publication date'); 'First version publication date' was read through WebFetch summaries (28 Apr 2018 and 09 Aug 2020).",
+  "Models check: whether the dog QT finding was public before 2021 in an investigator brochure or another trial's posted protocol; a Europe PMC full-text search found no earlier source."
+ ],
+ "adjudication": {
+  "adjudicated_by": "adjudicator",
+  "missing": [
+   "1. Dog toxicology: not owed any more; the models stage added dog-oral-tox-cardiovascular (safety 3 and 4, both confirmed). Contra or retro for safety 4 stays a rule question.",
+   "2. Rat toxicology: owed and appended as safety 5 (retro, 2021) on rat-oral-repeat-dose-tox; safety 1's note now says the findings were not public until 2021-01-12.",
+   "3. Cxcr2-knockout recipient mice: not owed any more; added as cxcr2-knockout-mouse-islet-recipient (efficacy 9 and 10, confirmed).",
+   "4. Witkowski 2021 post hoc analysis added to patient_trials of efficacy 3 (abstract read); no status changed.",
+   "5. patient_trials dates: NCT04899271 corrected to 2025-05-14; NCT05368402 confirmed 2025-02-03 (registry API)."
+  ],
+  "rule_questions": [
+   "RULE QUESTION: dose 3, sponsor-written exposure target built on the assay IC50: same, or untested with no_prediction? Drafter's same kept.",
+   "RULE QUESTION: efficacy 4 and 5, is the 2014 NOD opener a retrodiction after reparixin's 2012 pilot in islet recipients? Drafter's prospective reading kept (untested 2014, contra 2020).",
+   "RULE QUESTION: efficacy 8, contra or retro with source_calls_it partial? Drafter's contra kept.",
+   "RULE QUESTION: efficacy 2, untested kept; no appended entry for the pilot's registered primary.",
+   "RULE QUESTION: model identity, should nod-mld-stz-mouse be split into NOD and MLD-STZ model_ids? Not split, so the ladarixin failure is counted once; efficacy 7's note now says reparixin was run only in MLD-STZ mice.",
+   "RULE QUESTION: safety 4 (dog QT), contra as a named harm that did not appear, or retro as a no-effect margin that held? Contra kept.",
+   "RULE QUESTION: safety 5 (rat), retro, partial or unsettled given reversible liver hypertrophy in rats and one ALT/AST discontinuation in patients? Retro entered.",
+   "Efficacy 6 and tile phase: the registry lists NCT04628481 as phase 2; no draft text calls it phase 3."
+  ],
+  "could_not_read": [
+   "ClinicalTrials.gov version history for NCT04628481 (HTTP 403 again); EU register page for 2020-001926-71 returned no dated status. First public date of the termination unread.",
+   "A week-13 neutrophil count in Piemonti 2022: not found in the main text; supplements not opened.",
+   "Citro 2015, Citro 2012, Maffi 2020 and Bertini 2012 full texts were not re-read; Pace 2023 beyond the abstract; Witkowski 2021 beyond the abstract; Piemonti 2022 Table S1."
+  ]
+ }
+}

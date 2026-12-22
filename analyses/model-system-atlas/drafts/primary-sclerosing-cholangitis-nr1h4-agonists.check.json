@@ -48,7 +48,9 @@
    "quote_found": "verbatim",
    "status_supported": null,
    "rule": "Checker brief: a dose ceiling (margin_stated) where no model source stated the margin before the trial; DRAFTER_BRIEF retrodiction rule for dose",
-   "note": "Quote is in the Kowdley 2020 abstract; 8-K confirms the 31 July 2017 topline. Unsettled: the margin was first public in 2016, after AESOP started (2015-02-09) and after obeticholic acid's own patient data; PSC exposure never compared with it."
+   "note": "Quote is in the Kowdley 2020 abstract; 8-K confirms the 31 July 2017 topline. Unsettled: the margin was first public in 2016, after AESOP started (2015-02-09) and after obeticholic acid's own patient data; PSC exposure never compared with it.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: toxicology first public in 2016, after obeticholic acid's own patient data in PBC but before AESOP's 2017 result. Is it a retrodiction for this PSC entry? The retrodiction rule does not say; drafter's same kept."
   },
   {
    "cell": "dose",
@@ -96,7 +98,9 @@
    "proposed_status": "contra",
    "proposed_year": 2017,
    "rule": "DRAFTER_BRIEF safety: a predicted harm that never appeared in patients is a wrong prediction: contra, magnitude opposite; this disease's patients set the status",
-   "note": "PMC3744065 quote verbatim. Mouse named a harm (liver injury worse); AESOP's 24-week controlled phase showed ALT and AST falling, bilirubin unchanged, no related SAE. The draft's dose cell scores the same data as clean. Add contra, opposite, 2017."
+   "note": "PMC3744065 quote verbatim. Mouse named a harm (liver injury worse); AESOP's 24-week controlled phase showed ALT and AST falling, bilirubin unchanged, no related SAE. The draft's dose cell scores the same data as clean. Add contra, opposite, 2017.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "House rule: an untested opener stays untested at its own year. Checker's point accepted (safety rule: predicted harm that never appeared is contra, opposite) as a new 2017 entry, safety index 5."
   },
   {
    "cell": "safety",
@@ -106,6 +110,141 @@
    "quote_found": "verbatim",
    "status_supported": true,
    "note": "PMC6767458 quote verbatim; it cites only efficacy models. PMC10568427 makes no tolerability statement about the mice. PRIMIS pruritus 49% vs 36% confirmed in the abstract. Untested, unpublished stands."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2010,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, congress abstract or sponsor press release included; a cell opens at model_first_use_year, identical on every entry of the track",
+   "note": "PubMed abstract PMID 25500425 carries the quote. Untested stands; year late: the same trial was public at EASL April 2010 (Mason, doi:10.1016/S0168-8278(10)60004-9). That abstract's text was not opened (403), so its pruritus-by-dose content is unconfirmed.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dating rule 6: year and model_first_use_year set to 2010, the EASL abstract of the trial. Status unchanged. Abstract text not opened (403); title and date only, pruritus-by-dose content unconfirmed."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC8157171 full text: quote verbatim, ending before the reference mark. Intercept 8-K exhibit 99.2 of 2017-07-31 confirms the 5 mg titrated to 10 mg arm, so 2017 stands. Not a retrodiction. Admission of cross-indication tracks is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2010,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, congress abstract or sponsor press release included; a cell opens at model_first_use_year, identical on every entry of the track",
+   "note": "PubMed abstract PMID 25500425 carries the quote. Untested stands; year late: this trial was presented at EASL April 2010 (Mason, J Hepatol 52:S1-S2, doi:10.1016/S0168-8278(10)60004-9; Crossref record 2010-04-14). Abstract text not opened (403); title and date only.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dating rule 6: year and model_first_use_year set to 2010, the EASL abstract of the trial (Mason, Crossref 2010-04-14). Status unchanged. Abstract text not opened (403); title and date only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC8157171 full text: quote verbatim; primary efficacy endpoint is ALP change at week 24; the rationale sentence in the judgement is there too. 8-K of 2017-07-31 confirms the topline. PBC result predates it: prospective, same.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract PMID 12166927 carries the quote, 'anticholeretic' included; J Med Chem 15 August 2002. Opener untested in 2002 is right. Full text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC8157171 quote verbatim. FDA pharmacology review (bundle text lines 757-763) describes 6-ECDCA reversing lithocholic acid cholestasis in rats, so model_filed true holds. Pairing is the drafter's across unlike readouts; direction only, low confidence, is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2016,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, congress abstract or sponsor press release included; a cell opens at model_first_use_year, identical on every entry of the track",
+   "note": "PubMed abstract PMID 33435509 carries the quote. Year late: the rat result was at EASL April 2016 (Schwabl, J Hepatol 64:S165-S166, doi:10.1016/S0168-8278(16)01674-3), before AESOP's 2017 topline, so no PSC retrodiction arises. That abstract's text not opened (403).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dating rule 6: year and model_first_use_year set to 2016 (Schwabl, EASL 2016; the title states the rat result). Status unchanged; precedes AESOP's 2017 topline. Abstract text not opened (403)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract PMID 41173015: quote near-verbatim (decimal points); fibrosis progression is the primary endpoint. PMC6767458 confirms reference 15 and the phase 2 safety primary. Prospective contra stands. Public date of the September 2022 stop not found (EDGAR full-text search: no hits).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2010,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, congress abstract or sponsor press release included; a cell opens at model_first_use_year, identical on every entry of the track",
+   "note": "PubMed abstract PMID 25500425 carries the quote; pruritus 47%, 87%, 80% at 10, 25, 50 mg vs 50% placebo. Untested stands; year follows the track's first public date, EASL April 2010, whose pruritus content was not opened (403).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dating rule 6: year follows the track's first public date, 2010, identical on every entry of the track. Status unchanged. EASL abstract text not opened (403), pruritus content unconfirmed."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, sponsor press release included; house rule: keep src as the published paper and name the earlier source in confidence_note",
+   "note": "PMC8157171 quote verbatim. Year late: Intercept's 8-K exhibit 99.2 of 2017-07-31 already gave pruritus in 46%, 60% and 67% and said severity rose dose-dependently. Same stands, in 2017.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Dating rule 6 and house rule: year set to 2017; Intercept 8-K exhibit 99.2 of 2017-07-31, re-read, gives pruritus 46%, 60%, 67% and dose-dependent severity. src stays the paper; 8-K named in confidence_note."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended at adjudication. PMC8157171 full text: quote verbatim; median ALT and AST fell in the double-blind phase, bilirubin unchanged. Intercept 8-K exhibit 99.2 of 2017-07-31 read: ALP fell, other adverse events similar across arms. Contra, opposite, 2017; low confidence.",
+   "checked_by": "adjudicator"
   }
  ],
  "missing": [
@@ -113,7 +252,8 @@
   "Rat cholestasis models of obeticholic acid (6-ECDCA) that Fuchs 2023 (doi:10.1016/j.jhepr.2023.100874, refs 6-7, incl. doi:10.1021/jm025529g) names as the basis for the PBC and PSC trials have no efficacy track.",
   "Cilofexor rat liver-fibrosis and portal-hypertension models, the only preclinical basis cited by the phase 2 paper (doi:10.1002/hep.30509 ref 15; later Schwabl 2021 doi:10.3390/biomedicines9010060), are named in the draft's judgement but have no cross_indication efficacy track.",
   "Cilofexor 96-week open-label extension of the PSC phase 2 and the phase 1b study in PSC with compensated cirrhosis (doi:10.14309/ctg.0000000000000744) are not in patient_trials on the cilofexor efficacy entry.",
-  "Not found: a Gilead release or filing dating the PRIMIS futility stop (8-K of 2022-10-27 checked, no mention; EDGAR full-text search and the ClinicalTrials.gov history endpoint refused the request)."
+  "Not found: a Gilead release or filing dating the PRIMIS futility stop (8-K of 2022-10-27 checked, no mention; EDGAR full-text search and the ClinicalTrials.gov history endpoint refused the request).",
+  "Earlier public dates for two added tracks, found in Crossref but not opened (journal site returned 403): Mason et al., EASL 2010, J Hepatol 52:S1-S2 (doi:10.1016/S0168-8278(10)60004-9) for the obeticholic acid PBC phase 2 trial; Schwabl et al., EASL 2016, J Hepatol 64:S165-S166 (doi:10.1016/S0168-8278(16)01674-3) for GS-9674 in the rat NASH model."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -121,6 +261,8 @@
   "Engagement retrodiction: does a human FGF19 or C4 result with the natural FXR ligand chenodeoxycholic acid (reported around 2006; not re-opened here) count as a patient result for the same target and action from any other drug, making the 2011 mouse engagement result a retrodiction?",
   "Toxicology first public in an FDA review (2016) after the trial started (2015) and after the drug's own patient data in another disease: is it a retrodiction for dose, and does a margin stated before the trial mean filed with the regulator or public, and before trial start or before its result?",
   "When an efficacy model shows the disease readout worsening on drug (ALT, ALP, fibrosis up), is that also a named safety harm to score in the safety cell, or is it counted once in efficacy?",
-  "If the PRIMIS futility stop was not public before the August 2023 mouse paper, is the cilofexor efficacy track one contra entry with retrodiction true, or a retro entry (phase 2 reproduced) followed by a prospective contra entry in the same year?"
- ]
+  "If the PRIMIS futility stop was not public before the August 2023 mouse paper, is the cilofexor efficacy track one contra entry with retrodiction true, or a retro entry (phase 2 reproduced) followed by a prospective contra entry in the same year?",
+  "Cross-indication tracks: DRAFTER_BRIEF says a class that went to patients on another indication's data has an empty cell, yet model_kind allows cross_indication. Are the oca-pbc-patients tracks (dose, efficacy, safety) admissible where disease-model tracks also exist? The same question as number 1 covers the cilofexor NASH rat: obeticholic acid's fibrosis result in NASH patients (FLINT, 2014) preceded it."
+ ],
+ "lint_after_models": "unknown keys: {}\n0 findings"
 }

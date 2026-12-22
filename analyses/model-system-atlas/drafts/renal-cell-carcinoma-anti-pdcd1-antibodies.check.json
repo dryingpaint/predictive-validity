@@ -22,7 +22,9 @@
    "proposed_status": "same",
    "proposed_year": 2014,
    "rule": "Evidence rule 6: year is the earliest public date, congress abstract included",
-   "note": "Quote verbatim (PMID 27169994); registry date 2019-07-26 confirmed; same/downstream supported. The same CheckMate 009 biomarker results were an ASCO abstract in May 2014 (doi:10.1200/jco.2014.32.15_suppl.5012), so year is 2014."
+   "note": "Quote verbatim (PMID 27169994); registry date 2019-07-26 confirmed; same/downstream supported. The same CheckMate 009 biomarker results were an ASCO abstract in May 2014 (doi:10.1200/jco.2014.32.15_suppl.5012), so year is 2014.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: year 2014 accepted and applied; the ASCO May 2014 abstract (Crossref title and date) predates the 2016 paper, which stays src. Status same stands."
   },
   {
    "cell": "dose",
@@ -70,7 +72,9 @@
    "proposed_status": "contra",
    "proposed_year": 2022,
    "rule": "Status table, contra: the model predicted wrongly for a drug in this context, and a failed model stays failed on its track; the 'conditions the model never tested' exception does not apply because the perioperative setting was run in mice and cited by the trial",
-   "note": "2015 'same' stands (quote verbatim, PMID 26406148). Proposed: add contra in 2022. PROSPER (nivolumab alone, RFS HR 0.94) gives animal models as its rationale and cites resected-tumour mice (Liu 2016); CheckMate 914 Part B, nivolumab alone, also failed."
+   "note": "2015 'same' stands (quote verbatim, PMID 26406148). Proposed: add contra in 2022. PROSPER (nivolumab alone, RFS HR 0.94) gives animal models as its rationale and cites resected-tumour mice (Liu 2016); CheckMate 914 Part B, nivolumab alone, also failed.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does a failed Phase 3 in another disease stage turn a track that has no stage? Drafter's same kept; no contra added. PROSPER sits on the resected-mouse track; CheckMate 914 Part B added to patient_trials."
   },
   {
    "cell": "efficacy",
@@ -98,7 +102,9 @@
    "quote_found": "near",
    "status_supported": true,
    "rule": "Evidence rule 6 (earliest public date); rule 3 (quote must support the status)",
-   "note": "Registry confirms ORR 12.5% (16 patients, CI 1.6-38.3) in Part 2 Arm B, results posted 2026-06-18. Trial was reported at ESMO 2023 (1885P, doi:10.1016/j.annonc.2023.09.1115); not read, so year may be 2023. Quote is the endpoint definition, not a result."
+   "note": "Registry confirms ORR 12.5% (16 patients, CI 1.6-38.3) in Part 2 Arm B, results posted 2026-06-18. Trial was reported at ESMO 2023 (1885P, doi:10.1016/j.annonc.2023.09.1115); not read, so year may be 2023. Quote is the endpoint definition, not a result.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: may a registry table value stand in for the quoted sentence (rule 3)? Drafter's same kept. Year 2023 applied (rule 6): ESMO 2023 1885P, Crossref date; its ORR seen as a search excerpt only."
   },
   {
    "cell": "safety",
@@ -126,6 +132,150 @@
    "quote_found": "abstract_only",
    "status_supported": true,
    "note": "Quote verbatim (Burova 2017 abstract). Registry adverse-event tables for the cemiplimab-alone arm (15 at risk) list no thyroid, lung or kidney immune events; too few patients to settle, so untested/unsettled holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Wang 2014 abstract (PMID 24872026); opener at proxy 2006 stands. But 'not public until 2014' is untrue: Brahmer 2010 full text gives binding to activated human T cells (KD 2.6 nmol/L).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2010,
+   "rule": "Retrodiction needs the model first public AFTER the patient result; rule 6: year is the earliest date both sides were public",
+   "note": "Quote verbatim (abstract and PMC4834717). Brahmer 2010 itself reports binding on activated human T cells and states the comparison ('consistent with the high affinity of MDX-1106 for PD-1'), so model and occupancy were public together in 2010. ASCO 2008-09 abstracts not checked.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Year 2010 accepted: Brahmer 2010 first reports the binding. Status stays retro: occupancy was public at ASCO May 2009 (abstract 3018, read), before the binding, so the model came after the patient result."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the BLA 125527 ClinPharm review text (bundle); EC50 0.1 ug/mL on activated human peripheral T cells stated there. Opener at proxy 2006. Binding itself was public in Brahmer 2010, the dose basis not before the review.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the review, listed under 'main supports from sponsor'. The EC50 is the binding system's own number and the trough is measured patient PK, so it scores on this track; retro by first-public date. Patient PK's earlier publication not re-opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6: year is the earliest public date, congress abstract included",
+   "note": "Quote verbatim (PMC6290887, epub 2018-09-12). Its reference 8 is the same model as an AACR 2017 abstract (CT101, doi:10.1158/1538-7445.AM2017-CT101, Crossref title only), so the opener and model_first_use_year are 2017. US approval date still unchecked.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: opener year and model_first_use_year 2017 accepted and applied (AACR 2017 abstract CT101, read in Crossref). Opener stays untested; dose 7 carries the 2018 comparison."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; 61 switched patients (CheckMate 025 n=21) and the stated margin (Cmax 57% below 10 mg/kg Q2W) found. Model was public in 2017, before these data, so same not retro. Tolerability half only; no observed Q4W PK.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (PMID 27663893, epub 2016-09-23); full text not retrievable. Liu 2019 (PMC6343771) read in full: neoadjuvant beat adjuvant 'regardless of the immunotherapies used, including ... anti-PD-1 alone'. Arms versus untreated controls not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "A pairing whose trial source attributes the result to conditions the model never tested is untested; a model never run under the trial's regimen made no prediction for it (untested_reason unsettled)",
+   "note": "Quote verbatim (PMC11323681); Liu 2016 is ref 9 for the pre-nephrectomy hypothesis; ESMO 2022 LBA67 by Crossref title. The paper says PROSPER 'does not compare neoadjuvant therapy to adjuvant therapy' and 'did not effectively answer the role of neoadjuvant therapy'.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Checker rule on conditions the model never tested: PROSPER says its design 'does not compare neoadjuvant therapy to adjuvant therapy', the mice's only stated prediction. Untested, untested_reason unsettled set on the draft entry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Kang 2022 abstract and full text (PMC9659479, published 2022-11-08). Mice got nivolumab 200 ug i.p. weekly. Opener in the year of the only report; no patient treated on the model's result.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Donor was in complete remission seven years after starting nivolumab before the mice were built, so retro is right. One patient; the non-humanised graft did not respond.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (Leiden repository PDF). '12 out of 12 cases' is pooled; three renal tumours (RE002, RE004, RE005) are in the first cohort and the 26-patient validation cohort shows only melanoma, lung and breast labels. Which treated patients had RCC not readable; supplementary tables not retrieved.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended from missing. PMID 29562145 abstract read, quote verbatim; co-primary OS and ORR met, PFS not, authors call it positive: same with combination_with ipilimumab. Year 2017 from the ESMO 2017 abstract (Crossref title and date)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended from missing. PMID 33657295 abstract read, quote verbatim; primary PFS met (HR 0.51): same with combination_with cabozantinib. Year 2020 from the ESMO 2020 abstract 696O_PR (Crossref title and date)."
   }
  ],
  "missing": [
@@ -140,6 +290,10 @@
  "rule_questions": [
   "Does a failed Phase 3 in another stage of the same disease (after nephrectomy) turn a member drug's efficacy track? A track is model x drug x route with no stage, and the tile spec gives no population; the draft narrowed the context to advanced disease itself. If stage splits the context, the adjuvant trials belong to a different tile, not to patient_trials here.",
   "Are resected-tumour mice treated around surgery (Liu 2016, breast tumours, sibling antibody) the same model_id as the pooled 'syngeneic mouse + anti-mouse PD-1' system, so PROSPER's failure is contra on that track, or a new system with its own track that leaves the 2015 'same' standing?",
-  "A tier 3 registry results record has tables, not sentences. When the only quotable sentence is the endpoint definition, does rule 3 ('if you cannot quote it, the status is untested') apply, or may the table value stand in for the quote?"
+  "A tier 3 registry results record has tables, not sentences. When the only quotable sentence is the endpoint definition, does rule 3 ('if you cannot quote it, the status is untested') apply, or may the table value stand in for the quote?",
+  "Models check: when the model result and the patient result first became public in the same paper (binding and occupancy in Brahmer 2010; simulation and switched patients in Long 2018), is the entry same or retro? The models drafter scored dose 7 same on that ground and engagement 4 retro on a 2014 date that the 2010 paper predates."
+ ],
+ "lint_after_models": [
+  "renal-cell-carcinoma-anti-pdcd1-antibodies | efficacy | entry 7: latest entry of its track is untested without untested_reason (0 findings on the draft before the models verdicts; raised by the proposed correction of efficacy 7 to untested, and cleared by untested_reason 'unsettled' on that entry if the adjudicator accepts it)"
  ]
 }

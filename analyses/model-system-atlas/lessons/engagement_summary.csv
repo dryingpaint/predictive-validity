@@ -1,10 +1,10 @@
 group,label,n,contradicted,matched,not_compared,share,lo,hi
-outcome,Class approved,51,5,41,5,0.098,0.043,0.21
+outcome,Class approved,53,5,43,5,0.094,0.041,0.203
 outcome,Class never approved,41,18,18,5,0.439,0.299,0.59
 tier,"Direct (occupancy, free target)",26,9,14,3,0.346,0.194,0.538
-tier,Proximal (the target's product),32,5,23,4,0.156,0.069,0.318
+tier,Proximal (the target's product),34,5,25,4,0.147,0.064,0.301
 tier,Downstream biomarker,32,7,22,3,0.219,0.11,0.388
-area,Oncology,35,10,23,2,0.286,0.163,0.451
+area,Oncology,37,10,25,2,0.27,0.154,0.43
 area,Autoimmune,9,2,6,1,0.222,0.063,0.547
 area,Infectious disease,9,1,7,1,0.111,0.02,0.435
 area,Other,7,1,5,1,0.143,0.026,0.513

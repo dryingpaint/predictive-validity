@@ -1,0 +1,369 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/type-2-diabetes-mellitus-sglt1-2-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 23487174, epub 2013-03-13; quote verbatim in abstract. Zambrowicz 2012 full text cites no LX4211 animal incretin data, so 2013 stands as the opener."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Patient GLP-1 rise was public by Lexicon 8-K 2010-08-09 and 2011-05-03, before the mouse paper: retro holds. Registry NCT00962065 results 2011-03-03 confirmed."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF retrodiction: a model first public after the patient result is scored against results public before it; retro, never same",
+   "note": "Quote verbatim. NCT01334242 completed 2011-04, no posted results; it repeats the GLP-1/PYY rise public since 2010-2012 and predates the mouse paper. Not a prospective test: retro with strengthens, retrodiction true.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: a human study finished before the model paper but first public after it (2013-07-31 against 2013-03-13), repeating a result known since 2010: prospective test or part of the retrodiction? Drafter's same kept; no earlier report of it found."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 35817022; quote verbatim in abstract; NCT03462069 has no posted results. A new contrast against an SGLT2-only drug, so prospective. Drop strengthens if entry 3 becomes retro. Earlier congress date not checked."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sibling-drug opener; quote verbatim in Powell 2013 abstract. No licogliflozin model pharmacology searched for independently."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "PMID 30724002, epub 2019-03-15. Near-verbatim: abstract prints PYY(3-36) with subscript. NCT01407003 has no posted results; NCT01915849 (posted 2015-02-06) reports glucose appearance, not incretins, so 2019 stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Full text blocked (publisher challenge page, not open access). Zambrowicz 2012 full text says doses came from phase 1; FDA review states no model-derived human dose. Year follows the efficacy 1 ruling."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EPAR PDF read: quote verbatim; file created 2019-05-15, archived 2019-07-05, so 2019 holds. FDA January 2019 advisory briefing not opened."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2019,
+   "rule": "DRAFTER_BRIEF rule 6: year is the earliest public date (registry posting, press release, SEC filing), even when a later paper is the higher-tier source; CHECKER_BRIEF: margin_stated needs a model source stating the margin before the trial",
+   "note": "FDA quote verbatim in bundle. The EPAR already tabulates NOAEL exposure multiples against the human dose (rat 8x and 43x, dog 73-80x), so the read-back was public in 2019. margin_stated true lacks a pre-trial model statement: set null.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: the 2019 EPAR already tabulates animal exposure multiples against the human dose, so year 2019; stays retro. margin_stated set null: no model source stated a margin before the trials (CHECKER_BRIEF)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2008,
+   "rule": "DRAFTER_BRIEF rule 6: year is the earliest public date (registry posting, press release, SEC filing), even when a later paper is the higher-tier source",
+   "note": "Quote verbatim. Lexicon 10-K filed 2008-03-11: 'animals treated with LX4211 demonstrated increased urinary glucose excretion and decreased blood HbA1c levels'. Model result first public 2008, before any patient was dosed. Species unnamed there.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 and the retrodiction rule turn on first public date: Lexicon's 10-K of 2008-03-11 (read) states animal HbA1c lowering before any patient was dosed. Year and model_first_use_year 2008, src unchanged; species unnamed there."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2012,
+   "rule": "DRAFTER_BRIEF retrodiction: a model first public after the patient result is scored against results public before it; retro, never same; DRAFTER_BRIEF rule 6: year is the earliest public date (registry posting, press release, SEC filing), even when a later paper is the higher-tier source",
+   "note": "Quote verbatim. If the 2008 10-K dates the animal HbA1c result, the model precedes patients: same, not retro, at the phase 2b primary A1C topline (2012; Lexicon 8-K 2012-07-31 read), src Rosenstock 2015.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Model result public in 2008, before patients, so no retrodiction: same at 2012, the phase 2b A1C top-line (8-K 2012-07-31 read), src Rosenstock 2015. Open: whether SGLT2-selective drugs' patient results count."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Meta-analysis quote verbatim. Lexicon 8-K 2019-07-29 (release dated 2019-07-26) read: SOTA-MET and CKD3 met A1C, CKD4 'narrowly missed'. Registry dates confirmed. Needs strengthens if entry 2 becomes same. SCORED abstract read: primary HR 0.74."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sibling-drug opener, quote verbatim in Powell 2014 abstract. Year and model_first_use_year follow the efficacy 1 ruling."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "rule": "DRAFTER_BRIEF efficacy: scored on the trial's primary endpoint; CHECKER_BRIEF: secondary endpoint without poc_gate",
+   "note": "Quote near-verbatim (UGE24 subscript). Abstract says primary endpoints 'included effects on glucose'; NCT01407003, the likely record, lists safety as primary and glucose as secondary. Study identity unconfirmed. If secondary, untested (unsettled).",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does a 14-day glucose endpoint of a phase 1 study count as the primary efficacy endpoint? Abstract lists effects on glucose as primary; NCT01407003, the likely record, lists it secondary. Drafter's same kept; else untested (unsettled)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EPAR read: quote verbatim (rat urogenital infection, prostate, trabecular bone all present). 2019 holds."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Rosenstock quote verbatim in abstract; NCT01376557 results posted 2014-10-31 confirmed. Rat side verified in EPAR; FDA prostatitis sentence verbatim in bundle. Retro partial at 2019 holds."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both FDA sentences verbatim in bundle. The EPAR nonclinical section has no animal diarrhoea or vomiting signs, so 2023 stands. FDA January 2019 advisory briefing not opened."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 2008213; quote verbatim in abstract."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC3400893 full text read: quote and the genotype framing verbatim; comparison stated. Registry (2011-03-03) shows diarrhoea 1/12, 1/12 against 0/12, which alone does not support contra, so 2012 stands."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "rule": "DRAFTER_BRIEF contra row and CHECKER_BRIEF: contra to matched only when the patient_signal_reversed source shows attenuation to background",
+   "note": "Quote verbatim; epub 2020-11-16; SCORED abstract agrees. By the letter, patient_signal_reversed needs an early signal fading to background; here an early absence was overturned. Letter keeps contra; the rule's reason favours the drafter. Rule question.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does patient_signal_reversed cover an early clean result (36 patients, 2012) overturned by large trials, returning a contra track to same? Its letter (signal attenuated to background) says no, its reason yes. Drafter's same kept."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Turk 1991 opener on the licogliflozin track; quote verbatim."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF rule 6: year is the earliest public date (registry posting, press release, SEC filing), even when a later paper is the higher-tier source",
+   "note": "Quote verbatim. Registry NCT01915849 (type 2 diabetes, posted 2015-02-06) read: diarrhoea 8/12 at 150 mg, 2/12 at 50 mg, 0/12 placebo. First public 2015; src the registry record (tier 3), He 2019 as a strengthening entry.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: NCT01915849 (type 2 diabetes, results posted 2015-02-06, read) shows diarrhoea 8/12 at 150 mg against 0/12 on placebo. Year 2015, src the registry record of this unpublished trial; He 2019 appended as strengthening entry."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 24849925, epub 2014-05-21; quote verbatim, one clause of the abstract. Lexicon 10-K filed 2008-03-11 re-read: quoted sentence verbatim, no species named. 2008 stands only if an SEC filing may date a model (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2009,
+   "rule": "DRAFTER_BRIEF rule 6: year is the earliest date the comparison was public (registry posting, congress abstract, press release, epub, print), even when a later paper is the higher-tier source",
+   "note": "PMID 22739142, epub 2012-07-04; quote verbatim. NCT00962065: urinary glucose primary, results posted 2011-03-03. Lexicon release of 2009-10-27 (8-K exhibit) already reported the phase 1 dose-dependent rise in urinary glucose: year 2009, subjects mixed.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6, first public date: Lexicon release of 2009-10-27 (read) reports the phase 1 urinary glucose rise. Year 2009, subjects mixed, status same. Open: whether SGLT2-selective drugs' earlier patient results would make it retro."
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sibling-drug opener, same Powell 2014 clause, verbatim; product_in_model false is right. Year follows the ruling on engagement 7. No licogliflozin animal pharmacology searched for independently.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "PMID 30724002, epub 2019-03-15; abstract read through Europe PMC, which drops the P values, so near. NCT01915849 (posted 2015-02-06) reports only exogenous glucose appearance, no urinary glucose: 2019 stands. Congress abstracts not searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC6403489 full text, first published 2018-10-01; quote is the first conclusion sentence. Opener at the paper's year. untested_reason is not needed here, since the track's latest entry is the retro one.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Discussion; its references 35 and 36 are the healthy-subject study (Clin Ther 2013) and Garg 2017 in type 1 diabetes. Retro holds by date. The authors' 'similar' size was not checked against those trials.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 23149623, epub 2012-11-13; quote verbatim. 10-K of 2008-03-11 re-read: Sglt2-null sentence verbatim. 2008 rests on the SEC-dating rule question; Sglt1-null and double-knockout results are 2012.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 25216510, epub 2014-09-11; quote matches, abstract copy cut at the P value. NCT01376557: A1C at week 12 primary, posted 2014-10-31. Lexicon 8-K 2012-07-31 read: A1C top-line. If knockouts date from 2012, retro. outcome_tested: positive on the KKAy track.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the second conclusion sentence of the abstract, verbatim in PMC6403489. Opener at 2018; incident diabetes in carriers confirmed in the abstract (hazard ratio 0.58 per 20 mg/dl).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Retro holds by date: genetics 2018, phase 2b A1C top-line 2012. Model-side quote verbatim; the patient side (Rosenstock 2015 abstract, A1C primary) is named only in confidence_note. Drafter's own pairing of an SGLT1-only variant with a dual inhibitor.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended at adjudication. PMID 30724002, epub 2019-03-15; quote verbatim in the abstract. NCT02470403 read: posted 2017-05-12, diarrhoea 40/44 against 11/44 in obese patients, a mixed cohort, so the entry is dated 2019. Full text not read.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Engagement track on urinary glucose excretion (proximal readout): LX4211 raised UGE in mice, rats and dogs (Powell 2014, doi 10.1124/jpet.114.214304; FDA review NDA 216203; first public in Lexicon 10-K filed 2008-03-11, https://www.sec.gov/Archives/edgar/data/1062822/000106282208000023/form10-k_2007.htm) and in patients as the phase 2a primary endpoint (NCT00962065, results posted 2011-03-03; Zambrowicz 2012, doi 10.1038/clpt.2012.58). The draft scores only the incretin readout.",
+  "Human SGLT1 variant genetics for efficacy: Seidelmann et al., J Am Coll Cardiol 2018;72(15):1763-1773 (cited in the FDA integrated review), partial loss-of-function SGLT1 haplotype with lower post-load glucose and less diabetes. Public after the patient A1C results, so a retro entry on a human_genetic track.",
+  "Licogliflozin safety strengthening entry owed if safety 8 moves to 2015: He 2019 (doi 10.1111/dom.13654) and NCT02470403 (posted 2017-05-12, diarrhoea 40/44 vs 11/44, obese patients).",
+  "Earlier first-public dates for sotagliflozin patient engagement: Lexicon 8-K 2010-08-09 (GLP-1 trend in phase 2a patients) and 8-K 2011-05-03 (GLP-1 and PYY significantly increased). They do not change a status but belong in the confidence notes of engagement 2.",
+  "Not owed, recorded for completeness: ZSF-1 rat heart-failure model (FDA review) belongs to heart failure, another disease. Ketoacidosis, more common on sotagliflozin in SCORED (doi 10.1056/NEJMoa2030186), has no model statement in the EPAR or FDA review read.",
+  "Earlier first-public date for urinary glucose in dosed people (engagement 8): Lexicon press release of 2009-10-27, 8-K exhibit https://www.sec.gov/Archives/edgar/data/1062822/000106282209000123/exhibit.htm: 'In the Phase 1 clinical trial, LX4211 was well tolerated at all dose levels and produced a dose-dependent increase in urinary glucose excretion.' Healthy volunteers. It moves the year from 2010 to 2009, not the status. No model system found missing by this check."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does a sponsor SEC filing (tier 5) that states a model result set the date the model was first public? Lexicon's 10-K of 2008-03-11 reports animal HbA1c lowering and UGE with LX4211 before any patient was dosed, without naming the species. If yes, the KKAy track opens in 2008 and efficacy 2 is same at 2012, not retro at 2014; if model-side dating needs a tier 1-3 source, the draft stands.",
+  "patient_signal_reversed is written for an early harm that faded. Does it also cover an early clean result (36 patients, 2012) overturned by large trials (SOLOIST-WHF, SCORED 2020) so that a human-genetic prediction of diarrhoea returns from contra to same?",
+  "A human-genetic system: one track with drug 'class' (where sotagliflozin's 2012 contra would outrank licogliflozin's same), or one track per member drug as drafted?",
+  "A human study run before the model paper but published after it, repeating a result already public (engagement 3, Zambrowicz 2013): the model's first prospective test, or part of the retrodiction?",
+  "Licogliflozin efficacy: does 24-hour mean glucose after 14 days in a 30-patient phase 1 study count as the primary endpoint when the HbA1c trial (NCT01824264) was withdrawn?",
+  "Models check: the SEC-dating question above also decides the urinary-glucose track (engagement 7-10) and the knockout track (efficacy 6-7). If a model needs a tier 1-3 date, the urinary-glucose track opens in 2014 with engagement 8 retro, and the knockout track opens in 2012 (epub 2012-11-13, after the phase 2b top-line of mid-2012) with efficacy 7 retro.",
+  "Models check: do patient results of SGLT2-selective inhibitors count as 'the same target and action' for a dual SGLT1/2 class under the retrodiction rule? The knockout paper's own abstract says 'selectively inhibiting SGLT2 improves glycemic control in diabetic patients'. Dapagliflozin's patient urinary glucose and A1C results were public around 2007-2008 (dates not checked); if they count and predate the 2008 10-K, engagement 8 and 10 and efficacy 7 become retro.",
+  "Models check: efficacy 9 pairs an SGLT1-only genotype with the A1C result of a dual inhibitor, with the genetics paper as src and the trial only in confidence_note. Is that an admissible efficacy retrodiction, or should the genetics track stay untested in efficacy because the paper's own comparison cites no type 2 diabetes trial?"
+ ],
+ "lint_after_models": []
+}

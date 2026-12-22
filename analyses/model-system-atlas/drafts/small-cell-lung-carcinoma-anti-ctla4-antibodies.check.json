@@ -1,0 +1,395 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/small-cell-lung-carcinoma-anti-ctla4-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Keler 2003 abstract (PMID 14634142) re-read; quote verbatim. FDA review BLA 125377 lists the monkey KLH and HBsAg antibody studies. Opener, untested, 2003.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6: year is the earliest public date (online before print)",
+   "note": "Weber 2012 abstract: quote verbatim; melanoma patients, rise is against baseline with no ipilimumab-free control. Online December 2011 (Crossref record 2011-12-01, PubMed 2011-12-02), print January 2012: year 2011. Status same kept.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: may engagement be scored on another disease's patients (melanoma), against baseline only, as on healthy volunteers? Kept same. Year set to 2011 under rule 6 (online December 2011)."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review BLA 761270 text: quote is the end of one sentence, verbatim. Opener for tremelimumab; 2013 is a proxy (Study 06 start), the surrogate data are public only in the review.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6: congress abstract sets the year; src stays the paper",
+   "note": "Pakkala 2020 abstract: quote verbatim, status same supported. The trial was first reported at ASCO 2019 (abstract 8515) with an on-treatment rise in circulating CD8+ cells; abstract seen through a search summary only, ASCO page did not load.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: the ASCO 2019 abstract 8515 (read on Crossref) reports the on-treatment rise in circulating CD8+ cells, so year 2019; src stays Pakkala 2020. Status same."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Keler 2003 abstract: quote verbatim. Opener, untested.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Feng 2014 full text (PMC4168385): quote verbatim; in-vitro targets 20 and 3 µg/ml stated with >3-fold uncertainty. Online January 2014. Melanoma PK. An earlier public statement of the target (2010-2011 reports) was not found in the FDA 2011 clinical pharmacology text.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Dose: a target scores on the track of the model system that stated it; rule 5 untested_reason",
+   "note": "FDA quote verbatim; opener stays untested at 2005. But no_prediction is wrong: 30 µg/mL was the stated preclinical clinical target (review PMC2895779 citing Ribas 2005, Camacho 2009). 75 mg gives Cmax 24.4 µg/mL. A scored entry is owed; see missing.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Opener stays untested at 2005 (house rule). no_prediction removed: von Euw 2009 names 30 µg/mL as the in-vitro level to hold in plasma. Scored entries appended as dose 4 and 5."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jure-Kunkel 2013 full text (PMC3755230): quote verbatim. Its reference 32 is the authors' ASCO 2008 abstract 3048 on the same model, which supports a 2008 opener; that abstract was not opened.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Reck 2013 abstract: quote verbatim; online 2012-08-02; NCT00527735 results posted 2012-07-16, primary irPFS. Mice showed paclitaxel synergy in SA1N and CT-26 (full text), first public at ASCO 2008 per reference 32, so prospective. No earlier SCLC congress report found.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Reck 2016 abstract: quote verbatim; primary OS HR 0.94. NCT01450761 results posted 2016-07-18. Etoposide synergy in mice public 2013. contra supported.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Curran 2010 abstract: quote verbatim; online 2010-02-16. Opener, untested.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Antonia 2016 abstract: quote verbatim; primary objective response 23%/19% vs 10%. ASCO 2015 abstract 7503 (CA209-032 SCLC cohort) confirmed to exist by search, text not opened. Single-arm rule gives same; year 2015.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Owonikoko 2021 abstract: quote verbatim; OS HR 0.92. Trade press dated 2018-11-27 reports the Bristol-Myers Squibb announcement that CheckMate 451 missed OS; the release itself not opened. STIMULI abstract quote verbatim. contra, 2018.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review BLA 761270 text: quote verbatim. Opener for tremelimumab, proxy year 2013.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Goldman 2021 abstract: quote verbatim; HR 0.82, p=0.045, not significant; online 2020-12-04. contra on the primary endpoint with combination_with set. ADRIATIC tremelimumab arm still blinded in a 2026 report (PMID 41621752).",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: 75 mg stayed below the 30 µg/mL in-vitro target because higher doses with durvalumab were too toxic. Does the dose table's 'efficacy untested' row apply when the efficacy model is another system? Kept contra."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Redin 2025 abstract (PMID 40712061): quote verbatim; online 2025-07-25. Models not named in the abstract; full text and any preprint not opened. Opener, untested.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Both abstracts re-read; patient quote verbatim, model quote in confidence_note verbatim. Model public 2025, after all patient results: retro, partial (reproduces CheckMate 032 responses, not the randomised failures). See rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: a retrodiction reproducing single-arm responses (CheckMate 032) but not three randomised failures: retro with partial, or contra for a failure it did not reproduce? Kept retro, partial."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Keler 2003 abstract: quote verbatim. Opener, untested.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Reck 2013 abstract: quote verbatim. FDA review BLA 125377 says monkey toxicities 'did not reflect the clinical toxicities' (bundle, verified). contra on SCLC patients, 2012. An earlier imported melanoma entry may be owed; see missing.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Reck 2016 abstract: quote verbatim; discontinuation 18% vs 2%, five treatment-related deaths. contra, strengthens set.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jure-Kunkel 2013 full text: quote verbatim; body-weight data are 'data not shown'. Opener, untested.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2013,
+   "rule": "Evidence rule 6 (paired year is the later of the two sides); safety retrodiction rule (same drug's earlier patient result)",
+   "note": "Patient quote verbatim; contra stands. The mouse no-toxicity statement was read only in the June 2013 paper, after ipilimumab's SCLC safety data (August 2012); the 2008 abstract was not opened. Paired year is the later side: 2013, retrodiction true.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "contra",
+   "adjudication_note": "First-public-date rule: the no-toxicity statement was read only in the June 2013 paper; the 2008 abstract (antitumour activity with ixabepilone, by title) was unreadable. Year 2013, retrodiction true, contra stands."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review BLA 761270 text: quote verbatim; GI toxicity from 5 mg/kg, about 0.5 times clinical AUC. Opener, proxy year 2005, not public before the review.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Goldman 2021 abstract: quote verbatim; enterocolitis and pneumonitis-hepatitis deaths in the tremelimumab arm in the same abstract. Monkey data also in the BLA 761289 review (2022). retro under first-public-date; the drafter's rule question stands.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: toxicology run before first-in-human but first public (2022 FDA review) after the patient result. Kept retro under the first-public-date rule; same if the run date governs."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA pharmacology review BLA 125377 text: quote verbatim; study 930031040, report dated 2008-10-15, oxazolone and TNBS models, hamster anti-mouse CTLA-4. Opener, untested.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same review, next sentence: quote verbatim; the reviewer states the comparison. Study postdates ipilimumab colitis in patients: retro. Import from melanoma holds for 2011, no SCLC safety report found before 2012.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Selby 2016 full text (PMC5017747): quote verbatim; diarrhoea 2/10 and 4/10 monkeys. Opener, proxy year 2009. Whether the 2014 nivolumab FDA review described the study was not checked.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Antonia 2016 abstract: quote verbatim. Selby online September 2016, after Antonia (June 2016) and ASCO 2015: retro, year 2016 as the later side. An earlier public account of the monkey study (nivolumab FDA review) would move the year, not the status.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: as safety 7. Monkey study run before the combination entered patients, first public (Selby 2016) after the patient data. Kept retro under the first-public-date rule."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator from the check file's missing list. von Euw 2009 full text (PMC2697137) read: quote verbatim; the next sentence ties the plasma level to the in-vitro concentration. Dose table: target reached is same. Melanoma PK, other_disease; year may be 2005 if Ribas 2005 states it (full text not read).",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "RULE QUESTION: appended by the adjudicator. FDA review text read: quote verbatim; Cmax 24.4 µg/mL at 75 mg is in the same review. Dose table row 'never reached because of toxicity; no stated margin' gives untested (reason unsettled); the rules do not say whether an untested entry may follow a same on one track.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended by the adjudicator from the missing list. Attia 2005 abstract read: quote verbatim. Import rule: SCLC had no patient safety data for the class before 2012, so melanoma patients' autoimmune toxicity is imported; contra. The 2011 FDA review states the comparison. Safety 2 now carries strengthens.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator from the missing list. Du 2018 full text (PMC5939041) read: quote verbatim from the abstract. Opens a new track at 2018; untested, with the retrodiction scored in safety 14.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended by the adjudicator. Patient quote is the Reck 2016 abstract sentence already verified at safety 3; model side Du 2018 full text read. Safety retrodiction rule: the same drug's patient result was public first; the mice reproduce gut inflammation: retro, partial.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "dose, tremelimumab, model_id in-vitro-ctla4-b7-blockade: the in-vitro assay did state a target. A review (PMC2895779, 2010) says of the first-in-human trial: 'Most patients who experienced clinical benefit had a tremelimumab plasma concentration that was ≥30 μg/mL, the predicted clinical target based on preclinical studies', citing Ribas 2005 (doi:10.1200/JCO.2005.01.109) and Camacho 2009 (doi:10.1200/JCO.2008.19.2435); those two papers were read at abstract level only and their abstracts do not give the figure. Owed: a scored entry for the high-dose regimens that reached the target (melanoma PK, other_disease) and one for the 75 mg regimen used in SCLC, where the FDA review of BLA 761270 gives a steady-state Cmax of 24.4 µg/mL, below 30 µg/mL, and says 3 and 10 mg/kg with durvalumab exceeded the MTD.",
+  "safety, ipilimumab, model_id cyno-ipilimumab: between 2003 and 2012 SCLC had no patient safety data for the class, and melanoma patients' autoimmune toxicity was public (Attia 2005, doi:10.1200/JCO.2005.06.205: grade 3/4 autoimmune toxicity in 14 of 56 patients; FDA pharmacology review of BLA 125377, 2011: monkey toxicities 'did not reflect the clinical toxicities observed in the phase 2 and phase 3 trials'). Under the import rule an imported contra (imported_from melanoma, other_disease) may be owed before the 2012 SCLC entry, as the mouse-colitis track has at 2011.",
+  "safety model with no track: human CTLA4 knock-in mice given ipilimumab with anti-PD-1 develop immune-related adverse effects (Du 2018, doi:10.1038/s41422-018-0012-z; DOI and title confirmed on Crossref, paper not opened). It would be a retrodiction for ipilimumab; not SCLC-specific, like the other safety systems of this tile."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose/efficacy, tremelimumab: if the 30 µg/mL in-vitro target counts as model-stated and 75 mg never reached it because higher doses with durvalumab were too toxic, the dose table reads 'never reached because of toxicity; no stated margin: dose untested, efficacy untested'. Does that row apply to CASPIAN (efficacy 8), whose efficacy model is a different system (syngeneic mice)?",
+  "Efficacy 10: a retrodiction that reproduces a single-arm response signal (CheckMate 032) but not three later randomised failures (CheckMate 451, STIMULI, CASPIAN tremelimumab arm). Is that retro with 'partial', as drafted, or contra ('including a failure of another drug it did not reproduce')?",
+  "Safety 5 and efficacy 2 share one model paper (2013) whose efficacy result was a 2008 congress abstract. Does a congress abstract about antitumour activity make the paper's later tolerability statement public from 2008 too?",
+  "Engagement 2: engagement scored on melanoma patients (other_disease) where no SCLC patient was measured for the readout; and the patient rise is against baseline with no ipilimumab-free comparison. The brief says healthy volunteers count but is silent on other-disease patients.",
+  "Safety 7 and 11 (the drafter's question, unchanged): toxicology run before first-in-human but first public after the patient result is scored retro under the first-public-date rule.",
+  "Dose 5 (adjudicator): may an untested entry ('never reached because of toxicity; no stated margin') follow a same on one track, when the same came from another disease's monotherapy regimens and the untested from the regimen this disease used? Which untested_reason fits (unsettled was used)?",
+  "Safety 5 / efficacy 2 (adjudicator): is a patent application (Bristol-Myers Squibb family, 2008 priority, not read) an admissible first public date for a model whose paper came after the patient result? The ASCO 2008 abstract is titled for ixabepilone only, while efficacy 2 pairs paclitaxel and efficacy 3 etoposide.",
+  "Safety 12 (adjudicator): the macaque paper (Keler, December 2003) may postdate the first report of ipilimumab autoimmunity in melanoma patients (2003, not read); under the first-public-date rule the macaque safety track would then be a retrodiction, contra either way."
+ ],
+ "lint_after_models": "unknown keys: {}\n0 findings (exit 0)",
+ "could_not_read": [
+  "fc.py: every scrape and search returned HTTP 402 (Firecrawl credits exhausted); not retried",
+  "ASCO 2008 abstract 3048 (Jure-Kunkel) and ASCO 2019 abstract 8515 (Owonikoko): pages not opened; known from a reference list and a search summary",
+  "Reck 2013 full text (Annals of Oncology, HTTP 403): any earlier congress presentation of the SCLC cohort not established",
+  "Ribas 2005 and Camacho 2009 full texts (paywalled): the 30 µg/mL target read only in a review",
+  "Bristol-Myers Squibb release of 26 November 2018 and AstraZeneca CASPIAN release of March 2020: not opened; date supported by trade press for the first only",
+  "Redin 2025 full text and any preprint; nivolumab FDA review (BLA 125554) for the combination monkey study; ADRIATIC registry results (posted 2025-08-01) for the tremelimumab arm"
+ ],
+ "missing_settled": [
+  "dose, tremelimumab, in-vitro-ctla4-b7-blockade: appended as dose 4 (2009, same, von Euw 2009, melanoma PK) and dose 5 (2022, untested/unsettled, 75 mg regimen, FDA review of BLA 761270; RULE QUESTION).",
+  "safety, ipilimumab, cyno-ipilimumab: appended as safety 12 (2005, contra, imported from melanoma, Attia 2005); safety 2 now carries strengthens.",
+  "safety, human CTLA4 knock-in mice (Du 2018): appended as safety 13 (2018, untested opener) and safety 14 (2018, retro, partial)."
+ ],
+ "adjudicated_by": "adjudicator"
+}

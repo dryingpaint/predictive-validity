@@ -5,6 +5,8 @@ by the rubric report/audits/model_fidelity_rubric.md.
     python -m report.model_fidelity redact     # neutral description of each model, outcomes removed
     python -m report.model_fidelity label      # two blind labelling passes and the adjudication of disagreements
     python -m report.model_fidelity analyse    # hold rates by the new axes against Fig. 3's kinds
+    python -m report.model_fidelity extend     # label only the Fig. 3 models the labels file lacks, and append them
+    python -m report.model_fidelity second     # the atlas's second tier: label its models, then cause against trigger
 
 Inputs are the atlas tile drafts (analyses/model-system-atlas/drafts) and lessons families.csv; no database access.
 Model responses are kept under .cache/model_fidelity so a rerun resends nothing it already has. `label` writes
@@ -32,6 +34,10 @@ DRAFTS = os.path.join(frame.REPO, "analyses", "model-system-atlas", "drafts")
 RUBRIC = os.path.join(frame.REPO, "report", "audits", "model_fidelity_rubric.md")
 LABELS = pf.FIDELITY_LABELS
 CACHE = os.path.join(frame.REPO, ".cache", "model_fidelity")
+INPUTS = os.path.join(CACHE, "inputs.csv")
+# The atlas's second tier (mechanisms with exactly two programs): its tables, its models' labels and the replication
+SECOND_TIER = os.path.join(frame.REPO, "analyses", "model-system-atlas", "second_tier")
+SECOND_LABELS = os.path.join(frame.REPO, "report", "audits", "model_fidelity_labels_second_tier.csv")
 OUT = os.path.join(figures.OUT, "model_fidelity")
 
 REDACTOR, LEAK_CHECKER = "claude-opus-5", "claude-haiku-5-5"
@@ -60,11 +66,11 @@ def model_key(slug: str, model_id: str) -> str:
     return f"{slug}::{model_id}"
 
 
-def tile_payloads() -> dict[str, dict]:
-    """Per model of Fig. 3a, what the redaction pass reads: the tile's disease, population and mechanism, and every
-    efficacy entry of the model with ENTRY_FIELDS only."""
+def tile_payloads(predictions: pd.DataFrame) -> dict[str, dict]:
+    """Per model of the predictions, what the redaction pass reads: the tile's disease, population and mechanism,
+    and every efficacy entry of the model with ENTRY_FIELDS only."""
     out = {}
-    for (slug, model_id), _ in pf.fig3_predictions().groupby(["slug", "model_id"]):
+    for (slug, model_id), _ in predictions.groupby(["slug", "model_id"]):
         tile = json.load(open(os.path.join(DRAFTS, f"{slug}.json")))
         entries = [{k: e.get(k) for k in ENTRY_FIELDS if e.get(k) not in (None, "")}
                    for e in tile["cells"].get("efficacy", []) if e.get("model_id") == model_id]
@@ -193,10 +199,10 @@ HAND_CUTS = {"hd-mouse-aso-phenotype": [" (specified at week 101, with an ad hoc
                                             "proof of concept."]}
 
 
-def redact() -> pd.DataFrame:
-    """Redact every model, check each for leaked outcomes, and redact a leaking one again with the phrases named
-    (up to two retries); writes the inputs to .cache/model_fidelity/inputs.csv."""
-    payloads = tile_payloads()
+def redact(predictions: pd.DataFrame | None = None, inputs: str = INPUTS) -> pd.DataFrame:
+    """Redact every model of the predictions (Fig. 3's by default), check each for leaked outcomes, and redact a
+    leaking one again with the phrases named (up to two retries); writes the inputs to .cache/model_fidelity."""
+    payloads = tile_payloads(pf.fig3_predictions() if predictions is None else predictions)
     calls = []
 
     def one(key):
@@ -223,7 +229,7 @@ def redact() -> pd.DataFrame:
             r = {**r, **{f: r[f].replace(cut, "") for f in hit}}
         rows.append({"slug": slug, "model_id": model_id, **r, "description": described(payloads[key], r)})
     d = pd.DataFrame(rows)
-    d.to_csv(os.path.join(CACHE, "inputs.csv"), index=False)
+    d.to_csv(inputs, index=False)
     usd, n = cost(calls)
     print(f"redacted {len(d)} models; {int(d.redactions.gt(1).sum())} redacted again; "
           f"{int(d.leak_left.ne('').sum())} still flagged; {n} calls, ${usd:.2f}")
@@ -245,10 +251,10 @@ the rubric. Your reason names which coder you followed on each disagreement and 
 """
 
 
-def label() -> pd.DataFrame:
+def label(inputs: str = INPUTS, labels: str = LABELS) -> pd.DataFrame:
     """Two blind passes over the redacted inputs, a third pass on every model where they disagree on either label;
-    writes LABELS."""
-    inputs = pd.read_csv(os.path.join(CACHE, "inputs.csv"), keep_default_na=False)
+    writes the labels."""
+    inputs = pd.read_csv(inputs, keep_default_na=False)
     desc = dict(zip(inputs.slug + "::" + inputs.model_id, inputs.description))
     system, calls = rubric(), []
     coded = {}
@@ -282,7 +288,7 @@ def label() -> pd.DataFrame:
                      "adjudicated": k in adj, "model_a": a["model"], "model_b": b["model"], "reason_a": a["reason"], "reason_b": b["reason"],
                      "adjudication_note": adj[k]["out"]["reason"] if k in adj else ""})
     out = pd.DataFrame(rows)
-    out.to_csv(LABELS, index=False)
+    out.to_csv(labels, index=False)
     usd, n = cost(calls)
     print(f"labelled {len(out)} models; {len(split)} adjudicated; {n} calls, ${usd:.2f}")
     return out
@@ -482,5 +488,62 @@ def analyse() -> dict:
     return num
 
 
+def extend(predictions: pd.DataFrame, labels: str, name: str) -> pd.DataFrame:
+    """Label the models of the predictions that the labels file lacks, by the same redaction, two coders and
+    adjudication, and append them; a model already labelled keeps its row as written."""
+    have = pd.read_csv(labels, keep_default_na=False) if os.path.exists(labels) else pd.DataFrame(columns=["slug", "model_id"])
+    done = set(zip(have.slug, have.model_id))
+    todo = predictions[[k not in done for k in zip(predictions.slug, predictions.model_id)]]
+    print(f"{name}: {predictions[['slug', 'model_id']].drop_duplicates().shape[0]} models, {len(done)} labelled, "
+          f"{todo[['slug', 'model_id']].drop_duplicates().shape[0]} to label")
+    if todo.empty:
+        return have
+    os.makedirs(CACHE, exist_ok=True)
+    inputs, new = os.path.join(CACHE, f"inputs_{name}.csv"), os.path.join(CACHE, f"labels_{name}.csv")
+    redact(todo, inputs)
+    out = pd.concat([have, label(inputs, new)], ignore_index=True)
+    out.to_csv(labels, index=False)
+    return out
+
+
+def second_tier() -> pd.DataFrame:
+    """The replication on the atlas's second tier: among its positive efficacy predictions in the kinds Fig. 3
+    shows, the share that held for models driven by the disease's cause (pf.CARRIES) against models driven by
+    another trigger, each with a 95% interval from resampling disease-mechanism pairs. Never pooled with Fig. 3."""
+    pred = pf.fig3_predictions(SECOND_TIER)
+    lab = extend(pred, SECOND_LABELS, "second_tier")
+    f = pred.merge(lab[["slug", "model_id", "disease_content", "endpoint_match"]], on=["slug", "model_id"],
+                   how="left", validate="many_to_one")
+    f = f.assign(group=np.where(f.disease_content.isin(pf.CARRIES), "Driven by the disease's cause",
+                                "Driven by another trigger"))
+    rng = np.random.default_rng(figures.ATLAS_SEED)
+    out = pd.concat([rate_rows(f, ["group"], rng).rename(columns={"group": "row"}),
+                     rate_rows(f, ["disease_content"], rng).rename(columns={"disease_content": "row"}),
+                     rate_rows(f.assign(row="All predictions"), ["row"], rng)], ignore_index=True)
+    by = f.groupby("slug").apply(lambda g: pd.Series({
+        "hc": g.held[g.group.eq("Driven by the disease's cause")].sum(), "nc": g.group.eq("Driven by the disease's cause").sum(),
+        "ht": g.held[g.group.eq("Driven by another trigger")].sum(), "nt": g.group.eq("Driven by another trigger").sum()}),
+        include_groups=False).to_numpy(dtype=float)
+    draws = by[rng.integers(0, len(by), size=(figures.ATLAS_BOOT, len(by)))].sum(axis=1)
+    ok = (draws[:, 1] > 0) & (draws[:, 3] > 0)
+    diff = draws[ok, 0] / draws[ok, 1] - draws[ok, 2] / draws[ok, 3]
+    gap = {"row": "Cause minus trigger (share)", "share": float(by[:, 0].sum() / by[:, 1].sum() - by[:, 2].sum() / by[:, 3].sum()),
+           "boot_lo": float(np.quantile(diff, 0.025)), "boot_hi": float(np.quantile(diff, 0.975)),
+           "pairs": int(f.slug.nunique()), "n": len(f), "held": int(f.held.sum())}
+    out = pd.concat([out, pd.DataFrame([gap])], ignore_index=True)
+    os.makedirs(OUT, exist_ok=True)
+    out.to_csv(os.path.join(OUT, "second_tier.csv"), index=False)
+    print(out.round(3).to_string(index=False))
+    print(f"coder agreement on disease_content: kappa {kappa(lab.content_a, lab.content_b):.2f}, "
+          f"{int(lab.adjudicated.astype(str).eq('True').sum())} of {len(lab)} adjudicated")
+    return out
+
+
+def extend_main() -> pd.DataFrame:
+    """Label the models that entered Fig. 3's predictions since the labels were written."""
+    return extend(pf.fig3_predictions(), LABELS, "main")
+
+
 if __name__ == "__main__":
-    {"redact": redact, "label": label, "analyse": analyse}[sys.argv[1]]()
+    {"redact": redact, "label": label, "analyse": analyse, "extend": extend_main,
+     "second": second_tier}[sys.argv[1]]()

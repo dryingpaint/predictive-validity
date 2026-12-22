@@ -41,7 +41,9 @@
    "proposed_status": "retro",
    "proposed_year": 1989,
    "rule": "Retrodiction: a model result first public after a patient result for the same target is a retrodiction, scored when it is public (rule 6 dating); partial reproduction is retro with source_calls_it partial.",
-   "note": "Koizumi 1997 resolves, quote verbatim; retro is right. But the same model_id's 1989 paper already showed maxacalcitol suppressing psoriatic fibroblasts, after calcitriol (1986) and calcipotriol (1988) worked in patients. Retro dates from 1989, source_calls_it partial."
+   "note": "Koizumi 1997 resolves, quote verbatim; retro is right. But the same model_id's 1989 paper already showed maxacalcitol suppressing psoriatic fibroblasts, after calcitriol (1986) and calcipotriol (1988) worked in patients. Retro dates from 1989, source_calls_it partial.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule and rule 6 dating: Morimoto 1989 post-dates calcitriol (1986) and calcipotriol (1988) patient results, so retro from 1989, partial. Entry re-sourced to Morimoto 1989; Koizumi 1997 appended as efficacy 8. One-system question stays open."
   },
   {
    "cell": "efficacy",
@@ -89,7 +91,9 @@
    "proposed_status": "untested",
    "proposed_year": 2003,
    "rule": "Safety: a model never run under the regimen or patient population the trial used made no prediction for it (untested); checker rule 3, first bullet: result attributed to conditions the model never tested.",
-   "note": "Ohigashi 2003 resolves, quote verbatim. It attributes hypercalcaemia to severe psoriasis and renal impairment; the rodents were healthy and dosed orally, never with ointment. The abstract names no rodent data, so comparison_stated true is also doubtful."
+   "note": "Ohigashi 2003 resolves, quote verbatim. It attributes hypercalcaemia to severe psoriasis and renal impairment; the rodents were healthy and dosed orally, never with ointment. The abstract names no rodent data, so comparison_stated true is also doubtful.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Safety regimen rule and checker rule 3: healthy rodents dosed orally made no prediction for ointment on psoriatic skin; full text attributes the harm to severe psoriasis and renal dysfunction. Untested, no_prediction, 2003; comparison_stated set false."
   },
   {
    "cell": "safety",
@@ -148,6 +152,16 @@
    "status_supported": true,
    "note": "Satake 2018 (PMID 29476878) resolves, epub 2018-02-21; quote verbatim. Maxacalcitol's own patient hypercalcaemia was public by Ohigashi 2003-12, so retro. Authors are at Kyowa Kirin, which sells the calcipotriol/betamethasone comparator; the draft left affiliation unchecked.",
    "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Koizumi 1997 (PMID 9302649, print 1997-09) resolves; quote verbatim in abstract. Calcitriol and 22-oxacalcitriol both inhibited keratinocyte proliferation, after calcitriol and calcipotriol worked in patients: retro, strengthening the partial 1989 retro. Moved here from index 2.",
+   "checked_by": "adjudicator"
   }
  ],
  "missing": [

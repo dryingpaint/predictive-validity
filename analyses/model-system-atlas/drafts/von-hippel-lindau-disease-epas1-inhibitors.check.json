@@ -1,0 +1,341 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/von-hippel-lindau-disease-epas1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 27635045 abstract holds the quote verbatim. 2015 dating holds: AACR abstract DDT01-01 plus Peloton's 20 Apr 2015 release ('suppresses gene expression'). Full text returned 403."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Courtney 2018 full text (PMC5946714) read; quote verbatim. Peloton release of 6 Jun 2016 confirms the erythropoietin fall in 2016. Prospective holds: gene-expression suppression was public April 2015. ASCO abstract 2506 itself unreadable (login wall)."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 31727677: quote verbatim in abstract; epub 14 Nov 2019. Tumour target-gene readout matches the xenograft's. Did not search for an earlier congress report of the biopsy substudy."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review text (bundle) holds the quote verbatim (Study PD008MK6482). Abstract B140 (Crossref, meeting Oct 2017) states target-gene inhibition in tumour cells, so 2017 holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Choueiri 2021 (PMC9128828) abstract holds the quote. Retro holds: B140 (Oct 2017) follows PT2385's 2016 patient erythropoietin result. 2018 rests on ASCO abstract 2508, seen only as search excerpts ('dose-dependent reductions in erythropoietin')."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review text: quote verbatim; Study 4 patients all on 120 mg daily. Retro and strengthens hold. No earlier public erythropoietin figure for VHL patients found (ASCO 2020 abstract 5003 has none)."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 17284606 abstract: quote near-verbatim (source prints 'HIF-2alpha'). The quoted sentence is about anaemia; the abstract's last sentence, on Epo regulation, fits the engagement readout better. Opener, 2007.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Courtney 2018 full text: quote verbatim before '(Fig 2B)'. Knockout public 2007, so prospective; class-level. 2016 confirmed by the 6 Jun 2016 press release. Pairing by drafter, as coded.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review: quote verbatim. Review cites Gruber 2007 beside the animal haematology, not this table, so comparison_stated false is right. Same, strengthens, 2021 hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PubMed abstract. Opener. Full text (403 for me too) not read, so a body-text exposure target is not ruled out."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF dose: a target scores on the track of the model system that stated it",
+   "note": "Courtney 2018 quote verbatim. Status hinges on two sources I could not open: Wallace 2016 full text (403) and ASCO abstract 2506 (login wall), where the 280 ng/mL target is said to sit; its model origin stays unchecked.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose rule: a sponsor's trough is not a model target. Courtney 2018 full text names no model-derived exposure target; Wallace 2016 body and ASCO abstract 2506 stayed unreadable (403, login wall), so 280 ng/mL has no shown model origin. Untested, unpublished."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review: quote verbatim (PD006MK6482). B140 reports a PK/PD correlation in xenograft tumours but no human exposure target; none found in the review's nonclinical section either."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Choueiri 2021 full text: quote verbatim. No xenograft-stated exposure or margin found in review or paper. 2018 rests on ASCO abstract 2508, seen only as search excerpts (RP2D 120 mg)."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Crossref abstract of B140 read in full: quote verbatim; meeting 26-30 Oct 2017. A congress abstract is coded tier 1; the brief's tier 1 is a peer-reviewed paper (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Choueiri 2021 full text: quote verbatim. Prospective: prediction Oct 2017, human PK May 2018 (ASCO 2508, search excerpts only: once daily, half-life 20 h). FDA review gives about 14 h. Regimen reached, same.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PubMed abstract; AACR 2015 abstract DDT01-01 (Crossref) states activity in mouse ccRCC models. Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ClinicalTrials.gov API: ORR 0.0 (0-60.2), n=4; quote verbatim in the DOR population text; results posted 2024-09-24. SUO poster 108 reported 3 Dec 2020 (trade press read). Contra follows the single-arm rule; see rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review: quote verbatim; CTG-0824 patient-derived xenograft 89% in the next sentence. B140 gives 2017. Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF retrodiction: for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction",
+   "note": "Jonasch 2021 (PMC9275515) quote verbatim; ASCO 2020 abstract read (ORR 27.9%), 2020 holds. Abstract B140 itself opens by citing PT2385's clinical activity in ccRCC patients, so belzutifan's xenograft result post-dates a same-target patient result.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does the retrodiction rule (any drug, same target and action) reach across diseases when efficacy scores the tile's disease only? PT2385's 2016 responses were in sporadic ccRCC; no VHL-disease patient result preceded the 2017 xenograft."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the publisher abstract (PubMed 27595394); PMC manuscript words it differently, as the draft says. Grafts dosed with PT2399; matched patient had sporadic metastatic ccRCC (full text). Untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 25866969: quote verbatim; epub 13 Apr 2015. Fish readouts (erythrocytosis, brain and retinal vessels) are not the VHL trial's primary endpoint; retinal result is secondary in Jonasch 2021. Untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PubMed abstract; epub 6 Sep 2016. Species and design unread (full text 403). The claim is absent from the 2015 AACR abstract and press release, so 2016 is its first public date."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2016,
+   "rule": "DRAFTER_BRIEF retrodiction (dose and safety): the same drug's own patient result, public earlier, makes the model a retrodiction; dating by earliest public date, press release included",
+   "note": "Courtney 2018 quote verbatim. Peloton's release of 6 Jun 2016 already said 'No cardiovascular AEs were noted' for these patients, three months before the model claim was public (6 Sep 2016).",
+   "adjudicated_status": "retro",
+   "adjudicated_year": 2016,
+   "adjudication_note": "Retrodiction rule (dose/safety) and rule 6 dating: PT2385 patients' lack of cardiovascular events was public 6 Jun 2016, the animal claim 6 Sep 2016; post-dating alone decides. Draft entry set to retro, 2016; opener given untested_reason unpublished."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review: quote verbatim. Toxicology first public with the August 2021 approval package; no earlier public source found. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "FDA review: quote runs across a page break (header text sits inside it). Retro holds: belzutifan anaemia was public in 2018 and 2020. Review adds that erythropoietin rose in dogs and the mechanism is unclear; 'partial' fits."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 17284606 abstract: quote near-verbatim ('HIF-2alpha'). Named harm, public 2007. Opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Courtney 2018 full text: quote verbatim. 6 Jun 2016 press release names anaemia among the most common adverse events, so 2016 holds. No VHL-disease patient was dosed until 2017; import is allowed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review: quote verbatim; the next sentences give anaemia in 90% of VHL patients, so the comparison is stated. ASCO 2020 abstract read: anaemia 83.6%, 'considered an on-target-toxicity'; 2020 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Owed entry appended by the adjudicator. Chen 2016 author manuscript (PMC5340502) read: quote verbatim there; erythropoietin cut 75% in PT2399-treated mice, public 5 Sep 2016, after PT2385's June 2016 patient erythropoietin result. Retro.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Owed entry appended by the adjudicator. Cheng 2020 full text (PMC7190921) read: quote verbatim in the abstract. Post-dates PT2385 patient hypoxia (Courtney 2018, full text read: grade 3 hypoxia 10%). Retro, imported from ccRCC; pairing is the adjudicator's.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Owed entry appended by the adjudicator. Chen 2016 author manuscript (PMC5340502) read: quote verbatim there; haemoglobin fell 2.0 g/dL. Public 5 Sep 2016, after PT2385 patient anaemia (June 2016). Retro, partial; mice dosed with PT2399.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy 4: does a same-target patient result in another disease (PT2385 responses in sporadic ccRCC, 2016) make belzutifan's 2017 xenograft result a retrodiction for the VHL-disease trial? The retrodiction rule names no disease limit; the efficacy rule scores the tile's disease only. The drafter used the cross-disease reading for engagement 5.",
+  "Efficacy 2: 0 of 4 responders in a single-arm trial stopped at four patients (95% CI 0-60.2%, all stable disease). The single-arm rule gives contra; rule 5 allows untested/unsettled for an inconclusive result. Which governs?",
+  "Safety 2: is a sponsor press-release line ('No cardiovascular AEs were noted', 6 Jun 2016) the 'same drug's own patient result' that makes a model claim first public three months later a retrodiction, when the animal study was plainly run before the trial?",
+  "Dose 5: a congress abstract with a DOI is the only source of the allometric prediction and is coded tier 1; the brief's tier 1 is a peer-reviewed paper."
+ ],
+ "lint_after_models": [],
+ "could_not_read": [
+  "Wallace 2016 full text (Cancer Research, HTTP 403; not open access): abstract only.",
+  "ASCO abstracts 2016/2506 and 2018/2508 (ascopubs login wall; Crossref holds no abstract text): contents taken from the 2016 press release and from search excerpts. The '280 ng/mL targeted Cmin' was not seen.",
+  "SUO 2020 poster 108 PDF: read through a trade-press report dated 3 Dec 2020.",
+  "fc.py scrape returned HTTP 402 (Firecrawl credits); curl, WebFetch and WebSearch were used instead."
+ ],
+ "adjudication": {
+  "adjudicated_by": "adjudicator",
+  "appended": [
+   "engagement 10 (Chen 2016 tumourgraft erythropoietin, retro 2016)",
+   "safety 8 (Cheng 2020 hypoxic ventilation, retro 2020)",
+   "safety 9 (Chen 2016 tumourgraft anaemia, retro 2016)"
+  ],
+  "could_not_read": [
+   "Wallace 2016 full text (aacrjournals HTTP 403)",
+   "ASCO 2016 abstract 2506 (ascopubs HTTP 403; meetings.asco.org page empty)",
+   "Peloton 6 Jun 2016 press release page (HTTP 403; its cardiovascular line seen as a search excerpt)",
+   "fc.py scrape (HTTP error)"
+  ]
+ }
+}

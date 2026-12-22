@@ -1,0 +1,322 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/urinary-bladder-cancer-anti-tigit-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 25465800 abstract read; quote verbatim apart from 'CD8(+)' typography. Tumour lines not in abstract. Untested/not_measured holds: no tumour T-cell readout from dosed bladder patients found."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 38418879 abstract; quote verbatim. Epub 2024-02-28. Opener untested stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Guan 2024 abstract. Mouse work follows CITYSCAPE, so retro with partial is right; lung patients coded other_disease. Abstract-level only."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2020,
+   "rule": "DRAFTER_BRIEF rule 6 (dating): a track opens at its own drug's first use in the model; CHECKER_BRIEF step 3: a year later than the earliest public date",
+   "note": "Quote verbatim (abstract and PMC12366625 full text; model is CT26). But the same Merck surrogate (clone 18G10, Fischmann ref 12) was published 2020-10-07 (Han JH 2020, PMID 33117369). Track opens 2020, not 2025; status unchanged.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: a track opens at its own drug's first use in the model. Clone 18G10 was public 2020-10-07 (Han JH 2020, full text read). Year and model_first_use_year set to 2020, src to Han 2020; status unchanged."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kim 2023 full text (PMC10540058) read; quote verbatim. GO30103 start 2016-05-23 confirmed in registry; 2016 is an allowed proxy."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; 'No dose-limiting toxicities occurred' also verbatim. Monkey study first referenced publicly in CITYSCAPE protocol posted 2020-07, still after patient data, so retro holds. Margin was not public before dosing (see rule question)."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Quote verbatim (abstract; full text adds only selection on 'cyno monkey TIGIT' binding). No source read shows a vibostolimab monkey toxicology study or margin; the model's existence is inferred. Untested/unpublished versus an empty track is undecided.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5 (unpublished): the monkey study exists, per the first-in-human protocol posted 2025 (210 mg level chosen on cynomolgus hematology changes; NOAEL redacted). A model existed, no margin public: untested, not an empty track."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Johnston 2014 abstract; quote verbatim apart from 'CD8(+)'. Opener untested at 2014 stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry API read: ORR 20.0% (n=30) vs 27.6% (n=29); pCR 27.3 vs 66.7, 20.0 vs 21.7, 23.5 vs 27.8; posted 2026-08-03. Quote is the whyStopped text verbatim. No earlier disclosure or paper found in two searches and PubMed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2020,
+   "rule": "DRAFTER_BRIEF rule 6 (dating): a track opens at its own drug's first use in the model; CHECKER_BRIEF step 3: a year later than the earliest public date",
+   "note": "Quote verbatim. Full text: additive effect with anti-PD-1 in CT26. Same clone 18G10 model was public 2020-10-07 (Han JH 2020, doi 10.3389/fimmu.2020.573405, abstract read). Opener and model_first_use_year should be 2020.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: track opens at first public use of the surrogate, Han JH 2020 (2020-10-07). Opener re-dated to 2020 with Han 2020 as src; model_first_use_year 2020 also on efficacy 4. Status unchanged."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract 634 read through Crossref: quote verbatim; ORR 59 (42-74) vs 57 (41-72), primary endpoint ORR by BICR. NCT05845814 has no posted results; no paper in PubMed. Presentation date unread (Crossref 2026-03-01). model_first_use_year follows entry 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 33249194 abstract; quote verbatim; epub 2020-11-27, print 2021. Published after CITYSCAPE (lung, May 2020); no bladder result then public (see rule question)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same registry tables as entry 2, verified. Pairing PD-1 ex vivo with PD-L1 in the trial is a call; contra on the randomised primary endpoints holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Han 2021 abstract; quote verbatim. Vibostolimab opener at 2020 stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract 634 numbers and quote verified via Crossref. KEYVIBE-005 cohort H (ORR 29.3%, 16.1-45.5, n=41, posted 2026-09-28) and KEYNOTE-057 ('Business Reasons', no cohort C efficacy outcome) verified in the registry; both post-date the contra."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wu 2022 full text (PMC8766971) read; quote verbatim; published 2022-01-05. Paper reports no difference in its subcutaneous model. No monotherapy bladder trial of a member found; untested stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kim 2023 full text; quote verbatim. Proxy year 2016 from registry start date."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (Kim 2023 conclusions). Phase 1 tables list one bladder patient per phase. Retro holds: patient safety public 2020, monkey result later. MONDO:0004992 label not re-read."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry AE tables verified: serious 12/30 vs 11/29; psoriasis 4/30 vs 0/29 non-serious (control had 1 serious); neoadjuvant PD-L1-negative serious 35/46 vs 14/23, serious kidney injury 9/46 vs 1/23. Ungraded; untested stands."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Quote verbatim; no vibostolimab monkey safety study or statement found in Fischmann full text or elsewhere. Model existence inferred. Patient numbers in confidence_note (73.2% vs 61.9%; 53.7% vs 42.9%) verified in abstract 634.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5 (unpublished): posted protocol MK-7684-001 confirms cynomolgus studies (transient T-lymphocyte reduction); no report or safety conclusion is public. Untested stands, not an empty track. Whether the protocol line itself scores is listed under rule_questions."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kareva 2025 full text (PMC11993286, epub 2025-02-08): quote verbatim in the Figure 3 caption. Paper states no tumour occupancy data exist preclinically or clinically, so untested/not_measured holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (Results). Bendell 2020 CT302 abstract read via Crossref (published 2020-08-15): complete, sustained peripheral TIGIT occupancy at 30 mg and above. Model post-dates it; retro, partial holds. Tiragolumab PK parameters were fitted to the reported data.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (Results). Untested holds. The model gives occupancy by dose but states no occupancy target of its own for tiragolumab; if dose 5 falls, no_prediction fits before not_measured.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF dose: a target scores on the track of the model system that stated it; CHECKER_BRIEF step 3: a dose status on a target the model system never stated",
+   "note": "Quote verbatim (Discussion). The 90-95% benchmark was derived from tiragolumab's and vibostolimab's RP2D ('As a result of this analysis, a benchmark... was selected'), so agreement with 600 mg is circular. Same case as dose 6: untested, no_prediction.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose rule: a target scores on the model that stated it. Kareva's 90-95% benchmark was selected from the RP2Ds, so the match is circular. Untested, no_prediction, as dose 6; opener reason set to no_prediction."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (Discussion); the only vibostolimab sentence in the paper. Occupancy computed at the known 200 mg dose, no dose stated by the model; untested/no_prediction holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhou 2026 full text (PMC12933768, published 2026-02-24): quote verbatim; Figure 2 caption confirms MC38, n=5/group, 20 mg/kg intraperitoneally, tiragolumab alone. No monotherapy bladder trial; untested opener holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry API re-read: ORR 20.0% (n=30) vs 27.6% (n=29), posted 2026-08-03; whyStopped verbatim. Zhou calls tiragolumab 'failed in Phase III trials', so a retrodiction on the target; combination exception permits scoring. Bladder result post-dates the model: rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (Results). Text says survival was prolonged versus lethal anti-PD-1 plus anti-CTLA-4 and infiltration 'markedly milder'; the note's 'no deaths' is not in the text (supplemental figure S5D unopened). Registry serious-event counts 12/30 vs 11/29, 35/46 vs 14/23 verified.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF safety: another disease's patients are imported only when this disease has no patient safety data for the class; where this disease's patients were measured, their result sets the status",
+   "note": "Kim 2023 quote verbatim in abstract (PMID 37768658); MONDO:0004992 is 'cancer'. But bladder patients were measured in 2026 (MORPHEUS-UC tables, vibostolimab abstract 634), so the import cannot be the track's latest status; untested/unsettled, as on safety 3.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Safety rule: another disease is imported only when this disease has no patient safety data. Bladder patients were measured in 2026 (MORPHEUS-UC, ungraded), so the Kim 2023 import cannot close the track: untested, unsettled, as safety 3."
+  }
+ ],
+ "missing": [
+  "Han JH et al. 2020, Front Immunol 11:573405, doi 10.3389/fimmu.2020.573405 (PMID 33117369, published 2020-10-07; abstract read): Merck mouse surrogate anti-TIGIT in mouse tumour models, cited by Fischmann 2025 (ref 12) as the source of clone 18G10. It dates the syngeneic-mouse-vibostolimab-surrogate track to 2020 (engagement and efficacy openers, model_first_use_year); no new status.",
+  "CITYSCAPE protocol GO40290 v3 on ClinicalTrials.gov (NCT03563716 Prot_SAP_000.pdf, PDF dated 2020-06-16, results first posted 2020-07-09; text read): 'In the repeat-dose toxicity study in cynomolgus monkeys, however, there were no MTIG7192A-related decreases in overall lymphocyte counts', set beside transient lymphocyte decreases seen in patients. A stated monkey-versus-patient safety comparison for tiragolumab, public in 2020 and absent from the cyno-repeat-dose-tox-tiragolumab safety track; other-disease patients. Whether a registry-posted protocol is an admissible tier is a rule question.",
+  "Not read, from a search summary only: a Roche protocol document reports 3 confirmed partial responses among 4 urothelial patients given tiragolumab plus atezolizumab in phase 1b GO30103 (cutoff Dec 2018). A subgroup, not a trial primary endpoint, so it would not score; the draft does not mention it."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy retrodiction across diseases: Han JH 2020, Han 2021, Wu 2022 and Fischmann 2025 were all first public after CITYSCAPE (tiragolumab, lung, May 2020). The brief makes a model first public after any patient result on the same target a retrodiction, but efficacy admits this disease's patients only. The drafter scored the 2026 bladder contras as prospective; I left that.",
+  "Registry-only contra: MORPHEUS-UC posts tables, not sentences, so the quote is the early-closure reason and does not itself state the result. Rule 3 says an unquotable status is untested. The tables support contra; is a table value an acceptable quote?",
+  "Tier of a congress abstract with a DOI (JCO supplement) and no paper or registry results: coded tier 5 with trial_unreported true. The tier list does not name congress abstracts.",
+  "KEYVIBE-005 cohort H (single arm, ORR 29.3%) was posted after the randomised contra and kept in patient_trials. The single-arm rule alone would score a response as same; I read 'a failed model stays failed' as deciding it.",
+  "margin_stated true on the tiragolumab dose retro entry although the monkey margin was first public after patients were dosed; the checker brief lists a margin not stated before the trial as a failure. Retro already records the post-dating.",
+  "Vibostolimab monkey tracks (dose 3, safety 4) rest on stated cross-reactivity, not a cited study: untested/unpublished or an empty track?",
+  "Safety 3 untested_reason: the monkey received tiragolumab alone and the bladder patients a combination, so no_prediction may fit before unsettled.",
+  "(models) Efficacy 11: Zhou 2026 (February 2026) post-dates tiragolumab's phase 3 failures in other cancers, so the brief makes it a retrodiction, but a retrodiction is scored against results public before it and the bladder result was posted in August 2026. Retro against MORPHEUS-UC, or same as a prospective call for bladder (as the tile's earlier post-CITYSCAPE models were scored)? Drafter's retro kept.",
+  "(models) Dose 5: Kareva 2025 simulated tiragolumab's clinical dose levels and afterwards took its 90-95% occupancy benchmark from the tiragolumab and vibostolimab RP2Ds. Is a paper's own remark that 600 mg 'incidentally' was the RP2D a stated dose comparison (retro), or no prediction because the target came from the dose it is compared with? Checker proposes untested, consistent with dose 6.",
+  "(models) Safety 5 and 6: both dated 2026, with the imported retro listed last, so the track ends retro although bladder patients were measured in August 2026. The drafter folded the bladder tables into the opener because lint reads same-year untested entries together; the cyno track ends untested (safety 3) on the same tables.",
+  "(adjudicator) RULE QUESTION: missing item b not appended. Source read (CITYSCAPE protocol GO40290 v3, section 5.1.1.3: 'In the repeat-dose toxicity study in cynomolgus monkeys, however, there were no MTIG7192A-related decreases in overall lymphocyte counts', then transient lymphocyte decreases in patients). The tier list has no place for a sponsor protocol attached to a registry record (not a results record, not a press release or SEC filing), and it is undecided whether a transient laboratory decrease 'without clinical sequelae' is a harm the monkey's silence missed. If admitted it would be a 2020 imported retrodiction that did not reproduce the patient finding (contra), and the track's 2023 retro could then not follow it. Mentioned in safety 1's confidence_note.",
+  "(adjudicator) RULE QUESTION: the vibostolimab first-in-human protocol (NCT02964013 Prot_SAP_000.pdf, uploaded 2025-07-21, read) says the 210 mg dose level was chosen on cynomolgus hematology changes, including a transient reduction in blood T lymphocytes. Same tier question as item b: if a posted protocol is admissible, this is a monkey-predicted harm (and a monkey-informed dose level) to set against vibostolimab patients; left unscored, tracks stay untested/unpublished.",
+  "(adjudicator) Safety 6 and dose 5 were converted in the draft to untested entries with strengthens: true and retrodiction: false, so the draft status equals the adjudicated status. Safety 6: the mouse paper (Feb 2026) predates the bladder tables (Aug 2026) within one year; at year resolution the import is not admissible. A human may prefer to keep a Feb 2026 imported retro followed by an untested entry if same-year ordering is ever recorded.",
+  "(adjudicator) missing item c (3 partial responses among 4 urothelial patients, phase 1b GO30103) not appended: not read, and a subgroup of a phase 1 cohort is not a trial primary endpoint, so it scores nothing."
+ ],
+ "lint_after_models": []
+}

@@ -1,0 +1,265 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/rheumatoid-arthritis-anti-tnf-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Coppieters 2006 abstract (PMID 16736523): quote verbatim. Phase 1/2 synopsis (NCT00959036) says serum TNF 'was not performed due to the inability to develop a TNF assay', so not_measured holds. 1992 system year not opened."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text PMC8902368: quote verbatim. Untested stands. PMDA review 3.1.4 shows the Tg197 study was filed (model_filed should be true). 2008 proxy year not verified; phase 1/2 synopsis gives first patient study start 2009-09-03."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Gay 2010 full text (PMC3011217, read through WebFetch excerpts): sentence found. EU register synopsis (posted 2022-10-22) reports safety data only, so no patient PD readout. Untested stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (PMC8902368). PMDA review 3.1.4: Tg197 dose range 0.03-10 mg/kg i.p., effect from 0.3 mg/kg, no human dose or exposure target derived from it. Untested, no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Sentence found in Gay 2010. The paper's only human statement is conditional ('a human serum half-life in the range of 14 days would allow for two weekly dosing regimens'), from macaque PK, not Tg197. Not a stated target."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (PMC8902368). Opener untested/unpublished is right; the 2008 proxy year could not be verified (the phase 1/2 trial NCT00959036 started 2009-09-03 per its synopsis)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Retro is right twice over: after other anti-TNF drugs, and after ozoralizumab's own phase 1/2 ACR20 result (ACR meeting, November 2011)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "House rule: a model run or first made public after the patient result was known is retro, never same; DRAFTER_BRIEF retrodiction paragraph (engagement and efficacy: any earlier patient result on the target).",
+   "note": "Takeuchi quote verbatim (PMC9828347). OHZORA finished before the mouse paper: NDA filed 2021-03-22 on it (PMDA report), and the mouse paper took its doses from the phase 3 doses. Result was known; score retro, strengthens true.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retro rule, on public dates: Taisho announced OHZORA's ACR20 result on 2021-03-22, before the mouse paper of 2022-02-22. Draft entry set to retro, strengthens true, model_filed true."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Sentence found in Gay 2010 (PMC3011217; received 2010-05-24, PubMed epub 2010-11-01). Opener untested/unpublished at 2009 stands; proxy year from NCT00854685 start not re-checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Abstract sentence found ('TNFα-overexpressing' in PMC text, hyphenated in the draft). EU register synopsis decoded: 'No efficacy analyses were performed because of the premature termination of the study'; posted 2022-10-22. Retro stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Coppieters 2006 abstract: quote verbatim. Opener untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract: quote verbatim, and it opens by naming TNF blockers as an effective treatment for established RA. Retro stands; surrogate molecule, effect sizes unread."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (year is the earliest public date; one entry per change of status on the track); rule 2 (a tier 3 registry results record sets the status where no paper exists).",
+   "note": "Status same holds but the track turned matched in 2011: phase 1/2 NCT00959036 met ACR20 at week 16 at 80 mg Q4 (72% vs 42%, p=0.006), shown at ACR November 2011. Date that entry 2011; keep OHZORA 2022 with strengthens true.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: phase 1/2 ACR20 result public November 2011. Entry redated 2011 on the registry synopsis (tier 3); OHZORA appended as efficacy 11, strengthens true. Partial flag left as a rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (PMC8902368). Paper names no harm or margin; untested stands under the drafter's reading. Whether 'neither induced ADAs' against 28.3%/26.6% antibody-positive patients is a scored safety prediction is a rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kyuuma 2023 abstract (PMID 37122706, published 2023-04-14): quote verbatim. Opener untested stands."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract: quote verbatim and it states the patient side ('Very few ISRs (2%)'). OHZORA full text: injection site reaction incidence 'was low, and the severity was mild'. Retro by the drug rule stands."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Sentence found in Gay 2010; no toxicology findings in the paper. EU synopsis confirms no deaths or serious adverse events, one injection-site erythema. Untested/unpublished stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "DOI resolves to Frontiers; Crossref, Europe PMC (PMID 42827951, PMC13631012) and OpenAlex agree: Morimoto, Front Immunol 2026;17:1927219, published 2026-09-18. Full text read; quote verbatim (abstract). Untested opener at 2026 stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in Morimoto 2026 full text (conclusion); it cites Watanabe 2025 (PMID 40139716, epub 2025-03-26; full text read): disease activity comparable across RF quartiles, trough maintained (RF4 slightly lower, P=0.061). Model public after patient result: retro stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "PMDA review 3.1.3 read as extracted Japanese text; quote is the closing clause of its sentence. No patient counterpart was measured (synopsis: serum TNF assay not developed). Untested, no_prediction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "OHZORA on the surrogate's track, moved here from efficacy 8. Takeuchi 2022 full text (PMC9828347), quote verbatim; result first public in Taisho's release of 2021-03-22 (read through WebFetch). Same, strengthens the 2011 entry."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "PMDA review 5.2 read as extracted Japanese text; quote is the opening clause of its sentence. Toxicology unpublished until 2022, so the opener is untested, unpublished. Proxy year 2008 from NCT00916110 (record read)."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "PMDA review 5.R.1 quote verbatim; 7.R.3 sets the finding beside patient infection rates. First public 2022, after ozoralizumab's patient infection data (2011 meeting report, OHZORA June 2022): retro by the drug rule."
+  }
+ ],
+ "missing": [
+  "Efficacy, cia-mouse × ozoralizumab × sc: the phase 1/2 trial NCT00959036 (EudraCT 2008-007185-33; 253 patients on methotrexate) is the first patient result of the member drug and is not an entry. Primary ACR20 at week 16: 80 mg Q4 31/43 (72.1%) against placebo 19/45 (42.2%), p=0.006; no other dose group significant. Synopsis quote: 'The number of ACR20 responders at Week 16 was statistically significantly greater in the 80 mg Q4 group than in the placebo group.' Source (tier 3, read in full): https://www.clinicaltrialsregister.eu/ctr-search/rest/download/result/attachment/2008-007185-33/1/17556 , first posted on the EU register 2016-12-28. First public at the ACR annual meeting, November 2011 (Fleischmann; reported by Rheumatology News 2011-12-20, https://mdedge.com/content/anti-tnf-nanobody-drug-reduces-ra-symptom-severity; the ACR abstract page itself was blocked). No journal paper found, so trial_unreported false with tier 3 src, year 2011, combination_with methotrexate.",
+  "Safety, new track cynomolgus toxicology × ozoralizumab × sc (model_filed true): the PMDA review report for Nanozora (tier 2, dated 2022-07-08, approval documents published 2022; https://www.pmda.go.jp/drugs/2022/P20220824002/400059000_30400AMX00401000_A100_1.pdf , Japanese, read as extracted text) reports 5- and 39-week repeat-dose studies. At 39 weeks it found bacterial infection with intestinal necrosis, sepsis and skin inflammation, with one death at 150 mg/kg s.c.; quote: '機構は、本薬のカニクイザルへの39週間反復投与で認められた細菌感染等の所見について、TNFα阻害による易感染性に関連した有害な作用と考える。' Patients: serious infection above placebo and one fatal disseminated tuberculosis in OHZORA; infections the most common adverse event in the 2011 phase 1/2 report. The toxicology was first public in 2022, after ozoralizumab's own patient infection data (2011), so by the drug rule this is retro (comparison_stated true: the report sends the finding to its clinical section 7.R.3). The draft says the macaque toxicology 'was not found'. The same model_id as placulumab's cynomolgus-toxicology track would need one model_first_use_year.",
+  "Tg197 × ozoralizumab was filed with the regulator: PMDA review 3.1.4 (CTD 4.2.1.1-5) gives a second Tg197 study (0.03-10 mg/kg i.p. twice weekly for 7 weeks, infliximab comparator, effect from 0.3 mg/kg). model_filed should be true on the Tg197 ozoralizumab entries; first public 2022, so it changes no status.",
+  "Engagement, a model with no track: PMDA review 3.1.3 (CTD 4.2.1.1-4) describes a BALB/c mouse air-pouch model in which ozoralizumab from 0.125 mg/kg suppressed human-TNF-induced cell and neutrophil infiltration. No patient counterpart was measured (the phase 1/2 trial's serum TNF assay could not be developed; it measured IL-6, hs-CRP, serum amyloid A and MMP-3), so it would be untested, first public 2022.",
+  "cia-mouse × ozoralizumab: Oyama 2022 (doi:10.1038/s41598-022-23152-6, abstract read, published 2022-10-27) dosed labelled ozoralizumab itself in collagen-induced arthritis, so product_in_model is true for that study; the draft names it only in a confidence note. It explains rapid onset after the clinical result and changes no status.",
+  "patient_trials: NATSUZORA (ozoralizumab without methotrexate, open label, doi:10.1093/mr/roac126) and the Japanese phase 1/2 study 2001-JA / EudraCT 2009-015636-15 are not listed; neither was read here."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy 3 (Tg197 × ozoralizumab): the mouse paper was published 2022-02-22; OHZORA was complete, filed for approval on 2021-03-22 and used to set the mouse doses, but its first verified public result is the accepted article of June 2022. Does 'known' in the retro rule mean known to the sponsor running the model, or public? If public, the drafter's same stands unless a 2021 congress disclosure of OHZORA exists (not found; acrabstracts.org blocked).",
+  "Efficacy 8 (cia-mouse × ozoralizumab): the phase 1/2 primary endpoint was met in one of five dose groups (80 mg Q4), with no multiplicity statement in the synopsis; the sponsor and the meeting report call it positive. Is a dose-ranging primary met at the top dose only scored same, or same with source_calls_it partial?",
+  "Efficacy, cia-mouse track: the model was run with a mouse-TNF surrogate of a bivalent format in 2006, not ozoralizumab (product_in_model false). Does a surrogate's benefit count as the model's prediction for the member drug's later trials (the drafter says yes), given the trial paper cites the surrogate work only for joint accumulation?",
+  "Safety 1: is a model's finding of no anti-drug antibodies a safety prediction? If immunogenicity counts, the Tg197 statement (public 2022-02) against 28.3% and 26.6% of OHZORA patients with new or increased anti-ozoralizumab antibodies (public 2022-06) is a prospective contra; the phase 1/2 trial also measured antibodies (2011), which would make it a retrodiction scored contra either way.",
+  "Missing cynomolgus track: toxicology first made public in a regulator's review after the drug's patient safety data were public. The drug rule makes it retro; confirm that a filed toxicology package, run before the trials but published after them, is dated by publication and not by when the regulator received it."
+ ],
+ "not_verified": [
+  "OHZORA first public date before the June 2022 accepted article (no 2021 congress abstract or sponsor release found; acrabstracts.org blocked by Cloudflare)",
+  "ACR 2011 abstract text for the phase 1/2 result (dated from a 2011-12-20 meeting news report and the registry synopsis)",
+  "Proxy opener years 2008 (NCT00916110 start) and 2009 (NCT00854685 start); ClinicalTrials.gov records not opened",
+  "model_first_use_year 1991 (Keffer) and 1992 (Williams): not opened",
+  "Gay 2010 read through WebFetch excerpts, not raw text; Coppieters 2006 and Kyuuma 2023 at abstract level",
+  "Sponsor press releases for ART621/CEP-37247 and Ablynx's 2011 top-line release: not opened",
+  "fc.py not used (HTTP 402)",
+  "Models check: any congress or preprint disclosure of the Morimoto 2026 assays before 2026-09-18 was not searched; doi.org for Watanabe 2025 redirects to academic.oup.com, which returned 403, so that paper was read from Europe PMC (PMC12212905)"
+ ],
+ "lint_after_models": [],
+ "missing_adjudication": [
+  "Phase 1/2 result (cia-mouse × ozoralizumab): entered as efficacy 8, redated 2011 on the registry synopsis; OHZORA moved to the appended efficacy 11 (year 2021 from the sponsor's release of 2021-03-22).",
+  "Cynomolgus toxicology × ozoralizumab: appended as safety 5 (2008, untested, unpublished) and safety 6 (2022, retro). model_first_use_year for cynomolgus-toxicology is now 2008 on all three entries.",
+  "model_filed set true on the six Tg197 × ozoralizumab entries (engagement 2, dose 1, efficacy 1 to 3, safety 1); no status changed.",
+  "Air-pouch model: appended as engagement 4 (2008 proxy, untested, no_prediction), a filed model of the member drug that nobody compared with patients.",
+  "Oyama 2022: not owed as an entry. It is a joint-distribution study with no patient counterpart, published after the trial result, and engagement 1 already names it; the track's scored model run is the 2006 surrogate study, so product_in_model stays false.",
+  "patient_trials: NATSUZORA (abstract read) and the Japanese phase 1/2 study NCT01007175 added on efficacy 3 and efficacy 11. EudraCT 2009-015636-15 is not the Japanese study: the EU register lists it as the long-term extension 3242K1-2003 (NCT01063803), which was not read and is not listed."
+ ]
+}

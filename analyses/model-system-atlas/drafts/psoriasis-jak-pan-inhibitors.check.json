@@ -13,7 +13,9 @@
    "proposed_status": "untested",
    "proposed_year": 2003,
    "rule": "Dating (rule 6): year is the earliest public date; each cell opens at model_first_use_year, the drug's first use in the system",
-   "note": "Conklyn quote verbatim in abstract (epub 2004-09-15). Changelian 2003 (Science, PMID 14593182) already reports cynomolgus kidney transplants on CP-690,550, so the system and track open in 2003; model_first_use_year 2003 on every entry."
+   "note": "Conklyn quote verbatim in abstract (epub 2004-09-15). Changelian 2003 (Science, PMID 14593182) already reports cynomolgus kidney transplants on CP-690,550, so the system and track open in 2003; model_first_use_year 2003 on every entry.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: a cell opens at the drug's first use in the system. Changelian 2003 reports monkey kidney transplants on the drug; opener moved to 2003 and sourced to it. Status unchanged."
   },
   {
    "cell": "engagement",
@@ -25,7 +27,9 @@
    "proposed_status": "same",
    "proposed_year": 2008,
    "rule": "Engagement: did the readout move in dosed humans (healthy volunteers count); year is the earliest public date",
-   "note": "Strober quote verbatim (abstract; PubMed 2013-07-17). van Gurp 2008 (doi 10.1111/j.1600-6143.2008.02307.x, epub 2008-06-28) shows NK counts down 50% in transplant recipients. Valenzuela 2015 gives 11-40% in psoriasis, so magnitude is computable."
+   "note": "Strober quote verbatim (abstract; PubMed 2013-07-17). van Gurp 2008 (doi 10.1111/j.1600-6143.2008.02307.x, epub 2008-06-28) shows NK counts down 50% in transplant recipients. Valenzuela 2015 gives 11-40% in psoriasis, so magnitude is computable.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Engagement asks whether the readout moved in dosed humans. van Gurp 2008 (NK cells down 50%, transplant recipients) dates the match; entry re-sourced to it, year 2008. Strober 2013 appended as a strengthening entry."
   },
   {
    "cell": "engagement",
@@ -46,7 +50,9 @@
    "proposed_status": "untested",
    "proposed_year": 2003,
    "rule": "Dating (rule 6): year is the earliest public date; each cell opens at model_first_use_year, the drug's first use in the system",
-   "note": "Same opener as engagement 1: Changelian 2003 is the first public monkey use of the drug. Status unchanged."
+   "note": "Same opener as engagement 1: Changelian 2003 is the first public monkey use of the drug. Status unchanged.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opener at the drug's first monkey use, Changelian 2003. Year moved to 2003 and source changed. Status unchanged."
   },
   {
    "cell": "dose",
@@ -76,7 +82,9 @@
    "proposed_status": "untested",
    "proposed_year": 2018,
    "rule": "Efficacy is scored on the trial's primary endpoint; a secondary endpoint needs endpoint_role poc_gate. Dating (rule 6): earliest public date",
-   "note": "Quote verbatim (abstract). In PubMed 2018-11-22, so public in 2018, not 2019. The only readout in the abstract is itch, a secondary endpoint. Mouse route and lesion scores not verified: full text not reachable."
+   "note": "Quote verbatim (abstract). In PubMed 2018-11-22, so public in 2018, not 2019. The only readout in the abstract is itch, a secondary endpoint. Mouse route and lesion scores not verified: full text not reachable.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy is scored on the primary endpoint; the only model readout is itch, a secondary endpoint and no proof-of-concept gate. Untested, no_prediction; year 2018 (PubMed 2018-11-22) applied."
   },
   {
    "cell": "safety",
@@ -88,7 +96,9 @@
    "proposed_status": "untested",
    "proposed_year": 2003,
    "rule": "Dating (rule 6): year is the earliest public date; each cell opens at model_first_use_year, the drug's first use in the system",
-   "note": "Opener moves to 2003. Changelian 2003 abstract also makes the model's first safety statement: 'not associated with hypertension, hyperlipidemia, or lymphoproliferative disease'."
+   "note": "Opener moves to 2003. Changelian 2003 abstract also makes the model's first safety statement: 'not associated with hypertension, hyperlipidemia, or lymphoproliferative disease'.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opener at the drug's first monkey use, Changelian 2003, which also states the first safety prediction. Year 2003 and source applied. Status unchanged."
   },
   {
    "cell": "safety",
@@ -100,7 +110,189 @@
    "proposed_status": "contra",
    "proposed_year": 2012,
    "rule": "Safety: a stated prediction that did not hold in this disease's patients is contra; one contra beats a same on the track. Dating (rule 6)",
-   "note": "Strober and Borie quotes verbatim (abstracts). Monkeys: no hyperlipidemia (Changelian 2003), lipids within normal range (Borie 2005). Papp 2012 abstract: dose-dependent rises in LDL, HDL, total cholesterol in psoriasis patients, and haemoglobin falls, both public 2012."
+   "note": "Strober and Borie quotes verbatim (abstracts). Monkeys: no hyperlipidemia (Changelian 2003), lipids within normal range (Borie 2005). Papp 2012 abstract: dose-dependent rises in LDL, HDL, total cholesterol in psoriasis patients, and haemoglobin falls, both public 2012.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: one drug, one track; predicted anaemia appeared, but lipids rose in patients against the monkey statement of no hyperlipidemia. Contra, or same with partial? Drafter's same kept, marked partial; year 2012 applied (Papp 2012)."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Krueger quote verbatim (abstract). Clarysse abstract: STAT3 phosphorylation reduced in psoriasis-like 3D skin; Crossref record 2018-10-25, PubMed 2018-10-26. Model public after patient biopsies (registry 2015-04-13), so retro 2018 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cao quote verbatim (abstract; online 2016-06-30). Ito abstract: STAT5 phosphorylation inhibited ex vivo; online 2016-12-23. Retro 2016 stands. Cao's assay is not named in the abstract; other program documents name STAT5 phosphorylation; full text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kudlacz quote verbatim (abstract). Crossref record 2003-12-15, PubMed 2003-12-18, print January 2004, so 2003 holds. Changelian 2003 abstract confirms mouse heart-allograft use in 2003. Untested opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2008,
+   "rule": "Engagement: did the readout move in dosed humans (healthy volunteers count); dating (rule 6): year is the earliest date both sides were public",
+   "note": "Strober quote verbatim (abstract). van Gurp 2008 abstract read (epub 2008-06-28): NK cells down 50% in dosed transplant recipients. Same proposal as the pending engagement 2 correction; rests on the same rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Settled as engagement 2: dosed humans date the match. Entry re-sourced to van Gurp 2008, year 2008; the psoriasis result (Strober 2013) appended as a strengthening entry."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tan full text (PMC3674331, online 2013-05-01): quote verbatim; 5 mg predicted 50% PASI 75 and 47% PGA, target at least 50%, haemoglobin criterion stated. Untested opener 2013 stands. Earlier congress showing of the model not searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2013,
+   "rule": "Dating (rule 6): the year is the earliest public date, including a sponsor press release; the published paper stays src and the release is named in confidence_note",
+   "note": "Hutmacher quote verbatim (Study Highlights, PMC5445230). Pfizer top-line release of 2013-10-09 (OPT Compare, OPT Retreatment) predates the 2014 registry posting and follows the model (2013-05-01). It also reported 5 mg missing non-inferiority to etanercept.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: Pfizer's top-line release (October 2013) dates the comparison; year 2013 applied. The model's doses were the effective doses and 40-46% against 50% is within 2-fold, so same stands; the etanercept comparison was not predicted."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Milici quote verbatim (abstract and PMC2374467 full text, online 2008-01-30). Full text searched: no human dose, exposure target or margin, and no tofacitinib patient result cited. Untested, no_prediction stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Dowty quote verbatim (abstract; online 2013-11-11). Mouse CIA PK/PD set against pooled phase 2 rheumatoid arthritis data already public, so retro 2013 holds if the entry is allowed. Whether other-disease patients can score dose is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Papp 2015 quote verbatim (abstract); primary endpoint (mean PASI change, day 42) favoured peficitinib, P<0.001. NCT01096862 has no posted results. Ito online 2016-12-23, after the trial paper: retro 2016 stands. Cross-indication track is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Changelian quote verbatim (abstract; Science 2003-10-31). NCT01736696 started 2002-11, results posted 2013-02-20. Untested opener 2003 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2010,
+   "rule": "Dating (rule 6): the year is the earliest public date, including a congress abstract, even when a later paper is the source of the status",
+   "note": "Papp 2012 quote verbatim (abstract). Phase 2b PASI 75 results (25%, 41%, 67% vs 2%) were shown at EADV, 6-10 October 2010, poster P588 (Dermatology Times, 2011-02-01). Boy 2009 full text refused (HTTP 403).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does a cross-indication system get an efficacy track when the class went to patients on another indication's data? Drafter's same kept. Year 2010 applied under rule 6 (EADV 2010 poster P588)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Milici quote verbatim (abstract and full text, online 2008-01-30). Full text cites no tofacitinib patient result. Rheumatoid arthritis phase 2a was published in 2009; a 2006 congress showing was searched for and not found. Untested opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2010,
+   "rule": "Dating (rule 6): the year is the earliest public date, including a congress abstract, even when a later paper is the source of the status",
+   "note": "Papp 2012 quote verbatim (abstract); Milici read in full. Phase 2b PASI 75 results were public at EADV in October 2010 (poster P588), after the 2008 model paper, so same moves to 2010. Boy 2009 not readable.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does an arthritis model get an efficacy track on a psoriasis tile? Drafter's same kept. Year 2010 applied under rule 6 (EADV 2010 poster P588)."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Psoriasis-patient NK-cell fall (Strober 2013 abstract, quote verbatim) kept as a strengthening same after the 2008 transplant-recipient match on the monkey track.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Psoriasis-patient NK-cell fall (Strober 2013 abstract, quote verbatim) kept as a strengthening same after the 2008 transplant-recipient match on the mouse track.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Owed entry. Papp 2015 abstract quote verbatim (herpes zoster 12 vs 0); FDA pharmacology review of NDA 203214 read for monkey lymphoma and viral re-emergence. Same, strengthens; the track's status rests on the safety 2 rule question.",
+   "checked_by": "adjudicator"
   }
  ],
  "missing": [
@@ -113,7 +305,12 @@
   "Boy 2009 (doi 10.1038/jid.2009.25, epub 2009-02-19; NCT01736696, results posted 2013-02-20): first tofacitinib psoriasis-patient study, absent from patient_trials; it is the earliest psoriasis patient result for dating retrodictions.",
   "NCT00678561 (topical CP-690,550 for plaque psoriasis, started 2008, results posted 2020-12-31) is not in the topical entry's patient_trials; its outcome was not read.",
   "Not verified: the October 2015 FDA complete response to the tofacitinib psoriasis application (Pfizer press page returned nothing; the bundle's NDA 208246 reviews do not mention it). All phase 3 primary endpoints were met per the abstracts, so it changes no status.",
-  "Not verified: Hashimoto 2019 mouse route and whether skin lesions improved (publisher full text unreachable). If the mice were dosed topically the entry belongs on the topical track. No tofacitinib psoriasis mouse model before 2018 turned up in a PubMed title/abstract search (2003-2019)."
+  "Not verified: Hashimoto 2019 mouse route and whether skin lesions improved (publisher full text unreachable). If the mice were dosed topically the entry belongs on the topical track. No tofacitinib psoriasis mouse model before 2018 turned up in a PubMed title/abstract search (2003-2019).",
+  "Models check, dating source: the phase 2b psoriasis trial (NCT00678210) was first public as EADV poster P588, Gothenburg, 6-10 October 2010 (Harness, Papp, Menter, Tan; reported by Dermatology Times, 2011-02-01, https://www.dermatologytimes.com/view/oral-janus-kinase-inhibitor-effective-psoriasis-trial), with PASI 75 of 25%, 41% and 67% against 2%. It predates Papp 2012 for every entry dated to that paper.",
+  "Models check, dating source: Pfizer top-line release of 2013-10-09 for OPT Compare (NCT01241591) and OPT Retreatment (NCT01186744), reported by Practical Dermatology on 2013-10-21 (https://practicaldermatology.com/news/20131021-pfizer_announces_top-line_results_of_two_phase_iii_clinical_trials_of_tofacitinib/2459433/): 10 mg met non-inferiority to etanercept, 5 mg did not, both doses met the OPT Retreatment primary endpoints. First public phase 3 result for the doses the phase 2b model chose; Pfizer's own page was not opened.",
+  "Models check, not verified: Boy 2009 (doi 10.1038/jid.2009.25) has no abstract and jidonline.org returned HTTP 403, so whether it dates a psoriasis efficacy or NK-cell match to 2009 is still open.",
+  "Models check, not verified: Cao 2016 full text (not open access), so the assay behind 'JAK inhibition' is unread; a peficitinib protocol and a later Japanese healthy-subject study name STAT5 phosphorylation as the program's marker.",
+  "Models check, not verified: the phase 2b model's haemoglobin criterion against phase 3 haemoglobin data, an earlier congress showing of the Tan 2013 model, and a congress presentation of rheumatoid arthritis phase 2a results before Milici 2008 (search found only Kremer 2009)."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -121,6 +318,10 @@
   "Safety, one drug on one track: a predicted harm appeared (anaemia) and a stated absence of harm was contradicted (lipids rose). Is the track contra, or same with partial?",
   "Efficacy retrodiction whose only reported model readout is a secondary endpoint (itch): is it retro with endpoint_role null, or untested because no primary endpoint is compared?",
   "The class reached psoriasis patients on transplant and arthritis models. Do those cross-indication systems (tofacitinib mouse and monkey transplant; peficitinib rat arthritis, published after its psoriasis trial) get efficacy tracks, or does the 'straight to patients on another indication's data' rule leave them out?",
-  "Opener year: the system's first public paper (2003) does not report the readout the engagement cell scores (NK cells, first in 2004). Does the cell open at the system's first use or at the readout's?"
- ]
+  "Opener year: the system's first public paper (2003) does not report the readout the engagement cell scores (NK cells, first in 2004). Does the cell open at the system's first use or at the readout's?",
+  "Models check: a dose retrodiction compares mouse arthritis exposure with rheumatoid arthritis patients (dose 6, population_group other_disease). The rules import other-disease patients for safety only; is this dose entry allowed on a psoriasis tile?",
+  "Models check: the phase 2b dose-response model named 5 mg as the lowest dose reaching 50% PASI 75; phase 3 gave 40-46% at 5 mg and 5 mg missed non-inferiority to etanercept, while the source calls the prediction successful. Is dose 4 same (within 2-fold) or contra?",
+  "Models check: an arthritis model published in 2008 opens untested on a psoriasis tile. If the same drug's rheumatoid arthritis patient result was public first, does the same-target rule make the track a retrodiction although no psoriasis result existed?"
+ ],
+ "lint_after_models": []
 }

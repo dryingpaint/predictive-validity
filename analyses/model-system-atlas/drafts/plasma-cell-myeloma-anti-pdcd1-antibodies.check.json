@@ -11,7 +11,9 @@
    "quote_found": "abstract_only",
    "status_supported": false,
    "rule": "Evidence rule 3; retrodiction scored retro only when it reproduced the human data",
-   "note": "Burova and Brahmer 2010 quotes verbatim in abstracts (PMID 28265006 epub 2017-03-06; 20516446). Abstract does not say binding was measured in vivo, so 'reproduced occupancy' is unshown. FDA 761097 review does hold huPD-1 MC38.Ova: model_filed true."
+   "note": "Burova and Brahmer 2010 quotes verbatim in abstracts (PMID 28265006 epub 2017-03-06; 20516446). Abstract does not say binding was measured in vivo, so 'reproduced occupancy' is unshown. FDA 761097 review does hold huPD-1 MC38.Ova: model_filed true.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: a model result public after patient occupancy for the target (2010) is retro or contra, never untested; binding in the mice is quoted, direction only. Abstract-level; full text refused (403). Model public since AACR 2015."
   },
   {
    "cell": "engagement",
@@ -82,7 +84,9 @@
    "status_supported": false,
    "proposed_status": "untested",
    "rule": "DRAFTER_BRIEF: a model never run under the regimen the trial used made no prediction (untested); combination rule covers the partner drug only",
-   "note": "Trial quote and ORR 11.8/25.0/22.2 confirmed (paper and registry). Hallett needed transplant plus vaccine; Kearl 2013 abstract: rejection 'when combined with lymphodepleting irradiation'. The trial gave neither, so the mouse made no prediction for it."
+   "note": "Trial quote and ORR 11.8/25.0/22.2 confirmed (paper and registry). Hallett needed transplant plus vaccine; Kearl 2013 abstract: rejection 'when combined with lymphodepleting irradiation'. The trial gave neither, so the mouse made no prediction for it.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Contra needs a wrong prediction. Kearl 2013 (full text): anti-PD-L1 alone 'has no effect' in 5T33 mice; benefit needed lymphodepletion or transplant plus vaccine, which the trial did not give. Rule 5: no_prediction."
   },
   {
    "cell": "efficacy",
@@ -102,7 +106,9 @@
    "quote_found": "not_found",
    "status_supported": false,
    "rule": "Evidence rule 2 (a paper that points to a trial is not its source); rule 3",
-   "note": "DOI resolves to Guillerey 2018 (Crossref) but its abstract was not retrievable; quote unseen. Zhu 2020 model quotes confirmed in full text. Source states the clinical record in passing; Lesokhin 2016 abstract gives no myeloma response rate. Status: rule question 3."
+   "note": "DOI resolves to Guillerey 2018 (Crossref) but its abstract was not retrievable; quote unseen. Zhu 2020 model quotes confirmed in full text. Source states the clinical record in passing; Lesokhin 2016 abstract gives no myeloma response rate. Status: rule question 3.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: is a retrodiction of a regimen with no earlier patient result (blockade plus anti-CD38) contra against single-agent failures, or untested until tried? Quote now found verbatim in Guillerey 2018 abstract (PMID 29986909)."
   },
   {
    "cell": "efficacy",
@@ -143,6 +149,105 @@
    "status_supported": true,
    "rule": null,
    "note": "FDA 761174 quote found; registry: 2 of 4 serious events, 2 of 4 deaths, 3 with events of special interest. Unsettled holds. Patients got belantamab mafodotin: set combination_with."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "FDA 761174 review text: quote verbatim (Study 4010-01-001). Kumar 2021 full text: PBMC occupancy sentence found, online 2021-07-27. Retro holds. A 2016 congress abstract on TSR-042 (doi:10.1016/S0959-8049(16)32902-1) was not read; could predate the model year.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2015,
+   "rule": "House rule on dating: a published trial keeps the paper as src; the congress abstract goes in confidence_note",
+   "note": "Source correction only. ASH 2014 quote verbatim, 27 myeloma patients; Guillerey 2015 full text (jci.org, online 2015-04-20) reports no anti-PD-1 effect. The trial is published (Lesokhin 2016, PMID 27269947): its full text was unreadable here, abstract gives no myeloma rate.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Status agreed. Dating rule: src should be Lesokhin 2016 (PMID 27269947) with the ASH 2014 abstract in confidence_note. Not applied: its full text was unreadable (PMC, Europe PMC refused) and its abstract gives no myeloma result to quote."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Full text read (PMC11445568, 2024-10-01): quote verbatim. It has an anti-PD-1-alone arm ('showed a moderate inhibitory effect', no significance given), so 'nothing to compare' overstates; too weak to score, opener stays untested.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Full text (PMC11749690, epub 2025-01-04): quote and both confidence_note quotes verbatim. Anti-PD-1 alone worked in 5TGM1 after patients had shown no response, and the paper says so: failed retrodiction, contra holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2017,
+   "rule": "Dating rule 6: year is the earliest public date, congress abstract included",
+   "note": "Quote verbatim in the PubMed abstract (significance statement); manuscript PMC6205194 read. Same work was public 2017-03-01 (ASCO-SITC abstract, doi:10.1200/JCO.2017.35.7_suppl.79: anti-CD38 plus anti-PD-L1 'dramatic therapeutic benefit'). Year and model_first_use_year 2017; status unchanged.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dating rule 6 accepted: public 2017-03-01 as an ASCO-SITC abstract (doi:10.1200/JCO.2017.35.7_suppl.79, read through Crossref). Year and model_first_use_year set to 2017; src stays the 2018 paper. Opener stays untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF: a model never run under the regimen or patient population the trial used made no prediction for it (untested)",
+   "note": "Trial quote found (hyphen differs), ORR primary, reference 20 is Chen 2018; no report before 2023-03-03 found, registry 2024-06-14. The mice had lung tumours and a non-depleting anti-CD38 with anti-PD-L1: no prediction for myeloma patients.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: does the trial authors' citation make another disease's mouse (lung tumours, anti-PD-L1 plus non-depleting anti-CD38) scoreable against the myeloma trial, or does the never-run-in-this-population rule make it untested?"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction rule (dose: the same drug's own patient result, public earlier); dating by first public date",
+   "note": "Appended from missing. Papadopoulos 2020 abstract (PMID 31796520) and the ASCO 2016 abstract (2016-05-20, via OpenAlex) both read: 'There were no DLTs.' Burova 2017 (2017-03-06) is the first public monkey report found. Patients are solid-tumour patients: rule question 1.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction rule: reproduced part of the patient results is retro with source_calls_it partial",
+   "note": "Appended from missing. Larrayoz 2023 full text read through NCBI (PMC10033443): quote found (superscript and subscript flattened), survival figures 258 vs 197 and 286 vs 302 days confirmed, DOI 10.1038/s41591-022-02178-3 from the article record.",
+   "checked_by": "adjudicator"
   }
  ],
  "missing": [
@@ -152,13 +257,22 @@
   "Mouse myeloma given an anti-PD-1 antibody directly: Guillerey 2018 (doi:10.1182/blood-2018-01-825265) used the Vk*MYC model and, as I recall, tested PD-1 blockade beside TIGIT blockade. Not verified (abstract not retrievable); worth a track if so.",
   "Patient bone-marrow cells ex vivo with PD-1/PD-L1 blockade and lenalidomide (Gorgun 2015, Clin Cancer Res; cited from memory, DOI not verified). A patient-cell system for this class in myeloma with no track.",
   "Lung-cancer mouse work on combined CD38 and PD-L1 blockade (Chen 2018, doi:10.1158/2159-8290.CD-17-1033) is reference 20 of the trial paper and the rationale its summary gives; the draft sets it aside as another disease's model.",
-  "Not searched for lack of web search: a congress abstract of NCT03194867 before 2023-03-03, a Sanofi notice ending the combination, and any GSK report of the dostarlimab sub-study before the 2025 registry posting. Lesokhin 2016 full text (nivolumab in myeloma) was not retrievable either."
+  "Not searched for lack of web search: a congress abstract of NCT03194867 before 2023-03-03, a Sanofi notice ending the combination, and any GSK report of the dostarlimab sub-study before the 2025 registry posting. Lesokhin 2016 full text (nivolumab in myeloma) was not retrievable either.",
+  "Genetically engineered myeloma mice given anti-PD-1 alone (Larrayoz 2023, Nat Med, PMID 36928817, epub 2023-03-16, full text PMC10033443 read): MIcγ1 mice treated from the MGUS stage lived longer (258 vs 197 days), BIcγ1 mice did not respond. No track; a retrodiction against the 2014 nivolumab result.",
+  "5TGM1 single-agent arm in Neeli 2024 (PMC11445568, full text): anti-PD-1 alone 'showed a moderate inhibitory effect'; the draft's opener says the paper has nothing to compare. If the adjudicator scores it, the 5TGM1 contra dates to 2024 and the 2025 entry needs strengthens.",
+  "Chen 2018's lung-tumour combination was public first as an ASCO-SITC 2017 abstract (doi:10.1200/JCO.2017.35.7_suppl.79, 2017-03-01, abstract text read through Crossref).",
+  "Not read: Kelly 2018 (PMID 28832023, reovirus plus anti-PD-L1 in 5TGM1 mice; Europe PMC returned an error). Zhou 2023 (PMC10591052, passage read) gave a NEK2 inhibitor with anti-PD-L1 to Vk12653 myeloma mice. Both are PD-L1 antibodies with a partner no member-drug trial used."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
   "Dose and safety retrodiction: a toxicology study run before first-in-human but first public (2017) after the same drug's patient results in another disease (2016). Is the model dated by publication, and does another disease's result make it a retrodiction when this tile's patients reported later?",
   "Efficacy: the mouse showed blockade working only with transplant plus vaccine or lymphodepletion; the trial added the drug to an anti-CD38 antibody without those, and its authors do not blame their absence. Does the combination rule (contra) or the regimen-never-tested rule (untested) govern?",
   "A retrodiction that tested a regimen with no earlier patient result (blockade with an anti-CD38 antibody, 2020): is it contra against earlier single-agent failures of non-member drugs, or untested until its own regimen is tried?",
-  "margin_stated: does a margin written against the human AUC of another regimen (350 mg every 3 weeks), in a review dated after the trial began, count as stated before the trial for 250 mg every 2 weeks with a partner drug?"
- ]
+  "margin_stated: does a margin written against the human AUC of another regimen (350 mg every 3 weeks), in a review dated after the trial began, count as stated before the trial for 250 mg every 2 weeks with a partner drug?",
+  "Models check: a mouse of another disease (lung tumours, anti-PD-L1 with a non-depleting anti-CD38 antibody) that the myeloma trial's authors cite as a reason for the combination. Does the authors' citation make it scoreable against the trial (contra), or does the never-run-in-this-population rule make it untested?"
+ ],
+ "lint_after_models": [
+  "plasma-cell-myeloma-anti-pdcd1-antibodies | efficacy | entry 2: latest entry of its track is untested without untested_reason"
+ ],
+ "adjudicated_by": "ADJ_TASK"
 }

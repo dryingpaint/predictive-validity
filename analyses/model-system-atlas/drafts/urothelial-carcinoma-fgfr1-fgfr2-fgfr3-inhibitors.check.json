@@ -1,0 +1,354 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/urothelial-carcinoma-fgfr1-fgfr2-fgfr3-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review text (bundle) holds the quote and study PRECLIN-14.08.1; opener untested, 2014 proxy from the study number."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in FDA review. AACR 2017 CT111 read on Crossref: hyperphosphatemia 51%, public April 2017; BGJ398 2012/2014 abstracts read. Mouse phosphate first public April 2020 (Liu, 2020-04-21). Retro holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2010,
+   "rule": "Checker step 3: a year later than the earliest public date; rule 6, a track opens at its drug's first use in the model",
+   "note": "Hall 2016 full text holds the quote; untested/not_measured stands. ARQ 087 in-vivo activity in FGFR2-driven tumours was public November 2010 (EORTC-NCI-AACR abstract 119, doi:10.1016/S1359-6349(10)71824-3; title only read), so 2012 is late.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: a track opens at its drug's first use in the model. The November 2010 abstract title states in vivo activity in FGFR2-driven tumours; year set to 2010 (title-only read), not_measured stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review holds the quote. AACR 2015 abstract 771 read: no exposure target, only 'at tolerated doses'. Opener stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA dose-selection rationale sets KATO III coverage beside FIGHT-101 ex vivo pFGFR2. CT111 (April 2017) read: 82% trough inhibition at 13.5 mg, MTD not reached, so human PK/PD predate the 2020 target. Retro holds."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2010,
+   "rule": "Checker step 3: a year later than the earliest public date; rule 6",
+   "note": "Quote in Hall 2016. Year: model public November 2010 (abstract 119, title only read). Note is wrong that a plasma concentration was tied to activity: Hall 2016 reports no plasma concentration or exposure.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opener moved to 2010 with engagement 3 and safety 7. Hall 2016 re-read: no plasma concentration, so the note is rewritten; untested_reason unpublished, the dose data being first public in 2016."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "rule": "Dose: a target scores on the track of the model system that stated it; checker step 3, same on a target the model never stated",
+   "note": "Papadopoulos sentence found (PMC5729432, 'C min'; online 2017-10-03). Hall 2016 states no plasma concentration, so the model-side target is not findable. Hall's margin (effective 50-75 mg/kg, tolerated to 100) could carry same with margin_stated true.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Dose rule: a target scores only where the model stated it; Hall states none, but does state a tolerated effective dose (margin). That margin was first public in 2016, after ASCO 2015 gave the RP2D: retro, year 2016."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review holds the quote (PRECLIN-14.07.1, RNU rats, 'data not shown'). Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nogova abstract holds the quote. CT326 (April 2014) read: reductions in 4 of 5 FGFR3-mutant urothelial patients. AACR 2015 abstract 771 read: FGFR3-dependent tumours inhibited, RT112 not named. Retro holds if the model dates to 2015."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "Rule 6: a paired comparison exists only once both sides are public; model_src must be the side public by the entry year",
+   "note": "Necchi 2024 abstract holds the quote; SAP read (35% 'clinically meaningful', CI lower limit >25%, no hypothesis test). ESMO 2018 results text not readable. Year 2018 needs model_src AM2015-771; Liu 2020 and the 62-66% TGI postdate 2018.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: a pairing needs both sides public by its year. 2018 kept; model_src set to AACR 2015 abstract 771 and the 2020 TGI numbers taken out of magnitude_basis. Success-bar question carried in rule_questions."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "LB-C12 abstract (Crossref, October 2019) holds the quote; RT4 stasis, RT112/84 no response. Congress abstract only. Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Loriot abstract holds the quote (2019-07-25); model abstract is October 2019. Retro with partial holds; both sides abstract-level."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2021,
+   "rule": "neg: the bar is one a class drug cleared in the model, judged on the model's data; dating by first public date (press release)",
+   "note": "Quote in FIDES-02 paper. Bar is from another system (rat host, other model_id). Protocol on ClinicalTrials.gov says UC PDX showed efficacy similar or superior to erdafitinib. Basilea release 2021-05-31: 300 mg cohort not expanded on interim efficacy.",
+   "adjudicated_status": "neg",
+   "adjudication_note": "RULE QUESTION: the neg bar comes from another model_id, so neg lacks a bar; do mixed data (RT4 stasis, RT112/84 none, 4/17 PDX) predict response (contra) or nothing (same, direction_only)? Year 2021 accepted: first public date, press release read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "El Shemerly abstract holds the quote (epub 2022-12-19). AACR 2022 abstract 5501 read: 4T1 and xenografts only, no MBT-2, so first use 2022 stands. Abstract gives no MBT-2 growth result."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FIDES-02 full text holds the quote and 'synergistic effect ... was not shown'. ASCO GU 2023 abstract read: monotherapy only, so 2023 rests on the registry results posting (2023-10-13). Unsettled stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review holds the quote; opener stands, 2014 a proxy. Toxicology study dates not looked up."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review holds the quote and RPED 6% of 466. NCT02872714 results checked: retinal detachment 12/260, subretinal fluid 4, hyperphosphataemia 110/260 non-serious. Patient safety public April 2017 (CT111), toxicology April 2020; contra with retrodiction holds."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "LB-C12 abstract holds the quote; tolerability is a body-weight ratio at 75 mg/kg. Opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Papadopoulos abstract holds the quote. Derazantinib patient safety was public earlier still (ASCO 2015 abstract 2545, read on OpenAlex: 'manageable, mostly G<=2 AEs'), so retro holds. Mixed-tumour cohort, one urothelial patient."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FIDES-02 full text holds the quote; 7 of 49 stopped for TEAEs, retinal 16.3%, hyperphosphatemia 14.3%, grade 3+ related 20 of 49. ASCO GU 2023 abstract read ('well-manageable safety profile'). Same, low confidence."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Papadopoulos full text holds the quote. FIDES-02 protocol v5.0 on ClinicalTrials.gov searched: no toxicology summary. EMA and sponsor documents not searched. Unpublished stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AACR 2015 abstract 771 read in full on Crossref: quote, 3-50 nM and >1500 nM present; no line named. Liu 2020 Table 1 read: RT-112 7 nM, RT-4 12 nM, both FGFR3-TACC3. Opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nogova abstract holds the quote (epub 2016-11-21); full text not retrievable. CT326 read: reductions in 4 of 5 FGFR3-mutant urothelial patients, April 2014, a year before the panel. Retro holds, as on efficacy 2.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "Checker step 3: a year later than the earliest public date; efficacy: a single-arm trial is scored on its primary endpoint",
+   "note": "Necchi 2024 full text read (Siena repository PDF): both quotes verbatim. Cohort B was FGF19 (22) and FGF10 (9) amplification, FGFR1 amplification 6, so not contra. Efficacy 3 dates this trial 2018; then model_src is AM2015-771. ESMO 2018 text unread.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does cohort A's response alone (public 2018) score a patient-level prediction, or the A-versus-B contrast (first readable 2023)? Year kept at 2023: the entry's quote is cohort B, and the ESMO 2018 results stayed unreadable."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2010,
+   "rule": "Checker step 3: a year later than the earliest public date; rule 6, a track opens at its drug's first use in the model",
+   "note": "Hall 2016 full text holds the quote, 100 mg/kg ~10% weight loss, 150 mg/kg not tolerated. Same system as engagement 3 and dose 3: in-vivo FGFR2-driven use public November 2010 (abstract 119, title only). Settle the three together.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: one opening year for the system across cells, 2010 from abstract 119's title; model_first_use_year set to 2010 on its six entries. Whether the 2010 abstract stated tolerability is unread."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Papadopoulos full text holds the quote. ASCO 2015 abstract 2545 read: manageable, mostly grade 2 or lower, grade 3 AST limit. Hall epub 2016-09-14. ArQule 2012-2014 SEC filings: no earlier mouse tolerability. 2010 abstract text unread. Mixed cohort.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FIDES-02 full text holds the quote; 7 of 49 stopped for TEAEs. Registry results posted 2023-10-13 (API read); ASCO GU 2023 abstract not reread. Same at direction only, as on safety 5; the mice named no harm.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FIDES-02 protocol v5.0 read in full text (pdftotext): UC PDX 'similar or superior efficacy' to erdafitinib, Basilea data on file; posted 2023-08-09, after the ASCO GU 2023 result. Retrodiction that did not reproduce the patient result: contra.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Safety track for derazantinib on the Hall 2016 xenografts (model_id fgfr2-xenograft-snu16-h716): 'well tolerated at doses up to 75 mg/kg', 100 mg/kg ~10% weight loss, 150 mg/kg not tolerated (doi:10.1371/journal.pone.0162594). The draft scores a tolerability statement only for the 2019 abstract.",
+  "Urothelial PDX with FGFR mutations, derazantinib head to head with erdafitinib: 'similar or superior efficacy' and 'similar or less body weight loss' (Basilea data on file), stated in the FIDES-02 protocol v5.0, 8 March 2021 (https://cdn.clinicaltrials.gov/large-docs/13/NCT04045613/Prot_000.pdf). No track; it is the sponsor's stated basis for the trial and predicts activity, not weakness.",
+  "Basilea press release 31 May 2021 (https://ml-eu.globenewswire.com/Resource/Download/85e4b4a2-ddd0-469c-a9cd-14fe2f060cbf, German, read): the FIDES-02 300 mg monotherapy cohort 'nicht erweitert' on interim efficacy data. First public sign of the failure; not in the draft.",
+  "Earlier derazantinib sources not in the draft: EORTC-NCI-AACR 2010 abstract 119 (doi:10.1016/S1359-6349(10)71824-3, in-vivo activity in FGFR2-driven tumours; title only read); EORTC-NCI-AACR 2014 abstract 389 (doi:10.1016/S0959-8049(14)70515-5, phase 1; title only) and ASCO 2015 abstract 2545 (doi:10.1200/jco.2015.33.15_suppl.2545; RP2D 300 mg, safety, FGF19/21/23 up 1.5-6 fold); AACR 2015 CT319 (doi:10.1158/1538-7445.AM2015-CT319, FGF19/21/23 in patients).",
+  "Patient-level track (prediction_level patient): FGFR-altered cell lines alone were sensitive to pemigatinib (AACR 2015 abstract 771; Liu 2020), against FIGHT-201 cohort A (FGFR3 mutation or fusion, ORR 17.8-23.3%) versus cohort B (other FGF/FGFR alterations, 'limited clinical activity'; doi:10.1016/j.annonc.2023.10.794). Not drawn.",
+  "FIGHT-205 (pemigatinib plus pembrolizumab, urothelial): not in the draft and not researched by the checker either."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "FIGHT-201 (efficacy 3): the analysis plan says an ORR of 35% 'would be considered clinically meaningful' and sizes cohorts for a CI lower limit above 25%, with no hypothesis test. Observed 17.8% (10.9-26.7). Is that a success bar set in advance (contra) or not (same, partial)?",
+  "FIDES-02 (efficacy 6): can a neg bar come from a near-identical system (RT112 in rats, another lab and model_id) and from a member drug that did not itself succeed in this disease? If not, is mixed model data (RT4 stasis, RT112/84 none, 4/17 PDX) a prediction of response (contra) or weak data with no bar (same, direction_only)?",
+  "Which date makes a model public: a congress abstract that reports growth inhibition of FGFR3-dependent tumours without naming the model or numbers (2015), or the first source naming RT112 and its TGI (2020)? Efficacy 2 and 3 turn on it.",
+  "Dose 4: the trial paper states the trough matched 'the concentration where consistent antitumour activity was observed in preclinical models (Hall et al, 2016)', but Hall 2016 states no concentration. Is that a stated comparison, or a target the model never stated?",
+  "Dose 2: AACR 2015 abstract 771 said tumours were inhibited 'at tolerated doses' two years before human data. Does that margin statement, without an exposure target, make the 2017 human result (MTD not reached) a prospective same on the margin half?",
+  "Does a press release saying a cohort 'will not be expanded' on interim efficacy data, with no response rate, set the year of the trial's failure (2021), or does the first reported ORR (ASCO GU, February 2023)?",
+  "Congress abstracts with DOIs are coded source_tier 1 throughout (AACR 2015 771, LB-C12); is that the intended tier for a non-peer-reviewed abstract?",
+  "Safety 4: a mixed solid-tumour phase 1 with one urothelial patient is scored (other_disease, imported_from null) although the brief says a mixed cohort mostly from another disease is 'not this disease's data'. Does a retrodiction against such a cohort score retro or stay untested?",
+  "Efficacy 11 (patient-level track): is the year the trial's first public result (ESMO 2018 interim, as efficacy 3 takes it; results text unread) or the first public result of the cohort the contrast rests on (cohort B ORR 6.8%, registry 2023-03-24)? Cohort B is a secondary endpoint and was mostly FGF-ligand amplifications (FGF19 22, FGF10 9 of 44; FGFR1 amplification 6), alterations the cell-line panel never tested, and unaltered tumours were never enrolled: does the cohort A response alone score a patient-level prediction as same, or is the contrast untested?",
+  "Efficacy 9-11: an established cancer cell-line panel is coded model_kind ex_vivo because the enum has no in-vitro kind. Is that the intended kind?",
+  "Safety 9 (and safety 5): the mouse tolerability statement was first public after the drug's own phase 1 safety result, so the 2016 entry is retro; is a later result in this disease's own patients then a prospective same, or does the track stay retro?"
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/urothelial-carcinoma-fgfr1-fgfr2-fgfr3-inhibitors.json",
+  "findings": [],
+  "output": "0 findings",
+  "entries_in_draft": 27
+ },
+ "missing_adjudicated": [
+  "Hall 2016 derazantinib safety track: covered by the models merge (safety 7-9); opener moved to 2010.",
+  "Urothelial PDX head-to-head with erdafitinib: appended as efficacy 12 on uc-cdx-pdx-mouse (contra, 2023, retrodiction; protocol read). No new track; the body-weight half is not scored in safety.",
+  "Basilea press release 31 May 2021: read (German PDF); it sets the year of efficacy 6 (2021) and is named in its confidence_note. No separate entry, the trial being published.",
+  "Earlier derazantinib sources: abstract 119 (2010, title only) sets the opening year of fgfr2-xenograft-snu16-h716 in engagement, dose and safety; ASCO 2015 abstract 2545 (read on OpenAlex) dates the human dose and safety result behind dose 4 and safety 8. EORTC-NCI-AACR 2014 abstract 389 and AACR 2015 CT319 were not read; the patient FGF19/21/23 rise has no model counterpart, so no engagement entry.",
+  "Pemigatinib cell-line patient-level track: covered by the models merge (efficacy 9-11).",
+  "FIGHT-205 (NCT04003610): registry API read; terminated for a business decision with 7 enrolled, results posted 2022-05-25, no model found for the pembrolizumab combination. No entry."
+ ],
+ "rule_question_answers": [
+  "1 (FIGHT-201 35% bar): carried forward. Drafter and checker both score same/partial; the brief does not say whether a 'clinically meaningful' rate without a hypothesis test is a success bar set in advance.",
+  "2 (neg bar from another system): first half answered from the neg rule's text, the bar must be cleared 'in the model', so another model_id gives none. Second half (mixed data: contra or same direction_only) carried forward; efficacy 6 keeps neg meanwhile.",
+  "3 (which date makes a model public): carried forward; the drafter's 2015 (unnamed abstract) is kept on efficacy 2, 3 and 9-10.",
+  "4 (dose 4): answered. A concentration the model source never states is not a model-stated target; the entry is scored on Hall's tolerability margin and is retro because that margin was first public after the drug's own phase 1 result.",
+  "5 (dose 2, 'at tolerated doses' in 2015): carried forward; dose 2 stays retro as confirmed.",
+  "6 (press release without a response rate): answered by the house dating rule, first public date; efficacy 6 is dated 2021 at low confidence. A human may prefer 2023 because the release also reports signs of benefit and the 400 mg cohort continued.",
+  "7 (congress abstracts as tier 1): carried forward.",
+  "8 (mixed phase 1 with one urothelial patient): carried forward; it now also bears on dose 4.",
+  "9 (efficacy 11 year and whether cohort A alone scores a patient-level prediction): carried forward; year kept at 2023.",
+  "10 (cell-line panel coded ex_vivo): carried forward.",
+  "11 (prospective same after a retro on the same track): carried forward; safety 5 and 9 stay same."
+ ],
+ "lint_after_adjudication": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/urothelial-carcinoma-fgfr1-fgfr2-fgfr3-inhibitors.json",
+  "findings": [],
+  "output": "0 findings",
+  "entries_in_draft": 28
+ }
+}

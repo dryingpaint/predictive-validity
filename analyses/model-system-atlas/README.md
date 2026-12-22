@@ -4,7 +4,7 @@ For each disease × mechanism (a tile) in every disease with a Phase 2 entrant i
 for the same patients merged into one, whether the preclinical models the drug class relied on predicted what
 happened in patients, on four questions (engagement, dose, efficacy, safety), stored as dated tracks in
 `preclin.atlas_*` (migrations `db/133_atlas.sql`, `db/135_atlas_tracks.sql`, `db/137_atlas_comments.sql`, `db/138_atlas_all_diseases.sql`, `db/141_atlas_track_columns.sql`). The main paper figure is
-`atlas_glance_main.*`; the supplementary figure is `atlas_glance_supplement_p1..p4.*`. `lessons/` is an exploratory
+`atlas_glance_main.*`; the supplementary figure is `atlas_glance_supplement_p1..p6.*`. `lessons/` is an exploratory
 drill-down over the stored tiles (model families, engagement held against efficacy, the safety contradictions typed
 by hand; `lessons/LESSONS.md`, `lessons/robustness.md`); its figures are not paper figures.
 
@@ -27,3 +27,24 @@ by hand; `lessons/LESSONS.md`, `lessons/robustness.md`); its figures are not pap
 .venv/bin/python analyses/model-system-atlas/burden.py
 .venv/bin/python analyses/model-system-atlas/lessons/lessons.py all        # exploratory; read-only
 ```
+
+## Two tiers
+
+`drafts/tiles.json` lists the tiles every atlas figure and every paper number draws: mechanisms with at least three
+programs in a disease. `drafts/tiles_two.json` lists a second tier, mechanisms with exactly two programs, worked
+through the same passes and stored in the same tables. The second tier is tabulated apart, under `second_tier/`, and
+no figure reads it; it is a replication set for what the first tier shows.
+
+```
+.venv/bin/python analyses/model-system-atlas/glance.py --tier second                       # second_tier/glance.csv
+.venv/bin/python analyses/model-system-atlas/lessons/direction.py direction --tier second  # second_tier/efficacy_direction.csv
+.venv/bin/python analyses/model-system-atlas/lessons/direction.py outcome --tier second    # second_tier/efficacy_outcome.csv
+.venv/bin/python analyses/model-system-atlas/second_tier.py families                       # second_tier/families.csv
+.venv/bin/python analyses/model-system-atlas/second_tier.py summary                        # second_tier/summary.csv
+.venv/bin/python -m report.model_fidelity second     # cause against trigger on the second tier
+```
+
+A second-tier model system that no family rule assigns takes its family from `second_tier/overrides.csv`.
+`report.model_fidelity second` labels the tier's models by the Fig. 3 rubric
+(`report/audits/model_fidelity_labels_second_tier.csv`) and writes the share of positive efficacy predictions that
+held, cause against trigger, with the resampled interval (`report/output/model_fidelity/second_tier.csv`).

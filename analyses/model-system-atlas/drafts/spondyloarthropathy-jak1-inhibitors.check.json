@@ -1,0 +1,291 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/spondyloarthropathy-jak1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Parmentier 2018 full text read (PMC). Opener at 2013 rests on ACR 2013 abstract 2374, seen as a search summary only (acrabstracts.org 403): rats plus healthy subjects in one abstract.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status kept. untested_reason no_prediction set: with entry 2 adjudicated retro, the opener is the track's latest prospective entry (DRAFTER_BRIEF rule 5). ACR 2013 abstract read in an archived copy; year 2013 holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "CHECKER_BRIEF 3 / DRAFTER_BRIEF retrodiction: for engagement a model first public after a patient result on the same target (member or not) is a retrodiction",
+   "note": "Quote verbatim; 2013 abstract also reports volunteer NK and reticulocyte counts matching rats. But filgotinib's volunteer JAK1 engagement was public at ACR 2012 (title seen, text not read), before this rat result: retro by the letter.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: for engagement an earlier human result on the target from any drug counts. ACR 2012 abstract read (archived): filgotinib JAK1 inhibition in dosed volunteers, public before the rat result (ACR 2013). Year 2013 kept."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Van Rompaey 2013 abstract (PubMed 24006460, epub 4 Sep 2013) has the Mx2 sentence verbatim. Untested, not_measured accepted; absence of a human Mx2 readout was not searched exhaustively.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Van Rompaey 2013 abstract; opener untested at the paper's year. Whether the whole-blood selectivity was shown at a congress before 2013 could not be checked (ACR site 403).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status kept; year corrected 2013 to 2012 (rule 6, first public date): the ACR 2012 abstract, read in an archived copy, gives the whole-blood IC50 and 30-fold selectivity. model_first_use_year set to 2012."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2013,
+   "rule": "House rule: a model first made public after the patient result was known is retro, never same; dating by earliest public date, a pairing dated at the later side",
+   "note": "Namour 2015 full text read; quote near-verbatim (IC50 subscript), comparison stated. Volunteer JAK1 inhibition was public at ACR 2012 (Namour, title seen via search), before the assay paper (Sep 2013): retro; both sides public 2013.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "ACR 2012 abstract read (archived): whole-blood IC50 and volunteer pSTAT1 inhibition are in the same text, so the assay was not public after the human result; not retro. Year set to 2012 (rule 6); src stays Namour 2015."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Parmentier 2018 full text: quote verbatim. Opener untested at 2013; the 2013 abstract speaks of 'predicted efficacious doses' (search summary only).",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim, comparison stated by the source, RA Phase 2 patients (other_disease coded). The 3 mg BID figure was first printed in 2018, after the Phase 2 results; see rule question.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: the rat work and 'predicted efficacious doses' were public in 2013 (abstract read), but the 3 mg BID figure was first printed after the drug's Phase 2 results. Prospective or retro? Drafter's status kept."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bhatnagar 2024 full text (PMC10859787): quote verbatim; axSpA exposure matched RA at 15 mg QD. Pairing with the rat target is the drafter's; target reached, strengthens set. Paper does not cite the rat work.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract verbatim; no human dose, exposure target or margin in the abstract. Full text is not open access and was not read, so no_prediction is abstract-level.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bhatnagar 2024: quote verbatim; the same passage says SELECT-AXIS 1 dose selection used RA data. NCT03178487 first posted 2017-06-07 (registry checked), so the 2017 proxy holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Bhatnagar 2024 discussion; source states the comparison. RA exposure-response existed before the axSpA trial, so prospective; regimen target (15 mg QD) reached. One dose only in axSpA, as noted.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Parmentier 2018 full text: quote verbatim. Opener untested at 2013; RA model, no spondyloarthritis model.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lancet abstract (PubMed 31732180, online 12 Nov 2019): quote verbatim, primary ASAS40 met. Registry results 2021-06-01 checked; AbbVie release also 12 Nov 2019, none earlier found. SELECT-AXIS 2 quote verbatim in its abstract.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does a JAK1 inhibitor patient result in another disease (filgotinib, rheumatoid arthritis, 2011-2012) make a later arthritis-model result a retrodiction for this disease's efficacy cell? Drafter's status kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Van Rompaey 2013 abstract: quote verbatim. Opener untested; RA model.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "TORTUGA Lancet abstract (PubMed 30360970, online 22 Oct 2018): quote verbatim, primary ASDAS change met. NCT03117270 has no posted results. 6 Sep 2018 press release not re-opened; year 2018 either way. OLINGUITO quote verbatim (abstract).",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does filgotinib's own rheumatoid arthritis result (2011-2012), public before the 2013 model paper, make the model a retrodiction for spondyloarthritis efficacy? Drafter's status kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hammitzsch 2018 full text (PMC6199284, 23 Oct 2018): quote verbatim; inhibitors were tofacitinib, ruxolitinib, baricitinib, CEP-33779, none a member. Untested opener at 2018 accepted.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Paper online 23 Oct 2018, one day after TORTUGA's Lancet publication, and it cites the tofacitinib AS trial: retro with retrodiction true is right. No earlier preprint found in Europe PMC; congress abstracts not searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Parmentier 2018 abstract/full text: quote verbatim. Opener untested at 2013.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "SELECT-AXIS 1 abstract: quote verbatim. Haemoglobin and NK data are not in the abstract; Bhatnagar 2024 reports fewer than 10 events of serious infection, lymphopenia or >2 g/dL haemoglobin fall in axSpA. Low confidence is apt.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: the rats' sparing of NK cells and reticulocytes is scored as a margin in dose 2-3 and as a safety prediction here; is that a double count when no harm appeared? Drafter's status kept."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Reinisch 2023 full text: quote matches apart from reference marks. MANTA first posted 2017-06-28 (checked). The animal finding may have been public before 2017 (US male dose cap in DARWIN); I found no source to date it.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Reinisch 2023 full text: MANTA-RAy 7/54 vs 4/53 verbatim; pooled 8/120 vs 10/120; filgotinib arm 50.8% UC, 25.8% AS, 4.2% nr-axSpA, 11.7% PsA. Untested/unsettled fits. 4 Mar 2021 press release not re-opened.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: is MANTA-RAy alone (about two thirds axial spondyloarthritis, more if psoriatic arthritis counts) this disease's data, and does its underpowered result stay unsettled against the pooled no-effect conclusion? Drafter's status kept."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended from check.json missing (a). Parmentier 2018 full text read (Europe PMC): quote verbatim. Opener at 2013 on the ACR 2013 abstract (archived copy read: about 74-fold JAK1 over JAK2 in cellular assays). Untested, no_prediction, as the only comparison is a retrodiction.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended from check.json missing (a). Parmentier 2018 full text read: quote verbatim ('L-7' as printed); source states the comparison. Retro: assays first public 2013, after filgotinib's volunteer JAK1 result (ACR 2012). Volunteer pSTAT data found only in the 2018 paper.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended from check.json missing (b). Namour 2015 full text read (Europe PMC): quote verbatim, comparison stated ('same order of magnitude'). Retro: rat ratio first public 2013 at the earliest, after the ACR 2012 volunteer result. Rat figure read only in this paper.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Upadacitinib cellular cytokine-pSTAT selectivity assays (IL-6 pSTAT3 vs IL-7 pSTAT5) have no track of their own: Parmentier 2018 (doi 10.1186/s41927-018-0031-x) compares them with ex-vivo stimulated blood of dosed volunteers. Engagement entry 2 scores that pSTAT readout on the rat track (rat-aia-jak-selectivity), whose own readouts are NK cells and reticulocytes; the filgotinib whole-blood assay got a separate track for the same kind of comparison.",
+  "Rodent collagen-induced arthritis, filgotinib (rodent-cia-glpg0634): Namour 2015 (doi 10.1007/s40262-015-0240-z) states a model-versus-human comparison for this system, the metabolite's relative potency (about 3.8-fold in dosed volunteers against 10-fold less potent in rat collagen-induced arthritis, 'the same order of magnitude'). No entry on the track uses it."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement retrodiction across member drugs: filgotinib's healthy-volunteer JAK1 engagement was public in November 2012 (ACR 2012, Namour) and its rheumatoid arthritis proof of concept earlier. Does that make the upadacitinib rat track, first public in October 2013 together with upadacitinib's own volunteer data, a retrodiction (engagement 2), given that tracks are per drug?",
+  "Efficacy retrodiction and disease: a JAK1 inhibitor patient result in rheumatoid arthritis (filgotinib, 2011-2012) preceded both arthritis-model papers (2013). I read 'patient result for the same target' as this tile's disease only, so efficacy 2 and 4 stay prospective; confirm.",
+  "Dose 2: the rat work was public in 2013 with 'predicted efficacious doses', but the number (3 mg BID) was first printed in 2018, after upadacitinib's own Phase 2 results (2016). Is a target whose value was first disclosed after the patient result prospective (same) or retro?",
+  "Engagement 5: if the adjudicator finds the whole-blood potency was already public by ACR 2012 (the 2012 abstract's text could not be opened), the two sides were public together; is that same at 2012/2013 rather than retro?",
+  "Safety 4: MANTA-RAy alone is about 93% spondyloarthropathy if psoriatic arthritis counts under MONDO:0005095 (67% axial). Is it then this disease's own data, and does an underpowered single-trial result (13.0% vs 7.5%, interval spanning zero) stay unsettled against the authors' pooled conclusion of no effect?",
+  "Safety 2 and dose 2/3 both score the rats' sparing of NK cells and reticulocytes (as a tolerability margin in dose, as a safety prediction in safety). Is that the double count the brief's 'count the harm once' rules out when no harm appeared?"
+ ],
+ "lint_after_models": [],
+ "could_not_verify": [
+  "analyses/model-system-atlas/fc.py returned HTTP 402 (Payment Required) on its only call; not retried.",
+  "acrabstracts.org returned 403 to curl and WebFetch: ACR 2013 abstract 2374 (Voss/Olson, ABT-494) and ACR 2012 Namour abstract (GLPG0634 volunteers) were seen only as web-search summaries.",
+  "Abstract-level reads only: Van Rompaey 2013 (J Immunol), SELECT-AXIS 1 and TORTUGA (Lancet), SELECT-AXIS 2 and OLINGUITO (patient_trials quotes). bmcrheumatol.biomedcentral.com was blocked; Parmentier 2018 was read in full from PMC (eutils).",
+  "Press releases not opened: Gilead/Galapagos 6 Sep 2018 (TORTUGA) and Galapagos 4 Mar 2021 (MANTA pooled result). The pooled numbers were confirmed in Reinisch 2023.",
+  "No dated public source for the filgotinib rat and dog testicular findings before 2017 was found; the FDA bundle has no spondyloarthropathy rows (NDA 211675 is listed under other contexts and was not re-read)."
+ ]
+}

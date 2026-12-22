@@ -1,0 +1,380 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/spinal-muscular-atrophy-smn2-gene-therapy.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hua 2010 (PMID 20624852) abstract read; quote verbatim. Opener, untested at first CNS use of the nusinersen ASO. Abstract-level.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Finkel 2016 Lancet abstract read (epub 2016-12-07); quote verbatim, status same supported, registry 2018-10-30 confirmed. Year not settled: an earlier congress or sponsor report of the autopsy exon-7 data (2014-15) could not be searched.",
+   "rule": "Evidence rule 6 (year = earliest public date)",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6 and house dating rule: the autopsy exon-7 and SMN protein result was first public in the Isis release of 2014-10-10 (read). Status same stands; year 2016 -> 2014; src stays Finkel 2016."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ratni 2018 abstract read (epub 2018-07-25); quote verbatim. Proxy opener at 2016; NCT02908685 first posted 2016-09-21, NCT02913482 2016-09-23. Abstract-level.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Poirier 2018 full text (PMC6262736) read; quote verbatim; cites SUNFISH part 1 (Mercuri 2017) 2.5-fold and mouse 206-210%. Model data first public 2018 after patient results: retro is right.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Passini 2011 abstract read; quote verbatim. Opener on the mouse track. Abstract-level.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA ClinPharm review (bundle) read; quote verbatim, with the mouse 1-10 ug/g target and 11.9-31.8 ug/g autopsy levels beside it. Same dating caveat as engagement 2: earlier congress report of autopsy levels not searched.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "Year-only, house dating rule: the autopsy tissue level above the animal active concentration was first public in the Isis release of 2014-10-10 (read). Status same stands; year 2016 -> 2014; src stays the FDA review."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ratni 2018 abstract; quote verbatim. Proxy opener at 2016. Abstract-level.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Poirier 2018 full text; quote verbatim. FDA SumR (bundle) confirms the ~2-fold SMN prediction at ~2000 ng*hr/mL; MedR confirms >2-fold median. Own-drug patient result (2017) preceded the model data: retro.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA SumR 213535 (bundle); quote verbatim. Opener stands. The confidence_note is inexact: Sergott 2021 cites Ratni 2018 for the monkey retinal toxicity and NOAEL, so the toxicology was public in 2018, not first in 2020.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sergott 2021 full text (PMC7818230) read; quote verbatim; states dosing at the monkey retinal NOAEL exposure and no retinal change in 245 patients. SumR sentence confirmed. Same with margin_stated holds. 2019 congress eye data not searched.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: the monkey retinal finding is scored once, as a dose margin that held (same, margin_stated), and not also as a safety prediction that never appeared. Dose table and safety rule both fit; draft choice kept."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Passini 2011 abstract; quote verbatim. Rigo 2014 abstract confirms single intrathecal bolus distribution in monkeys. Opener on the monkey track.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "note": "Chiriboga 2016 abstract; quote verbatim but names no species and no target. Passini and Rigo state no numeric human dose or exposure. Untested (no_prediction), with strengthens: true; the draft status field still reads same.",
+   "proposed_status": "untested",
+   "rule": "Dose: `same` on a target the model system never stated; no stated exposure, regimen target or margin is `untested`",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose rule: no stated exposure, regimen target or margin from the model system is untested. Chiriboga 2016 names no species or target. Untested, no_prediction, strengthens true; year 2016 unchanged."
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Finkel 2022 abstract (PMID 35567345); quote verbatim; full text not retrievable. Opener. The population PK model itself was public earlier (Biliouris 2018); the higher-dose simulation is 2022.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Finkel 2023 full text (PMC10578235); quote verbatim; observed median 10.2 vs 13.1 ng/mL predicted, range within the 95% predicted range, using a previously published model, so prospective. Registry 2025-06-05 confirmed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Evrysdi label 2020 (bundle); quote verbatim. ClinPharm review calls the paediatric PBPK analysis exploratory and not essential; Cleary 2021 abstract says a paediatric DDI study was not feasible. Untested, not_measured.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hua 2010 abstract; quote verbatim. Opener. Abstract-level.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Finkel 2017 NEJM abstract; quote verbatim; both co-primaries met. Passini 2011 model side confirmed. Registry 2017-07-28 confirmed. The 2016-08-01 release that sets the year returned 403 and was not re-opened.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ratni 2018 abstract; quote verbatim. Proxy opener at 2016. Abstract-level.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Poirier 2018 full text; quote verbatim, with the Spinraza-validation sentence. Mouse rescue first public 2018 after ENDEAR: retro under the target rule.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mercuri 2022 abstract; quote verbatim; MFM-32 difference 1.55, p=0.016. Roche release of 2019-11-11 opened and confirms the year. Registry 2021-06-15 and FIREFISH 2021-01-08 confirmed. Prospective after the 2018 mouse data.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Finkel 2022 abstract; quote verbatim. Opener; prediction for the higher dose is prospective.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "DEVOTE paper full text (PMC13004686); quote verbatim; ranked CHOP-INTEND at day 302 38.3 vs 37.3, actual change +19.6 vs +21.6. Untested/unsettled is defensible; see rule question. The 2024-09-04 release was not re-opened (403).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: DEVOTE met its primary endpoint against matched sham; the model predicted a gain over 12 mg, a contrast measured without power. Does the primary-endpoint rule make this same, or does it stay untested/unsettled?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Feldkotter 2002 abstract (epub 2001-12-21); quote verbatim. Opener. McAndrew 1997 abstract checked and states no severity relation, so 2001 stands as far as read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Finkel 2017 abstract; quote verbatim. FDA SumR 209531 sentence on SMN2 copy number confirmed. Paired; direction only. Year rests on the 2016-08-01 release, not re-opened.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is the SMN2 copy-number severity correlation a class-level prediction that a drug raising SMN2 output will work? No source read states it as one; ENDEAR enrolled two-copy infants. Draft status kept."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA PharmR 209531 (bundle); quote verbatim; mouse subcutaneous kidney granules confirmed. Proxy opener at 2011 (NCT01494701 first posted 2011-12-19).",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "note": "SumR quote verbatim; proteinuria 33% vs 20% confirmed. Thrombocytopenia 11% vs 0% became a label warning; PharmR shows no platelet fall in animals (mice rose). Monkeys can show it, so the silence was contradicted: contra, low confidence.",
+   "proposed_status": "contra",
+   "rule": "Safety: silence contradicted on a harm the species could have shown; one contra beats a same on the track",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does a harm the label ties to the oligonucleotide class (platelets below normal 11% vs 0%, a label warning), unseen in monkeys that can show it, score contra under the silence rule, or stay same/partial on the reviewer-stated renal match?"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA SumR 213535 (bundle); quote verbatim. Proxy opener at 2016.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA SumR 213535; quote verbatim, with the retinal sentence beside it. Same, partial holds; retinal margin is counted in dose. Mercuri 2022 gives rash 17% vs 2%, mouth ulcers 7% vs 0, diarrhoea 17% vs 8% (draft says 10%).",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: the monkey retinal finding is counted in dose (margin held), not here as a predicted harm that never appeared. Both rules fit; draft choice kept. Diarrhoea 17% vs 10% is the review's figure; label and paper give 8%."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator from `missing`. Sturm 2019 abstract read (first online 2018-11-16); quote verbatim. Healthy volunteers; mouse data public July 2018 after patient results, so retro. Abstract-level.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "dose",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator from `missing`. Biliouris 2018 abstract read (epub 2018-08-16); quote verbatim. Monkey-built scaled model against paediatric phase 1 profiles already public in 2016, so retro; placed on the monkey kinetics track. Abstract-level.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator from `missing`. Hua 2011 abstract read (epub 2011-10-05); quote verbatim. No patient comparison of systemic with intrathecal dosing exists: untested, not_measured. Abstract-level.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "SMA mouse, route prediction for nusinersen: Hua 2011 (Nature, doi:10.1038/nature10485, abstract read) found systemic ASO rescued severe SMA mice much better than intracerebroventricular dosing and called peripheral SMN restoration essential; patients dosed intrathecally only met the primary endpoints (ENDEAR, CHERISH). No entry or note records this comparison.",
+  "Risdiplam engagement, patient side: Sturm 2019 (doi:10.1111/bcp.13786, first online 2018-11-16, abstract read) showed the SMN2 full-length mRNA shift in healthy volunteers; the draft dates risdiplam engagement only from the SUNFISH blood SMN protein congress abstract (Mercuri 2017, doi:10.1016/j.nmd.2017.06.415, not retrievable).",
+  "Population PK model of nusinersen: Biliouris 2018 (doi:10.1002/psp4.12323, abstract read) published the model that Finkel 2022 and Finkel 2023 simulate from; model_first_use_year 2022 dates the higher-dose simulation, not the system.",
+  "Not read, so a pointer only: SMA patient-derived fibroblasts and iPSC motor neurons were used to optimise risdiplam (Ratni 2018 full text paywalled; Poirier 2018 reports in-vitro work). No ex-vivo track exists; whether any source compares them with patients was not established."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy 7 (DEVOTE): the model predicted an added gain of the higher dose over 12 mg; the primary endpoint compared the higher dose with matched sham and was met, and the 12 mg comparison was unpowered and mixed. Does the efficacy rule (primary endpoint governs) make this same, or does the unmeasured contrast leave it untested/unsettled as drafted?",
+  "Safety 2 (nusinersen): does a harm the label ties to the oligonucleotide class (thrombocytopenia), on which the product toxicology was silent in a species that can show it, score contra under the silence rule, or stay same/partial on the reviewer-stated renal match?",
+  "Dose 6 and safety 4 (risdiplam): the monkey retinal finding is scored once, as a dose margin that held, and not as a safety contra for a predicted harm that never appeared. The dose table and the safety rule both fit; the draft choice is kept.",
+  "Efficacy 8-9: human SMN2 copy-number genetics is scored as a class-level model against ENDEAR, a trial in two-copy infants. Whether a severity-modifier correlation is a prediction that a drug raising SMN2 output will work is assumed, not stated by a source.",
+  "Efficacy 10 (Hua 2011, appended): the mouse found systemic ASO far better than CNS dosing and called peripheral SMN restoration essential; patients dosed intrathecally only met primary endpoints. Is that a contra on the route prediction, or untested/not_measured (as entered) because no patient study compared the routes?"
+ ],
+ "lint_after_models": [],
+ "not_verified": [
+  "fc.py search returned HTTP 402 (no credits), so no web search was possible: earlier congress or sponsor reports of the nusinersen autopsy data (engagement 2, dose 2), of risdiplam eye monitoring (dose 6) and of DEVOTE part A levels or the higher-dose model (dose 9-10) were not searched.",
+  "Biogen press releases of 2016-08-01 (ENDEAR) and 2024-09-04 (DEVOTE) returned 403.",
+  "Ratni 2018 and the Lancet, NEJM and Lancet Neurology papers were read at abstract level; full texts of Finkel 2022 (PMC9186144) and Chiriboga 2016 (PMC4782111) did not download."
+ ],
+ "adjudication": {
+  "checked_by": "adjudicator",
+  "settled": [
+   "engagement 2: same, year 2016 -> 2014",
+   "dose 2: same, year 2016 -> 2014 (same autopsy release)",
+   "dose 8: untested (no_prediction)",
+   "safety 2: same, RULE QUESTION",
+   "efficacy 7, dose 6, safety 4, efficacy 9: draft status kept, RULE QUESTION"
+  ],
+  "appended": [
+   "engagement 5 (Sturm 2019, retro)",
+   "dose 12 (Biliouris 2018, retro, monkey kinetics track)",
+   "efficacy 10 (Hua 2011, untested not_measured)"
+  ],
+  "not_appended": [
+   "Patient fibroblasts / iPSC motor neurons (ex vivo): no source read that compares them with patients, so no entry."
+  ],
+  "not_verified": [
+   "Whether Finkel 2022 and Finkel 2023 simulate from the Biliouris 2018 model (monkey-built) or from a separate human population model: not established, so model_first_use_year 2022 on nusinersen-poppk-exposure-response is left.",
+   "fc.py search returned HTTP 402; Biogen releases of 2016-08-01 and 2024-09-04 not re-opened; congress reports of risdiplam eye monitoring (dose 6) and DEVOTE part A not searched."
+  ]
+ }
+}

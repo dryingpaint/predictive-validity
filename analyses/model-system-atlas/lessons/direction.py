@@ -102,40 +102,47 @@ OUTCOME_TASK = llm.Task(name="atlas_efficacy_outcome", prompt_version="v1", sche
                         tools=[{"type": "web_search_20260209", "name": "web_search", "max_uses": 4}])
 
 
-def outcome_items() -> dict[str, dict]:
+def outcome_items(glance_csv: str = GLANCE, direction_csv: str = OUT) -> dict[str, dict]:
     """One item per tile whose efficacy headline matched (glance.csv) on a track whose model said yes
     (efficacy_direction.csv)."""
-    g = pd.read_csv(GLANCE, keep_default_na=False)
+    g = pd.read_csv(glance_csv, keep_default_na=False)
     g = g[g.question.eq("efficacy") & g.status.eq("same")].drop_duplicates("slug")
-    d = pd.read_csv(OUT, keep_default_na=False).drop_duplicates(["slug", "track_id"])
+    d = pd.read_csv(direction_csv, keep_default_na=False).drop_duplicates(["slug", "track_id"])
     d = d.set_index(["slug", "track_id"]).direction
     g = g[[d.get((s, k)) != "no" for s, k in zip(g.slug, g.track_id)]]
     return {r.slug: {"disease": r.disease, "mechanism": r.mechanism, "model": r.model, "drug": r.drug,
                      "year": int(float(r.year)) if r.year else "", "readout": r.short} for r in g.itertuples()}
 
 
-def outcome() -> None:
-    it = outcome_items()
+def outcome(tier: str = "main") -> None:
+    here = lessons.glance.TIERS[tier][1]
+    paths = (GLANCE, OUT, OUTCOME_OUT) if tier == "main" else tuple(
+        os.path.join(here, name) for name in ("glance.csv", "efficacy_direction.csv", "efficacy_outcome.csv"))
+    it = outcome_items(paths[0], paths[1])
     decided = llm.decisions(llm.run(OUTCOME_TASK, it))
     rows = [{"slug": k, "outcome": o["outcome"], "reason": o["reason"]} for k, _, o in decided]
-    pd.DataFrame(rows).sort_values("slug").to_csv(OUTCOME_OUT, index=False)
+    pd.DataFrame(rows).sort_values("slug").to_csv(paths[2], index=False)
     print(f"tiles={len(it)} decided={len(decided)} {dict(Counter(r['outcome'] for r in rows))}")
 
 
-def direction() -> None:
-    e, tiles = lessons.store()
+def direction(tier: str = "main") -> None:
+    e, tiles = lessons.glance.load(tier)
+    out = OUT if tier == "main" else os.path.join(lessons.glance.TIERS[tier][1], "efficacy_direction.csv")
     it = items(lessons.tracks(e, tiles), tiles)
     decided = llm.decisions(llm.run(TASK, it))
     rows = [{"slug": k.split("|")[0], "modality": k.split("|")[1], "track_id": k.split("|", 2)[2],
              "direction": o["direction"]} for k, _, o in decided]
-    pd.DataFrame(rows).sort_values(["slug", "track_id"]).to_csv(OUT, index=False)
+    pd.DataFrame(rows).sort_values(["slug", "track_id"]).to_csv(out, index=False)
     print(f"tracks={len(it)} decided={len(decided)} {dict(Counter(r['direction'] for r in rows))}")
 
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("command", choices=["direction", "outcome"])
-    {"direction": direction, "outcome": outcome}[ap.parse_args().command]()
+    ap.add_argument("--tier", choices=list(lessons.glance.TIERS), default="main",
+                    help="second: the two-program tier, written under ../second_tier/")
+    a = ap.parse_args()
+    {"direction": direction, "outcome": outcome}[a.command](a.tier)
 
 
 if __name__ == "__main__":

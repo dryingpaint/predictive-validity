@@ -1,0 +1,25 @@
+{
+ "tile": "small-cell-lung-carcinoma-anti-igf1r-antibodies",
+ "searched": [
+  "Europe PMC: (figitumumab OR CP-751,871) AND small cell lung, non-small excluded",
+  "Europe PMC: (ganitumab OR AMG 479) AND small cell in title",
+  "Europe PMC: (ganitumab OR AMG 479) AND SCLC AND (xenograft OR cell lines), reviews excluded",
+  "Europe PMC: IGF-1R in title AND small cell lung in title AND antibody AND (xenograft OR patient-derived OR organoid OR predict)",
+  "Europe PMC full text: ganitumab AND rilotumumab AND SCLC AND etoposide, 2011-2016, oldest first (how reviews cite the trial)",
+  "Europe PMC full text: ganitumab or figitumumab AND cynomolgus/monkeys AND toxicology (member-drug toxicology models)",
+  "ClinicalTrials.gov API: NCT00791154, NCT00977561 (results, references), NCT00887159 (dates)",
+  "WebSearch: ganitumab rilotumumab SCLC phase 2 congress abstract / biomarker analysis (two queries)",
+  "PubMed / Europe PMC records read: Yeh 2008, Ferte 2013 (full text), Zinn 2013, Cao 2015 (full text), Calvo 2016, Martinez 2014, Gelsomino 2014 (full text)",
+  "FDA bundle: not searched; neither member is approved, so sources/manifest.csv has no package for this class"
+ ],
+ "added_models": [],
+ "considered_not_added": [
+  "SCLC xenografts (H526 in nude mice) dosed with R1507, a non-member anti-IGF-1R antibody (Ferte 2013, doi:10.1158/1535-7163.MCT-12-1067, full text read): no patient comparison. The antibody alone had no antitumour effect in vivo and the benefit was for antibody plus cisplatin plus radiation, a regimen no member drug was given in SCLC patients; neither member was dosed. Its in-vitro arm is the cell-line system the draft already tracks.",
+  "Baseline phospho-ERK as a marker of resistance in SCLC lines and patient xenografts (Zinn 2013, doi:10.1158/1535-7163.MCT-12-0618, abstract read): run with OSI-906, a small-molecule kinase inhibitor outside this class; never tested in patients on a member antibody.",
+  "Constitutive Akt activity as a marker of resistance in SCLC lines (Yeh 2008): a patient-level prediction of the system already tracked; no trial selected or stratified SCLC patients on it, so no comparison.",
+  "Circulating free IGF-1 as a predictor of figitumumab benefit (Gualberto 2010, doi:10.1038/sj.bjc.6605972, title only): non-small cell lung cancer patients, not this disease.",
+  "Serum biomarker analysis of the ganitumab phase 2 (Glisson 2017, abstract read): the reported finding is for hepatocyte growth factor in the rilotumumab arm; no model-derived marker for ganitumab is reported in the abstract. Full text not accessible.",
+  "Patient-derived xenografts dosed with figitumumab (Calvo 2016, doi:10.1158/1078-0432.CCR-15-2301, abstract read): adenoid cystic carcinoma models, not SCLC.",
+  "In-silico or QSP dose models, human challenge and human genetic systems: none found for this class in SCLC."
+ ]
+}

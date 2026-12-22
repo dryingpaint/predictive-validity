@@ -1,0 +1,337 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/type-2-diabetes-mellitus-mpc1-mpc2-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bolten 2007 full text (PMC2759129) re-read; quote verbatim. PubChem lists PNU-91325 as a synonym of mitoglitazone/MSDC-0160, so the identity is stated, not inferred."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chen 2012 full text (PMC page): quote verbatim; its ref 38 is congress abstract D-0773 (Oct 2009). Raw 14 May 2009 release read. Registry meal-test insulin -9.77 vs -1.60, no test. Low confidence is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Chen 2012. Opener proxy 2011 acceptable: paper received 19 Mar 2012, Phase 2a started Feb 2011."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; Chen sets mouse and patient results side by side. Mouse data (23 May 2012) post-date the 2009 MSDC-0160 and 8 Sep 2011 MSDC-0602 patient results (both releases read raw): retro."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, here a sponsor press release, even when a later paper is the source of the status.",
+   "note": "Abstract quote verbatim. But the EMMINENCE interim was public 25 Oct 2018 (Cirius PRNewswire, read raw): significant six-month improvement in fasting glucose, HbA1c, insulin and HOMA-IR at 125 and 250 mg. Year 2018; keep src Harrison 2020.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 (dating): the 25 Oct 2018 Cirius release, read raw, reports the significant six-month fall in insulin. Year 2018 applied; src stays Harrison 2020, release named in confidence_note."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (Bolten). Colca 2013 full text confirms 50/100/150 mg were chosen to bracket pioglitazone 45 mg AUC from volunteer PK: no model-stated human target."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; next sentence gives 2-5 uM in mouse blood as the reason for the diet dose, not a human target. No human PK paper found in PubMed for MSDC-0602/0602K."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Bolten 2007 full text."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2009,
+   "rule": "Efficacy is scored on the trial's primary endpoint; rule 5 `unsettled` (patients measured, result inconclusive). The 2012 Phase 2b entry then becomes the first `same` (drop `strengthens`).",
+   "note": "Quote verbatim, but it does not speak to the primary endpoint. Registry primary (meal-test glucose): 90 mg +0.16, 220 mg -0.44, placebo +0.51, no test; fasting glucose is posted as post hoc. No source reports the primary met.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: a tier-1 sentence states glucose benefit, the registry primary moved the predicted way at both doses with no test posted. Is an untested primary `same` on direction or `untested` (unsettled)? Drafter's status kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Colca 2013 full text: both quotes verbatim. Registry NCT01103414 ANCOVA P 0.0057, <0.0001, 50 mg 0.1819, posted 2013-03-22. 9 Jun 2012 release seen only as a search summary; year 2012 otherwise consistent."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Chen 2012; proxy opener as engagement 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Registry NCT01280695 confirmed: medians +6, -0.5 (100 mg), -20, -16, pio -22; Wilcoxon P 0.42, 0.08, 0.06, 0.002. Retro stands. 'Partial' rests on numbers public only 2013-12-20; in 2012 the release said 'significant glucose control'."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kamm 2021 full text (PMC8192871): quote verbatim. The paper states no glucose comparison with patients (only general remarks on TZD clinical profile), so a pairing; retro is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Gray 2015 full text is on PMC (PMC4754674); sentence found with 'virally-mediated' hyphenated. First public 3 Sep 2015, after patient glucose lowering: retro."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; the Discussion sentences tying edema to PPARgamma and 'improved therapeutics' are in Bolten 2007 as the draft says."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chen quote verbatim. Raw 2009 release: 'did not decrease the levels of circulating blood cells and did not produce an increase in body weight'. Registry oedema 2/22, 2/21, 1/22, 2/21 confirmed. 28 days; low confidence fits."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Sentence in Colca 2013 with an en dash in 'MSDC-0160-treated'. Oedema 11.4% placebo, 11.8/13.0/5.7% drug, 8.5% pio confirmed. Registry weight +1.15 kg at 150 mg vs -0.71 placebo (pio +1.53): 'partial' is right."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Colca 2013; no findings or margins given anywhere in the paper. Proxy 2008 from NCT00760578 start (Sept 2008) confirmed on the registry."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Fukunaga full text is on PMC (PMC4472363); quote verbatim. Accepted 17 Sep 2014, PubMed 27 Sep 2014. Neither diabetes trial posts a bone outcome; Harrison abstract fracture sentence confirmed, NASH only."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ferguson 2023 full text (PMC9989691, epub 2023-02-18): quote verbatim. Patient BCAA fall was public June 2021 (ADA 213-LB) and May 2022 (bioRxiv), neither with rats: retrodiction that failed, contra, 2023. EMMINENCE posting 2020-08-21 confirmed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2021,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, here a congress abstract, even when a later paper is the source of the status.",
+   "note": "Highlights quote verbatim; 43% in Huh7 confirmed. But ADA abstract 213-LB (June 2021, doi:10.2337/db21-213-lb) already set Huh7/HepG2 BCKDH dephosphorylation beside the patients' BCAA fall; bioRxiv 11 May 2022 added oxidation. Year 2021; retro stands.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6 (dating): ADA abstract 213-LB (June 2021, read) already set Huh7/HepG2 BCKDH dephosphorylation beside the patients' BCAA fall. Year and model_first_use_year 2021 applied; retro stands under the house retrodiction rule."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract (PMID 17654445, June 2007): quote verbatim; substance list names PNU91325; rats non-diabetic, glucose and insulin unmoved. No class patient result before 2007, so an untested opener. Full text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, here a sponsor press release, even when a later paper is the source of the status.",
+   "note": "Colca 2013 full text: quote verbatim; epub 2013-01-18. The 9 June 2012 release (PRNewswire, read raw) says 'No dose of MSDC-0160 was able to increase adiponectin as much as pioglitazone'. Year 2012; keep src Colca 2013.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 (dating): the 9 June 2012 release, read raw, gives the adiponectin result. Year 2012 applied; src stays Colca 2013, release named in confidence_note."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "McCommis 2015 full text (PMC4598280, epub 2015-09-03): quote verbatim; glucose and insulin tolerance unchanged in the db/db knockouts. No patient comparison stated; first public after the 2012 Phase 2b: retro, paired.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ferguson 2023 abstract sentence verbatim. ZDF rats are absent from the June 2021 abstract and the May 2022 preprint, so 2023 holds. Glucose improved years after the class lowered it in patients: retro, paired with Colca 2013.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chen 2012 abstract quote verbatim (PubMed). PMC page read through WebFetch: IC50 0.08 rosiglitazone, 1.147 pioglitazone, 18.25 uM MSDC-0602; minimal Gal4-PPARgamma activation at 50 uM. Received 19 Mar 2012, online 23 May 2012. Proxy opener as other MSDC-0602 tracks.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2012,
+   "rule": "Retrodiction rule: for safety the same drug's own patient result, public earlier, makes the model a retrodiction, scored against what was public before it; rule 6 for the year.",
+   "note": "Registry numbers and quote confirmed (posted 2013-12-20, no tests). The 8 Sep 2011 release, read raw: 'No safety concerns were uncovered for any treatments and all treatments were well tolerated'. Assay public 23 May 2012: retro 2012, low confidence, registry numbers as partial.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: the only earlier patient result is a tier-5 line with no fluid or weight result, covering every arm alike; the tier-3 numbers are untested and mixed. Is that enough for retro? Drafter's untested 2013 kept."
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended at adjudication (missing list). Ferguson 2023 full text (PMC9989691) and ADA 213-LB abstract read: obese liver Mpc2 knockouts had lower liver pBCKDH; plasma BCAAs lower only in lean knockouts. Retro, partial, 2021; low confidence.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Azemiglitazone has no fluid-retention/weight safety track. Chen 2012 (doi:10.1074/jbc.M112.363960) gives the model side (PPARgamma binding IC50 18.25 uM vs 0.08 rosiglitazone, Gal4 reporter; designed 'to minimize the likelihood of side effects'). Patient side: 8 Sep 2011 release ('No safety concerns were uncovered'); registry NCT01280695 (posted 2013-12-20) haematocrit change -1.7 at 500 mg vs -1.4 pioglitazone and -0.9 placebo, weight +0.17 vs +0.54 kg, peripheral oedema 3/26 vs 2/26 placebo, no tests. Model data post-date the drug's own 2011 patient result, so likely a retro or unsettled entry.",
+  "Cirius press release 25 Oct 2018 (prnewswire.com/news-releases/...-300737547.html): EMMINENCE six-month interim, significant improvement in fasting glucose, HbA1c, insulin and HOMA-IR at 125 and 250 mg, and in HbA1c in the type 2 diabetes subgroup. Sets engagement entry 5 to 2018; also presented at ILC April 2019 and ADA June 2019.",
+  "Human islets ex vivo with MSDC-0160 (Rohatgi 2013, PLoS One, PMID 23650507): a non-animal system for the class with no track; title and Kamm 2021's description only, no patient comparison seen.",
+  "Later bone models seen by title only, no patient comparison: Benova 2022 (Mol Metab, PMID 36103974, MSDC-0602K in obese mice) and Wang 2026 (J Transl Med, PMID 41519796, MSDC-0160 and diabetes-related bone loss). They would extend the untested bone track, not change it.",
+  "Liver Mpc2 deletion (McCommis 2015, doi:10.1016/j.cmet.2015.07.028) is named in the draft but has no track; same date and retro standing as Gray 2015.",
+  "ADA late-breaking abstract 213-LB, June 2021 (doi:10.2337/db21-213-lb): first public report of the EMMINENCE plasma BCAA fall with MSDC-0602K and of Huh7/HepG2 BCKDH dephosphorylation; bioRxiv preprint 11 May 2022 (doi:10.1101/2022.05.11.491550) adds keto acid oxidation. Neither has the ZDF rats. Sets engagement entry 7 to 2021.",
+  "Sponsor press release 9 June 2012 (prnewswire.com/news-releases/...-158296365.html), read raw: 'No dose of MSDC-0160 was able to increase adiponectin as much as pioglitazone'. Sets engagement entry 9 (Dahl rat adiponectin) to 2012.",
+  "Sponsor press release 8 Sep 2011 (prnewswire.com/news-releases/...-129470878.html), read raw: MSDC-0602 Phase 2a, 129 patients, 'No safety concerns were uncovered for any treatments and all treatments were well tolerated'; no weight, haematocrit or oedema numbers. It is the drug's own patient safety result public before the PPARgamma binding data (23 May 2012).",
+  "Obese liver-specific Mpc2 knockout mice in Ferguson 2023 (reduced liver BCKDH phosphorylation; lean knockouts had lower fasting plasma BCAAs per the 2021 abstract) are a further BCAA model set beside the patient result, with no track; first public June 2021 with the patient data.",
+  "Human subcutaneous (axillary) fat progenitor cells treated with the MSDC compounds, adiponectin secretion and brown-like differentiation (McDonald, EASD oral presentation 21, 13 Sep 2011, named in the 8 Sep 2011 release; abstract not opened): a human-cell system for the adiponectin readout with no track."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Kamm 2021 says the pyruvate carrier 'is also inhibited by the traditional PPARgamma-activating TZDs'. Does pioglitazone's or rosiglitazone's pre-2007 glucose lowering in patients count as a patient result 'for the same target and action, from ... any other drug', which would make the 2007 KKAy engagement and efficacy tracks retrodictions? The draft says no.",
+  "MSDC-0602's Phase 2a was announced as positive on 8 Sep 2011, the mouse paper followed in May 2012 (retro), and the registry showed on 2013-12-20 that the primary endpoint missed (P 0.08, 0.06). Does the 2013 posting add an entry to the retro track, or only set `source_calls_it: partial` on the 2012 one?",
+  "Efficacy entry 2: a tier-1 sentence says the Phase 2a 'demonstrated beneficial effects on glucose' while no source reports a test of the primary endpoint and the tier-3 record posts none. Does the tier-1 statement score `same`, or is the entry `untested` (unsettled) until the Phase 2b?",
+  "EMMINENCE reported a significant HbA1c fall in its type 2 diabetes subgroup (exploratory, NASH trial). The draft keeps it out of efficacy; confirm that a diabetic subgroup of another disease's trial is not this disease's efficacy data.",
+  "Safety entry 7 (PPARgamma binding, MSDC-0602): the only patient safety result public before the assay data is a tier-5 top line with no numbers ('No safety concerns were uncovered ... all treatments were well tolerated', 8 Sep 2011) for an unpublished trial. Is that enough to score the 2012 retrodiction `retro` (tier-5 src, trial_unreported true), and do the untested registry numbers of 2013-12-20 (haematocrit -1.7 at 500 mg vs -1.4 pioglitazone, weight +0.17 vs +0.54 kg) then only set `source_calls_it: partial`, or add an entry? Same shape as the existing question on the 2013 posting for efficacy.",
+  "Engagement entry 7: the hepatoma-cell data and the patient BCAA fall became public together (ADA abstract, June 2021); the cells were run on a trial finished in 2019 and the paper presents them as explaining the patient result. Checked as `retro`; confirm that simultaneous first publication of a mechanistic follow-up counts as a retrodiction, not `same`.",
+  "`model_kind: ex_vivo` is used for two in-vitro systems (human hepatoma cell lines; PPARgamma receptor binding and reporter assays) because the allowed list has no in-vitro kind. Accepted here as the nearest kind; confirm."
+ ],
+ "lint_after_models": [],
+ "missing_adjudication": [
+  "Azemiglitazone fluid-retention/weight safety track: not owed. The models stage's `ppar-gamma-binding-msdc0602` track (safety 6-7) is this track, with the Chen 2012 binding data as the model side and the NCT01280695 haematocrit, weight and oedema numbers as the patient side.",
+  "Cirius press release, 25 Oct 2018: a dating source, not an entry. Read raw at adjudication; it sets engagement 5 to 2018 and is named in that entry's confidence_note.",
+  "Human islets ex vivo with MSDC-0160 (Rohatgi 2013, PMID 23650507): not owed. Abstract read: islet AMPK, mTOR, Akt and insulin content, with no patient comparison and no readout measured in dosed patients, so no comparison to score.",
+  "Later bone models: not owed. Benova 2022 (PMID 36103974) abstract read: MSDC-0602K in obese mice left bone quality intact against pioglitazone, with no patient comparison; it leaves the bone track (safety 5) untested, not_measured. Wang 2026 (PMID 41519796) abstract read: MSDC-0160 reduced bone loss in streptozotocin and high-fat-diet diabetic mice, with no patient comparison; neither MSDC-0160 diabetes trial measured bone, so there is nothing to score.",
+  "Liver Mpc2 deletion (McCommis 2015): not owed, already efficacy 8.",
+  "ADA abstract 213-LB (June 2021): a dating source, read at adjudication (Crossref abstract); sets engagement 7 to 2021 and dates the new engagement 10. The bioRxiv preprint of 11 May 2022 was not opened by the adjudicator and changes no year.",
+  "Sponsor press release, 9 June 2012: a dating source, read raw at adjudication; sets engagement 9 to 2012.",
+  "Sponsor press release, 8 Sep 2011: read raw at adjudication. It is the patient side of the open rule question on safety 7 and adds no entry.",
+  "Liver Mpc2 knockout BCAA model (Ferguson 2023): owed and appended as engagement 10 (`liver-mpc2-ko-dio-mouse`, retro, partial, 2021).",
+  "Human fat-progenitor cells (McDonald, EASD oral presentation 21, 13 Sep 2011): could not be read. The 8 Sep 2011 release gives only the title; a search did not find the abstract, so no entry."
+ ],
+ "rule_questions_adjudication": [
+  "Classic TZDs' pre-2007 patient data vs the 2007 KKAy tracks: left as drafted (not retrodictions). The class table decides membership, and pioglitazone and rosiglitazone are PPARgamma agonists there; whether a drug later found to hit the carrier counts as 'any other drug' for the same target and action is for a human to rule.",
+  "2013 registry posting of the MSDC-0602 Phase 2a (efficacy 5): left as drafted, `source_calls_it: partial` on the 2012 retro entry and no added entry; the rules name no status for a retrodiction whose reproduced result later weakens. RULE QUESTION stands.",
+  "Tier-1 statement of benefit with no tested primary endpoint (efficacy 2): RULE QUESTION, drafter's `same` kept at low confidence; if ruled `untested` (unsettled), efficacy 3 becomes the first `same` and loses `strengthens`.",
+  "EMMINENCE diabetes subgroup: the brief decides. Efficacy takes patients of the context's disease in a trial of that disease; an exploratory subgroup of a NASH trial is not this disease's efficacy trial. Kept out of efficacy.",
+  "Tier-5 top line with no numbers as the patient side of a safety retrodiction (safety 7): RULE QUESTION, drafter's `untested` 2013 kept.",
+  "Cells or knockouts first public together with the patient result (engagement 7 and 10): scored `retro` under the house rule that a model run or first made public after the patient result was known is a retrodiction; the trial's main results were public in 2018-2019. Simultaneous first publication of the specific readout is not named in the rule; flagged for a human.",
+  "`model_kind: ex_vivo` for in-vitro systems: the enum has no in-vitro kind, so the nearest kind stands; a new kind is a schema decision."
+ ]
+}

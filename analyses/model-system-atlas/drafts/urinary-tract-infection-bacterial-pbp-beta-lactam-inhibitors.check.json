@@ -1,0 +1,499 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/urinary-tract-infection-bacterial-pbp-beta-lactam-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 23274659: quote verbatim in abstract, epub 2012-12-28. Bulik 2012 (epub 2011-11-07) ran ceftolozane in an immunocompetent thigh model; neutropenic-thigh opener at 2012 stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lancet abstract quote verbatim. 25 Nov 2013 top-line confirmed in trade press only. Composite endpoint requires eradication (FDA SumR); trade press says the eradication-only EMA endpoint was also met.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: older beta-lactams cured UTI before any model run of this drug, so the target-level rule read strictly makes every engagement and efficacy comparison on this tile a retrodiction. Kept as drafted, prospective same."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Sentence is in Katsube's Discussion, followed by refs 5-7 (read via page summariser). Those refs are ICAAC 2014 abstracts F-1559 to F-1561 on murine thigh and lung PK/PD, so 2014 is a real public year."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 30509675: quote verbatim. Shionogi 12 Jan 2017 top-line (72.6% vs 54.6%) confirmed through secondary reports. Thigh target public in 2014 and 2016, before the result.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: older beta-lactams cured UTI before any model run of this drug, so the target-level rule read strictly makes every engagement and efficacy comparison on this tile a retrodiction. Kept as drafted, prospective same."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 17145788: quote verbatim, epub 2006-12-04. FDA summary review lists a murine UTI model among filed studies; identity with Takeda's study not established."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Pairing is weak: model was P. aeruginosa with ceftolozane alone, trial mostly E. coli on the combination. Kept same at low confidence; see rule questions.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: the model used P. aeruginosa and ceftolozane alone; the trial was mostly E. coli on the tazobactam combination. Same at low confidence, or untested because the model never tested the trial's condition? Kept same."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA quote verbatim. Murine UTI kidney-burden data (same strain VA-357) were public 2017-10-04 as IDWeek abstract doi:10.1093/ofid/ofx163.1208, still after the 12 Jan 2017 top-line. Retro stands; year 2017.",
+   "proposed_status": "retro",
+   "proposed_year": 2017,
+   "rule": "Dating (rule 6): year is the earliest date the comparison was public; a paired comparison is dated by the later of its two sides",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6 and the first-public rule: IDWeek abstract read, public 2017-10-04, after the January 2017 top-line. Retro at 2017, source Matsumoto 2017; the FDA 2019 sentence is appended as entry 14."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 23274659: target sentence verbatim in abstract."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "SumR quote verbatim; same section names mouse neutropenic thigh %T>MIC and a 40% T>MIC nonclinical target. Sentence is about breakpoint extrapolation. Sponsor targets redacted. Package posting date not verified (2014 or 2015).",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6, decided as for efficacy 12: the NDA 206829 review files are dated 23 Jan 2015 on the FDA server and no earlier public source of this fact was found. Year 2014 to 2015. Status stands."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Katsube Methods takes 50% and 75% targets 'from the animal infection models' (refs 5-7, ICAAC 2014 thigh and lung abstracts). FDA 2019 review attributes 75% to the neutropenic thigh model."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 27795374: quote verbatim; accepted version online Oct 2016, journal epub 2016-12-27. Subjects uninfected (healthy and renally impaired)."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "FDA quote found, split by a page header. Earlier patient-PK source: Kawaguchi 2018 (doi:10.1128/AAC.01391-17, PubMed-listed 2017-10-18) reports fT>MIC above 75% in all cUTI patients. Status same; year 2017.",
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "Dating (rule 6): earliest public date; a later patient PK source is its own dated entry at its first public date",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: Kawaguchi 2018 abstract read, first indexed 2017-10-18, fT>MIC above 75% in all patients. Same at 2017 with Kawaguchi as source; the FDA 2019 sentence is appended as entry 10."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "MedR bundle text: quote verbatim. Proxy opener year; Ge 2010 (PubMed 20457817, epub 2010-05-10) confirms first-in-human by 2010."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "MedR quote verbatim; NOAELs 1000 (rat) and 300 (dog) mg/kg/day. Margin first public in the review, after the trials; see rule question on filed toxicology.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: filed toxicology first public in the FDA review, after the drug's own patient results: retro on the first-public rule, or exempt as the house examples score it? Kept same. Year 2014 to 2015 (rule 6)."
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Multidiscipline review bundle text: quote verbatim. NCT02321800 first posted 2014-12-22 confirmed."
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; next sentence gives 11- and 6-fold for cUTI patients. Same margin also scored under safety; see rule questions.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: filed toxicology first public in the FDA review (2019), after the drug's own patient results (2017): retro on the first-public rule, or exempt? Kept same. Entering the margin under dose and safety stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same source and quote as engagement 1; verbatim in abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim; non-inferiority design and margin are in the abstract and the note. Top-line 25 Nov 2013 confirmed in trade press only. NCT01345929 results posted 2015-01-15 confirmed.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: older beta-lactams cured UTI before any model run of this drug, so the target-level rule read strictly makes every engagement and efficacy comparison on this tile a retrodiction. Kept as drafted, prospective same."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "As engagement 3: sentence found in Katsube Discussion via summariser; cited ICAAC 2014 abstracts not opened."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim; phase 2 non-inferiority trial, carbapenem-resistant pathogens excluded, as noted. Results posted 2019-12-12 confirmed.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: older beta-lactams cured UTI before any model run of this drug, so the target-level rule read strictly makes every engagement and efficacy comparison on this tile a retrodiction. Kept as drafted, prospective same."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA quote verbatim (review section on substantial evidence). CREDIBLE-CR quote verbatim in abstract (PubMed 33058795); that paper is from Oct 2020, later than this entry's year.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: older beta-lactams cured UTI before any model run of this drug, so the target-level rule read strictly makes every engagement and efficacy comparison on this tile a retrodiction. Kept as drafted, prospective same."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "As engagement 5: verbatim in abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "As engagement 6: verbatim; pathogen and partner mismatch, low confidence.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: the model used P. aeruginosa and ceftolozane alone; the trial was mostly E. coli on the tazobactam combination. Same at low confidence, or untested because the model never tested the trial's condition? Kept same."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA quote verbatim, but murine UTI data were public 2017-10-04 (doi:10.1093/ofid/ofx163.1208), after the Jan 2017 top-line. Retro stands at 2017; the 2019 FDA statement would be a later strengthening entry.",
+   "proposed_status": "retro",
+   "proposed_year": 2017,
+   "rule": "Dating (rule 6): earliest public date of the comparison; retrodiction scored against patient results public before it",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6 and the first-public rule: IDWeek abstract read, public 2017-10-04, after the January 2017 top-line. Retro at 2017, source Matsumoto 2017; the FDA 2019 sentence is appended as entry 15."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "MedR: quote verbatim; droplets called reversible and not adverse."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim at the second occurrence in MedR; preceding sentence gives renal events under 1% with more renal discontinuations on drug. Pooled cUTI and cIAI. Low confidence is right.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: filed toxicology first public in the FDA review, after the drug's own patient results: retro on the first-public rule, or exempt as the house examples score it? Kept same. Year 2014 to 2015 (rule 6)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in multidiscipline review."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Two adjoining sentences, verbatim. Review 9.5.4 confirms one cefiderocol patient with epilepsy had a seizure and none on imipenem.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: filed toxicology first public in the FDA review (2019), after the drug's own patient results (2017): retro on the first-public rule, or exempt? Kept same. Entering the margin under dose and safety stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 22064538: quote verbatim in abstract, epub 2011-11-07. FDA microbiology review NDA 206829 describes the same study (CXA.009.MC) with the same numbers. Opener untested at 2011 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lancet abstract quote verbatim (PubMed 25931244). Cubist top-line of 25 Nov 2013 confirmed in trade press, so 2013 stands. Drafter's pairing, thigh against urine; scored as the neutropenic thigh track was. Target-level retrodiction question already raised.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: older beta-lactams cured UTI before any model run of this drug, so the target-level rule read strictly makes every engagement and efficacy comparison on this tile a retrodiction. Kept as drafted, prospective same."
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 17145788: quote in abstract, epub 2006-12-04; PubMed prints 'microg/ml'. P. aeruginosa isolates, ceftolozane alone. Opener untested at 2006 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "note": "Quote verbatim, but the reviewer's finding for the same table is 'no apparent association' with pathogen eradication and few high-MIC isolates. Inconclusive patient data: untested, unsettled. FDA server dates the review file 23 Jan 2015, so year 2015.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "Evidence rule 5: unsettled (patients were measured, but the result is inconclusive); Dating (rule 6): earliest public date",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rules 3 and 5: the source calls its own by-MIC table no apparent association with few high-MIC isolates, so the result is inconclusive. Untested, unsettled, strengthens. Rule 6: review file posted January 2015."
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 26574013: quote verbatim in abstract, epub 2015-11-16. Year 2014 supported: Kohira cites ICAAC 2014 abstracts F-1557 and F-1558 of the S-649266 series (page summariser). Shionogi release of 9 Oct 2014 not found.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bundle text of FDA review NDA 209445, section 8: quote verbatim, following the sentence that points to Table 40 on eradication by MIC. Enterobacteriaceae MICs reached only 8 mcg/mL. Portsmouth 2018 by-MIC reporting not checked.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 22064538: quote verbatim in abstract, epub 2011-11-07. FDA microbiology review NDA 206829 describes the same study (CXA.009.MC) with the same numbers. Opener untested at 2011 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lancet abstract quote verbatim (PubMed 25931244). Cubist top-line of 25 Nov 2013 confirmed in trade press, so 2013 stands. Drafter's pairing, thigh against urine; scored as the neutropenic thigh track was. Target-level retrodiction question already raised. Non-inferiority design described.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: older beta-lactams cured UTI before any model run of this drug, so the target-level rule read strictly makes every engagement and efficacy comparison on this tile a retrodiction. Kept as drafted, prospective same."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 17145788: quote in abstract, epub 2006-12-04; PubMed prints 'microg/ml'. P. aeruginosa isolates, ceftolozane alone. Opener untested at 2006 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is three adjoining sentences, verbatim; 94% and 90% clinical success confirmed. Untested, unsettled stands. FDA server dates the review file 23 Jan 2015 (approval 19 Dec 2014), so year 2015, not 2014.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "Dating (rule 6): year is the earliest date the comparison was public",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: review file dated 23 Jan 2015 on the FDA server, label 22 Dec 2014; nothing earlier carries this table. Untested, unsettled stands at 2015."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 26574013: quote verbatim in abstract, epub 2015-11-16. Year 2014 supported: Kohira cites ICAAC 2014 abstracts F-1557 and F-1558 of the S-649266 series (page summariser). Shionogi release of 9 Oct 2014 not found.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bundle text of FDA review NDA 209445, section 8: quote verbatim, following the sentence that points to Table 40 on eradication by MIC. Enterobacteriaceae MICs reached only 8 mcg/mL. Portsmouth 2018 by-MIC reporting not checked.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator: the FDA 2019 sentence formerly at engagement 7, found in the bundle text of the NDA 209445 review. Retro, strengthens the 2017 entry.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator: the FDA 2019 sentence formerly at efficacy 8, found in the bundle text of the NDA 209445 review. Retro, strengthens the 2017 entry.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "dose",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Appended by the adjudicator: the FDA 2019 sentence formerly at dose 5, found in the bundle text split by a page header. Same, strengthens the 2017 entry.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Cefiderocol murine UTI model, first dated public source: Matsumoto et al., IDWeek 2017, Open Forum Infect Dis 4(suppl 1):S472, doi:10.1093/ofid/ofx163.1208 (published 2017-10-04; transurethral infection, kidney counts at 48 h, strains incl. K. pneumoniae VA-357). Dates the retro entries at 2017. ICAAC 2014 abstract F-1558 (Nakamura et al., 'In vivo efficacy in various murine infection models', cited by Katsube as ref 4) was not read; if it covered the UTI model the track opens untested in 2014 and the 2017 comparison is a prospective same.",
+  "Cefiderocol dose, patient PK: Kawaguchi et al., AAC 2018;62(2):e01391-17, doi:10.1128/AAC.01391-17 (PubMed-listed 2017-10-18, published 2018-01-25): 'The fTMIC values were more than 75% in all patients (and were 100% in most patients)' in 238 cUTI/AUP patients. Earlier than the 2019 FDA review used for dose entry 5.",
+  "Ceftolozane in an immunocompetent murine thigh model at human-simulated exposure: Bulik et al., AAC 2012;56(1):544-9, doi:10.1128/AAC.01752-10 (epub 2011-11-07). No track; the draft's DOI guess for this paper (not cited as src) would have been wrong. If treated as the same thigh system, ceftolozane's thigh openers move to 2011.",
+  "In-vitro susceptibility (MIC) as a patient-level predictor: FDA summary review NDA 206829, Table 4 (clinical outcome by ceftolozane-tazobactam MIC) and Table 5 (breakpoint evidence) compare MIC with patient outcomes; no in-vitro track in the draft.",
+  "No undisclosed UTI failure found for either member. The Fetroja mortality imbalance in CREDIBLE-CR (34% vs 18% deaths, Bassetti 2021 abstract) is unscored in the draft; the cohort is mostly pneumonia and bloodstream infection."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Target-level retrodiction for an old class: older beta-lactams cured UTI decades before any ceftolozane or cefiderocol model run, so by the letter every engagement and efficacy model entry here is a retrodiction. The draft keeps openers untested and scores each member's own later trial as a prospective same. Kept as drafted; needs a ruling for antibacterial class tiles.",
+  "Filed toxicology first public after the drug's own patient results: both toxicology packages were run before the trials but first public in FDA reviews (2014, 2019), after patient safety results (2013, 2017). The house rule says 'run or first made public after' makes a model retro; the draft scores same (dose 7, dose 9, safety 2, safety 4) while scoring the cefiderocol mouse UTI model retro on the first-public test. Is an IND-filed study exempt?",
+  "Cefiderocol convulsion margin is entered under dose (margin held) and under safety (predicted low risk held). The count-once rule speaks of a harm that occurred; here none did. One entry or two?",
+  "Ceftolozane murine UTI pairing: model used P. aeruginosa and ceftolozane alone; the trial was about 3% P. aeruginosa and used the tazobactam combination. Same at low confidence, or untested because the trial population is a condition the model never tested?",
+  "Is an immunocompetent thigh model (Bulik 2011) the same system as the neutropenic thigh model for opener dating?",
+  "In-vitro MIC track (models check): the FDA microbiology review of NDA 206829 reports Enterobacteriaceae eradication of 84.6% at MIC <=8 mcg/mL against 50% at >=16 mcg/mL in the cUTI trial, and in the same bullets finds 'no apparent association' with few high-MIC isolates. Does the direction of a subgroup difference the source itself calls no association count as same, or is it untested / unsettled? The checker proposes unsettled.",
+  "The FDA review files for NDA 206829 (MicroR, SumR, MedR) carry a server Last-Modified of 23 Jan 2015; approval was 19 Dec 2014. Entries dated 2014 from that package alone would move to 2015 unless the same fact was public earlier (label, congress)."
+ ],
+ "lint_after_models": [
+  "engagement | entry 11: latest entry of its track is untested without untested_reason (raised only by this check's proposed_status 'untested' on engagement 11; the draft alone lints clean. If the adjudicator accepts the correction, the draft entry needs untested_reason 'unsettled' and strengthens true.)"
+ ],
+ "adjudication": {
+  "missing_settled": [
+   "Matsumoto 2017: read (abstract); now the source of engagement 7 and efficacy 8 at 2017, with the FDA 2019 sentences appended as engagement 14 and efficacy 15.",
+   "Kawaguchi 2018: read (abstract); now the source of dose 5 at 2017, with the FDA 2019 sentence appended as dose 10.",
+   "Bulik 2012 immunocompetent thigh and in-vitro MIC against patient outcome: tracks exist (engagement 8-13, efficacy 9-14) with verdicts; no longer owed.",
+   "CREDIBLE-CR mortality: not appended, a mixed cohort mostly from other infections (safety rule on another disease's patients)."
+  ],
+  "not_read": [
+   "ICAAC 2014 abstract F-1558 (Nakamura et al.)",
+   "web-archive first capture of the NDA 206829 review files (service offline)",
+   "Shionogi release of 12 Jan 2017 and Cubist release of 25 Nov 2013 (taken from the checker's reading)"
+  ],
+  "settled_without_rule_question": [
+   "Immunocompetent thigh keeps its own model_id: the host's neutrophils change the exposure target, so the neutropenic openers stay at 2012.",
+   "Cefiderocol convulsion margin stays in both cells: Decision 16 scores a held margin under dose, the safety cell scores the stated low risk, and count-once applies to a harm that occurred."
+  ]
+ }
+}

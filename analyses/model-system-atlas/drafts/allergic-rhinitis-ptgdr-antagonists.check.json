@@ -56,7 +56,7 @@
    "rule": "Evidence rule 5 (untested only when nobody compared) and engagement definition (did the PD readout the model used move in dosed humans)",
    "note": "Untested holds only to 2018. ONO-4053's Vienna chamber study (EudraCT 2012-002273-54, synopsis posted 2019-01-27) measured rhinomanometry: no significant difference versus placebo at 60 or 300 mg. Cetirizine was also null on it.",
    "adjudicated_status": "untested",
-   "adjudication_note": "Evidence rule 6: the 2017 entry is the track's opener and stays untested. The checker's contra is carried by entry 6 (2019); the 2017 retrodiction against asapiprant's allergen-challenge null is added as entry 9."
+   "adjudication_note": "Evidence rule 6: the entry is the track's opener and stays untested (year corrected to 2014, see efficacy 4). The checker's contra is carried by entry 6 (2019); asapiprant's allergen-challenge null is entries 9-10, a sibling-dosed track."
   },
   {
    "cell": "dose",
@@ -139,7 +139,9 @@
    "quote_found": "verbatim",
    "status_supported": true,
    "rule": "Evidence rule 6 (year is the earliest public date, congress abstract included)",
-   "note": "Quote and 'internal data' confirmed. model_first_use_year 2017 not verified: BioWorld article 640364 (June 2014) is titled 'ONO-4053 shows efficacy in animal models of allergic rhinitis'; the site blocked me."
+   "note": "Quote and 'internal data' confirmed. model_first_use_year 2017 not verified: BioWorld article 640364 (June 2014) is titled 'ONO-4053 shows efficacy in animal models of allergic rhinitis'; the site blocked me.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: year corrected to 2014. The monkey model was public as EAACI 2014 abstract 474 (Allergy 69 Suppl 99), read in full; BioWorld item not opened. Opener stays untested; no mouse data read, so no mouse track."
   },
   {
    "cell": "efficacy",
@@ -159,7 +161,9 @@
    "quote_found": "verbatim",
    "status_supported": true,
    "rule": "Evidence rule 2 (a failure known only from a press release or registry must be found)",
-   "note": "Synopsis sentence verbatim. NCT01651871 confirmed: 779 patients, no results. Japanese Phase 2a/3 records (jRCT2080221324, jRCT2080222000) returned empty pages to me too, so 'field results unreported' is not established."
+   "note": "Synopsis sentence verbatim. NCT01651871 confirmed: 779 patients, no results. Japanese Phase 2a/3 records (jRCT2080221324, jRCT2080222000) returned empty pages to me too, so 'field results unreported' is not established.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rules 2 and 5 (unsettled): the three Japanese registry records (read on the national portal) and NCT01651871 carry no results; Shionogi R&D briefings 2013-2016 give phase only. BioWorld 2012-06-14 item not read. No field result found."
   },
   {
    "cell": "safety",
@@ -313,6 +317,28 @@
    "rule": "Retrodiction rule (safety: the same drug's own earlier patient result; reproduced is retro)",
    "note": "Okubo: quote verbatim, 17.9% vs 15.4%, one rash stop. Synopsis: well tolerated, 35 events in 20 subjects, two severe, no serious. Retro, 2019 hold. magnitude_basis says no withdrawals; two subjects withdrew early for other reasons.",
    "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Status table: contra; evidence rule 6 (paired comparison dated at the later side); sibling-dosed model allowed with product_in_model false",
+   "note": "Synopsis 0818D1521 re-opened: sentence verbatim, first posted 2017-02-09. The retrodiction premise is false after efficacy 4 (monkey model public 2014), so the entry is restructured as the prospective 2017 comparison on a sibling-dosed asapiprant track.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (cell opens untested at model_first_use_year); sibling-dosed model allowed with product_in_model false",
+   "note": "Allergy 69 Suppl 99, abstract 474, read in full (Wayback copy of the PMC PDF): quote verbatim. Monkeys dosed with ONO-4053 only; asapiprant's allergen-challenge result was not public before 2017-02-09.",
+   "checked_by": "adjudicator"
   }
  ],
  "missing": [

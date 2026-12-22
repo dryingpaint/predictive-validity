@@ -32,6 +32,16 @@
    "note": "Quote is in the bundled FDA PharmR text (Report bTDR08); Liu 2016 abstract agrees. Model first public 2016, after 2010 patient results on the target, so retrodiction should be true; status stays untested."
   },
   {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended by the adjudicator: intravenous ixekizumab opener on the mouse arthritis track. Lubberts 2004 abstract (PMID 14872510) has the quote verbatim; Genovese 2010 abstract (PMID 20131262) reports no serum IL-6. Untested, not_measured."
+  },
+  {
    "cell": "dose",
    "index": 1,
    "verdict": "confirmed",
@@ -48,6 +58,16 @@
    "quote_found": "verbatim",
    "status_supported": true,
    "note": "Quote is the registry intervention description of NCT01909427, verbatim. No public model work for CNTO 6785, so no stated target."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended by the adjudicator: intravenous ixekizumab opener. Lubberts 2004 abstract has the quote verbatim and states no human dose; Genovese 2010 abstract gives 0.06 to 2.0 mg/kg intravenously. Untested, no_prediction."
   },
   {
    "cell": "efficacy",
@@ -86,7 +106,9 @@
    "proposed_status": "same",
    "proposed_year": 2012,
    "rule": "DRAFTER_BRIEF evidence rule 6 (dating: earliest public date, congress abstract included)",
-   "note": "Status same holds (primary dose-response met, P=0.031). MDedge (2014-03-19) says Genovese presented these Phase 2 results at EULAR 2012; the abstract itself was not opened. Year 2012, not 2014."
+   "note": "Status same holds (primary dose-response met, P=0.031). MDedge (2014-03-19) says Genovese presented these Phase 2 results at EULAR 2012; the abstract itself was not opened. Year 2012, not 2014.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 (earliest public date): status same stands; year moved to 2012 on the EULAR 2012 abstract OP0021 (Crossref record and MDedge report read, abstract body not opened). Paper kept as src."
   },
   {
    "cell": "efficacy",
@@ -104,7 +126,7 @@
    "source_resolves": true,
    "quote_found": "abstract_only",
    "status_supported": true,
-   "note": "Mease 2018 (PMID 29093159, epub 2017-11-01) quote verbatim; authors conclude no clinical efficacy and do not blame untested conditions. Registry has no results. Earlier congress abstract not searched."
+   "note": "Mease 2018 (PMID 29093159, epub 2017-11-01) quote verbatim; authors conclude no clinical efficacy and do not blame untested conditions. Registry has no results. Earlier congress abstract not searched. Adjudicator: year moved to 2016, the EU Clinical Trials Register results (EudraCT 2012-003629-40, first published 2016-05-25, read); paper kept as src (rule 6). Status contra unchanged."
   },
   {
    "cell": "efficacy",
@@ -124,7 +146,9 @@
    "status_supported": false,
    "proposed_status": "untested",
    "rule": "DRAFTER_BRIEF efficacy: when the model predicted a surrogate the status follows the surrogate; CHECKER_BRIEF step 4 (the system the class relied on for that question)",
-   "note": "Trial quote is verbatim, but the explant predicted lower IL-6, a surrogate, and made no clinical claim. Phase 1 abstract reports no IL-6. Propose untested (not_measured)."
+   "note": "Trial quote is verbatim, but the explant predicted lower IL-6, a surrogate, and made no clinical claim. Phase 1 abstract reports no IL-6. Propose untested (not_measured).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy rule: status follows the surrogate the model predicted. The explant predicted IL-6 output and made no treatment claim; the Phase 1 abstract reports no IL-6. Untested, not_measured."
   },
   {
    "cell": "efficacy",
@@ -144,7 +168,9 @@
    "status_supported": false,
    "proposed_status": "untested",
    "rule": "DRAFTER_BRIEF efficacy: when the model predicted a surrogate the status follows the surrogate; CHECKER_BRIEF step 4 (the system the class relied on for that question)",
-   "note": "Same issue as entry 8: explant readout is IL-6, patients' IL-6 not reported (CRP fell). Propose untested; if kept as same, year is 2012 (EULAR), as efficacy entry 4."
+   "note": "Same issue as entry 8: explant readout is IL-6, patients' IL-6 not reported (CRP fell). Propose untested; if kept as same, year is 2012 (EULAR), as efficacy entry 4.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy rule: status follows the surrogate. Explant readout is IL-6; Phase 2 abstract and registry report C-reactive protein, not IL-6. Untested, not_measured; year 2012 as efficacy entry 4 (rule 6)."
   },
   {
    "cell": "efficacy",
@@ -164,7 +190,9 @@
    "status_supported": false,
    "proposed_status": "untested",
    "rule": "DRAFTER_BRIEF efficacy: when the model predicted a surrogate the status follows the surrogate; CHECKER_BRIEF step 4 (the system the class relied on for that question)",
-   "note": "Trial quote verbatim, but a failed ACR20 does not contradict an IL-6 explant readout that no trial measured. Propose untested (not_measured)."
+   "note": "Trial quote verbatim, but a failed ACR20 does not contradict an IL-6 explant readout that no trial measured. Propose untested (not_measured).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy rule: status follows the surrogate. A failed ACR20 does not contradict an unmeasured IL-6 readout; Mease 2018 full text reports no IL-6. Untested, not_measured; year 2016 (EU register, rule 6)."
   },
   {
    "cell": "safety",
@@ -210,7 +238,49 @@
    "quote_found": "verbatim",
    "status_supported": false,
    "rule": "DRAFTER_BRIEF 'What the model is' (untested means a model existed) and evidence rules 3-4 (quote must support the entry; never invent a citation)",
-   "note": "Registry title is verbatim but names no model. No public source shows a CNTO 6785 toxicology study, its species or design; PubMed has none. The track rests on an assumption; propose removing it."
+   "note": "Registry title is verbatim but names no model. No public source shows a CNTO 6785 toxicology study, its species or design; PubMed has none. The track rests on an assumption; propose removing it.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: is a toxicology study assumed from a drug reaching Phase 2, with no public source naming it, a track (untested, unpublished, rule 5), or is the entry dropped? Only public statement: in vitro cynomolgus IL-17A binding (Mease 2018)."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Puel 2011 (PMID 21350122, epub 2011-02-24): quote is the abstract's last sentence, verbatim. Opener, untested at 2011. FDA PharmR 125521 does cite human genetic disorders with chronic oral Candida, but credits Husebye 2009."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Mease 2018 full text (jrheum.org), Results/Safety: quote verbatim. Contra follows the predicted-harm-never-appeared rule; prospective (2011 before 2017). EU register results (2016-05-25) list events above 5% only, so 2017 stands. Power: rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Bundled FDA PharmR 125504 text (study 1270309): quote verbatim across line breaks, 38 words. Surrogate antibody, filed for secukinumab. Journal paper is Whibley 2016 (epub 2016-01-04), so the 2015 review is earlier. Advisory-committee papers of 2014 not checked."
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Mease 2018 full text: quote verbatim; model_src re-read in the bundle. Model public 2015, before CNTO 6785's own patient results (EU register 2016, paper 2017), so not a retrodiction; contra under the predicted-harm rule. Power: rule question."
   }
  ],
  "missing": [
@@ -219,7 +289,11 @@
   "Lilly's own surrogate anti-mouse IL-17 monoclonal antibody in mouse collagen-induced arthritis (Report bTDR11, FDA PharmR 125521) is the member drug's own filed model; the draft folds it into the Lubberts 2004 track and cites it only in a judgement.",
   "Engagement and dose carry no intravenous ixekizumab track, though the intravenous Phase 1 (Genovese 2010) reported pharmacokinetics and pharmacodynamics; efficacy and safety do carry one.",
   "Not verified, because the session's web search budget ran out and Europe PMC refused: any ACR/EULAR abstract of the ixekizumab Phase 1 trial before 2010, any congress abstract or press release for the CNTO 6785 trial before 2017-11-01, and any sponsor statement on stopping either programme in rheumatoid arthritis.",
-  "The 8-week monkey study's 2007 year stays a proxy: the FDA review gives no initiation date for study 6180-918."
+  "The 8-week monkey study's 2007 year stays a proxy: the FDA review gives no initiation date for study 6180-918.",
+  "CNTO 6785 Phase 2 results were first public on the EU Clinical Trials Register (EudraCT 2012-003629-40, https://www.clinicaltrialsregister.eu/ctr-search/trial/2012-003629-40/results, first version published 2016-05-25; week-16 ACR20 41.2% placebo vs 51.9/47.1/37.3/40.4%, none significant), before the paper's 2017-11-01 online date. This dates the efficacy result (efficacy entries 6 and 12) to 2016 with the paper kept as src. It does not move safety entries 7 and 9: the register lists non-serious events above 5% only and no candidiasis term, so the absence of Candida infection was first stated in the paper.",
+  "Mease 2018 (full text, Introduction) states that CNTO6785 binds and inhibits cynomolgus monkey IL-17A in vitro; this is the only public non-clinical statement found for CNTO 6785 and bears on the pending safety entry 5.",
+  "The mouse oral candidiasis antibody study has a journal publication the draft does not name: Whibley 2016, J Leukoc Biol, doi 10.1189/jlb.4A0915-428R (epub 2016-01-04; abstract read). It is later than the 2015 FDA review, so the year is unchanged.",
+  "Not verified in the models check: whether Candida infection was reported in ixekizumab's rheumatoid arthritis Phase 2 (Genovese 2014, doi 10.1002/art.38617; Wiley returned 403). If it was, the human IL-17 deficiency track owes an earlier class entry before the 2017 one. Also not checked: the 2014 FDA advisory committee documents for secukinumab as an earlier public date for the mouse study, and any congress abstract of the CNTO 6785 trial (one web search found none)."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -230,6 +304,24 @@
   "A toxicology study states a no-adverse-effect level but no effective exposure. Is that a dose margin (margin_stated) on its own dose track, or a safety prediction only, as the draft scored it?",
   "For a drug never run in the model, does the track open at the surrogate paper's year (ixekizumab, 2004, before the drug existed) or at the drug's first public trial registration (CNTO 6785, 2013)? The draft uses both.",
   "Is a trade-press report that results were presented at a named congress enough to move an entry's year when the congress abstract itself was not opened?",
-  "Secukinumab is an anti-IL-17A antibody with rheumatoid arthritis trials but is not in this tile's member list. Does its absence from the reviewed class table stand? (Recalled, not re-verified in this check.)"
- ]
+  "Secukinumab is an anti-IL-17A antibody with rheumatoid arthritis trials but is not in this tile's member list. Does its absence from the reviewed class table stand? (Recalled, not re-verified in this check.)",
+  "A predicted uncommon harm (mucosal candidiasis, about 1-2% in the class's larger trials elsewhere) was not reported in one 38-week Phase 2 trial of 257 patients, about 205 on drug, with no efficacy and 19.4% neutralizing antibodies. Is that contra under 'a predicted harm that never appeared', or untested (unsettled) because the trial could not exclude it? Safety entries 7 and 9 were confirmed as contra on the rule as written."
+ ],
+ "lint_after_models": [
+  "rheumatoid-arthritis-anti-il17a-antibodies | efficacy | entry 8: latest entry of its track is untested without untested_reason",
+  "rheumatoid-arthritis-anti-il17a-antibodies | efficacy | entry 10: latest entry of its track is untested without untested_reason",
+  "rheumatoid-arthritis-anti-il17a-antibodies | efficacy | entry 12: latest entry of its track is untested without untested_reason"
+ ],
+ "missing_adjudication": [
+  "EULAR 2012: found as OP0021, Ann Rheum Dis 2012;71(Suppl 3):59, doi 10.1136/annrheumdis-2012-eular.1704 (Crossref record: title and June 2012 date; the abstract body could not be opened, Elsevier and ScienceDirect refused). MDedge report read. Efficacy entries 4 and 10 moved to 2012; no new entry owed.",
+  "NCT01236118 and NCT01253265 (registry records read; both Japanese Phase 1, results posted 2016-05-26): not owed as entries. Their primary outcomes are adverse events, neither has an efficacy primary endpoint, and they change no track's status. NCT01253265 posts C-reactive protein, not IL-6.",
+  "Lilly's surrogate-antibody arthritis study (Report bTDR11; FDA review text read): not owed as a separate track. It is the same system as Lubberts 2004 under one model_id, public since 2004; the filed study is why model_filed is true and is now named in the confidence_note of efficacy entries 1 and 3.",
+  "Intravenous ixekizumab tracks: openers appended as engagement entry 4 and dose entry 3 (untested). The Genovese 2010 abstract names pharmacokinetics/pharmacodynamics as end points and reports no IL-6 and no model-stated dose target; its full text was not read.",
+  "CNTO 6785 EU register results (EudraCT 2012-003629-40, first published 2016-05-25; page read): efficacy entries 6 and 12 moved to 2016 with registry_date 2016-05-25 and the paper kept as src. Safety entries 7 and 9 stay at 2017.",
+  "Whibley 2016 (PubMed abstract read): named in the confidence_note of safety entry 8; the year stays 2015.",
+  "Genovese 2014 full text could not be read (Wiley 403; a posted copy returned no PDF). The abstract says no mycobacterial or invasive fungal infections were reported, which does not settle mucosal Candida, and the registry record lists events above 5% only with no candidiasis term. No earlier class entry appended on the human IL-17 deficiency track.",
+  "8-week monkey study (6180-918): the FDA review says only that it was reviewed under IND 100834 and gives no date. The 2007 proxy stays.",
+  "Not searched: an ACR or EULAR abstract of the intravenous Phase 1 before 2010, a congress abstract of the CNTO 6785 trial before 2016-05-25, sponsor statements on stopping either programme, and the 2014 FDA advisory committee papers for secukinumab."
+ ],
+ "lint_after_adjudication": "0 findings"
 }

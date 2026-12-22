@@ -32,6 +32,9 @@ alzheimer-disease-bace1-inhibitors,,app-a673t-icelandic-carriers / class / oral,
 alzheimer-disease-bace1-inhibitors,,pdapp-mouse / atabecestat / oral,yes
 alzheimer-disease-bace1-inhibitors,,pdapp-mouse / elenbecestat / oral,yes
 alzheimer-disease-bace1-inhibitors,,pdapp-mouse / ly-3202626 / oral,yes
+alzheimer-disease-chrna7-agonists,,abt126-rodent-monkey-cognition-battery / nelonicline / oral,yes
+alzheimer-disease-chrna7-agonists,,human-scopolamine-challenge-elderly / encenicline / oral,no
+alzheimer-disease-chrna7-agonists,,rodent-object-recognition / encenicline / oral,yes
 alzheimer-disease-hrh3-antagonists,,rodent-cognition-battery / SAR110894 / oral,yes
 alzheimer-disease-hrh3-antagonists,,rodent-cognition-battery / abt-288 / oral,yes
 alzheimer-disease-hrh3-antagonists,,rodent-cognition-battery / gsk-239512 / oral,yes
@@ -78,6 +81,12 @@ atopic-eczema-hrh4-antagonists,,h4-ncnga-chronic-dermatitis / adriforant / oral,
 atopic-eczema-hrh4-antagonists,,h4-ncnga-chronic-dermatitis / jnj-39758979 / oral,yes
 atopic-eczema-pde4-inhibitors,small molecule,human-skin-explant-dofm-camp / leo-29102 / topical,yes
 atopic-eczema-pde4-inhibitors,small molecule,mouse-acd-leo29102 / leo-29102 / topical,yes
+breast-cancer-akt1-akt2-akt3-inhibitors,,akt1-e17k-breast-explant-monotherapy / capivasertib / oral,yes
+breast-cancer-akt1-akt2-akt3-inhibitors,,breast-xenograft-taxane-combination / capivasertib / oral,yes
+breast-cancer-akt1-akt2-akt3-inhibitors,,breast-xenograft-taxane-combination / ipatasertib / oral,yes
+breast-cancer-akt1-akt2-akt3-inhibitors,,er-pos-breast-pdx-fulvestrant-combination / capivasertib / oral,yes
+breast-cancer-akt1-akt2-akt3-inhibitors,,tumour-cell-line-panel-pi3k-pten-status / capivasertib / oral,yes
+breast-cancer-akt1-akt2-akt3-inhibitors,,tumour-cell-line-panel-pi3k-pten-status / ipatasertib / oral,yes
 breast-cancer-anti-igf1r-antibodies,,mcf7-er-pos-xenograft / cixutumumab / iv,yes
 breast-cancer-anti-igf1r-antibodies,,mcf7-er-pos-xenograft / dalotuzumab / iv,yes
 breast-cancer-anti-igf1r-antibodies,,ridaforolimus-dalotuzumab-pathway-models / dalotuzumab / iv,yes
@@ -140,6 +149,12 @@ colorectal-cancer-anti-egfr-antibodies,,sym004-egfr-resistant-xenograft / futuxi
 colorectal-cancer-anti-pdcd1-antibodies,,ct26-balbc-anti-pd1 / nivolumab / iv,yes
 colorectal-cancer-anti-pdcd1-antibodies,,mc38-c57bl6-anti-pd1-4h2 / nivolumab / iv,yes
 colorectal-cancer-kdr-vegfr-inhibitors,,crc-xenograft-rodent / tivozanib / oral,yes
+colorectal-cancer-map2k1-2-inhibitors,,crc-pdo-egfr-mek-vinorelbine / binimetinib / oral,yes
+colorectal-cancer-map2k1-2-inhibitors,,egfr-resistant-crc-egfr-mek / binimetinib / oral,yes
+colorectal-cancer-map2k1-2-inhibitors,,his-mouse-mss-crc-pdx-mek-pdl1 / cobimetinib / oral,yes
+colorectal-cancer-map2k1-2-inhibitors,,kras-braf-crc-xenografts / binimetinib / oral,yes
+colorectal-cancer-map2k1-2-inhibitors,,ras-mutant-crc-pdx-mek-cdk46 / binimetinib / oral,yes
+colorectal-cancer-map2k1-2-inhibitors,,syngeneic-mouse-mek-pdl1 / cobimetinib / oral,yes
 colorectal-cancer-vegfr-multikinase-inhibitors,,crc-cellline-xenograft-mouse / famitinib / oral,yes
 colorectal-cancer-vegfr-multikinase-inhibitors,,crc-cellline-xenograft-mouse / linifanib / oral,yes
 crohn-disease-anti-il23a-antibodies,,il23r-r381q-human-genetic / class / iv,yes
@@ -255,6 +270,9 @@ melanoma-braf-inhibitors,,braf-mutant-vs-wildtype-cell-panel / vemurafenib / ora
 melanoma-braf-inhibitors,,braf-v600e-cell-xenograft / vemurafenib / oral,yes
 melanoma-braf-inhibitors,,vemurafenib-resistant-xenograft-intermittent / dabrafenib / oral,yes
 melanoma-braf-inhibitors,,vemurafenib-resistant-xenograft-intermittent / vemurafenib / oral,yes
+melanoma-map2k1-2-inhibitors,,braf-melanoma-braf-mek-combination / trametinib / oral,yes
+melanoma-map2k1-2-inhibitors,,braf-ras-mutant-cell-xenograft-mek / binimetinib / oral,yes
+melanoma-map2k1-2-inhibitors,,braf-ras-mutant-cell-xenograft-mek / trametinib / oral,yes
 metabolic-dysfunction-associated-steatohepatitis-fgf21-analogue-fgfr1c-klb-agonists,,nash-fibrosis-mouse / pegbelfermin / sc,yes
 metabolic-dysfunction-associated-steatohepatitis-fgf21-analogue-fgfr1c-klb-agonists,,obese-diabetic-cyno-monkey / efruxifermin / sc,yes
 metabolic-dysfunction-associated-steatohepatitis-fgf21-analogue-fgfr1c-klb-agonists,,obese-diabetic-mouse / pegbelfermin / sc,yes

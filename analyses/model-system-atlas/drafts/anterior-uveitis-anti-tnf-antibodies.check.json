@@ -154,6 +154,16 @@
    "checked_by": "CHECKER_BRIEF / models",
    "adjudicated_status": "same",
    "adjudication_note": "Retrodiction rule: Johnsen-Soriano 2010 (PMID 20482400, verified) is this system's retro; the 2017 entry is its first prospective test afterwards, scored as usual. Open rule question: do the 1993/1995 pre-patient failures keep it contra?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Both abstract-level. El-Shabrawi 2002 (PMID 12466181) quote verbatim. Johnsen-Soriano 2010 (PMID 20482400; Crossref online 2010-05-20): 'Both drugs ameliorated the histopathological score'. Model public 8 years after patients: retro, 2010, class (infliximab, adalimumab non-members).",
+   "checked_by": "CHECKER_BRIEF / models"
   }
  ],
  "missing": [

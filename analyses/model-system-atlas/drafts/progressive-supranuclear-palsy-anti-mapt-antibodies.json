@@ -128,12 +128,13 @@
     "magnitude_basis": null,
     "source_calls_it": null,
     "confidence": "medium",
-    "confidence_note": "Full text read (PMC6298197). The monkey and mouse data are cited there as 'Ahlijanian et al., manuscript in preparation' and are public only through this paper; an earlier congress abstract was not searched for.",
+    "confidence_note": "Full text read (PMC6298197). The monkey data are cited there as 'Ahlijanian et al., manuscript in preparation'. Dam 2021 author-accepted manuscript (UCL Discovery eprint 10134438, full text read by the adjudicator) cites an earlier congress report of the preclinical data (Czerkowicz, AAIC, July 2018; abstract not read), still 2018 and after the PSP patient CSF data shown at CTAD in December 2017.",
     "readout_tier": null,
     "note": "BIIB092 infused at 0.5-20 mg/kg in cynomolgus monkeys suppressed CSF N-terminal tau by over 90% at the top dose.",
     "short": "Monkey CSF N-terminal tau suppressed over 90%",
     "quote": "Maximum suppression of CSF N-terminal tau in cynomolgus monkeys occurred 24–48 hours after infusion, achieving >90% suppression with the highest dose group (20 mg/kg)",
-    "judgement": "Opens the monkey track at its first public description, which is the phase 1 paper itself. The same paper also describes IPN002 (murine analog) lowering N-terminal tau in ISF and CSF of tau-transgenic mice; the mouse line is not named, so the engagement prediction is kept on the monkey, where the product itself and the same CSF readout were used."
+    "judgement": "Opens the monkey track at its first public description, in 2018. Every comparison on this track was adjudicated a retrodiction, because patient CSF data on the same readout were public first (CTAD December 2017), so the track made no prospective prediction: untested_reason no_prediction, as on this tile's other retrodiction-only tracks. The same paper also describes IPN002 (murine analog) lowering N-terminal tau in ISF and CSF of tau-transgenic mice; the engagement prediction is kept on the monkey, where the product itself and the same CSF readout were used.",
+    "untested_reason": "no_prediction"
    },
    {
     "year": 2018,
@@ -172,10 +173,10 @@
     "note": "Single doses in healthy volunteers suppressed CSF unbound N-terminal tau 67-97% at day 29, as the monkey CSF data had shown.",
     "short": "CSF N-terminal tau suppressed in volunteers",
     "quote": "Serum BIIB092 concentrations increased in a dose-proportional manner and suppressed unbound cerebrospinal fluid N-terminal tau by 67%–97% at 28 days after dose, with doses of ≥210 mg producing persistent unbound N-terminal tau suppression over 12 weeks.",
-    "judgement": "The phase 1 paper sets monkey and human CSF suppression side by side in its introduction and discussion, so comparison_stated is true; healthy volunteers count for engagement. Model and human data became public together, so it is scored same, not retro. A checker applying the target-level rule strictly could call it a retrodiction against tilavonemab's 2017 PSP plasma-tau result (same target and action, public earlier, different readout)."
+    "judgement": "The phase 1 paper sets monkey and human CSF suppression side by side in its introduction and discussion, so comparison_stated is true; healthy volunteers count for engagement. Adjudicated retro: the monkey data were first public in 2018, after PSP patients' CSF unbound N-terminal tau was reported at CTAD in December 2017 (same drug, same readout) and after tilavonemab's 2017 PSP plasma-tau result. The draft status field keeps the drafter's call; the stored status is the verdict's."
    },
    {
-    "year": 2019,
+    "year": 2018,
     "status": "same",
     "model_id": "cyno-csf-nterminal-tau",
     "model": "Cynomolgus monkeys given IV BIIB092 (CSF unbound N-terminal tau)",
@@ -206,14 +207,14 @@
     "magnitude_basis": "CSF unbound N-terminal tau suppression (monkey >90% vs PSP patients 98%)",
     "source_calls_it": null,
     "confidence": "medium",
-    "confidence_note": "Dam 2021 read at abstract level (no PMC copy; Europe PMC and E-utilities rate-limited). The year 2019 rests on the phase 1b PSP paper (Boxer 2019, doi 10.1016/S1474-4422(19)30139-5), whose abstract does not give the CSF figures and whose full text was not read; Sopko 2020's abstract confirms '>90% target engagement observed in the CSF of some clinical trial dosing cohorts' was public by 2020. If Boxer 2019 does not report CSF tau, the year is 2021.",
+    "confidence_note": "Dam 2021 abstract (PMID 34385707) holds the quote; its author-accepted manuscript (UCL Discovery eprint 10134438) was read in full by the adjudicator and says the phase 1b PSP study 'reduced CSF unbound N-terminal tau by an average of 90% at all doses'. Those phase 1b data were first public at CTAD in December 2017 (Alzforum gosuranemab page: reductions averaged 90-96 percent after 29 days) and published in Boxer 2019 (doi 10.1016/S1474-4422(19)30139-5), whose abstract gives no CSF figures and whose full text is closed. Year 2018 is the monkey side, the later of the two.",
     "readout_tier": "direct",
     "strengthens": true,
-    "note": "In PASSPORT, PSP patients' CSF unbound N-terminal tau fell 98% on gosuranemab; phase 1b PSP data were public in 2019.",
+    "note": "In PASSPORT, PSP patients' CSF unbound N-terminal tau fell 98% on gosuranemab; phase 1b PSP CSF data were first public at CTAD in December 2017, before the monkey data.",
     "short": "CSF N-terminal tau fell 98% in PSP",
     "reason": "CSF N-terminal tau suppressed as in monkeys",
     "quote": "Unbound N-terminal tau in cerebrospinal fluid decreased by 98% with gosuranemab and increased by 11% with placebo (P < 0.0001).",
-    "judgement": "Strengthening entry in the tile's own patients; paired by me (the Dam abstract does not cite the monkey data). Status rests on the phase 2 result, the year on the earliest PSP-patient CSF report."
+    "judgement": "Strengthening entry in the tile's own patients; paired by the drafter (the Dam abstract does not cite the monkey data; the accepted manuscript does). Adjudicated retro, year 2018: PSP-patient CSF suppression was public before the monkey data, and the pairing dates at the later side. The draft status field keeps the drafter's call."
    },
    {
     "year": 2020,
@@ -253,7 +254,7 @@
     "short": "Ex-vivo patient-CSF depletion assay",
     "untested_reason": "unsettled",
     "quote": "Binding experiments showed that gosuranemab exhibited high affinity for tau monomer, tau fibrils, and insoluble tau from different tauopathies.",
-    "judgement": "Opens the sponsor's ex-vivo track at first publication (epub 2020-09-28), same model_id and description as the sibling Alzheimer tile. Whether the 'pathological human brain homogenates' used for seeding included PSP brain is not stated in the abstract, so no efficacy entry is scored on this track for PSP."
+    "judgement": "Opens the sponsor's ex-vivo track at first publication (epub 2020-09-28), same model_id and description as the sibling Alzheimer tile. The abstract says only 'pathological human brain homogenates'; the accepted manuscript of Dam 2021 says the antibody 'immunodepletes seeding competent tau from PSP and AD brain homogenates', and the efficacy cell scores that on this track."
    },
    {
     "year": 2020,
@@ -409,7 +410,7 @@
     "magnitude_basis": null,
     "source_calls_it": null,
     "confidence": "medium",
-    "confidence_note": "Abstract read for 2013; Yanamandra 2015 (doi 10.1002/acn3.176) full text read; West 2017 (doi 10.14283/jpad.2017.36) at abstract level only.",
+    "confidence_note": "Abstract read for 2013; Yanamandra 2015 (doi 10.1002/acn3.176) full text read; West 2017 (doi 10.14283/jpad.2017.36) at abstract level only by drafter, checker and adjudicator (closed access, no repository copy per OpenAlex); the abstract states no preclinical dose rationale.",
     "blocked_by": null,
     "margin_stated": null,
     "note": "Mice got HJ8.5 by ventricular infusion, later 10-50 mg/kg weekly i.p.; no human exposure target or margin was stated.",
@@ -417,7 +418,7 @@
     "reason": "Model stated no human dose target",
     "quote": "We infused three effective antibodies or controls into the lateral ventricle of P301S mice for 3 months.",
     "untested_reason": "no_prediction",
-    "judgement": "Yanamandra 2015 reports that 50 mg/kg i.p. gave about 1 ug/mL antibody in mouse CSF and cut insoluble tau, but states no human exposure, occupancy or regimen target. Patients later got 2.5-50 mg/kg single doses (West 2017) and 2000 or 4000 mg monthly (Hoglinger 2021); matching those to the mouse mg/kg would be my arithmetic, which the brief excludes. West 2017's full text may state a preclinical dose rationale; not read."
+    "judgement": "Yanamandra 2015 reports that 50 mg/kg i.p. gave about 1 ug/mL antibody in mouse CSF and cut insoluble tau, but states no human exposure, occupancy or regimen target. Patients later got 2.5-50 mg/kg single doses (West 2017) and 2000 or 4000 mg monthly (Hoglinger 2021); matching those to the mouse mg/kg would be my arithmetic, which the brief excludes. West 2017's abstract states none; its full text could not be read."
    },
    {
     "year": 2018,
@@ -554,7 +555,7 @@
     "judgement": "Paired by me: the abstract does not put the mouse data beside the trial. Primary endpoint PSPRS total score at week 52 (registry confirmed): difference vs placebo 0.0 (2000 mg) and 1.0 (4000 mg), stopped at the second futility interim."
    },
    {
-    "year": 2018,
+    "year": 2013,
     "status": "untested",
     "model_id": "tau-tg-mice-p301",
     "model": "P301L/P301S tau-transgenic mice (JNPL3, P301S, P301L, rTg4510)",
@@ -585,14 +586,14 @@
     "magnitude_basis": null,
     "source_calls_it": null,
     "confidence": "low",
-    "confidence_note": "Full text read (PMC6298197). The mouse efficacy data are cited as 'manuscript in preparation' and the line is described only as 'tau transgenic mice displaying age-related tau hyperphosphorylation, aggregation, neurofibrillary tangle formation, and motor deficits'; placing them on the P301 mouse system is my inference (the sibling Alzheimer tile does the same).",
+    "confidence_note": "Full text read (PMC6298197); the paper cites the mouse data as 'manuscript in preparation' and does not name the line. Year 2013 is the first public report: iPierian presented in-vivo efficacy of a mouse formulation of IPN007 in the P301L tauopathy mouse at the Society for Neuroscience meeting (press release 13 November 2013, seen through search excerpts; BioCentury 25 November 2013, read: 'a mouse formulation of IPN007 for 6 months inhibited global disease progression'). Dam 2021 author-accepted manuscript (UCL Discovery eprint 10134438, full text read by the adjudicator) names rTg4510 for the IPN002 CSF and ISF work. Alzforum's 30 November 2012 report says only that mouse studies were starting. Bright 2015 read at abstract level.",
     "endpoint_role": null,
     "outcome_tested": null,
     "patient_trials": [],
-    "note": "IPN002, gosuranemab's murine analog, lowered N-terminal tau and improved pathology and function in tau-transgenic mice, as described in the phase 1 paper.",
+    "note": "IPN002, gosuranemab's murine analog, lowered N-terminal tau and improved pathology and function in tau-transgenic mice; first reported by the sponsor at a congress in November 2013, described in the phase 1 paper in 2018.",
     "short": "IPN002 improves tau-transgenic mice",
     "quote": "In transgenic mouse models of tauopathy, weekly doses of IPN002 (the murine analog of BIIB092) reduced levels of N-terminal tau in the interstitial fluid and CSF as well as levels of amyloid β in the cerebral cortex",
-    "judgement": "Opens the gosuranemab track of the tau-transgenic mice at the first public description I found of IPN002's in-vivo efficacy ('treatment with IPN002 also improved histopathological, biochemical, and functional measures'). Bright 2015 (eTau, Abeta readout) is the antibody lineage's earlier paper but predicts an Abeta change, which has no counterpart in PSP, so it gets no track here."
+    "judgement": "Opens the gosuranemab track of the tau-transgenic mice at the first public report of the antibody's in-vivo efficacy, the sponsor's November 2013 congress report in P301L mice; the published description quoted here followed in 2018 ('treatment with IPN002 also improved histopathological, biochemical, and functional measures'). Bright 2015 (eTau, Abeta readout) is the antibody lineage's earlier paper but predicts an Abeta change, which has no counterpart in PSP, so it gets no track here."
    },
    {
     "year": 2019,
@@ -641,7 +642,7 @@
     "short": "Mouse benefit; PASSPORT missed PSPRS",
     "reason": "Mice improved; PSP patients did not",
     "quote": "This well-powered study suggests that N-terminal tau neutralization does not translate into clinical efficacy.",
-    "judgement": "Paired by me (comparison_stated false). The registry lists PSPRS change at week 52 as primary, alongside safety. The model side is a murine analog described second-hand, hence medium confidence despite an unambiguous trial result."
+    "judgement": "Paired by me (comparison_stated false). The registry lists PSPRS change at week 52 as primary, alongside safety. The model side is a murine analog described second-hand, hence medium confidence despite an unambiguous trial result. The accepted manuscript of Dam 2021 itself says the tau strain may diverge 'in the preclinical tau transgenic mouse models (in which gosuranemab demonstrated an effect)' from that of PSP patients."
    },
    {
     "year": 2023,
@@ -949,7 +950,7 @@
     "note": "Antibody B, built from tilavonemab's V-region, neutralized human AD-brain tau seeds by 74% and only at high concentrations; no PSP trial had read out.",
     "short": "HJ8.5 V-region weak on human seeds",
     "quote": "While antibody A was essentially inactive in this assay, antibody B did show activity against AD Tau, but only at high concentrations.",
-    "judgement": "Opens the tilavonemab track of the human-seed assay in August 2018, before either PSP phase 2 result (July and December 2019), so prospective.",
+    "judgement": "Opens the tilavonemab track of the human-seed assay in September 2018 (epub 2018-09-20), before either PSP phase 2 result (July and December 2019), so prospective.",
     "model_id": "ad-tau-seeding-assay",
     "model": "Human AD-brain PHF-tau seeding assay (HEK293 P301S-tau biosensor cells)",
     "model_kind": "ex_vivo",
@@ -998,12 +999,14 @@
     "short": "Weak human-seed blocker failed in PSP",
     "reason": "Weak seed blocker; no PSPRS effect",
     "quote": "No beneficial treatment effects were recorded.",
-    "judgement": "Scored on this tile although the members' V-regions met AD seeds only: the paper builds a PSP-seed version of the same assay and sets its antibody against 'several of the antibodies currently in clinical development'. The other reading is untested (no_prediction for PSP tau); a checker may prefer it. No member cleared a bar in the assay, so same with direction_only, not neg. Partial neutralization makes the call partial.",
+    "judgement": "Adjudicated untested (no_prediction): the member antibodies' V-regions met AD-brain seeds only, and Courade ran PSP-brain seeds with its own antibody D alone, so the assay stated nothing about tilavonemab on PSP tau and no source ties the AD-seed result to PSP patients. The drafter scored it same at low confidence because the paper builds a PSP-seed version of the assay and sets its antibody against 'several of the antibodies currently in clinical development'. The draft status field keeps the drafter's call; the stored status is the verdict's.",
     "model_id": "ad-tau-seeding-assay",
     "model": "Human AD-brain PHF-tau seeding assay (HEK293 P301S-tau biosensor cells)",
     "model_kind": "ex_vivo",
     "prediction_level": "class",
-    "model_first_use_year": 2018
+    "model_first_use_year": 2018,
+    "untested_reason": "no_prediction",
+    "strengthens": true
    },
    {
     "retrodiction": false,
@@ -1039,7 +1042,7 @@
     "note": "Antibody A, built from gosuranemab's V-region, did not neutralize human AD-brain tau seeds at any concentration tested; no PSP trial had read out.",
     "short": "Gosuranemab V-region inactive on human seeds",
     "quote": "Generally, Tau antibodies binding the N- (antibodies A and B) or C-termini (antibody E) do not efficiently neutralize Tau seeds from Alzheimer's disease.",
-    "judgement": "Opens the gosuranemab track of the human-seed assay in August 2018, before PASSPORT read out in December 2019, so prospective.",
+    "judgement": "Opens the gosuranemab track of the human-seed assay in September 2018 (epub 2018-09-20), before PASSPORT read out in December 2019, so prospective.",
     "model_id": "ad-tau-seeding-assay",
     "model": "Human AD-brain PHF-tau seeding assay (HEK293 P301S-tau biosensor cells)",
     "model_kind": "ex_vivo",
@@ -1088,12 +1091,102 @@
     "short": "Inactive on human seeds; PASSPORT missed",
     "reason": "Inactive on seeds; no PSPRS effect",
     "quote": "This well-powered study suggests that N-terminal tau neutralization does not translate into clinical efficacy.",
-    "judgement": "Scored on this tile although the members' V-regions met AD seeds only: the paper builds a PSP-seed version of the same assay and sets its antibody against 'several of the antibodies currently in clinical development'. The other reading is untested (no_prediction for PSP tau); a checker may prefer it. No member cleared a bar in the assay, so same with direction_only, not neg.",
+    "judgement": "Adjudicated untested (no_prediction): the member antibodies' V-regions met AD-brain seeds only, and Courade ran PSP-brain seeds with its own antibody D alone, so the assay stated nothing about gosuranemab on PSP tau and no source ties the AD-seed result to PSP patients. The drafter scored it same at low confidence because the paper builds a PSP-seed version of the assay and sets its antibody against 'several of the antibodies currently in clinical development'. The draft status field keeps the drafter's call; the stored status is the verdict's.",
     "model_id": "ad-tau-seeding-assay",
     "model": "Human AD-brain PHF-tau seeding assay (HEK293 P301S-tau biosensor cells)",
     "model_kind": "ex_vivo",
     "prediction_level": "class",
-    "model_first_use_year": 2018
+    "model_first_use_year": 2018,
+    "untested_reason": "no_prediction",
+    "strengthens": true
+   },
+   {
+    "year": 2020,
+    "status": "untested",
+    "model_id": "ad-lysate-immunodepletion-gosuranemab",
+    "model": "Gosuranemab immunodepletion of AD/PSP brain homogenate, mouse ISF and patient CSF (biosensor cells, primary neurons)",
+    "model_kind": "ex_vivo",
+    "model_first_use_year": 2020,
+    "prediction_level": "class",
+    "drug": "gosuranemab",
+    "route": "iv",
+    "population": "Possible or probable PSP, clinically diagnosed",
+    "population_group": "unselected",
+    "combination_with": null,
+    "src": "https://doi.org/10.1016/j.nbd.2020.105120",
+    "srcLabel": "Sopko 2020",
+    "epub_year": 2020,
+    "print_year": 2020,
+    "registry_date": null,
+    "subjects": null,
+    "comparison_stated": false,
+    "source_tier": 1,
+    "model_src": null,
+    "model_src_tier": null,
+    "trial_unreported": false,
+    "patient_signal_reversed": false,
+    "model_filed": null,
+    "product_in_model": true,
+    "retrodiction": false,
+    "magnitude": null,
+    "magnitude_basis": null,
+    "source_calls_it": null,
+    "confidence": "medium",
+    "confidence_note": "Sopko 2020 at abstract level (PMID 32991997; ScienceDirect refused automated reads, no PMC copy). Dam 2021 author-accepted manuscript (UCL Discovery eprint 10134438, full text read by the adjudicator) attributes the seeding work to a congress talk (Golonzhka, AD/PD, March 2019; abstract not found): if that talk showed the PSP-homogenate result, the track opened in 2019, before PASSPORT read out.",
+    "note": "Depleting pathological human brain homogenates with gosuranemab cut tau aggregation in biosensor cells; published after PASSPORT had failed.",
+    "short": "Ex-vivo seed depletion assay",
+    "untested_reason": "no_prediction",
+    "quote": "Immunodepletion of pathological human brain homogenates and transgenic mouse interstitial fluid (ISF) with gosuranemab resulted in reduced tau aggregation in tau biosensor cells.",
+    "judgement": "Opens the efficacy side of the sponsor's ex-vivo track at first publication (epub 2020-09-28), nine months after PASSPORT missed its primary endpoint; the comparison that follows is a retrodiction, so the track made no prospective prediction (no_prediction, as on this tile's other retrodiction-only tracks)."
+   },
+   {
+    "year": 2020,
+    "status": "contra",
+    "model_id": "ad-lysate-immunodepletion-gosuranemab",
+    "model": "Gosuranemab immunodepletion of AD/PSP brain homogenate, mouse ISF and patient CSF (biosensor cells, primary neurons)",
+    "model_kind": "ex_vivo",
+    "model_first_use_year": 2020,
+    "prediction_level": "class",
+    "drug": "gosuranemab",
+    "route": "iv",
+    "population": "Possible or probable PSP, clinically diagnosed",
+    "population_group": "unselected",
+    "combination_with": null,
+    "src": "https://doi.org/10.1038/s41591-021-01455-x",
+    "srcLabel": "Dam 2021",
+    "epub_year": 2021,
+    "print_year": 2021,
+    "registry_date": "2020-12-21",
+    "subjects": "patients",
+    "comparison_stated": false,
+    "source_tier": 1,
+    "model_src": "https://doi.org/10.1016/j.nbd.2020.105120",
+    "model_src_tier": 1,
+    "trial_unreported": false,
+    "patient_signal_reversed": false,
+    "model_filed": null,
+    "product_in_model": true,
+    "retrodiction": true,
+    "magnitude": "direction_only",
+    "magnitude_basis": "direction of seeding change in biosensor cells vs PSPRS change in patients",
+    "source_calls_it": null,
+    "confidence": "low",
+    "confidence_note": "Paired comparison. Patient side: Dam 2021 abstract (PMID 34385707) and its author-accepted manuscript (UCL Discovery eprint 10134438), read in full; the published version of record was not read. Model side: Sopko 2020 at abstract level, which says 'pathological human brain homogenates'; that these included PSP brain rests on the Dam manuscript ('BIIB092 immunodepletes seeding competent tau from PSP and AD brain homogenates'). Year 2020 is Sopko's online date (2020-09-28); PASSPORT's miss was announced 13 December 2019 (Alzforum) and its registry results posted 2020-12-21. A March 2019 congress talk cited in the Dam manuscript may have shown the result earlier (abstract not found); the status would be contra either way, the year 2019 and retrodiction false.",
+    "endpoint_role": "primary",
+    "outcome_tested": null,
+    "patient_trials": [
+     {
+      "nct": "NCT03068468",
+      "registry_date": "2020-12-21",
+      "doi": "10.1038/s41591-021-01455-x",
+      "quote": "Efficacy was not demonstrated on adjusted mean change of PSP Rating Scale score at week 52 between gosuranemab and placebo (10.4 versus 10.6, P = 0.85, primary endpoint)"
+     }
+    ],
+    "note": "Gosuranemab depleted seeding-competent tau from PSP and AD brain homogenates ex vivo; gosuranemab had not changed PSPRS at week 52 in 486 PSP patients (10.4 vs 10.6).",
+    "short": "Seed depletion ex vivo; PASSPORT had missed",
+    "reason": "Assay showed seeding blocked; PSP patients did not benefit",
+    "quote": "This well-powered study suggests that N-terminal tau neutralization does not translate into clinical efficacy.",
+    "judgement": "Retrodiction by date: the assay was first published in September 2020, after PASSPORT missed its primary endpoint in December 2019, and it did not reproduce that failure, so contra, not retro. Paired by the adjudicator; primary endpoint PSPRS change at week 52."
    }
   ],
   "safety": [
@@ -1129,7 +1222,7 @@
     "magnitude_basis": null,
     "source_calls_it": null,
     "confidence": "low",
-    "confidence_note": "Abstract of Yanamandra 2013 and full text of Yanamandra 2015 searched for tolerability or toxicity statements; none found. West 2017 (preclinical and phase 1 summary) read at abstract level only and may describe toxicology.",
+    "confidence_note": "Abstract of Yanamandra 2013 and full text of Yanamandra 2015 searched for tolerability or toxicity statements; none found. West 2017 (preclinical and phase 1 summary) read at abstract level only (closed access); its abstract reports phase 1 safety in patients and no animal toxicology.",
     "imported_from": null,
     "note": "The mouse efficacy papers read make no tolerability statement; toxicology is unpublished. Patients' adverse events matched placebo.",
     "short": "No model safety prediction published",

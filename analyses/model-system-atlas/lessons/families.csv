@@ -50,6 +50,16 @@ asthma-ptgdr2-antagonists,efficacy,,human-allergen-challenge-lar,human_challenge
 atopic-eczema-anti-il33-antibodies,efficacy,,hdm-skin-challenge-ad-patients,human_challenge,allergen_challenge_human,rule,contra,yes,House-dust-mite skin challenge in AD patients (single-dose etokimab)
 atopic-eczema-anti-il33-antibodies,engagement,,hdm-skin-challenge-ad-patients,human_challenge,allergen_challenge_human,rule,same,yes,House-dust-mite skin challenge in AD patients (single-dose etokimab)
 alzheimer-disease-bace1-inhibitors,safety,,wt-mouse-chronic-bace1i-synaptic,animal,behaviour_cns_model,rule,same,safety,"Wild-type mice chronically dosed with BACE1 inhibitors (spines, LTP, behaviour)"
+alzheimer-disease-chrna7-agonists,dose,,abt126-rodent-monkey-cognition-battery,animal,behaviour_cns_model,rule,same,yes,"Rodent and monkey cognition assays run for ABT-126 (social recognition, consolidation, inhibitory avoidance, working memory)"
+alzheimer-disease-chrna7-agonists,dose,,rodent-object-recognition,animal,behaviour_cns_model,rule,retro,yes,Rodent object recognition task (natural forgetting or drug-induced deficit)
+alzheimer-disease-chrna7-agonists,dose,,rodent-object-recognition,animal,behaviour_cns_model,rule,untested,yes,Rodent object recognition task (natural forgetting or drug-induced deficit)
+alzheimer-disease-chrna7-agonists,efficacy,,5xfad-hippocampal-theta,animal,behaviour_cns_model,rule,retro,yes,"5xFAD amyloid mice, brainstem-stimulation-elicited hippocampal theta and gamma oscillations"
+alzheimer-disease-chrna7-agonists,efficacy,,abt126-rodent-monkey-cognition-battery,animal,behaviour_cns_model,rule,contra,yes,"Rodent and monkey cognition assays run for ABT-126 (social recognition, consolidation, inhibitory avoidance, working memory)"
+alzheimer-disease-chrna7-agonists,efficacy,,aged-rhesus-dmtp,animal,behaviour_cns_model,rule,retro,yes,"Aged cognitively impaired rhesus monkeys, delayed match-to-position task"
+alzheimer-disease-chrna7-agonists,efficacy,,cyno-scopolamine-vspal,animal,behaviour_cns_model,rule,retro,yes,"Scopolamine-impaired cynomolgus monkeys, visuo-spatial paired associates learning"
+alzheimer-disease-chrna7-agonists,efficacy,,rat-scopolamine-phmri,animal,behaviour_cns_model,rule,retro,yes,Scopolamine-provoked pharmacological MRI in rodents (BOLD response)
+alzheimer-disease-chrna7-agonists,efficacy,,rodent-object-recognition,animal,behaviour_cns_model,rule,same,yes,Rodent object recognition task (natural forgetting or drug-induced deficit)
+alzheimer-disease-chrna7-agonists,efficacy,,rodent-object-recognition,animal,behaviour_cns_model,rule,untested,yes,Rodent object recognition task (natural forgetting or drug-induced deficit)
 alzheimer-disease-hrh3-antagonists,dose,,rodent-cognition-battery,animal,behaviour_cns_model,rule,same,yes,"Rodent procognitive battery with exposure-response and ex-vivo H3 occupancy (rat inhibitory avoidance, social recognition, water maze; rat/mouse object recognition with scopolamine or Abeta25-35 deficits)"
 alzheimer-disease-hrh3-antagonists,efficacy,,rodent-cognition-battery,animal,behaviour_cns_model,rule,contra,yes,"Rodent procognitive battery with exposure-response and ex-vivo H3 occupancy (rat inhibitory avoidance, social recognition, water maze; rat/mouse object recognition with scopolamine or Abeta25-35 deficits)"
 alzheimer-disease-hrh3-antagonists,efficacy,,rodent-cognition-battery,animal,behaviour_cns_model,rule,contra,yes,"Rodent procognitive battery with exposure-response and ex-vivo H3 occupancy (rat inhibitory avoidance, social recognition, water maze; rat/mouse object recognition with scopolamine or Abeta25-35 deficits)"
@@ -123,8 +133,12 @@ acute-myeloid-leukemia-flt3-inhibitors,efficacy,,flt3-itd-ba-f3-resistance-scree
 acute-myeloid-leukemia-flt3-inhibitors,efficacy,,flt3-itd-ba-f3-resistance-screen,ex_vivo,cell_line_assay,rule,retro,yes,Ba/F3 FLT3-ITD saturation mutagenesis resistance screen (in vitro)
 acute-myeloid-leukemia-flt3-inhibitors,efficacy,,flt3-tkd-d835y-ba-f3-gilteritinib,ex_vivo,cell_line_assay,rule,untested,yes,Ba/F3 cells expressing FLT3-D835Y (TKD) treated with gilteritinib (in vitro)
 alzheimer-disease-anti-mapt-antibodies,efficacy,,p301s-seed-biosensor-assay,ex_vivo,cell_line_assay,rule,contra,yes,P301S mouse-brain-lysate tau seeding biosensor assay (HEK293 FRET cells)
+alzheimer-disease-chrna7-agonists,safety,,alpha7-5ht3-selectivity-panel,ex_vivo,cell_line_assay,rule,untested,safety,In-vitro receptor selectivity panel (α7 versus 5-HT3 binding)
+alzheimer-disease-chrna7-agonists,safety,,alpha7-5ht3-selectivity-panel,ex_vivo,cell_line_assay,rule,retro,safety,In-vitro receptor selectivity panel (α7 versus 5-HT3 binding)
 b-cell-non-hodgkin-lymphoma-ms4a1-directed-depleters,efficacy,,mb-cart20-1-target-coculture,ex_vivo,cell_line_assay,rule,untested,yes,MB-CART20.1 product co-culture with CD20+ target cells
 b-cell-non-hodgkin-lymphoma-ms4a1-directed-depleters,engagement,,mb-cart20-1-target-coculture,ex_vivo,cell_line_assay,rule,retro,yes,MB-CART20.1 product co-culture with CD20+ target cells
+breast-cancer-akt1-akt2-akt3-inhibitors,efficacy,,tumour-cell-line-panel-pi3k-pten-status,ex_vivo,cell_line_assay,rule,contra,yes,Tumour cell-line panels (sensitivity by PIK3CA/PTEN status)
+breast-cancer-akt1-akt2-akt3-inhibitors,efficacy,,tumour-cell-line-panel-pi3k-pten-status,ex_vivo,cell_line_assay,rule,contra,yes,Tumour cell-line panels (sensitivity by PIK3CA/PTEN status)
 breast-cancer-cdk4-6-inhibitors,efficacy,,breast-cell-line-panel,ex_vivo,cell_line_assay,override,contra,yes,Human breast cancer cell-line panel (47 lines)
 breast-cancer-pi3k-mtor-inhibitors,efficacy,,bt474-nki-lapatinib-resistance,animal,cell_line_assay,rule,untested,yes,"NKI BT474 HER2+ breast cancer lines with PTEN knockdown or mutant PIK3CA conferring lapatinib resistance, treated with BEZ235"
 breast-cancer-pi3k-pan-inhibitors,efficacy,,bkm120-353-line-panel-genotype,animal,cell_line_assay,rule,untested,yes,"Cancer cell-line panel with genotype (353 lines, Novartis): PIK3CA-mutant lines preferentially inhibited by buparlisib"
@@ -222,6 +236,7 @@ malignant-pancreatic-neoplasm-map2k1-2-inhibitors,efficacy,,cell-line-panel-ras-
 malignant-pancreatic-neoplasm-map2k1-2-inhibitors,efficacy,,cell-line-panel-ras-genotype,ex_vivo,cell_line_assay,rule,contra,yes,"In-vitro cancer cell-line panel, RAS/BRAF genotype vs MEK-inhibitor sensitivity"
 mantle-cell-lymphoma-btk-inhibitors,efficacy,,mcl-buoyant-mass-smr-ex-vivo,ex_vivo,cell_line_assay,rule,retro,yes,Ex-vivo single-cell buoyant-mass response (suspended microchannel resonator) of primary MCL cells to acalabrutinib
 mantle-cell-lymphoma-cd19-directed-depleters,efficacy,cell therapy,kte-x19-invitro-coculture,ex_vivo,cell_line_assay,rule,retro,yes,"KTE-X19 CAR T cells co-cultured with CD19+ tumour cell lines in vitro (cytotoxicity, cytokine release, proliferation)"
+melanoma-map2k1-2-inhibitors,efficacy,,dabrafenib-resistant-braf-melanoma-clones,ex_vivo,cell_line_assay,rule,retro,yes,A375 and YUSIT1 BRAF V600 melanoma clones with acquired dabrafenib resistance (NRAS or MEK1 mutations)
 migraine-disorder-cgrp-receptor-antagonists,safety,,rat-hepatopac-crm,ex_vivo,cell_line_assay,override,retro,safety,"Rat HepatoPac micropatterned hepatocyte co-culture, reactive-metabolite transcriptional response"
 non-small-cell-lung-carcinoma-anti-igf1r-antibodies,efficacy,,r1507-nsclc-cell-line-panel,ex_vivo,cell_line_assay,rule,contra,yes,22-line NSCLC cell panel treated with R1507 (total IGF-1R as response marker)
 non-small-cell-lung-carcinoma-hsp90aa1-hsp90ab1-inhibitors,efficacy,,egfr-ex20ins-cell-models,ex_vivo,cell_line_assay,rule,retro,yes,EGFR exon 20 insertion cell models (Ba/F3 and NSCLC lines)
@@ -278,6 +293,7 @@ asthma-ptgdr2-antagonists,engagement,,human-eos-th2-dp2-assays,ex_vivo,donor_pri
 atopic-eczema-anti-il33-antibodies,engagement,,etokimab-neutrophil-migration-ex-vivo,ex_vivo,donor_primary_human,rule,retro,yes,In-vitro neutrophil migration to skin interstitial fluid (etokimab)
 atopic-eczema-pde4-inhibitors,efficacy,small molecule,human-skin-explant-dofm-camp,ex_vivo,donor_primary_human,override,contra,yes,Human skin explants: dermal open-flow microperfusion with tissue cAMP
 atopic-eczema-pde4-inhibitors,engagement,small molecule,pbmc-cytokine-release,ex_vivo,donor_primary_human,rule,same,yes,Stimulated human blood cells (PBMC cytokine release)
+breast-cancer-akt1-akt2-akt3-inhibitors,engagement,,akt-activated-cancer-cells-pakt-api2,ex_vivo,donor_primary_human,rule,same,yes,"Human cancer cells with activated AKT, in culture (AKT phosphorylation under API-2/triciribine)"
 breast-cancer-cdk4-6-inhibitors,safety,,human-bm-mononuclear-invitro,ex_vivo,donor_primary_human,rule,retro,safety,Human bone marrow mononuclear cells in vitro
 breast-cancer-esr1-degrader,dose,,epiintestinal-human-gut-3d,ex_vivo,donor_primary_human,rule,retro,yes,EpiIntestinal human primary intestinal 3D microtissue with PBPK (transporter DDI prediction)
 chronic-hepatitis-b-virus-infection-hbsag-release-nap-inhibitors,engagement,,heparg-phh-hbv-entry,ex_vivo,donor_primary_human,rule,contra,yes,HBV-infected HepaRG cells and primary human hepatocytes (NAP at or after inoculation)
@@ -306,6 +322,7 @@ chronic-obstructive-pulmonary-disease-mapk14-inhibitors,safety,,az-human-cell-lp
 colorectal-cancer-anti-pdcd1-antibodies,engagement,,human-t-cell-pd1-binding,ex_vivo,donor_primary_human,rule,retro,yes,Activated human T cells in vitro (PD-1 binding and ligand blockade)
 colorectal-cancer-anti-pdcd1-antibodies,engagement,,shr1210-pd1-binding-blockade-in-vitro,ex_vivo,donor_primary_human,rule,retro,yes,Human PD-1 on transfected human cells in vitro (binding and PD-1/PD-L1 blockade by camrelizumab's variable domains)
 colorectal-cancer-anti-pdcd1-antibodies,safety,,shr1210-human-receptor-offtarget-vegfr2,ex_vivo,donor_primary_human,rule,same,safety,Human receptor proteome binding screen and VEGFR2 signalling assay in human cells (off-target activity of camrelizumab's variable domains)
+colorectal-cancer-map2k1-2-inhibitors,engagement,,cancer-cell-lines-perk,ex_vivo,donor_primary_human,rule,retro,yes,Human cancer cell lines (ERK phosphorylation)
 diffuse-large-b-cell-lymphoma-cd19-directed-depleters,efficacy,,lonca-lymphoma-cell-line-cd19-panel,ex_vivo,donor_primary_human,rule,retro,yes,"Human lymphoma cell-line panel with graded CD19 expression, in vitro loncastuximab cytotoxicity"
 diffuse-large-b-cell-lymphoma-ms4a1-directed-depleters,dose,antibody,human-pbmc-cytokine-ec20,ex_vivo,donor_primary_human,rule,untested,yes,Human PBMC cytokine-release assay (EC20 starting dose)
 follicular-lymphoma-ms4a1-directed-depleters,safety,,human-whole-blood-cytokine-release-assay,ex_vivo,donor_primary_human,rule,retro,safety,Soluble-format human whole-blood cytokine release assay (epcoritamab)
@@ -1155,6 +1172,7 @@ asthma-anti-il13-antibodies,engagement,,hbe-il13-signature,ex_vivo,patient_mater
 asthma-anti-il13-antibodies,engagement,,hbe-il13-signature,ex_vivo,patient_material_ex_vivo,rule,same,yes,IL-13-stimulated bronchial epithelial cells and patient brushings (periostin signature)
 asthma-anti-il13-antibodies,engagement,,hbe-il13-signature,ex_vivo,patient_material_ex_vivo,rule,same,yes,IL-13-stimulated bronchial epithelial cells and patient brushings (periostin signature)
 atopic-eczema-hrh4-antagonists,engagement,,h4-ad-patient-keratinocytes,ex_vivo,patient_material_ex_vivo,rule,untested,yes,"Atopic-dermatitis-patient outer-root-sheath keratinocytes, H4R-driven proliferation blocked by JNJ 7777120"
+breast-cancer-akt1-akt2-akt3-inhibitors,efficacy,,akt1-e17k-breast-explant-monotherapy,animal,patient_material_ex_vivo,rule,same,yes,AKT1 E17K-mutant breast cancer explant models in mice (AKT inhibitor alone)
 breast-cancer-parp1-2-inhibitors,efficacy,,ispy2-trained-tnbc-organoids,ex_vivo,patient_material_ex_vivo,rule,retro,yes,Patient-derived TNBC organoids (n=14) tested for veliparib-cisplatin response against an I-SPY 2-trained classifier (PARPi7 plus lymphocyte signature)
 breast-cancer-pi3k-pan-inhibitors,efficacy,,breast-pdtx-pdtc-biobank,ex_vivo,patient_material_ex_vivo,rule,contra,yes,"Breast cancer patient-derived tumour xenograft (PDTX) biobank with short-term PDTX-derived tumour cell (PDTC) ex vivo drug screen (Cambridge; pictilisib ex vivo, buparlisib in vivo)"
 chronic-hepatitis-b-virus-infection-hbv-rna-antisense-sirna,engagement,,human-pbmc-innate-cytokine-in-vitro,ex_vivo,patient_material_ex_vivo,rule,retro,yes,Healthy-donor human PBMCs stimulated in vitro (innate cytokine and activation-marker induction)
@@ -1174,6 +1192,8 @@ colorectal-cancer-anti-egfr-antibodies,efficacy,,ga201-crc-patient-nk-exvivo-adc
 colorectal-cancer-anti-egfr-antibodies,engagement,,ga201-crc-patient-nk-exvivo-adcc,ex_vivo,patient_material_ex_vivo,rule,retro,yes,"Ex-vivo NK cells from mCRC patients before, during and after chemotherapy, GA201-induced ADCC against A431 (imgatuzumab)"
 colorectal-cancer-kdr-vegfr-inhibitors,efficacy,,crc-patient-spheroids,ex_vivo,patient_material_ex_vivo,rule,untested,yes,"Patient-derived mCRC spheroids, ex-vivo drug-sensitivity profiling (42-drug panel incl. tivozanib)"
 colorectal-cancer-kdr-vegfr-inhibitors,efficacy,,crc-vascularized-tumoroid-chip,ex_vivo,patient_material_ex_vivo,rule,untested,yes,"Vascularized colorectal tumoroid-on-a-chip (patient-derived, microfluidic)"
+colorectal-cancer-map2k1-2-inhibitors,efficacy,,crc-pdo-egfr-mek-vinorelbine,ex_vivo,patient_material_ex_vivo,rule,contra,yes,Colorectal cancer patient-derived organoids and organoid xenografts given EGFR/HER plus MEK inhibition with vinorelbine
+colorectal-cancer-map2k1-2-inhibitors,efficacy,,fap-crc-pdo-mek-alone,ex_vivo,patient_material_ex_vivo,rule,retro,yes,Colorectal tumour organoids from a familial adenomatous polyposis patient given a MEK inhibitor alone
 crohn-disease-anti-il23a-antibodies,efficacy,,cd-patient-lpmc-anti-tnf-refractory-exvivo,ex_vivo,patient_material_ex_vivo,rule,retro,yes,Crohn's patient mucosal organ cultures and lamina propria T cells from anti-TNF non-responders (anti-IL23p19 ex vivo)
 cystic-fibrosis-cftr-correctors,dose,,f508del-hbe-ussing,ex_vivo,patient_material_ex_vivo,rule,untested,yes,Patient F508del bronchial cells (Ussing chamber)
 cystic-fibrosis-cftr-correctors,efficacy,,cf-hne-isc,ex_vivo,patient_material_ex_vivo,rule,same,yes,Patient nasal epithelial cell cultures (Ussing chamber)
@@ -1328,6 +1348,7 @@ type-2-diabetes-mellitus-gipr-glp1r-agonists,engagement,,human-gipr-variant-carr
 type-2-diabetes-mellitus-gipr-glp1r-agonists,engagement,,human-gipr-variant-carriers,human_genetic,pharmacogenetic_stratification,rule,same,yes,"People carrying GIPR-locus variants (rs10423928: post-challenge glucose, insulin secretion, incretin effect)"
 type-2-diabetes-mellitus-glp1r-agonists,efficacy,,glp1r-ala316thr-genetics,human_genetic,pharmacogenetic_stratification,rule,retro,yes,GLP1R Ala316Thr carriers (human genetics)
 type-2-diabetes-mellitus-glp1r-agonists,safety,,glp1r-ala316thr-genetics,human_genetic,pharmacogenetic_stratification,rule,retro,safety,GLP1R Ala316Thr carriers (human genetics)
+alzheimer-disease-chrna7-agonists,efficacy,,human-scopolamine-challenge-elderly,human_challenge,pharmacological_challenge_human,rule,contra,no,Scopolamine challenge in healthy elderly volunteers (NeuroCart cognitive battery)
 alzheimer-disease-htr6-antagonists,efficacy,,hv-scopolamine-challenge,human_challenge,pharmacological_challenge_human,rule,untested,yes,"Healthy-volunteer scopolamine challenge (CogState battery, donepezil 10 mg positive control)"
 atopic-eczema-hrh4-antagonists,efficacy,,h4-human-histamine-itch-challenge,human_challenge,pharmacological_challenge_human,rule,contra,yes,"Human histamine-iontophoresis itch challenge in healthy volunteers, JNJ 39758979 600 mg"
 atopic-eczema-hrh4-antagonists,efficacy,,h4-human-histamine-itch-challenge,human_challenge,pharmacological_challenge_human,rule,untested,yes,"Human histamine-iontophoresis itch challenge in healthy volunteers, JNJ 39758979 600 mg"
@@ -1370,6 +1391,7 @@ acute-coronary-syndrome-apoa1-replacement-gene-therapy,efficacy,,rabbit-carotid-
 acute-coronary-syndrome-apoa1-replacement-gene-therapy,efficacy,,rabbit-csl112-efflux,animal,pkpd_occupancy_animal,rule,untested,yes,Rabbits infused with CSL112 (plasma efflux PD)
 acute-coronary-syndrome-apoa1-replacement-gene-therapy,engagement,,rabbit-csl112-efflux,animal,pkpd_occupancy_animal,rule,retro,yes,Rabbits infused with CSL112 (plasma efflux PD)
 alzheimer-disease-bace1-inhibitors,dose,,beagle-csf-pkpd,animal,pkpd_occupancy_animal,rule,untested,yes,Dog CSF Aβ PK/PD scaled to humans
+alzheimer-disease-chrna7-agonists,engagement,,rat-exvivo-bungarotoxin-binding,animal,pkpd_occupancy_animal,rule,untested,yes,Rat ex-vivo [3H]α-bungarotoxin brain binding (α7 occupancy)
 alzheimer-disease-hrh3-antagonists,engagement,,gsk239512-pig-pet,animal,pkpd_occupancy_animal,rule,retro,yes,Pig PET and in-vitro H3 affinity of GSK239512 (vs human [11C]GSK189254 PET)
 alzheimer-disease-htr6-antagonists,dose,,nhp-pet-5ht6-occupancy,animal,pkpd_occupancy_animal,rule,same,yes,Non-human primate PET 5-HT6 receptor occupancy ([11C]GSK215083)
 alzheimer-disease-htr6-antagonists,engagement,,nhp-pet-5ht6-occupancy,animal,pkpd_occupancy_animal,rule,same,yes,Non-human primate PET 5-HT6 receptor occupancy ([11C]GSK215083)
@@ -1536,6 +1558,7 @@ cervical-cancer-anti-pdcd1-antibodies,efficacy,,ct26-prolgolimab,animal,syngenei
 colorectal-cancer-anti-pdcd1-antibodies,dose,,mc38-c57bl6-anti-pd1-4h2,animal,syngeneic_tumour,rule,retro,yes,MC38 colon adenocarcinoma in C57BL/6 mice (anti-mouse PD-1 surrogate 4H2)
 colorectal-cancer-anti-pdcd1-antibodies,efficacy,,ct26-balbc-anti-pd1,animal,syngeneic_tumour,rule,contra,yes,CT26 colon carcinoma in BALB/c mice (anti-mouse PD-1 antibody)
 colorectal-cancer-anti-pdcd1-antibodies,efficacy,,mc38-c57bl6-anti-pd1-4h2,animal,syngeneic_tumour,rule,contra,yes,MC38 colon adenocarcinoma in C57BL/6 mice (anti-mouse PD-1 surrogate 4H2)
+colorectal-cancer-map2k1-2-inhibitors,efficacy,,syngeneic-mouse-mek-pdl1,animal,syngeneic_tumour,rule,contra,yes,Syngeneic tumour-bearing mice given a MEK inhibitor with anti-PD-L1
 extranodal-nasal-nk-t-cell-lymphoma-anti-pdcd1-antibodies,efficacy,,el4-syngeneic-mouse-rmp1-14,animal,syngeneic_tumour,rule,retro,yes,"EL4 murine T-cell lymphoma, syngeneic C57BL/6 mice, surrogate anti-mouse PD-1 (RMP1-14)"
 extranodal-nasal-nk-t-cell-lymphoma-anti-pdcd1-antibodies,efficacy,,el4-syngeneic-mouse-rmp1-14,animal,syngeneic_tumour,rule,retro,yes,"EL4 murine T-cell lymphoma, syngeneic C57BL/6 mice, surrogate anti-mouse PD-1 (RMP1-14)"
 follicular-lymphoma-cd19-directed-depleters,dose,,syngeneic-c3h-38c13-mcd19-car-mouse,animal,syngeneic_tumour,rule,untested,yes,Syngeneic anti-murine-CD19 CAR T cells vs 38c13 CD19+ lymphoma in C3H mice
@@ -1666,6 +1689,7 @@ atopic-eczema-anti-il33-antibodies,efficacy,,il33-il1rl1-human-genetics,human_ge
 atopic-eczema-anti-il33-antibodies,efficacy,,il33-il1rl1-human-genetics,human_genetic,target_lof_genetics,rule,contra,yes,IL1RL1 AD-GWAS locus and IL33 loss-of-function carriers
 atopic-eczema-anti-il33-antibodies,engagement,,il33-il1rl1-human-genetics,human_genetic,target_lof_genetics,rule,untested,yes,IL1RL1 AD-GWAS locus and IL33 loss-of-function carriers
 atopic-eczema-anti-il33-antibodies,engagement,,il33-il1rl1-human-genetics,human_genetic,target_lof_genetics,rule,same,yes,IL1RL1 AD-GWAS locus and IL33 loss-of-function carriers
+breast-cancer-akt1-akt2-akt3-inhibitors,safety,,akt2-loss-of-function-human-genetics,human_genetic,target_lof_genetics,rule,same,safety,People carrying a dominant-negative AKT2 mutation (severe insulin resistance and diabetes)
 crohn-disease-anti-il23a-antibodies,efficacy,,il23r-r381q-human-genetic,human_genetic,target_lof_genetics,rule,same,yes,"People carrying IL23R R381Q (loss-of-function, GWAS)"
 follicular-lymphoma-pik3cd-inhibitors,safety,,pik3cd-lof-human-genotype,human_genetic,target_lof_genetics,rule,retro,safety,People with loss-of-function PIK3CD genotypes (kinase-dead or null p110δ)
 gout-slc22a12-inhibitors,engagement,,slc22a12-lof-renal-hypouricemia,human_genetic,target_lof_genetics,rule,retro,yes,People with SLC22A12 loss-of-function (renal hypouricemia type 1)
@@ -1717,6 +1741,9 @@ hepatitis-c-virus-infection-hcv-ns5b-nucleotide-inhibitors,safety,,guineapig-rhe
 hepatocellular-carcinoma-kdr-vegfr-inhibitors,safety,,repeat-dose-tox-rodent-nonrodent,animal,tox_cv_safety_pharm,rule,same,safety,GLP repeat-dose toxicology and cardiovascular safety pharmacology in rodent plus dog or monkey
 hepatocellular-carcinoma-kdr-vegfr-inhibitors,safety,,repeat-dose-tox-rodent-nonrodent,animal,tox_cv_safety_pharm,rule,same,safety,GLP repeat-dose toxicology and cardiovascular safety pharmacology in rodent plus dog or monkey
 hepatocellular-carcinoma-kdr-vegfr-inhibitors,safety,,repeat-dose-tox-rodent-nonrodent,animal,tox_cv_safety_pharm,rule,untested,safety,GLP repeat-dose toxicology and cardiovascular safety pharmacology in rodent plus dog or monkey
+melanoma-map2k1-2-inhibitors,safety,,mouse-echocardiography-mek,animal,tox_cv_safety_pharm,override,retro,safety,CD-1 mice dosed orally for 3 weeks with echocardiography and heart histopathology (left-ventricular function)
+melanoma-map2k1-2-inhibitors,safety,,rabbit-ventricular-wedge,animal,tox_cv_safety_pharm,rule,same,safety,Isolated arterially perfused rabbit left-ventricular wedge preparation (QT interval and contractile force)
+melanoma-map2k1-2-inhibitors,safety,,rat-monkey-toxicology,animal,tox_cv_safety_pharm,rule,contra,safety,Rat and cynomolgus monkey repeat-dose toxicology with monkey telemetry (IND/NDA package)
 migraine-disorder-anti-calca-calcb-cgrp-ligand-antibodies,safety,,rat-monkey-cv-safety-pharm,animal,tox_cv_safety_pharm,rule,contra,safety,Rat chronic blood pressure and heart rate under anti-CGRP antibody; monkey safety pharmacology
 migraine-disorder-anti-calca-calcb-cgrp-ligand-antibodies,safety,,rat-monkey-cv-safety-pharm,animal,tox_cv_safety_pharm,rule,contra,safety,Rat chronic blood pressure and heart rate under anti-CGRP antibody; monkey safety pharmacology
 migraine-disorder-anti-calca-calcb-cgrp-ligand-antibodies,safety,,rat-monkey-cv-safety-pharm,animal,tox_cv_safety_pharm,rule,contra,safety,Rat chronic blood pressure and heart rate under anti-CGRP antibody; monkey safety pharmacology
@@ -1744,6 +1771,9 @@ age-related-macular-degeneration-anti-vegfa-antibodies,safety,antibody,brolucizu
 age-related-macular-degeneration-anti-vegfa-antibodies,safety,antibody,brolucizumab-rabbit-ivt,animal,tox_repeat_dose,rule,same,safety,NZW rabbit intravitreal TK/tolerability (brolucizumab)
 alzheimer-disease-anti-mapt-antibodies,safety,,nhp-pkpd,animal,tox_repeat_dose,rule,untested,safety,Cynomolgus monkeys and tau-transgenic mice (PK/PD; toxicology species unpublished)
 alzheimer-disease-bace1-inhibitors,safety,,ly2886721-nonclinical-tox,animal,tox_repeat_dose,rule,contra,safety,Nonclinical toxicology of LY2886721
+alzheimer-disease-chrna7-agonists,safety,,abt126-nonclinical-tox,animal,tox_repeat_dose,rule,untested,safety,ABT-126 nonclinical toxicology package (unpublished)
+alzheimer-disease-chrna7-agonists,safety,,abt126-rat-abuse-liability,animal,tox_repeat_dose,rule,untested,safety,"Rat abuse-liability assays (open field, drug discrimination, self-administration)"
+alzheimer-disease-chrna7-agonists,safety,,encenicline-nonclinical-tox,animal,tox_repeat_dose,rule,untested,safety,Encenicline nonclinical toxicology package (unpublished)
 alzheimer-disease-hrh3-antagonists,safety,,rat-safety-pharm-eeg,animal,tox_repeat_dose,rule,contra,safety,Rat safety pharmacology and sleep-wake EEG (with monkey toxicology for ABT-288)
 alzheimer-disease-hrh3-antagonists,safety,,rat-safety-pharm-eeg,animal,tox_repeat_dose,rule,same,safety,Rat safety pharmacology and sleep-wake EEG (with monkey toxicology for ABT-288)
 alzheimer-disease-htr6-antagonists,safety,,ind-tox-unpublished,animal,tox_repeat_dose,rule,untested,safety,"IND-enabling toxicology (species and findings unpublished; no NDA, so no FDA review)"
@@ -1755,6 +1785,7 @@ asthma-ptgdr2-antagonists,safety,,dp2-selectivity-tox,animal,tox_repeat_dose,rul
 atopic-eczema-hrh4-antagonists,safety,,h4-tox-rat-monkey,animal,tox_repeat_dose,rule,contra,safety,Rat 6-month and monkey 9-month toxicology
 atopic-eczema-pde4-inhibitors,dose,small molecule,minipig-dermal-tox,animal,tox_repeat_dose,rule,retro,yes,Minipig dermal toxicity (3- and 9-month)
 atopic-eczema-pde4-inhibitors,safety,small molecule,rabbit-skin-irritation,animal,tox_repeat_dose,rule,retro,safety,Rabbit primary skin irritation
+breast-cancer-akt1-akt2-akt3-inhibitors,safety,,capivasertib-rat-dog-repeat-dose-tox,animal,tox_repeat_dose,rule,contra,safety,Rat and dog repeat-dose toxicology of capivasertib
 breast-cancer-anti-igf1r-antibodies,safety,,cyno-toxicology-teprotumumab,animal,tox_repeat_dose,rule,contra,safety,Cynomolgus monkey repeat-dose toxicology (teprotumumab)
 breast-cancer-cdk4-6-inhibitors,safety,,rat-dog-gltox,animal,tox_repeat_dose,rule,contra,safety,Rat and dog repeat-dose toxicology
 breast-cancer-cdk4-6-inhibitors,safety,,rat-dog-gltox,animal,tox_repeat_dose,rule,same,safety,Rat and dog repeat-dose toxicology
@@ -1791,6 +1822,9 @@ colorectal-cancer-anti-egfr-antibodies,safety,,sym004-cyno-tox,animal,tox_repeat
 colorectal-cancer-anti-pdcd1-antibodies,safety,,cynomolgus-nivolumab-tox,animal,tox_repeat_dose,rule,contra,safety,Cynomolgus monkey repeat-dose toxicology of nivolumab
 colorectal-cancer-kdr-vegfr-inhibitors,dose,,tox-rodent-nonrodent,animal,tox_repeat_dose,rule,contra,yes,"Rat, dog and monkey toxicology and safety-pharmacology package"
 colorectal-cancer-kdr-vegfr-inhibitors,safety,,tox-rodent-nonrodent,animal,tox_repeat_dose,rule,contra,safety,"Rat, dog and monkey toxicology and safety-pharmacology package"
+colorectal-cancer-map2k1-2-inhibitors,safety,,binimetinib-rat-monkey-tox,animal,tox_repeat_dose,rule,retro,safety,Rat and cynomolgus monkey repeat-dose toxicology of binimetinib
+colorectal-cancer-map2k1-2-inhibitors,safety,,cobimetinib-rat-dog-tox,animal,tox_repeat_dose,rule,retro,safety,Rat and dog repeat-dose toxicology of cobimetinib
+colorectal-cancer-map2k1-2-inhibitors,safety,,pimasertib-nonclinical-tox,animal,tox_repeat_dose,rule,untested,safety,Nonclinical toxicology of pimasertib
 colorectal-cancer-vegfr-multikinase-inhibitors,dose,,crc-cellline-xenograft-mouse,animal,tox_repeat_dose,rule,same,yes,Human tumour cell-line xenografts in mice incl. colon carcinoma (ABT-869/linifanib)
 colorectal-cancer-vegfr-multikinase-inhibitors,efficacy,,crc-cellline-xenograft-mouse,animal,tox_repeat_dose,rule,same,yes,Human tumour cell-line xenografts in mice incl. colon carcinoma (ABT-869/linifanib)
 colorectal-cancer-vegfr-multikinase-inhibitors,efficacy,,crc-cellline-xenograft-mouse,animal,tox_repeat_dose,rule,contra,yes,Human tumour cell-line xenografts in mice incl. colon carcinoma (ABT-869/linifanib)
@@ -1924,6 +1958,7 @@ melanoma-anti-pdcd1-antibodies,engagement,,tori-cynomolgus-monkey,animal,tox_rep
 melanoma-anti-pdcd1-antibodies,safety,,tori-cynomolgus-monkey,animal,tox_repeat_dose,rule,contra,safety,Cynomolgus monkey (PD-1 occupancy and T-cell PD; 4- and 26-week GLP toxicology)
 melanoma-braf-inhibitors,safety,,rat-dog-toxicology,animal,tox_repeat_dose,rule,contra,safety,Rat and dog toxicology (IND package)
 melanoma-braf-inhibitors,safety,,rat-dog-toxicology,animal,tox_repeat_dose,rule,contra,safety,Rat and dog toxicology (IND package)
+melanoma-map2k1-2-inhibitors,safety,,rat-dog-toxicology,animal,tox_repeat_dose,rule,contra,safety,Rat and dog repeat-dose toxicology (IND/NDA package)
 metabolic-dysfunction-associated-steatohepatitis-fgf21-analogue-fgfr1c-klb-agonists,safety,,cyno-monkey-1yr-bone-tox,animal,tox_repeat_dose,rule,retro,safety,"Skeletally mature cynomolgus monkeys, 1-year pegbelfermin toxicology (bone)"
 metabolic-dysfunction-associated-steatohepatitis-fgf21-analogue-fgfr1c-klb-agonists,safety,,sd-rat-chronic-tox,animal,tox_repeat_dose,rule,retro,safety,"Sprague Dawley rats, 4- and 26-week efruxifermin toxicology"
 migraine-disorder-cgrp-receptor-antagonists,safety,,mk3207-glp-tox,animal,tox_repeat_dose,rule,contra,safety,"Rat, mouse, dog and monkey GLP toxicology (MK-3207)"
@@ -2115,6 +2150,14 @@ b-cell-non-hodgkin-lymphoma-ms4a1-directed-depleters,efficacy,,daudi-scid-dissem
 b-cell-non-hodgkin-lymphoma-ms4a1-directed-depleters,efficacy,,daudi-scid-disseminated-lymphoma,animal,xenograft_cell_line,rule,retro,yes,Disseminated Daudi lymphoma in SCID mice
 b-cell-non-hodgkin-lymphoma-ms4a1-directed-depleters,engagement,,daudi-scid-disseminated-lymphoma,animal,xenograft_cell_line,rule,untested,yes,Disseminated Daudi lymphoma in SCID mice
 b-cell-non-hodgkin-lymphoma-ms4a1-directed-depleters,safety,antibody,daudi-scid-disseminated-lymphoma,animal,xenograft_cell_line,rule,untested,safety,Disseminated Daudi lymphoma in SCID mice
+breast-cancer-akt1-akt2-akt3-inhibitors,dose,,mouse-xenograft-exposure-efficacy,animal,xenograft_cell_line,rule,same,yes,Mouse xenograft exposure–tumour growth inhibition relationship
+breast-cancer-akt1-akt2-akt3-inhibitors,dose,,mouse-xenograft-exposure-efficacy,animal,xenograft_cell_line,rule,same,yes,Mouse xenograft exposure–tumour growth inhibition relationship
+breast-cancer-akt1-akt2-akt3-inhibitors,efficacy,,akt-activated-xenograft-api2,animal,xenograft_cell_line,rule,untested,yes,Nude-mouse xenografts of human cancer cells with activated AKT (API-2/triciribine)
+breast-cancer-akt1-akt2-akt3-inhibitors,efficacy,,breast-xenograft-taxane-combination,animal,xenograft_cell_line,rule,contra,yes,Human tumour xenografts in mice (AKT inhibitor plus chemotherapy)
+breast-cancer-akt1-akt2-akt3-inhibitors,efficacy,,breast-xenograft-taxane-combination,animal,xenograft_cell_line,rule,contra,yes,Human tumour xenografts in mice (AKT inhibitor plus chemotherapy)
+breast-cancer-akt1-akt2-akt3-inhibitors,engagement,,tumour-xenograft-akt-substrate-pd,animal,xenograft_cell_line,rule,retro,yes,Human tumour xenografts in mice (PRAS40/GSK3β/S6 phosphorylation)
+breast-cancer-akt1-akt2-akt3-inhibitors,engagement,,tumour-xenograft-akt-substrate-pd,animal,xenograft_cell_line,rule,retro,yes,Human tumour xenografts in mice (PRAS40/GSK3β/S6 phosphorylation)
+breast-cancer-akt1-akt2-akt3-inhibitors,safety,,nude-mouse-blood-glucose,animal,xenograft_cell_line,rule,same,safety,Nude mice dosed orally with AKT inhibitor (blood glucose)
 breast-cancer-anti-igf1r-antibodies,dose,,mcf7-ac1-aromatase-xenograft,animal,xenograft_cell_line,rule,untested,yes,"MCF-7/AC-1 aromatase-expressing xenografts under letrozole (dalotuzumab, ridaforolimus)"
 breast-cancer-anti-igf1r-antibodies,dose,,mcf7-er-pos-xenograft,animal,xenograft_cell_line,rule,untested,yes,"ER+ MCF-7 breast xenografts in nude mice (IMC-A12, h7C10)"
 breast-cancer-anti-igf1r-antibodies,dose,,tamr-mcf7-igf1r-loss,animal,xenograft_cell_line,rule,untested,yes,Tamoxifen-resistant MCF-7L cells and tamoxifen-treated xenografts (dalotuzumab)
@@ -2233,6 +2276,13 @@ colorectal-cancer-kdr-vegfr-inhibitors,efficacy,,crc-xenograft-rodent,animal,xen
 colorectal-cancer-kdr-vegfr-inhibitors,efficacy,,crc-xenograft-rodent,animal,xenograft_cell_line,override,contra,yes,Human tumour cell-line xenografts in nude rodents (incl. VEGF-challenge pVEGFR2 readout)
 colorectal-cancer-kdr-vegfr-inhibitors,engagement,,crc-xenograft-rodent,animal,xenograft_cell_line,override,same,yes,Human tumour cell-line xenografts in nude rodents (incl. VEGF-challenge pVEGFR2 readout)
 colorectal-cancer-kdr-vegfr-inhibitors,engagement,,crc-xenograft-rodent,animal,xenograft_cell_line,override,retro,yes,Human tumour cell-line xenografts in nude rodents (incl. VEGF-challenge pVEGFR2 readout)
+colorectal-cancer-map2k1-2-inhibitors,dose,,kras-braf-crc-xenografts,animal,xenograft_cell_line,rule,untested,yes,KRAS- or BRAF-mutant colorectal cancer xenografts given a MEK inhibitor alone
+colorectal-cancer-map2k1-2-inhibitors,dose,,kras-braf-crc-xenografts,animal,xenograft_cell_line,rule,untested,yes,KRAS- or BRAF-mutant colorectal cancer xenografts given a MEK inhibitor alone
+colorectal-cancer-map2k1-2-inhibitors,dose,,xenograft-pkpd-perk,animal,xenograft_cell_line,rule,retro,yes,"Xenograft mice with PK-PD modelling of tumour pERK (WM-266-4, A375)"
+colorectal-cancer-map2k1-2-inhibitors,efficacy,,braf-v600e-crc-raf-egfr,animal,xenograft_cell_line,rule,untested,yes,BRAF V600E colorectal cancer cells and xenografts (RAF plus EGFR blockade)
+colorectal-cancer-map2k1-2-inhibitors,efficacy,,kras-braf-crc-xenografts,animal,xenograft_cell_line,rule,contra,yes,KRAS- or BRAF-mutant colorectal cancer xenografts given a MEK inhibitor alone
+colorectal-cancer-map2k1-2-inhibitors,efficacy,,kras-braf-crc-xenografts,animal,xenograft_cell_line,rule,untested,yes,KRAS- or BRAF-mutant colorectal cancer xenografts given a MEK inhibitor alone
+colorectal-cancer-map2k1-2-inhibitors,engagement,,xenograft-pkpd-perk,animal,xenograft_cell_line,rule,retro,yes,"Xenograft mice with PK-PD modelling of tumour pERK (WM-266-4, A375)"
 colorectal-cancer-vegfr-multikinase-inhibitors,engagement,,crc-xenograft-dce-mri-vascular-mouse,animal,xenograft_cell_line,rule,retro,yes,"SW620 colon carcinoma (and HT1080 fibrosarcoma) xenografts in mice read by DCE-MRI, microvessel density, pericyte coverage and hypoxia: tumour vascular-function PD model (ABT-869/linifanib 25 mg/kg/day)"
 diffuse-large-b-cell-lymphoma-cd19-directed-depleters,dose,cell therapy,ctl019-nsg-all-xenograft,animal,xenograft_cell_line,rule,untested,yes,Primary pre-B ALL xenograft in NSG mice (CTL019 CAR)
 diffuse-large-b-cell-lymphoma-cd19-directed-depleters,efficacy,,adct402-lymphoma-xenograft,animal,xenograft_cell_line,rule,retro,yes,Human lymphoma xenografts in immunodeficient mice (ADCT-402)
@@ -2286,6 +2336,14 @@ melanoma-braf-inhibitors,dose,,braf-v600e-cell-xenograft,animal,xenograft_cell_l
 melanoma-braf-inhibitors,efficacy,,braf-v600e-cell-xenograft,animal,xenograft_cell_line,rule,same,yes,BRAF V600E cell lines and xenografts
 melanoma-braf-inhibitors,engagement,,braf-v600e-cell-xenograft,animal,xenograft_cell_line,rule,same,yes,BRAF V600E cell lines and xenografts
 melanoma-braf-inhibitors,safety,,a431-scc-xenograft,animal,xenograft_cell_line,rule,retro,safety,"A431 cutaneous SCC xenograft in athymic mice (sponsor, post hoc)"
+melanoma-map2k1-2-inhibitors,dose,,braf-ras-mutant-cell-xenograft-mek,animal,xenograft_cell_line,rule,same,yes,BRAF- or RAS-mutant tumour cell lines and xenografts dosed with a MEK inhibitor (A375 melanoma and others)
+melanoma-map2k1-2-inhibitors,efficacy,,braf-melanoma-braf-mek-combination,animal,xenograft_cell_line,rule,same,yes,"BRAF V600 melanoma cell lines, dabrafenib-resistant clones and xenografts dosed with a BRAF inhibitor plus a MEK inhibitor"
+melanoma-map2k1-2-inhibitors,efficacy,,braf-mutant-vs-wildtype-cell-panel-mek,animal,xenograft_cell_line,rule,retro,yes,BRAF-mutant vs BRAF-wild-type tumour cell-line and xenograft panel (MEK-inhibitor sensitivity by genotype)
+melanoma-map2k1-2-inhibitors,efficacy,,braf-ras-mutant-cell-xenograft-mek,animal,xenograft_cell_line,rule,same,yes,BRAF- or RAS-mutant tumour cell lines and xenografts dosed with a MEK inhibitor (A375 melanoma and others)
+melanoma-map2k1-2-inhibitors,efficacy,,braf-ras-mutant-cell-xenograft-mek,animal,xenograft_cell_line,rule,same,yes,BRAF- or RAS-mutant tumour cell lines and xenografts dosed with a MEK inhibitor (A375 melanoma and others)
+melanoma-map2k1-2-inhibitors,efficacy,,braf-ras-mutant-cell-xenograft-mek,animal,xenograft_cell_line,rule,retro,yes,BRAF- or RAS-mutant tumour cell lines and xenografts dosed with a MEK inhibitor (A375 melanoma and others)
+melanoma-map2k1-2-inhibitors,engagement,,braf-ras-mutant-cell-xenograft-mek,animal,xenograft_cell_line,rule,retro,yes,BRAF- or RAS-mutant tumour cell lines and xenografts dosed with a MEK inhibitor (A375 melanoma and others)
+melanoma-map2k1-2-inhibitors,engagement,,braf-ras-mutant-cell-xenograft-mek,animal,xenograft_cell_line,rule,same,yes,BRAF- or RAS-mutant tumour cell lines and xenografts dosed with a MEK inhibitor (A375 melanoma and others)
 myelodysplastic-syndrome-hdac-pan-inhibitors,dose,,pracinostat-mouse-xenograft,animal,xenograft_cell_line,rule,untested,yes,"Mouse xenografts (HCT-116, later MOLM-13/SET-2 AML)"
 myelodysplastic-syndrome-hdac-pan-inhibitors,efficacy,,pracinostat-mouse-xenograft,animal,xenograft_cell_line,rule,contra,yes,"Mouse xenografts (HCT-116, later MOLM-13/SET-2 AML)"
 myelodysplastic-syndrome-hdac-pan-inhibitors,engagement,,pracinostat-mouse-xenograft,animal,xenograft_cell_line,rule,retro,yes,"Mouse xenografts (HCT-116, later MOLM-13/SET-2 AML)"
@@ -2391,6 +2449,8 @@ acute-myeloid-leukemia-cd33-directed-depleters,dose,ADC,aml-xenograft-cd33-pbd-a
 acute-myeloid-leukemia-cd33-directed-depleters,efficacy,,aml-xenograft-cd33-pbd-adc,animal,xenograft_pdx,rule,contra,yes,CD33+ AML cell-line and primary-blast xenografts (mouse)
 acute-myeloid-leukemia-cd33-directed-depleters,engagement,,aml-xenograft-cd33-pbd-adc,animal,xenograft_pdx,rule,untested,yes,CD33+ AML cell-line and primary-blast xenografts (mouse)
 acute-myeloid-leukemia-cd33-directed-depleters,safety,ADC,aml-xenograft-cd33-pbd-adc,animal,xenograft_pdx,rule,untested,safety,CD33+ AML cell-line and primary-blast xenografts (mouse)
+breast-cancer-akt1-akt2-akt3-inhibitors,efficacy,,er-pos-breast-pdx-fulvestrant-combination,animal,xenograft_pdx,rule,same,yes,ER+ breast cancer patient-derived xenografts (AKT inhibitor plus fulvestrant)
+breast-cancer-akt1-akt2-akt3-inhibitors,efficacy,,her2-negative-breast-pdx-panel-capivasertib,animal,xenograft_pdx,rule,retro,yes,"Panel of HER2-negative breast cancer patient-derived xenografts, some from patients treated with capivasertib"
 breast-cancer-anti-igf1r-antibodies,dose,,ridaforolimus-dalotuzumab-pathway-models,animal,xenograft_pdx,rule,untested,yes,MCF7 cells in vitro and NSCLC patient-derived xenograft LXFA629 (ridaforolimus plus dalotuzumab)
 breast-cancer-anti-igf1r-antibodies,efficacy,,ridaforolimus-dalotuzumab-pathway-models,animal,xenograft_pdx,rule,contra,yes,MCF7 cells in vitro and NSCLC patient-derived xenograft LXFA629 (ridaforolimus plus dalotuzumab)
 breast-cancer-anti-igf1r-antibodies,engagement,,ridaforolimus-dalotuzumab-pathway-models,animal,xenograft_pdx,rule,untested,yes,MCF7 cells in vitro and NSCLC patient-derived xenograft LXFA629 (ridaforolimus plus dalotuzumab)
@@ -2419,6 +2479,10 @@ breast-cancer-pik3ca-inhibitors,engagement,,er-pos-pik3ca-mut-er-feedback-xenogr
 breast-cancer-pik3ca-inhibitors,safety,,er-pos-pik3ca-mut-er-feedback-xenograft,animal,xenograft_pdx,rule,untested,safety,"ER+ PIK3CA-mutant breast lines, xenografts and PDX under PI3Kα inhibition (ER-feedback model)"
 colorectal-cancer-anti-egfr-antibodies,efficacy,,crc-pdx-sym004-retro,animal,xenograft_pdx,rule,retro,yes,Patient-derived CRC xenografts with RAS/BRAF mutations (Sym004)
 colorectal-cancer-kdr-vegfr-inhibitors,efficacy,,crc-pdx-mouse,animal,xenograft_pdx,rule,retro,yes,Human colorectal patient-derived xenografts (PDX) in mice
+colorectal-cancer-map2k1-2-inhibitors,efficacy,,egfr-resistant-crc-egfr-mek,animal,xenograft_pdx,rule,contra,yes,Anti-EGFR-resistant colorectal cancer cells and patient-derived xenograft (EGFR plus MEK blockade)
+colorectal-cancer-map2k1-2-inhibitors,efficacy,,egfr-resistant-crc-egfr-mek,animal,xenograft_pdx,rule,untested,yes,Anti-EGFR-resistant colorectal cancer cells and patient-derived xenograft (EGFR plus MEK blockade)
+colorectal-cancer-map2k1-2-inhibitors,efficacy,,his-mouse-mss-crc-pdx-mek-pdl1,animal,xenograft_pdx,rule,contra,yes,Human-immune-system mice bearing microsatellite-stable colorectal patient-derived xenografts given a MEK inhibitor with anti-PD-L1
+colorectal-cancer-map2k1-2-inhibitors,efficacy,,ras-mutant-crc-pdx-mek-cdk46,animal,xenograft_pdx,rule,contra,yes,RAS-mutant colorectal cancer cell lines and patient-derived xenografts given a MEK inhibitor with a CDK4/6 inhibitor
 endometriosis-gnrhr-antagonists,efficacy,,endometrioma-pdx-avatar-mouse,animal,xenograft_pdx,rule,untested,yes,Patient-derived endometrioma xenograft 'murine avatars' in NOD/SCID mice (lesion size by lesion PR status; cetrorelix)
 follicular-lymphoma-cd19-directed-depleters,safety,,pdx-all-nsg-crs-neuroinflammation-gmcsf-mouse,animal,xenograft_pdx,rule,contra,safety,"NSG mice engrafted with patient-derived ALL blasts, high-dose CART19 (CRS/neuroinflammation model; GM-CSF neutralisation with lenzilumab)"
 gastric-cancer-anti-erbb2-antibodies,efficacy,,her2-hyperamplified-gastric-pdx,animal,xenograft_pdx,rule,untested,yes,"HER2 'hyper'-amplified (>= 8 copies) gastric cancer patient-derived xenografts run as preclinical randomized trials of trastuzumab alone versus trastuzumab plus pertuzumab (or lapatinib), 8 models, 5 mice each, RECIST-like response"

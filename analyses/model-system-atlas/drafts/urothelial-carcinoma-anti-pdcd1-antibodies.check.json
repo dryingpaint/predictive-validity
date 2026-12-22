@@ -1,0 +1,218 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/urothelial-carcinoma-anti-pdcd1-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote found by my own OCR of the scanned FDA page (executive summary). EMA report says no pharmacodynamic endpoints were investigated in the clinical studies, supporting untested/not_measured."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lou 2021 full text (PMC8479189) read; quote verbatim. AACR 2018 abstract 4561 showed monkey PK only, no occupancy, so the occupancy data stayed unpublished until 2021."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Lou cites the >80% figure to Shen 2018 (Ann Oncol abstract, Dec 2018), not Liu 2021; fix confidence_note. Abstract text not opened. Year 2021 and retro hold."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote found by OCR of the scanned FDA page. Applicant text and EMA report give dosing every two weeks, seven doses; the FDA summary sentence says once weekly."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Lou 2021 full text. AACR 2018 abstract 4561 made single-dose monkey PK (2-18 mg/kg) public in 2018 but no toxicology or margin."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Liu 2021 abstract confirms no DLT in phase Ia; the phase Ia result was first public in Shen 2018. Monkey toxicology first public 2021, so retro holds.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6 decides: the paired margin comparison exists once the toxicology was public (2021). AACR 2018 abstract 4561 (read) gave monkey PK only, no margin, so the track stays unpublished until 2021; retro either way."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2023,
+   "rule": "Evidence rule 6: year is the earliest public date; EPAR is tier 2",
+   "proposed_src": "https://www.ema.europa.eu/en/documents/assessment-report/tevimbra-epar-public-assessment-report_en.pdf",
+   "note": "FDA quote found by OCR (exactly 40 words). EMA assessment report (CHMP 20 July 2023, PDF dated 2 Oct 2023) already gave NOAEL 30 mg/kg at 4.3-6.6 times human exposure. Year 2023; status unchanged.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Accepted. Evidence rule 6: the EMA assessment report (2023, opened) already gave the NOAEL and the 4.3 to 6.6 times exposure multiple. Year 2023, src and quote moved to it; retro stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhang 2018 full text (PMC6006217), epub 2018-04-23; quote verbatim. FDA OCR confirms A431, BCCO-028 and BCLU-054 xenografts were filed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hong 2021 full text (PMC7931243), epub 2021-02-16; quote verbatim. FDA OCR confirms the filed study at 10 mg/kg weekly. AACR 2019 abstract is no. 2383 and holds structural data only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. MC38 result was first public at AACR 2018 (abstract 4561), not Lou 2021; fix confidence_note. TROPHY-U-01 cohort 7 found only in trade press, figures disagree (81% vs 83%); untested/unsettled stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ye 2021 full text (PMC7780053); quote verbatim. ESMO 2019 abstract exists (doi 10.1093/annonc/mdz249.019, Oct 2019), text not opened. Registry results 2023-03-16 confirmed. Three patient_trials quotes match PubMed abstracts."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim from Hong 2021 abstract; five of eight mice confirmed in full text. AACR 2019 abstract 2383 read: no mouse efficacy data, so 2021 holds. Paired, not stated, is right.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: may a paired retro entry cite the model paper as src (its quoted sentence names the urothelial approval), with the trial only in patient_trials, or must src be the trial paper? Drafter's entry kept."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote found by OCR of the scanned FDA page. FDA assessment adds infiltrates in heart and skin and one mild myocardial degeneration."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Lou 2021 full text. Liu 2021 abstract confirms hypothyroidism and 4.5% grade 3+ immune events in a mixed cohort; no admissible urothelial safety source found."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2023,
+   "rule": "Evidence rule 6 (earliest public date) and the retrodiction rule: contra when it did not reproduce the patient results public before it; a failed model stays failed on its track",
+   "proposed_model_src": "https://www.ema.europa.eu/en/documents/assessment-report/tevimbra-epar-public-assessment-report_en.pdf",
+   "note": "Ye quote verbatim. Monkey toxicology was first public in the 2023 EMA report, which says no treatment-related toxicity or histopathological change; that did not reproduce patients' immune events. FDA's infiltrates came in 2024.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Accepted. Rules 6 and 7: at 2023 the only public account (EMA, opened) reported no toxicity or histopathology against 27% immune events. Retrodiction not reproducing them is contra; FDA's 2024 reading cannot turn back a failed track."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PubMed abstract (PMID 38986869, epub 2024-07-09): quote verbatim, zimberelimab among six antibodies, results pooled. Full text closed (Elsevier 403; no PMC, OpenAlex closed), so the zimberelimab result stays unread; untested/unsettled is right.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Own track stands: an in-silico scaling is a separate model system under 'What the model is' (every system compared with patients). Full text still closed (Elsevier 403, no open copy), so no owed entry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Xu 2022 full text (PMC9139541, published 2022-05-19 per Crossref); quote verbatim. RMP1-14 200 ug given intraperitoneally twice weekly for two weeks, n=9; route 'iv' is the patients' route, not the mice's. No earlier preprint found.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Sibling-drug rule decides: a surrogate antibody is allowed with product_in_model false, on the track of the member whose patients are compared. Route iv is the patients' route, as the field is defined; mice were dosed intraperitoneally."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Ye 2021 (PMC7780053, epub 2020-11-06) quote verbatim; Xu's 3 of 9 and 'mimic' sentence confirmed, no member drug named. Retro holds. Mouse responder means under half the control mean volume, not RECIST, so within_2x compares unlike measures.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: may a mouse responder share (tumour under half the control mean) carry magnitude within_2x against a RECIST response rate in PD-L1-positive patients, or only direction_only? Track placement is settled by the sibling-drug rule."
+  }
+ ],
+ "missing": [
+  "EMA assessment report for Tevimbra (EMA/CHMP/359838/2023, CHMP 20 July 2023, PDF created 2 Oct 2023; https://www.ema.europa.eu/en/documents/assessment-report/tevimbra-epar-public-assessment-report_en.pdf): first public record of monkey study P14-057-CD. Quote: 'no apparent treatment-related toxicity or histopathological changes were observed at doses up to 30 mg/kg every 2 weeks, corresponding to 4.3 to 6.6 times the exposure in humans with the clinical dose of 200 mg'. Moves dose entry 4 and safety entry 3 to 2023. It also reports a second 13-week monkey study (2270246, 30/60 mg/kg) with one early euthanasia at 60 mg/kg attributed to immunogenicity, and states that no pharmacodynamic endpoints were investigated in the clinical studies.",
+  "AACR 2018 abstract 4561 (Tan et al., doi:10.1158/1538-7445.am2018-4561, meeting April 2018): zimberelimab (GLS-010/AB122) 'was very effective at blocking MC-38 tumor growth in hPD-1 transgenic mice' and single-dose cynomolgus PK at 2, 6, 18 mg/kg. The hpd1-knockin-mouse-mc38 data were public in 2018, not first in Lou 2021; no status changes, but the efficacy entry 3 confidence_note is wrong.",
+  "Shen 2018 (Ann Oncol 29 suppl, doi:10.1093/annonc/mdy486.017, Dec 2018), the phase Ia abstract Lou 2021 cites (ref 27) for human occupancy >80%: the zimberelimab patient result was public in 2018, not March 2021. Full abstract text not opened (publisher 403). Engagement 3 and dose 3 stay retro at 2021.",
+  "TROPHY-U-01 cohort 7 (NCT03547973; zimberelimab + sacituzumab govitecan + enfortumab vedotin, ESMO 2026): still only trade press (OncLive 2026-10-23, UroToday, ecancer), which disagree on ORR (81% of 21 vs 83% of 18 evaluable). No paper, registry results (none posted) or sponsor release read, so no owed entry could be written; if one is read it is 2026, retro, combination_with set.",
+  "No model system without a track was found: PubMed searches for member drugs with urothelial organoid, patient-derived or humanized-mouse models, and for tislelizumab receptor occupancy in patients, returned nothing comparable.",
+  "Chen 2024 (doi:10.1016/j.xphs.2024.07.003) full text, closed to the drafter and to the models checker: the zimberelimab-specific predicted versus observed human clearance, volume and concentration curve. If read, the owed entry on cyno-to-human-pk-translation (dose) is 2024, retro if zimberelimab's prediction fell inside the observed range and contra if not (human PK was public from 2018), with comparison_stated true. Not written because no source for the number was read.",
+  "Models check found no further model system without a track. Xu 2022 names no member drug and no earlier public version (preprint or congress abstract) of the Trp53/Pten/Rb1 organoid model was found in Crossref.",
+  "Adjudicator, 2026-12-22: EMA report opened and applied (dose 4 and safety 3 moved to 2023). AACR 2018 abstract 4561 read through Crossref; Lou 2021 reference 27 confirmed as Shen 2018, whose abstract text stayed closed (publisher 403). TROPHY-U-01 cohort 7 now has an Annals of Oncology abstract (4742O, doi:10.1016/j.annonc.2026.08.4992, online 2026-11-17) but its text could not be opened (403), registry results are not posted, and no sponsor release was found: no entry appended. Chen 2024 full text still closed: no entry appended."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Safety, tislelizumab monkey toxicology: the first public account (EMA 2023) says no treatment-related toxicity or histopathological change, while FDA's 2024 reading of the same study P14-057-CD records immune-cell infiltrates in heart and skin. Does the track score contra at 2023 on the first public account and stay failed, or retro/partial on what the data showed once FDA described them?",
+  "Dose and safety retrodiction clock for zimberelimab: the monkey PK was public at AACR 2018 (April) before the phase Ia patient abstract (December 2018), but the toxicology margin and occupancy were not public until 2021. The draft treats the track as unpublished until 2021; is a PK-only abstract enough to open the track as public in 2018?",
+  "A paired entry (efficacy 5) cites the model paper as src because its quoted sentence names the urothelial approval, with the trial only in patient_trials. Is the model paper an acceptable src for a paired retro entry, or must src be the trial paper?",
+  "Efficacy, mouse-tko-urothelial-organoid-allograft: Xu 2022 uses a surrogate anti-mouse PD-1 antibody (RMP1-14), names no member drug, and compares its 3 of 9 responders only with a 20-30% clinical response rate to immunotherapy in bladder cancer generally. The models drafter paired it with tislelizumab's ORR of 24% in PD-L1-positive patients (comparison_stated false, product_in_model false). Does a surrogate-antibody model that no member drug's developer used belong on a member drug's track under the sibling-drug rule, and may its responder share (tumour under half the control mean volume) be given a magnitude against a RECIST response rate in a biomarker-selected population?",
+  "Dose, cyno-to-human-pk-translation: Chen 2024 is an academic retrospective scaling of already-published monkey PK for six antibodies, not a system zimberelimab's developers relied on to pick the human dose (CHECKER_BRIEF point 4). Does such a third-party in-silico exercise earn its own track, or is it a later reading of cyno-toxicology-pk-zimberelimab's data?"
+ ],
+ "lint_after_models": {
+  "command": "lint.py urothelial-carcinoma-anti-pdcd1-antibodies.json",
+  "findings": [],
+  "result": "0 findings (unknown keys: none), run by the models checker after the merge"
+ },
+ "adjudicated_by": "adjudicator"
+}

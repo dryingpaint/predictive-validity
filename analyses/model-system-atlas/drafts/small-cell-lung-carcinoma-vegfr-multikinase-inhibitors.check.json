@@ -1,0 +1,249 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/small-cell-lung-carcinoma-vegfr-multikinase-inhibitors.json",
+ "index_base": 1,
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sun 2016 full text (PMC5051080): quote verbatim. Xie 2018 gives the CD31 microvessel readout. No SCLC trial read reports a vessel or VEGFR2 readout; untested/not_measured stands.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhang 2020 (PMC7262931, full text): quote verbatim in abstract; CD31 and VEGF-A staining confirmed. Beckermann 2024 defers pharmacodynamic correlates to a later report. Untested/not_measured stands.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sun 2016: quote verbatim; 12 mg on the 2/1 schedule set as MTD after grade 3 hypertension at 10 mg continuous. Xie 2018 gives mouse doses only. No model-stated human target; no_prediction stands.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhang 2020 quote verbatim; no human dose or exposure target in it. Beckermann 2024 confirms transaminitis was dose-limiting and expansion used 200 mg daily. no_prediction stands.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sun 2016 quote verbatim. Zhong 2018 abstract: rat and dog PK and disposition, drug-interaction indices from reported human PK, no human dose or margin projection. Zhong full text not read.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sun 2016 quote verbatim; panel has no SCLC line. Opener untested at 2016 stands. See rule question 1 on whether older VEGFR TKI results in SCLC make this track a retrodiction.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Cheng 2021 (PMC8329046): quote verbatim, primary PFS, Xie 2018 cited as background only. Crossref: WCLC abstract OA13.03 published October 2018; Xie epub March 2018. Same, 2018 stands under either reading of rule question 1.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Cheng 2024 (PMC11485241): quote verbatim; two primaries (IRC PFS, OS); anlotinib + EC OS HR 0.86. Earliest public source is the HKEX announcement of 13 Jan 2023, not WCLC; year 2023 unchanged, confidence_note should name it.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2020,
+   "rule": "CHECKER_BRIEF 3: for engagement and efficacy a model first public after a patient result on the same target (member or not) is a retrodiction; DRAFTER_BRIEF: reproduced human data is retro",
+   "note": "Zhang 2020 quote verbatim, epub May 2020, after ALTER 1202 (member drug, SCLC, public 2018): the opener is a retrodiction reproducing the known direction. Track's latest status (contra, 2021) unaffected. No earlier vorolanib tumour xenograft paper found.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retro, 2020. DRAFTER_BRIEF retrodiction rule: an efficacy model first public after a patient result for the same target and action, from a member or any other drug, is a retrodiction. Zhang 2020 follows ALTER 1202 (2018)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Beckermann 2024 (PMC10847019): quote verbatim; cohort primary endpoint response rate, Simon two-stage. ASCO 2021 abstract 2578 (20 May 2021): 0 of 14 evaluable SCLC. Registry posting 2024-10-08 confirmed. Contra, 2021 stands.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Li 2020 abstract (PMID 32694423): quote verbatim, H446 and H2227 named; full text not open. Public 2020, after ALTER 1202 (2018): retro, never same. Year and class-level prediction confirmed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Peng 2021 (PMC8193324): quote matches apart from spacing at the figure call-out; H446 injected into nude-mouse liver; TGI 21.82% for anlotinib alone. Public 2021, after ALTER 1202: retro confirmed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF: a retrodiction's first prospective prediction afterwards is a fresh entry; evidence rule 6 (earliest public date)",
+   "note": "Quote verbatim; same follows the fresh-prediction rule. Not verified that ETER701 is the first anlotinib SCLC trial result after May 2021; earlier single-arm results would move the year. Earliest ETER701 source is HKEX, 13 Jan 2023.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Same, year moved to 2021 (evidence rule 6; fresh-prediction rule). First anlotinib SCLC trial result after Peng 2021 is NCT04757779 (ASCO e20583, 20 May 2021; Zhang 2025). Entry re-sourced; ETER701 appended as efficacy 11."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wang 2025 (PMC12540154): quote verbatim, epub 8 Oct 2025. Retro stands on first-public date. The donor progressed rapidly on PDX-guided anlotinib alone before the pair lowered NSE, so source_calls_it reads better as partial.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sun 2016 quote verbatim. Opener untested at 2016 stands; the body-weight statement is in Xie 2018, confirmed verbatim.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Cheng 2021 quote verbatim. The 35.8 vs 15.4% in note is treatment-related grade 3+ (all-cause 51.9 vs 43.6%); note should say so. Contra is the drafter's stated judgement call; see rule question 3.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Liang 2022 (PMC8861424) quote verbatim, epub Jan 2022. Beckermann pools safety over 88 patients. NCT04373369 (11 SCLC, posted 2023-06-02): 3 serious events, ALT rise in 6. Unsettled stands; the 2023 posting is owed as an appended entry.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sun 2016 quote verbatim. No published rat or dog toxicology findings for anlotinib found; manifest has no row for this tile per the drafter, not re-checked. Untested/unpublished stands.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator. Xia 2022 full text (PMC9225918): quote verbatim; authors call their H446 result consistent with their earlier clinical finding for anlotinib + S-1. Retro, 2022. Cited clinical abstract not read.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator: the drafter's ETER701 entry, moved here when efficacy 8 took the 2021 trial. Cheng 2024 quote verbatim (PMC11485241); HKEX announcement of 13 January 2023 read. Same, 2023.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator. NCT04373369 read through the registry API: posted 2023-06-02, 11 patients, serious events in 3, ALT rise in 6. Single arm with atezolizumab; untested, unsettled.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Owed entry, safety, vorolanib, nonsclc-xenograft-panel-nude-mouse: NCT04373369 results posted 2023-06-02 (tier 3; 11 ES-SCLC patients on vorolanib + atezolizumab, 3 with serious events, ALT increased in 6) is this disease's own patient safety record after Liang 2022; append as a 2023 entry (untested/unsettled, single arm with atezolizumab, or scored if the adjudicator reads it as decisive).",
+  "Efficacy, vorolanib: NCT04373369 primary outcome posted 2023-06-02 (6-month PFS 27.3%, median PFS 2.7 months, n=11, terminated for funding) is a second vorolanib SCLC trial result not shown in the efficacy cell; add as a strengthening contra or to patient_trials.",
+  "h446-sclc-xenograft-nude-mouse, catequentinib + S-1/5-FU: Xia 2022 (10.1155/2022/4484211, abstract read) sets its H446 cell and xenograft result beside the authors' own clinical finding that anlotinib + S-1 beat anlotinib alone on response rate; a stated retrodiction (retro, 2022) the draft lists only under considered_not_added.",
+  "sclc-cell-lines-in-vitro, engagement: Lv 2026 (10.1016/j.lungcan.2026.109371, abstract read) reports anlotinib changing neuroendocrine-differentiation programmes in SCLC lines beside falls in serum NSE and ProGRP in a 20-patient anlotinib + toripalimab maintenance trial (NCT04363255); a stated model-versus-patient comparison on a downstream readout (retrodiction).",
+  "Patient-derived tumour-like cell clusters from needle biopsies (Xu 2025, 10.1186/s12885-025-14069-0, abstract read): 7 SCLC patients among 68, 88.2% agreement between drug screen and clinical outcome; whether anlotinib was among the drugs screened for SCLC patients was not verified.",
+  "Earliest public source for ETER701: Sino Biopharmaceutical HKEX voluntary announcement of 13 January 2023 (https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0113/2023011300357.pdf) says the interim analysis reached the pre-defined endpoint; name it in confidence_note of efficacy 3 and 8 (year stays 2023)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "1. Efficacy, nonsclc-xenograft-panel-nude-mouse, catequentinib: non-member VEGFR multikinase inhibitors (sunitinib, vandetanib, sorafenib, cediranib) had SCLC patient results before 2016 (not re-read here). Read strictly the 2016 opener is a retrodiction scored against mixed, mostly negative results. ALTER 1202 then scores same as the first prospective prediction either way, so only the opener is in question.",
+  "2. Efficacy 4, vorolanib: the brief's 'member or not' rule makes a non-SCLC xenograft of one member drug a retrodiction of another member's SCLC result. Proposed retro on the literal rule; the adjudicator may hold that a track opens untested per drug when the model holds no line of the tile's disease.",
+  "3. Safety 2: the mouse tolerability statement (Xie, March 2018) was first public after anlotinib's own phase 1 patient safety result (Sun 2016, grade 3 hypertension, other tumours). Does the same-drug rule make it a retrodiction when the earlier patients had another disease? Status is contra either way; only the retrodiction flag changes.",
+  "4. Efficacy 8: may a retrodiction on anlotinib alone with 21.8% growth inhibition be scored same on a four-drug regimen, and must the fresh entry be the first trial result after the model rather than the largest?",
+  "5. Efficacy 9: a PDX run before its donor was treated but first public in the same 2025 paper as the donor's outcome. Retro on first-public date; the donor's rapid progression on PDX-guided monotherapy could instead read as contra for the member drug alone. Transformed SCLC from EGFR-mutant adenocarcinoma is also taken as within the tile's disease."
+ ],
+ "not_read": [
+  "Firecrawl (fc.py) returned HTTP 402, so no fc.py scrape or search was used",
+  "Li 2020 full text (abstract only)",
+  "Zhong 2018 full text (abstract only)",
+  "WCLC 2018 and ASCO 2021 abstract bodies (Crossref metadata and a search summary only)",
+  "sources/manifest.csv not re-opened",
+  "older SCLC trials of non-member VEGFR inhibitors",
+  "Xia 2022, Lv 2026 and Xu 2025 beyond their abstracts"
+ ]
+}

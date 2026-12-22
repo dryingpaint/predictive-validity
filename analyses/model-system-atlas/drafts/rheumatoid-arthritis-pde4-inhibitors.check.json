@@ -1,0 +1,201 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/rheumatoid-arthritis-pde4-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "McCann 2010 full text (PMC2911898) read; quote verbatim. NCT01285310 results list no cytokine outcome, which fits not_measured. Genovese full text not read."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. NCT01430507 first posted 2011-09-08; synopsis gives studied period 08 Nov 2011 to 20 Dec 2012. Culture was run with apremilast only."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating (rule 6): year is the earliest public date; checker step 3, pairing on conditions the model never tested",
+   "note": "Quote verbatim in the synopsis PDF (dated 19 Feb 2014), read in full. EU results page refused the fetch, so the 30 Dec 2016 posting date and year 2016 are unchecked. Status is a rule question.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: is serum TNF-alpha in revamilast-dosed patients the synovial culture's readout in dosed humans (contra) or a condition never tested (untested, not_measured)? Drafter's contra kept. Year confirmed: EU register results first published 30 Dec 2016."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in McCann full text. No human dose or exposure target stated there. FDA review confirms MDCG6: 5 mg/kg orally had no effect alone or with methotrexate."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim (abstract and full text). Paper states no clinical data for PDE4 inhibitors in RA existed. CIA mice were dosed intraperitoneally, antibody-model mice by gavage."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2012,
+   "rule": "Dating (rule 6): a year later than the earliest public date; press release sets the year, src stays the paper",
+   "note": "Quote verbatim in the PubMed abstract; registry ACR20 35.4/28.0/34.2% confirmed. Celgene said on 12 Jul 2012 that RA-002 missed ACR20, so year is 2012, not 2014. Status contra stands.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Accepted. Dating rule 6: Celgene's 12 Jul 2012 press release (read as BioSpace repost) said RA-002 missed ACR20. Draft year set to 2012; src stays Genovese 2015; release named in confidence_note. Contra stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chen 2018 full text (PMC6058600) read; quote verbatim, names the mouse-patient discrepancy. Retrodiction contra with strengthens is right. Patient result predates it by six years once entry 2 moves to 2012."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener on apremilast's mouse data, product_in_model false. Enrolment 406 and registry first posting 2011-09-08 confirmed. No revamilast model publication found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in synopsis conclusions; ACR20 39.3/48.1/43.4/38.1% confirmed. Year 2013 rests on a BioCentury item (2 Feb 2013) seen only as a search snippet; Glenmark's own release not found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim; antibody-plus-LPS model in BALB/c with oral gavage confirmed in full text; reports CLG/001/EM and CLG/002/EM are in the FDA pharmacology review."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2012,
+   "rule": "Dating (rule 6): a year later than the earliest public date; press release sets the year, src stays the paper",
+   "note": "Same trial as efficacy entry 2: the failure was public on 12 Jul 2012 (Celgene press release), so year is 2012, not 2014. Status contra stands.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Accepted. Dating rule 6: same trial as efficacy 2, failure public 12 Jul 2012 (Celgene press release, BioSpace repost read). Draft year set to 2012; src stays Genovese 2015. Contra stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Patient quote verbatim in Genovese abstract, which also reports MRI joint damage scores as generally similar. SCID implant result confirmed in Chen 2018. Retrodiction contra, year 2018, stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim in full text, which also says treated mice had no diarrhoea or significant weight loss. Route of dosing in the behaviour experiment not seen."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2014,
+   "rule": "A retrodiction scored same; for safety the same drug's own earlier patient result makes the model a retrodiction (retro if it reproduced, contra if not)",
+   "note": "Quote verbatim (abstract); registry counts confirmed. Apremilast's own patient safety results were public in 2008 (Gottlieb, epub 16 Apr 2008), before the June 2010 mouse paper, so it is a retrodiction and cannot be same.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does apremilast's psoriasis safety result (Gottlieb, online 16 Apr 2008) make the 2010 mouse statement a retrodiction on an RA tile, and is the prediction tolerability (retro, partial) or absent diarrhoea (contra)? Drafter's same kept."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the bundle text of the NDA 205437 pharmacology review; NOAEL exposure margin 0.8 against 30 mg twice daily confirmed. Year 2010 is a proxy."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the NDA 205437 medical review. Registry shows the rheumatoid vasculitis case in the 30 mg arm of NCT01285310, so the study is RA-002, as the NDA 206088 review says."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 5: untested with untested_reason no_prediction (a readout with no human counterpart); checker step 3, contra from a pairing on conditions the model never tested; efficacy is scored on the trial's primary endpoint",
+   "note": "Quote verbatim (Genovese abstract); Kragstrup full text read. It makes no RA efficacy claim: pooled cytokine and MMP3 readouts unmeasured in RA patients; osteoclast assays used commercial marrow and mouse cells; patient-cell TRAP unchanged. Retrodiction flag then false.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Accepted. Rule 5, no_prediction: Kragstrup full text read; pooled cytokine and MMP3 readouts have no RA patient counterpart, osteoclast assays used marrow and mouse cells, patient-cell TRAP unchanged. Retrodiction flag removed; draft entry text corrected."
+  }
+ ],
+ "missing": [
+  "Earlier public failure of the apremilast RA trial: Celgene press release of 12 Jul 2012 (PALACE-1 top line; reposted by BioSpace, https://www.biospace.com/celgene-psoriatic-arthritis-drug-effective-in-phase-3-trial; BioCentury 16 Jul 2012, https://www.biocentury.com/article/101096/apremilast-phase-ii-data). Text: 'In rheumatoid arthritis, RA-002, a phase II pilot study of apremilast in combination with methotrexate did not achieve its primary endpoint of ACR20.' It sets 2012 for efficacy entries 2 and 7 and belongs in their confidence_note.",
+  "Second apremilast RA study: the same 12 Jul 2012 release says 'Data from a second phase II pilot RA study, using apremilast as monotherapy, are expected in the third quarter of 2012.' No result found; NCT01250548 (Baylor, completed 2014, no results posted) may be this study. Not confirmed.",
+  "FDA-filed study MDCG6 (NDA 205437 pharmacology review, public 2014): oral apremilast 5 mg/kg in DBA/1 collagen arthritis had no effect alone and 'did not further reduce arthritis scores' with methotrexate. The draft cites it in notes but gives it no entry; it is the only model run under the trial's add-on regimen, first public after the 2012 patient result.",
+  "Kragstrup 2019 (doi:10.1177/1759720X19828669, abstract read): apremilast on synovial fluid mononuclear cells and fibroblast-like synovial cells from RA, PsA and SpA patients. A patient-cell system run after the RA failure with no track; the draft names it only in a confidence_note.",
+  "Gottlieb 2008 (doi:10.1185/030079908x301866, abstract read): apremilast-dosed psoriasis patients had LPS-stimulated TNF-alpha measured in blood, and adverse events reported. It predates McCann 2010 and bears on the retrodiction status of the engagement and safety tracks."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement entry 3: the culture measured TNF-alpha released by synovial cells exposed to apremilast; the trial measured serum TNF-alpha in patients on revamilast. Is that the model's readout in dosed humans (contra), or a condition the model never tested (untested, not_measured)?",
+  "Engagement: does a patient pharmacodynamic result for the same drug in another disease (Gottlieb 2008, TNF-alpha in blood of dosed psoriasis patients) make a 2010 RA culture result a retrodiction, or must the patient result be in the tile's disease?",
+  "Safety entry 2: the retrodiction rule fixes that it cannot be same. Whether it is contra (mice showed no diarrhoea; RA patients had diarrhoea, nausea and headache above placebo) or retro with source_calls_it partial (tolerability held) depends on which statement is the prediction.",
+  "Safety retrodiction for the behaviour track rests on apremilast's patient results in psoriasis and psoriatic arthritis; the safety rule otherwise lets only the tile's own disease decide. Does another disease's earlier result for the same drug count for retrodiction?",
+  "Revamilast tracks sit on apremilast's models (product_in_model false) although the brief says a track opens at its own drug's first use in the model, and revamilast was never publicly run in them.",
+  "MDCG6: does a filed study at a dose (5 mg/kg) that was also inactive alone count as a retrodiction that reproduced the add-on failure (retro), or as no test of the combination?"
+ ],
+ "lint_after_models": []
+}

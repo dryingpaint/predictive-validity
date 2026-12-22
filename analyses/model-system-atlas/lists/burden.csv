@@ -5,11 +5,11 @@ respiratory,MONDO:0005002,chronic obstructive pulmonary disease,4,exact,1180,Chr
 oncology,MONDO:0005233,non-small cell lung carcinoma,9,broader,680,"Trachea, bronchus, lung cancers",43461011.0,"Trachea, bronchus, lung cancers; NSCLC is about 85% of lung cancer",4
 neurology,MONDO:0005277,migraine disorder,2,exact,990,Migraine,41125581.0,,5
 infectious_disease,MONDO:0005109,HIV infectious disease,4,exact,100,HIV/AIDS,38975824.0,,6
-neurology,MONDO:0004975,Alzheimer disease,5,broader,950,Alzheimer disease and other dementias,37696662.0,Alzheimer disease and other dementias,7
+neurology,MONDO:0004975,Alzheimer disease,6,broader,950,Alzheimer disease and other dementias,37696662.0,Alzheimer disease and other dementias,7
 respiratory,MONDO:0004979,asthma,4,exact,1190,Asthma,26913126.0,,8
-oncology,MONDO:0007254,breast cancer,9,exact,700,Breast cancer,23270210.0,,9
+oncology,MONDO:0007254,breast cancer,10,exact,700,Breast cancer,23270210.0,,9
 infectious_disease,MONDO:0005366,chronic hepatitis B virus infection,4,exact,1231;661,Cirrhosis due to hepatitis B; Liver cancer secondary to hepatitis B,22956946.0,cirrhosis and liver cancer secondary to hepatitis B; acute hepatitis B excluded,10
-oncology,MONDO:0005575,colorectal cancer,4,exact,650,Colon and rectum cancers,22447691.0,Colon and rectum cancers,11
+oncology,MONDO:0005575,colorectal cancer,5,exact,650,Colon and rectum cancers,22447691.0,Colon and rectum cancers,11
 other,MONDO:0005178,osteoarthritis,2,exact,1360,Osteoarthritis,22401436.0,,12
 oncology,MONDO:0007256,hepatocellular carcinoma,5,broader,661;662;663;664,Liver cancer secondary to hepatitis B; Liver cancer secondary to hepatitis C; Liver cancer secondary to alcohol use; Other liver cancer,20343541.0,Liver cancer (its four causes); hepatocellular carcinoma is most of it,13
 psychiatry,MONDO:0005090,schizophrenia,3,exact,850,Schizophrenia,17364800.0,,14
@@ -27,7 +27,7 @@ oncology,MONDO:0005086,renal cell carcinoma,1,broader,745,Kidney cancer,4108740.
 autoimmune,MONDO:0008383,rheumatoid arthritis,5,exact,1350,Rheumatoid arthritis,3402722.0,,26
 oncology,MONDO:0009693,plasma cell myeloma,3,exact,763,Multiple myeloma,2942692.0,Multiple myeloma,27
 other,MONDO:0005393,gout,1,exact,1370,Gout,1802407.0,,28
-oncology,MONDO:0005105,melanoma,2,exact,691,Malignant skin melanoma,1637334.0,Malignant skin melanoma,29
+oncology,MONDO:0005105,melanoma,3,exact,691,Malignant skin melanoma,1637334.0,Malignant skin melanoma,29
 autoimmune,MONDO:0005011,Crohn disease,1,broader,1244,Inflammatory bowel disease,1405293.0,"Inflammatory bowel disease, with ulcerative colitis",30
 neurology,MONDO:0005301,multiple sclerosis,1,exact,980,Multiple sclerosis,1099127.0,,31
 infectious_disease,MONDO:0019173,rabies,1,exact,320,Rabies,1089941.0,,32

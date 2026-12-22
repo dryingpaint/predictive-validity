@@ -1,0 +1,312 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/schizophrenia-hrh3-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Esbenshade 2012 abstract (epub 2012-07-19) has the sentence verbatim. Othman 2013 full text says no human receptor occupancy study of ABT-288 was done, so untested/not_measured holds. NCT00888693 start 2008-11 confirmed.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ashworth 2014 full text (PMC3952801) read; quote verbatim in Discussion, pig value marked 'unpublished data'. NCT00474513 start 2007-03 confirmed. Opener year is a proxy.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; occupancy 49.3-97.5% at 4 h after 6, 14 or 120 ug confirmed. Retro holds: human H3 occupancy (GSK189254, Ashworth 2010) was public first. 2013 rests on Crossref DOI creation 2013-11-06; PubMed entry is 2014-03.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Ashworth 2014 Discussion, value cited to Wilson 2013. Wilson abstract (epub 2013-10-05) read; it gives no affinity value. Opener year 2007 is a proxy; ex_vivo coding of an in vitro assay is the drafter's call.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Ashworth 2014 Introduction. Retro is right under the engagement rule: the in vitro value was first public in 2013, after human H3 PET occupancy (2010). 28- to 44-fold arithmetic checks against KD 4.50e-12 M.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Esbenshade abstract sentence verbatim. Othman 2013 full text gives the target itself (0.1-2 ng/mL efficacious in SHR pup inhibitory avoidance), so a stated exposure target exists on this track.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Othman 2014 full text (PMC4093922); quote verbatim; PubMed entry 2013-11-13 confirms 2013. Status same holds. An earlier healthy-volunteer same entry (Othman 2013, online 2012-09) is owed, see missing; this entry then needs strengthens true. Adjudicator: owed 2012 entry appended as dose 8; strengthens set true here.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Haig 2014 full text (PMC4193706); quote verbatim in Discussion; the ~80% within-or-above figure is in Results. Epub 2014-02-10; NCT01077700 has no posted results. No earlier congress abstract found by search.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same passage as engagement 2, verbatim. The pig PET states an in vivo KD, not a dose; treating it as the exposure-occupancy target is the drafter's call, supported by the paper's dose-selection remark.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim, last paragraph of Discussion. 0.0068 ng/mL and about 9-fold confirmed. Not a retrodiction under the dose rule: Nathan 2013 gave GSK239512 PK and tolerability only. Contra versus same with off_by_>5x is a rule question.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: humans reached 50% occupancy at about 9-fold lower exposure than pig PET implied. The dose table has no row for a target set too high: contra, or same with magnitude off_by_>5x? Drafter's contra kept."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Ashworth 2014. Opener; proxy year. Whether an in vitro KD is a stated exposure target is a rule question (the source ties it to dose selection only in general terms).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does an in vitro KD count as a model-stated exposure target under the dose rule, when the source ties it to dose selection only in general terms? Track kept as drafted."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Prospective holds if Wilson 2013 (epub 2013-10-05) carries the value; its abstract does not, and Ashworth went online about 2013-11-06. Contra versus same with off_by_>5x is the same rule question as dose 5.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: as dose 5, at 28- to 44-fold: contra, or same with magnitude off_by_>5x? Also rests on dose 6's question whether an in vitro KD states a target. Drafter's contra kept."
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Othman 2013 full text (PMC3635600) read by the adjudicator; quote verbatim in Discussion; Cmin 0.44, 1.33, 2.48 ng/mL at 0.5, 1.5, 3 mg in young adults from its PK table. Accepted 2012-09-20; model side public 2012-07-19.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener of the rat EEG margin track; quote verbatim in Othman 2013 Discussion, cited there to Esbenshade 2012, whose abstract does not mention EEG. Proxy year 2008.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "dose",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Othman 2013 Discussion. 3 mg once daily was the highest tolerated dose, 5-6 mg intolerable for insomnia; efficacious exposure reached at tolerated doses, so the stated margin held (narrowly).",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "dose",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Othman 2014 full text (PMC4093922); quote verbatim in abstract. Pairing: the paper does not mention the rat EEG. 10 and 25 mg exceed rodent efficacious levels per the same paper.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Esbenshade abstract sentence verbatim; the four tests named in the model label are all in the abstract. Opener year 2008 is a proxy (NCT00888693 start).",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Egan 2013 abstract verbatim (epub 2013-03-22); NCT00506077 results posted 2011-03-07 confirmed. Model side epub 2012-07-19, so 2012 and contra-retrodiction follow the rule. No pre-2011 ABT-288 congress abstract found; Brioni 2010 calls its structure undisclosed.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Haig 2014 full text; quote verbatim; 214 randomised, MCCB 1.90 / 0.64 vs 2.19 confirmed. Authors say exposure and engagement were adequate, so contra stands. No press release or congress abstract before 2014-02-10 found.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Wilson 2013 abstract verbatim. It names no cognition test and frames the candidates for Alzheimer's disease and dementias; that GSK239512 was run in rat cognition models is inferred, as the draft's low confidence says.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "rule": "Evidence rule 3 (no quote, no status) and the retrodiction rule: a model result first public after a patient result",
+   "note": "Patient side confirmed (Egan abstract, registry 2011-03-07). Model side not: Wilson's abstract shows no GSK239512 rat cognition result, and the sibling GSK189254 result was public in 2007, before any patient result. Could not read Wilson full text (paywalled).",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "drop",
+   "adjudication_note": "Evidence rule 3: no quotable GSK239512 rat-cognition result in Wilson 2013 (abstract only; full text closed), so no retrodiction is established. Entry dropped; track stays untested until 2015. The sibling-date rule question stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jarskog 2015 abstract verbatim (epub 2015-02-24); primary CSSB ES 0.29 (CI -0.40, 0.99); NCT01009060 results posted 2017-09-27 confirmed. GSK register lists an undated result summary, so an earlier public date could not be excluded.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Esbenshade abstract sentence verbatim. Hudzik 2013 (doi 10.1007/s00213-013-3027-7, epub 2013-02-28) is the published source that ABT-288 lacked locomotor-stimulant effects in rats and mice.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Othman 2014 quote verbatim; four psychotic events among seven AE discontinuations confirmed. The pairing is the drafter's: Othman 2014 does not mention animals. Better model_src is Hudzik 2013, public before November 2013, so prospective. Adjudicator: model_src changed to Hudzik 2013; year unchanged.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: normal rodents showed no locomotor activation; psychosis appeared only in schizophrenia patients on antipsychotics at about tenfold doses. Contradicted silence, or untested because the model was never run in that population? Drafter's contra kept."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Haig 2014 quote verbatim; psychotic disorder (n=4) the most frequent AE leading to discontinuation. The source states the animal contrast itself, hedged to high doses in schizophrenia.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: normal rodents showed no locomotor activation; psychosis appeared only in schizophrenia patients on antipsychotics at about tenfold doses. Contradicted silence, or untested because the model was never run in that population? Drafter's contra kept."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jarskog abstract sentence verbatim. No published GSK239512 toxicology found in the Europe PMC listing of the drug's papers; untested/unpublished holds.",
+   "checked_by": "CHECKER_BRIEF"
+  }
+ ],
+ "missing": [
+  "Owed dose entry, track abbott-rodent-cognition-battery / abt-288 / oral, year 2012, status same, subjects healthy_volunteers, comparison_stated true: Othman 2013, Br J Clin Pharmacol, https://doi.org/10.1111/j.1365-2125.2012.04472.x (PMC3635600, full text read; accepted 2012-09-20, PubMed 2012-09-29). Quote: 'ABT-288 plasma concentrations of 0.1 to 2 ng ml-1 were efficacious in the Five-Trial Inhibitory Avoidance model in SHR pups'. Steady-state Cmin at 0.5-3 mg once daily was 0.44-2.48 ng/mL in young adults, within or above that range, and the paper picks Phase 2 doses from it. Dose 2 (2013) then needs strengthens true.",
+  "Rat EEG wakefulness margin for ABT-288 (Esbenshade 2012, cited in Othman 2013: 'Electroencephalogram studies in rats suggested that ABT-288 exposures (and therefore H3 receptor occupancy) required for wakefulness are higher than those required for the precognitive effects'): a stated tolerability margin with no track. In people insomnia was dose-limiting at 5-6 mg in healthy volunteers (Othman 2013) while schizophrenia patients tolerated 45 mg (Othman 2014, https://doi.org/10.1111/bcp.12281).",
+  "Hudzik 2013, Psychopharmacology, https://doi.org/10.1007/s00213-013-3027-7 (abstract read): ABT-288 lacked locomotor-stimulant effects in rats and mice and showed no abuse liability signals. It is the model source behind Haig 2014's 'not observed in animal models' and belongs as model_src on the safety track; its abuse-liability prediction has no human comparison."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose 5 and dose 7: humans reached 50% occupancy at a free concentration 9-fold (pig PET) and 28- to 44-fold (in vitro) below the preclinical estimate. The dose table has no row for an exposure target that was too high; contra (the prediction was wrong, the source says doses would be 'erroneously high') or same with magnitude off_by_>5x and source_calls_it scaling?",
+  "Dose 6-7: does an in vitro KD count as a model-stated exposure target, or is it the drafter's arithmetic? One sentence of Ashworth 2014 also feeds four entries on two tracks in two cells.",
+  "Efficacy 5: when a sibling's result in the same model system (GSK189254, 2007) was public before any patient result but the member drug's own result came after one (2013), is the member's track a retrodiction?",
+  "Safety 2-3: normal rodents showed no locomotor activation; psychosis appeared in schizophrenia patients on antipsychotics at about ten times the dose used in other populations, not in healthy volunteers. Contradicted silence, or untested because the model was never run in the trial's population?"
+ ],
+ "lint_after_models": [],
+ "could_not_read": [
+  "Esbenshade 2012 (JPET), Egan 2013, Jarskog 2015, Wilson 2013, Hudzik 2013, Nathan 2013: abstracts only (paywalled).",
+  "fc.py returned HTTP 402 (Firecrawl credits exhausted); PMC full texts were fetched with curl instead. PubMed MCP metadata tool was denied; dates came from NCBI efetch and Crossref.",
+  "GSK study register page for 113147 shows a result summary with no posting date.",
+  "Congress abstracts for the ABT-288 and GSK239512 schizophrenia trials and for ABT-288 preclinical data before 2012: two web searches found none; archives were not searched directly."
+ ],
+ "missing_resolved": [
+  "(a) Appended as dose 8: ABT-288 / abbott-rodent-cognition-battery, 2012, same, healthy volunteers, Othman 2013 (full text read). Dose 2 (2013) now has strengthens true.",
+  "(b) Appended as a new dose track abbott-rat-eeg-wakefulness / abt-288 / oral: dose 9 (opener, 2008 proxy, untested), dose 10 (2012, same, margin_stated true, healthy volunteers, Othman 2013) and dose 11 (2013, same, strengthens, patients, Othman 2014 paired with Othman 2013).",
+  "(c) Hudzik 2013 set as model_src (tier 1) on safety 2 and safety 3; abstract read. Year and status unchanged."
+ ],
+ "missing_declined": [
+  "(c, second half) No separate track for Hudzik 2013's abuse-liability prediction: it is part of the same rodent CNS safety system, no human abuse-liability comparison exists, and the track's status is set by the psychosis comparison."
+ ],
+ "adjudicator_could_not_read": [
+  "Wilson 2013 full text (closed access; Unpaywall and Semantic Scholar list no open copy; fc.py still fails). Whether it reports a GSK239512 rat cognition result is unknown.",
+  "Esbenshade 2012 full text (abstract only), so the rat EEG margin is quoted from Othman 2013. Hudzik 2013 at abstract level."
+ ],
+ "lint_after_adjudication": []
+}

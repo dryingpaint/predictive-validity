@@ -1,0 +1,372 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/skin-disease-caused-by-bacterial-infection-bacterial-50s-ribosome-oxazolidinone-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Louie 2011 (PMC full text). The paper says part of the work was presented at ICAAC/IDSA 2008 (abstr. A-985, TR-701 mouse thigh), before ECCMID 2009. Opener and model_first_use_year should be 2008; status stays.",
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date; each cell opens at the track's first use of the model, and model_first_use_year is the system's",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "untested",
+   "adjudicated_year": 2008,
+   "adjudication_note": "Rule 6 (dating): Louie 2011 itself says part of the work was presented at ICAAC/IDSA 2008 (abstr. A-985). Opener year and model_first_use_year 2009 -> 2008; status untested stays."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2014 full text (PMC4023790), epub 6 Jan 2014. Thigh CFU readout; neither registry record nor Zhao 2022 abstract reports on-treatment bacterial load. Untested, not_measured holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Louie 2011 (PMC full text). The paper says part of the work was presented at ICAAC/IDSA 2008 (abstr. A-985, TR-701 mouse thigh), before ECCMID 2009. Opener and model_first_use_year should be 2008; status stays.",
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date; each cell opens at the track's first use of the model, and model_first_use_year is the system's",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "untested",
+   "adjudicated_year": 2008,
+   "adjudication_note": "Rule 6 (dating): Louie 2011 itself says part of the work was presented at ICAAC/IDSA 2008 (abstr. A-985). Opener year and model_first_use_year 2009 -> 2008; status untested stays."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Prokocimer 2011 full text; ref 23 is ICAAC 2009 A1-1935. Trius release of 8 June 2009 opened (BioSpace copy): 200 mg efficacy 'consistent with the dose predictions based on animal efficacy studies'. Dose statement not public before human 200 mg data: retro, 2009.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Flanagan 2014 full text; target fAUC/MIC 3 traced to Louie 2011 and Drusano 2011 thigh studies. FDA clin pharm review (bundle) gives AUC/MIC 15 from the non-neutropenic thigh model. Target predates phase 3 PK: same, 2014.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2014 gives doses only. Yuan 2022 (PMC9217102) read: target 2.3 'based on the results of in vivo PK/PD studies (5)'; the word thigh does not occur. No published contezolid thigh PK/PD target found. Untested, unpublished holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Louie 2011 (PMC full text). The paper says part of the work was presented at ICAAC/IDSA 2008 (abstr. A-985, TR-701 mouse thigh), before ECCMID 2009. Opener and model_first_use_year should be 2008; status stays.",
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date; each cell opens at the track's first use of the model, and model_first_use_year is the system's",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "untested",
+   "adjudicated_year": 2008,
+   "adjudication_note": "Rule 6 (dating): Louie 2011 itself says part of the work was presented at ICAAC/IDSA 2008 (abstr. A-985). Opener year and model_first_use_year 2009 -> 2008; status untested stays."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Prokocimer 2011 full text: primary objective clinical response at test of cure, three dose arms, no comparator. Release of 8 June 2009 opened (98/94/94% cure). Linezolid's patient result predates the model: retro, 2009.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2014 full text, epub 6 Jan 2014. Opener for contezolid on the thigh track; no contezolid patient efficacy public then.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry API read: primary outcome title verbatim, 72/80 and 35/40, results posted 2024-11-04, no publication listed. PR Newswire release of 3 Nov 2015 opened with the same counts. Retro (linezolid precedes), 2015.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry API: outcome title verbatim, 102/131 and 51/65, results 2021-04-30. Release of 9 Sept 2019 opened (77.9% vs 78.5%). Liu 2022 full text shows the thigh figure. Protocol text not opened; no earlier public model source found.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: does a study protocol posted on the registry count as the model side's first public date (rule 6 does not list one)? Drafter's 2021 kept; otherwise 2022 (Liu 2022)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2014 full text: 7-day mortality ED50s against S. aureus, enterococci, streptococci. Opener year right for contezolid. The FDA cross-discipline review lists tedizolid systemic infections in mice, so model_first_use_year 2014 is too late (see missing).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry API and the 3 Nov 2015 release opened (72/80 vs 35/40); model_src Li 2014 Table 2 systemic ED50s. Model after linezolid's patient result: retro, never same. Year 2015, class level hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry API (102/131 vs 51/65) and 9 Sept 2019 release opened. Liu 2022 full text gives the S. aureus septicemia ED50 and names septicemia, peritonitis and thigh tests. Retro holds; protocol text behind year 2021 not opened.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: does a study protocol posted on the registry count as the model side's first public date (rule 6 does not list one)? Drafter's 2021 kept; otherwise 2022 (Liu 2022)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Moran 2014 abstract (epub 5 June 2014), quote verbatim. Topline dated 25 Mar 2013 confirmed on RTTNews (non-inferiority met, 10% margin). Retro, 2013 hold. This IV-to-oral track has no opener; ESTABLISH-1 is absent (see missing).",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Label (bundle) sections 5/6.1 and 13.2 read: quote verbatim; rat 1- and 3-month marrow hypocellularity at 6-fold exposure or more. Tedizolid phase 1 haematology was public by June 2009 (Trius release), so retro holds. Earlier congress rat data not searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gordeev 2014 abstract, epub 16 Apr 2014; quote is part of a sentence. Abstract names no species and says the paper also reviews a phase I summary, so a comparison may already sit in this paper. Full text not read.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: may a track be named for a rat study when its abstract-level model source names no species, and does a phase 1 summary in that paper make the first comparison 2014? Full text unread; drafter kept."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PR Newswire release of 3 Nov 2015 opened: CEO quote verbatim; China phase 2 platelet statement present. Model side abstract-level only (species unread). Prediction of less myelosuppression public 2014, before this result: same, tier 5, trial_unreported true.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zhao 2022 abstract quote verbatim. Hoy 2021 (PMC8536612, Drugs, 7 Aug 2021) opened: white cells 0.3% vs 3.4%, platelets 0% vs 2.3%. Year 2021, same with strengthens hold. Model side abstract-level.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Flanagan 2013 full text (PMC3697335): quote in abstract; ref 37 is ICAAC 2008 abstr. F1-2067 on the rat tyramine pressor test, not read. Untested opener at 2008 holds. FDA pharmacology review lists both rodent studies.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: do the rat tyramine pressor test and the mouse head-twitch test count as one model system under one model_id? Drafter's single system kept."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Flanagan 2013 full text, epub 22 Apr 2013: source itself compares the rat result (public 2008) with the volunteer tyramine and pseudoephedrine studies. Model before the human result: same, 2013. Label section 12.2 agrees. Earlier congress report of the human studies not searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Wang 2021 abstract, epub 29 Apr 2021, quote verbatim; rat tyramine challenge also negative. No human tyramine or serotonergic interaction study found for contezolid acefosamil. Untested, not_measured holds. Protocol exclusions not opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Release of 9 Sept 2019 opened (BioSpace): quote verbatim. Wang 2024 abstract (epub 18 Jan 2024): 4-week rat and dog studies, no myelosuppressive platelet fall. Model after patient result: retro. Liu 2022 already asserts attenuated myelosuppression, so year may be 2022.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudicated_year": 2022,
+   "adjudication_note": "Rule 6 (congress abstract dates): Liu 2022 cites the 4-week rat toxicology at ECCMID April 2022; year 2024 -> 2022, still after the 2019 result: retro. RULE QUESTION: may beagle dogs sit under a rat model_id?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "JAMA abstract read (PubMed 23403680): quote verbatim, 79.5% vs 79.4%, 10% margin. Release of 19 Dec 2011 opened (BioSpace copy). Linezolid precedes the model: retro with strengthens, 2011.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zhao 2022 abstract read (PubMed 35265985): quote verbatim, 271/292 vs 284/304. Hoy 2021 full text opened (7 Aug 2021) with the same rates. Retro with strengthens, 2021.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same trial as efficacy 11, scored on the systemic infection track; Li 2014 systemic ED50 quote found in full text. Retro with strengthens, 2021.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Louie 2011 full text read (PMC3122459): quote verbatim; ICAAC/IDSA 2008 abstr. A-985 stated in the paper. Opener for the route track of efficacy 9; mice dosed intraperitoneally.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Choi 2012 abstract read: quote verbatim, oral ED50s 3.19-11.53 mg/kg/day. FDA cross-discipline review (bundle) lists staphylococcal systemic infections too. model_first_use_year of the system moves to 2012; earlier congress reports not found.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "JAMA abstract and Choi 2012 abstract read. Model side public June 2012, after the Dec 2011 topline: paired year 2012, retro.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA cross-discipline review (bundle) read: quote verbatim; 'Efficacy was demonstrated in all models tested.' Primary report and its date not found; year 2014 is the review's and may be late.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "JAMA abstract read; model side is the FDA review's list (2014). Retro under the target rule; year rests on the review date.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Schlosser 2015 abstract read: quote verbatim; FDA pharmacology review and label read in the bundle. RULE QUESTION: does a 6-day trial with neuropathy rates like linezolid's test a 9-month rat prediction of no neuropathy? Kept untested, not_measured.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "NOT ADDED (no source read for it): rat skin and soft tissue infection model run with tedizolid. The FDA cross-discipline review of NDA 205435 (sources/205435/205435Orig1s000CrossR.txt, lines 406-410) only lists it; the primary report and its date were not found, and whether it shares a model_id with the mouse skin model (added as efficacy 16-17) waits on the rule question about two systems under one id.",
+  "NOT ADDED (no source shows the experiment): contezolid itself in the rodent MAO-interaction models. Wang 2021 (abstract read) reports contezolid's MAO-A/B inhibition in vitro only; the mouse head-twitch and rat tyramine tests were run with oral contezolid acefosamil (safety 7). Gordeev 2014's abstract claims reduced MAOI potential without naming a model; its full text is paywalled and was not read."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "rodent-mao-interaction holds two systems (rat tyramine pressor, mouse head-twitch) under one model_id, and rat-repeat-dose-toxicology takes in beagle dogs for contezolid acefosamil (Wang 2024). CHECKER_BRIEF lists 'two systems sharing one' as a failure; do a toxicology package or two assays for one liability count as one system?",
+  "Safety 2-4 (contezolid, rat-repeat-dose-toxicology): the model_src (Gordeev 2014) was read at abstract level by drafter and checker, names no species, and by its abstract also carries the phase I summary. Can a track be named for a rat study when the cited model source is not shown to be one, and if the phase I haematology sits in the same paper is the first comparison 2014 rather than 2015?",
+  "Efficacy 5 and 8: the year 2021 rests on a study protocol posted to the registry as the first public statement of the model result. Does a posted protocol count as the model side becoming public when model_src is a 2022 paper?",
+  "Safety 9 (added at adjudication): does a 6-day phase 3 with neuropathy rates similar to linezolid's test a 9-month rat prediction of no neuropathy, or is the track untested (not_measured) until patients are treated for longer? Kept untested.",
+  "Efficacy 14-17 (added at adjudication): a model system's first-use year is set by the earliest report read (Choi 2012; the 2014 FDA review). Should an FDA review's list of models, with no primary report found, open a track at the review's year?"
+ ],
+ "rule_questions_settled": [
+  "Safety 8 year: settled by rule 6. The 4-week rat toxicology was a congress abstract (32nd ECCMID, April 2022), cited by Liu 2022, so the retro is dated 2022, not 2024."
+ ],
+ "adjudicated_by": "adjudicator"
+}

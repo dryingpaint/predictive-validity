@@ -4,7 +4,7 @@ allergic-rhinitis-ptgdr2-antagonists,allergy,3,same,contra,same,same,False,direc
 allergic-rhinitis-allergen-immunotherapy,allergy,3,same,same,same,same,True,downstream,allergen_challenge_human
 crohn-disease-anti-il23a-antibodies,autoimmune,4,same,same,same,contra,True,downstream,inflammatory_disease_model
 psoriasis-jak1-inhibitors,autoimmune,2,retro,retro,retro,untested,False,downstream,donor_primary_human
-psoriasis-pde4-inhibitors,autoimmune,2,same,untested,untested,retro,False,downstream,donor_primary_human
+psoriasis-pde4-inhibitors,autoimmune,3,same,untested,untested,retro,False,downstream,donor_primary_human
 psoriasis-anti-il23a-antibodies,autoimmune,4,retro,same,same,retro,True,downstream,xenograft_pdx
 rheumatoid-arthritis-syk-inhibitors,autoimmune,2,same,contra,untested,same,False,direct,tox_cv_safety_pharm
 rheumatoid-arthritis-anti-csf2-antibodies,autoimmune,3,same,same,same,same,False,downstream,inflammatory_disease_model
@@ -181,3 +181,7 @@ respiratory-syncytial-virus-infectious-disease-rsv-f-protein-inhibitors,infectio
 tinea-pedis-fungal-cyp51-azole-inhibitors,infectious_disease,4,same,untested,retro,same,True,proximal,cell_line_assay
 type-2-diabetes-mellitus-gipr-glp1r-agonists,endocrine,4,untested,same,same,untested,True,downstream,metabolic_disease_model
 urinary-tract-infection-bacterial-beta-lactamase-diazabicyclooctane-inhibitors,infectious_disease,4,same,same,same,same,True,proximal,infected_or_chimeric_liver
+alzheimer-disease-chrna7-agonists,neurology,3,same,same,untested,untested,False,,pkpd_occupancy_animal
+breast-cancer-akt1-akt2-akt3-inhibitors,oncology,4,same,same,same,same,True,proximal,donor_primary_human
+colorectal-cancer-map2k1-2-inhibitors,oncology,3,untested,contra,retro,untested,False,proximal,donor_primary_human
+melanoma-map2k1-2-inhibitors,oncology,4,same,same,same,same,True,proximal,xenograft_cell_line

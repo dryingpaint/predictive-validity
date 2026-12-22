@@ -199,8 +199,8 @@
     "source_calls_it": null,
     "population": "Primary sclerosing cholangitis",
     "confidence": "low",
-    "confidence_note": "Year from the sponsor's topline announcement of 31 July 2017, seen only as a Healio report (https://www.healio.com/hepatology/autoimmune-cholestatic-biliary-diseases/news/online/%7B7d872c73-9da3-4f47-819f-b88b220696b7%7D/intercept-announces-ocaliva-effective-for-psc), not the release itself. The margin was computed for exposure at 10 mg in the PBC programme; exposure in PSC patients was not compared with it. In the uncontrolled extension 9 of 13 adverse-event discontinuations were hepatic (bilirubin, enzymes, ascites, jaundice), which the authors did not attribute to drug.",
-    "judgement": "Scored same with margin_stated on the 24-week placebo-controlled phase, where ALT and AST fell and bilirubin was unchanged. Not treated as a retrodiction although the toxicology became public (2016) after obeticholic acid's first patient safety data in other diseases: the studies were run before those trials. The liver harm is counted here, not in safety. Cilofexor's 100 mg dose came from healthy-volunteer pharmacodynamics (doi:10.1111/cts.13469), not from a model.",
+    "confidence_note": "Year from the sponsor's topline announcement of 31 July 2017, read as exhibit 99.2 of Intercept's 8-K of that date. The margin was computed for exposure at 10 mg in the PBC programme; exposure in PSC patients was not compared with it. In the uncontrolled extension 9 of 13 adverse-event discontinuations were hepatic (bilirubin, enzymes, ascites, jaundice), which the authors did not attribute to drug.",
+    "judgement": "Scored same with margin_stated on the 24-week placebo-controlled phase, where ALT and AST fell and bilirubin was unchanged. Not treated as a retrodiction although the toxicology became public (2016) after obeticholic acid's first patient safety data in other diseases: the studies were run before those trials. The toxicology's liver finding is counted here, not in safety; the liver harm the Mdr2−/− mouse predicted is that model's own safety track. Cilofexor's 100 mg dose came from healthy-volunteer pharmacodynamics (doi:10.1111/cts.13469), not from a model.",
     "route": "oral",
     "population_group": "unselected",
     "combination_with": null,
@@ -282,13 +282,13 @@
     "source_calls_it": null,
     "population": "Primary sclerosing cholangitis",
     "confidence": "medium",
-    "confidence_note": "Abstract read (PMID 25500425).",
+    "confidence_note": "Abstract read (PMID 25500425). Year 2010 is the EASL congress abstract of the same trial (Mason et al., J Hepatol 52:S1–S2, doi:10.1016/S0168-8278(10)60004-9; Crossref record 2010-04-14), known by title and date only: the publisher returned 403, so the abstract text was not read; whether it gave pruritus by dose is unconfirmed.",
     "judgement": "The regimen target is the PBC-therapeutic daily dose, which AESOP's paper says its 5–10 mg arm was chosen to match.",
     "route": "oral",
     "population_group": "unselected",
     "combination_with": null,
     "drug": "obeticholic acid",
-    "year": 2014,
+    "year": 2010,
     "status": "untested",
     "src": "https://doi.org/10.1053/j.gastro.2014.12.005",
     "srcLabel": "Hirschfield 2015",
@@ -299,7 +299,7 @@
     "model": "Obeticholic acid response in patients with primary biliary cholangitis (other indication)",
     "model_kind": "cross_indication",
     "prediction_level": "class",
-    "model_first_use_year": 2014
+    "model_first_use_year": 2010
    },
    {
     "retrodiction": false,
@@ -341,7 +341,7 @@
     "model": "Obeticholic acid response in patients with primary biliary cholangitis (other indication)",
     "model_kind": "cross_indication",
     "prediction_level": "class",
-    "model_first_use_year": 2014
+    "model_first_use_year": 2010
    }
   ],
   "efficacy": [
@@ -404,7 +404,7 @@
     "source_calls_it": null,
     "population": "Primary sclerosing cholangitis",
     "confidence": "medium",
-    "confidence_note": "Full text read (PMC8157171). Year from the topline announcement of 31 July 2017, seen only as a Healio report of the sponsor release; registry results posted 2018-05-30. ALP is a surrogate; no trial of obeticholic acid in PSC tested fibrosis or clinical outcome.",
+    "confidence_note": "Full text read (PMC8157171). Year from the topline announcement of 31 July 2017, read as exhibit 99.2 of Intercept's 8-K of that date; registry results posted 2018-05-30. ALP is a surrogate; no trial of obeticholic acid in PSC tested fibrosis or clinical outcome.",
     "judgement": "Paired by me; the trial paper does not discuss the mouse result. Scored on the trial's primary endpoint as the brief requires, so a mouse that showed no benefit is contradicted by a positive ALP trial. Co-primary was safety. Whether the mouse was right about the disease course is untested for this drug; cilofexor's phase 3 belongs to its own track.",
     "route": "oral",
     "population_group": "unselected",
@@ -447,7 +447,7 @@
     "source_calls_it": "partial",
     "population": "Non-cirrhotic large-duct primary sclerosing cholangitis",
     "confidence": "medium",
-    "confidence_note": "PRIMIS read at abstract level (PMID 41173015; the quote is PubMed's rendering). Mouse paper full text read (PMC10568427). Not verified: the date the futility stop first became public. The paper gives the stop as 26 September 2022 and the registry record carries the reason, but I could not date its posting, and found no sponsor release; numeric results were posted 2023-11-29. If the stop was not public before 3 August 2023, the track reads retro in 2023 (phase 2 biochemistry reproduced) and then contra on the November 2023 results; the latest status is the same.",
+    "confidence_note": "PRIMIS read at abstract level (PMID 41173015; the quote is PubMed's rendering). Mouse paper full text read (PMC10568427). Not verified: the date the futility stop first became public. The paper gives the stop as 26 September 2022 and the registry record carries the reason, but I could not date its posting, and found no sponsor release; numeric results were posted 2023-11-29. If the stop was not public before 3 August 2023, the track reads retro in 2023 (phase 2 biochemistry reproduced) and then contra on the November 2023 results; the latest status is the same. patient_trials also lists the phase 2's 96-week open-label extension (PMID 35934287, epub 2022-08-04) and the phase 1b study in PSC with compensated cirrhosis (PMID 38976363; registry results 2023-07-27), both read at abstract level; neither had a fibrosis primary endpoint, so neither changes the status.",
     "judgement": "Retrodiction: the first cilofexor data in a PSC model appeared after patient results for the target. It reproduced the phase 2 fall in ALP, which its authors cite as agreement ('in line with the findings of a 12-week, randomized, placebo-controlled phase II study'), but not the phase 3 futility on fibrosis, the primary endpoint, so contra with source_calls_it partial. The phase 2 primary was safety and ALP exploratory, so it sits in patient_trials. Cilofexor entered PSC patients on rat liver-fibrosis data from another indication, not on a PSC model. No opener, as in the engagement cell.",
     "route": "oral",
     "population_group": "unselected",
@@ -468,6 +468,18 @@
       "registry_date": "2019-03-12",
       "doi": "10.1002/hep.30509",
       "quote": "The primary endpoint of the study was the safety of cilofexor in patients with PSC, as evaluated by examining the incidence of treatment‐emergent AEs, including serious adverse events (SAEs), and clinical laboratory tests."
+     },
+     {
+      "nct": "NCT02943460",
+      "registry_date": "2019-03-12",
+      "doi": "10.1016/j.cgh.2022.07.024",
+      "quote": "In this 96-week OLE of a phase II study of PSC, cilofexor was safe and improved liver biochemistry and biomarkers of cholestasis and cellular injury."
+     },
+     {
+      "nct": "NCT04060147",
+      "registry_date": "2023-07-27",
+      "doi": "10.14309/ctg.0000000000000744",
+      "quote": "Escalating doses of cilofexor over 12 weeks were well tolerated and improved cholestasis markers in patients with compensated cirrhosis due to primary sclerosing cholangitis (NCT04060147)."
      }
     ],
     "note": "Mice (August 2023) showed less fibrosis on cilofexor; phase 3 PRIMIS, stopped for futility in September 2022, found no effect on fibrosis progression.",
@@ -497,13 +509,13 @@
     "source_calls_it": null,
     "population": "Primary sclerosing cholangitis",
     "confidence": "medium",
-    "confidence_note": "Abstract read (PMID 25500425; epub 2014-12-11). Congress abstracts of the PBC phase 2 trials (EASL 2010 and 2011, named by the checker) were public earlier and were not opened, so 2014 may be late by up to four years.",
-    "judgement": "AESOP's paper names the PBC data as the basis: 'Based on the known biological effects of FXR activation and the efficacy of OCA for treating PBC, OCA has been selected to be studied in patients with PSC.' Opened at the first peer-reviewed report of the PBC result.",
+    "confidence_note": "Abstract read (PMID 25500425; epub 2014-12-11). Year 2010 is the EASL congress abstract of the same trial (Mason et al., J Hepatol 52:S1–S2, doi:10.1016/S0168-8278(10)60004-9; Crossref record 2010-04-14), known by title and date only: the publisher returned 403, so the abstract text was not read.",
+    "judgement": "AESOP's paper names the PBC data as the basis: 'Based on the known biological effects of FXR activation and the efficacy of OCA for treating PBC, OCA has been selected to be studied in patients with PSC.' Opened at the trial's first public report, the EASL 2010 abstract; the quote is from the peer-reviewed report.",
     "route": "oral",
     "population_group": "unselected",
     "combination_with": null,
     "drug": "obeticholic acid",
-    "year": 2014,
+    "year": 2010,
     "status": "untested",
     "src": "https://doi.org/10.1053/j.gastro.2014.12.005",
     "srcLabel": "Hirschfield 2015",
@@ -514,7 +526,7 @@
     "model": "Obeticholic acid response in patients with primary biliary cholangitis (other indication)",
     "model_kind": "cross_indication",
     "prediction_level": "class",
-    "model_first_use_year": 2014
+    "model_first_use_year": 2010
    },
    {
     "retrodiction": false,
@@ -557,7 +569,7 @@
     "model": "Obeticholic acid response in patients with primary biliary cholangitis (other indication)",
     "model_kind": "cross_indication",
     "prediction_level": "class",
-    "model_first_use_year": 2014
+    "model_first_use_year": 2010
    },
    {
     "retrodiction": false,
@@ -661,13 +673,13 @@
     "source_calls_it": null,
     "population": "Non-cirrhotic large-duct primary sclerosing cholangitis",
     "confidence": "low",
-    "confidence_note": "Full paper read at abstract level (PMID 33435509, epub 2021-01-09). Year 2018 is the congress abstract the phase 2 PSC paper cites as reference 15 (Schwabl, J Hepatol 2018;68:S471–S472), which I did not open; the PSC phase 2 trial had started in 2016, so the data existed earlier inside the sponsor.",
-    "judgement": "A fibrosis model of another liver disease, kept as an animal track because the PSC phase 2 paper (doi:10.1002/hep.30509) cites it as the drug's preclinical evidence. Not marked a retrodiction although obeticholic acid's PSC result (ALP, July 2017) was public first: that trial measured no fibrosis endpoint for the rat to reproduce. A strict reading of the post-dating rule would mark it one.",
+    "confidence_note": "Full paper read at abstract level (PMID 33435509, epub 2021-01-09). Year 2016 is the EASL congress abstract (Schwabl et al., 'The non-steroidal FXR agonist GS-9674 reduces liver fibrosis and ameliorates portal hypertension in a rat NASH model', J Hepatol 64:S165–S166, doi:10.1016/S0168-8278(16)01674-3), known by title and date only: the publisher returned 403, so the abstract text was not read. The PSC phase 2 paper cites a later abstract (Schwabl, J Hepatol 2018;68:S471–S472) as reference 15.",
+    "judgement": "A fibrosis model of another liver disease, kept as an animal track because the PSC phase 2 paper (doi:10.1002/hep.30509) cites it as the drug's preclinical evidence. Not a retrodiction for PSC: the rat result (April 2016) preceded every FXR agonist result in PSC patients, the first being obeticholic acid's ALP topline of July 2017. Whether obeticholic acid's fibrosis result in NASH patients (FLINT, 2014) makes it one is an open rule question.",
     "route": "oral",
     "population_group": "unselected",
     "combination_with": null,
     "drug": "cilofexor",
-    "year": 2018,
+    "year": 2016,
     "status": "untested",
     "src": "https://doi.org/10.3390/biomedicines9010060",
     "srcLabel": "Schwabl 2021",
@@ -678,7 +690,7 @@
     "model": "Rat NASH fibrosis model (choline-deficient high-fat diet plus sodium nitrite) dosed with cilofexor",
     "model_kind": "animal",
     "prediction_level": "class",
-    "model_first_use_year": 2018
+    "model_first_use_year": 2016
    },
    {
     "retrodiction": false,
@@ -700,8 +712,8 @@
     "source_calls_it": null,
     "population": "Non-cirrhotic large-duct primary sclerosing cholangitis",
     "confidence": "medium",
-    "confidence_note": "PRIMIS read at abstract level (PMID 41173015; quote as in the draft's Mdr2 entry, which the checker found in the abstract). Dated by the registry results posting (2023-11-29); the futility stop of September 2022 may have been public earlier, which neither the drafter nor the checker could date.",
-    "judgement": "Paired by me. Prospective: the rat result (2018) preceded every cilofexor fibrosis result in PSC. Scored on PRIMIS's primary endpoint, histological fibrosis progression, which is the rat's own readout. The rats had NASH, not cholangitis, so the model was never a PSC model; the contra is for its use as the basis of the PSC programme.",
+    "confidence_note": "PRIMIS read at abstract level (PMID 41173015; quote as in the draft's Mdr2 entry, which the checker found in the abstract). Dated by the registry results posting (2023-11-29); the futility stop of September 2022 may have been public earlier, which neither the drafter nor the checker could date. patient_trials also lists the phase 2's 96-week open-label extension (PMID 35934287, epub 2022-08-04) and the phase 1b study in PSC with compensated cirrhosis (PMID 38976363; registry results 2023-07-27), both read at abstract level; neither had a fibrosis primary endpoint, so neither changes the status.",
+    "judgement": "Paired by me. Prospective: the rat result (2016) preceded every cilofexor fibrosis result in PSC. Scored on PRIMIS's primary endpoint, histological fibrosis progression, which is the rat's own readout. The rats had NASH, not cholangitis, so the model was never a PSC model; the contra is for its use as the basis of the PSC programme.",
     "route": "oral",
     "population_group": "unselected",
     "combination_with": null,
@@ -716,6 +728,18 @@
       "registry_date": "2019-03-12",
       "doi": "10.1002/hep.30509",
       "quote": "The primary endpoint of the study was the safety of cilofexor in patients with PSC, as evaluated by examining the incidence of treatment‐emergent AEs, including serious adverse events (SAEs), and clinical laboratory tests."
+     },
+     {
+      "nct": "NCT02943460",
+      "registry_date": "2019-03-12",
+      "doi": "10.1016/j.cgh.2022.07.024",
+      "quote": "In this 96-week OLE of a phase II study of PSC, cilofexor was safe and improved liver biochemistry and biomarkers of cholestasis and cellular injury."
+     },
+     {
+      "nct": "NCT04060147",
+      "registry_date": "2023-07-27",
+      "doi": "10.14309/ctg.0000000000000744",
+      "quote": "Escalating doses of cilofexor over 12 weeks were well tolerated and improved cholestasis markers in patients with compensated cirrhosis due to primary sclerosing cholangitis (NCT04060147)."
      }
     ],
     "src": "https://doi.org/10.1016/S2468-1253(25)00208-0",
@@ -728,7 +752,7 @@
     "model": "Rat NASH fibrosis model (choline-deficient high-fat diet plus sodium nitrite) dosed with cilofexor",
     "model_kind": "animal",
     "prediction_level": "class",
-    "model_first_use_year": 2018
+    "model_first_use_year": 2016
    }
   ],
   "safety": [
@@ -751,9 +775,9 @@
     "magnitude_basis": null,
     "source_calls_it": null,
     "population": "Primary sclerosing cholangitis",
-    "confidence": "low",
-    "confidence_note": "Both full texts read. AESOP (doi:10.1016/j.jhep.2020.02.033, registry results 2018-05-30): ALT and AST fell in all arms over 24 weeks and bilirubin was unchanged; in the extension 13 patients stopped for adverse events, 9 of them hepatic, with no control arm.",
-    "judgement": "Kept untested (unsettled) rather than contra: the 24-week controlled data argue against the predicted harm, but the same ALP observation already scores contra in efficacy, and the extension's hepatic discontinuations cannot be told from disease progression. A stricter reading scores contra, magnitude opposite, in 2017. One entry, since a second untested entry on the track would add no status. Dose-related pruritus (67% vs 46% placebo) was the main patient harm; the mice were not assessed for itch, so their silence is not scored.",
+    "confidence": "high",
+    "confidence_note": "Full text read (PMC3744065).",
+    "judgement": "The named harm is liver injury worsening on the drug (serum ALT and ALP, fibrosis). The mice were not assessed for itch, so their silence on pruritus is not scored. The comparison with patients is the track's 2017 entry.",
     "route": "oral",
     "population_group": "unselected",
     "combination_with": null,
@@ -765,13 +789,11 @@
     "model_kind": "animal",
     "prediction_level": "class",
     "model_first_use_year": 2011,
-    "untested_reason": "unsettled",
-    "note": "INT-747 worsened liver injury in Mdr2−/− mice. AESOP's controlled phase showed no such signal; its uncontrolled extension had nine hepatic discontinuations.",
-    "short": "Mouse liver harm; patients unclear",
+    "note": "INT-747 (obeticholic acid) worsened liver injury and fibrosis in Mdr2−/− mice; no patient with PSC had been dosed.",
+    "short": "Mouse: liver injury worse",
     "src": "https://doi.org/10.1002/hep.24537",
     "srcLabel": "Baghdasaryan 2011",
-    "quote": "In contrast to INT-767, the selective FXR agonist, INT-747, enhanced liver injury and fibrosis in the Mdr2−/− model.",
-    "reason": "Controlled phase clean, extension unclear"
+    "quote": "In contrast to INT-767, the selective FXR agonist, INT-747, enhanced liver injury and fibrosis in the Mdr2−/− model."
    },
    {
     "subjects": null,
@@ -834,13 +856,13 @@
     "source_calls_it": null,
     "population": "Primary sclerosing cholangitis",
     "confidence": "medium",
-    "confidence_note": "Abstract read (PMID 25500425).",
+    "confidence_note": "Abstract read (PMID 25500425). Year 2010 is the EASL congress abstract of the same trial (Mason et al., J Hepatol 52:S1–S2, doi:10.1016/S0168-8278(10)60004-9; Crossref record 2010-04-14), known by title and date only: the publisher returned 403, so the abstract text was not read; whether it gave pruritus by dose is unconfirmed.",
     "judgement": "The named harm is pruritus rising with dose.",
     "route": "oral",
     "population_group": "unselected",
     "combination_with": null,
     "drug": "obeticholic acid",
-    "year": 2014,
+    "year": 2010,
     "status": "untested",
     "src": "https://doi.org/10.1053/j.gastro.2014.12.005",
     "srcLabel": "Hirschfield 2015",
@@ -851,7 +873,7 @@
     "model": "Obeticholic acid response in patients with primary biliary cholangitis (other indication)",
     "model_kind": "cross_indication",
     "prediction_level": "class",
-    "model_first_use_year": 2014
+    "model_first_use_year": 2010
    },
    {
     "retrodiction": false,
@@ -873,13 +895,13 @@
     "source_calls_it": null,
     "population": "Primary sclerosing cholangitis",
     "confidence": "medium",
-    "confidence_note": "Full text read (PMC8157171). Dated by the registry results posting (2018-05-30); not checked whether the July 2017 topline gave pruritus rates, which would make it 2017.",
+    "confidence_note": "Full text read (PMC8157171). Year from the sponsor's topline of 31 July 2017 (Intercept 8-K, exhibit 99.2, read), which gave pruritus in 46%, 60% and 67% of the placebo, 1.5–3 mg and 5–10 mg groups and said its severity rose with dose; registry results 2018-05-30.",
     "judgement": "Paired by me. The trial paper says pruritus 'has been shown to be manageable in other diseases' but does not compare rates with PBC.",
     "route": "oral",
     "population_group": "unselected",
     "combination_with": null,
     "drug": "obeticholic acid",
-    "year": 2018,
+    "year": 2017,
     "status": "same",
     "src": "https://doi.org/10.1016/j.jhep.2020.02.033",
     "srcLabel": "Kowdley 2020",
@@ -891,7 +913,47 @@
     "model": "Obeticholic acid response in patients with primary biliary cholangitis (other indication)",
     "model_kind": "cross_indication",
     "prediction_level": "class",
-    "model_first_use_year": 2014
+    "model_first_use_year": 2010
+   },
+   {
+    "subjects": "patients",
+    "comparison_stated": false,
+    "source_tier": 1,
+    "model_src": "https://doi.org/10.1002/hep.24537",
+    "model_src_tier": 1,
+    "trial_unreported": false,
+    "patient_signal_reversed": false,
+    "epub_year": 2020,
+    "print_year": 2020,
+    "registry_date": "2018-05-30",
+    "model_filed": null,
+    "product_in_model": true,
+    "retrodiction": false,
+    "imported_from": null,
+    "magnitude": "opposite",
+    "magnitude_basis": "liver injury: serum ALT and ALP raised in INT-747-fed Mdr2−/− mice; in patients on 5–10 mg ALP fell, median ALT and AST fell and bilirubin was unchanged over 24 weeks",
+    "source_calls_it": null,
+    "population": "Primary sclerosing cholangitis",
+    "confidence": "low",
+    "confidence_note": "Full text read (PMC8157171). Year from the sponsor's topline of 31 July 2017 (Intercept 8-K, exhibit 99.2, read), which gave the ALP fall and said adverse events other than pruritus were similar across the three arms; ALT, AST and bilirubin were first public with the registry results (2018-05-30). In the uncontrolled extension 13 patients stopped for adverse events, 9 of them hepatic, which cannot be told from disease progression.",
+    "judgement": "Added at adjudication, on the checker's correction; paired, since the trial paper does not discuss the mouse result. The mouse named a harm, liver injury worsening on the drug. Over the 24-week placebo-controlled phase patients showed the opposite, and a predicted harm that never appeared is contra with magnitude opposite. The ALP result also scores contra in efficacy; whether one worsened disease readout counts in both cells is an open rule question.",
+    "route": "oral",
+    "population_group": "unselected",
+    "combination_with": null,
+    "model_id": "mdr2-ko-mouse",
+    "drug": "obeticholic acid",
+    "year": 2017,
+    "status": "contra",
+    "model": "Mdr2−/− (Abcb4−/−) mouse model of sclerosing cholangitis",
+    "model_kind": "animal",
+    "prediction_level": "class",
+    "model_first_use_year": 2011,
+    "note": "The liver injury obeticholic acid caused in Mdr2−/− mice did not appear in PSC patients: over 24 weeks ALP, ALT and AST fell and bilirubin was unchanged.",
+    "short": "Mouse liver harm not seen in patients",
+    "src": "https://doi.org/10.1016/j.jhep.2020.02.033",
+    "srcLabel": "Kowdley 2020",
+    "quote": "OCA was generally safe and well tolerated with no evidence of worsening total bilirubin or other liver chemistries.",
+    "reason": "Predicted liver harm did not appear"
    }
   ]
  }

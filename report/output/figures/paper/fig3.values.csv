@@ -1,17 +1,18 @@
 level,group,disease_content,family,kind_group,held,predictions,lo,hi
-group,Driven by the disease's cause,patients_disease+engineered_cause,,,80,178,0.3468208092485549,0.55681988296135
-subgroup,The patients' own disease,patients_disease,,,34,67,0.3333333333333333,0.6785824514991181
-family,The patients' own disease,,target_lof_genetics,Tests causation in people,8,10,0.5,1.0
-family,The patients' own disease,,patient_material_ex_vivo,Perturbs the target outside the patient,8,14,0.25,0.8333333333333334
-family,The patients' own disease,,xenograft_pdx,Tests it in another species,6,18,0.0625,0.6190476190476191
-subgroup,The cause put into a model,engineered_cause,,,46,111,0.29904492539760613,0.5405405405405406
-family,The cause put into a model,,cell_line_viral,Perturbs the target outside the patient,6,8,0.5,1.0
-family,The cause put into a model,,syngeneic_tumour,Tests it in another species,6,10,0.2222222222222222,0.9090909090909091
-family,The cause put into a model,,xenograft_cell_line,Tests it in another species,15,39,0.21052631578947367,0.5675675675675675
-family,The cause put into a model,,cell_line_cancer,Perturbs the target outside the patient,3,12,0.05131578947368428,0.6
+group,Driven by the disease's cause,patients_disease+engineered_cause,,,98,217,0.3661917380572092,0.5545574162679425
+subgroup,The patients' own disease,patients_disease,,,44,85,0.3599887640449438,0.6703327922077922
+family,The patients' own disease,,target_lof_genetics,Tests causation in people,9,11,0.5454545454545454,1.0
+family,The patients' own disease,,patient_material_ex_vivo,Perturbs the target outside the patient,13,22,0.35286764705882356,0.782608695652174
+family,The patients' own disease,,xenograft_pdx,Tests it in another species,7,24,0.08,0.5417613636363631
+subgroup,The cause put into a model,engineered_cause,,,54,132,0.30530992366412213,0.5259356725146198
+family,The cause put into a model,,cell_line_viral,Perturbs the target outside the patient,6,8,0.4444444444444444,1.0
+family,The cause put into a model,,infected_or_chimeric_liver,Tests it in another species,6,10,0.25,0.875
+family,The cause put into a model,,syngeneic_tumour,Tests it in another species,6,13,0.15384615384615385,0.7860714285714266
+family,The cause put into a model,,xenograft_cell_line,Tests it in another species,21,48,0.25580158337456704,0.6047134551495013
+family,The cause put into a model,,cell_line_cancer,Perturbs the target outside the patient,3,12,0.0,0.5555555555555556
 family,The cause put into a model,,genetic_disease_model,Tests it in another species,0,11,0.0,0.0
-group,Driven by another trigger,provoked_disease+healthy_system_symptom,,,27,137,0.11805360486891385,0.2980811403508772
-family,Driven by another trigger,,metabolic_disease_model,Tests it in another species,11,22,0.260829307568438,0.7391304347826086
-family,Driven by another trigger,,inflammatory_disease_model,Tests it in another species,9,57,0.058823529411764705,0.28308625336927185
-family,Driven by another trigger,,allergen_challenge_human,Tests causation in people,1,10,0.0,0.23076923076923078
-family,Driven by another trigger,,behaviour_cns_model,Tests it in another species,0,15,0.0,0.0
+group,Driven by another trigger,provoked_disease+healthy_system_symptom,,,47,160,0.18181818181818182,0.4238510937186433
+family,Driven by another trigger,,metabolic_disease_model,Tests it in another species,12,23,0.2853896103896104,0.76
+family,Driven by another trigger,,inflammatory_disease_model,Tests it in another species,19,68,0.13460365853658535,0.46153846153846156
+family,Driven by another trigger,,allergen_challenge_human,Tests causation in people,1,10,0.0,0.2312499999999974
+family,Driven by another trigger,,behaviour_cns_model,Tests it in another species,1,17,0.0,0.21428571428571427

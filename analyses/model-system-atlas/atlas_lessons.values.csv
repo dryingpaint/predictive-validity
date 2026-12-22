@@ -1,10 +1,10 @@
 panel,group,label,n,matched,contradicted,not_compared,lo,hi,harm,type
-a,outcome,Class approved,51,41.0,5.0,5.0,0.043,0.21,,
+a,outcome,Class approved,53,43.0,5.0,5.0,0.041,0.203,,
 a,outcome,Class never approved,41,18.0,18.0,5.0,0.299,0.59,,
 a,tier,"Direct (occupancy, free target)",26,14.0,9.0,3.0,0.194,0.538,,
-a,tier,Proximal (the target's product),32,23.0,5.0,4.0,0.069,0.318,,
+a,tier,Proximal (the target's product),34,25.0,5.0,4.0,0.064,0.301,,
 a,tier,Downstream biomarker,32,22.0,7.0,3.0,0.11,0.388,,
-a,area,Oncology,35,23.0,10.0,2.0,0.163,0.451,,
+a,area,Oncology,37,25.0,10.0,2.0,0.154,0.43,,
 a,area,Autoimmune,9,6.0,2.0,1.0,0.063,0.547,,
 a,area,Infectious disease,9,7.0,1.0,1.0,0.02,0.435,,
 a,area,Other,7,5.0,1.0,1.0,0.026,0.513,,
@@ -34,13 +34,13 @@ b,,,2,,,,,,gastrointestinal,false_alarm
 b,,,8,,,,,,liver,silent
 b,,,4,,,,,,liver,stated_safe
 b,,,0,,,,,,liver,false_alarm
+b,,,4,,,,,,skin,silent
+b,,,3,,,,,,skin,stated_safe
+b,,,3,,,,,,skin,false_alarm
 b,,,3,,,,,,other,silent
 b,,,3,,,,,,other,stated_safe
 b,,,4,,,,,,other,false_alarm
-b,,,3,,,,,,skin,silent
-b,,,3,,,,,,skin,stated_safe
-b,,,3,,,,,,skin,false_alarm
-b,,,3,,,,,,ocular,silent
+b,,,5,,,,,,ocular,silent
 b,,,1,,,,,,ocular,stated_safe
 b,,,2,,,,,,ocular,false_alarm
 b,,,2,,,,,,respiratory,silent

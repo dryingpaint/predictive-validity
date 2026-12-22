@@ -1,7 +1,8 @@
 """The atlas at a glance, as data: for each tile and each question, the cell's headline status at its
 latest comparison, the year it earned it, the model, and the reason when it failed (issue #76).
 
-    .venv/bin/python analyses/model-system-atlas/glance.py      # writes glance.csv; glance_nature.py draws it
+    .venv/bin/python analyses/model-system-atlas/glance.py                  # writes glance.csv; glance_nature.py draws it
+    .venv/bin/python analyses/model-system-atlas/glance.py --tier second    # second_tier/glance.csv, drawn nowhere
 
 Reads preclin.atlas_track_entry with its verdicts (the adjudicated status where an adjudicator decided, the
 checker's corrected year where the status stands) and applies headline(): a cell's headline is the best
@@ -12,6 +13,7 @@ When a cell is split by modality the worst strip is shown. A cell whose only tra
 dissent. A never-compared cell carries the untested_reason of the entry drawn. Writes glance.csv beside this file; glance_nature.py imports load() and cells() and draws the figure.
 Read-only.
 """
+import argparse
 import json
 import os
 import sys
@@ -25,6 +27,9 @@ sys.path.insert(0, os.path.abspath(os.path.join(HERE, "..", "..")))
 from report import frame
 
 DRAFTS = os.path.join(HERE, "drafts")
+# tier -> (tile specs, where its tables are written): mechanisms with at least three programs, which every atlas
+# figure draws, and the second tier of mechanisms with exactly two, kept in its own directory
+TIERS = {"main": ("tiles.json", HERE), "second": ("tiles_two.json", os.path.join(HERE, "second_tier"))}
 QUESTIONS = [("engagement", "Target engagement", "Does the drug hit its target?"), ("dose", "Dose", "How much drug is needed?"),
              ("efficacy", "Efficacy", "Will the disease respond?"), ("safety", "Safety", "Will people be harmed?")]
 WORST = ["contra", "neg", "same", "other", "retro", "untested"]
@@ -68,7 +73,8 @@ def headline(entries: list[dict]) -> str | None:
     return min(tested, key=HEADLINE.index) if tested else "untested"
 
 
-def load() -> tuple[pd.DataFrame, pd.DataFrame]:
+def load(tier: str = "main") -> tuple[pd.DataFrame, pd.DataFrame]:
+    """The stored entries and the tiles of one tier (TIERS) that have a stored track record."""
     e = frame.query("""SELECT e.mondo_id, e.mechanism_key, e.question, coalesce(e.modality, '') AS modality, e.seq, e.year, e.status,
                               e.track_id, t.model_id, t.model, t.drug, t.route, e.src_label, e.retrodiction, e.short,
                               e.outcome_tested, e.untested_reason, e.population_group, t.model_kind, e.readout_tier,
@@ -83,7 +89,7 @@ def load() -> tuple[pd.DataFrame, pd.DataFrame]:
                 for st, y, v, py, adj in zip(e.status, e.year, e.verdict, e.proposed_year, e.adjudicated_status)]
     e["final"] = [final_status(r) for r in verdicts]
     e["year"] = [final_year(r) for r in verdicts]
-    tiles = pd.DataFrame(json.load(open(os.path.join(DRAFTS, "tiles.json"))))
+    tiles = pd.DataFrame(json.load(open(os.path.join(DRAFTS, TIERS[tier][0]))))
     stored = set(zip(e.mondo_id, e.mechanism_key))  # a tile is drawn once its track record is stored
     tiles = tiles[[k in stored for k in zip(tiles.mondo_id, tiles.mechanism_key)]].reset_index(drop=True)
     return e, tiles
@@ -139,9 +145,13 @@ def cells(e: pd.DataFrame, tiles: pd.DataFrame) -> pd.DataFrame:
 
 
 def main() -> None:
-    e, tiles = load()
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--tier", choices=list(TIERS), default="main")
+    tier = ap.parse_args().tier
+    e, tiles = load(tier)
     df = cells(e, tiles)
-    df.to_csv(os.path.join(HERE, "glance.csv"), index=False)
+    os.makedirs(TIERS[tier][1], exist_ok=True)
+    df.to_csv(os.path.join(TIERS[tier][1], "glance.csv"), index=False)
     print(pd.crosstab(df.question, df.status.fillna("blank")).to_string())
     missing = df[(df.status == "untested") & df.untested_reason.isna()]
     if len(missing):
