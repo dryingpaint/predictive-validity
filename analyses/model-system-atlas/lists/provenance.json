@@ -6,7 +6,7 @@
  ],
  "phase": 2,
  "programs": 5959,
- "diseases": 937,
+ "diseases": 936,
  "merge": {
   "MONDO:0005416": "MONDO:0005178",
   "MONDO:0005015": "MONDO:0005148",
@@ -25,7 +25,8 @@
   "MONDO:0004784": "MONDO:0004979",
   "MONDO:0005344": "MONDO:0005366",
   "MONDO:0005041": "MONDO:0005338",
-  "MONDO:0005354": "MONDO:0005231"
+  "MONDO:0005354": "MONDO:0005231",
+  "MONDO:0005140": "MONDO:0008170"
  },
  "drop": {
   "MONDO:0037829": "purine metabolism disease: mapping error (DATA_FIXES.md #5)",

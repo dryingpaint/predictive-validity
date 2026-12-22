@@ -5,8 +5,8 @@ allergy,MONDO:0011786,allergic rhinitis,39,PTGDR2|antagonist,PTGDR2 antagonists,
 autoimmune,MONDO:0005011,Crohn disease,36,IL23A|binder_neutralizer,anti-IL23A antibodies,3,0.083,antibody,selective,4,0.14,brazikumab; mirikizumab; risankizumab
 autoimmune,MONDO:0010030,Sjogren syndrome,17,BTK|inhibitor,BTK inhibitors,3,0.176,small molecule,selective,2,0.0,bms-986142; remibrutinib; tirabrutinib
 autoimmune,MONDO:0010030,Sjogren syndrome,17,PIK3CD|inhibitor,PIK3CD inhibitors,3,0.176,small molecule,selective,2,0.0,leniolisib; parsaclisib; seletalisib
+autoimmune,MONDO:0005083,psoriasis,83,RORC|inverse_agonist,RORC inverse agonists,6,0.072,small molecule,selective,2,0.14,AGN-242428; BI 730357; ESR-114; JTE-451; VTP-43742; gsk-2981278
 autoimmune,MONDO:0005083,psoriasis,83,PDE4|inhibitor,PDE4 inhibitors,5,0.06,small molecule,selective,3,0.14,DRM02; crisaborole; leo-29102; mufemilast; orismilast
-autoimmune,MONDO:0005083,psoriasis,83,RORC|inverse_agonist,RORC inverse agonists,5,0.06,small molecule,selective,2,0.14,AGN-242428; BI 730357; ESR-114; VTP-43742; gsk-2981278
 autoimmune,MONDO:0005083,psoriasis,83,IL23A|binder_neutralizer,anti-IL23A antibodies,5,0.06,antibody,selective,4,0.14,guselkumab; ly-2525623; mirikizumab; risankizumab; tildrakizumab
 autoimmune,MONDO:0005083,psoriasis,83,IL17A|binder_neutralizer,anti-IL17A antibodies,4,0.048,antibody;protein,selective,4,0.14,ixekizumab; izokibep; netakimab; vunakizumab
 autoimmune,MONDO:0005083,psoriasis,83,JAK1|inhibitor,JAK1 inhibitors,3,0.036,small molecule,selective,2,0.14,abrocitinib; itacitinib; solcitinib
@@ -17,7 +17,7 @@ autoimmune,MONDO:0008383,rheumatoid arthritis,108,SYK|inhibitor,SYK inhibitors,3
 autoimmune,MONDO:0008383,rheumatoid arthritis,108,CSF2|binder_neutralizer,anti-CSF2 antibodies,3,0.028,antibody,selective,3,0.07,lenzilumab; namilumab; otilimab
 autoimmune,MONDO:0008383,rheumatoid arthritis,108,IL6|binder_neutralizer,anti-IL6 antibodies,3,0.028,antibody,selective,3,0.07,clazakizumab; olokizumab; sirukumab
 autoimmune,MONDO:0007915,systemic lupus erythematosus,36,BTK|inhibitor,BTK inhibitors,3,0.083,small molecule,selective,2,0.03,elsubrutinib; evobrutinib; fenebrutinib
-autoimmune,MONDO:0005101,ulcerative colitis,70,S1PR1|agonist,S1PR1 agonists,3,0.043,small molecule,selective,4,0.12,etrasimod; mocravimod; ozanimod
+autoimmune,MONDO:0005101,ulcerative colitis,70,S1PR1|agonist,S1PR1 agonists,4,0.057,small molecule,selective,4,0.12,CBP-307; etrasimod; mocravimod; ozanimod
 cardiovascular,MONDO:0005542,acute coronary syndrome,9,APOA1|replacement,APOA1 replacement / gene therapy,3,0.333,protein,selective,3,0.11,CER-001; MDCO-216; apolipoprotein a-i
 endocrine,MONDO:0005133,endometriosis,13,GNRHR|antagonist,GNRHR antagonists,3,0.231,small molecule,selective,4,0.0,linzagolix; opigolix; relugolix
 endocrine,MONDO:0005152,hypopituitarism,6,GHR|agonist,GHR agonists,5,0.833,protein,selective,4,0.0,albusomatropin; efpegsomatropin; somatrogon; somatropin pegol; somavaratan
@@ -37,13 +37,13 @@ endocrine,MONDO:0005148,type 2 diabetes mellitus,126,CCR2|antagonist,CCR2 antago
 endocrine,MONDO:0005148,type 2 diabetes mellitus,126,GIPR/GLP1R|agonist,GIPR/GLP1R agonists,3,0.024,peptide,dual,4,0.12,NNC0090-2746; RO6807952; tirzepatide
 gastroenterology,MONDO:0001684,exocrine pancreatic insufficiency,4,PNLIP|replacement,PNLIP replacement / gene therapy,3,0.75,protein,selective,2,0.0,SLV339; adrulipase alfa; burlulipase
 gastroenterology,MONDO:0007186,gastroesophageal reflux disease,11,ATP4A|blocker,ATP4A blockers,4,0.364,small molecule,selective,3,0.2,fexuprazan; revaprazan; tegoprazan; zastaprazan
-gastroenterology,MONDO:0007027,metabolic dysfunction-associated steatohepatitis,76,NR1H4|agonist,NR1H4 agonists,4,0.053,small molecule,selective,2,0.22,cilofexor; edp-305; tropifexor; vonafexor
+gastroenterology,MONDO:0007027,metabolic dysfunction-associated steatohepatitis,76,NR1H4|agonist,NR1H4 agonists,5,0.066,small molecule,selective,2,0.22,cilofexor; edp-305; nidufexor; tropifexor; vonafexor
 gastroenterology,MONDO:0007027,metabolic dysfunction-associated steatohepatitis,76,FGF21 analogue (FGFR1c/KLB)|agonist,FGF21 analogue (FGFR1c/KLB) agonists,3,0.039,protein,selective,3,0.22,efruxifermin; pegbelfermin; pegozafermin
 gastroenterology,MONDO:0100187,opioid-induced constipation,5,OPRM1|antagonist,OPRM1 antagonists,4,0.8,small molecule,selective,4,0.0,axelopran; bevenopran; methylsamidorphan; naldemedine
 gastroenterology,MONDO:0005388,primary biliary cholangitis,15,NR1H4|agonist,NR1H4 agonists,3,0.2,small molecule,selective,2,0.0,cilofexor; edp-305; tropifexor
 hematology,MONDO:0010602,hemophilia A,15,F8|replacement,F8 replacement / gene therapy,8,0.533,gene therapy;protein,selective,4,0.07,BAX 888; SPK-8016; dirloctocogene samoparvovec; efanesoctocog alfa; giroctocogene fitelparvovec; peboctocogene camaparvovec
 hematology,MONDO:0010604,hemophilia B,10,F9|replacement,F9 replacement / gene therapy,7,0.7,gene therapy;protein,selective,4,0.0,AAV5-hFIX; AskBio009; DTX101; albutrepenonacog alfa; dalcinonacog alfa; fidanacogene elaparvovec
-hematology,MONDO:0100244,paroxysmal nocturnal hemoglobinuria,9,C5|binder_neutralizer,anti-C5 antibodies,4,0.444,antibody,selective,4,0.0,crovalimab; pozelimab; ravulizumab; tesidolumab
+hematology,MONDO:0100244,paroxysmal nocturnal hemoglobinuria,9,C5|binder_neutralizer,C5 blockers,5,0.556,antibody;peptide,selective,4,0.0,crovalimab; pozelimab; ravulizumab; tesidolumab; zilucoplan
 infectious_disease,MONDO:0005109,HIV infectious disease,32,HIV RT (NNRTI)|inhibitor,HIV RT (NNRTI) inhibitors,3,0.094,small molecule,selective,4,0.27,doravirine; elsulfavirine; fosdevirine
 infectious_disease,MONDO:0005109,HIV infectious disease,32,HIV RT (NRTI)|inhibitor,HIV RT (NRTI) inhibitors,3,0.094,small molecule,selective,3,0.27,azvudine; censavudine; rovafovir etalafenamide
 infectious_disease,MONDO:0005109,HIV infectious disease,32,HIV integrase (INSTI)|inhibitor,HIV integrase (INSTI) inhibitors,3,0.094,small molecule,selective,4,0.27,bictegravir; cabotegravir; dolutegravir
@@ -57,10 +57,9 @@ infectious_disease,MONDO:0005231,hepatitis C virus infection,70,HCV NS5A|inhibit
 infectious_disease,MONDO:0005231,hepatitis C virus infection,70,HCV NS5B (non-nucleoside)|inhibitor,HCV NS5B (non-nucleoside) inhibitors,11,0.157,small molecule,selective,4,0.19,CDI-31244; abt-072; beclabuvir; dasabuvir; deleobuvir; filibuvir
 infectious_disease,MONDO:0005231,hepatitis C virus infection,70,HCV NS5B (nucleotide)|inhibitor,HCV NS5B (nucleotide) inhibitors,8,0.114,small molecule,selective,4,0.19,ALS-002200; adafosbuvir; bemnifosbuvir; bms-986094; idx-184; psi-352938
 infectious_disease,MONDO:0005231,hepatitis C virus infection,70,IFNAR1/IFNAR2|agonist,IFNAR1/IFNAR2 agonists,3,0.043,protein,selective,3,0.19,Hanferon; PEG-IFN-SA; interferon alfa-5
-infectious_disease,MONDO:0005812,influenza,21,influenza HA stem|binder_neutralizer,anti-influenza HA stem antibodies,5,0.238,antibody,selective,2,0.39,CT-P27; cr-8020; gedivumab; medi-8852; vis-410
+infectious_disease,MONDO:0005812,influenza,21,influenza HA stem|binder_neutralizer,influenza HA stem blockers,6,0.286,antibody;peptide,selective,2,0.39,CT-P27; cr-8020; flufirvitide; gedivumab; medi-8852; vis-410
 infectious_disease,MONDO:0019173,rabies,4,rabies virus glycoprotein G|binder_neutralizer,anti-rabies virus glycoprotein G antibodies,4,1.0,antibody,selective,3,0.5,foravirumab; mazorelvimab; rafivirumab; zamerovimab
-infectious_disease,MONDO:0001577,respiratory syncytial virus infectious disease,13,RSV F protein|inhibitor,RSV F protein inhibitors,5,0.385,small molecule,selective,3,0.31,BTA-C585; presatovir; rilematovir; sisunatovir; ziresovir
-infectious_disease,MONDO:0001577,respiratory syncytial virus infectious disease,13,RSV F protein|binder_neutralizer,anti-RSV F protein antibodies,3,0.231,antibody,selective,4,0.31,clesrovimab; gontivimab; nirsevimab
+infectious_disease,MONDO:0001577,respiratory syncytial virus infectious disease,13,RSV F protein|inhibitor,RSV F protein blockers,8,0.615,antibody;small molecule,selective,4,0.31,BTA-C585; clesrovimab; gontivimab; nirsevimab; presatovir; rilematovir
 infectious_disease,MONDO:0005984,tinea pedis,6,fungal CYP51 (azole)|inhibitor,fungal CYP51 (azole) inhibitors,3,0.5,small molecule,selective,4,0.5,bifonazole; luliconazole; oteseconazole
 infectious_disease,MONDO:0100338,urinary tract infection,14,bacterial beta-lactamase (diazabicyclooctane)|inhibitor,bacterial beta-lactamase (diazabicyclooctane) inhibitors,3,0.214,small molecule,selective,4,0.15,avibactam; durlobactam; relebactam
 metabolic,MONDO:0010526,Fabry disease,5,GLA|replacement,GLA replacement / gene therapy,4,0.8,gene therapy;protein,selective,4,0.0,FLT190; isaralgagene civaparvovec; pegunigalsidase alfa; voxeralgagene autotemcel
@@ -69,34 +68,39 @@ metabolic,MONDO:0021187,hyperlipidemia,41,PCSK9|binder_neutralizer,anti-PCSK9 an
 metabolic,MONDO:0021187,hyperlipidemia,41,CETP|inhibitor,CETP inhibitors,4,0.098,small molecule,selective,3,0.08,drl-17822; evacetrapib; obicetrapib; rocacetrapib
 metabolic,MONDO:0021187,hyperlipidemia,41,HCAR2|agonist,HCAR2 agonists,3,0.073,small molecule,selective,2,0.08,gsk-256073; mk-1903; sch-900271
 metabolic,MONDO:0001586,mucopolysaccharidosis type 1,6,IDUA|replacement,IDUA replacement / gene therapy,4,0.667,gene therapy;protein,selective,3,0.0,RGX-111; azamidugene autotemcel; devafidugene civaparvovec; valanafusp alfa
-metabolic,MONDO:0009656,mucopolysaccharidosis type 3B,4,NAGLU|replacement,NAGLU replacement / gene therapy,3,0.75,gene therapy;protein,selective,3,0.0,lesinidase alfa; rAAV2/5-hNAGLU; tralesinidase alfa
+metabolic,MONDO:0009656,mucopolysaccharidosis type 3B,4,NAGLU|replacement,NAGLU replacement / gene therapy,4,1.0,gene therapy;protein,selective,3,0.0,lesinidase alfa; rAAV2/5-hNAGLU; rAAV9.CMV.hNAGLU; tralesinidase alfa
+neurology,MONDO:0004975,Alzheimer disease,76,MAPT|binder_neutralizer,MAPT blockers,5,0.066,antibody;small molecule,selective,3,0.15,gosuranemab; hydromethylthionine; semorinemab; tilavonemab; zagotenemab
 neurology,MONDO:0004975,Alzheimer disease,76,BACE1|inhibitor,BACE1 inhibitors,4,0.053,small molecule,selective,3,0.15,atabecestat; elenbecestat; ly-2886721; ly-3202626
-neurology,MONDO:0004975,Alzheimer disease,76,MAPT|binder_neutralizer,anti-MAPT antibodies,4,0.053,antibody,selective,2,0.15,gosuranemab; semorinemab; tilavonemab; zagotenemab
+neurology,MONDO:0004975,Alzheimer disease,76,HRH3|antagonist,HRH3 antagonists,4,0.053,small molecule,selective,2,0.15,SAR110894; abt-288; azd-5213; gsk-239512
+neurology,MONDO:0004975,Alzheimer disease,76,APP|binder_neutralizer,anti-APP antibodies,4,0.053,antibody,selective,4,0.15,crenezumab; donanemab; lecanemab; ponezumab
 neurology,MONDO:0004975,Alzheimer disease,76,CHRNA7|agonist,CHRNA7 agonists,3,0.039,small molecule,selective,3,0.15,encenicline; nelonicline; ssr-180711
-neurology,MONDO:0004975,Alzheimer disease,76,HRH3|antagonist,HRH3 antagonists,3,0.039,small molecule,selective,2,0.15,SAR110894; abt-288; gsk-239512
 neurology,MONDO:0004975,Alzheimer disease,76,HTR6|antagonist,HTR6 antagonists,3,0.039,small molecule,selective,3,0.15,idalopirdine; masupirdine; sam-760
-neurology,MONDO:0004975,Alzheimer disease,76,APP|binder_neutralizer,anti-APP antibodies,3,0.039,antibody,selective,4,0.15,crenezumab; lecanemab; ponezumab
 neurology,MONDO:0010679,Duchenne muscular dystrophy,24,DMD|other,DMD,8,0.333,oligo,selective,4,0.13,BMN-053; DS-5141b; PRO044; PRO045; eteplirsen; golodirsen
 neurology,MONDO:0007739,Huntington disease,15,HTT|gene_expression_reduction,HTT antisense / siRNA,4,0.267,gene therapy;oligo,selective,3,0.2,ifezuntirgene inilparvovec; lexanersen; rovanersen; tominersen
 neurology,MONDO:0010383,fragile X syndrome,8,GRM5|negative_modulator,GRM5 negative modulators,3,0.375,small molecule,selective,3,0.0,basimglurant; fenobam; mavoglurant
-neurology,MONDO:0005277,migraine disorder,29,CGRP receptor|antagonist,CGRP receptor antagonists,4,0.138,small molecule,selective,4,0.2,bi-44370; mk-3207; rimegepant; ubrogepant
+neurology,MONDO:0005277,migraine disorder,29,CGRP receptor|antagonist,CGRP receptor antagonists,5,0.172,antibody;small molecule,selective,4,0.2,bi-44370; erenumab; mk-3207; rimegepant; ubrogepant
 neurology,MONDO:0005277,migraine disorder,29,CALCA/CALCB (CGRP ligand)|binder_neutralizer,anti-CALCA/CALCB (CGRP ligand) antibodies,3,0.103,antibody,selective,4,0.2,eptinezumab; fremanezumab; galcanezumab
 neurology,MONDO:0005301,multiple sclerosis,26,MS4A1|depleter,MS4A1-directed depleters,4,0.154,antibody,selective,4,0.14,divozilimab; ocrelizumab; ofatumumab; ublituximab
 neurology,MONDO:0009688,myasthenia gravis,6,FCGRT|binder_neutralizer,anti-FCGRT antibodies,3,0.5,antibody,selective,4,0.0,batoclimab; nipocalimab; rozanolixizumab
-neurology,MONDO:0007571,primary erythermalgia,4,SCN9A|blocker,SCN9A blockers,3,0.75,small molecule,selective,2,0.0,XPF-001; funapide; pf-05089771
+neurology,MONDO:0001516,spinal muscular atrophy,7,SMN2|gene_expression_increase,SMN2 gene therapy,3,0.429,oligo;small molecule,selective,4,0.0,branaplam; nusinersen; risdiplam
 oncology,MONDO:0015759,B-cell non-Hodgkin lymphoma,8,MS4A1|depleter,MS4A1-directed depleters,3,0.375,antibody;cell therapy,selective,2,0.0,CART20; MB-CART20.1; di-leu16-il2
 oncology,MONDO:0004952,Hodgkins lymphoma,23,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,6,0.261,antibody,selective,4,0.0,camrelizumab; nivolumab; penpulimab; sintilimab; tislelizumab; zimberelimab
+oncology,MONDO:0004952,Hodgkins lymphoma,23,HDAC (pan)|inhibitor,HDAC (pan) inhibitors,3,0.13,small molecule,pan,3,0.0,abexinostat; panobinostat; resminostat
 oncology,MONDO:0004952,Hodgkins lymphoma,23,CD274|binder_neutralizer,anti-CD274 antibodies,3,0.13,antibody,selective,2,0.0,benmelstobart; sugemalimab; tagitanlimab
 oncology,MONDO:0100280,Waldenstrom macroglobulinemia,8,MS4A1|depleter,MS4A1-directed depleters,3,0.375,antibody,selective,3,0.0,ofatumumab; ublituximab; veltuzumab
 oncology,MONDO:0004967,acute lymphoblastic leukemia,32,CD19|depleter,CD19-directed depleters,10,0.312,ADC;antibody;cell therapy,selective,4,0.23,BinD19; CD19 CAR-T cells; CD19 CAR-T cells with CRS suppression technology; TBI-1501; anti-CD19 CAR-T cells; brexucabtagene autoleucel
+oncology,MONDO:0004967,acute lymphoblastic leukemia,32,CD22|depleter,CD22-directed depleters,3,0.094,ADC;cell therapy,selective,4,0.23,inotuzumab ozogamicin; lasmecabtagene timgedleucel; moxetumomab pasudotox
 oncology,MONDO:0018874,acute myeloid leukemia,86,FLT3|inhibitor,FLT3 inhibitors,4,0.047,small molecule,selective,4,0.12,akn-028; crenolanib; gilteritinib; quizartinib
 oncology,MONDO:0018874,acute myeloid leukemia,86,CD33|depleter,CD33-directed depleters,3,0.035,ADC;antibody;cell therapy,selective,3,0.12,anti-CD33 CAR-NK cells; bi-836858; vadastuximab talirine
+oncology,MONDO:0018874,acute myeloid leukemia,86,IL3RA|depleter,IL3RA-directed depleters,3,0.035,ADC;cell therapy;protein,selective,3,0.12,CD123 CAR-T cells; pivekimab sunirine; tagraxofusp
+oncology,MONDO:0020804,basal cell carcinoma,5,SMO|antagonist,SMO antagonists,3,0.6,small molecule,selective,4,0.0,patidegib; sonidegib; vismodegib
 oncology,MONDO:0007254,breast cancer,133,CDK4/6|inhibitor,CDK4/6 inhibitors,6,0.045,small molecule,selective,4,0.03,abemaciclib; dalpiciclib; lerociclib; palbociclib; ribociclib; trilaciclib
 oncology,MONDO:0007254,breast cancer,133,ESR1|degrader,ESR1 degrader,5,0.038,small molecule,selective,4,0.03,ZN-c5; amcenestrant; brilanestrant; giredestrant; vepdegestrant
 oncology,MONDO:0007254,breast cancer,133,HSP90AA1/HSP90AB1|inhibitor,HSP90AA1/HSP90AB1 inhibitors,5,0.038,small molecule,selective,2,0.03,alvespimycin; biib-021; ganetespib; luminespib; retaspimycin
 oncology,MONDO:0007254,breast cancer,133,PI3K/MTOR|inhibitor,PI3K/MTOR inhibitors,5,0.038,small molecule,dual,2,0.03,apitolisib; bimiralisib; dactolisib; pf-04691502; voxtalisib
 oncology,MONDO:0007254,breast cancer,133,IGF1R|binder_neutralizer,anti-IGF1R antibodies,4,0.03,antibody,selective,2,0.03,cixutumumab; dalotuzumab; teprotumumab; veligrotug
 oncology,MONDO:0007254,breast cancer,133,AKT1/AKT2/AKT3|inhibitor,AKT1/AKT2/AKT3 inhibitors,3,0.023,small molecule,pan; selective,4,0.03,capivasertib; ipatasertib; triciribine
+oncology,MONDO:0007254,breast cancer,133,ERBB2|binder_neutralizer,ERBB2 blockers,3,0.023,antibody;small molecule,selective,4,0.03,anbenitamab; margetuximab; tucatinib
 oncology,MONDO:0007254,breast cancer,133,PARP1/2|inhibitor,PARP1/2 inhibitors,3,0.023,small molecule,selective,3,0.03,2x-121; pamiparib; veliparib
 oncology,MONDO:0007254,breast cancer,133,PI3K (pan)|inhibitor,PI3K (pan) inhibitors,3,0.023,small molecule,pan,3,0.03,buparlisib; pictilisib; pilaralisib
 oncology,MONDO:0007254,breast cancer,133,PIK3CA|inhibitor,PIK3CA inhibitors,3,0.023,small molecule,selective,4,0.03,alpelisib; inavolisib; taselisib
@@ -105,25 +109,27 @@ oncology,MONDO:0002974,cervical cancer,8,PDCD1|binder_neutralizer,anti-PDCD1 ant
 oncology,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,33,BTK|inhibitor,BTK inhibitors,5,0.152,small molecule,selective,4,0.03,acalabrutinib; ibrutinib; orelabrutinib; tirabrutinib; zanubrutinib
 oncology,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,33,CD19|depleter,CD19-directed depleters,4,0.121,antibody;cell therapy,selective,4,0.03,CD19 CAR-T cells; inebilizumab; lisocabtagene maraleucel; tafasitamab
 oncology,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,33,MS4A1|depleter,MS4A1-directed depleters,4,0.121,antibody;protein,selective,3,0.03,epcoritamab; mt-3724; ublituximab; veltuzumab
-oncology,MONDO:0011996,chronic myeloid leukemia,11,ABL1|inhibitor,ABL1 inhibitors,5,0.455,small molecule,selective,4,0.1,flumbatinib; ponatinib; radotinib; vamotinib; vodobatinib
-oncology,MONDO:0005575,colorectal cancer,98,KDR (VEGFR)|inhibitor,KDR (VEGFR) inhibitors,3,0.031,small molecule,selective,4,0.05,fruquintinib; rivoceranib; tivozanib
+oncology,MONDO:0011996,chronic myeloid leukemia,11,ABL1|inhibitor,ABL1 inhibitors,6,0.545,small molecule,selective,4,0.1,flumbatinib; olverembatinib; ponatinib; radotinib; vamotinib; vodobatinib
+oncology,MONDO:0005575,colorectal cancer,98,KDR (VEGFR)|inhibitor,KDR (VEGFR) blockers,5,0.051,antibody;protein;small molecule,selective,4,0.05,fruquintinib; pegdinetanib; ramucirumab; rivoceranib; tivozanib
 oncology,MONDO:0005575,colorectal cancer,98,MAP2K1/2|inhibitor,MAP2K1/2 inhibitors,3,0.031,small molecule,selective,3,0.05,binimetinib; cobimetinib; pimasertib
 oncology,MONDO:0005575,colorectal cancer,98,VEGFR multikinase|inhibitor,VEGFR multikinase inhibitors,3,0.031,small molecule,pan,3,0.05,donafenib; famitinib; linifanib
 oncology,MONDO:0005575,colorectal cancer,98,EGFR|binder_neutralizer,anti-EGFR antibodies,3,0.031,antibody,selective,2,0.05,futuximab; imgatuzumab; modotuximab; zalutumumab
 oncology,MONDO:0005575,colorectal cancer,98,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,3,0.031,antibody,selective,4,0.05,camrelizumab; nivolumab; retifanlimab
-oncology,MONDO:0018905,diffuse large B-cell lymphoma,40,CD19|depleter,CD19-directed depleters,5,0.125,ADC;antibody;cell therapy,selective,4,0.0,coltuximab ravtansine; inebilizumab; loncastuximab tesirine; tafasitamab; tisagenlecleucel
+oncology,MONDO:0018905,diffuse large B-cell lymphoma,40,CD19|depleter,CD19-directed depleters,6,0.15,ADC;antibody;cell therapy,selective,4,0.0,coltuximab ravtansine; denintuzumab mafodotin; inebilizumab; loncastuximab tesirine; tafasitamab; tisagenlecleucel
 oncology,MONDO:0018905,diffuse large B-cell lymphoma,40,MS4A1|depleter,MS4A1-directed depleters,5,0.125,antibody;protein,selective,4,0.0,epcoritamab; imvotamab; mosunetuzumab; mt-3724; zuberitamab
 oncology,MONDO:0019472,extranodal nasal NK/T cell lymphoma,6,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,3,0.5,antibody,selective,3,0.33,camrelizumab; sintilimab; tislelizumab
+oncology,MONDO:0018906,follicular lymphoma,34,CD19|depleter,CD19-directed depleters,4,0.118,ADC;cell therapy,selective,4,0.0,axicabtagene ciloleucel; denintuzumab mafodotin; lisocabtagene maraleucel; relmacabtagene autoleucel
 oncology,MONDO:0018906,follicular lymphoma,34,MS4A1|depleter,MS4A1-directed depleters,4,0.118,antibody,selective,4,0.0,MIL62; epcoritamab; imvotamab; veltuzumab
-oncology,MONDO:0018906,follicular lymphoma,34,CD19|depleter,CD19-directed depleters,3,0.088,cell therapy,selective,4,0.0,axicabtagene ciloleucel; lisocabtagene maraleucel; relmacabtagene autoleucel
+oncology,MONDO:0018906,follicular lymphoma,34,CRBN|degrader,CRBN degrader,3,0.088,small molecule,selective,3,0.0,avadomide; golcadomide; iberdomide
 oncology,MONDO:0018906,follicular lymphoma,34,PIK3CD|inhibitor,PIK3CD inhibitors,3,0.088,small molecule,selective,4,0.0,idelalisib; linperlisib; zandelisib
+oncology,MONDO:0001056,gastric cancer,40,MET|binder_neutralizer,MET blockers,3,0.075,antibody;small molecule,selective,3,0.11,amg-337; emibetuzumab; onartuzumab
 oncology,MONDO:0001056,gastric cancer,40,PARP1/2|inhibitor,PARP1/2 inhibitors,3,0.075,small molecule,selective,3,0.11,olaparib; pamiparib; rucaparib
 oncology,MONDO:0001056,gastric cancer,40,ERBB2|binder_neutralizer,anti-ERBB2 antibodies,3,0.075,antibody,selective,3,0.11,anbenitamab; margetuximab; pertuzumab
 oncology,MONDO:0011719,gastrointestinal stromal tumor,12,HSP90AA1/HSP90AB1|inhibitor,HSP90AA1/HSP90AB1 inhibitors,3,0.25,small molecule,selective,2,0.0,biib-021; ganetespib; onalespib
 oncology,MONDO:0007256,hepatocellular carcinoma,76,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,5,0.066,antibody,selective,4,0.13,camrelizumab; nivolumab; penpulimab; serplulimab; spartalizumab
+oncology,MONDO:0007256,hepatocellular carcinoma,76,KDR (VEGFR)|inhibitor,KDR (VEGFR) blockers,4,0.053,antibody;small molecule,selective,4,0.13,axitinib; ramucirumab; rivoceranib; tivozanib
 oncology,MONDO:0007256,hepatocellular carcinoma,76,VEGFR multikinase|inhibitor,VEGFR multikinase inhibitors,4,0.053,small molecule,pan,4,0.13,catequentinib; donafenib; lenvatinib; regorafenib
 oncology,MONDO:0007256,hepatocellular carcinoma,76,GPC3|depleter,GPC3-directed depleters,3,0.039,ADC;antibody;cell therapy,selective,2,0.13,BMS-986183; GPC3-CAR-T cells; codrituzumab
-oncology,MONDO:0007256,hepatocellular carcinoma,76,KDR (VEGFR)|inhibitor,KDR (VEGFR) inhibitors,3,0.039,small molecule,selective,3,0.13,axitinib; rivoceranib; tivozanib
 oncology,MONDO:0007256,hepatocellular carcinoma,76,CD274|binder_neutralizer,anti-CD274 antibodies,3,0.039,antibody,selective,4,0.13,benmelstobart; durvalumab; sugemalimab
 oncology,MONDO:0968974,large B-cell lymphoma,4,CD19|depleter,CD19-directed depleters,3,0.75,cell therapy,selective,4,0.0,axicabtagene ciloleucel; lisocabtagene maraleucel; relmacabtagene autoleucel
 oncology,MONDO:0009831,malignant pancreatic neoplasm,74,MAP2K1/2|inhibitor,MAP2K1/2 inhibitors,3,0.041,small molecule,selective,4,0.17,pimasertib; refametinib; trametinib
@@ -135,26 +141,32 @@ oncology,MONDO:0005105,melanoma,61,PDCD1|binder_neutralizer,anti-PDCD1 antibodie
 oncology,MONDO:0005105,melanoma,61,BRAF|inhibitor,BRAF inhibitors,3,0.049,small molecule,selective,4,0.09,dabrafenib; encorafenib; vemurafenib
 oncology,MONDO:0018881,myelodysplastic syndrome,44,HDAC (pan)|inhibitor,HDAC (pan) inhibitors,3,0.068,small molecule,pan,3,0.1,ivaltinostat; panobinostat; pracinostat
 oncology,MONDO:0044903,myelofibrosis,21,JAK2|inhibitor,JAK2 inhibitors,3,0.143,small molecule,selective,4,0.0,bms-911543; fedratinib; ilginatinib
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,EGFR|inhibitor,EGFR inhibitors,18,0.094,small molecule,dual; selective,4,0.06,abivertinib; ask-120067; aumolertinib; befotertinib; firmonertinib; lazertinib
+oncology,MONDO:0005233,non-small cell lung carcinoma,192,EGFR|inhibitor,EGFR blockers,20,0.104,antibody;small molecule,dual; selective,4,0.06,abivertinib; ask-120067; aumolertinib; befotertinib; firmonertinib; imgatuzumab
+oncology,MONDO:0005233,non-small cell lung carcinoma,192,MET|inhibitor,MET blockers,7,0.036,antibody;small molecule,selective,4,0.06,capmatinib; emibetuzumab; gumarontinib; onartuzumab; sar-125844; savolitinib
 oncology,MONDO:0005233,non-small cell lung carcinoma,192,ALK|inhibitor,ALK inhibitors,6,0.031,small molecule,dual; selective,4,0.06,alectinib; brigatinib; ceritinib; foritinib; iruplinalkib; lorlatinib
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,MET|inhibitor,MET inhibitors,5,0.026,small molecule,selective,4,0.06,capmatinib; gumarontinib; sar-125844; savolitinib; tepotinib
+oncology,MONDO:0005233,non-small cell lung carcinoma,192,KDR (VEGFR)|inhibitor,KDR (VEGFR) blockers,5,0.026,antibody;protein;small molecule,selective,4,0.06,cediranib; fruquintinib; pegdinetanib; ramucirumab; rivoceranib
 oncology,MONDO:0005233,non-small cell lung carcinoma,192,IGF1R|binder_neutralizer,anti-IGF1R antibodies,4,0.021,antibody,selective,2,0.06,cixutumumab; dalotuzumab; ganitumab; teprotumumab
 oncology,MONDO:0005233,non-small cell lung carcinoma,192,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,4,0.021,antibody,selective,3,0.06,camrelizumab; dostarlimab; spartalizumab; toripalimab
 oncology,MONDO:0005233,non-small cell lung carcinoma,192,pan-HER|inhibitor,pan-HER inhibitors,4,0.021,small molecule,pan,4,0.06,dacomitinib; poziotinib; pyrotinib; tarloxotinib
 oncology,MONDO:0005233,non-small cell lung carcinoma,192,HSP90AA1/HSP90AB1|inhibitor,HSP90AA1/HSP90AB1 inhibitors,3,0.016,small molecule,selective,3,0.06,ganetespib; luminespib; onalespib
 oncology,MONDO:0005233,non-small cell lung carcinoma,192,VEGFR multikinase|inhibitor,VEGFR multikinase inhibitors,3,0.016,small molecule,pan,3,0.06,famitinib; lenvatinib; vorolanib
 oncology,MONDO:0005233,non-small cell lung carcinoma,192,CTLA4|binder_neutralizer,anti-CTLA4 antibodies,3,0.016,antibody,selective,4,0.06,ipilimumab; quavonlimab; zalifrelimab
-oncology,MONDO:0008170,ovarian cancer,58,PARP1/2|inhibitor,PARP1/2 inhibitors,6,0.103,small molecule,selective,4,0.02,2x-121; niraparib; pamiparib; rucaparib; senaparib; veliparib
-oncology,MONDO:0009693,plasma cell myeloma,79,TNFRSF17|depleter,TNFRSF17-directed depleters,9,0.114,ADC;antibody;cell therapy,selective,4,0.01,BCMA CAR-NK 92 cells; BCMA CAR-T cells; P-BCMA-101; belantamab mafodotin; ciltacabtagene autoleucel; idecabtagene vicleucel
+oncology,MONDO:0008170,ovarian cancer,62,PARP1/2|inhibitor,PARP1/2 inhibitors,6,0.097,small molecule,selective,4,0.02,2x-121; niraparib; pamiparib; rucaparib; senaparib; veliparib
+oncology,MONDO:0008170,ovarian cancer,62,TOP1|inhibitor,TOP1 inhibitors,3,0.048,small molecule,selective,2,0.02,belotecan; davamotecan pegadexamer; etirinotecan pegol
+oncology,MONDO:0009693,plasma cell myeloma,79,TNFRSF17|depleter,TNFRSF17-directed depleters,11,0.139,ADC;antibody;cell therapy,selective,4,0.01,BCMA CAR-NK 92 cells; BCMA CAR-T cells; P-BCMA-101; belantamab mafodotin; ciltacabtagene autoleucel; etentamig
 oncology,MONDO:0009693,plasma cell myeloma,79,CD38|depleter,CD38-directed depleters,4,0.051,antibody,selective,4,0.01,daratumumab; felzartamab; isatuximab; mezagitamab
+oncology,MONDO:0009693,plasma cell myeloma,79,CRBN|degrader,CRBN degrader,3,0.038,small molecule,selective,4,0.01,iberdomide; mezigdomide; pomalidomide
 oncology,MONDO:0009693,plasma cell myeloma,79,PSMB5|inhibitor,PSMB5 inhibitors,3,0.038,small molecule,selective,4,0.01,delanzomib; ixazomib; oprozomib
-oncology,MONDO:0008315,prostate cancer,91,AR|antagonist,AR antagonists,5,0.055,small molecule,selective,4,0.05,apalutamide; darolutamide; pruxelutamide; rezvilutamide; trc-253
+oncology,MONDO:0000607,primary cutaneous T-cell non-Hodgkin lymphoma,14,HDAC (pan)|inhibitor,HDAC (pan) inhibitors,3,0.214,small molecule,pan,2,0.0,quisinostat; remetinostat; resminostat
+oncology,MONDO:0008315,prostate cancer,91,AR|antagonist,AR blockers,6,0.066,small molecule,selective,4,0.05,apalutamide; darolutamide; pruxelutamide; ralaniten acetate; rezvilutamide; trc-253
 oncology,MONDO:0008315,prostate cancer,91,PARP1/2|inhibitor,PARP1/2 inhibitors,5,0.055,small molecule,selective,4,0.05,fuzuloparib; niraparib; olaparib; pamiparib; talazoparib
+oncology,MONDO:0008315,prostate cancer,91,FOLH1|depleter,FOLH1-directed depleters,4,0.044,ADC;antibody;other,selective,4,0.05,PSMA ADC; hpn-424; lutetium lu-177 vipivotide tetraxetan; mip-1095
 oncology,MONDO:0008315,prostate cancer,91,CYP17A1/AR|inhibitor,CYP17A1/AR inhibitors,3,0.033,small molecule,dual,3,0.05,galeterone; odm-204; seviteronel
 oncology,MONDO:0008315,prostate cancer,91,EZH2|inhibitor,EZH2 inhibitors,3,0.033,small molecule,selective,2,0.05,lirametostat; tazemetostat; zeprumetostat
-oncology,MONDO:0008315,prostate cancer,91,FOLH1|depleter,FOLH1-directed depleters,3,0.033,ADC;other,selective,4,0.05,PSMA ADC; lutetium lu-177 vipivotide tetraxetan; mip-1095
 oncology,MONDO:0005086,renal cell carcinoma,32,VEGFR multikinase|inhibitor,VEGFR multikinase inhibitors,4,0.125,small molecule,pan,4,0.03,catequentinib; famitinib; lenvatinib; regorafenib
+oncology,MONDO:0040679,urothelial carcinoma,25,FGFR1/FGFR2/FGFR3|inhibitor,FGFR1/FGFR2/FGFR3 inhibitors,3,0.12,small molecule,pan,4,0.0,derazantinib; erdafitinib; pemigatinib
 ophthalmology,MONDO:0005150,age-related macular degeneration,52,VEGFA|binder_neutralizer,anti-VEGFA antibodies,6,0.115,antibody;cell therapy;gene therapy;protein,selective,4,0.17,LMG324; NT-503; abicipar pegol; brolucizumab; conbercept; surabgene lomparvovec
+ophthalmology,MONDO:0005150,age-related macular degeneration,52,VEGFR multikinase|inhibitor,VEGFR multikinase inhibitors,4,0.077,small molecule,pan,3,0.17,AL-39324; DE-120; pazopanib; vorolanib
 ophthalmology,MONDO:0004728,diabetic macular edema,21,VEGFA|binder_neutralizer,anti-VEGFA antibodies,3,0.143,protein,selective,4,0.06,abicipar pegol; aflibercept; conbercept
 ophthalmology,MONDO:0006733,dry eye syndrome,52,TNF|binder_neutralizer,anti-TNF antibodies,3,0.058,antibody;protein,selective,3,0.4,ESBA105; licaminlimab; tanfanercept
 ophthalmology,MONDO:0005338,open-angle glaucoma,27,ROCK|inhibitor,ROCK inhibitors,6,0.222,small molecule,dual; selective,4,0.15,ATS907; DE-104; RKI983; netarsudil; sovesudil; verosudil
@@ -162,14 +174,15 @@ ophthalmology,MONDO:0005338,open-angle glaucoma,27,PTGER2|agonist,PTGER2 agonist
 ophthalmology,MONDO:0019200,retinitis pigmentosa,14,RPGR|replacement,RPGR replacement / gene therapy,3,0.214,gene therapy,selective,3,0.38,botaretigene sparoparvovec; cotoretigene toliparvovec; laruparetigene zovaparvovec
 other,MONDO:0004980,atopic eczema,85,PDE4|inhibitor,PDE4 inhibitors,5,0.059,small molecule,selective,4,0.28,DRM02; an-2898; crisaborole; difamilast; leo-29102
 other,MONDO:0004980,atopic eczema,85,IL33|binder_neutralizer,anti-IL33 antibodies,4,0.047,antibody,selective,2,0.28,etokimab; itepekimab; torudokimab; tozorakimab
-other,MONDO:0004980,atopic eczema,85,HRH4|antagonist,HRH4 antagonists,3,0.035,small molecule,selective,2,0.28,adriforant; jnj-39758979; pf-5212372
 other,MONDO:0005016,diabetic kidney disease,26,NR3C2|antagonist,NR3C2 antagonists,3,0.115,small molecule,selective,4,0.12,apararenone; esaxerenone; finerenone
-other,MONDO:0005393,gout,19,SLC22A12|inhibitor,SLC22A12 inhibitors,5,0.263,small molecule,selective,4,0.06,D-0120; epaminurad; lesinurad; rdea-806; verinurad
+other,MONDO:0005393,gout,19,SLC22A12|inhibitor,SLC22A12 inhibitors,4,0.211,small molecule,selective,4,0.06,D-0120; epaminurad; lesinurad; rdea-806; verinurad
 other,MONDO:0005178,osteoarthritis,65,MAPK14|inhibitor,MAPK14 inhibitors,3,0.046,small molecule,selective,2,0.31,FX005; emprumapimod; pha-797804
 other,MONDO:0005178,osteoarthritis,65,NTRK1|inhibitor,NTRK1 inhibitors,3,0.046,small molecule,selective,2,0.31,VM902A; asp-7962; gz-389988
 other,MONDO:0005298,osteoporosis,5,SOST|binder_neutralizer,anti-SOST antibodies,3,0.6,antibody,selective,4,0.0,blosozumab; romosozumab; setrusumab
 other,MONDO:0009179,recessive dystrophic epidermolysis bullosa,7,COL7A1|replacement,COL7A1 replacement / gene therapy,5,0.714,gene therapy;protein,selective,4,0.0,Hologene 7; PTR-01; beremagene geperpavec; dabocemagene autoficel; prademagene zamikeracel
 psychiatry,MONDO:0013600,insomnia,11,HCRTR1/2|antagonist,HCRTR1/2 antagonists,6,0.545,small molecule,selective,4,0.0,daridorexant; fazamorexant; filorexant; lemborexant; suvorexant; vornorexant
+psychiatry,MONDO:0002009,major depressive disorder,62,GRIN (pan)|positive_modulator,GRIN (pan) positive modulators,3,0.048,peptide;small molecule,pan,3,0.08,apimostinel; rapastinel; zelquistinel
+psychiatry,MONDO:0002009,major depressive disorder,62,GRIN2B|antagonist,GRIN2B blockers,3,0.048,small molecule,selective,2,0.08,evt-101; onfasprodil; rislenemdaz
 psychiatry,MONDO:0005090,schizophrenia,45,CHRNA7|agonist,CHRNA7 agonists,5,0.111,small molecule,selective,2,0.02,APN1125; aqw-051; azd-0328; bradanicline; nelonicline
 psychiatry,MONDO:0005090,schizophrenia,45,PDE10A|inhibitor,PDE10A inhibitors,5,0.111,small molecule,selective,2,0.02,Lu AF11167; OMS824; balipodect; elpipodect; mardepodect
 psychiatry,MONDO:0005090,schizophrenia,45,SLC6A9|inhibitor,SLC6A9 inhibitors,4,0.089,small molecule,selective,3,0.02,AMG 747; bitopertin; iclepertin; pf-03463275
@@ -177,11 +190,13 @@ respiratory,MONDO:0004979,asthma,88,PTGDR2|antagonist,PTGDR2 antagonists,9,0.102
 respiratory,MONDO:0004979,asthma,88,ADRB2|agonist,ADRB2 agonists,4,0.045,small molecule,selective,2,0.11,abediterol; azd-3199; bedoradrine; carmoterol
 respiratory,MONDO:0004979,asthma,88,NR3C1|agonist,NR3C1 agonists,4,0.045,small molecule,selective,2,0.11,azd-5423; gw-870086; sun-597; velsecorat
 respiratory,MONDO:0004979,asthma,88,IL13|binder_neutralizer,anti-IL13 antibodies,4,0.045,antibody,selective,3,0.11,GSK679586; dectrekumab; lebrikizumab; tralokinumab
+respiratory,MONDO:0004979,asthma,88,CHRM3|antagonist,CHRM3 antagonists,3,0.034,small molecule,dual; selective,4,0.11,"TRN-157; mequitazine, (r)-; umeclidinium"
 respiratory,MONDO:0005002,chronic obstructive pulmonary disease,53,CHRM3|antagonist,CHRM3 antagonists,6,0.113,small molecule,selective,4,0.1,AZD8683; CHF5992; QAX028; azd-9164; pf-03635659; revefenacin
 respiratory,MONDO:0005002,chronic obstructive pulmonary disease,53,ADRB2|agonist,ADRB2 agonists,4,0.075,small molecule,selective,4,0.1,abediterol; azd-3199; pf-00610355; vilanterol
 respiratory,MONDO:0005002,chronic obstructive pulmonary disease,53,MAPK14|inhibitor,MAPK14 inhibitors,4,0.075,small molecule,selective,2,0.1,acumapimod; azd-7624; pf-03715455; pha-797804
 respiratory,MONDO:0005002,chronic obstructive pulmonary disease,53,CXCR2|antagonist,CXCR2 antagonists,3,0.057,small molecule,selective,2,0.1,QBM076; azd-5069; danirixin
 respiratory,MONDO:0009061,cystic fibrosis,43,CFTR|corrector,CFTR correctors,10,0.233,small molecule,selective,4,0.08,VX-152; bamocaftor; elexacaftor; galicaftor; glpg-2737; lumacaftor
 respiratory,MONDO:0009061,cystic fibrosis,43,CFTR|potentiator,CFTR potentiators,5,0.116,small molecule,selective,4,0.08,deutivacaftor; dirocaftor; glpg-1837; icenticaftor; navocaftor
+respiratory,MONDO:0009061,cystic fibrosis,43,SCNN1A/SCNN1B/SCNN1G|blocker,SCNN1A/SCNN1B/SCNN1G blockers,4,0.093,peptide;small molecule,selective,2,0.08,QBW276; bi-1265162; idrevloride; spx-101
 respiratory,MONDO:0015924,pulmonary arterial hypertension,14,PTGIR|agonist,PTGIR agonists,3,0.214,small molecule,selective,3,0.0,QCC374; beraprost; ralinepag
 urology,MONDO:0018301,interstitial cystitis,10,NGF|binder_neutralizer,anti-NGF antibodies,3,0.3,antibody,selective,2,0.12,ASP6294; fulranumab; tanezumab
