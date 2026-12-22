@@ -1,0 +1,155 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/clear-cell-renal-carcinoma-cxcr4-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Peng abstract (PMID 25504752, epub 12 Dec 2014) holds the quote verbatim; readouts are tumour signalling and growth. Full text not read, so an animal white-cell readout cannot be excluded."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "note": "DOI resolves to Panka AACR 2016 abstract 4155; its text says the same in other words ('significantly less MDSC infiltration'). Quote is the unverified poster's. Registry posts no MDSC outcome; protocol planned one."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Peng abstract; it states no exposure target or margin. Trial dose 20 mg SC daily confirmed in Hainsworth abstract. Full text not read."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Protocol v7.0 downloaded; quote at section on starting dose, dog NOAEL below 10 mg/kg/day confirmed. AACR abstract gives no dose or exposure. No model target stated."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Peng abstract. Opener year 2011 is a proxy for a source first public Dec 2014; the abstract does not name the RCC line."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hainsworth online 7 May 2016 (Crossref); quote verbatim; registry primary endpoint is PFS, 8.08 vs 12.25 months; clear cell component required. Date the registry first showed the insufficient-efficacy stop not checked (history refused)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "note": "Abstract says 'the combination of X4P-001 and axitinib had additive (synergistic) anti-tumor effects'; draft quote is poster wording I could not open. Prospective only if the LY2510924 stop was not public before April 2016: unchecked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Efficacy is scored on the primary endpoint; a secondary governs only as endpoint_role poc_gate. Evidence rule 3: no quotable sentence means untested (untested_reason unsettled).",
+   "note": "Registry confirms ORR 27.1% (16.4-40.3) and PFS 7.4 months, but primary endpoint is adverse events (registry, protocol). ORR is a secondary with no poc_gate; quote is an outcome title; no control tests add-on benefit. Propose untested, unsettled.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy rule: a single-arm trial is scored on its primary endpoint, here adverse events; ORR is a secondary with no poc_gate. Evidence rule 3: an outcome title is no quotable sentence. Untested, unsettled."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read (PMC6933081): Renca DM tumours, X4-136 100 mg/kg with axitinib. srcLabel is wrong: authors are Saxena, Wang, Mier, not Panka. Epub 2019 not confirmed in PubMed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text: 'Synergistic anti-tumor activity was seen when the two agents were administered together', so the 2016 failure was not reproduced; retrodiction and contra follow the rule. drug, route and combination_with do not match the patients compared (LY2510924 sc with sunitinib)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hainsworth quote verbatim (patient side). That no model tolerability statement is public was not confirmed: Peng full text unread by drafter and checker; a 'well tolerated' line there would be scoreable."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Moyle quote verbatim. FDA review (bundle) confirms dog liver necrosis, 'confounded by the underlying disease and coadministered antineoplastic therapies' and 'do not indicate ... hepatotoxicity'. Hold may have been public before 2009: unchecked. ALT 9 of 68 not rechecked."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Peng 2017 (PMID 29212254, PMC5706900 read): quote verbatim. Opener, 2011 proxy allowed; animal data first public 10 Oct 2017, so `unpublished` fits. Peng 2015 abstract has no mobilisation readout; Galsky 2014 full text not read."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim. Full text: mice 2-4x white cells and neutrophils, monkeys 6-20x CD34+, patients 2-3x neutrophils and up to 18x CD34+. Online 10 Oct 2017, after Galsky (11 Apr 2014): `retro`, 2017, class level. Patients mixed advanced cancers."
+  }
+ ],
+ "missing": [
+  "Safety, Renca track: Saxena 2020 (doi:10.1097/CMR.0000000000000639, PMC6933081) states 'All treatments in both the models were well tolerated' for X4-136 with and without axitinib. Under the brief that is a safety prediction of the model; the draft has no safety entry for model_id renca-syngeneic-axitinib.",
+  "Safety, xenograft tracks: neither the Peng 2015 full text nor the Panka 2016 poster was read for a tolerability statement (body weight, 'well tolerated'); the draft has no safety entry for rcc-xenograft-monotherapy-tgi or rcc-786o-a498-xenograft-vegfr-tki.",
+  "Engagement: white-cell mobilisation is the human PD readout for both members (mavorixafor: protocol X4P-001-RCCA section 2.1, 'dose- and concentration-related changes in circulating white blood cells'; LY2510924: Galsky 2014 PMID 24727324 and Bihorel 2017 PMID 28643374, CD34+ cells). No animal source for that readout was looked for beyond abstracts; if the toxicology or pharmacology species showed it, that is a system with no track.",
+  "Efficacy, mavorixafor monotherapy: the AACR abstract reports a modest single-agent effect in xenografts and NCT02667886 had a monotherapy part with posted results groups; the draft does not say what that part showed.",
+  "Not searched: press releases, SEC filings and congress abstracts (ESMO 2017 doi:10.1093/annonc/mdx371.050, ASCO 2018, ESMO 2019) for an earlier public date of either trial's result. WebSearch budget was exhausted, Europe PMC refused, and the ClinicalTrials.gov history endpoint returned 403. PubMed lists no full paper of the mavorixafor with axitinib trial.",
+  "Models pass, reported in clear-cell-renal-carcinoma-cxcr4-antagonists.models.json and not re-verified here: the tracked system amd11070-rat-dog-toxicology has no engagement entry, though the FDA review of NDA 218709 records raised white cells, neutrophils and lymphocytes in rat and dog and Stone 2007 (doi:10.1128/AAC.00013-07) the same rise in healthy volunteers. No further untracked model system was found (PubMed only; Europe PMC refused)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A single-arm combination trial whose primary endpoint is safety (NCT02667886): may its secondary response rate be scored under the single-arm rule, and with what endpoint_role, or is the track untested (unsettled)? And when the model's claim is benefit added to an active partner, does a response rate with no control count as `same`?",
+  "A retrodiction run with a sibling drug on one member's track (X4-136 for mavorixafor) is scored `contra` against another member's failed trial with a different partner (LY2510924 with sunitinib). Which drug, route and combination_with does that entry carry, and do the uncontrolled responses of its own drug, public earlier, count as patient results it reproduced (`retro`, partial)?",
+  "Does a registry status of 'terminated due to insufficient efficacy', with no numbers posted, make the patient result public, both for dating a `contra` and for turning a later model into a retrodiction?"
+ ],
+ "lint_models": "1 finding after the merge: efficacy | entry 4: latest entry of its track is untested without untested_reason. It comes from the earlier efficacy 4 verdict (proposed_status untested) on rcc-786o-a498-xenograft-vegfr-tki, whose entry has no untested_reason; it is not on the added track."
+}

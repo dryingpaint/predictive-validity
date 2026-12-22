@@ -1,0 +1,195 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-anti-lag3-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested, no_prediction)",
+   "note": "Quote found in the bundled FDA review text. Surrogate-antibody mouse work read tumour growth only; no model PD readout was carried into patients. epub_year 2011/print_year 2012 belong to Woo 2012, not the cited FDA review."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dose table row 1; checker rule on margins not stated before the trial",
+   "note": "Quote found in FDA review. Exposure multiples and NOAELs were first public in 2022, after dosing. Checked: NCT01968109 started 2013-11-05 (2013 proxy holds); RELATIVITY-104 Part 2 gave relatlimab 360 mg Q3W (registry)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (cell opens untested at model first use)",
+   "note": "DOI resolves to Woo 2012 (PMID 22186141, epub 2011-12-20); quote verbatim in the abstract. No earlier patient result for LAG-3 blockade, so not a retrodiction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy: single-arm trial with no success bar, scored against the predicted direction; combination scored with combination_with",
+   "note": "Registry: ORR 0% in track 2 (n=2) and track 3 (n=16, prior anti-PD-(L)1); posted 2021-03-22. Quote is the arm description, not a result sentence. Tier 1 record now exists: He 2026, doi:10.1016/j.esmoop.2026.106078, calls the trial unpowered."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Efficacy: combination with another active drug scored on the primary endpoint; dating rule 6",
+   "note": "PMID 42918419 abstract has the quote verbatim. ESMO 2024 LBA53 (doi:10.1016/j.annonc.2024.08.2295, Sept 2024) confirmed by Crossref; registry results posted 2025-03-18, ORR 50.6% vs 43.0%, superiority test, 90% CI of odds ratio 0.94-2.05."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (a track opens at its own drug's first use, proxy allowed)",
+   "note": "Garralda 2022 abstract has the quote verbatim; NCT02720068 started 2016-05-02. PubMed search found no published favezelimab animal study, so placing it on the class's surrogate mouse system is the only option."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "rule": "Evidence rule 3 (the quote must support the status); dating rule 6",
+   "note": "Quote names only the lenvatinib arm; the favezelimab miss is inferred. Full text paywalled. Registry final ORRs (posted 2026-06-08): 200 mg 0/33/25/60%, 800 mg 27/14/50%, several above the numeric thresholds. SITC 2021 abstract 457 showed interim ORRs in Nov 2021."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (opener, proxy year)",
+   "note": "Quote found in FDA review. First-in-human NCT01968109 started 2013-11-05, so the 2013 proxy holds."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Safety: a harm from another disease is imported only when this disease has no patient safety data for the class; where its patients were measured, their result sets the status",
+   "note": "Quote and monkey CNS vasculitis finding confirmed in FDA review. But NSCLC patients were already measured: FRACTION-Lung registry adverse events (posted 2021-03-22), 18 patients, serious events 11/18 incl. two strokes, uncontrolled. Melanoma import not allowed; propose untested, unsettled.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Safety import rule: NSCLC patients were already measured (FRACTION-Lung registry, 2021-03-22), so the melanoma import fails; their uncontrolled result is unsettled (rule 5). Open rule question: does an 18-patient uncontrolled table count as measured?"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2022,
+   "rule": "Dating rule 6: the year is the earliest public date, including a congress abstract",
+   "note": "Schuler 2024 abstract has the quote; Thudium 2022 abstract has the monkey tolerability sentence. NEOpredict-Lung was first public at ESMO 2022 as LBA37 (doi:10.1016/j.annonc.2022.08.034, Sept 2022); abstract text not readable, title and date from Crossref. Status same stands.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Dating rule 6: NEOpredict-Lung was first public at ESMO 2022 (LBA37), so the year is 2022; draft year changed. Status same stands; status rests on Schuler 2024."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Cross-indication working rule (admission); evidence rule 6 (track opens untested at first use)",
+   "note": "Admitted: Schuler 2024 cites the melanoma phase 3 as 'supporting the rationale'; Girard 2026 opens on the melanoma approval. Crossref abstract read: ORR 16% of 31 melanoma patients, May 2017. Quote is the title. Admission rule open.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2021,
+   "rule": "Dating rule 6 (earliest public comparison); efficacy single-arm rule, as applied to FRACTION-Lung on this tile's mouse track (efficacy 2)",
+   "note": "Quote verbatim in PMID 42918419; Tawbi HR 0.75 confirmed. Contra stands. Melanoma responses were public in 2017, so FRACTION-Lung (ORR 0/18, posted 2021-03-22) opens the contra in 2021, as on the mouse track; uncontrolled does not exclude it.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Contra stands. Owed entry: this entry is RELATIVITY-104 (public 2024) and keeps its year; the 2021 FRACTION-Lung contra (dating rule 6, single-arm rule) is added as efficacy 8. Open rule question: does FRACTION-Lung count as contra?"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (opener); safety: this disease's patients decide",
+   "note": "Untested opener, not an import: no NSCLC patient had been measured in 2017 (FRACTION-Lung posted 2021). Quote is the efficacy title; the abstract's safety sentence is 'a safety profile similar to nivolumab monotherapy' (grade 3/4 related events 9%, n=129).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Safety: this disease's patients set the status; only the same drug's earlier result in this disease would make it a retrodiction",
+   "note": "Schuler full text has the quote and the 'extensive safety database' tie. Scored on NSCLC patients, no import. FRACTION-Lung (2021, uncontrolled, serious events 11/18) stays unsettled, as on the monkey track; melanoma safety public 2017, so not retro. 2022 matches safety 3.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating rule 6; efficacy single-arm rule; owed entries",
+   "note": "Added on adjudication: the cross-indication track's FRACTION-Lung entry (NCT02750514, ORR 0/18, posted 2021-03-22), the first NSCLC result set against the 2017 melanoma responses. Same registry source and quote as efficacy 2. Admission rule and the FRACTION-Lung contra question are open.",
+   "checked_by": "ADJ_TASK"
+  }
+ ],
+ "missing": [
+  "RELATIVITY-020 (NCT01968109) Part C NSCLC cohorts, relatlimab 80 mg + nivolumab 240 mg Q2W: primary ORR per BICR 29.2% (n=24, immunotherapy-naive) and 5.3% (n=57, prior immunotherapy); registry results first posted 2026-01-06. Not in the efficacy cell or its patient_trials.",
+  "FRACTION-Lung peer-reviewed report: He et al., ESMO Open 2026, doi:10.1016/j.esmoop.2026.106078 (PMID 41702354, epub 2026-02-16). The draft says no publication of this arm exists; this tier 1 record should be the source beside the registry.",
+  "KEYNOTE-495 first interim analysis: SITC 2021 abstract 457, doi:10.1136/jitc-2021-SITC2021.457 (Nov 2021), favezelimab 200 mg n=30 and 800 mg n=34, ORR by biomarker group in a table; no threshold verdict in the abstract text. Final registry results NCT03516981 posted 2026-06-08.",
+  "NEOpredict-Lung congress report: ESMO 2022 LBA37, doi:10.1016/j.annonc.2022.08.034; long-term outcomes, Eur J Cancer 2026, doi:10.1016/j.ejca.2025.116165 (PMID 41389771).",
+  "FRACTION-Lung registry adverse-event tables for the nivolumab + relatlimab arm (NCT02750514, posted 2021-03-22): this disease's first patient safety data for the class.",
+  "No further model system found: PubMed searches for favezelimab/MK-4280 animal studies and for relatlimab with lung organoids, patient-derived or humanised models returned no model compared with NSCLC patients.",
+  "Models check: no further model system found for the cross-indication track. Its efficacy cell has no entry for FRACTION-Lung (NCT02750514, results posted 2021-03-22; He 2026, doi:10.1016/j.esmoop.2026.106078), the first NSCLC result set against the melanoma responses."
+ ],
+ "overall": "accept_with_corrections",
+ "could_not_verify": [
+  "KEYNOTE-495 full text (favezelimab-arm threshold verdicts) and the SITC 2021 ORR table: paywalled or blocked.",
+  "ESMO 2022 LBA37 abstract text (whether it gave the grade 3 or higher event rates): blocked.",
+  "Whether FRACTION-Lung, RELATIVITY-104 or RELATIVITY-020 results were public earlier than the dates recorded (no congress abstract found for FRACTION-Lung or RELATIVITY-020 NSCLC cohorts; not searched exhaustively).",
+  "Favezelimab toxicology and pharmacology: unpublished, as the drafter says."
+ ],
+ "rule_questions": [
+  "A registry results record has tables, not sentences. When the status rests on a table value (FRACTION-Lung ORR 0%), is an arm description an acceptable `quote`, or does rule 3 make the entry untested until a paper states the result?",
+  "FRACTION-Lung's relatlimab arm was 16 of 18 patients already treated with anti-PD-(L)1, at 20 mg, in a trial its authors call unpowered; the mice were anti-PD-1 naive. The source does not attribute the result to those conditions. Is that contra under the single-arm rule, or untested?",
+  "KEYNOTE-495 had a pre-specified response-rate threshold per biomarker group and no pembrolizumab-alone arm. The rules cover a single-arm trial with no bar. How is an arm scored that had responses, with point estimates above the numeric thresholds in some groups, but that the authors did not report as meeting its threshold?",
+  "Does a small uncontrolled registry adverse-event table (18 patients) count as this disease's patients having been measured, which bars importing the melanoma safety comparison?",
+  "The monkey combination study showed CNS vasculitis, which FDA attributed to nivolumab worsened by relatlimab. Is that a harm the model predicted for the class, so that its absence in NSCLC patients would be contra with magnitude opposite, or is the model's prediction the general tolerability statement?"
+ ]
+}

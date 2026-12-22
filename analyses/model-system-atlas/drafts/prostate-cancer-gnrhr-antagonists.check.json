@@ -1,0 +1,155 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/prostate-cancer-gnrhr-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Miwa 2011 abstract carries the quote (epub 2011-06-23). Opener year right for the relugolix track, but the system's model_first_use_year is earlier: same assay ran TAK-013 in Sasaki 2003 (10.1021/jm020180i)."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review text states monkey LH fall then 'also noted clinically'. Retro fits target rule (abarelix, degarelix earlier). MacLean epub 2015-10-26 and ECC Sept 2015 abstract both give 2015; MacLean full text not opened."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nakata abstract carries the quote; epub 2013-12-11, print Jan 2014. Mouse introduced with TAK-013 and TAK-385 in this paper, so 2013 first use holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same FDA passage sets knock-in mouse testosterone and organ weights beside clinical LH/FSH/testosterone falls. Retro and 2015 hold; downstream tier reasonable. No pre-2015 phase 1 abstract found (web search unavailable)."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is in the applicant's section of the review, as the draft says. 2014 is a proxy; toxicology was not public until a regulator review."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "QT quote, 90x Cmax, liver NOAEL and 'maximum tolerated dose was not reached' all in the review. Margin was first public after the trials; liver margin is also scored in safety. Japan's 2019 review not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nakata abstract carries the quote. Review text names no xenograft or tumour model, so the knock-in mouse is the efficacy system."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2015,
+   "rule": "Evidence rule 6: year is the earliest public date (congress abstract before registry posting)",
+   "note": "Abstract confirms primary endpoint and 95%; registry date right. Patient result was public earlier: C27002 phase 2 at ECC Sept 2015 (10.1016/s0959-8049(16)31324-7); this trial at ESMO Oct 2016 (10.1093/annonc/mdw372.18). Titles seen only.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Evidence rule 6: congress abstract dates the entry. Status retro undisputed; draft year set to 2015 (ECC abstract, title only; ASCO GU Jan 2016 abstract read, 92% castration). Interim-analysis dating question stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Festuccia abstract carries the quote; NCT01252693 has no results. Untested/not_measured holds, but ozarelix did report a phase 2 result: IM dose-finding trial, Spectrum release 2006 (castration held to day 85)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and the 53x liver finding are in the review. Proxy year as in dose."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Review and label confirm quote, ALT 27% vs 28% leuprolide, no Hy's law cases. Direction-only 'same' is weak but stated by the review. Phospholipidosis at 0.6x 'not observed in clinical studies' could make this contra: rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "Evidence rule 3: no quotable sentence, so untested; rule 4: DOI must resolve to the paper meant",
+   "note": "DOI resolves (Crossref: this title, Eur J Cancer 38:S32, Nov 2002); body unopened (ejcancer, ScienceDirect 403). Quote is the title only. Untested and year 2002 stand; animal kind and species unverified; a congress abstract may not be tier 1.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: may a track rest on a source read by title only? Abstract still unread (Crossref, OpenAlex, publisher retried); rule 3 holds it untested, untested_reason unpublished, species assumed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "Evidence rule 3: no quotable sentence, so untested; rule 4: DOI must resolve to the paper meant",
+   "note": "Same unread abstract; quote is its title. Patient quote verbatim in Spectrum release (medicalnewstoday 48790, dated 5 Aug 2006); Inpharma DOI resolves, Aug 2006. Untested stands; a model that would post-date cetrorelix/abarelix patient data is retro if ever read.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: may a track rest on a source read by title only? Abstract still unread (Crossref, OpenAlex, publisher retried); rule 3 holds it untested, untested_reason unpublished, species assumed. Retro if ever read."
+  }
+ ],
+ "missing": [
+  "Ozarelix phase 2 patient result exists and the tile note says none was reported: open-label IM dose-finding trial in hormone-dependent prostate cancer, 130 mg per cycle held castrate testosterone to day 85 (Spectrum press release 2006, https://www.medicalnewstoday.com/releases/48790; Inpharma Weekly Aug 2006, https://doi.org/10.2165/00128413-200615500-00023). No public ozarelix animal pharmacology was found to pair it with (patents only), so it needs either an untested/unpublished engagement track or a corrected note.",
+  "Earlier public dates for relugolix phase 2 castration rates: Shore et al., ECC Sept 2015, abstract 2502, Eur J Cancer 51:S474 (https://doi.org/10.1016/s0959-8049(16)31324-7); Saad et al., ASCO GU Jan 2016 second interim analysis (https://doi.org/10.1200/jco.2016.34.2_suppl.200); AUA 2016 PD28-01 (https://doi.org/10.1016/j.juro.2016.02.388); Dearnaley et al., ESMO Oct 2016 (https://doi.org/10.1093/annonc/mdw372.18). Only titles and dates were read (Crossref) in the check; on adjudication the ASCO GU 2016 abstract was read in full (92% sustained castration over weeks 5-24) and the draft entry's year moved to 2015.",
+  "Castrated cynomolgus monkey LH assay predates relugolix: TAK-013 in Sasaki 2003 (https://doi.org/10.1021/jm020180i, PMID 12502365) and a T-98475 analogue in Imada 2006 (PMID 16789738); model_first_use_year for castrated-cynomolgus-lh should be 2003 or earlier.",
+  "Not checked: MacLean 2015 full text (PMC and Europe PMC refused), any phase 1 congress abstract before 2015, Japan's 2019 PMDA review of relugolix as an earlier public source of the toxicology, Spectrum/Aeterna SEC filings on NCT01252693 (web search budget exhausted).",
+  "Body of the 2002 ozarelix abstract (Eur J Cancer 38 Suppl 7:S32, https://doi.org/10.1016/s0959-8049(02)80741-9) is still unread after a further try on adjudication (Crossref and OpenAlex carry no abstract; ejcancer.com, ScienceDirect and the Elsevier API refused): species, readout and doses of ozarelix-preclinical-pharmacology are unconfirmed and may be in vitro rather than animal. No further model system was found in this pass (no new search beyond the model pass's)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A retrodiction whose prior patient results all come from non-member drugs (abarelix, degarelix): is it scored retro at the model's own date (2011, 2013) against those results, or only once a member drug's patient result is public (2015)?",
+  "Does an interim analysis in a congress abstract (ECC 2015, C27002) date an efficacy entry, or only the first public report of the completed primary endpoint (ESMO 2016 for NCT02135445)?",
+  "Phospholipidosis seen in monkeys at 0.6x clinical exposure and 'not observed in clinical studies' where no tissue was taken: a predicted harm that never appeared (contra, opposite), or unscored because trials could not show it?",
+  "Toxicology margins that existed before dosing in people but were first public in the post-trial FDA review, expressed as multiples of the clinical exposure: do they count as a margin stated before the trial (margin_stated true, same)?",
+  "When the model's engagement readout and the trial's primary endpoint are the same quantity (castrate testosterone), is the same model scored in both engagement and efficacy?",
+  "model_first_use_year when the system predates the member drug: the system's first use (2003, TAK-013) or the drug's first use (2011), given that the track opens at the drug's own first use?",
+  "A member drug with a reported patient result but no public model data (ozarelix): an untested track with reason unpublished, or no track?",
+  "May a track be built on a source read by title only (ozarelix-preclinical-pharmacology: model_kind animal assumed, body unread)? And does untested_reason 'unpublished' cover a congress abstract that is public but could not be opened, or should it be 'unsettled'?"
+ ]
+}

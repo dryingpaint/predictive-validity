@@ -1,0 +1,245 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/acute-myeloid-leukemia-hdac-pan-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 15514006 is George 2005; epub 2004-10-28. Quote verbatim in abstract (abstract only). Opener untested is right unless the retrodiction rule question below turns it to retro."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating: year is the earliest public date, congress abstract included",
+   "note": "PMID 16899611 is Giles 2006; quote verbatim in abstract; same supported. Year not verified: the ASH 2004 abstract (Blood 2004;104:1802) of this trial could not be found; if it reports blast acetylation the year is 2004."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same source as entry 1, oral track opener. Abstract only."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 24413064 is Tan 2014, epub 2014-01-10; 29 of 39 AML; quote verbatim in abstract. No earlier congress abstract found by search; which cells were assayed was not read."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read (PMC3366067). AML models read FLT3/JAK2/STAT5 and cytokines, not histone acetylation. Model name omits the SET-2 and MOLM-13 xenografts the quote is about. Acetylation track missing, see missing."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract gives no human dose, exposure or margin; untested/no_prediction holds. Abstract only."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in full text (SET-2 model). Paper states the effective mouse dose was under half the mouse MTD and gives no human exposure; whether that is a stated margin is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Giles 2006 abstract confirms a toxicity-led Phase 1 with transient blast falls in 8 of 11; untested/unsettled holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Oral track opener; same source as entry 1. Abstract only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tan 2014 abstract: single-arm with azacitidine, ORR 31% (9/29) in AML; same by the single-arm rule, combination_with set. Garcia-Manero 2017 (PMID 28546581) is MDS/CMML/oligoblastic AML as the draft says."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 24415537 is Bots 2014, epub 2014-01-10; quote verbatim in abstract. No panobinostat trial in t(8;21) patients found; untested/unsettled holds. The early clinical assessment it cites was not traced."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read; quote verbatim, epub 2012-05-04. MV4-11 TGI 59% and 116%. Retrodiction correct (pan-HDAC AML patient results public first); retro on direction is defensible, low confidence."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 30760466; quote verbatim in abstract; NCT01912274 results posted 2021-02-09 (registry checked). Single-arm, primary CR+CRi+MLFS 52%: same. The 2014 congress date was not checked by me."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 1: a trial paper that merely cites the model is a pairing",
+   "note": "PMID 38499457; quote verbatim; NCT03151408 stopped for lack of efficacy, results posted 2022-03-10; 2 July 2020 release confirmed in trade press. Contra holds. comparison_stated should be false with model_src: the abstract only mentions xenograft activity."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Cell system made no safety statement; untested/no_prediction holds. Panobinostat's dog telemetry predicted QTc prolongation and has no track, see missing."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "rule": "Safety: patients of the tile's own disease decide; a mixed cohort mostly from another disease is not this disease's data",
+   "note": "Quote found with reference markers removed; model side (weight loss 7% and 4.7%) verbatim. Patient side is the paper's refs 26-27, not opened, apparently solid-tumour trials. Retro needs the 2010 hematologic Phase 1 abstract, which nobody read."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Safety: a model never run under the regimen the trial used made no prediction for it: untested",
+   "note": "Quote verbatim in abstract. Mice got pracinostat alone or with pacritinib, never azacitidine; 86% had grade 3+ events on the combination, not attributable. Propose untested (unsettled). Efficacy's combination exception is not written for safety.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Safety rule: a model never run under the regimen the trial used made no prediction for it. Mice never received azacitidine; the combination exception is written for efficacy only. Untested, reason unsettled."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 20197387 is Novotny-Diermayr 2010, epub 2010-03-02; quote verbatim in abstract (abstract only). Public after Giles 2006 blast acetylation, so retro holds. Class level is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating: year is the earliest public date, congress abstract included",
+   "note": "Quote and the mouse comparison verbatim in full text (PMC5901648); patients dosed after the 2010 model, so same/partial holds, not retro. Year unverified: the trial's ASH 2010 abstract (doi:10.1182/blood.v116.21.3292.3292, 2010-11-19) could not be opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review of NDA 205353 read as text; quote verbatim (single 19.8 mg/kg i.v., HCT116). PubMed shows no panobinostat HCT116 acetylation paper before 2007, so any earlier public date still follows Giles 2006: retro holds; year may be earlier than 2015.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 21873472 is Jayaraman 2011, epub 2011-08-26; quote verbatim (abstract only). Pracinostat human PK was public first (Yong 2011, epub 2011-03-08), so retro holds. Whether a predicted PK profile is a stated dose target is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review read as text; quote verbatim. Dogs got 1.5 mg/kg orally three times a week (GLP study 0680202). Giles 2006 abstract confirms grade 3 QTcF dose-limiting toxicities on i.v. dosing, public first: retro holds if oral-dog to i.v.-patient pairing is allowed (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Panobinostat dog telemetry and toxicology (FDA NDA 205353 pharmacology review, https://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/205353Orig1s000PharmR.pdf): 'In telemetered dogs, QTc prolongation of up to 25 msec was observed in panobinostat treated animals', and platelets fell. AML patients on intravenous panobinostat had dose-limiting grade 3 QTcF prolongation (Giles 2006, doi:10.1158/1078-0432.CCR-06-0511). No safety or dose track uses this animal model; the source bundle manifest has no panobinostat rows.",
+  "Pracinostat histone acetylation: the Phase 1 in hematologic malignancies (25 of 44 AML; Abaza 2017, doi:10.1002/cncr.30949, NCT00741234) measured it and found no dose-dependent rise. The acetylated-histone readout comes from pracinostat's own preclinical model (HCT-116 xenograft, doi:10.1158/1535-7163.MCT-09-0689 as the draft cites it, not opened by me). The draft sets it aside in a judgement; it could be a cross_indication engagement track.",
+  "Panobinostat acetylated histone H4 in HCT116 xenograft tumours, in the same FDA pharmacology review: a regulator-filed engagement readout for the drug, cross-indication, with no track.",
+  "Primary AML blasts from 16 patients cultured with pracinostat (Novotny-Diermayr 2012, doi:10.1038/bcj.2012.14, Figure 2b; mean IC50 622 nM to 1.5 uM): an ex-vivo patient-cell system for pracinostat with no track. The same paper's SET-2 and MOLM-13 xenografts are quoted but not named in the model.",
+  "Single-agent pracinostat efficacy in AML patients (Abaza 2017: 2 responses among 25 AML, 'modest single-agent activity') is not entered on the xenograft track or in patient_trials; it is the only single-agent comparison for the regimen the xenografts actually tested.",
+  "The preclinical basis for the azacitidine combination (PRIMULA abstract: 'Pre-clinical studies indicate the epigenetic combination of HMAs and HDAC inhibitors induce re-expression of silenced genes synergistically') has no track; its source was not identified.",
+  "Pracinostat acetylated H3 in solid-tumour patients (Yong 2011, doi:10.1093/annonc/mdq784, epub 2011-03-08: 'An increase in acH3 was observed at hour 3 and correlated with dose and C(max)') is the earliest patient comparison for the pracinostat HCT-116 acetylation track and is only cited in a confidence note; if another disease's patients count for engagement, the track's first prospective match is 2011, not 2017. No further model system found."
+ ],
+ "overall": "accept_with_corrections",
+ "could_not_verify": [
+  "Europe PMC and PubMed E-utilities returned nothing by curl; abstracts and the Novotny-Diermayr full text were read through the PubMed connector instead.",
+  "The ASH 2004 abstract of the Giles trial, the ASH 2014 pracinostat abstract and the ASH 2010 pracinostat Phase 1 abstract were not opened, so the years resting on them are unchecked.",
+  "The patient_trials DOIs and quotes (Ocio 2015, Schlenk 2019, Karol 2020) and DeAngelo 2013 were not opened.",
+  "The Helsinn/MEI release of 2 July 2020 was confirmed only through trade-press search results."
+ ],
+ "rule_questions": [
+  "Engagement and efficacy retrodiction: must the earlier patient result on the same target be in this tile's disease? Vorinostat raised histone acetylation in patients' cells before October 2004 (Kelly 2003, Clin Cancer Res 9:3578, solid tumours and lymphoma; not opened). If any disease counts, the 2004 cell-system openers are retro, as the draft already treats the 2012 xenograft.",
+  "Safety when the member drug was given with another active drug the model never received: is it scored like efficacy (combination_with set), or is it untested under the 'never run under the regimen' rule?",
+  "Dose: does a margin stated only in mouse terms (effective dose under half the mouse MTD, no human exposure or regimen target) count as margin_stated, or is it no_prediction?",
+  "May a model run in another disease but filed or published for the same drug (panobinostat dog QTc telemetry filed for myeloma; acetylated-histone readouts in a colorectal xenograft) be a track on this tile as cross_indication, when the AML programme itself published no such model?",
+  "Is a trial abstract that says the drug's activity 'has been shown in xenograft tumor models' and then reports the trial failed a stated comparison, or a pairing?",
+  "Safety: the dogs were dosed orally and the AML patients intravenously (panobinostat QTc). Is a drug-level harm such as QTc prolongation scored across routes, or is the pairing untested under the 'never run under the regimen' rule?",
+  "Dose: is a predicted human pharmacokinetic profile (Simcyp, allometry) that matched observed exposure a stated exposure target, so its retrodiction is retro, or no dose prediction (untested)?",
+  "Engagement: for a cross_indication track, does a patient result in the model's own disease (pracinostat acetylated H3 in solid-tumour patients, 2011) date the first prospective match, or only this tile's disease (2017)?"
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/alopecia-areata-jak1-jak2-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested, not_measured); class members only score",
+   "note": "DOI resolves (Crossref) to Xing 2014, online 2014-08-17. Abstract not re-opened (PubMed, Europe PMC, nature.com refused); quote matches it as recalled. FDA review has no C3H or skin-signature readout. Untested stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction: engagement model public after a patient result on the same target is retro",
+   "note": "Quote and 31-67% range found in the review bundle (clin pharm section); in-vitro IL-6 STAT3 statement found in section 5. Retro holds. Year 2024 not verified against earlier Concert phase 1 congress or press disclosures."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "rule": "Dose table row 1: no stated target or margin is untested (no_prediction)",
+   "note": "Xing abstract not re-opened (see engagement 1). Review confirms 8 mg BID was chosen from phase 3 dose-response and the thrombosis signal, not from a model target. Untested stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Decision 16 stated margin; retrodiction for dose dates from the same drug's own patient result",
+   "note": "Quote and Table 69 found (rat 0.8x, dog 1.4x of 2020 ng·hr/ml). Rat NOAEL is below clinical exposure with adverse lymphoid findings above it, so 'margin held' is a low-confidence call; see rule questions."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "rule": "Evidence rule 6: cell opens untested at model_first_use_year, proxy allowed",
+   "note": "Opener on Xing 2014 with sibling drugs; abstract not re-opened. Not a retrodiction on a JAK1/JAK2 reading; a tofacitinib patient report preceded it by two months (rule question)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "rule": "Efficacy on the primary endpoint; evidence rule 6 dating by earliest public date",
+   "note": "DOI resolves to King 2022 (JAAD); abstract not opened (403), quote unseen. Registry: SALT50 at week 24 primary, results posted 2022-07-19. Business Wire 2018-11-12 interim release (8 mg met primary, 47% vs 8.6%) supports year 2018. Phase 3 registry dates match."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2024,
+   "rule": "Evidence rule 2: a Phase 3 result known only from a press release must be found; tier 5 entry with trial_unreported true and model_src Xing 2014",
+   "note": "Zelgen announced in June 2024 (cnstock 2024-06-13) that phase 3 ZGJAK018 in severe alopecia areata met its primary endpoint, p<0.0001; NDA accepted May 2025. Seen as search summary only, announcement page timed out, so no verbatim quote.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rules 2-3 and efficacy primary endpoint: Zelgen announcement 2024-027 (2024-06-13) read in full; SALT<=20 at week 24 beat placebo at both doses, p<0.0001. Tier 5 is admissible and quotable. Phase 2 success announced 2021-06-29 may move the year."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction scored against the drug's own earlier patient results; partial reproduction is retro with source_calls_it partial",
+   "note": "Quote found in review section 5. Thrombosis text confirmed: none in weeks 0-24, 7 events in four subjects on 12 mg BID in extensions, 0.2 per 100 patient-years. Lymphopenia above placebo confirmed. Retro/partial stands; contra is the stricter reading."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5: untested (not_measured) until a genotyped comparison is public",
+   "note": "Quote found in the PBPK appendix of the review bundle. Review requires a postmarketing PK study in CYP2C9 poor metabolizers; ClinicalTrials.gov lists no such study with results. Untested, 2024 and class level stand.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction: a model verified against the same drug's own earlier human data is retro, never same",
+   "note": "Quote found under the fluconazole table (study CP543.1008). Review says fm CYP3A4 was recalculated from itraconazole study CP543.1007 and rifampin needed an updated model. Fitted then checked on clinical PK: retro holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: cell opens untested at model_first_use_year",
+   "note": "Quote found in review section 5.3 (hERG IC50 153 micromolar; dog QT decreased, not prolonged). A hERG assay and dog telemetry are two systems under one model_id, labelled animal; see rule questions.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Safety retrodiction needs the same drug's own patient result public earlier; none found before 2024",
+   "note": "Quote, 2.0 msec bound at 48 mg, 3900-fold hERG margin and no post-baseline QTcF of 500 msec found. Models ran before the clinic. QT study NCT05192369 has no posted results, so no earlier public human QT result found; same stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: opener dated at the model source's earliest public date",
+   "note": "Crossref resolves the DOI to Shi 2014, Diabetologia, online 2014-02-16; the quote is its title, abstract not read (Europe PMC refused). FDA cites the knockout only through Dodington 2018. An earlier adipocyte JAK2 knockout (2013) is in missing.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": "Safety retrodiction: only the same drug's own earlier patient result makes a model a retrodiction",
+   "note": "Quote found in the review, split over lines. Week 24 changes +1.41 kg, +2.06 kg and +0.15 kg placebo confirmed; label lists weight increased. Knockout predates member patient data, so same holds; FDA use is post hoc (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Jaktinib phase 3 topline: Suzhou Zelgen announcement, June 2024, protocol ZGJAK018 (NCT05051761) met the SALT<=20 primary endpoint, p<0.0001 (https://paper.cnstock.com/html/2024-06/13/content_1930153.htm); NDA for severe alopecia areata accepted by NMPA, announced 2025-05-13 (https://www.cls.cn/detail/2030673). The drug is now named gecacitinib / 吉卡昔替尼, which is why English searches under jaktinib find nothing.",
+  "Baricitinib, a JAK1/JAK2 inhibitor, was run in the C3H/HeJ graft mouse (Jabbari 2015, EBioMedicine, https://doi.org/10.1016/j.ebiom.2015.02.015) and met its primary endpoint in BRAVE-AA1/2 (King 2022, NEJM, https://doi.org/10.1056/NEJMoa2110343). It is not on the tile's member list, so it has no track; recalled, not re-fetched.",
+  "Ruxolitinib (the non-deuterated parent) open-label trial with skin-biopsy interferon and cytotoxic T-cell signature falling in responders (Mackay-Wiggan 2016, JCI Insight, https://doi.org/10.1172/jci.insight.89790): the one patient test of the mouse's engagement readout, for a non-member. Recalled, not re-fetched.",
+  "Later C3H/HeJ work with isoform-selective JAK inhibitors (Dai 2021, JCI Insight, https://doi.org/10.1172/jci.insight.142205), reporting that JAK2-selective inhibition did not regrow hair while JAK1- and JAK3-selective did: a later mouse result on which JAK matters. Recalled, not re-fetched.",
+  "Jaktinib has no dose or safety track; no jaktinib toxicology or alopecia-patient safety source was looked for by the draft beyond the registry.",
+  "Earlier public dates for the deuruxolitinib phase 1 whole-blood pSTAT3 data (Concert congress posters or press releases, about 2017) were not found by the draft or by this check; if one exists the engagement entry 2 year moves earlier.",
+  "An earlier adipocyte-specific JAK2 knockout mouse than Shi 2014: Nordstrom 2013, Molecular Endocrinology, 'Disruption of JAK2 in Adipocytes Impairs Lipolysis and Improves Fatty Liver in Mice With Elevated GH' (https://doi.org/10.1210/me.2013-1110; DOI resolved through Crossref, abstract not read). If it reports the body-fat or weight phenotype, model_first_use_year of adipocyte-jak2-knockout-mouse and its opener move to 2013.",
+  "No public result found for the postmarketing PK study in CYP2C9 poor metabolizers that would test the PBPK prediction (ClinicalTrials.gov search for deuruxolitinib/CTP-543 and CYP2C9 returns only the 2022 fluconazole interaction study NCT05478772); the current label was not re-read for a revised contraindication."
+ ],
+ "overall": "accept_with_corrections",
+ "could_not_verify": "PubMed E-utilities, Europe PMC, pubmed.ncbi.nlm.nih.gov, nature.com and jaad.org all refused, so the Xing 2014 and King 2022 abstracts and the two phase 3 abstracts were not re-read; DOIs were resolved through Crossref and trial facts through ClinicalTrials.gov and web search. The Zelgen June 2024 announcement was seen as a search summary only.",
+ "rule_questions": [
+  "Baricitinib is a JAK1/JAK2 inhibitor with its own C3H/HeJ mouse data and pivotal alopecia trials, but the tile lists only deuruxolitinib and jaktinib. Is the member list right for this mechanism_key, or does baricitinib belong on this tile?",
+  "Deuruxolitinib is ruxolitinib with deuterium substitutions, and the FDA review calls their pharmacology similar. Does a ruxolitinib result in mice or patients count as the member's own (product_in_model, engagement readout in patients), or is it a sibling drug like any other?",
+  "Efficacy and engagement retrodiction turns on a patient result 'for the same target and action'. A tofacitinib (JAK1/JAK3) hair-regrowth report was public about two months before Xing 2014. Does a patient result from an overlapping but differently coded JAK class make the mouse a retrodiction?",
+  "Dose, stated margin: toxicology NOAELs sit at 0.8x (rat, with adverse lymphoid findings above it) and 1.4x (dog, top dose tested) of clinical exposure, first public after the trials. Is a NOAEL multiple below 1 in one species a stated margin that held (retro), or no margin (untested)? And does the checker rule against margin_stated without a pre-trial model source apply to an entry already marked as a retrodiction?",
+  "Safety retrodiction: toxicology first public after the patient data reproduced lymphopenia but not the thrombosis that stopped 12 mg twice daily. Is a rare event (0.2 per 100 patient-years) one 'the species could have shown', making the entry contra, or is retro with partial right?",
+  "A tier 5 result known only from a Chinese stock-exchange announcement that gives a p-value but no response rates: is that enough to score efficacy same, and what counts as the verbatim quote when the source is not in English?",
+  "Models check: the hERG assay (in vitro) and the dog telemetry study (animal) share one model_id because the review cites them together as the nonclinical QT evidence. Is that one system, or two tracks with their own model_kind?",
+  "Models check: nonclinical QT data and the human thorough QT result were both first public in 2024 (label, then review), with patient trial safety public from 2018 without a QT readout. The tile's toxicology track is scored retro on first-public dates; does a safety model run before the clinic but first public alongside the human result score same or retro?",
+  "Models check: the adipocyte JAK2 knockout is a target knockout tied to no drug (drug 'class'), cited by the FDA reviewer after the fact, through a 2018 review, to explain weight gain already seen. Is that a model the class relied on, and does ruxolitinib's weight gain in myelofibrosis patients (public before 2014) make a class-level knockout a retrodiction?"
+ ]
+}

@@ -1,0 +1,345 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/colorectal-cancer-parp1-2-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kinders 2008 abstract (PMID 18980982) carries the quote verbatim; full text confirms Colo829/A375 melanoma xenografts. Opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Kummar 2009 full text read: quote present bar reference number. ASCO 2007 abstract 3518 exists (Crossref, June 2007), Kinders printed Nov 2008, so retro holds. Abstract says trial already completed."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA PharmR bundle text line 910 has the quote; Pharmacology Report 12, study initiation 26 March 2007. Opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Fong 2009 abstract carries the quote (epub 24 June 2009). Assay first public in the 2014 review, so retro and year 2014 follow the rules. Patients were not colorectal."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Kinders 2008 abstract and full text. Kinders reports no plasma concentration, so this paper states no exposure target itself."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Kummar full text: target Cmax 0.21 µmol/L is 'associated with a significant reduction in tumor PAR levels in single-dose studies in mice'; not in Kinders 2008. Mouse source untraced; retro vs same turns on it."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same FDA PharmR sentence as engagement 3. Opener stands."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "rule": "dose: `same` on a target the model system never stated",
+   "note": "Quote is in the ClinPharm review (lines 460-462). The review never says which assay gave the 'applicant reported IC90', so the target is not shown to be this SW620 system's."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chen 2016 abstract (PMID 27075016, epub 13 Apr 2016) carries the quote and cites irinotecan potentiation in colon cancer cell lines. NCT00535353 has no posted results. No stated margin; untested fits."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Davidson abstract (epub 9 Oct 2012) carries the quote. In-vitro concentrations only; untested, no_prediction fits."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Vilar 2011 abstract (epub 7 Feb 2011) carries the quote; cells were dosed with ABT-888. Predates the first colorectal patient result (ASCO May 2011)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Pishvaian full text read. The stated comparison cites refs 10 and 33 (MCT 2009 8:2232; Curtin 2004, AG14361), not Vilar: comparison_stated should be false. Presented in part at ASCO 2011; dMMR data there unchecked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Vilar sentence; product_in_model false is right, the lines were dosed with veliparib."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Leichman full text read: quote present and the next sentence names Vilar et al. Registry results posted 2016-11-09, epub 19 Jan 2016. No earlier abstract found in Crossref."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Davidson abstract carries the quote. It post-dates the veliparib plus temozolomide colorectal result (ASCO May 2011); see rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gorbunova full text read; Davidson is reference 22, cited as rationale only, so paired is right. Registry results 2018-11-20; ASCO abstract 3543 is May 2018, same year."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chen 2016 abstract carries the quote. Registry lists safety and recommended dose as primary; olaparib cut to 50 mg twice daily days 1-5. Untested fits the dose table."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2007,
+   "rule": "Dating: a track opens at its own drug's first use in the model",
+   "note": "Shelton quote verified, but Donawho 2007 (doi 10.1158/1078-0432.CCR-06-3039, May 2007) already ran ABT-888 with radiation in an HCT-116 colon xenograft. Track and model_first_use_year open in 2007.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dating rule 6: a track opens at its own drug's first use in the model. Donawho 2007 abstract confirms ABT-888 with radiation in an HCT-116 xenograft. Opener stays untested; draft year and source moved to 2007."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Registry record read through the API: NAR 12.6 (9.8-15.3) vs 13.7 (10.2-17.2), p 0.69, posted 2023-06-09. ASCO 2019 abstract 3505 confirmed by title only; the 2021 abstract is the pembrolizumab arm."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2019,
+   "rule": "Retrodiction: a model first public after a patient result on the same target is a retrodiction; post-dating alone makes it one",
+   "note": "Arena abstract carries the quote (epub 12 Dec 2019). It post-dates Leichman 2016 and Gorbunova 2018, so it is a retrodiction; its PDX activity does not reproduce their null results.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Retrodiction rule: post-dating alone makes it one. Arena (Dec 2019) follows Leichman 2016's null olaparib colorectal trial and does not reproduce it: contra, 2019. Open rule question 2: an untested setting (maintenance) may exempt it."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Takashima abstract carries the quote and both hazard ratios; registry results posted 2024-04-02, epub 21 Mar 2024. Comparator was active maintenance. Earlier sponsor announcement not searched (search budget exhausted)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "rule": "Evidence rule 5: untested only when nobody compared",
+   "note": "Menear abstract carries the quote; its temozolomide arm is not in the abstract. A matching trial exists: Cecchini 2023 (NCT04166435), olaparib plus temozolomide, 0 of 9 responses. Would be contra, 2023, if the arm is confirmed."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA PharmR bundle line 483 has the quote. The 2005 opening year is a proxy I could not date from the review."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Leichman full text carries the quote. Fong 2009 abstract reports grade 4 thrombocytopenia before the animal data were public in 2014, so retro holds for the same drug."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kummar full text carries the seizure sentence. Species and dose unnamed, toxicology unpublished; untested is defensible. The 2006 opening year is an unverified proxy."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Cecchini full text: quote present; bar set in advance (null 5% response, at least 1 of 9 to continue), missed. Registry posted 2023-01-30. ChEMBL lists temozolomide 50 mg/kg for 5 days in Menear's SW620 xenograft; Menear itself unread. Rule question 5 open.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2017,
+   "rule": "Retrodiction: a model first public after a patient result on the same target is a retrodiction; post-dating alone makes it one",
+   "note": "Wang abstract carries the quote (epub 6 Feb 2017). It post-dates Leichman (Jan 2016) and the veliparib colorectal result, so it is a retrodiction; ATM-deficient sensitivity does not reproduce those nulls. Same call as efficacy 10; rule question 2.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Retrodiction rule: post-dating alone makes it one. Wang (Feb 2017) follows Leichman 2016's null olaparib colorectal trial and does not reproduce it: contra, 2017. Open rule question 2: an untested setting (ATM loss) may exempt it."
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "TAPUR 2026 abstract carries the quote: disease control 23%, null 15% not rejected (p=0.38). ASCO GI 2023 abstract 122 read (Crossref, online 24 Jan 2023): same numbers, so 2023 holds. Patients ATM-mutant by sequencing; cells lacked ATM protein.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Horton abstract carries the quote (epub 11 Aug 2009); cells are leukaemia lines. Admissible: Pishvaian enrolled its mismatch-repair cohort on this preclinical evidence (Horton is in its reference list). Note should say the cross-disease admission rule is open.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Pishvaian full text: quote present; 'None of the patients in the dMMR cohort had SD or PR' (5 enrolled of 20 planned, described as a pilot for description only). Cohort added by amendment, so 2018 holds. Rule question 4 open.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 18,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mendes-Pereira full text read (PMC3378149): quote present; isogenic HCT116 colorectal PTEN pair, KU0058948 and olaparib in culture, olaparib in HCT116 xenografts. No veliparib, so product_in_model false is right. Printed Sept 2009.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 19,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Pishvaian full text: quote present; PTEN lost in 19 of 49, 'no clear association' with disease control. Planned marker analysis, not a selected cohort; model used olaparib alone, patients veliparib plus temozolomide. Low confidence; see rule questions 4 and 7.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Donawho 2007 (doi:10.1158/1078-0432.CCR-06-3039): ABT-888 potentiated radiation in an HCT-116 colon carcinoma xenograft; the first use of the chemoradiation xenograft system for veliparib, six years before Shelton 2013.",
+  "Cecchini 2023 (doi:10.1158/2767-9764.CRC-23-0045; NCT04166435, results posted 2023-01-30, primary endpoint overall response rate): olaparib plus temozolomide in MGMT-hypermethylated colorectal cancer, 0 of 9 objective responses. The draft says no such trial result exists for the SW620 xenograft track.",
+  "Pishvaian ASCO 2011 abstract (doi:10.1200/jco.2011.29.15_suppl.3502, May 2011): earliest public date of the veliparib plus temozolomide colorectal result; text not read, so whether it carried the mismatch-repair cohort is open.",
+  "Gorbunova ASCO 2018 abstract (doi:10.1200/jco.2018.36.15_suppl.3543, May 2018): earlier public date of the FOLFIRI trial than the registry posting; same year, no status change.",
+  "Wang 2017 (doi:10.1016/j.tranon.2017.01.007): ATM-deficient colorectal cancer cells sensitive to olaparib; a patient-level model with no track. No colorectal trial selecting on ATM was found.",
+  "Corti 2024 (doi:10.1038/s41698-024-00706-7): homologous-recombination-deficiency score picking olaparib-sensitive colorectal models; a patient-level model published after every trial result, with no track.",
+  "The stated comparison in Pishvaian 2018 rests on references 10 and 33 (Mol Cancer Ther 2009;8:2232, doi:10.1158/1535-7163.MCT-09-0142, title not read; Curtin 2004, AG14361 with temozolomide in mismatch-repair-deficient cells). Neither is the Vilar MRE11 system the entry is filed under."
+ ],
+ "overall": "accept_with_corrections",
+ "not_verified": [
+  "Europe PMC returned 503 and web search was out of budget, so no press release, SEC filing or EMA document search was run; an earlier sponsor announcement of the LYNK-003 stop is unchecked.",
+  "ASCO abstract texts (2007 phase 0, 2011 veliparib plus temozolomide, 2019 NRG-GI002) were confirmed by Crossref title and date only.",
+  "Menear 2008, Arena 2019, Takashima 2024, Chen 2016, Vilar 2011, Davidson 2013, Shelton 2013 and Fong 2009 were read as abstracts only.",
+  "Which assay gave the applicant's IC90 in the FDA clinical pharmacology review, and which mouse study gave veliparib's 0.21 µmol/L target.",
+  "Proxy opening years 2005 (olaparib toxicology), 2006 (veliparib toxicology) and 2008 (olaparib cell-line synergy)."
+ ],
+ "rule_questions": [
+  "For an efficacy retrodiction, must the earlier patient result be in the tile's disease? If any disease counts, Fong 2009 makes every colorectal PARP model after June 2009 a retrodiction, Vilar 2011 included. If only this disease counts, does a result on another regimen count (veliparib plus temozolomide, ASCO May 2011, precedes Davidson Oct 2012 and Shelton Mar 2013)?",
+  "A retrodiction whose claim concerns a setting no earlier trial tested (Arena 2019: maintenance after an oxaliplatin response, 13% of lines sensitive): is its opener contra for not reproducing the earlier null trials, retro partial, or a prospective untested opener?",
+  "A superiority trial against an active comparator (LYNK-003, olaparib vs bevacizumab plus fluoropyrimidine) paired with a model that compared the drug with vehicle: contra on the primary endpoint, or untested because the model never tested that comparison?",
+  "May a patient-level prediction be scored on a hypothesis-generating subgroup of a single-arm trial whose primary endpoint was met in all patients (Pishvaian 2018 mismatch-repair cohort)?",
+  "A single-arm trial with 9 biomarker-selected patients and no responses (Cecchini 2023), paired with a xenograft that made no biomarker claim: contra, or untested with reason unsettled?",
+  "A cell system from another tumour type (Horton 2009 leukaemia cells) on a colorectal tile: admitted here under the working cross-indication rule because the trial paper cites it as the basis of its mismatch-repair cohort. Is that the rule, and is its model_kind ex_vivo or cross_indication?",
+  "May a patient-level prediction be scored contra on a marker analysis inside a single-arm trial (Pishvaian 2018, PTEN by immunohistochemistry), when the model used a different member drug alone and the trial gave a combination?"
+ ]
+}

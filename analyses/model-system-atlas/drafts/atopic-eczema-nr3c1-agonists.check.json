@@ -1,0 +1,170 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/atopic-eczema-nr3c1-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMID 19422381 abstract holds the quote verbatim; epub 2009-05-06. No eczema record reports a skin or blood pharmacodynamic readout (synopsis of NCT01359787 gives serum drug levels only). Untested stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMID 23639214 abstract holds the quote verbatim; print July 2013, in PubMed 2013-05-04. Dölle 2015 and NCT01299610 report no pharmacodynamic readout. 2011 is a proxy opener before the trial's 2011-02-18 posting."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in the Schäcke 2009 abstract. No human concentration, exposure or margin stated there; the 0.01-0.1% range in NCT00944632/NCT01228513/NCT01359787 was empirical. Untested, no_prediction stands. Full text not read."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in the Uings 2013 abstract. No human dose or exposure target in the abstract; 0.2% and 2% cream have no stated model basis. Untested, no_prediction stands. Full text not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Opener. Quote verbatim; epub 2009-05-06, before the first eczema trial posting (NCT00944632, 2009-07-23). Year 2009 correct."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Retrodiction by date is right: glucocorticoid receptor agonists treated eczema long before 2009, and the reference steroids worked in the model. The patient side has no cited source or quote; see rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Bayer synopsis downloaded from the EU register and read in full: quote verbatim, EASI percentage change primary, 197 randomised, first posted 2015-06-03, no publication. ClinicalTrials.gov has no results. Synopsis is dated 2014-03-21; an earlier Bayer posting was not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Opener. Quote verbatim. NCT01299610 first posted 2011-02-18, so a 2011 proxy is consistent. The abstract does not say the mouse model was an ear model; sharing the mapracorat model_id rests on that assumption."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim; first public 2013 (PubMed 2013-05-04, print July). Retro by date, as for mapracorat, with the same uncited patient side (rule question 1)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in PMID 25614148 (epub 2015-01-20). Registry primary (TIS day 22): 2% -0.89, CI -2.00 to 0.23, p=0.118; 0.2% -0.38, p=0.480; fluticasone -1.51, p=0.011; results posted 2017-10-16. Contra stands. An earlier GSK register posting was not checked."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim. The synopsis confirms no steroid comparator and no skin-thickness endpoint; it reports no new safety findings and laboratory values comparable across arms over 4 weeks. Untested is defensible; see rule question 2."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim. The abstract names no harm. Dölle 2015 measured skin thickness in 20 healthy subjects (NCT01381445): the comparator thinned skin, GW870086 did not. Untested stands unless healthy subjects count; see rule question 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Opener. NCT03399526: open plaque test in psoriasis volunteers, started 2013-02-11, posted 2018-01-16, no results. Untested stands. The test began after the eczema Phase 2 ended (2011-09), so no eczema trial rested on it; see rule question 4."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF step 4 (the model is the system the class relied on for that question); DRAFTER_BRIEF: a model never run under the patient population the trial used made no prediction for it (untested); rule 3 (no quote, then untested)",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in PMID 28407625 (epub 2017-04-14); retrodiction by date is right. But the paper reads plaque thickness in psoriasis, never mentions eczema, and its quote covers all study drugs. No eczema prediction: untested, no_prediction.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: does a test in another disease's patients (psoriasis plaques), public after this disease's trial and never cited for it, earn a cross_indication track here? Dates make it a retrodiction; the rules do not say whether it belongs."
+  }
+ ],
+ "missing": [
+  "No missed model-patient comparison found for atopic eczema (PubMed search of both drugs with dermatitis/eczema/skin/atopic: 8 papers, none adding one). Europe PMC refused the search, so only PubMed was searched.",
+  "Not a miss for this tile, for the record: mapracorat 0.1% ointment in a psoriasis plaque test against vehicle and reference (PMID 28407625, 2017) is another disease; the canine study (PMID 27425245, epub 2016-07-18) is veterinary and the draft already names it.",
+  "Two mapracorat eczema trials stay unreported (NCT00944632 completed 2010-09; NCT01228513 completed 2011-07; neither on the EU register, which lists only 2010-024279-14 for the drug in skin). The draft says so."
+ ],
+ "overall": "accept_with_corrections",
+ "unverified": [
+  "Full text of Schäcke 2009 and Uings 2013 was not read (abstracts only), so whether either states a human dose target, or whether Uings ran an animal skin-atrophy model, is unchecked.",
+  "Whether the Bayer synopsis (dated 2014-03-21) or a GSK study-register summary of NCT01299610 was public before the years the draft uses (2015 for both).",
+  "Dölle 2015 full text (paywalled)."
+ ],
+ "rule_questions": [
+  "A retrodiction whose patient side is common knowledge (classical topical glucocorticoids work in eczema): may it be scored `retro` with only the model paper as src, model_src and quote, or does the patient side need its own cited tier 1-4 source and quote, failing which the entry is `untested`?",
+  "Safety when the model's prediction is comparative (less skin atrophy and hyperglycaemia than classical steroids) and the trial has no steroid arm and no skin-thickness endpoint but reports no new safety findings and unchanged laboratory values: `untested` (not_measured), or `same` because a favourable-tolerability prediction held?",
+  "Do healthy-volunteer harm measurements count for safety? The brief counts healthy volunteers for engagement and dose only. GW870086 did not thin skin in 20 healthy subjects while the comparator steroid did, which is the nearest test of the class's stated safety advantage.",
+  "Cross-disease pairing: a psoriasis plaque test of mapracorat (run 2013, public 2017) set beside the drug's own eczema Phase 2 (ended 2011, public 2015). Elsewhere `cross_indication` tracks are other-indication data the tile's trials rested on for dose or readout. Does a test in another disease's patients, run after this disease's trial and never cited for it, earn a track here (then `retro` by date), or is it another indication's result and left out of the tile?"
+ ]
+}

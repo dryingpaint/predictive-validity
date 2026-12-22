@@ -1,0 +1,164 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-top1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 16533788 abstract read; DOI matches Schluep 2006, tier 1. Quote verbatim. Opener: efficacy paper with no PD readout, untested is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; full text (PMC) shows H1299 Topo-1 loss >1 wk and drug in gastric and triple-negative breast biopsies. Human Topo-1 fall is Weiss 2013, in ovarian ascites cells, not a biopsy. Retro holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 16133526 abstract read, epub 2005-08-26. Quote verbatim. Rat PK states no human dose or exposure: untested opener is right."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Dose table row 1: the model stated no exposure, occupancy or regimen target, nor a margin -> untested (no_prediction); CHECKER_BRIEF: same on a target the model system never stated.",
+   "note": "Sentence found in the Discussion of the PMC full text (via fetch). No model stated a human exposure target or margin before patients; mouse and dog PK and the scaling were public after patient PK (congress 2010-11, Weiss Feb 2013).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose table row 1: no model stated a human exposure, occupancy or regimen target, nor a margin, before patients; an after-the-fact AUC scaling is not a stated target. Untested, no_prediction."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 9875499 abstract only; quote verbatim ('ED58' as printed). Abstract does not say the margin was measured in L1210 mice, so the model label is unconfirmed. NCT01022671 has no results; not_measured stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Fukuoka 1992 (PMID 1309380) abstract: quote verbatim; model side verbatim in Schluep 2006 abstract. Xenograft public 14 years after the irinotecan NSCLC result, same target: retro is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "S-1 read through fetch: failure clause matches. Registry confirms 157 randomised, median OS 6.3 vs 11.9 months, no analysis. S-1 blames a strong control arm but says the drug arm also missed. Year 2014 not confirmed earliest: no 2013 release located."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Both abstracts verbatim. LX-1 histology not settled: Cellosaurus CVCL_5791 says lung carcinoma, PMID 12601555 says poorly differentiated lung carcinoma; neither says non-small cell. Retro depends on LX-1 standing for NSCLC.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: LX-1 histology is contested (small cell in PMID 20606311, 16341532; squamous NSCLC in PMID 15839304; Cellosaurus: lung carcinoma). Does a xenograft of unsettled histology count as an NSCLC model, or is the track dropped?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry record read: single-arm phase 2, 52 patients, primary ORR, completed 2010-03, no results, no linked papers. PubMed belotecan+lung gives 17 papers, all small cell or reviews. Europe PMC search failed. Unsettled stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 16533788 abstract: quote verbatim. Opener before any patient data; untested is right."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "S-1 sentence opening found through fetch; rest paraphrased by the tool. Registry confirms serious events 12/97 vs 5/50, cystitis 10 vs 2, haematuria 8 vs 1. Same rests on the general-tolerability rule; see rule question. Year as efficacy 2."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 15546689 abstract: quote verbatim, DOI matches Kim 2004, print Dec 2004. Belotecan NSCLC trial unreported, so untested (unsettled) stands. Dog study not opened."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMID 16133526 abstract read: DOI matches Schluep 2006, tier 1, epub 2005-08-26. Quote verbatim. LS174T mouse biodistribution, no patient tumour sampled: untested opener at 2005 is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF, engagement: did the PD readout the model used move in dosed humans (occupancy, free target, the target's product, a biomarker). Drug and carrier in tumour is delivery, not a PD readout: untested (no_prediction).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMC3774600 full text read: quote verbatim; one triple-negative breast biopsy, no NSCLC. Readout is drug in tumour, not an effect on topoisomerase 1. Not a retrodiction; 2013 holds (2011 congress abstracts A97 and 1306 name no biopsy).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Engagement rule: the readout must be a PD readout (occupancy, free target, target's product, biomarker). Drug and carrier in tumour is delivery, with no PD counterpart: untested, no_prediction. Not a retrodiction; 2013 stands."
+  }
+ ],
+ "missing": [
+  "An earlier public report of the CRLX101 NSCLC failure than the S-1 (filed 2014-03-10) was not located: web search budget was exhausted and sec.gov refused curl. The S-1 says the trial was 'substantially completed in March 2013' and gives no announcement date. If a 2013 sponsor release exists, efficacy 2 and safety 2 move to 2013.",
+  "Weiss 2013 (doi:10.1007/s10637-012-9921-8, PMC3774600) says the phase 1/2a results were presented at EORTC-NCI-AACR (Nov 2010), AACR (Apr 2011) and AACR-NCI-EORTC (Nov 2011): patient PK and PD for CRLX101 were public from 2010, earlier than the Feb 2013 epub the draft dates them by.",
+  "Weiss 2013 reports grade 3/4 cystitis, haemorrhagic cystitis and haematuria, and dose-limiting myelosuppression on weekly dosing, in the mixed solid-tumour phase 1/2a; the safety cell does not cite it (other-disease majority, so it would not set the status).",
+  "Eliasof 2013 also shows camptothecin in a triple-negative breast cancer biopsy; the draft names only the gastric one.",
+  "No further model system compared with NSCLC patients for these two members was found (PubMed, ClinicalTrials.gov; no web search). NCT01803269 (CRLX101 vs topotecan) is small-cell lung cancer, outside this tile.",
+  "Models pass: no further model system found. LX-1 histology (efficacy 3) is still unverified: no source gives it a non-small-cell histology.",
+  "Weiss 2013 reports lower topoisomerase 1 activity in one patient's ovarian ascites cells two days after dosing (its Fig. 6): the only patient PD readout for CRLX101; the mouse-uptake track has no PD readout of its own to set against it."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose: a source states after the fact that animal AUC per mg/m2 matched human AUC (allometric scaling), but no model stated a human exposure target before the trial, and part of the animal PK was first public after the drug's own patient PK. Is that same, retro, or untested (no_prediction)?",
+  "Safety: xenograft mice were called well tolerated on body weight and deaths alone; NSCLC patients tolerated the dose but had cystitis in 10% vs 4% and haematuria in 8% vs 2%, a known camptothecin harm the mice were not examined for. Same, contra, or untested?",
+  "Efficacy: does a xenograft whose histology is recorded only as (poorly differentiated) lung carcinoma, such as LX-1, count as a model for the NSCLC context, and can it be retro against an NSCLC patient result?",
+  "Efficacy: the sponsor attributes the survival miss partly to the control arm (dropout 16% vs 5%, later therapy 40% vs 28%) while conceding the drug arm also missed expectations. Does a sponsor's partial attribution to trial conduct leave the pairing contra?",
+  "Engagement: does drug (and carrier) found in a patient's tumour, as the mouse tumours showed, count as an engagement readout (the drug at its target's site), or is tumour uptake delivery only, leaving the track untested (no_prediction)? The same question bears on the 'drug at its target' half of the H1299 entry (engagement 2)."
+ ],
+ "lint_after_models": "With this file's verdicts applied, 2 findings. (1) dose entry 2 (multispecies-plasma-pk-scaling): latest entry of its track is untested without untested_reason; it comes from the first check's proposed status untested, not from an added entry. (2) engagement entry 4 (mouse-tumour-nanoparticle-uptake): the same finding, from this pass's proposed status untested. Before this pass's verdicts lint printed finding (1) only. To clear: adjudicate both. Where untested is upheld, the drafter adds \"untested_reason\": \"no_prediction\" to that draft entry (dose 2: no model stated a human exposure target or margin; engagement 4: no PD readout); where the drafter's same is upheld, adjudicated_status \"same\" on the verdict clears it with no change to the draft."
+}

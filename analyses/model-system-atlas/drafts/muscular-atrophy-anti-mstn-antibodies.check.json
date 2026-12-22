@@ -1,0 +1,324 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/muscular-atrophy-anti-mstn-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Smith 2015 DOI and quote match PubMed abstract; NCT01524224 start 2008-01 in registry. Golan 2018 (PMC6204586) says LY2495655 and its mouse parent LSN2478185 were both dosed in these mice, so product_in_model can be true."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Wagner 2008 quote verbatim in abstract. Mouse side public April 2015, after MYO-029 (2008) and after the drug's own Phase 1 (ASCO May 2012), so retro holds. Smith full text refused (403)."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Becker 2015 quote and +0.43 kg verbatim in abstract; epub 2015-10-27, registry results 2018-04-25. Not checked: whether STEADY was presented before April 2015, which would make this a retro too (search budget exhausted)."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Latres 2015 full text read (PMC4600334); quote verbatim. NCT01507402 start 2012-01 confirmed in registry."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bauerlein abstract (J Cachexia Sarcopenia Muscle 2013;4:295-343) confirmed in Ebner 2014 text and reference list (PMC3953317), reporting muscle mass and force gains in mice; year 2013 holds. Wagner quote verbatim."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2024,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; engagement accepts healthy volunteers.",
+   "note": "COURAGE quote verbatim. Earlier: ADA June 2024 abstract 34-OR (doi:10.2337/db24-34-OR) reports trevogrumab alone raised thigh muscle volume 4.6% in healthy volunteers; COURAGE interim press release was 2025. Year 2024, no combination partner.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: the ADA 2024 abstract (doi:10.2337/db24-34-OR) is the earlier public date; draft year, source and quote moved to it. Open: the Phase 1 dose was intravenous and the track is subcutaneous."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract states no human dose, exposure target or margin; untested stands. Smith full text refused (403), so no_prediction rests on the abstract alone for drafter and checker both."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Latres full text searched: only 'currently in phase 2 clinical development'; no human dose, exposure target or tolerability margin stated. no_prediction holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener; same source and proxy year as engagement 1. Abstract names normal, tumour-bearing and calorie-restricted mice, not aged or disuse mice."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Primary endpoint (aLBM change at 24 weeks) met, 0.43 kg, p<0.0001; registry primary matches, results posted 2018-04-25. Registry condition is muscle weakness, not muscular atrophy: see rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Woodhouse 2016 quote verbatim; authors call the primary not reached; NCT01369511 condition Muscular Atrophy, results posted 2018-06-06. Crossref gives 2016 only. Earlier congress disclosure not checked (search budget exhausted)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "note": "Latres quote verbatim. NCT01963598 has results on the EU register (EudraCT 2013-003134-33, first published 2018-05-01, read): primary met at all three doses, total lean mass +1.7 to +2.3 points, p=0.0004-0.008. Add a same entry, 2018.",
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 6 (dating): registry results posting is a public date; efficacy is scored on the trial's primary endpoint (tier 3 registry results record).",
+   "amended_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Owed-entries rule: the opener stays untested at 2012. The EU register result (first published 2018-05-01, primary met at all three doses) is scored same at 2018 in appended efficacy 9. Evidence rule 6."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Latres quote verbatim. Schuelke 2004 verified: PMID 15215484, doi:10.1056/NEJMoa040933, N Engl J Med 2004-06-24, so year 2004 holds and the DOI can be cited."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Woodhouse quote verbatim; Becker gives 30% vs 9% injection-site reactions. No model safety statement in the Smith abstract; full text refused, so a tolerability sentence there remains possible. Pancreatic trial correctly not imported."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "note": "Latres quote verbatim. EU register (2018-05-01) reports sarcopenia safety: serious events 6.7-7.9% vs 7.7% placebo, one cardiac serious event per arm at most, one unrelated death. No heart imaging; if absent signal is no test, untested, not_measured.",
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF safety: a stated no-toxicity finding is a prediction and is scored on this disease's patients; Evidence rule 6 (dating).",
+   "amended_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Owed-entries rule: the opener stays untested at 2012. The 2018 EU register safety result is scored same in appended safety 3 (safety rule: stated no-toxicity finding); the weaker call, the alternative being untested, not_measured."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Latres 2017 full text read (published 2017-04-28); quote matches but for the superscript unit. Monkeys dosed weekly for 5 weeks. Opener, untested 2017 holds; no earlier congress report searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the abstract's second sentence. Reference list holds Wagner 2008 (MYO-029) and Woodhouse 2016 (landogrozumab), both public before April 2017, so retro holds; Becker 2015 was not seen among the references.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EU register record read: first version 2018-05-01, n=253, LS mean difference 2.289, p=0.0004. Same holds on admissible dates. Patent US20160304595A1 (2016-10-20) carries the same numbers; if it counts as public, retro: see rule questions.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2023,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model.",
+   "note": "Quote verbatim in Mastaitis 2025. The obese mouse and monkey data were public earlier: ADA abstract 207-OR, doi:10.2337/db23-207-OR, issued 2023-06-20, which also has a semaglutide plus trevogrumab-alone monkey arm. Track opens 2023.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: the animals were public in ADA 2023 abstract 207-OR (2023-06-20); opener and model_first_use_year moved to 2023. The abstract has monkeys on semaglutide plus trevogrumab alone; the draft judgement is corrected."
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2024,
+   "rule": "DRAFTER_BRIEF retrodiction: a retrodiction is scored against patient results public before it; its first prospective prediction afterwards is a fresh entry scored as usual. Evidence rule 6 (dating).",
+   "note": "Quote found (citation marker dropped). Model public June 2023, before the Phase 1 volunteers' result (ADA June 2024), so against them it is a prospective test, year 2024. A 2023 retro against landogrozumab 2015 and the 2018 sarcopenia result is missing.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Retrodiction rule: the model (June 2023) preceded the Phase 1 result (ADA June 2024), so this is a prospective test, same at 2024. The missing 2023 retro is appended as engagement 13."
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "COURAGE quote and +4.5% verbatim in abstract (PMID 43014326). Release page still refuses (403); Pharmaceutical Executive, 2025-06-03, cites Regeneron's release of 2025-06-02 with the triplet arm's lean-mass result. Year 2025 holds, secondhand.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Same source and opener as engagement 7; Latres 2017 full text read, published 2017-04-28. Untested 2017 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Woodhouse 2016 (missed primary) is in the reference list and Becker 2015 (epub October 2015) predates the paper; retro with partial holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Register primary is percent change in total lean mass at week 12, pre-specified superiority, tested high dose first: p=0.0004, 0.0043, 0.0077. Sarcopenia is the tile's disease. Same 2018 holds; patent caveat as engagement 9.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication: obese-animal track, retro at 2023 against human lean-mass results public before the ADA 2023 abstract (Becker 2015; EU register 2018). Becker quote read as an abstract by the checker.",
+   "checked_by": "ADJ_TASK / adjudication"
+  },
+  {
+   "cell": "engagement",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication: mouse track, trevogrumab, same at 2018 from the EU register results (EudraCT 2013-003134-33, first published 2018-05-01), the engagement entry in this disease's patients the checker listed as missing.",
+   "checked_by": "ADJ_TASK / adjudication"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication: the scored entry owed by efficacy 4. Mouse track, trevogrumab, same at 2018; EU register primary met at all three doses (p=0.0004, 0.0043, 0.0077).",
+   "checked_by": "ADJ_TASK / adjudication"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication: the scored entry owed by safety 2. Mouse track, trevogrumab, same at 2018 from EU register safety tables; no heart imaging, so untested with not_measured is the alternative reading.",
+   "checked_by": "ADJ_TASK / adjudication"
+  }
+ ],
+ "missing": [
+  "Trevogrumab Phase 1 in healthy volunteers: Gonzalez Trotter et al., ADA 2024 abstract 34-OR, Diabetes 2024;73(Suppl 1), doi:10.2337/db24-34-OR (issued 2024-06-14). Trevogrumab 6 mg/kg alone raised thigh muscle volume 4.6% at 8 weeks (nominal P<0.05 vs placebo); 'no safety concerns'. An earlier and cleaner engagement comparison than COURAGE, and a healthy-volunteer safety datum.",
+  "COURAGE interim results, Regeneron press release 2025 (tier 5): https://newsroom.regeneron.com/news-releases/news-release-details/interim-results-ongoing-phase-2-courage-trial-confirm-potential/ . Cited as ref 66 of Aimelet 2025 (PMC12803604); the page itself refused the fetch, so the exact date was not read.",
+  "Landogrozumab Phase 1: Jameson et al., ASCO 2012 abstract 2516, doi:10.1200/jco.2012.30.15_suppl.2516 (issued 2012-05-20), healthy volunteers and advanced cancer. The member's own first human result, public before the mouse paper; its results section was not retrieved, so its muscle-volume finding is unread.",
+  "Model with no track: obese mice and non-human primates given GDF8 (with or without activin A) blockade during GLP-1 weight loss, Mastaitis et al., Nat Commun 2025, doi:10.1038/s41467-025-59485-9 (online 2025-05-13). This is the system COURAGE went into patients on; the draft pairs COURAGE with the 2015 normal-mouse data instead.",
+  "Golan 2018 (doi:10.1002/jcsm.12331, PMC6204586) states that 'LSN2478185, and its humanized derivative, LY2495655, significantly attenuated the loss of muscle mass and improved strength in mouse tumour models', citing Smith 2015: evidence for product_in_model true on the landogrozumab tracks.",
+  "Earlier public use of the obese-animal system: Mastaitis et al., ADA 2023 abstract 207-OR, Diabetes 2023;72(Suppl 1), doi:10.2337/db23-207-OR (issued 2023-06-20). Obese mice on semaglutide with both antibodies (lean mass +9.8% vs -1.9%) and obese monkeys for 20 weeks on semaglutide plus trevogrumab alone (lean mass +0.5% vs -2.5%) or plus both antibodies (+6.2%). Sets model_first_use_year 2023 and gives the trevogrumab-alone arms of COURAGE a counterpart in the model.",
+  "Obese-animal track, engagement: with the model public in June 2023, a retro entry at 2023 against the human lean-mass results public before it (landogrozumab, Becker 2015; trevogrumab sarcopenia Phase 2, EU register 2018-05-01) is missing, and the Phase 1 volunteers (ADA June 2024, doi:10.2337/db24-34-OR) are a prospective test.",
+  "Mouse track, trevogrumab: sarcopenia Phase 2 results, EU Clinical Trials Register, EudraCT 2013-003134-33 (NCT01963598), https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003134-33/results , first published 2018-05-01. Scores the track's efficacy and safety entries (efficacy 4, safety 2) and gives an engagement entry in this disease's patients eight years before COURAGE."
+ ],
+ "overall": "accept_with_corrections",
+ "could_not_verify": [
+  "Smith 2015 full text (publisher 403): safety or dose statements, and which antibody each experiment used.",
+  "Any disclosure of STEADY or the hip-arthroplasty trial earlier than their papers, and any sponsor disclosure of the trevogrumab sarcopenia Phase 2 result: web search budget was exhausted and Europe PMC refused.",
+  "Exact date of the 2025 COURAGE press release.",
+  "Regeneron's COURAGE interim press release itself (newsroom and investor pages refuse, 403): its date, 2025-06-02, is read from Pharmaceutical Executive's article of 2025-06-03 that cites it."
+ ],
+ "rule_questions": [
+  "Efficacy is scored on patients of the context's disease only. Is the weak-fallers trial (NCT01604408, registry condition 'muscle weakness', entry on low grip strength and chair-rise, no lean-mass criterion) a muscular atrophy trial? If not, efficacy 2 is out and landogrozumab's efficacy track is untested then contra.",
+  "model_first_use_year is 2008 on the mouse system although the same model_id is said to date from JA16 in 2003. Does model_first_use_year take the system's first use for any antibody, or the first member drug's proxy opening?",
+  "An engagement comparison pairs obesity patients on semaglutide (or healthy volunteers) with normal-mouse data. When a later model built for that setting exists (obese mice and primates, 2025), does the human result score on the older track, the newer one, or both?",
+  "A model paper appears after the member drug's own human PD result (ASCO 2012) but before its next trial reads out (Becker, October 2015), with the trial already finished in 2013. Is that next trial a prospective test (`same`) or part of the retrodiction?",
+  "Is a patent application a public date under Evidence rule 6? US20160304595A1 (published 2016-10-20) carries the sarcopenia Phase 2 numbers before the monkey paper (April 2017) and the register posting (May 2018). If it counts, the monkey track's 2018 entries (engagement 9, efficacy 8) are retro, and the mouse track's trevogrumab results date from 2016."
+ ]
+}

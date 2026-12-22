@@ -1,0 +1,308 @@
+{
+ "tile": "major-depressive-disorder-crhr1-antagonists",
+ "searched": [
+  "Draft, checker verdicts (missing list, rule questions) and tile spec in drafts/tiles_two.json read",
+  "Sanofi clinical study results URLs for DFI5687_summary.pdf (en.sanofi.com and www.sanofi.com paths): no response or 404",
+  "Wayback availability and CDX index for sanofi.com / sanofi-aventis.com paths containing DFI5687: no capture",
+  "ClinicalTrials.gov API, NCT01034995: sponsor id DFI5687, EudraCT 2009-010339-42, completed 2011-03, last update 2011-04-14, no results, no references",
+  "EU Clinical Trials Register, EudraCT 2009-010339-42: results record v1 first published 2016-05-10 with the summary attachment 'DFI5687'; attachment downloaded and read in full (4-page abbreviated clinical study report synopsis dated 05-Sep-2011)",
+  "Spierling & Zorrilla 2017 full text (PMC5420464): the Table row reads 'SSR125543 Lacked efficacy NCT01034995; Sanofi Report DFI5687, September 2011'; the text adds nothing on the trial",
+  "Schwandt 2016 full text (PMC5061889) read for the rat-prediction sentence, the rat dose basis, tolerability and the testicular finding",
+  "Griebel & Holsboer 2012 (nature.com/articles/nrd3702): subscription preview only, body not readable",
+  "FDA label text for NDA 218808 in the source bundle: searched for neutropenia, neutrophil, haematology, bone marrow",
+  "PubMed abstracts: Surget 2011 (PMID 21537331), Dournes 2013 (PMID 23367508), Surget 2008 (PMID 18406399); Ibarguen-Vargas 2021 lookup refused, not retried",
+  "WebSearch for a 2011 Sanofi pipeline or press disclosure of the SSR125543 depression result, and for Griebel & Holsboer's wording: not performed, the session's search budget was used up"
+ ],
+ "added_models": [
+  {
+   "model_id": "rat-forced-swim",
+   "model": "Rat forced swimming test (immobility)",
+   "model_kind": "animal",
+   "model_first_use_year": 2002,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "subjects": "patients",
+      "comparison_stated": false,
+      "source_tier": 3,
+      "model_src": "https://doi.org/10.1124/jpet.301.1.333",
+      "model_src_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": null,
+      "print_year": null,
+      "registry_date": "2016-05-10",
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": false,
+      "imported_from": null,
+      "magnitude": null,
+      "magnitude_basis": "HAM-D17 change at Day 56, LS-mean difference vs placebo: +1.09, -1.04, -0.97 (20, 50, 100 mg), none significant; escitalopram -2.08, p=0.0364",
+      "source_calls_it": null,
+      "population": "Outpatients with major depressive disorder (SSR125543 20, 50 or 100 mg/day vs escitalopram 10 mg and placebo, 8 weeks; 592 treated)",
+      "confidence": "high",
+      "confidence_note": "Sanofi abbreviated clinical study report DFI5687 (dated 05-Sep-2011; PDF created 2011-09-20) retrieved in full as the summary attachment of the EU Clinical Trials Register results record for EudraCT 2009-010339-42, first published 2016-05-10 (attachment: /ctr-search/rest/download/result/attachment/2009-010339-42/1/8837). 592 treated; mITT MMRM on 17-item HAM-D at Day 56: LS-mean difference vs placebo +1.09 (20 mg), -1.04 (50 mg), -0.97 (100 mg), none significant; escitalopram 10 mg -2.08, p=0.0364 (assay sensitivity shown). MADRS and responder secondaries also showed no difference. ClinicalTrials.gov NCT01034995 still has no posted results. Model side at abstract level. Griebel 2002, PMID 11907191.",
+      "judgement": "Year 2016 is the only public date established: the EU register's first publication, 2016-05-10. The report is dated September 2011, which is how Spierling & Zorrilla 2017 cite it, but no 2011 posting was found (no Wayback capture of a Sanofi-hosted copy; Zorrilla 2013 still called the trial unreported). If the report's own date is ruled the public date, the year is 2011 (the checker's open question on sponsor summaries). Griebel & Holsboer 2012 (paywalled) was not read and might date the disclosure to 2012. Not a retrodiction: this model result predates the first controlled depression trial on the target (Binneman 2008). Tier 3: a registry results record carrying the sponsor's synopsis, so trial_unreported is false.",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "drug": "crinecerfont",
+      "year": 2016,
+      "status": "contra",
+      "note": "Crinecerfont at three doses did not beat placebo on HAM-D while escitalopram did; the rat swim test predicted an antidepressant effect.",
+      "short": "No dose beat placebo",
+      "src": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2009-010339-42/results",
+      "srcLabel": "Sanofi DFI5687 synopsis (EU CTR 2016)",
+      "quote": "The primary analysis did not show statistically significant differences on the HAM-D total score at Visit 7 between any dose of SSR125543 and placebo",
+      "reason": "Crinecerfont failed; escitalopram separated",
+      "endpoint_role": "primary",
+      "outcome_tested": null,
+      "patient_trials": [
+       {
+        "nct": "NCT01034995",
+        "registry_date": null,
+        "doi": null,
+        "quote": "Change from baseline (Day -1) to Day 56 in the 17-item HAM-D total score"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "model_id": "mouse-chronic-mild-stress",
+   "model": "Mouse chronic mild stress (coat state, weight, neurogenesis)",
+   "model_kind": "animal",
+   "model_first_use_year": 2002,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "subjects": "patients",
+      "comparison_stated": false,
+      "source_tier": 3,
+      "model_src": "https://doi.org/10.1124/jpet.301.1.333",
+      "model_src_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": null,
+      "print_year": null,
+      "registry_date": "2016-05-10",
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": false,
+      "imported_from": null,
+      "magnitude": null,
+      "magnitude_basis": "HAM-D17 change at Day 56, LS-mean difference vs placebo: +1.09, -1.04, -0.97 (20, 50, 100 mg), none significant; escitalopram -2.08, p=0.0364",
+      "source_calls_it": null,
+      "population": "Outpatients with major depressive disorder (SSR125543 20, 50 or 100 mg/day vs escitalopram 10 mg and placebo, 8 weeks; 592 treated)",
+      "confidence": "high",
+      "confidence_note": "Sanofi abbreviated clinical study report DFI5687 (dated 05-Sep-2011; PDF created 2011-09-20) retrieved in full as the summary attachment of the EU Clinical Trials Register results record for EudraCT 2009-010339-42, first published 2016-05-10 (attachment: /ctr-search/rest/download/result/attachment/2009-010339-42/1/8837). 592 treated; mITT MMRM on 17-item HAM-D at Day 56: LS-mean difference vs placebo +1.09 (20 mg), -1.04 (50 mg), -0.97 (100 mg), none significant; escitalopram 10 mg -2.08, p=0.0364 (assay sensitivity shown). MADRS and responder secondaries also showed no difference. ClinicalTrials.gov NCT01034995 still has no posted results. Model side at abstract level. Griebel 2002; mice were dosed i.p., patients orally.",
+      "judgement": "Year 2016 is the only public date established: the EU register's first publication, 2016-05-10. The report is dated September 2011, which is how Spierling & Zorrilla 2017 cite it, but no 2011 posting was found (no Wayback capture of a Sanofi-hosted copy; Zorrilla 2013 still called the trial unreported). If the report's own date is ruled the public date, the year is 2011 (the checker's open question on sponsor summaries). Griebel & Holsboer 2012 (paywalled) was not read and might date the disclosure to 2012. Not a retrodiction: this model result predates the first controlled depression trial on the target (Binneman 2008). Tier 3: a registry results record carrying the sponsor's synopsis, so trial_unreported is false.",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "drug": "crinecerfont",
+      "year": 2016,
+      "status": "contra",
+      "note": "Crinecerfont at three doses did not beat placebo on HAM-D while escitalopram did; chronic mild stress reversal in mice predicted an antidepressant effect.",
+      "short": "No dose beat placebo",
+      "src": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2009-010339-42/results",
+      "srcLabel": "Sanofi DFI5687 synopsis (EU CTR 2016)",
+      "quote": "The primary analysis did not show statistically significant differences on the HAM-D total score at Visit 7 between any dose of SSR125543 and placebo",
+      "reason": "Crinecerfont failed; escitalopram separated",
+      "endpoint_role": "primary",
+      "outcome_tested": null,
+      "patient_trials": [
+       {
+        "nct": "NCT01034995",
+        "registry_date": null,
+        "doi": null,
+        "quote": "Change from baseline (Day -1) to Day 56 in the 17-item HAM-D total score"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "model_id": "fsl-rat-swim",
+   "model": "Flinders Sensitive Line rat swim test (genetic depression model)",
+   "model_kind": "animal",
+   "model_first_use_year": 2004,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "subjects": "patients",
+      "comparison_stated": false,
+      "source_tier": 3,
+      "model_src": "https://doi.org/10.1016/j.ejphar.2004.06.035",
+      "model_src_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": null,
+      "print_year": null,
+      "registry_date": "2016-05-10",
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": false,
+      "imported_from": null,
+      "magnitude": null,
+      "magnitude_basis": "HAM-D17 change at Day 56, LS-mean difference vs placebo: +1.09, -1.04, -0.97 (20, 50, 100 mg), none significant; escitalopram -2.08, p=0.0364",
+      "source_calls_it": null,
+      "population": "Outpatients with major depressive disorder (SSR125543 20, 50 or 100 mg/day vs escitalopram 10 mg and placebo, 8 weeks; 592 treated)",
+      "confidence": "high",
+      "confidence_note": "Sanofi abbreviated clinical study report DFI5687 (dated 05-Sep-2011; PDF created 2011-09-20) retrieved in full as the summary attachment of the EU Clinical Trials Register results record for EudraCT 2009-010339-42, first published 2016-05-10 (attachment: /ctr-search/rest/download/result/attachment/2009-010339-42/1/8837). 592 treated; mITT MMRM on 17-item HAM-D at Day 56: LS-mean difference vs placebo +1.09 (20 mg), -1.04 (50 mg), -0.97 (100 mg), none significant; escitalopram 10 mg -2.08, p=0.0364 (assay sensitivity shown). MADRS and responder secondaries also showed no difference. ClinicalTrials.gov NCT01034995 still has no posted results. Model side at abstract level. Overstreet 2004, PMID 15321734; rats were dosed i.p., patients orally.",
+      "judgement": "Year 2016 is the only public date established: the EU register's first publication, 2016-05-10. The report is dated September 2011, which is how Spierling & Zorrilla 2017 cite it, but no 2011 posting was found (no Wayback capture of a Sanofi-hosted copy; Zorrilla 2013 still called the trial unreported). If the report's own date is ruled the public date, the year is 2011 (the checker's open question on sponsor summaries). Griebel & Holsboer 2012 (paywalled) was not read and might date the disclosure to 2012. Not a retrodiction: this model result predates the first controlled depression trial on the target (Binneman 2008). Tier 3: a registry results record carrying the sponsor's synopsis, so trial_unreported is false.",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "drug": "crinecerfont",
+      "year": 2016,
+      "status": "contra",
+      "note": "Crinecerfont at three doses did not beat placebo on HAM-D while escitalopram did; the Flinders rat swim test predicted an antidepressant effect.",
+      "short": "No dose beat placebo",
+      "src": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2009-010339-42/results",
+      "srcLabel": "Sanofi DFI5687 synopsis (EU CTR 2016)",
+      "quote": "The primary analysis did not show statistically significant differences on the HAM-D total score at Visit 7 between any dose of SSR125543 and placebo",
+      "reason": "Crinecerfont failed; escitalopram separated",
+      "endpoint_role": "primary",
+      "outcome_tested": null,
+      "patient_trials": [
+       {
+        "nct": "NCT01034995",
+        "registry_date": null,
+        "doi": null,
+        "quote": "Change from baseline (Day -1) to Day 56 in the 17-item HAM-D total score"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "model_id": "rat-drl72",
+   "model": "Rat DRL-72 s operant schedule",
+   "model_kind": "animal",
+   "model_first_use_year": 2006,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "subjects": "patients",
+      "comparison_stated": false,
+      "source_tier": 3,
+      "model_src": "https://doi.org/10.1038/sj.npp.1301036",
+      "model_src_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": null,
+      "print_year": null,
+      "registry_date": "2016-05-10",
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": false,
+      "imported_from": null,
+      "magnitude": null,
+      "magnitude_basis": "HAM-D17 change at Day 56, LS-mean difference vs placebo: +1.09, -1.04, -0.97 (20, 50, 100 mg), none significant; escitalopram -2.08, p=0.0364",
+      "source_calls_it": null,
+      "population": "Outpatients with major depressive disorder (SSR125543 20, 50 or 100 mg/day vs escitalopram 10 mg and placebo, 8 weeks; 592 treated)",
+      "confidence": "high",
+      "confidence_note": "Sanofi abbreviated clinical study report DFI5687 (dated 05-Sep-2011; PDF created 2011-09-20) retrieved in full as the summary attachment of the EU Clinical Trials Register results record for EudraCT 2009-010339-42, first published 2016-05-10 (attachment: /ctr-search/rest/download/result/attachment/2009-010339-42/1/8837). 592 treated; mITT MMRM on 17-item HAM-D at Day 56: LS-mean difference vs placebo +1.09 (20 mg), -1.04 (50 mg), -0.97 (100 mg), none significant; escitalopram 10 mg -2.08, p=0.0364 (assay sensitivity shown). MADRS and responder secondaries also showed no difference. ClinicalTrials.gov NCT01034995 still has no posted results. Model side at abstract level. Louis 2006, PMID 16452986; rats were dosed i.p., patients orally.",
+      "judgement": "Year 2016 is the only public date established: the EU register's first publication, 2016-05-10. The report is dated September 2011, which is how Spierling & Zorrilla 2017 cite it, but no 2011 posting was found (no Wayback capture of a Sanofi-hosted copy; Zorrilla 2013 still called the trial unreported). If the report's own date is ruled the public date, the year is 2011 (the checker's open question on sponsor summaries). Griebel & Holsboer 2012 (paywalled) was not read and might date the disclosure to 2012. Not a retrodiction: this model result predates the first controlled depression trial on the target (Binneman 2008). Tier 3: a registry results record carrying the sponsor's synopsis, so trial_unreported is false.",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "drug": "crinecerfont",
+      "year": 2016,
+      "status": "contra",
+      "note": "Crinecerfont at three doses did not beat placebo on HAM-D while escitalopram did; the DRL-72 s schedule predicted an antidepressant effect.",
+      "short": "No dose beat placebo",
+      "src": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2009-010339-42/results",
+      "srcLabel": "Sanofi DFI5687 synopsis (EU CTR 2016)",
+      "quote": "The primary analysis did not show statistically significant differences on the HAM-D total score at Visit 7 between any dose of SSR125543 and placebo",
+      "reason": "Crinecerfont failed; escitalopram separated",
+      "endpoint_role": "primary",
+      "outcome_tested": null,
+      "patient_trials": [
+       {
+        "nct": "NCT01034995",
+        "registry_date": null,
+        "doi": null,
+        "quote": "Change from baseline (Day -1) to Day 56 in the 17-item HAM-D total score"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "model_id": "mouse-ucms-fluoxetine-nonresponder",
+   "model": "Mouse unpredictable chronic mild stress, fluoxetine non-responders (treatment-resistant depression model)",
+   "model_kind": "animal",
+   "model_first_use_year": 2013,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "subjects": "patients",
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": "https://doi.org/10.1016/j.pnpbp.2012.07.019",
+      "model_src_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": null,
+      "print_year": 2013,
+      "registry_date": null,
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": true,
+      "imported_from": null,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "population": "Major depressive disorder (controlled trials of CP-316,311 and verucerfont, unselected patients; no CRF1 antagonist was tried in treatment-resistant patients)",
+      "confidence": "low",
+      "confidence_note": "Abstract read (PMID 23367508); the online date was not established (DOI minted 2012, print 2013-01-10). Earlier patient results on the target: CP-316,311 no better than placebo (Binneman 2008, doi:10.1176/appi.ajp.2008.07071199, epub 2008-04-15) and verucerfont (NCT00733980; GSK summary public 2011). Crinecerfont's own trial result (report dated September 2011) was not shown to be public before 2016.",
+      "judgement": "Retrodiction by dating alone: a new system (mice selected for not responding to fluoxetine) run after two CRF1 antagonists had failed in depressed patients. It reported benefit, so it did not reproduce the failures: contra. A reader could instead hold that it predicts for treatment-resistant patients, whom no trial of the class enrolled, which would make it untested (not_measured). No opener entry: model and comparison became public together.",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "drug": "crinecerfont",
+      "year": 2013,
+      "status": "contra",
+      "note": "After two CRF1 antagonists failed in depressed patients, SSR125543 20 mg/kg i.p. still improved depressive-like behaviours in fluoxetine-resistant stressed mice.",
+      "short": "Benefit in mice after trial failures",
+      "src": "https://doi.org/10.1016/j.pnpbp.2012.07.019",
+      "srcLabel": "Dournes 2013",
+      "quote": "SSR125543 improved motivated-like and aggressive behaviors.",
+      "reason": "Did not reproduce the class's failures",
+      "endpoint_role": "primary",
+      "outcome_tested": null,
+      "patient_trials": [
+       {
+        "nct": "NCT00733980",
+        "registry_date": "2017-11-17",
+        "doi": null,
+        "quote": "Change From Randomization to the End of Treatment Phase (Week 6) in the Bech Melancholia Subscale (Bech) (Items 1, 2, 7, 8, 10 and 13) From the Hamilton Rating Scale for Depression (HamD17)."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "considered_not_added": [
+  "Crinecerfont safety in depressed patients (existing track crinecerfont-nonclinical-tox, not rescored here): the DFI5687 synopsis makes these data public (2016-05-10), so that track's reason 'depression-trial safety data unreported' no longer holds. Quote: 'The percentage of patients who discontinued due to TEAE was slightly higher in the SSR125543 100 mg group (12.5%) than in the other treatment groups ... mainly due to neutropenia.' Neutropenia was among the adverse events above 5% and above placebo; serious events were 0.8% per SSR125543 group vs 1.7% placebo; one suicide in the 100 mg group more than 3 weeks after the last dose. The label's nonclinical section (13.1) names no haematological finding, but it does not describe the repeat-dose toxicology, and the FDA review is not in the bundle, so whether the animals were silent on neutropenia cannot be quoted. Left for the adjudicator: untested with reason unpublished (toxicology not public), or contra on silence if the review shows none. The same label reports low neutrophil counts in congenital adrenal hyperplasia patients (14% vs 5% of adults below 2 x 10^3 cells/mcL).",
+  "Crinecerfont dose (existing track rat-exvivo-crf1-binding): the synopsis gives Day 56 plasma concentrations (trough 193, 401, 841 ng/mL; 3-7 h post dose 618, 1314, 2854 ng/mL at 20, 50, 100 mg) but Gully 2002 stated no human exposure target, so untested/no_prediction stands.",
+  "Verucerfont adrenalectomized-rat track (existing): Schwandt 2016 full text now read directly. Confirmed verbatim: 'The in vivo HPA-axis suppressing activity of verucerfont in patients was predicted by rat data, which showed a potent and lasting suppression of ACTH output when a maximal activation of CRF drive was induced through adrenalectomy.' The rat dose was '10 mg/kg, based on prior pharmacokinetic studies showing that this dose results in adequate and comparable exposure (Neurocrine Biosciences, data on file)': no human target, so the dose entry stays untested. Also: 'males were excluded because preclinical safety data indicate a potential for testicular toxicity with this molecule' and 'Verucerfont was also less well tolerated than placebo, as evidenced by a significantly higher dropout rate' (alcohol-dependent women, another disease).",
+  "Surget 2011 (doi:10.1038/mp.2011.48): the abstract is about fluoxetine and neurogenesis in stressed mice and does not mention SSR125543; no crinecerfont result to score at abstract level. Surget 2008 (epub 2008-04-11) is a further run of the mouse chronic mild stress system already tracked.",
+  "Ibarguen-Vargas 2021 (doi:10.3390/pharmaceutics13122114): not read (PubMed lookup refused). A later run of the tracked chronic-stress mouse system, after the trial result was public.",
+  "Rat fear-potentiated startle vs Grillon 2015 (verucerfont raised fear-potentiated startle in 31 healthy women; Spierling & Zorrilla 2017 pair it with Walker 2009 in rats): a fear readout in healthy volunteers, not a depression efficacy endpoint nor a readout of receptor engagement; no cell of this tile to score it in.",
+  "Healthy-volunteer ACTH suppression by verucerfont (Trier test, i.v. CRF): known only from the unpublished investigator brochure cited by Dunlop 2017; no quotable source.",
+  "Griebel & Holsboer 2012 (doi:10.1038/nrd3702): body not readable; whether it reports the SSR125543 result, which would date the disclosure to 2012, remains unknown."
+ ]
+}

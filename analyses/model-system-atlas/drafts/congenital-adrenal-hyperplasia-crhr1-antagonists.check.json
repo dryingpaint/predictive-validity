@@ -1,0 +1,223 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/congenital-adrenal-hyperplasia-crhr1-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gully 2002 abstract (PMID 11907190, DOI matches) holds the quote verbatim. Opener stands; see rule question on R121919 (Zobel 2000), a patient ACTH result on the target public before these rats."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date of the comparison, press release or SEC filing included",
+   "note": "Quote verbatim in abstract; epub 2021-10-15, registry 2022-05-03 confirmed. Neurocrine 10-K filed 2020-02-07 dates interim phase 2 ACTH and 17-OHP falls to Q1 2019. Status same stands; year 2019.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status undisputed; rule 6 (dating) moves the year earlier, to the interim phase 2 disclosure. Whether that is 2019 (date the 10-K states) or 2020 (filing read) is the open dating question on file."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sibling-drug rats are admitted (product_in_model false). NCT03257462 start 2017-07-12 confirmed. Opening year is a proxy the rules do not define; see rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date of the comparison, press release or SEC filing included",
+   "note": "Quote verbatim in abstract (PMID 34146101, epub 2021-06-19); registry 2025-10-22 confirmed. Spruce S-1 filed 2020-09-18 already reports the phase 2 ACTH, 17-OHP and A4 falls. Same/partial stands; year 2020 at latest.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status undisputed; rule 6 (dating) sets year 2020, the Spruce S-1 that first reported the phase 2 ACTH falls. Stand-in track (product_in_model false) stays; its rule questions remain on file."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; FDA review confirms pituitary and brain ex vivo occupancy and reports no human occupancy study. Untested, not_measured stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. The abstract gives rat ID50s and duration only; no human exposure or occupancy target. Untested opener stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Review PDF fetched from the cited URL: Table 99 text and section 12.1.1.1 sentence found; quote joined across table cells. Dose came from phase 2; untested, no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the review's phase 2 dose rationale. Trial start 2018-04-10 confirmed. Opener stands."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and the Hy's Law sentence found in the review. Same with margin_stated stands if regulator-filed toxicology run before the trials is prospective; the brief does not say so (rule question)."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quoted sentence is not in the abstract; full text not opened. Untested, unpublished stands: Spruce S-1 confirms toxicology exists and is unpublished. S-1 also gives a preclinical occupancy dose prediction (see missing)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Healthy rats, ACTH only; no 21-hydroxylase-deficient animal dosed was found by me either. Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date of the comparison, press release or SEC filing included",
+   "note": "Quote verbatim; registry primary is 17-OHP change at day 14 (single arm, no bar). Phase 3 quotes verbatim in NEJM abstracts. Interim 17-OHP result public Q1 2019 per Neurocrine 10-K filed 2020-02-07; year 2019.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Single-arm rule: same on the 17-OHP primary. Rule 6 (dating) moves the year to the interim disclosure; 2019 (stated in 10-K) versus 2020 (filing read) is the open dating question on file."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sibling stand-in opener, product_in_model false; trial start 2017-07-12 confirmed. Same proxy-year question as engagement 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date of the comparison, press release or SEC filing included",
+   "note": "Quote verbatim; registry primaries are safety and change in 17-OHP. Same/partial stands under the single-arm rule. Spruce S-1 filed 2020-09-18 reports these results; year 2020 at latest.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Single-arm rule keeps same/partial. Rule 6 (dating) sets year 2020, the Spruce S-1 reporting the phase 2 results. Stand-in track stays; whether its later contra counts against the system remains on file."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry why-stopped text verbatim; results posted 2025-07-08. Spruce 8-K exhibit dated 2024-03-13 read on EDGAR: primary missed, 50% compliant, lower-than-expected exposure. Year 2024 holds. Contra follows the dose table's first row."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the review's toxicology summary. Opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; 14% v 5% and 37% v 16% match label and review. Review calls etiology unclear and names glucocorticoid reduction as possible; the depression trial (no taper) showed it too, so contra stands."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Safety: a model never run under the regimen or patient population the trial used made no prediction for it: untested",
+   "note": "Both sentences found in the review. The rats had intact adrenals and no glucocorticoid taper; patients' adrenal insufficiency arises from the disease and dose reduction. The model made no prediction for that population. Track also lacks an opener.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Safety rule: a model never run in the trial's patient population made no prediction. Rats had intact adrenals and no glucocorticoid taper; untested, no_prediction. First-public-at-approval retrodiction question stays on file."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quoted sentence is from the full text, not the abstract; not opened. Headache and upper respiratory infection (7.1% each) are in the abstract. Untested, unpublished stands."
+  }
+ ],
+ "missing": [
+  "Earlier public dates: Neurocrine 10-K for 2019 (filed 2020-02-07, https://www.sec.gov/Archives/edgar/data/914475/000156459020003773/nbix-10k_20191231.htm) says positive interim phase 2 results (>=50% falls in 17-OHP and ACTH in over half of patients) were reported in Q1 2019; Spruce S-1 (filed 2020-09-18, https://www.sec.gov/Archives/edgar/data/1683553/000119312520249221/d902020ds1.htm) reports the tildacerfont phase 2 hormone results. The original 2019 release and any congress abstract were not fetched.",
+  "Tildacerfont preclinical receptor-occupancy prediction with no track: Spruce S-1 2020, 'Based on preclinical data, receptor occupancy of at least 90% was predicted to be achieved at a dose of less than 400mg', and the phase 2 flat dose response 'corresponds with' it. Tier 5 only, so not usable as model_src.",
+  "Spruce release of 2024-03-13 (https://www.sec.gov/Archives/edgar/data/1683553/000095017024030776/sprb-ex99_1.htm): CAHmelia-203 placebo-adjusted androstenedione change -2.6% at 200 mg, only 50% of patients at least 80% compliant, lower-than-expected exposure. The draft cites this from news summaries; the release itself should be the dated source.",
+  "R121919, a non-member CRF1 antagonist, in 24 depressed patients (Zobel 2000, doi:10.1016/s0022-3956(00)00016-9): did not impair ACTH or cortisol at baseline or after CRH challenge. A patient result on the target and the rats' own readout, public before Gully 2002; the draft dates the first patient ACTH result to 2016.",
+  "Crinecerfont depression trial DFI5687 (FDA review): transient low neutrophil counts 12.9% at 100 mg v 3.5% placebo, with no glucocorticoid taper. The draft could not find it; it bears on the neutrophil contra and on whether that harm predates the CAH trials.",
+  "CAHmelia-204 (NCT04544410) is cited from the registry only; the sponsor's dated announcement of that failure and the pediatric CAHptain-205 results were not looked for by draft or checker."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Sibling stand-in on a failing track: the rules admit rats dosed with a sibling (product_in_model false), but the tildacerfont efficacy contra then rests on a model never dosed with tildacerfont, whose own pharmacology is unpublished. Does a contra on a stand-in track count against the system, or is it untested because the failure may be the molecule's?",
+  "A stand-in track's opening year: 'a track opens at its own drug's first use in the model' has no answer when the drug was never publicly used in it. The draft uses the drug's first trial start in the disease (2017). Is that the rule?",
+  "One drug on two systems: tildacerfont's engagement and efficacy tracks use the sibling's rats while its dose and safety tracks use its own unpublished package. Is that split intended (target claims v drug claims), or should all four cells use one system?",
+  "Does a patient result in another disease make an engagement model a retrodiction? R121919 in depression (2000) showed no blunting of CRH-stimulated ACTH before the 2002 rat data. By the letter the rat ACTH track is then a retrodiction that failed to reproduce it; the draft treats it as prospective.",
+  "Regulator-filed toxicology run before the trials but first public at approval, after the drug's own patient safety data: retrodiction (first-public reading) or prospective (run-before reading)? The draft cites a house precedent the brief does not state. The same applies to the reviewer's 2024 reading of the rats' basal ACTH as low adrenal-insufficiency risk.",
+  "CAHmelia-203: the sponsor attributes the miss to low compliance and lower-than-expected exposure. The dose table gives 'efficacy as the trial showed' when the model stated no target; the checker brief says a result attributed to conditions the model never tested is untested. Which governs? CAHmelia-204 also missed, per the registry.",
+  "A model-stated dose target known only from a tier 5 filing (the S-1's preclinical occupancy prediction for tildacerfont): can it open a dose track, given model_src must be tier 1-3?",
+  "A harm the regulator calls of unclear significance and possibly due to the trial's glucocorticoid reduction (low neutrophils): contra on the animals' silence, or untested/unsettled?",
+  "When the only evidence of an earlier disclosure is a later filing that dates it (a 10-K filed 2020 saying results came in Q1 2019), is the year the stated disclosure (2019) or the filing read (2020)?"
+ ],
+ "not_verified": "WebSearch budget was exhausted and fc.py was barred, so the original 2019 Neurocrine release, congress abstracts and the CAHmelia-204 announcement were not fetched; Europe PMC refused. Gully 2002 and the trial papers were read as PubMed abstracts only; the FDA integrated review, registry records and SEC filings were read directly."
+}

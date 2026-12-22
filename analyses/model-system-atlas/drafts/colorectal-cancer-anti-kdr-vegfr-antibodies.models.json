@@ -1,0 +1,77 @@
+{
+ "tile": "colorectal-cancer-anti-kdr-vegfr-antibodies",
+ "searched": [
+  "Draft, checker verdicts (missing list) and tile spec (tiles_two.json) read",
+  "PubMed efetch PMID 27733377 (Moore 2016, NCT01111604): abstract read, quote and numbers verified",
+  "Europe PMC: ramucirumab AND (patient-derived xenograft OR organoid) AND colorectal (refused, no result list)",
+  "Europe PMC: DC101 AND colorectal AND (predict* OR correlat*) AND clinical AND ramucirumab (refused)",
+  "Europe PMC: ramucirumab AND (quantitative systems pharmacology OR translational model) AND (xenograft OR preclinical) (refused)",
+  "PubMed: ramucirumab AND (patient-derived xenograft OR organoid OR ex vivo) AND colorectal (0 hits)",
+  "PubMed: (DC101 OR ramucirumab) AND colorectal AND (xenograft OR mouse) AND (predict* OR translat*) AND clinical (0 hits)",
+  "PubMed: ramucirumab AND (systems pharmacology OR mechanistic model OR translational modeling) (39 hits, first 12 titles read; none compares a colorectal model with patients)",
+  "PubMed: (pegdinetanib OR CT-322) AND (colorectal OR colon) (2 hits: Mamluk 2010, already tracked; Colo205 xenograft paper 2011)"
+ ],
+ "added_models": [
+  {
+   "model_id": "dc101-colon-xenograft",
+   "model": "DC101 (anti-mouse VEGFR2 surrogate) in human colorectal xenografts in nude mice (HT-29, HCT-116, GEO)",
+   "model_kind": "animal",
+   "model_first_use_year": 2001,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "subjects": "patients",
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": "http://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/125477Orig1s000PharmR.pdf",
+      "model_src_tier": 2,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": 2016,
+      "print_year": 2016,
+      "registry_date": "2019-08-06",
+      "model_filed": true,
+      "product_in_model": false,
+      "model_kind": "animal",
+      "retrodiction": false,
+      "imported_from": null,
+      "magnitude": null,
+      "magnitude_basis": "xenograft growth inhibition vs progression-free survival: stratified hazard ratio 1.116 (95% CI 0.713-1.745), P = 0.623; median 21.4 vs 18.4 weeks",
+      "source_calls_it": null,
+      "confidence": "medium",
+      "confidence_note": "Abstract read (PMID 27733377, epub 2016-10-11); full text not read. Registry date is as the draft and the checker record it for NCT01111604, not looked up again. Earlier congress abstracts of this trial were not searched, so the year could be earlier.",
+      "judgement": "Existing track, not a new model system: the checker's missing 2016 entry, added to dc101-colon-xenograft / ramucirumab / iv. Scored contra on the authors' own statement that the randomized phase 2 missed its primary endpoint. Paired, not stated. The trial differs from RAISE (mFOLFOX-6 partner, after irinotecan, about 50 per arm); whether such a miss turns a track that a phase 3 matched is the checker's open rule question 1, and here the rule 'one drug's contra beats a same on the same track' is applied as written. Not a retrodiction: the xenograft work predates every patient result for the target.",
+      "prediction_level": "class",
+      "route": "iv",
+      "population_group": "stage_or_line",
+      "combination_with": "mFOLFOX-6",
+      "model_id": "dc101-colon-xenograft",
+      "model": "DC101 (anti-mouse VEGFR2 surrogate) in human colorectal xenografts in nude mice (HT-29, HCT-116, GEO)",
+      "model_first_use_year": 2001,
+      "year": 2016,
+      "status": "contra",
+      "drug": "ramucirumab",
+      "population": "Metastatic colorectal cancer, second line after a fluoropyrimidine and irinotecan",
+      "endpoint_role": "primary",
+      "outcome_tested": null,
+      "note": "Randomized phase 2: ramucirumab added to second-line mFOLFOX-6 did not lengthen progression-free survival (21.4 vs 18.4 weeks, HR 1.116, P = 0.623).",
+      "short": "Phase 2 with mFOLFOX-6 missed PFS",
+      "src": "https://doi.org/10.1093/annonc/mdw412",
+      "srcLabel": "Moore 2016",
+      "quote": "In this study population, combining ramucirumab or icrucumab with mFOLFOX-6 did not achieve the predetermined improvement in PFS.",
+      "reason": "Randomized phase 2 missed PFS",
+      "patient_trials": []
+     }
+    ]
+   }
+  }
+ ],
+ "considered_not_added": [
+  "No model system outside the draft's five tracks was found with a patient comparison for ramucirumab or pegdinetanib in colorectal cancer.",
+  "Patient-derived xenografts, organoids or ex-vivo sensitivity assays with ramucirumab in colorectal cancer: no publication found (PubMed 0 hits; Europe PMC refused).",
+  "In-silico / QSP dose models for ramucirumab: PubMed hits are population PK or exposure-response fits of patient data (and a gastric digital-twin paper), not a model system compared with colorectal patients.",
+  "CT-322 in Colo205 xenografts (PMID 21109927, 2011): same system as the tracked ct322-human-tumour-xenografts; the colorectal phase 2 (NCT00851045) remains unreported, so no comparison.",
+  "Not searched (WebSearch not used, Firecrawl barred, Europe PMC refused): EMA EPAR for Cyramza, congress abstracts dating NCT01111604 earlier than 2016-10."
+ ]
+}

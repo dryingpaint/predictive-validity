@@ -1,0 +1,215 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/marginal-zone-lymphoma-btk-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Guo 2019 abstract (PubMed 31381333) has the quote verbatim. AACR 2015 abstract text read in Crossref: mouse BTK occupancy in PBMC and spleen, so the 2015 opener holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2015,
+   "rule": "Checker step 3: a year later than the earliest public date; Evidence rule 6 (congress abstract dates the comparison)",
+   "note": "Quote verbatim in Tam 2019 abstract; retro stands (ibrutinib occupancy 2012). ASH 2015 abstract (doi:10.1182/blood.v126.23.832.832, 2015-12-03) reports 24-hour PBMC occupancy 98.6%; mouse occupancy public August 2015. Year should be 2015.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Evidence rule 6: both sides were public in 2015 (AACR August, ASH December; both abstracts read). Year corrected to 2015 and source set to the ASH abstract; retro stands, ibrutinib occupancy 2012."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Tam 2019 abstract. AACR 2015 abstract compares mouse doses with ibrutinib's but states no human exposure or occupancy target, so untested / no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2015,
+   "rule": "Dose table row 4 and Decision 16: a stated tolerated dose at or above the effective one that held is same with margin_stated true",
+   "note": "Review quote verbatim; review states no general-toxicity margin. But AACR 2015 abstract states rats tolerated 250 mg/kg/day with MTD not reached, against effective 2.5 mg/kg in mice; ASH 2015 reported no DLT. Propose same, margin_stated true.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Owed-entries rule: the 2014 opener stays untested. Decision 16 and dose table row 4 score the 2015 rat tolerability statement as same, added as dose entry 5. Open question: tolerated and effective doses from different species."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the FDA review text. AACR 2015 abstract confirms REC-1 and TMD-8 xenografts public in 2015; OCI-LY10 is in Guo 2019's abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opat 2021 full text read (PMC9401507): quote verbatim; primary endpoint had a prespecified null response rate of 30%, so a bar existed and was cleared. Retro holds at target level; the AACR abstract itself cites ibrutinib's clinical activity."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Yu 2021 full text (PMC8082047): quote verbatim. Abstract says 10 mg/kg daily, methods say twice daily. Opener for the orelabrutinib track is sound."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Deng 2023 abstract (PubMed 37647123): quote verbatim, epub 2023-08-30. No earlier congress disclosure found in Crossref. Retro holds: xenograft data (2021) follow ibrutinib and zanubrutinib responses."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Arribas 2024 abstract (PubMed 38052765): quote verbatim; BTK inhibitors tested are not named there. Untested / not_measured holds. Preprint date not checked; journal epub is also 2023."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Review quote verbatim. As a 2014 proxy opener this stands, but a rat tolerability statement was public in the AACR 2015 abstract, so the toxicology was not wholly unpublished until 2019."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2020,
+   "rule": "Retrodiction rule: for dose and safety only the same drug's own earlier patient result makes a model a retrodiction",
+   "note": "Opat quote verbatim; no major haemorrhage and 2 atrial fibrillation/flutter confirmed in full text. Rat toxicology first public August 2015 (AACR), before zanubrutinib's first patient report (ASH, December 2015), so not a retrodiction. Propose same, partial.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: retrodiction rule dates a model result by first publication; haemorrhage findings were public only in 2019, after the drug's own bleeding data, but a rat tolerability line was public in 2015. Is each finding dated alone?"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Yu 2021 full text: sentence present; the source reads '( Figures 5 A and 5B)' where the draft has '(A and 5B)'. Tolerability statement scored as the brief directs."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Deng 2023 abstract: quote verbatim; 6.3% discontinuation and 30.6% grade 3 or worse match. Yu 2021 cites the phase 1 safety data, so retro, partial holds."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "FDA review text (bundle, section 19.5.2): quote verbatim; Table 8 predicts AUC +157% (diltiazem), +177%/+284% (fluconazole). No moderate-inhibitor clinical data existed in 2019, so untested at the review's date holds."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Tariq abstract (PMID 36480811, epub 2022-12-08): quote verbatim, ratios 0.94 and 0.81. Model verified only on itraconazole and rifampicin (review Table 63); the moderate-inhibitor prediction preceded the patient result, so same, not retro. Within twofold holds."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "AACR 2015 abstract 2597 read in Crossref (published 2015-08-01): quote verbatim. FDA review lists kinases inhibited >70% at 1 uM, so the panel was filed. Untested in 2015 holds."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "Safety: the model's stated prediction is what is scored. The model source states no harm or tolerability prediction, and the patient side is a single-arm trial compared across trials",
+   "note": "Opat 2021 quote verbatim (PMC9401507); prospective, not retro. But the 2015 abstract ties selectivity only to rituximab ADCC and names no harm; the tolerability claim is Opat's own, and MAGNOLIA is single-arm with a cross-trial ibrutinib comparison. Propose untested (no_prediction).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Safety scores the model's stated prediction; rule 5 no_prediction (no named harm). The 2015 abstract names none and MAGNOLIA is single-arm. Draft entry set untested. Open question: can a trial report supply the prediction."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "ADJ_TASK",
+   "note": "Added on adjudication of dose entry 2. ASH 2015 abstract read in Crossref (published 2015-12-03): quote verbatim. AACR 2015 abstract states rats tolerated 250 mg/kg/day, MTD not reached. Same, margin_stated true."
+  }
+ ],
+ "missing": [
+  "Zanubrutinib's 14-day rat toxicity result was public in 2015, not first in 2019: AACR abstract 2597 says it 'was very well tolerated and maximal tolerate dose (MTD) was not reached when it was dosed up to 250mg/kg/day' (doi:10.1158/1538-7445.AM2015-2597). It changes the dose and safety tracks of rat-dog-toxicology.",
+  "Human BTK occupancy for zanubrutinib was public in December 2015 (ASH abstract 832, doi:10.1182/blood.v126.23.832.832: 24-hour PBMC occupancy 98.6% at 40 mg), and lymph-node occupancy including 3 marginal zone patients in December 2016 (doi:10.1182/blood.v128.22.642.642).",
+  "Systemic (tail-vein) REC-1 xenograft with a survival readout, in the same AACR 2015 abstract; not named in the xenograft model's description.",
+  "Earlier marginal zone results for zanubrutinib: ASH 2015 abstract lists 1 marginal zone patient with stable disease; the phase 1/2 cohort (n=20, response rate 80%) was at EHA 2020 (abstract 2804, cited in doi:10.1182/blood-2020-134611). Neither moves the efficacy year from 2020.",
+  "No further model compared with patients was found for the two member drugs. Not searched to exhaustion: other marginal zone cell lines from the same laboratory (VL51, SSK41, HC1) and the patient-derived xenograft in Yu 2021, whose histology I did not confirm."
+ ],
+ "overall": "accept_with_corrections",
+ "could_not_verify": [
+  "Guo 2019 full text (paywalled; not in PMC): whether it projects a human dose or occupancy target.",
+  "Advani 2013 full text: PMC returned the abstract only, so whether the 2012 ibrutinib phase 1 enrolled marginal zone patients was not confirmed. The retro call does not depend on it under the target-level rule.",
+  "Tam 2019, Deng 2023 and Arribas 2024 beyond their abstracts; the bioRxiv date of the Arribas preprint; orelabrutinib disclosures at Chinese congresses or in its April 2023 approval documents.",
+  "Europe PMC returned 503 for every query, so dates come from PubMed, PMC and Crossref."
+ ],
+ "rule_questions": [
+  "Safety retrodiction when a model's results became public in two steps: a one-line tolerability statement from a 14-day rat study was public (AACR 2015) before the drug's first patient report, while the named harms from the 26- and 39-week studies were public only in 2019, after it. Is the track prospective from the first statement, or is each finding dated on its own?",
+  "Does a tolerated dose stated in the toxicology species (rat, MTD not reached at 250 mg/kg/day) count as a stated tolerability margin under Decision 16 when the effective dose in the same source comes from another species (mouse xenograft, 2.5 mg/kg twice daily) and no human exposure multiple is given?",
+  "A disease-specific cell line tested with class drugs the source does not name (probably non-members): is `drug` 'class', or a member drug with product_in_model false? The brief reserves 'class' for systems tied to no drug.",
+  "A model fitted to a drug's own clinical pharmacokinetics (PBPK verified on healthy-volunteer and patient PK and a strong-inhibitor study) that then predicts an untested scenario (moderate inhibitors): checked here as prospective for that scenario (`same`), since the same drug had no patient result on it. Confirm that fitting to the drug's earlier clinical data does not make it a retrodiction for dose.",
+  "An in-vitro selectivity panel whose own source names no harm: does a later trial paper's statement that selectivity 'may confer tolerability advantages' supply the model's safety prediction, and can a comparative prediction (fewer harms than ibrutinib) be scored on a single-arm trial through a cross-trial comparison?"
+ ]
+}

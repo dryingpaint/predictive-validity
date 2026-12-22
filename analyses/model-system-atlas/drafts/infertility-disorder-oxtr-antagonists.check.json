@@ -1,0 +1,235 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/infertility-disorder-oxtr-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; one that reproduced it is retro, never untested/same",
+   "note": "DOI resolves to Reinheimer 2005 (PMID 15671092, epub 2005-01-25); quote verbatim. Atosiban, run alongside, was already a registered tocolytic in women, so by the letter this opener is a retrodiction that reproduced it.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does atosiban, a mixed V1a/oxytocin antagonist outside the member list, count as 'the same target and action' under the retrodiction rule? If yes this opener is retro (it reproduced atosiban's tocolysis); if no, untested stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Thornton 2009 (PMID 19306963) resolves; quote verbatim in abstract. Engagement admits any dosed humans. Full text not read, so whether authors blame late gestation or single bolus (would make it untested) is unchecked."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; one that reproduced it is retro, never untested/same",
+   "note": "Pierzynski 2004 (PMID 15350251) resolves; quote verbatim. Same retrodiction reading as entry 1: strips reproduced atosiban's known effect. Abstract says barusiban was already shown on term myometrium, so first use may predate 2004.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does atosiban, a mixed V1a/oxytocin antagonist outside the member list, count as 'the same target and action' under the retrodiction rule? If yes this opener is retro (it reproduced atosiban's tocolysis); if no, untested stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Thornton 2009 quote verbatim in abstract; contra on barusiban iv track follows the readout as measured. Same full-text caveat as entry 2."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Registry confirms NCT00587327 (N=125, done 2008) and NCT01043120 (N=99, done 2010) have no results or linked papers. Untested/unsettled stands; retrodiction flag follows entry 3's adjudication.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5: the register now posts both donor trials (2017-01-06), but both dosed iv, so they do not score this sc track and no entry is owed. Reason corrected from unsettled to not_measured; draft text fixed."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; one that reproduced it is retro, never untested/same",
+   "note": "Kim 2017 (PMID 28188254, epub 2017-02-10) resolves; quote verbatim. It post-dates atosiban's human tocolysis and barusiban's 2009 null in women, so it is a retrodiction; it reproduced atosiban's effect, not barusiban's null.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: member barusiban's 2009 null in women predates Kim 2017, so it is a retrodiction by the letter. Contra (barusiban's null not reproduced) or retro partial (atosiban's effect reproduced, if atosiban counts)? Undecided, so the drafter's status holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Pierzynski 2021 (PMID 34167897, epub 2021-01-16) resolves; quote verbatim; 45 healthy women, 900/1800 mg. Prospective after Kim 2017, so same stands. Effect held at some time points only; source_calls_it could be partial. Earlier congress date not searched."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Reinheimer 2005 quote verbatim. Abstract states potency and duration, no human dose, exposure target or margin; untested/no_prediction is right."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kim 2017 quote verbatim; no exposure target stated. Griesinger 2021 abstract confirms only a single dose up to 900 mg was tested and higher doses were not, a sponsor/PK reading that is not a model target."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Reinheimer 2005 quote verbatim; a preterm-labour contraction model with no implantation readout. NCT01723982 confirmed: start 2012-11, primary completion 2014-10, N=256, primary ongoing implantation rate, no results posted."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2016,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date, registry results posting included) and efficacy (scored on the trial's primary endpoint)",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Two passes merged. First pass proposed untested (Cochrane gave only a secondary). The registered primary is public: EudraCT 2012-001622-10 results, first posted 2016-08-05, ongoing implantation 25.0% vs 23.1%, P=0.663. Contra, year 2016, source the register.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Efficacy rule (primary endpoint governs) and evidence rule 6: the registered primary, ongoing implantation rate, was null on the EU register from 2016-08-05. Contra, year 2016; draft entry re-sourced to the register. Open: day-3/day-5 analyses also listed primary."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; one that reproduced it is retro, never untested/same",
+   "note": "Kim 2017 quote verbatim; status untested stands (no implantation readout). retrodiction should be true: it post-dates atosiban's IVF trials (seven RCTs in Cochrane 2021) and nolasiban's own IMPLANT 1, completed 2015-11.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed. RULE QUESTION: barusiban's IVF null was public 2016-08-05, before Kim 2017. Is a model with no implantation readout then a retrodiction scored contra? Lint bars retrodiction on an untested entry, so the flag stays false."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "CHECKER_BRIEF step 1: the DOI must resolve to the document the entry names; DRAFTER_BRIEF rule 6 for the unverified year",
+   "note": "Quote verbatim in Griesinger 2021 abstract; full text (fetch tool) gives IMPLANT 1 primary clinical pregnancy 46.7% vs 33.8%, P=0.145, matching the registered primary. patient_trials DOI 10.1093/humrep/dex266 is a dydrogesterone trial, not IMPLANT 1. 2017 ESHRE date unverified.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Efficacy rule: IMPLANT 1 missed its primary, so contra stands. Rule 6: a paired year is the later side, and Kim 2017 fixes 2017. Draft patient_trials DOI corrected to Griesinger 2021. Phase 2/3 sequence question open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote and 40.5% vs 39.1%, P=0.745 returned from Griesinger full text by a fetch tool (published online 2021-02-04). ObsEva release dated 2019-11-07 confirmed by search: primary endpoint missed, IVF programme discontinued. Registry primary matches."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Rasmussen 2007 (PMID 17337159, epub 2007-01-14) resolves; quote verbatim. Dosing from gestation day 85 to delivery is not the IVF luteal regimen, so untested/no_prediction follows the regimen rule."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Pohl 2016 (PMID 26399985, epub 2015-09-23, print 2016-04) resolves; quote verbatim. Published before any nolasiban patient result was public, so not a retrodiction."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date, press release included, even when a later paper is the higher-tier source",
+   "note": "Quote returned from Griesinger full text by a fetch tool. Status same supported. Year is late: ObsEva's IMPLANT 2 release of 2018-02-26 already said safety was similar to placebo. Neonatal-outcome disclosures (2018-19) not opened.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status undisputed. RULE QUESTION (rule 6): does a 2018 topline release saying only that safety matched placebo date a comparison resting on pregnancy and newborn outcomes? Undecided, so year stays 2021; those outcomes' first disclosure was not found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Register page read directly (curl): primary at 3 h barusiban 2.72 vs placebo 3.14, P=0.075; posted 2017-01-06. 2009 opening: Blockeel abstract citation confirmed in NCT01501214; a 2009 congress news report describes it. Mock transfer is the second trial only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Register read directly: primary 25.0% vs 23.1%, OR 1.11 (0.69-1.78), P=0.663, N=255, first posted 2016-08-05. model_src (second donor trial, P=0.014) was posted 2017-01-06; 2016 holds only on the 2009 congress report of the first trial, so cite that."
+  }
+ ],
+ "missing": [
+  "ObsEva press release 2018-02-26, IMPLANT 2 topline: ongoing pregnancy at 10 weeks 35.6% vs 28.5%, p=0.031, safety similar to placebo (https://finance.yahoo.com/news/obseva-sa-reports-positive-topline-120102202.html). The draft carries IMPLANT 2 only inside patient_trials, and it dates the safety comparison.",
+  "ObsEva press release 2019-11-07, IMPLANT 4 missed its primary endpoint and the IVF programme was discontinued (https://www.medthority.com/news/2019/11/obseva-announces-that-nolasiban-implant-4-study-did-not-meet-primary-endpoint-in-women-undergoing-embryo-transfer-). The draft dates the entry from it but does not cite it.",
+  "Reinheimer 2006, Biol Reprod, https://doi.org/10.1095/biolreprod.106.053637 (and Reinheimer 2007, https://doi.org/10.1186/1471-2393-7-S1-S15): long-term barusiban infusion in the same cynomolgus oxytocin-induced-contraction system, with stated safety and 'well tolerated' claims. Same model_id, not cited; a model tolerability statement the safety cell does not score.",
+  "Kim 2019, Sci Rep, https://doi.org/10.1038/s41598-019-42181-2: nolasiban on human myometrium, prostaglandin-F2alpha-induced contractions. Same ex-vivo system, later use, not cited.",
+  "Thornton 2009 (https://doi.org/10.1016/j.ajog.2009.01.015) reports barusiban 'was not associated with an adverse safety profile in the woman, fetus, neonate, or infant': a patient safety result under the late-pregnancy regimen the Rasmussen 2007 monkey study did test. Another disease's patients, so not importable while IVF patients were measured; not mentioned in the draft.",
+  "Taubel 2021, Sci Rep, https://doi.org/10.1038/s41598-021-85650-3: nolasiban 900 and 1800 mg, no QTc effect in 45 healthy women. Human cardiac safety with no public model side (non-clinical cardiac data unpublished), so no track; worth a line in the safety note.",
+  "Helmer 2020, Biol Reprod, https://doi.org/10.1093/biolre/ioaa048: barusiban placental transfer in rabbit, cynomolgus monkey and ex-vivo human cotyledon. Model against human tissue, no dosed patients; no track.",
+  "Pierzynski 2011 review, https://doi.org/10.1016/j.rbmo.2010.09.015, is the pointer for the two items the drafter could not trace (an animal model where oxytocin cut implantation and an antagonist restored it; peptide antagonists cutting contractions in egg donors at mock transfer, which fits NCT00587327, barusiban and atosiban vs placebo, N=125). I did not find either primary report: web search budget was exhausted, Europe PMC and the EU trials register refused. If the donor trial is public, the barusiban sc engagement track is scoreable.",
+  "Barusiban IVF trial NCT01723982: its own report (congress abstract or sponsor results page) and first-public date were not found; PubMed holds no primary report among 17 barusiban records.",
+  "Donor contraction results are public and bear on the barusiban engagement tracks (engagement entry 5 says unreported): EudraCT 2007-003158-27 results (https://www.clinicaltrialsregister.eu/ctr-search/trial/2007-003158-27/results; iv barusiban 2.72 vs placebo 3.14 contractions/min at 3 h, P=0.075; atosiban 2.81, P=0.166; 110 analysed) and 2009-012323-29 results (https://www.clinicaltrialsregister.eu/ctr-search/trial/2009-012323-29/results; change at 30 min -0.25 vs +0.47, P=0.014, 78 analysed), both first posted 2017-01-06; the first was presented at ESHRE 2009 (Blockeel et al., Hum Reprod 24 Suppl 1, i26; news report https://mdedge.com/content/drugs-inhibiting-uterine-contractions-after-ivf-studied). Donors were dosed iv, so they are the human side of the iv tracks (cyno and myometrium, already contra from Thornton 2009), not of the sc track; entry 5's sc track stays untested, with reason not_measured rather than unreported.",
+  "Lint reports one finding on this draft, outside the added track: 'efficacy | entry 2: latest entry of its track is untested without untested_reason' (the nolasiban myometrium track, where the 2017 opener ties the 2017 contra on year)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does atosiban, a mixed vasopressin V1a/oxytocin receptor antagonist outside the member list, count as 'the same target and action' for the retrodiction rule? If yes, every engagement opener here (2004, 2005, 2017) is a retrodiction because atosiban had already quietened the human uterus, and Kim 2017 is one for efficacy after atosiban's IVF trials; if no, the draft's openers stand.",
+  "A retrodiction faces mixed earlier patient results: Kim 2017 (nolasiban on myometrium) reproduces atosiban's contraction suppression but not the member drug barusiban's 2009 null in women. Is that retro, retro with source_calls_it partial, or contra?",
+  "A trial's registered primary endpoint (barusiban: ongoing implantation rate) is not public anywhere found, and a meta-analysis reports only a null secondary (clinical pregnancy) and says no clear conclusion can be drawn. Score contra on the secondary, or untested/unsettled?",
+  "A Phase 2 dose-ranging trial misses its primary (IMPLANT 1), a Phase 3 then meets its primary (IMPLANT 2, 2018), and a confirmatory Phase 3 fails (IMPLANT 4, 2019). Is the track contra from the Phase 2, or untested (inconclusive), then same in 2018, then contra in 2019? The end state is the same; the strip differs.",
+  "If IMPLANT 1's result was public before Kim 2017 went online (2017-02-10), for example in ObsEva's IPO filings, the model post-dates its own drug's patient result: is the IMPLANT 1 pairing then dropped, leaving IMPLANT 4 (2019) as the first prospective comparison?",
+  "For a safety 'same' that rests on pregnancy and newborn outcomes, does a topline press release saying only that the safety profile was similar to placebo set the year (2018), or does the year wait for the first disclosure of the outcomes the model spoke to?",
+  "The EU register lists the barusiban IVF trial's day-3 and day-5 transfer analyses as 'Primary' beside the overall ongoing implantation rate (day 5: 41.3% vs 23.2%; day 3: 11.8% vs 17.6%, P=0.227; overall P=0.663). Is the overall analysis the governing primary, as scored, or is this a co-primary design with one met?",
+  "A model's first public report (2009 congress, donors' contractions said to fall) differs from its registered primary posted later (P=0.075, not significant, 2017-01-06). Which sets what the model predicted at the 2016 comparison, and is model_src the congress abstract or the register page?"
+ ]
+}

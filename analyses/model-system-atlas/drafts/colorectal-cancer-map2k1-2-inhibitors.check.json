@@ -1,0 +1,346 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/colorectal-cancer-map2k1-2-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Wong 2012 abstract (PMID 22496205) holds the quote. Opener at 2007 is a proxy from NCT00467779 start (2007-05, registry checked). Untested opener is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Retro is right: model public 2012-04, after patient pERK data for earlier MEK inhibitors (Rinehart 2004 measured pERK) and built with human PK. Patients were mixed solid tumours."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Bendell 2017 full text, which cites Lee 2010 (AACR) for it. The 2010 abstract itself was not retrieved by me either; year rests on that citation."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; skin pERK 59-88% of baseline confirmed in full text. Retro supported. model_src is the trial paper's summary, not the model source. A 2011 congress report of this phase 1 could predate 2017; not found."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Wong 2012 abstract; opener untested is right."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Retro supported: simulations used human PK, so the drug's own patient data preceded the prediction. Quote is the paper's general conclusion; reached exposure versus the 83 nmol/L target not seen at abstract level."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Bendell 2017 states no model exposure target; 45 mg BID came from the MTD and ocular toxicity. Untested, no_prediction is right. FDA review has no colorectal xenograft."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Yoon 2011 abstract (epub 2010-11-30); no exposure target or margin there. Full text not read."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; registry posting 2016-10-19 confirmed. Untested per the no-stated-margin row. A June 2012 congress abstract of this trial exists (doi 10.1016/s0923-7534(19)66518-x, title only read), so the year may be 2012."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2010,
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement and efficacy a model first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; it is contra when it did not reproduce that result, including another drug's failure.",
+   "note": "Quote verbatim in Bendell 2017. These xenografts became public in 2010, after CI-1040 alone gave no responses in 20 colon patients (Rinehart 2004, PMID 15483017); showing activity, they did not reproduce it. Retrodiction, contra from 2010.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Retrodiction rule (DRAFTER_BRIEF, What the model is): xenografts public 2010, after CI-1040 gave no responses in 20 colon patients (Rinehart 2004, abstract re-read); they showed activity, so contra from 2010, retrodiction true."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; the same sentence says the result matches earlier single-agent MEK trials in colorectal cancer. Contra stands, but retrodiction should be true (see entry 1). Trial primary objective was MTD and safety, not response: rule question 2."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2010,
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement and efficacy a model first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; it is contra when it did not reproduce that result, including another drug's failure.",
+   "note": "Quote verbatim in abstract. Yoon's xenografts (epub 2010-11) post-date Rinehart 2004 and selumetinib's colorectal phase 2 (Bennouna, epub 2010-02, no responses), and showed efficacy those trials did not. Retrodiction, contra from 2010.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Retrodiction rule (DRAFTER_BRIEF, What the model is): Yoon's xenografts (epub 2010-11) post-date the CI-1040 colon failure (Rinehart 2004) and showed efficacy it did not; contra from 2010, retrodiction true."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; run-in primary endpoint was MTD (registry) and the randomised part was never run, so this trial gives no comparison. If entry 3 is adjudicated contra, the track stays contra and this entry changes no status."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Ebert 2016 abstract (epub 2016-03-02). Tumour line and compound not named in abstract. The phase 1b on this rationale began 2013-12, so the model was in use before 2016."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim; OS primary, HR 1.00. Year 2018 confirmed by the ESMO GI June 2018 abstract (doi 10.1093/annonc/mdy208.003). Registry 2019-06-18 confirmed. The 2016 phase 1b colorectal responses are unscored: rule question 2."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Troiani 2014 abstract; pimasertib was in vitro only, xenografts got BAY 86-9766. I found no pimasertib plus anti-EGFR colorectal trial either (no registry sweep)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; phase 2 primary endpoint ORR and registry posting 2021-02-18 confirmed. Paper cites Misale 2014 as rationale. Contra supported. Which MEK inhibitor Misale's xenograft received is not in its abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Corcoran 2012 abstract (epub 2012-01-16); no MEK inhibitor arm in the abstract. Whether this system belongs on a MEK tile at all is rule question 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim; both primary endpoints met; Tabernero 2021 gives OS 9.3 months for triplet and doublet. Registry 2020-07-14 confirmed. Untested is defensible because the model had no MEK arm; the combination rule read literally gives same: rule question 3."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the cobimetinib FDA pharmacology review text (bundle). Opener untested, unpublished is right."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2016,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest date the comparison was public (congress abstract counts); a paired comparison is dated at the later of its two sides.",
+   "note": "Quote verbatim in Eng 2019 abstract; FDA review says animal studies do not predict the retinopathy. Retro, partial stands. Colorectal patients' safety on cobimetinib plus atezolizumab was public in 2016 (ASCO abstract, doi 10.1200/jco.2016.34.15_suppl.3502; title only read).",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Status undisputed: retrodiction reproducing part of known harms is retro, partial. Evidence rule 6 dates it at the earliest public colorectal safety report, 2016, provided the ASCO 2016 abstract lists the events; its text was not retrieved."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the binimetinib FDA multidiscipline review; rat skin finding also confirmed. The kidney and creatine kinase statement in the note was not checked."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest date the comparison was public (congress abstract counts); a paired comparison is dated at the later of its two sides.",
+   "note": "Quote verbatim; blood CPK increased 32.1% confirmed. Retro stands. BEACON's safety lead-in (30 colorectal patients; ESMO 2017 abstract, JCO epub 2019-03, PMID 30892987) predates 2021; with the review public in 2018 the paired year is 2018.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Status undisputed: retro. Evidence rule 6: paired comparison dated at the later side; BEACON safety lead-in was public at ESMO 2017 (Crossref confirmed), FDA review 2018, so year 2018."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Macarulla 2015; serous retinal detachment 37.5% confirmed. Paper cites pimasertib xenograft work but no toxicology; untested, unpublished is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Lee 2016 abstract (PMID 27167191): MEK162 in 11 cell lines, trametinib in xenografts. Untested opener at 2016 stands. Not retro only under the combination reading of open rule question 1; the abstract itself cites failed MEK monotherapy trials.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASCO GI abstract 116 read in full (Crossref, deposited 2022-01-19): PFS primary, 2.1 vs 2.1 months, HR 0.86, futility stop; it cites the xenograft regressions. Contra, 2022 and class stand. patient_trials DOI is Sorokin's run-in paper, not this result.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2021,
+   "rule": "a `year` later than the earliest public date (registry posting, congress abstract, press release, epub, label, print)",
+   "note": "Quote verbatim in the Cell Rep abstract, but the same paper was a public SSRN preprint on 2021-03-22 (doi 10.2139/ssrn.3806797; same authors, triplet and planned trial stated). Year and model_first_use_year should be 2021. Status untested unchanged.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed: untested opener. Evidence rule 6: SSRN preprint posted 2021-03-22 (Crossref confirmed) states the triplet and planned trial, so year and model_first_use_year are 2021."
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Huismans 2026 abstract (PMID 41946829, epub 2026-04-07); it names the organoid work as basis. ORR primary by Simon two-stage, 0 of 33: contra. No earlier congress report found in Crossref. Prospective for the triplet; track opens 2021 per entry 13.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Osumi 2020 (PMC7567075, published 2020-10-15); binimetinib confirmed in full text as the MEK inhibitor. Opener in the year of its retrodiction entry is right. Class level stands for the scored KRAS-mutant claim, though the paper's own framing is genotype-specific.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Retro supported: public 2020, after Bendell 2017, and KRAS-mutant organoids resisted. Full text calls the response 'in good agreement with previous clinical studies' of MEK inhibitors in KRAS-mutant tumours, so comparison_stated could be true; the cited trials were not opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Lang 2022 (PMC9676436, epub 2022-11-07). Full text: cobimetinib/atezolizumab was given to one further (fifth) PDX, not the four cabozantinib models. Untested opener in 2022 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 18,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Retrodiction is right (2022, after IMblaze370 in 2018) and the mice showed growth inhibition, so contra, not same or retro. The full text itself says the pair 'has failed in the clinic' and cites Eng 2019, so comparison_stated could be true. One PDX.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Binimetinib with nivolumab, with or without ipilimumab, in RAS-mutant microsatellite-stable colorectal cancer (NCT03271047; phase 2 primary endpoint ORR; registry results 2021-11-02; doi 10.1186/s12885-024-12153-5): a binimetinib track for the MEK plus PD-(L)1 mouse model, not in the draft.",
+  "Cobimetinib plus atezolizumab phase 1b colorectal cohort, first public 2016 (ASCO doi 10.1200/jco.2016.34.15_suppl.3502; ESMO GI LBA-01 doi 10.1093/annonc/mdw237.01): earliest colorectal patient data for the syngeneic track and for cobimetinib safety; the draft lists only Hellmann 2019 under patient_trials.",
+  "BEACON safety lead-in, binimetinib triplet in 30 BRAF V600E colorectal patients (ESMO 2017 doi 10.1093/annonc/mdx393.043; JCO doi 10.1200/JCO.18.02459, epub 2019-03-20): earlier all-colorectal safety data for binimetinib than the 2021 entry.",
+  "Earlier patient results for the target in this disease that the efficacy cell never cites: CI-1040 phase 2 with 20 colon patients and no responses (Rinehart 2004, doi 10.1200/JCO.2004.01.185) and selumetinib versus capecitabine (Bennouna, doi 10.1007/s10637-010-9392-8, epub 2010-02). They decide whether the 2010 xenograft tracks are retrodictions.",
+  "Pimasertib plus FOLFIRI congress abstract, June 2012 (doi 10.1016/s0923-7534(19)66518-x): possible earlier public date for the 2015 dose and efficacy entries; content not read.",
+  "Atezolizumab plus bevacizumab plus cobimetinib phase 1b in colorectal cancer (ESMO 2019, doi 10.1093/annonc/mdz246.080): a further patient comparison for the syngeneic track, not assessed.",
+  "Not searched for lack of budget: a preclinical BRAF V600E colorectal model that included a MEK inhibitor arm (the triplet's own model), and patient-derived organoid or xenograft studies of MEK inhibitor response in colorectal cancer.",
+  "Safety and dose for the crc-pdo-egfr-mek-vinorelbine track: the Mertens preprint (doi 10.2139/ssrn.3806797, 2021) and paper (doi 10.1016/j.celrep.2023.112324) state the triplet 'showed tolerability' in mice 'at clinically relevant doses and scheduling', while RASTRIC (doi 10.1038/s41416-026-03398-x) had diarrhoea 75%, rash 65%, raised CPK 57% and an MTD of binimetinib 30 mg twice daily, 5 days on and 2 off. A tolerability statement is a safety prediction under the brief; no entry was written. Mouse drugs and regimen not verified (full text not served)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Retrodiction scope: non-member MEK inhibitors alone had already failed in colorectal patients (CI-1040 2004, selumetinib 2010). Does that make every later colorectal MEK model a retrodiction, including combination models (MEK plus PD-L1 2016, MEK plus EGFR 2014) whose prediction a single-agent trial never tested? I applied it to the single-agent xenograft track only.",
+  "A phase 1 trial or run-in whose primary endpoint is MTD or safety, with a disease expansion cohort: is response in that cohort scorable for efficacy? The draft scores binimetinib's phase 1 colorectal cohorts contra on response, but leaves the cobimetinib plus atezolizumab phase 1b (colorectal responses, public 2016, would be same before the 2018 contra) and the pimasertib run-in unscored.",
+  "BEACON: the model (RAF plus EGFR blockade) had no MEK inhibitor arm, the triplet met both primary endpoints, and the doublet without binimetinib did as well. Is that same under the combination rule, untested (and with which untested_reason), or should a system with no drug of the class have no track on this tile?",
+  "For a safety retrodiction paired by the checker or drafter, is the year the earliest public safety report in this disease's patients for that drug (a phase 1b cohort or safety lead-in at a congress), or the year of the larger trial the entry cites?"
+ ]
+}

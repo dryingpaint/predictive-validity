@@ -1,0 +1,104 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/prostate-cancer-akt1-akt2-akt3-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement", "index": 1, "verdict": "corrected",
+   "source_resolves": true, "quote_found": "abstract_only", "status_supported": false,
+   "proposed_status": "retro", "proposed_year": 2013,
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; one that reproduced it is retro",
+   "note": "Quote verbatim in PubMed abstract (PMID 23287563, epub 2013-01-03). MK-2206 patient biopsies showed pAKT decline in Oct 2011 (Yap, doi:10.1200/JCO.2011.35.5263), before this model result: retrodiction true, retro."
+  },
+  {
+   "cell": "engagement", "index": 2, "verdict": "confirmed",
+   "source_resolves": true, "quote_found": "abstract_only", "status_supported": true,
+   "note": "Quote verbatim in abstract (PMID 24141624, epub 2013-10-18); the source itself sets biopsies beside xenografts. Prospective for ipatasertib after the retro opener. Which xenografts carried the phospho-protein set not checkable from the abstract."
+  },
+  {
+   "cell": "engagement", "index": 3, "verdict": "corrected",
+   "source_resolves": true, "quote_found": "abstract_only", "status_supported": false,
+   "proposed_status": "retro", "proposed_year": 2014,
+   "rule": "DRAFTER_BRIEF 'What the model is': engagement model result first public after a patient result for the same target and action from any drug is a retrodiction; reproduced is retro",
+   "note": "Quote verbatim (PMID 24978597, epub 2014-06-30). Same ground as entry 1: AKT-substrate phosphorylation had fallen in MK-2206 patients in 2011. Afuresertib's own prostate PD stays unmeasured; ESMO 2021 abstract 599P text not reachable."
+  },
+  {
+   "cell": "dose", "index": 1, "verdict": "confirmed",
+   "source_resolves": true, "quote_found": "abstract_only", "status_supported": true,
+   "note": "Quote verbatim in abstract. Abstract states no exposure target or margin; opener untested is right. Full text not reachable (AACR served a block page, no PMC copy)."
+  },
+  {
+   "cell": "dose", "index": 2, "verdict": "confirmed",
+   "source_resolves": true, "quote_found": "verbatim", "status_supported": true,
+   "note": "Full text read (PMC5463454): 200 mg (3.52 umol*h/L) gave over 90% TGI in PTEN-null xenografts including LNCaP. Epub 2016-11-21 confirmed. Earlier congress reports of phase 1 PK (2011-12) could not be searched; year may be late."
+  },
+  {
+   "cell": "dose", "index": 3, "verdict": "confirmed",
+   "source_resolves": true, "quote_found": "abstract_only", "status_supported": true,
+   "note": "Quote verbatim in abstract; no exposure target or margin stated there. Open-access full text not read. A phase 1 dose escalation in mCRPC exists (ESMO 2021 599P) but there is no model target for it to test."
+  },
+  {
+   "cell": "efficacy", "index": 1, "verdict": "confirmed",
+   "source_resolves": true, "quote_found": "abstract_only", "status_supported": true,
+   "note": "Quote verbatim in abstract. Opener untested stands unless perifosine's earlier prostate phase 2 trials count as the same target and action (rule question); no other AKT inhibitor prostate efficacy result before January 2013 found."
+  },
+  {
+   "cell": "efficacy", "index": 2, "verdict": "confirmed",
+   "source_resolves": true, "quote_found": "abstract_only", "status_supported": true,
+   "note": "Year 2016 now sourced: ASCO 2016 abstract 5017, doi:10.1200/JCO.2016.34.15_suppl.5017 (2016-05-20). Paper epub 2018-07-23, registry results 2023-09-14 confirmed. Combination scored on co-primary rPFS as authors call it; hazard ratios not in abstract."
+  },
+  {
+   "cell": "efficacy", "index": 3, "verdict": "confirmed",
+   "source_resolves": true, "quote_found": "abstract_only", "status_supported": true,
+   "note": "Year 2020 now sourced: Roche release dated Basel, 19 June 2020 (roche.com/media/releases/med-cor-2020-06-19), 'met one of its co-primary endpoints'. Lancet quote and HR 0.77/0.84 verbatim. Scored as authors call it; unselected co-primary failed (rule question)."
+  },
+  {
+   "cell": "efficacy", "index": 4, "verdict": "confirmed",
+   "source_resolves": true, "quote_found": "abstract_only", "status_supported": true,
+   "note": "Quote verbatim in abstract. Saura 2016 full text gives the panel's numbers: mean TGI 95% in 21 PTEN/PIK3CA-altered xenografts vs 38% in 6 without. The PTEN-null xenografts are a subset of this panel (rule question)."
+  },
+  {
+   "cell": "efficacy", "index": 5, "verdict": "confirmed",
+   "source_resolves": true, "quote_found": "abstract_only", "status_supported": true,
+   "note": "Quote verbatim in abstract; PTEN-loss rPFS was a co-primary, so primary is right. Year 2016 sourced to ASCO 2016 abstract 5017 (doi:10.1200/JCO.2016.34.15_suppl.5017). Subgroup hazard ratios not in the abstract."
+  },
+  {
+   "cell": "efficacy", "index": 6, "verdict": "confirmed",
+   "source_resolves": true, "quote_found": "abstract_only", "status_supported": true,
+   "note": "Quote verbatim; PTEN-loss co-primary met at alpha 0.04, all-patients not met at 0.01. Year 2020 sourced to the Roche release of 19 June 2020. Partial is fair: HRs 0.77 vs 0.84 are close."
+  },
+  {
+   "cell": "efficacy", "index": 7, "verdict": "confirmed",
+   "source_resolves": true, "quote_found": "abstract_only", "status_supported": true,
+   "note": "Quote verbatim. NCT04060394 completed, no results posted (checked). PubMed has no afuresertib prostate report. A phase 1 dose-escalation abstract exists (ESMO 2021 599P, doi:10.1016/j.annonc.2021.08.1112); its text was refused (403), so unsettled stands."
+  },
+  {
+   "cell": "safety", "index": 1, "verdict": "unverified",
+   "source_resolves": true, "quote_found": "abstract_only", "status_supported": null,
+   "note": "Lin 2013 full text unreachable for me too, so whether it says efficacious doses were tolerated is unknown. Saura 2016 full text cites no animal toxicology. Quote is an efficacy sentence. Patient figures (70% vs 39%, 21% vs 5%) verbatim in Sweeney 2021."
+  },
+  {
+   "cell": "safety", "index": 2, "verdict": "unverified",
+   "source_resolves": true, "quote_found": "abstract_only", "status_supported": null,
+   "note": "Quote verbatim in abstract. Prostate-patient safety data for afuresertib with LAE001 exist in ESMO 2021 abstract 599P (doi:10.1016/j.annonc.2021.08.1112), which I could not open; its hyperglycaemia rate could score the glucose prediction."
+  }
+ ],
+ "missing": [
+  "Afuresertib in prostate patients: ESMO 2021 abstract 599P, 'A phase I dose-escalation study of LAE001/prednisone plus afuresertib in patients with mCRPC', Ann Oncol Sept 2021, doi:10.1016/j.annonc.2021.08.1112. The draft says no result was found. Text not read (publisher 403); it bears on afuresertib dose, safety and the untested reasons.",
+  "The model the abiraterone combination rested on: Carver 2011, Pten-deficient mouse prostate cancer and human prostate xenografts, where combined PI3K-pathway and androgen-receptor inhibition gave near-complete regressions (doi:10.1016/j.ccr.2011.04.008, PMID 21575859). No track; the draft pairs the combination trials with single-agent xenografts. The drug dosed was not a class member.",
+  "Earlier patient engagement result for the target: Yap 2011, MK-2206 first-in-human, pAKT S473 fell in all tumour biopsies (doi:10.1200/JCO.2011.35.5263, epub 2011-10-24). It predates both engagement openers.",
+  "Later prostate models run with ipatasertib, each a retrodiction after A.MARTIN (2016): Adelaiye-Ogala 2020, ipatasertib with enzalutamide in prostate models (PMID 32371590); Herberts 2020, AKT1-mutant patient-derived xenograft (PMID 32451180, named in the draft's judgement, no track).",
+  "Date sources the draft lacked: ASCO 2016 abstract 5017 for A.MARTIN (doi:10.1200/JCO.2016.34.15_suppl.5017) and the Roche release of 19 June 2020 for IPATential150 (https://www.roche.com/media/releases/med-cor-2020-06-19). Both years in the draft are right.",
+  "Not searched (web search budget exhausted, Firecrawl off): any later afuresertib phase 2 congress report or Laekna release, ipatasertib phase 1 congress abstracts from 2011-12, and a sponsor statement on stopping ipatasertib in prostate cancer."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement retrodiction: does a patient PD result from an allosteric pan-AKT inhibitor outside the class (MK-2206, 2011, mixed solid tumours) count as 'the same target and action', making every later AKT-inhibitor model opener a retrodiction scored retro?",
+  "Efficacy retrodiction: does perifosine, whose action on AKT is indirect, count as the same target and action? Its prostate phase 2 trials predate 2013 and would turn both ipatasertib efficacy tracks into retrodictions.",
+  "Co-primary rule in an unselected context: IPATential150 met rPFS only in PTEN loss and missed it in all patients. Does the class-level track of an 'Unselected' tile score same (as the authors call the trial) or follow the all-patients co-primary?",
+  "Is a model dosed with a drug of a neighbouring mechanism (a PI3K/mTOR inhibitor plus androgen-receptor blockade, Carver 2011) admissible as a sibling-drug track (product_in_model false) for the AKT-inhibitor combination trials, or is it outside the class?",
+  "Which tier is a congress abstract printed in a journal supplement with a DOI (ESMO 2021 599P; ASCO 2016 5017)? The tier list names it as a dating source but not as a status source.",
+  "The PTEN-null xenografts (class-level) are a subset of the PTEN/PIK3CA-split panel (patient-level) from the same paper. Are these two systems, or one system split across two model_ids because prediction_level must be constant per model_id?"
+ ]
+}

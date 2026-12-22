@@ -1,0 +1,254 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-anti-met-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 3 (quote); rule 5 (untested_reason)",
+   "note": "DOI resolves to Merchant 2013 (PMID 23882082). Quote is not in the abstract; PMC gave no full text. No trial abstract reports patient tumour phospho-MET, so untested stands. Jin 2008 showed tumour phospho-MET falling earlier.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 3 met: quote found verbatim in Merchant 2013 full text (PMC3740879). Untested with not_measured stands under rule 5."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mai 2014 (PMID 24258345, epub 2013-11-20); quote verbatim in abstract. Opener stands. Patient circulating HGF was already public (Penuel, epub 2013-03-27), so this model is a retrodiction; see entry 3."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2013,
+   "rule": "Retrodiction, engagement: a model first public after a patient result on the same target is scored against results public before it; contra when it did not reproduce them. One contra beats a same on the track.",
+   "note": "Yoh quote verbatim (full text). Penuel 2013 (doi:10.1158/1535-7163.MCT-13-0015) reported circulating HGF rising in onartuzumab patients before Mai, whose mice and monkeys showed no HGF change. Shed MET did match in 2014. Set retrodiction true.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Retrodiction rule: Penuel (epub March 2013, abstract read) showed patient HGF rising before Mai, whose animals showed no change. Draft entry set to contra, 2013, Penuel as source. Open: whether the 2014 shed-MET match is a fresh same."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Liu 2014 (PMID 25231402, epub 2014-09-17); quote verbatim in abstract. Yoh full text confirms patients had serum MET ectodomain measured, not tumour MET. Rosen 2017 seen as abstract only; tumour MET in patients not excluded."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Xiang 2013 (PMID 23894056, epub 2013-07-26); quote verbatim in abstract. Opener stands. The 2008 opening year rests on congress abstracts I could not open either."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "rule": "Retrodiction, dose: the same drug's own earlier patient result makes the model a retrodiction (retro, not same). Dating: earliest public date.",
+   "note": "Xin 2013 quote verbatim (abstract, epub 2013-08-07). The 15 μg/mL target is peer-reviewed only from July 2013, after patients were dosed at 15 mg/kg. Same holds only if the unread 2008 abstracts stated it; otherwise retro.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Dose retrodiction rule: Crossref lists the October 2008 posters (EJC Suppl 6(12):167, 170) on MetMAb nonclinical PK/PD translation, before any onartuzumab patient PK was public, so prospective. Abstract text and the 15 μg/mL figure remain unread."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Yoh 2016 full text (PMC5007274); quote verbatim. Opener stands; first-in-human NCT01287546 start 2010-04-13 confirmed on the registry."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Yoh full text; source states the comparison; troughs 87.1-251 vs 60 μg/mL. Yoh cites the threshold to an ASCO 2013 poster, which I could not open: year may be 2013, not 2016."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 3 (quote); checker step 4 (the system the class relied on)",
+   "note": "Quote is not in Merchant's abstract; full text not retrievable. Untested opener stands for this track, but the note is wrong that xenograft data were unpublished: Jin 2008 published onartuzumab xenograft efficacy before the trials.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 3 met: quote found verbatim in Merchant 2013 full text (PMC3740879). Untested stands; unpublished kept, since AACR 2008 abstract 1336 could not be read to show this xenograft was public earlier."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Spigel 2013 (PMID 24101053, epub 2013-10-07); quote verbatim in abstract. NCT00854308 results posted 2011-10-18 (registry checked), before Merchant, so retro. Co-primary handled as the authors call it; erlotinib named."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Spigel 2017 (PMID 27937096, epub 2016-12-12); quote verbatim in abstract; primary OS HR 1.27. Year 2014 confirmed: trade press dated 3 March 2014 reports the monitoring committee's stop. NCT01456325 has no posted results (checked)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Liu 2014 quote verbatim in abstract. Opener stands. Abstract names no xenograft lines, so whether any is a lung line is unverified."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction, efficacy: contra when it did not reproduce a patient result public before it, including a failure of another drug.",
+   "note": "Liu epub 2014-09-17 follows the March 2014 METLung stop, so contra fits. If an earlier congress abstract (2012-2013, not found) carried these data, only the positive Phase 2 preceded them and the status is retro. Drug field: see rule questions."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Camidge 2022 (PMID 35400584, epub 2022-03-17); quote verbatim in abstract; NCT01900652 results posted 2018-06-25 (checked). No control arm, ORR against historical control: put that in note. A 2016 congress abstract may predate 2018; not opened."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested_reason)",
+   "note": "Xiang quote verbatim (abstract). Untested stands, but monkey toxicology is partly public: Prell 2018 (doi:10.1093/toxsci/kfy141), pregnant cynomolgus, placental and fetal harm with no trial counterpart. Reason may be not_measured, not unpublished. Patient oedema confirmed in abstracts."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Fragment verbatim in Liu 2014 abstract. No other monkey finding is public; untested stands. Patient side confirmed from Yoh full text and the Rosen, Scagliotti and Camidge abstracts (no dose-limiting toxicities; oedema, hypoalbuminaemia)."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested_reason); cross-indication working rule (admission)",
+   "note": "Jin 2008 (PMID 18519697, print 2008-06-01); quote verbatim in abstract. Admitted: the Phase 2 NSCLC paper cites Jin (Spigel 2013, ref 15). No trial abstract reports tumour phospho-MET. The admission-rule-open line was added to the note on adjudication.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating (opener); cross-indication working rule (admission)",
+   "note": "Quote verbatim in Jin 2008 abstract. Opener at 2008 stands; no anti-MET patient result preceded it. Admission rests on Spigel 2013 citing Jin (Crossref reference list; citing sentence not read). The admission-rule-open line was added to the note on adjudication.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2010,
+   "rule": "Dating: the year is the earliest public date (congress abstract, press release) even when a later paper is the source.",
+   "note": "Spigel 2013 quote verbatim (abstract). Same, partial stands: prospective, co-primary as the authors call it, erlotinib named. Year is 2010: ESMO October 2010 (LBA15) and that week's press reported the MET-positive PFS benefit (HR 0.56).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Dating rule 6: earliest public date is ESMO October 2010 (LBA15). Status same undisputed; draft year changed from 2011 to 2010 and the confidence note names the source, which was not opened."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Spigel 2017 (PMID 27937096, epub 2016-12-12); quote verbatim in abstract; primary OS HR 1.27. Contra on a prospective track stands. Year 2014 rests on the earlier checker's trade-press confirmation of the March 2014 stop; not re-opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sano 2015 (PMID 25522765, epub 2014-12-18); quote verbatim in abstract. Opener stands. JO28638's paper cites Sano. The December 2013 trial start used as proxy year was not re-checked on the registry.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction, efficacy: contra when it did not reproduce a patient result public before it.",
+   "note": "Quote verbatim (abstract). Sano epub follows the March 2014 METLung stop, so contra fits; METLung's EGFR-mutant subgroup also ran against it (OS HR 4.68). An earlier congress abstract, not found, would make it retro. JO28638 inconclusive (quote verbatim).",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Jin 2008, Cancer Res 68:4360 (doi:10.1158/0008-5472.CAN-07-5960, PMID 18519697): onartuzumab (MetMAb) cut tumour phospho-MET and growth in KP4 and BxPC-3 pancreatic xenografts, public June 2008, before any patient result. It is a prospective engagement and efficacy system for onartuzumab with no track; the draft uses KP4 only for dose and says xenograft data were unpublished when NSCLC trials began.",
+  "Penuel 2013, Mol Cancer Ther 12:1122 (doi:10.1158/1535-7163.MCT-13-0015, PMID 23536720, epub 2013-03-27): circulating HGF rose after onartuzumab in the Phase 1 and the Phase 2 NSCLC trial. It is the patient side for the HGF half of the Mai 2014 serum-marker track, was public before Mai, and Mai's mice and monkeys showed no HGF change.",
+  "Prell 2018, Toxicol Sci 165:186 (doi:10.1093/toxsci/kfy141, PMID 29893934): pre- and postnatal toxicity study of onartuzumab in pregnant cynomolgus monkeys (placental infarcts, fetal and perinatal mortality). A public monkey toxicology source for the onartuzumab safety track; it postdates the patient data and names no harm the trials measured.",
+  "A registry results record for METLung appears to exist on the EU Clinical Trials Register (EudraCT 2011-002224-40, results page listed in search; not opened). It would fill registry_date for the Phase 3 entry, which ClinicalTrials.gov leaves empty.",
+  "Not found, searches exhausted: any press release or filing reporting a further failure beyond METLung; the 2008 EJC Supplement abstracts, the ASCO 2011 and 2013 abstracts and any 2016 congress abstract of the emibetuzumab Phase 2, which could move the dose years and the last efficacy year earlier.",
+  "Merchant et al., AACR 2008 abstract 1336 (Proc 99th AACR Annual Meeting, April 2008), 'Combination efficacy with MetMAb and erlotinib in a NSCLC tumor model', cited as reference 13 of the METLung rationale paper (Spigel 2012, doi:10.1016/j.cllc.2012.05.009); abstract not opened. A lung xenograft given onartuzumab with erlotinib was public in 2008, before any patient result: the combination system the NSCLC trials rested on has no prospective track, and if it is the NCI-H596 system, that track's 2013 retro entry would be a prospective same and its 'unpublished' opener is wrong. On adjudication the abstract still could not be read (aacrjournals.org refuses automated requests; it has no DOI on Crossref), so no track was added. Crossref also lists a second 2008 abstract of the combination, EJC Suppl 2008;6(12):175, poster 556 (Mark et al., October 2008), 'MetMAb significantly enhances anti-tumor activity of anti-VEGF and/or erlotinib in several animal tumor models' (doi:10.1016/s1359-6349(08)72490-x); title only, abstract not readable.",
+  "ESMO October 2010 late-breaking abstract LBA15 (Spigel; press coverage dated 2010-10-09 to 2010-10-11) is the earliest public date of the Phase 2 OAM4558g result (MET-positive PFS HR 0.56, P=.05). It predates the 2011 registry posting; efficacy 8 is dated 2010 on it and the confidence note of efficacy 2 names it.",
+  "Not found (web search budget exhausted, Crossref only): a congress abstract of the Sano PC-9/hHGF work earlier than its December 2014 epub. One dated before March 2014 would change efficacy 11 from contra to retro."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A serum-marker model published after one patient readout (HGF rose, 2013) and before another (shed MET rose, 2014) failed the first and matched the second. Is the track contra from its first-public year, or retro/same with source_calls_it partial?",
+  "A retrodiction follows both a positive Phase 2 (MET-positive co-primary, 2010) and a negative Phase 3 (2014) for the same target. Which governs: the latest, the highest-grade, or both (partial)? And does an entry scored on a sibling's trial carry the model's drug or the trial's drug in `drug`?",
+  "A model's exposure target first appears in public in the same clinical abstract or paper that reports the drug's patient PK (emibetuzumab's 60 μg/mL MKN45 threshold; possibly onartuzumab's 15 μg/mL). Is the dose entry prospective (same) or a retrodiction (retro)?",
+  "Merchant 2013 reports no body-weight loss in xenograft mice given a human-specific antibody that is not known to bind mouse MET. The brief says a tolerability statement is a scored safety prediction; does that hold when the species lacks the target epitope?",
+  "A xenograft of another tumour type (pancreatic KP4/BxPC-3, model_kind animal) is scored against this disease's trials. Does the cross-indication admission rule apply to it, and is the trial paper citing the model paper (citing sentence not read) enough of a tie, or must the source name it as the basis? The dose track already rests on KP4 by the sponsor's own statement.",
+  "A retrodiction modelling a subpopulation (EGFR-mutant, HGF-high) is scored against a failed trial in the tile's broader population (MET-positive by IHC, mostly EGFR wild-type), while the only trial in the model's own population is inconclusive. Is that contra, or untested (unsettled)?"
+ ]
+}

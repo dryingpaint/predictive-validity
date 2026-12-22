@@ -1,0 +1,355 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/ovarian-cancer-folr1-directed-depleters.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Reddy 2007 (PMID 17483358) resolves; quote verbatim in abstract. No PD readout carried to patients; untested/no_prediction stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review 761310 text, line 1529, verbatim. No PD marker in dosed patients found. AACR 2011 abstract 4576 confirms IMGN853 xenograft work public April 2011; a precursor conjugate was shown at EORTC 2010."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Schedule quote verbatim in Reddy 2007 abstract. LoRusso 2012 DOI in the note resolves (PMID 23032618); 'Constipation was the dose-limiting toxicity' verbatim. No human target stated."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review line 1759-1760 verbatim. No exposure target, HNSTD or margin language found in the review text; untested/no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review line 1593 verbatim. Review states no margin over the 6 mg/kg human dose; ocular harm counted in safety. NCT01609556 start 2012-06-28 confirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Reddy 2007 abstract. Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6: year is the earliest public date, congress abstract included",
+   "note": "Quote verbatim (PMID 24127448, epub 2013-10-14). PRECEDENT interim PFS was public at ASCO 2010 (LBA5012b, doi:10.1200/jco.2010.28.18_suppl.lba5012b, 2010-06-20), not 2011: year 2010. NCT00722592 has no results posted."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Release dated 2 May 2014; quoted sentence found (reader truncated its end). NCT01170650 terminated, 'DSMB decision', no results. An SGO 2015 abstract of PROCEED exists (doi:10.1016/j.ygyno.2015.01.010), unread: a higher-tier record, so 'never published' is wrong."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2011,
+   "rule": "DRAFTER_BRIEF retrodiction: an efficacy model result first public after a patient result for the same target is a retrodiction; reproduced is retro",
+   "note": "Ab 2015 quote verbatim (epub 2015-04-22). IMGN853 xenografts first public April 2011, after PRECEDENT's interim PFS benefit on the same target (ASCO, June 2010): a retrodiction that reproduced it."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim (PMID 33667670); registry results 2020-06-09 confirmed, both primaries as stated. Year 2019 holds on the ESMO 2019 abstract (doi:10.1093/annonc/mdz250); the 1 March 2019 release was not retrieved."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Reddy 2007 abstract. Opener of the receptor-dependence track."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. ASCO 2010 interim abstract carries no FR subgroup; ASCO 2011 abstract 5045 (2011-05-20) exists but its text was not retrievable, so the year may be 2011. Subgroup of an optional-scan subset (94 of 149)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "note": "Release confirmed (2 May 2014) but it names neither etarfolatide nor FR(100%). PROCEED's selected analysis population could not be sourced: registry eligibility is silent, the SGO 2015 abstract and SEC full-text search were unreachable."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Ab 2015 abstract; AACR 2011 abstract 3617 confirmed. Whether patient FR-dependence data (vintafolide etarfolatide studies) were public before April 2011, making this a retrodiction, was not established."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF efficacy: the primary endpoint governs unless a secondary is the pre-specified poc_gate; rule 5 untested_reason unsettled (inconclusive)",
+   "note": "Quote verbatim (PMID 28843653). The association is descriptive in 27 patients, untested, and not the cohort's primary endpoint, yet endpoint_role is 'primary'. Inconclusive patient result."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim; FRα-high primary (≥75% staining) confirmed in registry. Scored as authors call it. The scoring-method attribution was not read in full text; if Moore 2021 states it, checker rule 3 would make this untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim (PMID 28029313, epub 2016). Registry: start 2012-06-28, results 2021-02-17 confirmed. Whether a staining assay is a model system is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim (PMID 36716407); registry 2024-08-07 confirmed. The 30 November 2021 top-line release could not be retrieved; earliest date sourced is the SGO 2022 abstract (doi:10.1016/S0090-8258(22)01297-5), giving 2022."
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Both quotes verbatim (PMID 38055253); registry results 2024-08-01 confirmed. Year 2023 holds on the paper itself; the May 2023 top-line date was not retrieved."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Reddy quote verbatim; Herzog and LoRusso quotes verbatim. ASCO 2010 PRECEDENT abstract reports no difference between arms in total or serious adverse events, which favours same, but adverse events by term and vintafolide toxicology were not retrieved."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review line 2201 verbatim (fragment). Skin, marrow and corneal findings confirmed at lines 1589-1595 and 2203."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review lines 1609-1611 and 1620 verbatim; comparison stated. Monkeys also showed sciatic axon degeneration at 8 mg/kg and DM4 lung findings, so patients' neuropathy and pneumonitis are not contradicted silences."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim (PMID 30413525, epub 2018-11-09, print 2019). FDA review line 1622 confirms the rabbit studies followed patients' ocular events: retro stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6: year is the earliest date the comparison was public, congress abstract included; a paired comparison takes the later of its two sides",
+   "note": "Quote verbatim (PMID 24429878). The combination mice were public earlier: AACR 2011 abstract 2570 (doi:10.1158/1538-7445.AM2011-2570, 80% cures with DOXIL); Endocyte's S-1 of August 2010 already states it. Still after PRECEDENT (ASCO, June 2010): retro, year 2011.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Release of 2 May 2014 read on EDGAR; headline verbatim, PFS futility stated. Prospective miss stands. The note's 'four months after' is wrong: the mice were public by April 2011. SGO 2015 abstract still unread (Crossref has no text).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "rule": "DRAFTER_BRIEF retrodiction: a retrodiction is contra when it did not reproduce the patient results public before it, including a failure of another drug it did not reproduce",
+   "note": "Quote verbatim in abstract C170 (Crossref, December 2015 issue). PROCEED's futility with a folate-receptor conjugate plus PLD was public in May 2014; these mice show the PLD combination much better than PLD, so they do not reproduce that failure.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 18,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASCO 2019 abstract 5520 read through Crossref: quote verbatim, confirmed ORR 41% of 66. ImmunoGen release of 16 May 2018 read on EDGAR (bevacizumab cohort, ASCO 2018): year 2018 holds. Bevacizumab mice public 2015. Registry primary outcome not re-opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 19,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Naumann 2013 abstract (PMID 24127448). Opener; Endocyte's S-1 (August 2010) confirms patients were scanned with EC20 before treatment. NCT00507741 start date not re-opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 20,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6: year is the earliest date the comparison was public, sponsor filing included, even when a later paper is the higher-tier source",
+   "note": "Quote verbatim. The scan subgroup was public in Endocyte's S-1/A filed 2010-12-15 (https://www.sec.gov/Archives/edgar/data/1235007/000095012310113782/f56327a2sv1za.htm): 38 EC20(++) patients, PFS 24.0 v 6.6 weeks, HR 0.381. Year 2010, not 2013.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 21,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Release headline verbatim (EDGAR). Annual report filed 2014-03-05 read: 'The primary endpoint of the phase 3 PROCEED trial is PFS in the FR(100%) patient population only'. Scan-selected failure: contra stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6: year is the earliest date the comparison was public, congress abstract included; a paired comparison takes the later of its two sides",
+   "note": "Quote verbatim. AACR 2011 abstract 2570 already says 'no detectable increase in toxicity' for the combinations. PRECEDENT's adverse-event statement verbatim in the ASCO 2010 abstract (June 2010), same drug and partner: retro, year 2011.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract C170. No patient combination data before FORWARD II (ASCO 2017); opener untested stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASCO 2017 abstract 5553 read through Crossref (2017-05-20): quote verbatim, 46 patients, full doses reached. Model named no harm; matched only on tolerability, low confidence. Admissibility is the open rule question already listed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Vintafolide plus PLD in FR-positive xenografts (Reddy 2014, doi:10.1158/1078-0432.CCR-13-2423, PMID 24429878): the combination model. Public after PRECEDENT, so a retrodiction (retro), then contradicted by PROCEED in May 2014. It also states 'without significant increase in overall toxicity', a safety prediction. Named in a judgement but given no track.",
+  "PROCEED results abstract, SGO 2015 (Gynecol Oncol 2015, doi:10.1016/j.ygyno.2015.01.010): a tier 1 record of the trial the draft scores from a press release alone and calls never published. Text not retrieved here.",
+  "PRECEDENT interim analysis, ASCO 2010 (doi:10.1200/jco.2010.28.18_suppl.lba5012b): first public patient efficacy and safety result for the class; PRECEDENT ASCO 2011 abstract 5045 (doi:10.1200/jco.2011.29.15_suppl.5045).",
+  "Mirvetuximab combination xenograft models (AACR-NCI-EORTC 2015 abstract C170, doi:10.1158/1535-7163.TARG-15-C170) against the combination trials in patients: no track. Not read beyond the title.",
+  "Herzog 2016 gives etarfolatide status for PRECEDENT: 38 FR(100%), 36 FR(10-90%), 20 FR(0%) of 94 scanned, so 79% had any FR-positive lesion; bears on whether the unselected ITT result counts for an FR-positive context.",
+  "Earlier public record of the vintafolide combination mice: AACR 2011 abstract 2570 (doi:10.1158/1538-7445.AM2011-2570; EC145 with DOXIL, cisplatin, carboplatin, docetaxel, topotecan in FR-positive KB xenografts, 'no detectable increase in toxicity'). Endocyte S-1 of 2010-08-17 (https://www.sec.gov/Archives/edgar/data/1235007/000095012310078584/f56327orsv1.htm) says 'EC145 in combination with PLD was more effective than PLD alone in our preclinical studies' and gives that as the reason PLD was PRECEDENT's comparator. The track's model_first_use_year is 2011 at the latest, not 2014.",
+  "Endocyte S-1/A filed 2010-12-15 (https://www.sec.gov/Archives/edgar/data/1235007/000095012310113782/f56327a2sv1za.htm; also the prospectus of 2011-02-07) reports PRECEDENT's EC20(++) subgroup (HR 0.381, P = 0.018). It dates the scan subgroup to 2010 for efficacy 20 and for the same data on efficacy 7.",
+  "Vintafolide phase 2 lesion-level scan-versus-response analysis (NCT00507741; Morris 2014, Ann Oncol) and AACR 2012 abstract 3622 (doi:10.1158/1538-7445.AM2012-3622, 'Predicting response to EC145 therapy using ... 99mTc-EC20'): belong on the etarfolatide track; neither was read."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A system shared across drugs (FR-positive xenografts, first used 2007) opens a new track for a second drug in 2011, after the first drug's patient result. Is that opener a retrodiction (retro), or does the system's own first use decide?",
+  "A patient-level track (does receptor level pick responders): is it tested by a subgroup gradient in a trial's primary endpoint (PRECEDENT, Martin 2017), or only by a trial whose primary endpoint is in the selected patients (PROCEED, FORWARD I FRα-high)? The draft uses both.",
+  "FORWARD I's FRα-high primary missed (HR 0.69, P = 0.049) while the gradient agreed with the model: contra as the authors call the trial, or same with source_calls_it partial?",
+  "Is a selection assay on the patient's own tumour (FRα staining, PS2+ ≥75%) a model system at all? Its 'prediction' comes from earlier patient data, so every later trial is patients predicting patients.",
+  "An IND toxicology study run before first-in-human but first public (FDA review, 2022) after the same drug's patient harm was public (2016): prospective, or a retrodiction for safety?",
+  "A model that predicted the main harms correctly plus one harm that never appeared (monkey skin lesions): same with partial, or contra with magnitude opposite?",
+  "The 80% biomarker rule when the marker is measured in a subset by an imaging agent: PRECEDENT had 79% with any FR-positive lesion and 40% with all lesions positive among those scanned. Does its ITT result count for an FR-positive context?",
+  "Does a mouse 'well tolerated' statement for a single agent score against a trial that gave the drug with another cytotoxic, as efficacy allows with combination_with?"
+ ],
+ "not_verified": "Europe PMC, SEC EDGAR and web search were refused or exhausted. Not sourced: the FORWARD I (1 March 2019), SORAYA (30 November 2021) and MIRASOL (May 2023) top-line release dates; PROCEED's FR(100%) analysis population; the PRECEDENT adverse-event table; vintafolide toxicology. All papers read at abstract level; FDA review read from the bundle text."
+}

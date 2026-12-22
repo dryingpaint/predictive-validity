@@ -1,0 +1,549 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/asthma-tlr7-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT00999466 summary holds the quote; first posted 2009-10-21. Leaker 2019 full text: sputum samples 'too low to demonstrate statistical difference'. Untested stands; see rule question on challenge readouts."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT02833974 summary holds the quote; posted 2016-07-15, results 2019-05-15. Siddall 2020 full text: 'However, no treatment effect was observed' on allergic biomarkers. Untested stands under the same rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opened Tsitoura 2015 myself (PMID 26044169): quote verbatim in the abstract; MeSH lists Macaca fascicularis. ERS 2014 P4064 title confirmed in Crossref, body unread, so 2014 rests on a title."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Tsitoura's abstract (PMID 26044169). Retro holds: Greiff 2012 and Dudek 2007 (852A, PMID 18056192) showed interferon markers in patients before 2014. Side-by-side statement seen at abstract level only."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Siddall 2020 full text (PMC7652256) holds the quote; online 2020-11-09, registry results 2019-05-15, so 2019 is right. Fresh prospective entry after the retrodiction, as the rule allows."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Crossref confirms the DOI, title (the quote) and May 2010. Body unread by me as well. Leaker 2019 cites this abstract (ref 36) and Bell A5688 (rat, ref 35) for the model."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opened Greiff 2012 myself (PMC3487914, online 2012-06-22): quote verbatim. Biffen 2012 abstract (PMID 22122192, online 2011-11) supports lung dosing activating the IFN pathway for sibling antedrugs. See rule question on a retro opener."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same Crossref record as entry 6; title is the quote. Separate inhaled track is consistent with the per-route track rule."
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Delaney 2016 full text (PMC4769423, online 2016-02-23) holds the quote and sets animal IFN-pathway activation beside sputum CXCL10. Healthy volunteers count for engagement. Retro-opener rule question applies here too."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry quote verbatim. Leaker 2019 confirms 60 µg weekly for 8 weeks. No later asthma trial of AZD8848 exists in ClinicalTrials.gov, so nothing tested a challenge-chosen regimen."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry quote verbatim. A Phase 2 asthma efficacy trial of GSK2245035 (NCT03707678, posted 2018-10-16) was registered and withdrawn, which the draft does not mention; status unchanged."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Title-only source, confirmed in Crossref; the title itself states weekly dosing and prolonged control. Delaney 2016 full text confirms eight weekly rat doses with effect 26 days later."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Leaker quote verbatim (abstract and full text). Status holds as regimen reached. Year 2012 rests on an unread ATS abstract; model_src Delaney (2016) post-dates the year, the 2010 ATS abstracts are the model side then."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Delaney 2016 full text confirms the weekly inhaled study stopped after dose two and the 'efficacious and tolerable' sentence. No stated tolerability margin found in the rat data, so the table's untested row applies."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Tsitoura's abstract, opened by me. The predicted dose itself is in the paywalled full text, which I could not open either."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Tsitoura's abstract; abstract also says engagement at 20 ng and escalation stopped at 100 ng. The model's stated dose target was not read by drafter or me; low confidence is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry quote verbatim; Leaker quotes verbatim, including 'allergen challenge model in man'. Untested on the challenge's own track under either reading. Abstract says the effect was 'sustained at 4 weeks' but not clinically significant; note says not sustained."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry quote and Siddall quote verbatim; posterior probabilities 0.385 and 0.303 match the abstract. Untested on the challenge's own track under either reading of the rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Source and quotes check out. Status turns on a rule the brief does not settle: whether the bronchial challenge trial's primary endpoint in asthma patients is the patient result for the rodent track. Other reading: same, direction only.",
+   "rule": "DRAFTER_BRIEF efficacy ('the trial's primary endpoint', 'patients of the context's disease only') against 'What the model is' (allergen challenge listed as a model system)"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Delaney 2016 confirms inhaled AZD8848 reached healthy volunteers only; the registry lists no inhaled asthma-patient study. Untested holds whichever way the rule question goes."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry quote verbatim. Leaker full text: influenza-like symptoms 58% vs 24%. Untested on the challenge track is consistent with the draft's reading."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry quote verbatim; 95% vs 71% matches Siddall. CRS-related events were 5/22 vs 1/14. Not the only asthma exposure: NCT01607372 and NCT01788813 enrolled rhinitis patients with mild asthma. Status unchanged."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "note": "Quote verbatim in Tsitoura's abstract; MeSH carries No-Observed-Adverse-Effect Level, so a primate margin likely exists. Full text paywalled for me too; whether this is same or contra cannot be decided from the abstract."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Title confirmed in Crossref. Leaker's hypothesis sentence and 'Early murine studies' sentence are verbatim in its full text. Bell 2010 A5688 title ('negligible systemic activity') states the prediction in 2010."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Leaker quote verbatim; registry results posted 2016-01-26. Contra is supportable against 'negligible systemic activity' (Bell 2010) and Biffen's 'minimal induction of systemic IFN-α'. Abstract says adverse-event incidence was 'similar'; unresolved is the right label."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Title confirmed in Crossref; Delaney's 'antedrug design ... was successful' sentence and the 2 nM rat plasma figure are verbatim in its full text."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Delaney quote verbatim; NCT01818869 posted 2013-03-27, no results, so 2016 stands. Subjects are healthy volunteers; whether they can set a safety status is a rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT00770003 summary holds the quote; first posted 2008-10-09. Greiff 2012 full text confirms the lavage tryptase result. Leaker 2019 calls its sputum samples too few to show a difference, so unsettled stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT01607372 summary holds the quote; first posted 2012-05-30. Ellis 2017 abstract (PMID 28681506) confirms trends in nasal allergic biomarkers after challenge. Opener only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Siddall 2020 full text holds the quote and states the contrast with Ellis itself. Registry results (2019-05-15) list no type 2 biomarker outcome, so 2020 is right. Ellis's own signal was a trend, abstract only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Greiff 2012 full text holds the sentence, citing ATS 2010 abstracts (refs 19-22), bodies unread. Delaney 2016 Table 1 and text confirm EC50 4 nM and IC50 0.2-1.0 nM.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Greiff's abstract; the cell result predates the 2012 human IL-1Ra result, so same holds. The side-by-side statement is thin. Rule question 3 (852A interferon in patients, 2007) applies to this track's opener too.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 15,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "note": "Leaker quote verbatim. But the model had drug in the culture; the recall assay used patients' cells a week after dosing, no drug present. Leaker calls sputum data underpowered. Drop the entry; track stays same from 2012.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF 3: contra from a pairing whose trial source attributes the result to conditions the model never tested (should be untested)",
+   "adjudicated_status": "drop",
+   "adjudication_note": "CHECKER_BRIEF 3 / DRAFTER_BRIEF rule 5: culture had drug on the cells; the recall assay used patients' cells a week after dosing, no drug present. No admissible comparison, so no status change: entry dropped, track stays same from 2012."
+  },
+  {
+   "cell": "engagement",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Biggadike 2016 abstract (PMID 26861551; online 2016-02-10); full text not read by me either. Opener only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the abstract; full text unread. Retro holds: human target engagement for this drug (Tsitoura 2015; NCT01480271 posted 2011-11-28) and AZD8848's interferon markers (Greiff 2012) were public before February 2016.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 18,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Siddall quote verbatim in full text, which never mentions the cell data: a pairing. Null was flat despite IP-10 engagement, and registry results carry no biomarkers, so contra at 2020 is supportable. Low confidence is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 19,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Greiff 2012 full text holds the sentence after 'Ikeda et al. reported that'; reference is an ATS 2010 abstract I could not open. Leaker 2019 never mentions guinea pigs. Unsettled stands as on the other tracks.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry quote verbatim, posted 2008-10-09. Greiff 2012 confirms 60 µg weekly for five weeks and '30–100 μg produced consistent yet tolerable effects'. Opener only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Leaker quote verbatim; registry results 2016-01-26. Greiff stated the tolerable range before the asthma result. Asthma course was eight doses against five in rhinitis; adverse-event discontinuations were 15% versus 8%, which the note omits.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry quote verbatim, posted 2012-05-30. Ellis 2017 abstract confirms 93% cytokine-release events at 80 ng and 20 ng similar to placebo. Opener only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Siddall quote verbatim. Registry results (2019-05-15) carry dosing and adverse events but no IP-10 outcome, so 2019 rests on the tolerability half; the IP-10 magnitude statement was first public in 2020.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Same Greiff sentence as engagement 19. It states a weekly regimen and no dose. The abstract behind it was not opened by the searcher or me.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Leaker quote verbatim in its abstract. Same as regimen reached follows the precedent of dose 4 on the rodent track, which dates the same comparison 2012. The model side is one second-hand sentence with no dose; low confidence is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Bell 2018 abstract (PMID 29122671; online 2017-11-06, print 2018-01); full text unread. Opener only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Delaney quote verbatim in full text (online 2016-02-23), which never mentions monkeys. Retro holds: the drug's own human result predates Bell. The monkey margin did not reproduce it, so contra with blocked_by toxicity. Bell read as abstract.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Registry quote verbatim. Status turns on the open rule question: if the bronchial challenge primary endpoint counts, this track is same (Leaker: late response reduced at one week). Untested as drafted otherwise.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF efficacy ('the trial's primary endpoint', 'patients of the context's disease only') against 'What the model is' (allergen challenge listed as a model system)"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Registry quote verbatim. Same open rule question: if the bronchial challenge primary endpoint counts, this track is contra at 2019 (NCT02833974 missed it; Siddall states the contrast with rhinitis). Untested as drafted otherwise.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF efficacy ('the trial's primary endpoint', 'patients of the context's disease only') against 'What the model is' (allergen challenge listed as a model system)"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Greiff sentence verbatim. Same open rule question; other reading is same, direction only, by pairing with Leaker 2019.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF efficacy ('the trial's primary endpoint', 'patients of the context's disease only') against 'What the model is' (allergen challenge listed as a model system)"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Quote verbatim in the abstract; the title carries 'for the Treatment of Asthma'. Same open rule question; other reading is contra by pairing with NCT02833974.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF efficacy ('the trial's primary endpoint', 'patients of the context's disease only') against 'What the model is' (allergen challenge listed as a model system)"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": null,
+   "note": "Greiff sentence confirmed; underlying abstract unread. Same open rule question; other reading is same, direction only, on airway obstruction against the late asthmatic response.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF efficacy ('the trial's primary endpoint', 'patients of the context's disease only') against 'What the model is' (allergen challenge listed as a model system)"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry quote verbatim. Greiff 2012 full text: 35% flu-like symptoms at 60 µg against 6% on placebo, subsiding within 24 hours, no discontinuation for them. Opener only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Leaker quote verbatim; adverse events in the registry results of 2016-01-26. Flu-like symptoms 58% versus 24% in asthma against 35% versus 6% in rhinitis: the predicted harm appeared, within twofold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry quote verbatim. Ellis 2017 abstract confirms the 20 ng and 80 ng adverse-event figures and no nasal inflammation. Opener only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Siddall quote verbatim and states the comparison itself. Registry results (2019-05-15) list adverse events as an outcome and Ellis was public in 2017, so 2019 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Cross-indication track: nasal allergen challenge in allergic rhinitis is what the asthma studies were run on. Siddall 2020 (doi 10.1371/journal.pone.0240964) cites Ellis 2017's positive GSK2245035 nasal challenge as its basis and then failed the bronchial challenge; Leaker 2019 cites Greiff 2012 for AZD8848. No track.",
+  "Bell 2010, ATS abstract A5688 (Am J Respir Crit Care Med 181:A5688): AZD8848 in the Brown Norway rat ovalbumin model, 'negligible systemic activity and a prolonged period of control'. It is Leaker 2019's reference 35 for the rat data; the draft cites only the mouse abstract A5689.",
+  "NCT03707678: a Phase 2 safety and efficacy study of intranasal GSK2245035 in adults with allergic asthma, first posted 2018-10-16, withdrawn. The only planned clinical-endpoint asthma trial of the class; not mentioned in the draft.",
+  "GSK2245035 studies that enrolled rhinitis patients with mild asthma (NCT01607372, NCT01788813, follow-up NCT02446613): asthma-patient exposure before the 2016 challenge study, which the safety cell calls the only one.",
+  "Prior patient result for the target: 852A, a systemic TLR7 agonist, raised IFN-α, IL-1Ra and IP-10 in cancer patients (Dudek 2007, doi 10.1158/1078-0432.CCR-07-1443), before either animal track opened. Delaney 2016 says the same of oral or parenteral agonists.",
+  "Not searched: sponsor press releases or pipeline notices on the discontinuation of either drug (Firecrawl unavailable). ClinicalTrials.gov was searched for all trials of AZD8848, DSP-3025 and GSK2245035.",
+  "Edwards 2013 (J Immunol 190:2585, doi 10.4049/jimmunol.1200780): the peer-reviewed human PBMC IL-5 inhibition work that Delaney 2016 cites for its assay. The PBMC track for AZD8848 cites only Greiff's sentence and Delaney's Table 1.",
+  "Models check: Bell 2018 says TLR7 agonists suppress Th2 cytokines 'in a number of preclinical models of allergic airway inflammation' and Leaker 2019 names murine chronic asthma models; neither was searched beyond the tracks already drafted. The full texts of Bell 2018, Ellis 2017 and Biggadike 2016 stay unread."
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "Efficacy: can a human-challenge trial in the disease's own patients be both a model track and the patient result for an animal track? The brief lists allergen challenge as a model system, yet the efficacy rule asks only for a trial's primary endpoint in patients of the disease. NCT00999466 met its primary endpoint (late asthmatic response) and NCT02833974 missed it. If it counts, the rodent track for AZD8848 is same (direction only, 2012 or 2016) and GSK2245035's failure needs a rodent-class track with product_in_model false, scored contra at 2019. If it does not, all four efficacy entries stay untested, as drafted.",
+  "Engagement on a human-challenge track: the challenge's PD readouts are measured in the dosed patients themselves. Is a null on them (sputum eosinophils, Th2 cytokines) a contra, an untested, or outside the engagement question?",
+  "Retrodiction by a non-member drug given by another route: systemic TLR7 agonists raised interferon markers in patients by 2007 (Dudek 2007). By the letter ('a member drug or any other drug') the rodent track's 2010 interferon result is a retrodiction and should open with a retro entry before its prospective same at 2012 and 2016. The draft applied that rule to the primate track (retro at 2014) but not the rodent one.",
+  "Safety: can healthy volunteers set a safety status for a route no patient of the disease ever received (inhaled AZD8848, contra at 2016)? The brief admits healthy volunteers for engagement and dose and says only that patients of the tile's disease decide safety.",
+  "Safety import over time: rhinitis patients showed flu-like symptoms on intranasal AZD8848 in 2012, and asthma had no public patient safety data until 2016. Is the harm imported for 2012 to 2015 and replaced by the disease's own data in 2016, or does the later own-disease data cancel the import throughout?"
+ ]
+}

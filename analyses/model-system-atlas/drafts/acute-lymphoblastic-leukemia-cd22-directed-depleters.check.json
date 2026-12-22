@@ -1,0 +1,318 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/acute-lymphoblastic-leukemia-cd22-directed-depleters.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mussai 2010 (PMC7316383) read in full; quote in abstract. Assay reads blast killing only; no ALL trial report seen measuring occupancy or toxin delivery. Untested/not_measured stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wells 2017 ASH abstract read via Crossref; quote verbatim. Opener. A congress abstract is coded tier 1 (rule question)."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jain 2021 abstract read (Semantic Scholar); quote is its conclusion. Expansion and cytokine rise in 2 of 3 patients; counterpart to in-vitro cytokine secretion is loose. No 2017 retro entry here, unlike efficacy."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener for the ex-vivo assay; quote in abstract. Mussai full text confirms the concentration was set beside already-reported phase 1 plasma levels."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text states LC50 1-80 ng/ml 'well below' HA22 phase 1 plasma 311-586 ng/ml, citing Wayne 2009. The 2009 abstract text itself carries no PK figures; prior publicity rests on that citation. Epub 7 June 2010."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wells 2017 states mouse cell doses only; no human dose, exposure target or margin. Untested/no_prediction stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener; 24 of 35 samples sensitive and 11 resistant at 500 ng/ml confirmed in the abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wayne 2009 ASH abstract read via Crossref; quote verbatim, one CR of seven. Abstract (Nov 2009) precedes Mussai (June 2010), so retro/partial holds. Response was not the phase 1 primary endpoint (rule question)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shah 2020 read in full (PMC7485266): Simon stage 1 bar of 7 or fewer CRc of 33 confirmed; NCT02227108 results posted 2017-02-27. Contra stands, but prospective phase 1 reports of 2010-11 are unscored (see missing)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kinjyo 2017 read in full (PMC7501879), online 2017-04-27; quote verbatim. Retro stands. Cell-line xenografts and patient-derived xenografts share one model_id; arguably two systems."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Mueller 2018 abstract (OpenAlex), online 2018-02-05; quote verbatim. Retro/partial stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wells 2017 abstract; opener. Abstract confirms Daudi is a Burkitt line and B-ALL xenograft work was 'ongoing'."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Fry 2018 PubMed abstract, epub 2017-11-20; quote near-verbatim. Retro under the target rule holds on inotuzumab and the CD22 CAR's earlier reports even if ASH 2017 abstracts went online before 20 November."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jain 2020 abstract read via Crossref; quote verbatim, 2 of 5 CRi. Primary endpoint is safety/MTD, response secondary (rule question). Later reports (Oct 2025, EHA 2026 final phase 1) stay positive; press coverage only seen."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "rule": "Evidence rule 5 (untested_reason 'unpublished' only when the model's data are not public); rule 6 dating",
+   "note": "Bundle text reads 'Main target organs of toxicity were the heart...' (no 'in the study'). Monkey toxicology was NOT unpublished: Alderson 2009 (Clin Cancer Res, PMC2742326) reported the two-cycle cynomolgus study. Status untested as opener stands; reason and note are wrong.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Opener rule 6: both sides agree on untested. Not the track's latest entry, so rule 5 requires no untested_reason; Alderson 2009 (monkey toxicology public Feb 2009, confirmed) makes 'unpublished' and year 2007 wrong, a draft fix."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2009,
+   "rule": "Retrodiction: for dose and safety only the same drug's own earlier patient result makes a model one; evidence rule 6 (year = later of the two sides' earliest public dates); partial agreement is same + source_calls_it partial",
+   "note": "Wayne 2017 abstract quote verbatim; registry date confirmed. But cynomolgus findings (low albumin, renal tubular injury, anaemia) were public Feb 2009, before any moxetumomab patient result, so not a retrodiction. Pair Alderson 2009 with Wayne ASH Nov 2009.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is silence on the dose-limiting harm same+partial or contra? Stored same, source_calls_it partial: monkey data public Feb 2009 (Alderson) precede patients (Nov 2009), matching albumin and kidney harms but not capillary leak."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wells 2017 abstract reports activity only; TRAC knockout and RQR8 are design features, no safety result. Untested/no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Alderson 2009 full text (PMC2742326, online Feb 2009): quote verbatim; 12.5 µg/kg q2d x3 gave stable disease in JD38 mice. Opener with a stated window; untested stands."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Wayne 2009 ASH abstract (Nov 2009), quote verbatim. No earlier moxetumomab patient result, so prospective. 5-20 µg/kg tolerated (one patient each), capillary leak at 30, above the 12.5 floor: same holds, on thin numbers."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Jain 2023 ASH abstract via Crossref; quote verbatim. Opener; the assays are not described and state relative potency only, the DL2 start being the sponsor's reading of them."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim; the source states the comparison (2/3 at DL2 with P2 vs 3/6 at DL3 with P1). Assay preceded P2 dosing, so not retro for P2. Same rests on response at the lower dose; see rule questions."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Alderson 2009 full text: quote verbatim (Fig. 4D, day 66). JD38 subcutaneous Burkitt xenograft in NCr nude mice confirmed. Opener, 2009."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Wayne 2007 ASH abstract (16 Nov 2007) via Crossref; quote verbatim, transient activity in 17 of 21 on BL22. Precedes the Feb 2009 mouse paper, so retro under the target rule; year 2009 right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Wayne 2009 abstract; quote verbatim, 1 CR and 3 haematologic activity of 7. Public Nov 2009, after the model: prospective, same on direction. Phase 1 primary endpoint is safety (rule question already listed)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Shah 2020 abstract via Crossref; quote verbatim. Same pairing and 2017 registry date as efficacy 3, which was confirmed on full text. Contra stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Müller 2016 full text (PMC5050065; Crossref record created April 2016): quote verbatim. Blasts from eight phase 1 patients expanded in NSG mice. Opener; patient level is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim. Samples were taken before dosing but assayed after the donors' responses were known: retro, not same. Paper says two patients (#4, 5) did not correlate well, so partial is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Gouble 2017 AACR abstract via Crossref; quote verbatim. Model unnamed. Wells (Dec 2017, shared authors) shows only Daudi mice with B-ALL xenografts 'ongoing', so this may be the daudi-nsg-ucart22 system under a second model_id."
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Kantarjian 2016 PubMed abstract, epub 12 June 2016; quote is its conclusion. Inotuzumab phase 3 precedes the April 2017 mouse abstract: retro under the target rule, year 2017 right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Jain 2020 abstract via Crossref; quote verbatim, 2 of 5 CRi. The abstract cites only the Daudi work as its animal basis; pairing is the drafter's. Same on direction, as efficacy 8."
+  }
+ ],
+ "missing": [
+  "Cynomolgus two-cycle toxicology and pharmacokinetics of CAT-8015, published before first patient data: Alderson 2009, Clin Cancer Res 15:832, https://doi.org/10.1158/1078-0432.CCR-08-1456 (PMC2742326). It reports decreased albumin and total protein, anaemia and renal tubular apoptosis, and states 'the non-clinical data suggest that a therapeutic window for CAT-8015 in humans may be achievable'. Makes the safety track prospective and gives a dose track with a stated margin (margin_stated) to score against dose-limiting capillary leak at 30 mcg/kg and haemolytic uraemic syndrome at 50 mcg/kg x10 (Wayne 2017).",
+  "JD38 Burkitt lymphoma subcutaneous xenograft in NCr athymic mice dosed with CAT-8015 (member drug's own efficacy model, tumour regression at >=75 mcg/kg q48h x3): same Alderson 2009 paper. No track in the draft; a retrodiction under the target rule (BL22 paediatric ALL results were public in 2007).",
+  "Prospective phase 1 reports after the ex-vivo assay (June 2010) are not scored on the all-blast-stroma-exvivo-ha22 efficacy track: ASH 2010 'Complete Remissions in 3 of 12 Patients with Pediatric ALL During Phase I Testing of ... Moxetumomab Pasudotox', https://doi.org/10.1182/blood.v116.21.3246.3246, and ASH 2011, https://doi.org/10.1182/blood.v118.21.248.248 (titles seen via Crossref, abstracts not read). Under the single-arm rule these would put a 'same' entry between the 2010 retro and the 2017 contra; the draft lists NCT00659425 only under patient_trials.",
+  "Exposure-time xenograft work: Mueller et al., Clin Cancer Res 2016, 'Wide variability in the time required for immunotoxins to kill B lineage ALL cells' (found by web search, not opened; DOI not verified) reports that in-vitro exposure time predicted xenograft response and that continuous infusion beat bolus dosing in ALL xenografts; Mueller 2017 Oncotarget (article 16141) used KOPN-8 with a 7-day pump. A retrodictive model system for the bolus regimen's weak activity with no track; the draft mentions the exposure gap only in a judgement.",
+  "UCART22 later patient reports not read by the draft: EHA 2023 update, https://doi.org/10.1097/01.hs9.0000972520.32337.3f, and Cellectis releases of October 2025 and EHA 2026 (final phase 1; lower-than-expected responses with the first manufacturing process, higher with the second). Seen as press coverage only; no failure found that would change efficacy 8.",
+  "Xeno-GvHD mouse model for TRAC-knockout T cells (Cellectis platform; cited in Gouble 2017, https://doi.org/10.1158/1538-7445.AM2017-3763, as showing no alloreactivity; primary source likely Poirot 2015 Cancer Res, not opened). Patients on UCART22 had no GvHD (Jain 2020, https://doi.org/10.1182/blood-2020-138594). A safety prediction with a patient comparison and no track; considered and not added by the models pass.",
+  "Allometric scaling of mouse, rat and monkey pharmacokinetics of CAT-8015 (Alderson 2009, https://doi.org/10.1158/1078-0432.CCR-08-1456: human clearance about 42 mL/min, AUC about 0.13 hr*µg/mL at 5 µg/kg). A stated exposure prediction to score against the children's pharmacokinetics in Wayne 2017 (https://doi.org/10.1182/blood-2017-02-749101, full text not retrieved); no dose track."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Is an ASH congress abstract with a DOI tier 1 ('peer-reviewed paper with DOI or PMID')? Seven entries rest on one as src or model_src.",
+  "A phase 1 dose-escalation trial has safety/MTD as primary endpoint and response as secondary. Does the single-arm rule let efficacy be scored on response there (efficacy 2 and 8, coded endpoint_role 'primary'), or is the cell untested until a trial with a response primary endpoint reports?",
+  "When a retrodiction was scored against the first patients of a trial, do later reports of the same trial, public after the model, count as its first prospective prediction (here a 'same' in 2010-11 before the 2017 'contra')?",
+  "Safety, prospective model that named some harms patients then had (low albumin, kidney injury) but was silent on the dose-limiting one (capillary leak) in a species that could show it: 'same' with source_calls_it partial, or 'contra'?",
+  "For a model that is a retrodiction under the target rule, must the engagement cell carry its own retro entry before the first prospective one, as the efficacy cell does (daudi-nsg-ucart22 has it in efficacy only)?",
+  "Dose, a manufacturing-comparability assay for a product whose earlier version already had patient results (ucart22-p2-invitro-comparability): is the model a retrodiction because the same drug's patient result was public first, or prospective because it concerns the new process? And does 'more potent' count as a stated dose target when its only confirmation is the response rate at the lower dose?",
+  "Is the 'orthotopic ALL mouse model' of Gouble 2017 (AACR) a system separate from the Daudi mice of Wells 2017 (ASH)? Neither abstract settles it; if one system, orthotopic-all-mouse-ucart22 duplicates daudi-nsg-ucart22."
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/metachromatic-leukodystrophy-arsa-replacement-gene-therapy.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "lint_models": "After the models merge lint printed 1 finding: 'safety | entry 7: latest entry of its track is untested without untested_reason'. It comes from the earlier verdict on safety 7 (asa-ko-mouse-icv-rhasa, proposed untested): the draft entry has no untested_reason; no_prediction fits (the model never ran the trial's regimen). With the models-pass verdicts lint prints 4 findings: that one, plus engagement entry 7, dose entry 6 and safety entry 8. Those three are the openers of the tracks whose comparison is now proposed retro (engagement 8, dose 7, safety 9), which leaves each opener as the track's latest prospective entry. They clear when the adjudicator either rejects the retro proposal, or accepts it and the opener is marked retrodiction: true or given an untested_reason. No draft entry was edited by the checker.",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 15085191: DOI resolves to Biffi 2004 JCI; quote is a verbatim clause of the abstract. Opener, untested, correct."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 23845948 (epub 2013-07-11): quote verbatim. Enzyme activity in blood and CSF is the mouse readout; proximal tier fits. NCT01560182 has no posted results (API checked). No earlier congress date searched."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 15772092 (epub 2005-03-16): quote verbatim. Opener is right if HGT-1111 counts as the member; see rule question 1."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Unresolved whether IV HGT-1111 is the member (rule question 1). Otherwise holds: quote verbatim in PMC7818087; registry (2015-08-13) shows CSF sulfatide +24.6/-3.8/-4.3 %, p=0.11, urine positive in all.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: is intravenous HGT-1111 (Metazym) the member cebsulfase alfa? Dali 2021 and Wright 2018 (re-read) and the phase 2 protocol never equate it with HGT-1110. Drafter's status held; if not the member, untested, unsettled."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Sponsor's protocol names an IT-dosed MLD mouse and cynomolgus as its basis, not this ICV pump study; see missing and rule question 3."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (epub 2020-07-16). Registry results carry no sulfatide outcome, so 2020 stands unless a congress abstract predates it (not searched)."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Biffi 2004 abstract. Opener, untested, correct."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EPAR quote verbatim (2.6.5); CHMP's rejection of quantitative extrapolation also found. Margin comes from Capotondo 2007, another model_id (rule question 4). Earlier date for supranormal ARSA not verifiable from abstracts."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Matzner 2005 abstract. Opener."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Unresolved whether IV HGT-1111 is the member (rule question 1). Quote verbatim in PMC7818087. Target is the sponsor's U/kg reading of the mouse dose, unconverted (rule question 7); Matzner 2009 says CNS needed 50 mg/kg.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is intravenous HGT-1111 (Metazym) the member cebsulfase alfa? Dali 2021 and Wright 2018 (re-read) and the phase 2 protocol never equate it with HGT-1110. Drafter's status held; if not the member, untested, unsettled."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; no human dose stated, no_prediction fits this track. Wright 2018 (cynomolgus, dose scaled to brain weight) is a published IT dose model with no track; see missing."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Biffi 2004 abstract. 10.1172/JCI28873 resolves to Biffi 2006 (reversal in mice) via Crossref."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Registry primary is GMFM vs historical controls at 24 months; this is an interim statement on three children before that analysis. Direction matches; see rule question 5."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EPAR quote verbatim; 'symptomatic LI appears not effective' and 'could be overestimated' also found. Same with partial follows the status table (rule question 8). Patient_trials DOIs resolve."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Matzner 2005 abstract. Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Unresolved whether IV HGT-1111 is the member (rule question 1). Quote verbatim; mouse-vs-human sentence in full text; registry GMFM -2.36/-8.29/-10.90 %. Study stopped for lack of efficacy October 2010; earlier sponsor disclosure not searchable.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: is intravenous HGT-1111 (Metazym) the member cebsulfase alfa? Dali 2021 and Wright 2018 (re-read) and the phase 2 protocol never equate it with HGT-1110. Drafter's status held; if not the member, untested, unsettled."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Stroobants 2011 abstract. Opener. Whether an IV failure public before April 2011 makes this a retrodiction is rule question 2."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2023,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, including a sponsor press release, even when a later record is the higher-tier source of the status.",
+   "note": "Registry numbers confirmed (7.1 vs 9.4 %, p=0.585; posted 2024-06-06). Takeda disclosed the miss on its FY2023 Q1 call, 27 July 2023 (BioSpace 2023-07-28). Year 2023; status stays contra.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Evidence rule 6: Takeda disclosed the phase 2 miss on its 27 July 2023 earnings call, before the 2024 registry posting. Contra stands; draft year set to 2023."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 17845130: quote verbatim. Abstract says overexpression up to 15-fold; EPAR says up to 30-fold. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract, but it concerns integration clonality while model_src predicts overexpression safety. Sessa 2016 abstract confirms no product-related serious adverse event in nine children."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EPAR quote verbatim; mouse hepatocellular neoplasms (5 of 25, then 1 vs 1 under GLP) and anti-ARSA antibodies in 4 subjects found as described. FDA CBER review not opened."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Matzner 2005 abstract; it is a general promise, not a tolerability statement, as the draft says. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Unresolved whether IV HGT-1111 is the member (rule question 1). Quote verbatim; Matzner 2009 abstract has 'ERT was tolerated without side effects' (immunotolerant mice). Patients: 45 related infusion reactions, one severe hypersensitivity withdrawal (rule question 6).",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is intravenous HGT-1111 (Metazym) the member cebsulfase alfa? Dali 2021 and Wright 2018 (re-read) and the phase 2 protocol never equate it with HGT-1110. Drafter's status held; if not the member, untested, unsettled."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Stroobants 2011 abstract. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF safety: a model never run under the regimen or dose schedule the trial used made no prediction for it: untested.",
+   "note": "Quote verbatim; registry confirms antibody counts. Mouse had 4 weeks of continuous ventricular pump infusion; children had lumbar bolus every other week for 38 weeks. Wright 2018 IT-bolus toxicology is the fitting track.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Safety rule: a model never run under the trial's regimen made no prediction. Four-week ventricular pump infusion versus lumbar bolus every other week for 38 weeks. Untested, no_prediction."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PLoS One JATS read: quote verbatim, epub 2018-04-19, enzyme named HGT-1110. Opener, untested. A 2013 congress abstract by Dali, Wright and Crombez (doi:10.1016/j.ymgme.2012.11.062) may date the system earlier; text not obtainable.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "CHECKER_BRIEF 3: for engagement and efficacy a model first public after a patient result on the same target (member or not) is a retrodiction; a retrodiction scored same should be retro.",
+   "note": "Dali 2020 quote verbatim in abstract (PMID 32792226, epub 2020-07-16). Wright 2018 itself cites a Feb 2016 congress report of the intrathecal trial (doi:10.1016/j.ymgme.2015.12.231), so the mouse was first public after patient results; it reproduces them. Abstract text unread.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: Wright 2018 cites the Feb 2016 congress report of the intrathecal trial (title and citation only), so the mouse post-dates it and reproduces it. Open: run date versus public date; unread 2013 abstract could overturn."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Wright 2018 full text. Opener, untested. The paper states the no-adverse-effect level but no margin over the clinical dose; the 6.0 mg monkey dose was set from the 100 mg already given to children.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "CHECKER_BRIEF 3: a retrodiction scored same should be retro; for dose and safety the same drug's own earlier patient result makes a model first public afterwards a retrodiction. Also: a dose ceiling (margin_stated) where no model source stated the margin before the trial.",
+   "note": "Dali 2020 quote verbatim in abstract. Margin first public 2018-04-19, after the trial (2012 to 2017-01) and its Feb 2016 congress report; Wright sets the monkey dose from the clinical one. The 310 mg/kg comparison is the drafter's arithmetic.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule, dose: the same drug's patient report (Feb 2016 congress, cited by Wright 2018) precedes the monkey margin (April 2018). Open: run date versus public date; unread 2013 abstract (10.1016/j.ymgme.2012.11.062) could overturn."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Wright 2018 full text; eosinophil infiltrates and antibodies in all dosed monkeys also found. Opener, untested. Lumbar bolus every two weeks matches the phase 1/2 regimen.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "CHECKER_BRIEF 3: a retrodiction scored same should be retro; for dose and safety the same drug's own earlier patient result makes a model first public afterwards a retrodiction.",
+   "note": "Dali 2020 quote verbatim in abstract; registry (posted 2018-10-15) confirms antibodies: serum 10 of 24, CSF 6, none neutralising in CSF. The same drug's patient report (Feb 2016 congress, cited by Wright) predates the monkey paper; it reproduces it.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule, safety: the same drug's patient report (Feb 2016 congress, cited by Wright 2018) precedes the monkey paper, which reproduces it. Open: run date versus public date; unread 2013 abstract could overturn."
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 16732270: DOI resolves to Montini 2006, epub 2006-05-28; quote verbatim in abstract. Opener, untested. EPAR 2.5.3.2 describes this Cdkn2a-/- study with a GFP vector, so filed and not the product.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 23845948 (epub 2013-07-11): quote verbatim in abstract. Mouse assay (2006) precedes the first patient data, so prospective. Follow-up 7 to 21 months is short for insertional oncogenesis; direction matches.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EPAR pdftotext: quote verbatim; the tumour-prone mouse conclusion ('no considerable insertional transformation potential') found in 2.5.3.2. Regulator sets patient integration data beside the non-clinical package. The same sentence supports safety 3. Later follow-up not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Takeda FY2023 Q1 earnings call (27 July 2023): TAK-611 phase 2 'did not meet its primary and secondary endpoints', program likely discontinued. https://www.biospace.com/takeda-likely-to-drop-rare-genetic-disease-candidate-after-phase-ii-fail (tier 5; dates the intrathecal efficacy failure a year before the registry posting).",
+  "Intrathecally dosed models of the clinical rhASA have no track: Wright 2018, PLoS One, doi:10.1371/journal.pone.0195186 (immunotolerant MLD mice, LAMP-1 reduced in brain and spinal cord; juvenile cynomolgus PK at 6.0 mg = 100 mg/kg brain weight; repeated 18.6 mg doses with no rhASA-related toxicity). The NCT03771898 protocol (cdn.clinicaltrials.gov/large-docs/98/NCT03771898/Prot_000.pdf) names an IT-dosed MLD mouse and cynomolgus monkeys as its nonclinical basis. The draft's judgement that Shire's primate intrathecal toxicology is unpublished is wrong.",
+  "Matzner 2009 (doi:10.1038/mt.2008.305) is used only as the IV safety model source. Its dose statement (4 mg/kg cleared kidney and nerve but not CNS; 50 mg/kg needed for brain and spinal cord) is a stated target the IV dose track does not score, and its mice are an immunotolerant strain that shares model_id asa-ko-mouse-iv-rhasa with the 2005 conventional knockout.",
+  "NCT03771898 results (posted 2024-06-06) include CSF sulfatide change at week 106 as a secondary outcome: a later engagement datum for the intrathecal track that the draft does not record.",
+  "Not searched (web search budget exhausted): Shire's own disclosure that IV HGT-1111 was stopped for lack of efficacy (Dali 2021 says the extension was terminated for it and completed October 2010), any congress abstract preceding Dali 2020, and the FDA CBER Lenmeldy review. Biffi 2013 and Dali 2020 were read at abstract level only, as by the drafter.",
+  "Congress reports of the intrathecal phase 1/2 trial, public before Wright 2018 and Dali 2020 and not read (publisher refused, web search exhausted): Dali 2016, Mol Genet Metab 117:S38, doi:10.1016/j.ymgme.2015.12.231 (the report Wright 2018 cites as ref 17); Sevin 2017 update, doi:10.1016/j.ymgme.2016.11.314; Giugliani 2018 responder analysis, doi:10.1016/j.ymgme.2017.12.127. If any reports CSF sulfatide, the intrathecal engagement comparisons (engagement 6 and 8) date before 2020.",
+  "Dali, Wright, Crombez 2013, 'Development program for an intrathecally (IT) administered recombinant human arylsulfatase A in children with MLD', Mol Genet Metab 108:S32, doi:10.1016/j.ymgme.2012.11.062: not read. If it reports the intrathecal mouse or monkey data, those systems were public in 2013, before any intrathecal patient result, and the retro proposals for engagement 8, dose 7 and safety 9 would not hold for that earlier program.",
+  "Models pass, still open: the NCT03771898 protocol text (re-read, pdftotext) has no mention of HGT-1111, Metazym or an intravenous product, so the four intravenous entries stay unverified. Not checked: the identity of the enzyme in the Matzner 2005/2009 intravenous mouse studies, a 2010 Shire disclosure on stopping intravenous HGT-1111, and the FDA CBER Lenmeldy review memo."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Is IV HGT-1111 (Metazym) the member cebsulfase alfa? The NCT03771898 protocol gives INN/USAN cebsulfase alfa for SHP611 (HGT-1110, TAK-611) and never names HGT-1111; Dali 2021 calls both 'rhASA' without saying they are one substance. If it is not the member, the whole IV track (two entries in each cell) falls outside the class.",
+  "Does a patient result by one route make a model of another route a retrodiction for engagement and efficacy? The IV trial was stopped for lack of efficacy in October 2010, before the ICV mouse paper (April 2011), and arsa-cel's 2013 result precedes the IT-dosed mouse of Wright 2018. Read literally, the rule would score a mouse that showed benefit by a new route as contra for not reproducing the IV failure.",
+  "The safety rule sends a regimen the model never ran to untested. Does the same hold for engagement and efficacy when the model was a 4-week continuous ventricular infusion and the trial a lumbar bolus weekly or every other week, and no trial source attributes the failure to that difference?",
+  "Dose, gene therapy: the tolerability margin was stated by the transgenic and chimeric safety mice (a separate model_id) but is scored on the As2-/- HSPC track, whose own target is qualitative (overexpression) and whose numeric threshold the CHMP rejected. Which track carries the margin, and is a qualitative target enough for same?",
+  "Single-arm trial with a pre-specified primary (GMFM vs historical controls at 24 months): can an interim report on the first three children, before that analysis, score efficacy same in 2013, or does the track stay untested until the primary analysis is public?",
+  "A mouse made immunotolerant to the human enzyme was reported 'tolerated without side effects'; children had infusion reactions and one severe hypersensitivity withdrawal. Is that same with partial (the mouse could not show it), untested, or contra against a stated prediction?",
+  "A trial paper says its lowest human dose (50 U/kg) is 'the lowest dose at which a beneficial effect was observed in mice' but gives no conversion to the mouse papers' mg/kg. Is that the model's stated dose target (same when given) or the sponsor's own reading (untested)?",
+  "The 2004 mouse predicted prevention and the 2006 mouse reversal of overt disease; children treated before symptoms benefited and symptomatic late-infantile children did not. Same with partial on one track, as drafted, or a separate symptomatic-stage contra?",
+  "Retrodiction by public date or by run date? Wright 2018 says the nonclinical comparability studies (intrathecal mouse, monkey pharmacokinetics and toxicology) led to process B being used in patients in July 2015, so they were run before the first public patient report (Feb 2016) but published after it (April 2018), and the monkey dose was set from the dose already given to children. The models-pass verdicts follow public dates and propose retro."
+ ]
+}

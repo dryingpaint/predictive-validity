@@ -1,0 +1,189 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/psoriasis-egfr-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF, What the model is: for engagement, a model result first public after a patient result for the same target and action, from any drug, is a retrodiction, scored retro when it reproduced it",
+   "note": "Opener stands. HaCaT result went public 2017-12-27, after gefitinib was reported to suppress skin EGFR signalling in dosed cancer patients (PMID 11773160, title only read). Efficacy applies this rule; engagement should too.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Brief, What the model is: post-dating any drug's patient result makes a retrodiction, so the rule decides. Owed-entries rule: the 2015 opener stays untested; retro added as engagement 3 (2017, Albanell 2002)."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Tan 2018 abstract states no dose, exposure or margin. Liu 2019 full text takes 2.0% twice daily from its own patients and cites the animals for mechanism and skin distribution only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "DOI resolves to PMID 29276968, epub 2017-12-27, print Feb 2018. Quote verbatim in abstract. 2015 is a proxy from NCT02574091's start (2015-11-26), which the registry confirms."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Overbeck 2012 (PMID 23095682, epub 2012-10-20) quote verbatim. Earlier reports ran both ways, so partial fits. Fields do not match the patients: they took oral erlotinib and had psoriasis, yet route is topical, group other_disease."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the record's why-stopped text; primary is PASI 50 at week 8, 136 enrolled, no results. 2018 holds without version history: trial began 2017-11-29, last update posted 2018-11-14. Sponsor filings not searched."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "All six AUC values match the posted table; no analysis posted; results first posted 2024-09-19. Quote describes the measure, not the result. CD10367's target not confirmed: no ChEMBL record, searches unavailable."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener stands as untested. Its quote is the efficacy sentence; the skin-distribution claim in the note is not in Tan 2018's abstract and is known only through Liu 2019."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC6521334, citing Tan 2018 as ref 14; Cmax 0.214 ng/mL and grade 1-2 reactions confirmed; epub 2019-05-02. Rests on reading a skin-distribution finding as a safety prediction (rule question)."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ben-Bassat 1995 quote verbatim (PMID 7640880); Powell 1999 abstract gives the autophosphorylation readout. 1995 predates gefitinib skin data (2002), so prospective. No member trial measured skin EGFR; the gefitinib readout is a non-member drug's.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Varani 1998 quote verbatim (PMID 9769471): antibody on plaque skin from 6 of 24 donors. No EGFR-blocker patient result in psoriasis predates 1998, so prospective. Opener is a sibling agent's run; icotinib was never in this system.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Why-stopped text verbatim; no results posted, PASI 50 primary. A sponsor's statement of a miss scores like a press release (rule 2), as efficacy 3 does; tier 3 is doubtful. Varani 2005 post-dates 2004 case reports; cite Varani 1998.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ben-Bassat 1995 quote verbatim (PMID 7640880); abstract calls the tyrphostins 'novel leads for the therapy of psoriasis'. Prospective in 1995. Sibling agents; kept apart from HaCaT rightly (lesional patient cells against a normal-skin line).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Why-stopped text verbatim; Powell 1999 'strong candidate as an antipsoriatic agent' verbatim in abstract (PMID 10583160). Direction-only contra on a sponsor statement, as efficacy 3; registry cites no untested condition. Liu 2019's references hold no culture paper.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Trivin 2004 title verbatim (PMID 15370619, no abstract). Untested stands, but admission is not met: Liu 2019's reference list and the registry cite no case report, and Tan 2018's citing sentence is unread. See efficacy 10.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2018,
+   "rule": "Cross-indication working rule: admitted only when a citable source (trial paper, protocol or filing) cites the other indication's data as the basis; without one, CHECK marks its entries untested with untested_reason no_prediction. Also DRAFTER_BRIEF evidence rule 3 (no quote, untested) and efficacy/safety: a model never run under the trial's regimen made no prediction",
+   "note": "Admission rests on a reference list whose citing sentence is unread, in a preclinical paper; Liu 2019 and the registry cite no case report. Reports ran both ways, systemic drugs against a cream. Untested, no_prediction.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Cross-indication working rule: no trial paper, protocol or filing cites the case reports as the basis; Tan 2018's citing sentence is unread. Untested, no_prediction set on the draft entry. Admission rule question stays open."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Added on adjudication of engagement 1. Albanell 2002 quote verbatim in abstract (PMID 11773160, J Clin Oncol 2002-01-01); Tan 2018 epub 2017-12-27, so retro at 2017. Tan's abstract does not name the HaCaT marker.",
+   "checked_by": "ADJ_TASK"
+  }
+ ],
+ "missing": [
+  "Engagement, patient side from another EGFR inhibitor: gefitinib skin pharmacodynamics in dosed cancer patients (Albanell 2002, J Clin Oncol, PMID 11773160) predates the HaCaT result, making it a retrodiction with a skin readout to score against.",
+  "Efficacy retro entry, further earlier patient reports for the same target. Improvement: cetuximab (PMID 15370619, 2004; PMID 18769609, 2008), erlotinib (PMID 20123646, 2010), panitumumab (PMID 22565356, 2012; PMID 25834345, 2015). Worsening or induction: cetuximab (PMID 21332695, 2010; PMID 26994052, 2016), lapatinib (PMID 23396924, 2013). Titles only read.",
+  "Tan 2018 also ran a chick chorioallantoic membrane angiogenesis assay; it has no track and no patient counterpart was found.",
+  "Not searched: Betta Pharmaceuticals annual reports or exchange filings on the icotinib cream Phase 2 (NCT03222622), and any Galderma disclosure on CD10367. Web search budget was exhausted and the registry version history returned 403.",
+  "Models check: no further model system found. Still unread: Tan 2018 full text (closed access; no open copy on OpenAlex, citation contexts unavailable), so its sentence citing the cancer-patient case reports is unverified. Betta filings on NCT03222622 remain unsearched (web search budget exhausted)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement retrodiction: does a patient skin EGFR readout from another EGFR inhibitor, given orally to cancer patients, make a later keratinocyte-line result for the member drug a retrodiction scored retro, as the efficacy cell treats oral erlotinib case reports?",
+  "A retrodiction scored against a non-member drug by another route: do drug, route and population_group describe the member drug's track (icotinib, topical) or the patients compared (erlotinib, oral, psoriasis patients who also had lung cancer)? Is other_disease right when the patients had the tile's disease?",
+  "Is a registry record's why-stopped statement, with no results posted, a tier 3 source (registry results record), or does it need its own tier? The draft uses tier 3 with trial_unreported true.",
+  "Is the animal finding that skin concentration exceeds systemic concentration a safety prediction (the trial paper uses it to support safety), or a pharmacokinetic statement that names no harm and so gives no_prediction?",
+  "May a member drug with no public model of its own (CD10367) be scored contra on a sibling drug's models when formulation and regimen differ (solution once daily against cream twice daily), and when the registry posts point estimates with no statistical test?",
+  "Uncontrolled case reports that ran in both directions: are they patient results a retrodiction can reproduce (retro with partial), or is the record too unsettled to score?",
+  "Models check: is a registry why-stopped statement that the primary endpoint was missed, with no results posted, a scoreable patient result (as a sponsor press release is, tier 5 with trial_unreported true), or an unreported result that leaves every track paired with it untested (unsettled)? Efficacy 3, 6, 8 and 10 turn on it.",
+  "Models check: does a sponsor's preclinical paper listing another indication's patient reports in its references admit a cross_indication track, or must the trial paper, protocol or filing cite them as the basis, with the citing sentence read?",
+  "Models check: on a track whose member drug was never in the system (sibling agents only), does the opener sit at the sibling's first use (as the two culture tracks do, 1995 and 1998) or is there no opener (as the draft treats CD10367 on the rodent track)?"
+ ]
+}

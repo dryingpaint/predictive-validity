@@ -1,0 +1,204 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/attention-deficit-hyperactivity-disorder-slc6a2-3-4-triple-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 22298359 abstract (epub 2012-02-22) carries the quote; cell assays and rat microdialysis are also in the FDA review. Opener untested is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2016,
+   "rule": "Dating (rule 6): year is the earliest public date, congress abstract included; checker item 'a year later than the earliest public date'.",
+   "note": "Quote verbatim in PMC9912308 (epub 2022-12-14). Status same holds, but the paper cites an earlier human SPECT occupancy study of centanafadine (McKinney, ASCP, 30 May-3 June 2016; abstract not retrieved), so the comparison was public in 2016."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMID 22298359 abstract. FDA review puts every NOAEL below human exposure at the MRHD, so no margin was stated; Wigal 2020 shows doses came from Phase 2 titration. Untested, no_prediction holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMID 22298359 abstract. FDA review text has no 6-hydroxydopamine or other ADHD efficacy model, so model_filed false is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wilens 2008 (PMID 18554401, 2008-06-13) quote verbatim; NS2359 is a triple reuptake blocker. Contra follows the retrodiction rule; the drug 'class' track and the authors' low-dose caveat are rule questions."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2014,
+   "rule": "Efficacy, single-arm trial with no success bar: scored on its primary against the predicted direction; dating rule 6 (press release).",
+   "note": "Wigal 2020 quote verbatim; NCT02547428 results 2021-11-11. The single-arm Phase 2a result (ADHD-RS-IV fall of about 21 points) was public in Neurovance releases of 10 Jan and 8 May 2014, which the single-arm rule scores same."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2020,
+   "rule": "Dating (rule 6): sponsor press release is the earliest public date.",
+   "note": "Adler 2022 quotes verbatim (epub 2022-06-02); NCT03605680 results 2021-05-05, NCT03605836 2021-10-18. Otsuka announced both Phase 3 trials positive on 11 June 2020 (Business Wire), so the year is 2020."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener with sibling stand-in; NCT03324581 started 2017-11-09. No OPC-64005 preclinical source found by web search either. Proxy year accepted."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Registry API: results posted 2021-10-29; OPC-64005 vs placebo difference -6.61 (95% CI -11.6 to -1.60), p=0.0101; atomoxetine -7.42. Quote is the outcome title, not a sentence. Same, paired, low confidence stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the FDA multi-discipline review text (bundle). NCT01744808 started 2013-02, so the proxy opening year is reasonable."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both the patient quote and the nonclinical 'dose-limiting ... monitorable in humans' sentence are in the review. Same on appetite and weight loss holds; not-retrodiction follows the house-style FDA-review entries."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Controlled Substance Staff summary. The 2018 proxy year is unverifiable; the human abuse study NCT02144415 started 2014-05, so the rat work is probably 2014 or earlier."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; the review lists rat and human abuse studies together and recommends Schedule III. Subjects are recreational users, not ADHD patients; whether that decides the status is a rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the FDA review text (Study 405-201-00046, started 2021-03-09 per registry). Opener untested holds. 'No pediatric PK data yet' is loose: single-dose trial NCT04081363 (fixed 55 mg, 2019) preceded it but tested no model dose.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; review also calls the weight-based strategy acceptable. Doses were set before the multiple-dose pediatric PK (completed 2023, no registry results), so prospective: same, not retro. No earlier public comparison found; 2026 holds. within_2x rests on 'similar'.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the review's juvenile animal study summary (rats, postnatal day 21 to 62). Opener untested; 2019 is a proxy from the first pediatric trial start (NCT04081363, 2019-10-07), which the registry confirms.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; rat weight-gain figures and NOAEL sentence also in the review. NCT05428033 results posted 2026-12-14. Study predates the pediatric trials, so same not retro, as house style. Height slowing vs normal rat bone growth is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Controlled Substance Staff summary, as is the patient withdrawal sentence. FDA calls both rat studies invalid for exposure below human, so untested, no_prediction holds. 2018 proxy year is unverifiable.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Centanafadine SPECT transporter occupancy in healthy volunteers (McKinney et al., ASCP annual meeting, 30 May-3 June 2016, study NVI-EB-1020-104), cited in Matuskey 2023 (https://doi.org/10.1177/02698811221140008): NET occupancy similar to DAT and SERT, unlike the cell order. An earlier human comparison on the engagement track with no dated entry.",
+  "Neurovance Phase 2a releases, 10 January 2014 (interim) and 8 May 2014 (final, Society of Biological Psychiatry poster): https://www.news-medical.net/news/20140508/Neurovance-reports-positive-results-from-EB-1020-SR-phase-2a-pilot-study-in-adult-ADHD-patients.aspx . First public patient efficacy result for centanafadine.",
+  "Otsuka topline release for the two adult Phase 3 trials, 11 June 2020: https://www.businesswire.com/news/home/20200611005789/en",
+  "Otsuka topline release for the adolescent and child Phase 3 trials, 27 October 2023 (https://www.businesswire.com/news/home/20231027187786/en/): high dose met the primary in both, low dose did not in adolescents. No status change; belongs in patient_trials.",
+  "Rat physical-dependence studies in the FDA review (NDA 218145, Controlled Substance Staff summary): the review calls both invalid because exposures were below human ones, while dependence was assessed in people. A model run for the class with no track (would be untested).",
+  "SEP-225289 human DAT and SERT occupancy by PET (DeLorenzo 2011, https://doi.org/10.2967/jnumed.110.084525, epub 2011-06-16): a human occupancy result for another triple reuptake inhibitor public before the February 2012 cell data, the case the draft's engagement judgement left open.",
+  "Safety pharmacology studies (FDA review NDA 218145, Table 4 'Summary of Safety Pharmacology Studies With Centanafadine'; contents are an image, hERG is in the abbreviation list) against the thorough QT trial 405-201-00001 (no significant QTc prolongation; PMID 40424304) and the raised blood pressure and heart rate in patients: a model system set beside patient results in the same review, with no track. Table contents not read."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy: the 2012 rat result is scored contra as a retrodiction against NS2359 (not a member) on a separate drug 'class' track, so the centanafadine track can then be scored same. The brief keeps 'class' for systems tied to no drug, and says a failed model stays failed on its track. Does the contra sit on the centanafadine track, on a 'class' track, or nowhere?",
+  "Efficacy: Wilens 2008 tested one low dose of NS2359 and calls for other doses. Does the checker rule (a result the trial source attributes to conditions the model never tested is untested) override the retrodiction rule (a failure of another drug not reproduced is contra)?",
+  "Engagement: human occupancy for another triple reuptake inhibitor (SEP-225289, 2011) predates centanafadine's 2012 cell affinities. Does that make a drug's own affinity assay a retrodiction, and if so what would it be scored against?",
+  "Safety: the abuse prediction was confirmed in recreational stimulant users, while abuse-related events in the ADHD trials were low. Do the tile's own patients decide (untested, unsettled, or contra as a predicted harm that did not appear), or does a human abuse potential study count as healthy-volunteer evidence?",
+  "Safety: is drug hypersensitivity (rash, angioedema, anaphylaxis) a harm rat and dog toxicology could have shown, so that its silence is a miss?",
+  "Safety: toxicology run before the trials but first public (2026 review) after the patient harm was public (2016-2020). The brief's wording on public dates points to retrodiction; the house-style FDA-review entries are not marked so. Which governs?",
+  "Rule 3: a registry results record has no prose sentence. Is the primary outcome's title an acceptable quote when the numbers sit in note?",
+  "Safety (juvenile rat track): the rats showed reduced weight gain and no effect on bone growth, at exposures below the pediatric one; children lost weight against placebo and 15.6% of 6 to 12 year olds had a height z-score fall of at least 1 at week 88, uncontrolled. Is that same with partial, contra on the growth statement, or untested because the rats never reached the children's exposure (the ground on which the review rejects the rat dependence studies)?",
+  "Dose (pediatric model track): the model's doses were set in 2021 before the multiple-dose pediatric PK, but the model was first public in the 2026 review, after single-dose pediatric PK at a fixed 55 mg (NCT04081363) was posted on the registry (2023-01-13). Does that posting make the model a retrodiction, when it did not test the model's doses?"
+ ]
+}

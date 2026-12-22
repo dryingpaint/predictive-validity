@@ -1,0 +1,157 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/glioblastoma-tubulin-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 17575155 abstract has the quote; Grossmann 2012 abstract and Myrexis 10-K (FY2011) confirm vessel disruption in mouse xenografts only. No patient PD readout in either glioblastoma abstract. Phase 1 full text not read."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 19887548, epub 2009-11-03; quote verbatim in abstract. Opener for the lexibulin track; mice dosed orally, as the draft says."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC2938266 full text: quote verbatim; 5 falls and 2 rises of 11 (abstract's 7/11 counts both). Galbraith 2003 (PMID 12807936, epub 2003-06) shows CA4P K-trans falls in patients before Burns 2009, so retro stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kasibhatla, Sirisoma, Tsimberidou abstracts and the Myrexis FY2011 10-K state no animal-derived human exposure target or margin; glioblastoma dose was the Phase 1 MTD. Full texts not read, as for the drafter."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Burns 2009 abstract; IC50 10-100 nM confirmed as restated in Lickliter 2010 full text. Opener only."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF 3: dose `same` on a target the model system never stated; DRAFTER_BRIEF dose table row 1 (model stated no exposure target: untested)",
+   "note": "Quote verbatim (PMC2938266). The cell-line paper gives IC50s, not a human exposure target; the trial paper benchmarks total plasma Css against them afterwards, in non-glioblastoma patients with no brain level. Propose untested (no_prediction).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose rule: a target scores only on the model system that stated it. The cell-line paper gave IC50s, no human exposure target; the trial set Css against them afterwards. Untested, no_prediction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. No glioma or intracranial model for verubulin in PubMed (35 records), the registry references, or the 10-K, which cites only a mouse ovarian model and brain penetration."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2010,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date, congress abstract or SEC filing included); retrodiction rule for efficacy (model first public after a patient result on the same target, member or not)",
+   "note": "Quote verbatim; contra stands. Public earlier: Group 2 (n=25, median PFS 22 days) at SNO Nov 2010, Group 1 at ASCO June 2011, both in Myrexis 10-K Sept 2011. Retrodiction likely true: single-agent paclitaxel glioma Phase 2s from 1995.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: year is the earliest public date, so 2010 (SNO, refractory cohort); draft year changed. Contra either way under the retrodiction rule. RULE QUESTION: is paclitaxel, a stabiliser, the same target and action, making this a retrodiction?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Burns 2009 abstract. ClinicalTrials.gov NCT00650949: terminated ('Strategic'), 20 enrolled, primary completion 2011-06, no results, no references; no lexibulin glioma paper in PubMed. Untested/unsettled stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Tsimberidou 2010 abstract. Myrexis FY2011 10-K (first 200k characters) reports no animal toxicology, only human myocardial infarction 1.8% of 168. Untested/unpublished stands; Phase 1 full text unread."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC2938266, cited there to the unpublished 2009 Investigator's Brochure. Solid-tumour QTc and hypoxia not imported because glioblastoma has verubulin safety data; lexibulin's own glioblastoma trial is unreported. Untested/unsettled stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMID 29457976 (epub 2018-02-23); quote verbatim in PMC6637745 full text, mouse blocking n=3. Opener, untested stands. No human scan public before 2024."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF engagement (did the PD readout the model used move in dosed humans); evidence rule 5 (not_measured); rule 6 (earliest public date); retrodiction rule (never same)",
+   "note": "Quote verbatim in PMID 41679918 abstract. Volunteers are admissible, but the animal readout was blockable binding; humans had tracer dose, no blocking: uptake only, which the draft calls pharmacokinetics. Propose untested/not_measured. If scored: human uptake public 2024; 2018 model post-dates 2003 patient result, so retro.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Engagement rule: the model readout was blockable binding; volunteers got a tracer dose with no blocking, so only uptake was shown. Rule 5: untested, not_measured."
+  }
+ ],
+ "missing": [
+  "Earlier public record of the verubulin Phase 2 (NCT00892931): Myrexis Form 10-K for FY ended 30 June 2011 (https://www.sec.gov/Archives/edgar/data/1459450/000119312511246843/d227415d10k.htm) reports the bevacizumab-refractory cohort at SNO November 2010 (25 patients, median PFS 22 days, median OS 94 days) and the bevacizumab-naive cohort at ASCO June 2011 (2 of 31 partial responses, median PFS 1.8 months). The 10-K and BioCentury (10 Sept 2011, https://www.biocentury.com/article/33734) give the September 2011 suspension as a strategic decision; the word futility appears only in Chamberlain 2014.",
+  "Patient trial not in the draft: NCT01285414, verubulin with radiation and temozolomide in newly diagnosed glioblastoma (Phase 2, started 2010-12, no results posted); its continuation was the Phase 2b suspended in September 2011. Belongs in patient_trials.",
+  "Older tubulin binders in glioma that bear on the efficacy retrodiction flag (titles seen, results not read): single-agent paclitaxel in recurrent glioma, PMID 7636549 (1995), 8708723 (1996), 10847458 (2000), 11180089 (2001); vincristine only in combinations (PCV, PMID 1122488, 1975).",
+  "No missed model system found: no glioma, orthotopic or patient-derived model compared with patients for verubulin or lexibulin (PubMed, registry references, 10-K). Mahal 2014 (PMID 24678059) tests verubulin on endothelial cells and vessels after the trials and is not compared with patients.",
+  "Not verified: full texts of Kasibhatla 2007 and Tsimberidou 2010 (not in PMC); the SNO 2010 and ASCO 2011 abstracts themselves (read only as the 10-K restates them); the last 88k characters of the 10-K; Europe PMC refused and web search was exhausted after one query.",
+  "Earlier public human scan with [11C]MPC-6827 (bears on engagement entry 5's year): Damuka et al., 'PET imaging of microtubules in cognitively impaired and normal older adults', Alzheimers Dement 2024;20(Suppl):e095392 (congress abstract; reference 143 and Figure 4D of Damuka 2025, doi:10.1002/alz.70670, PMC12455249, full text read). Brain uptake in people was public in 2024, not 2026; no blocking study in humans is described there either. The abstract itself was not opened.",
+  "Baichwal 2011, SNO abstract ET-07 (logged in the models file, not entered in the draft): dose entry 1 is unchanged, so its verdict stands. If entered on the xenograft track's dose cell, the stated once-weekly regimen rationale was first public in November 2011, after verubulin's own weekly-schedule patient results (Tsimberidou 2010), so under the dose retrodiction rule it would be `retro`, not `same`; the mouse maximum tolerated dose is not a stated human margin. ET-07 not re-read here: the PMC3222964 record returned no body text.",
+  "No further model system found for the added track's question: no human blocking or displacement PET with unlabelled verubulin, and no PET in glioblastoma patients or tumour tissue (PubMed: 18 records for MPC-6827 and PET, titles read). Zanderigo 2026 full text (PMC13041619) is not yet released; abstract only."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose: is an in-vitro cytotoxic IC50 a model-stated exposure target when the model paper states no human target and the trial paper itself sets total plasma Css against it afterwards (comparison_stated true)? If it is, does plasma exposure in other-disease patients score for a brain tumour context where no brain level was measured?",
+  "Efficacy retrodiction: do decades-old glioma trials of other tubulin binders (single-agent paclitaxel, a stabiliser; vincristine inside PCV) count as 'a patient result for the same target and action' for the mechanism key tubulin|inhibitor, making every later tubulin xenograft a retrodiction? And does a non-glioma xenograft 'fail to reproduce' a glioma result it never modelled (contra) or stay outside the comparison?",
+  "Dating and status of a single-arm trial released cohort by cohort: one cohort's result was public in 2010 and the other in 2011, the sponsor then called the activity encouraging and stopped for strategic reasons, and the authors' call of futility came only in 2014. Is the year the first cohort's date (2010), the date both were out (2011), or the authors' call (2014), and with 2 of 31 partial responses and no bar set in advance is the pre-2014 status contra or same?",
+  "Safety import: tracks are per drug, but the import rule is per class. Lexibulin's animals showed no cardiovascular toxicity beyond mild bradycardia and its solid-tumour patients had grade 3 QTc prolongation; is that harm kept off the lexibulin track because another member drug (verubulin) has glioblastoma safety data?",
+  "Engagement by tracer: when the model readout is displaceable binding of the labelled drug and people received only a tracer mass dose with no blocking study, is brain uptake in healthy volunteers the readout 'moving in dosed humans' (same, partial), or is it pharmacokinetics with the readout not measured (untested)? And does an imaging system first public in 2018 become a retrodiction because patient perfusion results for the target existed from 2003, although no patient result for this readout existed?"
+ ]
+}

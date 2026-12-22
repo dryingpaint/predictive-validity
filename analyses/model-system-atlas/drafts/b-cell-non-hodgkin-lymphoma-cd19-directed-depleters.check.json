@@ -1,0 +1,148 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/b-cell-non-hodgkin-lymphoma-cd19-directed-depleters.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "engagement; rule 5 no_prediction",
+   "note": "Ho 2021 full text (PMC8027690): quote verbatim; mice read by BLI and survival only, CAR T kinetics reported in patients only. Supplement (Fig. S4) not read. untested/no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "dose table row 1",
+   "note": "Quote verbatim. Mice got 5E6 or 1E7 cells per mouse; no human dose, exposure target or margin derived. Huang 2020 gave 1.8-3E6/kg with no model attribution. untested/no_prediction holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "rule 6 opener, proxy allowed",
+   "note": "Opener. Quote verbatim; Ho 2021 epub 2021-03-13 (received 2020-11-15). 2019 is a proxy from NCT03840317 start 2019-01-02, which the registry confirms. No earlier congress abstract of the mouse data searched for."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "retrodiction: engagement/efficacy; single-arm rule; rule 6 later of two sides",
+   "note": "Huang 2020 quote verbatim (abstract); NCT03121625 confirmed in text. Mouse data public 2021 after it, so retro, year 2021. Confidence note is wrong that NCT02963038 has no paper: Ma 2019 (doi 10.1002/hon.2672) reports it, in ALL."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "rule 5 unpublished; 'What the model is' empty list vs untested",
+   "note": "NCT03497533 resolves; quote verbatim from brief summary; status unknown, last update 2019-09-06, no results. PubMed and one web search found no TriCAR-T-CD19 paper. Tier 3 names a record without results. Model existence unverifiable: see rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "rule 6 opener",
+   "note": "Opener. Quote verbatim in Ho 2021; Figure S4A not read. Proxy year 2019 as for efficacy."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "safety: tolerability statement is scored; mouse silence on CRS not a miss; retrodiction: dose/safety same drug",
+   "note": "Both quotes verbatim (Huang 2020; Ho 2021 'support the safety and efficacy'). Same sponsor's patient safety data public 2020 (and 2019 in ALL, Ma 2019), so retro. Safety uses 2 patients where efficacy used all 11: see rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "rule 6 opener",
+   "note": "Opener. Quote verbatim in Huang 2020 discussion. Proxy year 2019; assay date not stated in either paper."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "rule 1 comparison stated; rule 2 data not shown = low confidence; retrodiction: dose/safety same drug",
+   "note": "Quote verbatim; Huang 2020 itself sets the unpublished co-culture result beside patients ('We predict it will become a secure product'). Two patients, constructs differ in hinge too. Same holds only if 1904B is its own drug: see rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "rule 5 unpublished",
+   "note": "Same registry record and quote as efficacy 3, verified. No toxicology or adverse-event data public. untested/unpublished holds if the track is kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "rule 6 opener, proxy allowed; rule 2 data not shown = low confidence",
+   "note": "Opener. Quote verbatim in Huang 2020 discussion (PMC7575989). Proxy 2019 from NCT03840317 start; assay date unstated. Killing data shown in Ho 2021 Fig. 3E-F, where the 1904 construct is MND19.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "retrodiction: engagement/efficacy, any drug on the target; single-arm rule; rule 6 later of two sides",
+   "note": "Huang 2020 quote verbatim (abstract); P185, P189 CR at day 30 per table; Ma 2019 quote verbatim. Assay first public 2020, after CD19 CAR T lymphoma results: retro. Year 2020 holds only via Huang's data-not-shown statement; Ho 2021 is 2021.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Ma et al. 2019, Hematol Oncol, doi 10.1002/hon.2672 (PMID 31465532, epub 2019-09-15): the published result of NCT02963038, the member's registered trial, in 10 paediatric B-ALL patients (CR 8/10, grade >2 CRS 40%, neurotoxicity 30%). Its construct (Senl-B19: FMC63, CD28 transmembrane, 4-1BB, EF1 promoter) matches Huang 2020's CAR19. Another disease, so it sets no status here, but the draft's confidence_note and patient_trials entry say no paper exists, and it is the member's own patient safety result public before both safety models.",
+  "No efficacy track for the co-culture system: Huang 2020 states '1904B CAR T-cells can effectively kill tumors when co-cultured with tumor cells' beside the two responding 1904B patients, and Ho 2021 (doi 10.1016/j.omtm.2021.03.007) shows the killing data on Raji, NALM-6 and K562-CD19. It would be a retrodiction (retro), as every CD19 CAR T lymphoma result predates it.",
+  "Ho 2021's randomised B-ALL pilot (NCT03840317, MND19 vs EF1A19: milder fever and lower IFN-gamma on MND19) is the direct patient test of the co-culture cytokine prediction. Another disease, not importable because lymphoma patients were measured; worth naming in the safety 4 note.",
+  "Timmune registered two further trials of the same platform, NCT03720496 (CD19-TriCART in NHL) and NCT03910842 (CD19-TriCAR-T/SILK in children); neither was opened here. A 2022 Front Oncol paper on a sushi-IL15-PD1 CAR-NK92 line (PMID 35392221) may be the platform's only public preclinical work; affiliation and target not verified."
+ ],
+ "not_verified": [
+  "Europe PMC refused all four searches; PubMed E-utilities and one web search were used instead. No congress-abstract (ASH, EHA) search was run, so an earlier public date for the Raji mouse data or the lymphoma series cannot be excluded.",
+  "Ho 2021 supplement (Figures S4-S6) not read: whether mice had CAR T counts in blood, which would give engagement a readout, is unchecked.",
+  "Huang 2020 epub date within 2020 not established (PubMed gives 'Sep 2020' only)."
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "A member that is a sponsor's generic product ('autologous CD19-targeting CAR T cells') with successive constructs (Senl-B19/CAR19, then 1904A, 1904B): is each construct its own drug for the dose/safety retrodiction rule and for product_in_model? The draft counts all 11 patients (9 on CAR19) as the member's efficacy result, but only the 2 on 1904B for safety, and calls the co-culture prediction prospective because 1904B had no earlier patient data, although the member's CRS and neurotoxicity were public in 2019 (Ma 2019). If one drug, safety 4 is a retrodiction.",
+  "A model result and the patient result it is compared with first become public in the same paper, the model side as 'unpublished result' (safety 4): prospective `same`, or a retrodiction because the authors wrote the prediction with the patient outcome in hand?",
+  "A member with no public preclinical model and no reported trial (TriCAR-T-CD19): an `untested`/`unpublished` track with a placeholder model_kind, or no entry at all? The brief separates 'no model relied on' (empty) from 'model existed, nobody compared' (untested) but not 'unknown whether a model existed'. Related: is a registry record with no results a tier 3 source?",
+  "A mouse 'safe' statement whose only content is no GVHD and no deaths, for an autologous product whose patient harms (CRS, CRES, hypogammaglobulinaemia) the species cannot show: scored `retro` partial as drafted, or `untested`/`no_prediction` because nothing it stated has a patient counterpart?"
+ ]
+}

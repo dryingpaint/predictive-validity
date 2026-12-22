@@ -1,0 +1,190 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/allergic-disease-anti-allergen-fel-d-1-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Orengo 2018 full text (PMC5897525, DOI resolves, epub 12 Apr 2018). Opener; 2014 is the Phase 1b registration (NCT02127801 first posted 2014-05-01), a proxy."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Skin-prick wheal -52% at day 29 in the same paper as the mouse PCA; paired, both first public together. readout_tier 'direct' is arguable: a wheal is physiology downstream of degranulation."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Basophil and IgE-blocking spiking assays are in Orengo 2018; opener year is the same 2014 proxy."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Shamji 2021 full text (PMC8437124, NCT02127801): FAB reduction significant; basophil shift described as a trend at day 29, so 'partial' fits. Online 2021."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Mouse s.c. doses 0.125-2 mg/kg are in Orengo 2018 figure legends. The quote is about needing both antibodies, not dose; acceptable for an opener."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "rule": "DRAFTER_BRIEF retrodiction: for dose, the same drug's own patient result public earlier makes the model a retrodiction; one that reproduced the human data is `retro`, never `same`. CHECKER_BRIEF: `same` on a target the model system never stated.",
+   "note": "Orengo 2018 gives mouse doses in mg/kg only, no serum levels. The ~10 mg/L mouse target is first public in Kamal (Aug 2021), after 600 mg human PK (>75, ~11 mg/L) was public in Apr 2018.",
+   "proposed_status": "retro",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (dose): the mouse's 10 mg/L target was first public in 2021, after the same drug's human PK (2018); the 2018 mg/kg dose-response stated no target. It reproduced the human exposure, so retro, never same."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Opener on the mouse PCA track; quote is in Orengo 2018."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "TNSS AUC(0-1h) at day 8 is the pre-specified primary; NCT02127801 has no posted results. No disclosure before Apr 2018 found by web search. Paper says the clinical response validates the preclinical selection."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date (sponsor press release or SEC filing included), even when a later record is the higher-tier source of the status.",
+   "note": "Contra stands; registry quote is in limitationsAndCaveats, why stopped 'Lack of efficacy'. Futility stop was public in Regeneron 10-Q filed 2022-11-03 (https://www.sec.gov/Archives/edgar/data/872589/000180422022000031/regn-20220930.htm) and the 10-K of 2023-02-06, so the year is 2022.",
+   "proposed_year": 2022,
+   "adjudicated_status": "contra",
+   "adjudication_note": "Status undisputed: contra. Evidence rule 6: year is the earliest public date; the checker cites the sponsor's 10-Q of 2022-11-03 reporting the futility stop, so year 2022. Filing not re-opened by me (SEC refused the fetch)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Opener on the human-challenge track; quote is in Orengo 2018. 2014 is the registration proxy."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date (sponsor press release or SEC filing included), even when a later record is the higher-tier source of the status.",
+   "note": "Contra stands on the same registry record. Same dating error as efficacy 3: discontinuation for futility was in the 10-Q of 2022-11-03.",
+   "proposed_year": 2022,
+   "adjudicated_status": "contra",
+   "adjudication_note": "Status undisputed: contra. Evidence rule 6: a paired comparison dates from the earliest public patient result; the futility stop was in the sponsor's 10-Q of 2022-11-03, so year 2022. Filing not re-opened by me."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "'Well tolerated, with no anaphylaxis or evidence of hypersensitivity' is in Orengo 2018 discussion; scored as that system's safety statement."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": null,
+   "note": "Registry AE table matches: serious 2/222 placebo, 2/218 drug. confidence_note is wrong: Meniere's and GI complication were placebo; the drug-arm serious events were COVID-19 and asthma (1 each). Quote is a table transcription."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Orengo 2018 full text (PMC5897525): discussion proposes pre-testing each patient's IgE ex vivo to target therapy. Opener, untested/not_measured; patient level and 2018 fit. Quote names a basophil assay, not the IgE-binding assay run later.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Shamji 2021 full text (PMC8437124): quote in discussion; r = 0.48, P = 0.015 (Fig 2D, Pearson) vs day-8 TNSS, the primary. Assay public 2021, after the 2018 symptom results, so retro. Earlier congress abstract not searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Earlier disclosure of the Phase 3 futility stop: Regeneron 10-Q filed 2022-11-03 (https://www.sec.gov/Archives/edgar/data/872589/000180422022000031/regn-20220930.htm), Note 3: 'We have discontinued the Phase 3 study of REGN1908-1909, a multi-antibody therapy to Fel d 1, in cat allergy, due to futility'; repeated in the 10-K filed 2023-02-06 (https://www.sec.gov/Archives/edgar/data/872589/000180422023000008/regn-20221231.htm).",
+  "EU Clinical Trials Register results record for the Phase 3 (EudraCT 2021-002089-42, https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-002089-42/results): not cited; its posting date may predate 2024-06-11 for the safety entry. The page did not load for me, so its date is unverified.",
+  "No further model system found for this class (PubMed and web search: no lung or asthma mouse model, no organoid or regulator in-vitro basis). Pretreatment Fel d 1 IgE / cat dander IgE ratio tracked with symptom improvement (Shamji 2021, https://doi.org/10.1164/rccm.202011-4107OC) and has no track; see rule questions."
+ ],
+ "overall": "accept_with_corrections",
+ "not_verified": [
+  "Europe PMC refused (503); full texts read from NCBI PMC efetch instead.",
+  "de Blay 2022 (doi:10.1016/j.jaci.2022.06.025) not opened; PubMed metadata and NCT03838731 results (posted 2021-07-01, primary met) confirm the patient_trials row.",
+  "Sept 2025 conjunctival-challenge press release not opened at source; NCT06602726 is completed with no posted results. Trade press reports it as met.",
+  "EU CTR results posting date.",
+  "FDA source bundle not consulted: the antibodies are unapproved."
+ ],
+ "rule_questions": [
+  "Dose: the mouse dose-response (mg/kg) was public together with the first human PK, but the exposure target read from it (about 10 mg/L) was written down three years after that PK. Is the track `retro`, `same`, or `untested` (no target stated before the trial)?",
+  "A controlled allergen-challenge trial in patients is used twice: as the patient result that scores the mouse track `same` on efficacy, and as its own human_challenge model track that the home-exposure Phase 3 contradicts. May one study be both a patient result and a model?",
+  "Safety: can a single-dose patient study's 'well tolerated' statement be the model prediction for repeat dosing in the same patients, or is it earlier patient data with no model (empty cell, since no animal toxicology is public)?",
+  "Evidence rule 3 asks for a verbatim sentence; a registry adverse-event table has none. Does a transcribed table row count as a quote, or does the entry fall to `untested` (unsettled)?",
+  "The two members are only dosed as a fixed 1:1 cocktail. Is one track under freneslerbart with `combination_with: mevonlerbart` right, when `combination_with` is defined for a partner outside the class?",
+  "Is a serum biomarker that tracks with response (Fel d 1 IgE as a share of cat dander IgE) a patient-level model system needing its own track, or outside the atlas?"
+ ]
+}

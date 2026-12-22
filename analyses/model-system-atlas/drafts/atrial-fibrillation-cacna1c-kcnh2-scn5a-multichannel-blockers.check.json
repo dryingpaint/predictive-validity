@@ -1,0 +1,316 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/atrial-fibrillation-cacna1c-kcnh2-scn5a-multichannel-blockers.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Burashnikov 2010 (PMID 20386458) resolves; quote verbatim in abstract. Opener, untested. In PubMed from 2010-04-14; year 2010 holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Toivonen 2010 (PMID 20588189) quote verbatim; NCT00616629 results posted 2011-09-22, condition atrial flutter. Dog paper April 2010 precedes July 2010. An earlier congress report of the 2008 study was not searched."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bergenholm 2017 (PMID 28675424) quote verbatim; online July 2017, after Toivonen 2010 conduction slowing, so retro stands. Which human studies supplied the data is not in the abstract."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Matsumoto 2010 (PMID 19817929, epub 2009-10-08) quote verbatim. Dog readouts did not move; no trial measured atrial refractoriness under vanoxerine. Untested, no_prediction is defensible."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Burashnikov quote verbatim. Abstract states no human exposure target or margin; untested, no_prediction. Full text not read by me either."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Matsumoto quote verbatim; Cakulev 2011 (PMID 21615815) 84 ng/mL sentence verbatim. Opener, untested."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2013,
+   "rule": "Checker list: a dose ceiling (margin_stated) where no model source stated the margin before the trial; same on a target the model system never stated. DRAFTER_BRIEF dose: a target scores on the track of the model system that stated it.",
+   "note": "Dittrich quote verbatim, but the margin is prior human experience repeated in the dog paper, not a dog result, and the 84 ng/mL level was never checked in patients. COR-ART was public at AHA, November 2013.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose rule: a target scores on the track of the model that stated it. The margin quoted is earlier human experience, not a dog result; the dog's 84 ng/mL was never compared in patients. Untested, not_measured; year 2013."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Burashnikov quote verbatim (5 of 5 prevented, 7 of 8 terminated). Opener, untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ronaszeki 2011 (PMID 21561900, epub 2011-05-11) quote and 0/8/18/38/50% verbatim. NCT00915356 results 2012-02-01; registry lists conversion and QTcF dose-response as primaries. No earlier result disclosure found (one search)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Matsumoto quote verbatim; 19 of 22 episodes confirmed. Opener, untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "rule": "Checker list: a year later than the earliest public date (congress abstract, press release). DRAFTER_BRIEF evidence rule 6, dating.",
+   "note": "Dittrich 2015 (PMID 25684233) quote and rates verbatim; NCT01691313 results 2015-12-22, two primaries. Status same holds. COR-ART was presented at AHA on 2013-11-17 (ChanRx release 2013-11-12), so the year is 2013.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status undisputed. Rule 6: earliest public date governs; COR-ART was presented at AHA on 2013-11-17, so year 2013. Abstract text not opened; conversion was the primary result."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Carlsson 2009 (PMID 19528812) quote verbatim; dofetilide TdP 12/17 confirmed. Opener, untested."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ronaszeki quote verbatim: two TdP cases, one defibrillated. Rabbit predicted QT prolongation without TdP; contra with partial is supported. Same drug, same route (iv), AF patients."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Andersson 2010 (PMID 20233758, epub 2010-03-16) quote verbatim. Opener, untested."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ronaszeki quote verbatim. 'Low proarrhythmic potential' against TdP in 2 of 128 and a stopped programme: contra is a fair reading, a matter of degree as the drafter says."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Johnson 2012 (PMID 22080293) quote verbatim; epub 2011-11-11, after the patient TdP (2011-05-11), same drug, so retro stands. An earlier congress abstract of the dog work was not searched."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Matsumoto quote verbatim. Opener, untested. Lacerda 2010 wedge is a separate system folded into this note; see missing."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "rule": "Checker list: a year later than the earliest public date (congress abstract, press release). DRAFTER_BRIEF evidence rule 6, dating.",
+   "note": "Dittrich quote verbatim. Same with partial follows the partial-agreement rule (no VT; QTcF rose where the dog showed none). COR-ART was public at AHA on 2013-11-17, so the year is 2013.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Partial-agreement rule: no ventricular tachycardia as the dog implied, QTcF rose; same with partial. Rule 6 dates it 2013 (AHA). Whether QT prolongation alone is a harm stays the checker's open rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Piccini 2016 (PMID 27108936, epub 2016-04-19) quote verbatim; NCT02454283 terminated 'Cardiac safety finding', results 2016-10-17. Trade press reported the halt for unnamed safety signals in late 2015; torsades first named in 2016."
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Obejero-Paz 2015 (PMID 26616666, 2015-11-30) quote verbatim; abstract itself cites the dose-ranging trial, so comparison_stated and retro hold. I read the abstract only, not the full text."
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Piccini quote verbatim. Model paper (2015-11-30) preceded any report of the Phase 3 halt, so a fresh prospective entry is right; contra supported by TdP in 3 of 26."
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kitaguchi 2017 (PMID 28163191, epub 2017-02-03) quote verbatim. Retro by date; it reproduces QT prolongation only, as the drafter notes."
+  },
+  {
+   "cell": "safety",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hagiwara-Nagasawa (PMID 33074476, epub 2020-10-19, print March 2021) quote verbatim. Retro by date; dogs dosed iv, patients oral."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sicouri 2010 (PMID 20360353, epub 2010-04-01) quote verbatim in the abstract. Opener, untested, 2010 holds; public before the AZD1305 conversion trial (epub 2011-05-11). Its own system, apart from the perfused-atria track.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF efficacy: did the trial's primary endpoint respond as predicted; evidence rule 5, untested_reason not_measured (the model made a prediction, but no trial measured its readout).",
+   "note": "Ronaszeki 2011 (PMID 21561900) quote verbatim. The sleeve predicted suppression of AF triggers; the primary endpoint was conversion of established AF, and no trial measured triggers or had recurrence as primary. Untested, not_measured.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy rule: the primary endpoint must respond as predicted. The sleeve predicted trigger suppression; the trial's primary was conversion and none measured triggers or recurrence as primary. Rule 5: untested, not_measured."
+  },
+  {
+   "cell": "safety",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lacerda 2010 (PMID 19817928, epub 2009-10-08) quote verbatim in the abstract. Opener, untested, 2009 holds. Earlier vanoxerine human exposure (volunteers, cocaine dependence) was not searched: web search budget exhausted.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 14,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "rule": "Checker list: a year later than the earliest public date (congress abstract, press release). DRAFTER_BRIEF evidence rule 6, dating.",
+   "note": "Dittrich 2015 (PMID 25684233, epub 2015-02-12) quote verbatim. Contra holds: the wedge's readout was QT itself. Year 2013 to match safety 7 (AHA 2013-11-17); whether QTcF was shown there I could not verify, search budget exhausted.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Status undisputed: the wedge's readout was QT, which lengthened in patients. Rule 6 year 2013 only if QTcF was shown at AHA 2013, unverified; otherwise 2015 epub. Contra either way."
+  },
+  {
+   "cell": "safety",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Garcia 2025 (PMID 40863351, published 2025-07-26) quote verbatim in the abstract. Retro by date (torsades public 2016), never same. The chip is a separate platform from the multielectrode-array track. No earlier preprint searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 16,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2023,
+   "rule": "Checker list: a year later than the earliest public date (congress abstract). DRAFTER_BRIEF evidence rule 6, dating.",
+   "note": "Alvarez Baron 2025 full text read (PMC12719398): hERG IC50 6.7 nM against 81.5 nM for calcium current, 'not inconsistent with Piccini'. Retro holds. The paper says the work was a 2023 FDA Science Forum poster (page dated 2023-06-02), so year 2023.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: post-dates the 2016 torsades and reproduces it, so retro. Rule 6: the 2023 FDA Science Forum poster is the earliest public date, year 2023."
+  }
+ ],
+ "missing": [
+  "COR-ART first public report: AHA Scientific Sessions 2013-11-17, announced by ChanRx on 2013-11-12 (https://prnewswire.com/news-releases/chanrx-to-present-results-of-phase-iib-study-in-atrial-fibrillation-at-the-2013-american-heart-association-scientific-sessions-231559391.html); the release gives no numbers and I did not open the abstract itself. Moves the vanoxerine dose, efficacy and safety entries dated 2015 to 2013.",
+  "Canine ventricular wedge and Purkinje fibre with cloned-channel patch clamp (Lacerda 2010, doi:10.1111/j.1540-8167.2009.01623.x, epub 2009-10-08): its own system with its own safety prediction ('potentially effective and safe', no change in QT or transmural dispersion), public before any patient result. It has no track; the draft folds it into the pericarditis dog's note. Patients then showed QTcF prolongation (2013) and torsades (2016).",
+  "Canine pulmonary vein sleeve preparations for AZD1305 (Sicouri 2010, J Pharmacol Exp Ther, PMID 20360353, April 2010): an efficacy-side ex vivo model for a member drug with no track.",
+  "Human cardiac new approach methodologies for vanoxerine (Garcia 2025, J Cardiovasc Dev Dis, PMID 40863351, 'Nonclinical Human Cardiac New Approach Methodologies (NAMs) Predict Vanoxerine-Induced Proarrhythmic Potential'): a later retrodiction of the torsades with no track.",
+  "Toivonen 2010 (doi:10.1097/FJC.0b013e3181ed0859) reported 'no signs of proarrhythmia despite marked delay in ventricular repolarization' in atrial flutter patients given iv AZD1305: a possible 2010 intermediate entry on the rabbit track before the 2011 contra (see rule question 4).",
+  "RESTORE SR halt: trade press reported in late 2015 that Laguna stopped the Phase 3 for unnamed safety signals and closed (https://www.fiercebiotech.com/biotech/biotech-startup-laguna-pharma-goes-bust-on-a-fast-phiii-cardio-drug-flop, https://www.biopharmadive.com/news/laguna-pharma-calls-it-quits-after-phase-3-cvd-drug-flop/410433/). I could not open either page to read its date; the draft says this was not searched."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Retrodiction on engagement and efficacy turns on 'the same target and action, from a member drug or any other drug'. Do non-member multichannel antiarrhythmics count (amiodarone, dronedarone, or AstraZeneca's AZD7009, which converted AF in patients by January 2009: Geller 2009, PMID 19129422)? If so, both dog efficacy tracks and the AZD1305 dog engagement track are retrodictions, not prospective matches.",
+  "A model paper repeats a tolerability margin that comes from earlier human studies ('occurs at concentrations safe in humans'), not from the model. Is that margin_stated on the model's track, or no stated margin?",
+  "A model states 'no QT change' and patients show dose-dependent QTcF prolongation with no arrhythmia. Is QT prolongation itself a harm (contra), or is this same with partial? The draft scores the vanoxerine dog same/partial in 2015 but the AZD1305 rabbit, also half right, contra.",
+  "The import rule speaks of a harm seen in another disease's patients. Is the absence of a predicted-absent harm in a neighbouring disease (atrial flutter, 2010), before the tile's own disease had safety data, imported as a same entry?",
+  "A Phase 3 halt is reported for an unnamed 'cardiac safety finding' (late 2015) and the harm is first named in the paper (April 2016). Which date sets the year of the contra?",
+  "The same group's 2009 channel and wedge work (Lacerda) and its 2015 channel, stem-cell and simulation paper (Obejero-Paz) both call vanoxerine safe. One system first used in 2009 (prospective, then contra), or two systems with the 2015 one a retrodiction as drafted?"
+ ]
+}

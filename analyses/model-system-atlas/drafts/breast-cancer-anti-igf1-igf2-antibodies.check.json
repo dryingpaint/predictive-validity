@@ -1,0 +1,319 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/breast-cancer-anti-igf1-igf2-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "note": "A208 text read: rats 20/60/200 mg/kg weekly, plasma IGF bioactivity inhibited, total IGF-1 rose; quote verbatim in the 2014 abstract. Dusigitumab phase 1 patient PD (doi 10.1200/jco.2011.29.27_suppl.271, Sep 2011) predates A208 (Nov 2011): set retrodiction true.",
+   "proposed_status": "retro",
+   "proposed_year": 2011,
+   "rule": "DRAFTER_BRIEF retrodiction: for engagement, a model result first public after a patient result for the same target and action, from a member drug or any other, is a retrodiction; reproduced is retro",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (engagement: any drug, same target and action): dusigitumab phase 1 abstract, Sep 2011, read: 'Suppression of free IGF-1 and -2 was fully achieved' in patients, before A208 (Nov 2011), whose rats reproduced it."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC7188670; A208 holds both rat readouts. ASCO 2014 abstracts 2617/2622 read (OpenAlex): PK, safety and the 1000 mg weekly dose, no IGF bioactivity or total IGF-1, so the patient result is first public in 2020.",
+   "proposed_status": "same",
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6 (dating): year is the earliest date the comparison was public; a paired comparison exists only once both sides are public",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: status agreed. ASCO 2014 abstracts 2617 and 2622 report no IGF pharmacodynamics, so the comparison was first public with de Bono 2020; year 2020, as on engagement 8. First prospective entry after the retro opener."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC12593204; D1/D2 are breast cohorts. Registry results 2025-06-24 confirmed. Supplementary Figure S5 not read."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): a track opens at its own drug's first use in the model; year is the earliest public date, congress abstract included",
+   "note": "A208 (Nov 2011) already reports the RD-ES Ewing sarcoma xenograft with rapamycin, so the track opens 2011, not 2013. XENERA-1 'not assessed' sentence verbatim; untested stands.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: status agreed. A208 (Nov 2011) already shows the rapamycin xenograft, so the track opens 2011. Rule 5: not_measured stands, no member trial read tumour pathway markers."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gao abstract quote near-verbatim. Haluska 2014 full text has no tumour IGF-1R phosphorylation or FDG-PET in patients; registry free IGF-I 3.49 to 0.346 confirmed."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC5895608; epub 2018-01-25 confirmed. No member trial measured tumour receptor activation."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "A208 text read: rat doses 20/60/200 mg/kg weekly, no human dose, exposure target or margin stated. Untested, no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): a track opens at its own drug's first use in the model; year is the earliest public date, congress abstract included",
+   "note": "Same track as engagement 4: A208 shows the rapamycin xenograft in 2011. A208 says 'at tolerated doses' but states no human target; untested stands.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: status agreed, track opens 2011 with A208. Dose table row 1: 'at tolerated doses' names no exposure, regimen target or numeric margin, so untested, no_prediction."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gao abstract quote near-verbatim (en-dash); Haluska 2014 sets the biological dose on IGF suppression in patients, not on a model target."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; no exposure target or margin found in the full text."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2019,
+   "rule": "DRAFTER_BRIEF 'What the model is': post-dating alone makes a retrodiction; for dose the same drug's own earlier patient result counts; reproducing it is retro",
+   "note": "Model was fitted to xentuzumab's own phase 1 data, public from May 2014, after 1000 mg weekly was chosen: post-dating makes it a retrodiction that reproduced them. Quote verbatim in the abstract.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (dose: same drug's own earlier patient result): fitted to xentuzumab phase 1 data, public May 2014 with 1000 mg weekly already chosen; reproduced them. Open rule question: free IGF itself was unmeasured before."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Quote verbatim in PMC12593204. Direction only: the fall against the predicted 90% sits in Supplementary Figure S5, not reachable, so whether the stated target was reached is unverified."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): a track opens at its own drug's first use in the model; year is the earliest public date, congress abstract included",
+   "note": "A208 (Nov 2011): RD-ES xenograft, 'combination with rapamycin resulted in improved efficacy at tolerated doses'. Opener and model_first_use_year are 2011; the model is Ewing sarcoma.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: status agreed. A208 (Nov 2011) reports the RD-ES xenograft with rapamycin, so the opener and model_first_use_year are 2011, not 2013."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "SABCS abstract P6-21-01 read: PFS primary, HR 0.97 (0.57-1.65), stopped early; presented December 2018, so 2018 holds. Paper quote verbatim. model_first_use_year on this track should be 2011."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and HR 1.19 verbatim in PMC10258741; registry results 2022-09-29 confirmed. Paper cites mTOR-inhibitor xenografts as rationale: a pairing. model_first_use_year should be 2011."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gao abstract quote near-verbatim (en-dash); epub 2011-01-18."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Registry record read: PFS 12.65 v 11.33 months, HR 0.991 (0.689-1.429), p 0.86, posted 2018-08-28; EU register results posted 2020. Quote is assembled from the table. IGF-engineered tumours v unselected patients: see rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; no paclitaxel combination trial of a member found. Primary tumour growth unchanged in Py230, reduced in the second model."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the 2014 abstract. A208 does not state the absence of metabolic effects; that statement is first public December 2013. Opener at 2011 is a proxy."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC7811234; XENERA-1 sentence verbatim. SABCS 2018 abstract says only 'safety profile was comparable between arms', no hyperglycaemia, so 2021 holds."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2011,
+   "rule": "DRAFTER_BRIEF safety: a statement that the drug was well tolerated, even in an efficacy paper, is a safety prediction and is scored; evidence rule 6 for the year",
+   "note": "A208 (2011) states the rapamycin combination worked 'at tolerated doses': a tolerability statement, so no_prediction is wrong and the track opens 2011. A later patient comparison is missing.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: opener stays untested, dated 2011. Safety rule: A208's 'at tolerated doses' is a tolerability statement, so no_prediction does not apply; the patient comparison is safety entry 6."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gao abstract has no tolerability statement; registry adverse-event counts not re-read."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; no toxicity, tolerability or body-weight statement found in the full text."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF retrodiction: for engagement, a model result first public after a patient result for the same target and action, from a member drug or any other, is a retrodiction; reproduced is retro",
+   "note": "A208 quote verbatim (Crossref, Nov 2011). Dusigitumab phase 1 patient PD was public earlier: EORTC-NCI-AACR Nov 2010 3LB (doi 10.1016/s1359-6349(10)71962-5), ASCO Breast Sep 2011 (10.1200/jco.2011.29.27_suppl.271); titles only read. Set retrodiction true.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (engagement: any drug, same target and action): dusigitumab phase 1 abstract, Sep 2011, read: 'Suppression of free IGF-1 and -2 was fully achieved' in patients, before A208 (Nov 2011), which reproduced it."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC7188670; same holds as the first prospective comparison after a retro opener. de Bono cites A208 (ref 11) by name. ASCO 2014 abstracts 2617/2622 have no readable text, so 2020 v 2014 is unverified.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed abstract (PMID 22042792, epub 2011-10-31). No earlier patient efficacy result for IGF ligand neutralisation, so not a retrodiction. Mice got BMS-754807, not a member; product_in_model false is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Registry API read: phase 2 PFS primary, 12.65 v 11.33 months, HR 0.991 (0.689-1.429), p 0.86, posted 2018-08-28. Quote assembled from the table. Model dosed a receptor kinase inhibitor; contra rests on Haluska 2014 citing it.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Schmid 2021 quote verbatim (PMC7811234); neutropenia 28.6 v 15.9%, platelets decreased 18.6 v 4.3% in its table. SABCS abstract December 2018, so 2018 holds. A208 'at tolerated doses' verbatim. model_first_use_year should be 2011. Same/partial is the open rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Safety comparison on rapamycin-combination-xenografts: A208 (doi 10.1158/1535-7163.Targ-11-a208, 2011) says the combination was given 'at tolerated doses'; the SABCS 2018 abstract (doi 10.1158/1538-7445.SABCS18-P6-21-01) reports 'The safety profile was comparable between arms', while Schmid 2021 reports more neutropenia (28.6% v 15.9%) and low platelets (18.6% v 4.3%) and a monitoring committee's negative benefit-risk call.",
+  "Dusigitumab plus hormonal therapy preclinical model, the stated basis for the breast trial: Haluska 2014 (doi 10.1158/1078-0432.CCR-14-0114) says the phase 2 dose 'is supported by preclinical data indicating that complete IGF signaling blockade, but not IGF1R targeting alone, enhances the antitumor effects of hormonal therapy'. The cited model was not traced; it would be the track NCT01446159 (HR 0.991) scores, closer than the IGF-engineered tumours of Gao 2011.",
+  "Human serum ex vivo: A208 states BI 836845 'completely and potently inhibit[s] IGF bioactivity in human serum samples ex vivo', the same assay later read in dosed patients (de Bono 2020); no ex_vivo track.",
+  "Other member models without a breast patient comparison, for the record: MEDI-573 with mTOR inhibitors in sarcoma models (PMID 25193511); xentuzumab with enzalutamide in prostate models (PMID 32054790)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A mechanistic model fitted to the member drug's own phase 1 plasma data, published after the phase 2 dose was chosen, predicts a quantity (free IGF) no trial had measured. Is its opening entry a retrodiction (retro) because it post-dates the drug's patient results, or untested because the predicted quantity had no earlier patient measurement?",
+  "A dose target stated as a size (free IGF-I down at least 90%) and a patient source that reports only the direction of change: is that same with direction_only, or untested until the size is read?",
+  "'Improved efficacy at tolerated doses' in a nude-mouse xenograft abstract: is that a scoreable safety prediction for the combination, and if so how is it scored when the trial's overall adverse-event rates matched the control arm but neutropenia and low platelets were more frequent?",
+  "Tumours engineered to depend on IGF (Gao 2011) scored against a trial that did not select patients for IGF dependence: contra, or untested because the model made no prediction for unselected breast cancer?"
+ ],
+ "could_not_verify": [
+  "Full texts of Friedbichler 2014 and Gao 2011 not obtained; Yee 2025 Supplementary Figure S5 not read."
+ ]
+}

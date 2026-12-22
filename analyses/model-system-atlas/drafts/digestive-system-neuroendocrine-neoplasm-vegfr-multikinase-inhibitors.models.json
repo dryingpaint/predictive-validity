@@ -1,0 +1,88 @@
+{
+ "tile": "digestive-system-neuroendocrine-neoplasm-vegfr-multikinase-inhibitors",
+ "searched": [
+  "Draft tracks (5 model_ids), checker verdicts and 'missing' list, and the tile spec in tiles_two.json read",
+  "sources/manifest.csv grep anlotinib / famitinib / catequentinib / tile slug: 0 rows (no regulator review bundle for either member)",
+  "PubMed E-utilities: (anlotinib[tiab] OR famitinib[tiab]) AND (neuroendocrine[tiab] OR carcinoid[tiab]): 30 hits, all titles read; no trial report in gastroenteropancreatic neuroendocrine neoplasms, only case reports, lung and other-organ papers, reviews and the Liu 2018 assay paper",
+  "PubMed: (anlotinib OR famitinib) AND (insulinoma OR islet OR pancreatic neuroendocrine OR BON-1 OR QGP-1 OR gastroenteropancreatic OR GEP-NEN OR GEP-NET): 5 hits; no member drug run in a neuroendocrine cell line or animal model",
+  "PubMed: famitinib AND (xenograft OR organoid OR patient-derived OR pharmacokinetic model OR physiologically OR population pharmacokinetics OR toxicology OR rats OR dogs OR monkeys): 42 hits, all titles read",
+  "PubMed: anlotinib AND (organoid OR patient-derived xenograft OR PDX OR ex vivo) AND (predict* OR correlat* OR clinical response): 15 hits, all titles read; none in neuroendocrine neoplasms",
+  "PubMed: anlotinib AND (physiologically based OR PBPK OR population pharmacokinetic OR exposure-response OR preclinical pharmacokinetic OR interspecies): 5 hits",
+  "PubMed records read (abstracts): Zhong 2018 (29620050), Liu 2018 (29863414), Mu 2015 (26073526), Zhang 2024 case report (38385112), Grillo 2018 review (29769293), Chen 2023 (36937430); Zhong 2018 full text read at PMC6256268",
+  "ClinicalTrials.gov API: (anlotinib OR famitinib) AND neuroendocrine: 17 records; only NCT01994213 (famitinib, terminated, last update 2019-01-22, no results) and NCT03457844 (anlotinib G3, status unknown, last update 2018-09-11, no results) are in this disease; NCT04207463 (anlotinib + AK105 basket incl. neuroendocrine tumours) status unknown, no results",
+  "Crossref query.bibliographic: 'anlotinib gastroenteropancreatic neuroendocrine', 'famitinib neuroendocrine tumor phase II', 'anlotinib neuroendocrine neoplasm G3 phase II', 'anlotinib neuroendocrine carcinoma second-line phase 2': no trial report or congress abstract for either member in this disease",
+  "Crossref restricted to Journal of Clinical Oncology (ASCO abstracts) for 'famitinib neuroendocrine': no neuroendocrine abstract; the same restricted search for anlotinib and for Annals of Oncology (ESMO) and Neuroendocrinology was refused (rate limit), not retried",
+  "OpenAlex search 'anlotinib neuroendocrine' and 'famitinib neuroendocrine' (25 hits each) and a title search (anlotinib OR famitinib) AND (neuroendocrine OR NEN OR NET OR NEC OR carcinoid): 10 title hits, all case reports, lung, or a mixed-site retrospective series (doi:10.3971/j.issn.1000-8578.2021.21.0271, abstract read)",
+  "Europe PMC full-text search (member drug AND BON-1 / QGP-1 / RIP1-Tag2; member drug AND gastroenteropancreatic): refused, not retried",
+  "Not searched: CSCO abstract books, Chinese-language databases (CNKI, Wanfang), ChiCTR, web search; Grillo 2018 full text not opened"
+ ],
+ "added_models": [
+  {
+   "model_id": "rat-dog-pharmacokinetics-anlotinib",
+   "model": "Rats and beagle dogs given anlotinib for pharmacokinetics (with tissue distribution in tumour-bearing mice)",
+   "model_kind": "animal",
+   "model_first_use_year": 2018,
+   "prediction_level": "class",
+   "cells": {
+    "dose": [
+     {
+      "model_id": "rat-dog-pharmacokinetics-anlotinib",
+      "subjects": null,
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": 2018,
+      "print_year": 2018,
+      "registry_date": null,
+      "model_filed": null,
+      "product_in_model": true,
+      "model_kind": "animal",
+      "retrodiction": false,
+      "imported_from": null,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "population": "Advanced gastroenteropancreatic neuroendocrine tumour (famitinib) or grade 3 neoplasm (anlotinib), no biomarker selection",
+      "model_first_use_year": 2018,
+      "confidence": "low",
+      "confidence_note": "Full text read (PMC6256268; PMID 29620050, online 5 Apr 2018). The paper cites the phase 1 human pharmacokinetics and the 12 mg dose as already known, and says absolute bioavailability has not been measured in patients. Registry checked 2026-12-17: NCT03457844 (anlotinib, single arm, G3 gastroenteropancreatic neuroendocrine neoplasm, started Jan 2018) has status unknown and no results posted. No anlotinib pharmacokinetic data from neuroendocrine patients found in PubMed, Crossref or OpenAlex; ASCO, ESMO and CSCO abstract books could not be searched in full (Crossref and Europe PMC refused part-way).",
+      "judgement": "Added as anlotinib's counterpart to the famitinib pharmacokinetic model track. The animals gave a human bioavailability estimate that no human study has measured, and no exposure target, regimen or tolerability margin, so nothing is scored. The paper was published after the drug's own phase 1 human pharmacokinetics, so any later score on this track would be a retrodiction; the flag stays false because the lint allows it only on a scored entry. First-use year is the online publication year, a proxy.",
+      "year": 2018,
+      "status": "untested",
+      "model": "Rats and beagle dogs given anlotinib for pharmacokinetics (with tissue distribution in tumour-bearing mice)",
+      "note": "Rat and dog pharmacokinetics gave an estimated human oral bioavailability of 41-77% but no exposure target, regimen or tolerability margin.",
+      "short": "Animal PK, no human dose target",
+      "untested_reason": "no_prediction",
+      "src": "https://doi.org/10.1038/aps.2017.199",
+      "srcLabel": "Zhong 2018",
+      "quote": "Based on the interspecies differences in the in vitro metabolism (Figure 4), the human oral bioavailability of anlotinib was estimated at 41%–77%, which was higher than, or at least as high as, the dog oral bioavailability.",
+      "reason": "Model states no dose target",
+      "prediction_level": "class",
+      "drug": "catequentinib",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "blocked_by": null,
+      "margin_stated": null
+     }
+    ]
+   }
+  }
+ ],
+ "considered_not_added": [
+  "Any reported anlotinib or famitinib trial result in gastroenteropancreatic neuroendocrine neoplasms: none found in PubMed, Crossref, OpenAlex or ClinicalTrials.gov, so no draft track changes status",
+  "Zhongliu Fangzhi Yanjiu 2021 (doi:10.3971/j.issn.1000-8578.2021.21.0271): retrospective series of a PD-1 inhibitor plus anlotinib in 45 patients with neuroendocrine carcinoma (response rate 11.1%, median PFS 5.8 months); 51% lung and 18% oesophagus, 31% pancreas or rectum, so a mixed cohort mostly from another disease, not a trial, and no model is compared with it",
+  "Zhang 2024 case report (doi:10.3892/ol.2024.14271): one pancreatic neuroendocrine carcinoma patient on anlotinib; a single case, not a trial result, and no model is compared with it",
+  "Liu 2018 (doi:10.4155/bio-2017-0258): famitinib plasma assay applied to gastroenteropancreatic neuroendocrine tumour patients; the abstract gives no concentrations, and no model stated an exposure target to compare them with; it belongs in the famitinib dose track's confidence_note, not a new track",
+  "CNE-2 nasopharyngeal xenograft dosed with famitinib (Mu 2015, doi:10.3109/09553002.2015.1062574): a famitinib vessel-density readout one year before the draft's BGC-823 track; no patient comparison in any disease found, so not added",
+  "Neuroendocrine cell lines or animal models (BON-1, QGP-1, RIP1-Tag2, insulinoma) dosed with anlotinib or famitinib: none found",
+  "Patient-derived organoids or xenografts used to predict anlotinib response (thyroid, sarcoma, small cell lung cancer, oral and colorectal cancer papers): none in neuroendocrine neoplasms of the digestive system; efficacy is scored on this disease's patients only",
+  "Anlotinib physiologically based pharmacokinetic models (PMIDs 35289081, 39429896; titles only): built to predict drug-drug interactions, not a dose or exposure target",
+  "Anlotinib trough concentration and response in lung cancer (Chen 2023, doi:10.3389/fonc.2023.1146362) and population pharmacokinetics (PMID 37016894): patient data only, no model system",
+  "Hypothyroidism as a marker of famitinib efficacy in breast cancer (PMID 24939214): a patient biomarker in another disease, not a model",
+  "Famitinib human drug-interaction and food-effect studies in healthy subjects (PMIDs 36107220, 36087164, 36867007, 38053514): human pharmacokinetics with no model prediction to compare"
+ ]
+}

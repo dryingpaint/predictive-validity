@@ -1,0 +1,131 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/age-related-macular-degeneration-ccr3-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Takeda 2009 abstract (PMID 19525930, epub 14 Jun 2009) carries the quote. AKST4290-205 protocol (OCR) confirms eosinophil shape change is a human PD assay. Stewart 2022 morphology result not seen (abstract only)."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Takeda abstract. Protocol OCR page 16 carries the 'pharmacological assumption' sentence verbatim. Nagai 2015 full text (PMC4597271) states dose-dependence but no human exposure or regimen target. untested/no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Protocol PDF section 1.4 (OCR) reads as quoted; the sentence continues 'as the no observed adverse effect level for MT-0814 for both male and female animals' then is redacted. 2018 is a proxy opener; trial started 2019-02-25."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry whyStopped is the quote; results posted 2021-04-20; serious hepatic events 2/5 high dose, 0/5 low, 0/3 placebo. Year holds as the protocol was posted then. Registry version history refused (403), so termination posting date unseen. Margin is redacted: see rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Takeda abstract carries the quote; AKST4290-205 protocol cites Takeda 2009 for the rationale (OCR page 15). No member-drug CNV data found in a web search."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Stewart 2022 abstract carries the quote and +7.0 (2.2-11.7); NCT03558061 primary 7.0, n=29, posted 2020-08-28. 2018 rests on a BioWorld headline dated 18 Dec 2018; release text not opened. Single-arm rule gives same. PHTHALO-205 should be its own entry: see missing."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT03869684: terminated for safety, primary BCVA change 0.4 / 0.3 / 0.1 letters (n=3/5/5) as the draft says. Dose-table row for a drug stopped by toxicity gives efficacy untested. Whether MT-0814 relied on mouse CNV is not public."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Takeda abstract; the claim is for intraocular blockade. Nagai 2015 full text has no tolerability or toxicity statement for systemic dosing. Wang 2016 abstract and registry serious-event counts (0/30, 0/26; 3/36, 3/35, 0/36) match."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Same protocol sentence as dose entry 2, read by OCR. Animal findings are redacted, so no named harm is checkable; untested/unpublished holds if the liver harm stays counted under dose."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "NCT04331730 API: results posted 2022-10-26, 10.4/6.7/13.7 letters (n=36/35/36), no analyses. Quote verbatim in SAP 13.1; control comparison descriptive. Nagai abstract states additive effect. No test or failure statement public: untested/unsettled holds, pending rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Li 2011 abstract (PMID 21358803, PLoS One 15 Feb 2011) carries the quote; rats and mice, SB328437 or CCR3 antibody. Precedes any CCR3 patient result in AMD, so prospective. A distinct system from laser CNV; opener untested holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Stewart 2022 abstract carries the quote and +7.0 (2.2-11.7); single arm, NCT03558061 posted 2020-08-28. Model (2011) predates it, so not retro. 2018 rests on BioCentury's report of the 17 Dec 2018 release; release text unopened. Contra extends the single-arm rule."
+  }
+ ],
+ "missing": [
+  "Efficacy, lazucirnon, 2022: PHTHALO-205 (NCT04331730, results posted 2022-10-26; EudraCT 2019-002738-36) is a randomized, placebo-controlled combination trial with aflibercept and is held only in patient_trials. Under the combination rule it is scored on its primary endpoint with combination_with 'aflibercept': week-36 BCVA gain 10.4 (800 mg/day, n=36) and 6.7 (1600 mg/day, n=35) vs 13.7 letters on placebo + aflibercept (n=36), no statistical analysis posted. Model side Nagai 2015 (doi 10.1016/j.ajpath.2015.04.029) stated additive CNV reduction for a CCR3 antagonist with anti-VEGFR2 antibody. Proposed: a 2022 entry on the laser-CNV lazucirnon track, status contra (or untested/unsettled, see rule question 1), which would change the cell's latest status from same.",
+  "No further model system compared with patients was found: no public CNV data for lazucirnon or MT-0814 (one web search; Europe PMC refused the query), and no sponsor statement or paper on PHTHALO-205 beyond the two registries."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A randomized combination trial that posts no statistical test on its primary and calls itself not powered, in which the member-drug arms gained numerically fewer letters than the partner alone and also received the partner on a different schedule (loading then as-needed vs fixed): contra under the combination rule, or untested/unsettled?",
+  "Does a protocol sentence that calls risk low 'based on' a NOAEL whose value, species and target organs are redacted count as a stated margin (margin_stated true), so that a safety termination scores dose contra with blocked_by toxicity?",
+  "When a model's toxicology is redacted, so it is unknown whether the harm that stopped the trial was predicted, is that harm counted under dose (misplaced margin) or safety (not predicted)?",
+  "A member drug never publicly dosed in the disease model, with its pharmacology redacted (MT-0814): does it get a track on the class's model opened at the system's first use (2009), or is its efficacy cell left without a track?",
+  "Single-arm rule, mirror case: a model that predicted no effect (Matrigel CNV, Li 2011) against an uncontrolled 6-week gain of 7.0 letters. The rule names only 'a response where the model predicted one is same; none is contra'; is a response where the model predicted none contra, or untested/unsettled? The refractory single-arm trial (NCT03558074, +2.0 letters, n=25) and the add-on trial agree with the null model in direction."
+ ]
+}

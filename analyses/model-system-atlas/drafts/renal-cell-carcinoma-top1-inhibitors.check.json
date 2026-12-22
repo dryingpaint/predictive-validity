@@ -1,0 +1,140 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/renal-cell-carcinoma-top1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2004,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first use in the model",
+   "note": "Schluep 2005 abstract (PMID 16133526, online 2005-08-26) read; quote verbatim. The conjugate's first xenograft use is Cheng 2004 (doi:10.1021/mp049966y, LS174T), so the system's first-use year and this opener are 2004."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Eliasof 2013 abstract only (PMID 23980155, online 2013-08-26); quote verbatim. Retro holds: xenograft target data follow earlier human TOP1 results. Patients were gastric and other tumours, none renal: rule question 1."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Schluep 2005 abstract; quote verbatim. Rat plasma kinetics are first reported here, so 2005 is right for this system."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Dose table row 1 (model stated no exposure, occupancy or regimen target, nor a margin: untested); CHECKER_BRIEF: `same` on a target the model system never stated",
+   "note": "Eliasof 2013 abstract only; quote verbatim. It states a PK relationship, no exposure or dose target or margin. Human PK was already public (Weiss 2013, online 2013-02-09), so if counted at all it is retro."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2004,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first use in the model",
+   "note": "Schluep 2005 abstract; quote verbatim and itself points to 'previous studies'. Those are Cheng 2004 (doi:10.1021/mp049966y, PMID 15981921, LS174T xenografts), so the opener and model_first_use_year are 2004."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2015,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first use in the model; a paired comparison is dated at the later of its two sides",
+   "note": "Keefe 2016 abstract; quote verbatim. Final results were at ASCO 2015 (doi:10.1200/jco.2015.33.15_suppl.4543, 2015-05-20; text not read), interim at GU ASCO 2014; model side Pham online 2014-12-18. Year 2015. Registry primary is adverse events."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2016,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first use in the model (sponsor press release)",
+   "note": "Voss 2017 abstract only (PMID 28950297); quote verbatim; registry primary endpoint matches. Cerulean announced the missed PFS endpoint on 2016-08-17 (BioPharma Dive, same day), so the year is 2016."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": null,
+   "note": "Registry record read: completed, 18 enrolled, no results; quote is the brief title. PubMed shows no TLC388 renal report or renal model; web search was unavailable. A no-results record is not a tier 3 results record."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2004,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first use in the model",
+   "note": "Schluep 2005 abstract; quote verbatim. Cheng 2004 (doi:10.1021/mp049966y) dosed tumour-bearing mice to a stated maximum tolerable dose, so the track opens in 2004 and mouse tolerability data were public."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2015,
+   "rule": "Safety: silence contradicted on a harm the species could have shown; dose rule 'count the harm once ... in safety when it did not predict it'",
+   "note": "Keefe 2016 and Schluep 2006 abstracts; quotes verbatim. Related grade 3+ non-infectious cystitis (5 events) is a harm mice could show; the mouse papers are silent on it. Renal safety was public by ASCO 2015 (text not read)."
+  }
+ ],
+ "missing": [
+  "Cerulean press release of 2016-08-17 (tier 5): randomised phase 2 of CRLX101 + bevacizumab missed PFS (3.7 vs 3.9 months); dates the failure a year before Voss 2017. Reported the same day at https://www.biopharmadive.com/news/cerulean-flunks-another-phase-2-trial/424664/",
+  "Congress abstracts of the single-arm trial: Keefe, GU ASCO 2014 interim (doi:10.1200/jco.2014.32.4_suppl.412) and ASCO 2015 final (doi:10.1200/jco.2015.33.15_suppl.4543); they date the efficacy and safety entries before the 2016 paper.",
+  "Cheng 2004, Mol Pharm (doi:10.1021/mp049966y, PMID 15981921): first xenograft use of the conjugate and its maximum tolerable dose in mice, a model-side tolerability statement the dose and safety cells do not use.",
+  "Weiss 2013 first-in-human trial (doi:10.1007/s10637-012-9921-8, online 2013-02-09): maximum tolerated dose 15 mg/m2 every two weeks, myelosuppression dose-limiting, human PK. It predates the dog and mouse scaling in Eliasof 2013 and is this drug's own earlier patient result for dose and safety.",
+  "Svenson 2011, J Control Release (doi:10.1016/j.jconrel.2011.03.007, online 2011-03-23): sets preclinical and clinical PK of CRLX101 side by side two years before Eliasof 2013 (abstract only; not opened in full).",
+  "No renal tumour model of either member drug was found: PubMed '(CRLX101 OR IT-101) AND (renal OR kidney)' returns only the two trials, a PET paper and a population PK paper. Other xenografts (Gaur 2012 gastric, doi:10.1016/j.nano.2011.09.007; Numbenjapon 2009 lymphoma, doi:10.1158/1078-0432.CCR-08-2619) belong to the same non-renal system and need no new track.",
+  "TLC388: published laboratory work exists (Huang 2010, Anticancer Res, PMID 20393017, radiosensitisation) and the phase 1 was online 2013-11-24, so 2012 as first-use year is a late proxy. Not verified: whether the renal phase 2 was reported in a congress abstract or company filing (web search budget was exhausted)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement measured in patients of another tumour type (gastric and other solid tumours) when no patient of the tile's disease was biopsied: does it count, as healthy volunteers do, or is the cell untested (not_measured)?",
+  "Efficacy retrodiction across tumour types: topotecan (1994) and irinotecan (2003) had failed in renal cell carcinoma before the member drug's xenografts were public, but the xenografts held no renal tumour. Is the track a retrodiction that failed to reproduce those failures (contra from its opening) or prospective?",
+  "Dose: a source that itself sets species side by side and says plasma exposure scales per m2, with no named human dose, exposure target or margin. Is that a dose prediction (same, or retro when part of the animal data post-date human PK) or untested (no_prediction)?",
+  "Safety: the model stated good tolerability, the trial authors call the regimen safe with no dose-limiting toxicity, yet an unpredicted related grade 3+ harm occurred (cystitis, two discontinuations). Same with partial, or contra? What severity or frequency makes silence contradicted?",
+  "Safety under a combination: mice received the drug alone, patients received it with bevacizumab. Does the regimen rule make the safety cell untested, or does the efficacy rule for combinations carry over to safety?",
+  "A phase Ib/IIa single-arm trial whose registered primary outcome is adverse events but whose protocol set an efficacy bar in advance: is efficacy scored on that bar as the primary endpoint?",
+  "A member drug whose preclinical model cannot be named (TLC388): is a placeholder track ('data not public') sourced to a registry record with no results admissible, or should the drug have no track?"
+ ]
+}

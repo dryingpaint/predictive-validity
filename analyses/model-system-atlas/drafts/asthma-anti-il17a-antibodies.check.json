@@ -1,0 +1,237 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/asthma-anti-il17a-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dating: each cell opens at model_first_use_year with status untested, proxy allowed",
+   "note": "DOI is Pichavant 2008, J Exp Med, epub 2008-02-04. Abstract says ozone hyperreactivity failed in anti-IL-17-treated mice; the neutrophil sentence quoted is not in the abstract and PMC full text was blocked."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Engagement: did the PD readout the model used move in dosed humans; healthy volunteers count",
+   "note": "Crossref: Kirsten, ERJ, online 2012-12-31, print Jan 2013; quote is the title. Letter body unread (publisher blocks), so dose, route and any earlier congress abstract are unverified. `population` words describe asthma patients, subjects were healthy volunteers."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dose table: the model stated no exposure, occupancy or regimen target, nor a margin -> untested",
+   "note": "Hellings 2003 abstract read; quote verbatim; no human dose or margin stated. Registry arm is 10 mg/kg iv. The monkey NOAEL the draft scores under safety is a stated margin; see rule question 3."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating: a track opens at its own drug's first use; untested_reason no_prediction",
+   "note": "NCT03299686 first posted 2017-10-03; quote is the intervention description verbatim. OpenAlex lists no CJM112 asthma-model paper, so no model-stated target."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating: each cell opens at model_first_use_year with status untested",
+   "note": "PMID 12495931, print Jan 2003; quote is the abstract's last sentence. Abstract also reports worse eosinophilia and unchanged hyperresponsiveness, as the draft's note says."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy: primary endpoint decides; paired comparison dated at the later side",
+   "note": "Registry: ACQ difference -0.166 (CI -0.617 to 0.285, p=0.539), results first posted 2015-11-20, quote is the why-stopped text. Date the termination reason first appeared was not retrievable. See rule questions 1 and 2."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating: a track opens at its own drug's first use in the model; proxy allowed",
+   "note": "Quote is the registry brief title; first posted 2017-10-03. Eligibility confirms IgE <150 IU/mL and eosinophils <300/uL."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy: primary endpoint governs unless a secondary was pre-specified as the proof-of-concept gate",
+   "note": "Registry: FEV1 0.043 vs 0.016 L, difference 0.027 (-0.029 to 0.082), p=0.737; ACQ7 secondary -0.23, p=0.040; 70 + 48 patients; results posted 2020-08-06. No earlier sponsor disclosure searched successfully. See rule question 2."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "What the model is: a non-animal system is allowed with model_kind human_challenge",
+   "note": "NCT00920933 first posted 2009-06-15, start 2009-01, no results posted; quote is the brief summary's first sentence."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Status table: no member cleared a bar in the model, so same with magnitude direction_only, not neg",
+   "note": "Both sides resolve; year 2015 is the later side. The quote is the trial's why-stopped text and says nothing about the challenge; the challenge's null rests on the letter's title alone. See rule question 4."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5: untested_reason unpublished; opener proxy allowed",
+   "note": "Found in the bundle's 125504 PharmR text: 15, 50 or 150 mg/kg/week iv for 4 weeks, well tolerated, NOAEL 150 mg/kg/week, IND 100418 dated 5-28-2009. Tier 2 is right."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2015,
+   "rule": "Retrodiction: for dose and safety the same drug's own patient result, public earlier, makes a model a retrodiction; a retrodiction that reproduced the human data is retro, never same",
+   "note": "Monkey study first public in the 2015 FDA review, after secukinumab's own patient safety results (psoriasis, from 2010). Quote is in model_src, not in src. Registry numbers confirmed: serious 1/31 vs 2/15, nasopharyngitis 11/31 vs 6/15.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (safety is a drug claim; post-dating alone decides): monkey study first public in the 2015 FDA review, after secukinumab's own patient safety results; clean, as patients were: retro. Open: whether another disease's patients count (rule question 3)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating: each cell opens at model_first_use_year with status untested",
+   "note": "Full letter read (Zenodo PDF), online 2015-01-30. Quote is the title. Text: intranasal anti-IL-17 during challenges 'significantly reduced AHR' and neutrophil influx; eosinophils and TH2 cytokines unchanged. A benefit prediction, as the draft read it.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy: primary endpoint decides; paired comparison dated at the later side",
+   "note": "Model side now read in full: anti-IL-17A abolished hyperresponsiveness in mice. Registry: ACQ difference -0.166 (-0.617 to 0.285, p=0.539), results posted 2015-11-20; quote is the why-stopped text. Letter cites brodalumab's 2013 asthma trial; see rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating: a track opens at its own drug's first use in the model; proxy allowed",
+   "note": "Quote is the registry brief title; first posted 2017-10-03. The letter used a purchased anti-mouse IL-17A antibody, not CJM112.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy: primary endpoint governs unless a secondary was pre-specified as the proof-of-concept gate",
+   "note": "Registry: trough FEV1 0.043 vs 0.016 L, difference 0.027 (-0.029 to 0.082), p=0.737, results posted 2020-08-06; quote is the outcome description. Model side read in full and shows benefit, so contra holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction: scored against the patient results public before it; contra when it did not reproduce them",
+   "note": "PMID 40872499, published 2025-07-25, after both trials; quote verbatim in the abstract. Mice improved on secukinumab alone, patients did not: retrodiction, contra. FDA review confirms secukinumab does not bind rodent IL-17A.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence: untested when the tile's own patients cannot settle the comparison; opener proxy allowed",
+   "note": "Quote verbatim in the bundle's 125504 PharmR text (study 1270309). NCT01478360 reports events above 5% only, none candidiasis, 31 dosed. Secukinumab's psoriasis results predate the review, so retrodiction:false depends on rule question 3.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating: a track opens at its own drug's first use; untested_reason not_measured",
+   "note": "Same FDA quote, verbatim. NCT03299686 first posted 2017-10-03. Mouse study used anti-mouse IL-17A antibodies, not CJM112; no CJM112 patient result predates the 2015 review.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction: for dose and safety only the same drug's own earlier patient result makes a model one",
+   "note": "Registry: oral candidiasis 4/70 on CJM112 vs 0/48 placebo (2% threshold), results posted 2020-08-06. Quote is in model_src, not src (rule question 5). No CJM112 patient result before 2015, so same, not retro. Imbalance untested.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Safety, mouse oral Candida infection model (anti-IL-17A delays clearance of oropharyngeal candidiasis; FDA PharmR 125504, study 1270309, http://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/125504Orig1s000PharmR.pdf). The draft left it without a track, yet asthma patients were measured: NCT03299686 lists oral candidiasis in 4 of 70 on CJM112 vs 0 of 48 on placebo (an on-target harm, pooled across members); NCT01478360 lists none above its 5% threshold.",
+  "Safety for cjm-112: no track at all. NCT03299686 posts adverse events (serious 3/70 vs 2/48; nasopharyngitis 16/70 vs 6/48); its toxicology is unpublished, so at least an untested/unpublished opener is owed.",
+  "Efficacy/engagement, secukinumab dosed in an experimental asthma model after both trials failed: 'Comparative Immunomodulatory Efficacy of Secukinumab and Honokiol in Experimental Asthma and Acute Lung Injury', Pharmaceuticals 2025, https://doi.org/10.3390/ph18081108 (found by title in OpenAlex, not read). A retrodiction track: contra if it shows benefit the trials did not.",
+  "Not verified this run: later mouse systems for the class's asthma rationale (Th17-driven, steroid-resistant neutrophilic airway models, 2008 onward) were not searched; PubMed and Europe PMC refused further queries.",
+  "Not verified this run: an ERS/ATS congress abstract of the ozone challenge before 2012-12-31, and a Novartis results-database or EudraCT posting of either asthma trial before the ClinicalTrials.gov results dates. Either would move a year earlier.",
+  "Not verified this run: Kudo 2012 (Nat Med), IL-17A enhancing airway smooth muscle contraction in mice, cited by the house dust mite letter (its reference 9) as the earlier mouse system for the same readout. Not read; it may be an earlier first use of an IL-17A airway-contraction model."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Trial-source attribution: NCT01478360's stated reason for stopping names 'different endpoints, a different IL-17 antibody or a different patient population'. Is that the trial source attributing its null result to conditions the mouse model never tested (so untested), or only a remark on next steps (so contra stands)?",
+  "Mismatched phenotype: the mouse system is ovalbumin-driven eosinophilic inflammation, where anti-IL-17 worsened eosinophilia and left hyperresponsiveness unchanged; both trials enrolled only low-eosinophil patients and measured ACQ or FEV1. Does the authors' sentence on 'therapeutic potential' make a prediction for those patients, or is the track untested because the model was never run in the population and endpoint the trials used?",
+  "Retrodiction dating in dose and safety: is a toxicology study run before any patient was dosed, but first public (in an FDA review) after the same drug's patient results in another disease, a retrodiction? And if it is, which patients is it scored against, when safety says the tile's own disease decides and those results came later? The same answer decides whether the monkey NOAEL (150 mg/kg/week iv against 10 mg/kg iv in patients) owes a dose-cell track with margin_stated, given the model stated no effective exposure.",
+  "One study on two sides: the healthy-volunteer ozone challenge is the human side of the mouse-ozone engagement track and the model side of an efficacy track. Is a null human challenge that the sponsor did not act on (the asthma trial started after it finished) a prediction of no clinical benefit, scored same, or no prediction (untested)?",
+  "Registry-only safety results: a registry adverse-event table has no sentence to quote. May the quote come from model_src, as here, or does evidence rule 3 make the status untested?",
+  "Models check: the house dust mite letter (online 2015-01-30) cites brodalumab's 2013 asthma trial (anti-IL-17 receptor A, primary endpoint null, subgroup effect) and calls it anti-IL-17A. Is a receptor antibody's patient result 'the same target and action', making this mouse model a retrodiction? The status stays contra either way; the retrodiction flag and which patient result it is scored against would change."
+ ]
+}

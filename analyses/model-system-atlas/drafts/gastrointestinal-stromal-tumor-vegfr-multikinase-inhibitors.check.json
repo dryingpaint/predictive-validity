@@ -1,0 +1,206 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/gastrointestinal-stromal-tumor-vegfr-multikinase-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Xie 2018 full text (PMC5891194): quote in abstract; CD31 vessel density fell in SW620 xenografts. No vessel readout in Zhou 2023 patients. Untested/not_measured holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhou 2023 full text (PMC10078906, published 2023-02-13): quote found; no paired biopsies or phospho-KIT in patients. Untested/not_measured holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ge 2016 publisher page (online 2016-07-25): quote in abstract; CD34 microvessel density, gastric xenograft only. Untested holds. Ge cites a 2011 AACR famitinib preclinical abstract, an earlier system (see missing)."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sun 2016 full text (PMC5051080, epub 2016-10-04): quote found; paper gives rat/dog bioavailability and tumour:plasma ratio, no human exposure target or margin. Untested/no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ge 2016: sentence is in the abstract; mice got 50 and 100 mg/kg, no human dose, exposure or margin stated. Untested/no_prediction holds on this track. Unscored PBPK paper is a separate missed model."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sun 2016: quote found (list also names liver SMMC-7721, absent from the draft's model text). Non-GIST xenografts, no patient comparison at 2016. Opener holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhou 2023: quote found; median PFS 8.0 mo (95% CI 4.7-11.3), assumed 9 vs 6, authors call it met. NCT04106024 has no posted results; no earlier abstract found (one search). Retro rests on sunitinib 2006; see rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhou 2023: quote found in Results; V654A intermediate, D820A partly suppressed, N822K resistant in HEK293T transfectants. Opener in the year the cells became public."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhou 2023: authors state the in-vitro/clinic comparison; exon 17 secondary n=3 PFS 2.5 mo, V654A n=2 3.5 and 5.0 mo; discussion wrongly says no V654A patient. Retro + partial holds; exploratory subgroups, low confidence right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ClinicalTrials.gov API: NCT02336724 status unknown, 88 pts, no results; NCT04409223 terminated ('R&D strategy adjustment'), 185, no results. PubMed has no famitinib GIST outcome paper. Congress abstracts/press not searchable (web search budget spent)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Sun 2016: quote is the start of a longer sentence; paper reports rat/dog PK only and no toxicology findings. Untested/unpublished holds."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhou 2023 quote and Table 3 numbers confirmed (hypertension 26/64, haemorrhage 7/64, grade 3 in 3). Xie 2018 epub 2018-03-25 postdates Sun 2016, so retro. Draft errs: Xie 2018 does report mouse bodyweight (Fig 5B, 'little effect')."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2012,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date); CHECKER_BRIEF step 3, 'a year later than the earliest public date'",
+   "note": "Xie 2013 abstract (PMID 23126373): quote found. PubMed record created 2012-11-07 (accepted 2012-10-31), so the paper was public in 2012; draft has epub_year null and year 2013. Status unchanged; year and model_first_use_year 2012."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Xie 2018 full text (PMC5891194, epub 2018-03-25): quote found, Fig 2B. Sun 2016 names c-Kit by citation only, so 2018 opens the track. No phospho-KIT in Zhou 2023 patients. Untested/not_measured holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Crossref record of AACR abstract 3604 (meeting 2011-04-02 to 06, print 2011-04-15): quote found. Abstract gives kinase IC50s only, no dose, exposure or margin. Untested/no_prediction holds. Congress abstract filed as tier 1.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 25920197 abstract: quote verbatim; December 2014 issue, PubMed entry 2015-04-30, no epub. Opener in the model's first public year; the comparison is index 5 of the same paper. Untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote near-verbatim (AUC0-infinity). Famitinib human PK public 2012-11 (Xie 2013, PMID 23126373), before the model: retro, not same. Ratios 1.63/1.57, within_2x. Human data were not GIST patients; population_group stage_or_line does not describe them.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lou 2011 abstract: quote found; lines and host unnamed. ClinicalTrials.gov API: NCT02336724 unknown, NCT04409223 terminated, neither has results. Untested/unsettled holds. Congress abstracts not searched (web search budget spent; Europe PMC returned 503).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ge 2016 full text (PMC4998225, epub 2016-07-25): quote found; weights 21.6 vs 18.7 g, P=0.17 at 50 mg/kg. Toxicity unnamed, data not shown. No famitinib GIST safety results. Untested holds; if scored later it is a retrodiction (phase 1, 2013).",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Famitinib sponsor preclinical antitumour models, public 2011: Lou L et al., 'Preclinical antitumor study of famitinib, an orally available multi-targeted kinase inhibitor', AACR 102nd Annual Meeting 2011 (Cancer Res 2011 suppl), cited as ref 10 in Ge 2016 (doi:10.3892/ol.2016.4909). It predates the GIST phase 2 start (2012-03) and is the system famitinib went into patients on; the draft opens every famitinib animal track in 2016 on a later gastric xenograft. Not read by the checker (known from Ge 2016's reference list only).",
+  "Famitinib rat and monkey PBPK model predicting human PK (Yu 2014, Yao Xue Xue Bao 49(12):1684-8, PMID 25920197): abstract states observed/predicted human AUC ratios of 1.63 (rat) and 1.57 (monkey), a source-stated model-vs-human comparison (in_silico, dose cell, within_2x). Human PK was already public (Xie 2013 online 2012; Zhou 2013 epub 2013-09-17), so likely a retrodiction. Abstract only.",
+  "Famitinib BGC-823 xenograft safety statements in Ge 2016 (animal weights similar between groups; 'greater toxicity was observed with the highest dose (data not shown)' at 100 mg/kg): a tolerability statement of the famitinib xenograft with no safety track (would be untested, unsettled, as no famitinib GIST safety data exist).",
+  "Anlotinib KIT readouts before the GIST-cell paper: Xie 2018 (doi:10.1111/cas.13536) shows anlotinib inhibiting SCF-stimulated c-Kit phosphorylation in Mo7e cells (Fig 2B), and Sun 2016 states activity against tumour cells carrying c-Kit mutations. A KIT-engagement cell system public in 2016-2018 has no track (still untested: phospho-KIT not measured in patients).",
+  "Model side of safety entry 2: Xie 2018 reports mouse bodyweight in SW620 xenografts (Fig 5B: 'anlotinib had little effect on bodyweight in mice during the course of the experiment in all groups'); the draft's confidence_note says no body-weight data were found.",
+  "Not found, search incomplete: any congress abstract or press release of the anlotinib GIST trial before 2023-02-13 (one web search, none found; NCT04106024 has no posted results) or of famitinib's GIST phase 2/3 (web search budget exhausted; PubMed has none).",
+  "Checked for the added tracks (CHECKER_BRIEF / models): no further model system found. Still unsearched: congress abstracts or press releases of the famitinib GIST phase 2/3 and of the anlotinib GIST trial before 2023-02-13 (web search budget spent, Europe PMC search returned 503)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy entries 2 and 4 are `retro` only because sunitinib, a VEGFR/KIT multikinase inhibitor that is not a member of this tile's class, worked in imatinib-failed GIST in 2006. Does a non-member drug that the class table files under another mechanism count as 'the same target and action'? If not, both entries are `same`.",
+  "When a model is a retrodiction (public after an earlier patient result) but the patient result it is paired with came later than the model (anlotinib xenografts 2016-18 vs the anlotinib GIST trial 2023; Xie 2018 tolerability vs GIST safety 2023), is the entry `retro`, or is it the model's 'first prospective prediction afterwards', scored `same`? The non-GIST xenografts reproduced no GIST patient result that could be the retro entry.",
+  "A cell model first published in the same paper as the trial it is compared with (Zhou 2023): retrodiction by date alone, or only through the earlier sunitinib genotype data?",
+  "Efficacy entry 4 scores a patient-level model on genotype subgroups (n=2 to 5) of a single-arm trial's primary endpoint. Is an exploratory subgroup of the primary endpoint admissible as `endpoint_role: primary`, or should it be `untested`?",
+  "Safety entry 3: famitinib's phase 1 (mixed solid tumours, one GIST patient) reported elevated transaminase or bilirubin. GIST had no class safety data in 2013. Is a mixed cohort importable as `other_disease` (a match for the hepatocyte prediction), or does the 'mixed cohort is not this disease's data' clause make it `untested`, as the draft has it?",
+  "Single-arm trial with a design assumption (9 months vs historical 6) but no formal success bar; observed 8.0 months with a CI spanning 6, and the authors call the endpoint met. Is the authors' call enough, or is the direction rule for trials with no bar the one that applies?"
+ ]
+}

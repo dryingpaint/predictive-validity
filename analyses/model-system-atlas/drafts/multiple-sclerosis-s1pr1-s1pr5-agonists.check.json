@@ -1,0 +1,310 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/multiple-sclerosis-s1pr1-s1pr5-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gergely 2012 full text read (PMC3485666); quote is in the abstract. Opener, proxy year from BOLD start 2009-03-30 (registry confirmed)."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in full text; rat and volunteer data in one paper. Retro holds only if fingolimod (Kappos 2006, FREEDOMS 2010; both DOIs resolve) counts as the same target and action: rule question 1."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 6 (dating: earliest public date of the comparison)",
+   "note": "Label 12.2 quote and 20-30% verbatim. Patient lymphocyte fall was public earlier: EXPAND abstract (epub 2018-03-23) lists lymphopenia; BOLD 2013 full text probably earlier still, not read.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: earliest public date. EXPAND abstract (epub 2018-03-23), read, reports lymphopenia in patients; draft year and source moved to 2018. BOLD 2013 full text unread, could date it earlier."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Komiya abstract (PMID 23199323; PubMed 2012-12-04, print Jan 2013) carries the quote verbatim. DreaMS start 2010-03 confirmed on registry."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Retro also rests on fingolimod (rule question 1); DreaMS itself was presented at AAN April 2012 per Subei 2015, before this paper."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2013,
+   "rule": "Evidence rule 6 (dating: earliest public date of the comparison)",
+   "note": "Krösser quote verbatim (epub 2015-05-25). Patient lymphocyte data were public earlier: Bar-Or, AAN 2013, Neurology 80 suppl P05.153 (DreaMS). Seen as a citation in Subei 2015 only; abstract text not read.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: a congress abstract sets the year even when a later paper scores the status. Bar-Or AAN 2013 P05.153 confirmed in Crossref (2013-02-12), text unread; draft year set to 2013, status from Krösser."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Full text matches but for the omitted figure call-out. No human exposure, occupancy or regimen target found in Gergely 2012; untested/no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PharmR bundle text, lines 183-185. Opener; proxy year."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Monkey NOAEL margin quote verbatim. Retro by first-public date (2019, after BOLD 2013 and EXPAND 2018); by study date it would be same with margin_stated: rule question 2. Human AUC 558 not checked."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ohno 2010 abstract: quote, IC50 1.29 ng/ml, Imax 0.828 verbatim. No published comparison found; full texts of Ohno and Krösser not read, so a pairing may be possible."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gergely abstract quote verbatim; opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Retro against fingolimod's trials (DOIs resolve to Kappos 2006 and FREEDOMS 2010). Depends on rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Year 2016 verified: Novartis release 25 Aug 2016 says EXPAND met its primary endpoint; numbers at ECTRIMS 17 Sep 2016. Quote verbatim in Lancet abstract. BOLD first-public date (congress, before mid-2012?) not verified; if 2013, this entry dates 2013."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Komiya abstract quote verbatim; opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Retro stands. DreaMS (NCT01081782, no registry results) met its Gd-lesion primary and was presented at AAN April 2012 (Vollmer, Neurology 2012;79:e90) per Subei 2015; it belongs in patient_trials. Abstract not read."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Gergely quote verbatim minus citation call-outs. Sanna 2004 abstract (PMID 14732717, doi:10.1074/jbc.M311743200) read and says the same; it, not Gergely, should be the opener's src."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Miss stated in Gergely full text; label confirms MS patients (bradycardia 4.4% v 2.9%). Year could be earlier if BOLD's bradycardia was presented at a congress before 2012; not verified."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Same Gergely quote. Kurata 2017 selectivity figure not checked."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Krösser abstract: quote, -6.2 and -12.0 bpm v fingolimod -14.9 verbatim. Healthy volunteers only; DreaMS patient cardiac data (AAN 2012 abstract) unread and might date this 2012. Rule question 3."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in full text. same v retro turns on whether siponimod's bradycardia in patients (BOLD, congress) was public before this paper; search budget ran out. Rule question 4. Adjudicator: Gergely full text read (PMC3485666); first online 2012-05-30 (Crossref record) to 2012-06-01 (PubMed). BOLD was presented at AAN on 2012-04-22 (S30.001, S11.005; titles in Crossref), but no abstract text could be read, so patient bradycardia public before Gergely is not shown; the AAN titration abstract (P01.131) matches the healthy-volunteer study (PMID 22845008).",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: retrodiction rule needs the model public after the drug's patient result; here both sit in one paper, so same stands. Does an earlier congress talk whose bradycardia content is unread (BOLD, AAN 2012-04-22) make it retro?"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PharmR line 6107; opener."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PharmR: heart-rate fall, second-degree AV block, 'The human dose is 0.3 mg/m2, resulting in no safety margin' all found. Retro by public date; rule question 2."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "PharmR lines 518-520; opener."
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Convulsions, lymphoid depletion in review; label seizures 1.7% v 0.4%, macular oedema 1.8% v 0.2%. Review also says rats showed no blood-retina-barrier damage, a stated negative the patients contradicted; partial retro stands."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jin 2018 abstract (PMID 29273968, epub 2017-12-22): quote verbatim. Opener; patient level fits a per-genotype prediction. No earlier public date searched (congress posters).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; FDA ClinPharmR 4.4 gives 90-128%. Genotype data first public in this paper ('unpublished data'), so not retro under the dose rule. Whether the model ran before study A2128 is not public: rule question 4.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gentile 2016 abstract (PMID 27566665, 26 Aug 2016): quote verbatim. Opener. FDA PharmR cites the same paper for the icv study; the oral mouse study there is undated.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both quotes verbatim, EXPAND's included (Lancet abstract, PMID 29576505). Retro holds on BOLD (2013) alone; the EXPAND top-line date was not re-read. The Lancet paper cited postdates the model. FDA: dosing began before induction.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PharmR bundle lines 940-942: quote verbatim across a line break. Opener; 2009 is a proxy year, as for the tile's other filed studies.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Rat negative in PharmR; label bundle: macular edema 1.8% v 0.2%; EXPAND abstract lists macular oedema. Contra by first-public date and by study date alike; only the year turns on rule question 2. Review gives no method.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Mouse (C57Bl/6) EAE with oral siponimod and intracerebroventricular siponimod in EAE: summarised in the FDA pharmacology review (209884Orig1s000PharmR, EAE section); the CNS-direct model behind the progressive-MS claim has no track.",
+  "Rat blood-retina-barrier study (siponimod 30 mg/kg for 70 days, no damage) in the FDA pharmacology review, against macular oedema 1.8% v 0.2% in EXPAND (Mayzent label 5.4): a stated animal negative with no entry.",
+  "Guinea pig myocyte GIRK activation and atropine reversal of bradycardia in guinea pigs (FDA pharmacology review): folded into the cardiovascular track without its own comparison.",
+  "DreaMS phase 2 of ceralifimod (NCT01081782): primary Gd-lesion endpoint met, presented AAN April 2012 (Vollmer et al., Neurology 2012;79:e90, S31.005); patient lymphocyte abstract AAN 2013 P05.153. Neither is scored or listed in patient_trials. Any sponsor press release was not searched (web search budget exhausted).",
+  "BOLD (NCT00879658) first-public date: congress presentation at AAN 2012-04-22 (Crossref titles S30.001, S11.005), abstract text unread; it decides the year of the siponimod efficacy `same` and the status of the atrial-myocyte safety entry."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does a non-member drug that hits the member class's targets plus others (fingolimod, S1P1/3/4/5, a separate mechanism key) count as 'the same target and action' so that member-drug animal data first public after its trials are retrodictions? Five entries turn from retro to same on this.",
+  "Animal studies run before the trials but first public in the 2019 FDA review, after the drug's own patient results: retro by first-public date, or same by study date? The brief says both 'built or run after' and 'first public after'.",
+  "Can healthy-volunteer data alone set a safety status when the disease's patient safety data exist only in congress abstracts (ceralifimod bradycardia)? The brief lets volunteers count for engagement and dose but is silent for safety.",
+  "A model result and the human result first public in the same paper (atrial-myocyte GIRK and phase 1 bradycardia): same or retro, and does an earlier congress presentation of the phase 2 trial make it retro?",
+  "Can a congress abstract, which is outside tiers 1-5, score a status (DreaMS), or does it only set the year of an entry scored from a later tiered source?"
+ ]
+}

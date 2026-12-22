@@ -1,0 +1,249 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/bronchiectasis-elane-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMID 21791628 is Stevens 2011 (epub 2011-07-26), tier 1; quote verbatim in abstract. Opener, proxy year 2008 matches NCT00769119 start 2008-09."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMID 23391369 quote verbatim; same assay ex vivo in volunteers and COPD patients. Year unverified: AZD-9668 was presented at ERS 2010 (PMID 21046521 meeting report), abstracts not opened; could be 2010."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Opener on the sibling's assay. von Nussbaum 2015 full text (PMC4515084) searched: no zymosan or whole-blood data, so product_in_model false holds. NCT01818544 start 2013-04 confirmed."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMID 30917927 quote verbatim; registry has no results. Year unverified: BAY 85-8501 Phase 1 volunteer data were an ERS 2014 abstract (ERJ 44 Suppl 58:3416, fetch refused); if it reports this assay the year is 2014."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in abstract, which states no human target or margin. Stevens 2011 full text could not be opened (publisher redirect), so 'no stated target' rests on the abstract for drafter and checker alike."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote found in PMC4515084 full text. Text searched for human dose, exposure target, tolerability and toxicology: none stated. untested / no_prediction holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Opener; quote verbatim in Stevens abstract, which names bronchiectasis as a target disease. No bronchiectasis-specific model; tracks rather than an empty cell is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Registry: 11 unranked primaries, results posted 2012-07-25; FEV1 +0.06 vs -0.04 L, neutrophil ratio 1.08 vs 1.01. Authors call it improved; same/partial, low confidence holds. An ERS 2010 abstract may predate 2012 (not opened)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Opener; quote verbatim. The model_id joins two systems (acute smoke mouse, BAL neutrophils; chronic smoke guinea pig, airspace enlargement) with different species, duration and readout; they should be two model_ids."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2012,
+   "rule": "DRAFTER_BRIEF efficacy: co-primary endpoints with one met are scored as the authors call the trial; the cell asks whether the trial's primary endpoint responded, not the model's own readout",
+   "note": "Same drug, same trial as entry 2, scored by a different rule. Authors call the trial positive on lung function, so same with source_calls_it partial. Guinea-pig readout has no patient counterpart. magnitude is the string \"null\".",
+   "adjudicated_status": "same",
+   "adjudication_note": "DRAFTER_BRIEF efficacy, co-primary rule: eleven unranked primaries, some met, so scored as the authors call the trial (lung function improved); same, source_calls_it partial, as on entry 2. Per-model-readout scoring stays an open rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote found in PMC4515084 full text; mouse intratracheal HNE model with BAY 85-8501. Opener year 2013 is the trial start (registry 2013-04)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Mouse data epub 2015-06-17, after the AZD9668 bronchiectasis result (2012): retrodiction by date. retro/partial against a partial patient signal is a weak reproduction; kept at low confidence. registry_date here is the other drug's trial."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Registry confirms all seven primaries are safety and FEV1, FVC, SGRQ are secondaries; no results posted. No poc gate named in abstract, so untested/unsettled follows the rule as written. See rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Patient-side quote verbatim; registry shows no serious events in either arm. Whether Stevens 2011 full text makes an animal tolerability statement (which would be a scored prediction) could not be checked."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Watz quote verbatim. von Nussbaum 2015 full text has no toxicology or tolerability statement (searched). untested/unpublished holds."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMID 9585238 quote verbatim. NCT00769119 registry: no serious events; infections nasopharyngitis 4 vs 0, no Gram-negative sepsis signal in 38 patients over 4 weeks. untested stands. route should be not_applicable for drug 'class'."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMID 21791628 quote verbatim. Stockley 2013 abstract lists sputum NE activity as an outcome and gives no result; full text refused again (publisher, CORE 403), so untested/unsettled holds. Open copy lead: core.ac.uk/download/pdf/82189539.pdf.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Same quote, verbatim. Assay run with AZD9668, so product_in_model false is right; opener at the NCT01818544 start year. Not the track's latest entry, so no untested_reason needed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "rule": "CHECKER_BRIEF 3: the quote must support the status",
+   "note": "Quote verbatim in PMID 30917927 but names no sputum NE activity; contra rests on the registry outcome list plus 'other biomarkers'. Full text closed. Assay never tested airway exposure at 1 mg; blood NE fell in the same trial. Untested (unsettled) until read.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Evidence rule 3 met by a tier 3 record: EU register 2012-004491-18 results (first posted 2015-07-24) give sputum NE activity change at day 28 of -6.76 vs -24.84 U/L placebo. Contra holds; year should be 2015."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 1996,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date",
+   "note": "PMID 17872489 quote verbatim; untested holds. Bronchiectasis in AAT deficiency was public earlier: CT series King 1996 (PMID 8633137), Thorax 1996 (PMID 8711667), case report 1985 (PMID 3874645); titles only read. Year and model_first_use_year should be 1996 or earlier.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed: untested opener, not the track's latest entry. Dating rule 6 (earliest public date) supports the checker's earlier year, 1996 or before; the cited earlier papers were read by title only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMID 23433769 quotes verbatim; same/partial matches confirmed efficacy 2. Not a retrodiction: genetics public before any member trial. Weak pairing: Parr has no control group, and a lifelong genotype against a 4-week FEV1 change is rule question 6's case. Earlier congress date unverified.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Earlier public dates for the alvelestat entries: AZD-9668 was presented at the ERS congress in September 2010 (meeting report, Seale 2010, PMID 21046521). The abstracts were not opened (search budget exhausted), so it is not established whether the Phase 1 zymosan data or the bronchiectasis trial were among them; if so, engagement 2 and efficacy 2 and 4 date to 2010, and a model first public in July 2011 would then post-date the patient result.",
+  "Matrix-breakdown readout of the HNE-instilled rodent model has a measured patient counterpart with no track: urinary desmosine in NCT00769119 (registry results, tier 3) did not differ, free 0.98 vs 0.96 and total 0.96 vs 1.05 (AZD9668 vs placebo ratio to baseline). A downstream engagement entry for alvelestat would be contra on this readout.",
+  "Isolated human neutrophil assay (Stevens 2011: NE activity on the cell surface and in supernatant of stimulated cells) has an airway counterpart, sputum NE activity, measured in Stockley 2013 (result not in the abstract; full text refused) and listed as a secondary in NCT01818544 (Watz 2019: no significant difference in other biomarkers). No engagement track.",
+  "BAY 85-8501 Phase 1 in healthy volunteers: Nagelschmitz et al., ERS 2014, Eur Respir J 44 Suppl 58:3416 (cited from memory; fetch returned 403). Possible earlier engagement and tolerability comparison for bay-85-8501.",
+  "Human genetics as a class-level system: alpha-1 antitrypsin deficiency (unopposed elastase) is cited by von Nussbaum 2015 as target rationale; no track records it as a human_genetic model for the class.",
+  "Bayer's own results synopsis or EU register results for NCT01818544 (completed 2014-06) may predate the 2019 paper; the EU register refused the request."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A trial with many unranked registry primaries where the endpoint matching a model's own readout did not move (sputum neutrophils for the smoke mouse, desmosine for the HNE-instilled rodent) but the authors call the trial positive on lung function: does every track of that drug take the authors' call, or does each track score on the endpoint its model read out?",
+  "A trial whose only primary endpoints are safety, with null efficacy secondaries in 94 patients and no named proof-of-concept gate: is efficacy untested (unsettled), as drafted, or contra on the lung-function secondary?",
+  "The class entered bronchiectasis on general lung-injury and smoke models that the sponsor's paper names bronchiectasis for, with no bronchiectasis model: are these tracks, or is the efficacy cell an empty list (no disease model relied on)?",
+  "A retrodiction on one drug's track (BAY 85-8501 mouse data, 2015) scored against another member's partial patient signal (AZD9668, 2012) when the mouse readout has no patient counterpart: is retro with partial right, or is nothing reproduced and the entry untested?",
+  "Retrodiction by date uses first public dates. Where a model was plainly run before the trial (trial started 2008, model paper 2011) and a congress abstract of the patient result may predate the model paper, does the model's publication date or its run date decide?",
+  "The knockout mouse predicts worse Gram-negative defence from lifelong total absence of the enzyme. Do 4-week trials of a reversible inhibitor with no excess infection contradict it (contra, opposite), or did the model make no prediction for that regimen (untested)?"
+ ]
+}

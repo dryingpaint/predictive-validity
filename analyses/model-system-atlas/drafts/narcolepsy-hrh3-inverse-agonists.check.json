@@ -1,0 +1,317 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/narcolepsy-hrh3-inverse-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hino 2020 (PMID 32862143, epub 2020-08-29) resolves; quote verbatim in abstract. Opener at 2014 trial registration is a proxy; JapicCTI-142529 date confirmed from Inoue 2022."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Rat data first public 2020; Ashworth 2010 (PMID 20554726, epub 2010-06-16) resolves by title. Retro per target-level rule. Rusjan 2020 not checked."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kimura (PMID 34651222) epub 2021-10-15, print 2022; quote verbatim. NCT04631276 registered 2020-11-17 per abstract. Pairing is the drafter's; abstract does not mention rats."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nirogi 2019 (PMID 30629436, epub 2019-01-25) resolves; quote verbatim. No human occupancy study of samelisant found in Crossref listing. The entry's judgement says never compared, yet the track's latest entry is retro."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Post-dates human H3 PET occupancy (2010), so retro under the target-level rule. No samelisant human readout exists; see rule question 5."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Hino abstract. model_id rat-h3-occupancy-vs-wake joins the engagement and efficacy rat systems under a third id; see rule question 4."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kimura quote verbatim; >85% at 12.5 and 25 mg. Inoue full text: >90% target came from unpublished Rhesus PET, and 25 mg from cynomolgus work; that monkey track is missing. Rat-track same holds at abstract level."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract states no exposure, occupancy or regimen target; locomotor sentence read as selectivity. Full text not read by drafter or checker."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Hino abstract; normal rats only, no narcolepsy model reported for enerisant."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Pitolisant patient results predate 2020: Dauvilliers 2013 (PMID 24107292, epub 2013-10-07) and Lin 2008 (PMID 18295497, epub 2007-12-27) both resolve by title."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Inoue full text (PMC8862520) read: quote verbatim; primary MWT in both studies; authors do not blame untested conditions. NCT03267303 has no posted results. Japanese registry results not checked; epub 2022-02-22."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener; quote verbatim in Nirogi 2019 abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "First public January 2019, after pitolisant's patient results; retro per rule."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Status same holds (Nirogi 2024, primary ESS). Sleep Review 2023-11-09 (page read; datePublished 2023-11-09) reports Suven's topline release for NCT04072380: 'The study met the primary endpoint'. Comparison public 2023, not 2024; release itself not retrieved.",
+   "proposed_year": 2023,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, sponsor press release included, even when a later paper sets the status",
+   "amended_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 (dating): sponsor topline as reported by Sleep Review, published 2023-11-09 (page re-read), is the earliest public result. Year set to 2023 in the draft; status same stands on Nirogi 2024."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nirogi 2021 (PMID 33550481, epub 2021-02-07); quote verbatim. A World Sleep 2019 preclinical abstract (doi 10.1016/j.sleep.2019.11.102) may hold the mouse data earlier; text not retrievable."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Retro regardless of whether first public 2019 or 2021; year may be earlier if the 2019 congress abstract included the knockout mice."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "As efficacy 6: status same holds; Sleep Review 2023-11-09 (page read; datePublished 2023-11-09) reports Suven's topline release for NCT04072380, primary ESS met versus placebo at day 14. Year 2023, not 2024. Cataplexy prediction rightly left unscored.",
+   "proposed_year": 2023,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, sponsor press release included, even when a later paper sets the status",
+   "amended_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 (dating): Sleep Review 2023-11-09 (page re-read) reports primary ESS met at day 14. Year set to 2023 in the draft; status same stands; cataplexy prediction stays unscored."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Inoue full text, which gives no animal safety finding. Hino abstract states no tolerability claim. Insomnia as on-target effect is a judgement; see rule question 3."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener; quote verbatim in Nirogi 2019 abstract."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. The sentence lists Phase 1 and animal studies together without comparing them, so comparison_stated true is generous. Healthy volunteers in a safety cell: rule question 2. Earlier Phase 1 disclosure not checked."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Status same holds. Sleep Review 2023-11-09 (page read; datePublished 2023-11-09) reports Suven's topline release for NCT04072380: 'There were no serious adverse events or deaths reported'. Year 2023, not 2024. The release names no common events; insomnia counts come from Nirogi 2024.",
+   "proposed_year": 2023,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, sponsor press release included, even when a later paper sets the status",
+   "amended_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 (dating): Sleep Review 2023-11-09 (page re-read) reports no serious adverse events or deaths. Year set to 2023 in the draft; status same stands; common events come from Nirogi 2024."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Inoue 2022 full text (PMC8862520) read; quote verbatim. Opener, monkey data unpublished. Koga 2016 (PMID 26860293) reports monkey PET with the tracer but names no drug and no arousal target, so no earlier disclosure found.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Target first public February 2022, after enerisant's own human PET (Kimura, epub 2021-10-15); healthy volunteers count for dose, so retro, never same. Rests on rule question 6. No monkey occupancy numbers given.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Inoue full text. Opener; cynomolgus data unpublished and their readout not stated. 2014 proxy is Study 1's registration (7 May 2014), confirmed in the paper.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF dose table: toxicity with no stated margin is `untested`; `contra` (target too low) needs a higher dose that later worked; a target scores only on the track of the model that stated it; a harm the model did not predict is counted in safety",
+   "note": "Quote verbatim; 25 mg arm 7/12 insomnia-related, 7/12 discontinued. But 25 mg was given, the monkeys stated no margin, and the 5-fold gap comes from the Rhesus target plus a human simulation. No table row gives contra; insomnia belongs to safety.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose table: toxicity with no stated margin is untested; contra needs a higher dose that later worked. 25 mg was given, the monkeys stated no margin; insomnia belongs to safety. Whether 'target too high' is a contradiction stays open."
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Opener; Study 2 registered 30 August 2017 with the simulated doses, confirmed in the paper. Simulation inputs are healthy-volunteer PK and PET (Fig. 2).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract quote verbatim. Text: 5 mg 'speculated not to induce insomnia'; Study 2 insomnia-related 4/17 and 3/18, fewer withdrawals, 'As expected'. Same/partial holds. Not retro: no earlier public enerisant patient result at these doses. Margin first public with the trial.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim, but it states occupancy only; the efficacy expectation is 'Adequate efficacy can be expected at 5 and 10 mg' in Methods. Opener at Study 2's 2017 registration.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; primary MWT change 0.73, 0.66, 0.22 min confirmed. Contra holds. By the letter of the target-level rule the simulation, first public 2022 after pitolisant, is a retrodiction; that changes the flag only, not the status.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Enerisant monkey models, no track: Inoue 2022 full text (doi:10.1186/s12888-022-03785-7) says the 25 mg starting dose was 'the estimated potential effective dose from the results of nonclinical pharmacology studies conducted on cynomolgus monkeys [unpublished data]' and that a Rhesus PET study set the >90% occupancy target. Human PET then put that occupancy at about 5 mg, and 25-100 mg were not tolerated in patients. This is the model that stated the dose; the draft scores the target on the rat track only.",
+  "Enerisant rat microdialysis (histamine in posterior hypothalamus, dopamine and acetylcholine in prefrontal cortex) and R-alpha-methylhistamine dipsogenia, Hino 2020 (doi:10.1124/jpet.120.000185): engagement readouts with no track; no human counterpart found.",
+  "Samelisant rat cortical microdialysis and mouse brain tele-methylhistamine, Nirogi 2021 (doi:10.1007/s00213-021-05779-x): mentioned in a note under the rat occupancy model_id but they are a separate system with no track.",
+  "Earliest public samelisant Phase 2 result found: AAN 2024 abstract 'Topline Results from the Phase-2 Proof-of-Concept...' (doi:10.1212/wnl.0000000000208309, 2024-04-09), not cited by the draft. Primary completion was 2023-06-07 (NCT04072380), so a 2023 sponsor press release is possible; web search was exhausted and the sponsor site refused, so it stays unchecked.",
+  "Samelisant preclinical congress abstracts that may move model first-public dates: Sleep Medicine Dec 2019 (doi:10.1016/j.sleep.2019.11.102), SLEEP 2020 (doi:10.1093/sleep/zsaa056.070, which reports microdialysis and tele-methylhistamine), SLEEP 2021 (doi:10.1093/sleep/zsab072.004). None changes a status: all post-date pitolisant.",
+  "Not verified by the checker: Japanese registry results for JapicCTI-142529 and JapicCTI-173689; Rusjan 2020; the NCT04072380 adverse-event and MWT numbers; full texts of Hino 2020, Kimura 2021, Nirogi 2019, 2021 and 2024.",
+  "Samelisant dose, existing rat track (dose 3, untested/no_prediction): Suven's topline release as reported by Sleep Review, 2023-11-09 (https://sleepreviewmag.com/sleep-treatments/pharmaceuticals/emerging-compounds/narcolepsy-drug-candidate-hits-mark-phase-2-study/) says 'These plasma concentrations of samelisant were projected to be sufficient to achieve the receptor occupancy required to demonstrate efficacy in narcolepsy patients.' An occupancy-based exposure target reported as reached in patients; no number and no model named, trade-press report of a sponsor release, so not scored here.",
+  "Dating source for the samelisant Phase 2 result: Sleep Review, 2023-11-09, same URL; it says topline data were due at Neuroscience 2023 (12-15 Nov). Suven's own release was not retrieved, so the exact release date is unknown; any date it could carry is 2023."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Pitolisant is an HRH3 inverse agonist approved for narcolepsy, with a model-and-patient comparison in one paper (Lin 2008, orexin knockout mice and patients), yet the tile's members are only enerisant and samelisant. Is the member list right, or should pitolisant's tracks score here?",
+  "Safety says patients of the tile's disease decide, and names healthy volunteers only for engagement and dose. Does a Phase 1 in healthy volunteers score a safety track (safety 3), or is it untested until patients are dosed?",
+  "An animal package said 'no concern' (samelisant) or was silent (enerisant), and patients had dose-related insomnia, the wake-promoting action itself; enerisant patients withdrew for it. Is exaggerated on-target pharmacology a harm the model missed, or consistent with the model?",
+  "A dose target that comes from joining the engagement system (rat occupancy) and the efficacy system (rat sleep EEG) in one paper: does it take a third model_id, as for enerisant, or the efficacy system's id, as the draft does for samelisant?",
+  "A model retrodicts a non-member's human result (H3 PET occupancy by another drug) and its own drug has no human readout at all (samelisant engagement). Is the track's latest status retro, or untested with not_measured?",
+  "A dose target stated by an unpublished animal model and first disclosed in the trial paper itself, after the drug's own human PET (enerisant monkeys, Inoue 2022): is that a dose retrodiction scored against the human result, or untested as unpublished?",
+  "A model-estimated effective dose (cynomolgus, 25 mg) that patients received but did not tolerate, with no stated margin, where a human occupancy simulation later put the target dose about 5-fold lower and that lower dose also failed: is 'target too high' a dose contradiction, or untested as the table's no-stated-margin row reads?",
+  "An in-silico model built from the member drug's own human PK and PET, first public in the trial paper: for efficacy, does another drug's earlier patient result (pitolisant) make it a retrodiction, and is a tolerability margin first public with the trial `margin_stated: true`?"
+ ]
+}

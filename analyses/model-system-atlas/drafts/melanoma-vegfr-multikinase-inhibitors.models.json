@@ -1,0 +1,31 @@
+{
+ "tile": "melanoma-vegfr-multikinase-inhibitors",
+ "searched": [
+  "Draft, check file (missing list, rule questions) and tile spec in tiles_two.json read",
+  "FDA text bundle, NDA 206947 PharmR/ClinPharmR/MedR/SumR: grep melanoma, A375, SK-MEL, B16 (only the A375 xenograft study title, PharmR line 781; no melanoma model data, no model-based melanoma dose reliance)",
+  "PubMed: (lenvatinib OR E7080 OR anlotinib)[tiab] AND melanoma[ti] AND (xenograft OR mice OR mouse OR murine OR organoid OR patient-derived OR zebrafish OR ex vivo OR syngeneic)",
+  "PubMed: (lenvatinib OR E7080 OR anlotinib)[ti] AND melanoma[tiab] AND (xenograft OR mice OR mouse OR organoid OR patient-derived)",
+  "PubMed: (lenvatinib OR E7080 OR anlotinib)[tiab] AND (B16 OR B16F10 OR A375 OR melanoma model OR melanoma xenograft(s) OR uveal melanoma OR melanoma cells)",
+  "PubMed: anlotinib[ti] AND PD-L1[ti] AND endothelial[ti]",
+  "PubMed abstracts read: 38201446 (Ibrahim 2023), 40809013 (Feng 2025), 32366856 (Liu 2020), 42140948 (Mao 2026), 41535257 (Corsini 2026), 39166495, 41663345, 43062685 (anlotinib + anti-PD-1 series)",
+  "PMC full text PMC10778134 (Ibrahim 2023): sentences on lenvatinib and anti-angiogenic treatment",
+  "Crossref: E7080/lenvatinib human melanoma xenograft antitumor activity; anlotinib melanoma mice anti-PD-1 B16; lenvatinib melanoma patient-derived xenograft organoid predicts response (no congress abstract or paper of an Eisai melanoma xenograft found)",
+  "Europe PMC search: service returned 503 on every query, not retried",
+  "Not run: WebSearch and fc.py (Firecrawl out of credits); ClinicalTrials.gov was not re-queried"
+ ],
+ "added_models": [],
+ "considered_not_added": [
+  "KDR Q472H germline variant, B16 tumours carrying the variant dosed with lenvatinib (Ibrahim 2023, doi:10.3390/cancers16010018, full text read): a patient-level claim that carriers would gain from VEGFR inhibition. The 489 genotyped patients were compared on MAPK-inhibitor and anti-PD-1 outcomes only; no carrier was treated with a member drug, and the paper says the claim 'needs to be tested in clinical trials'. No patient comparison.",
+  "B16 (melanoma) subcutaneous tumours in immunocompetent mice dosed with anlotinib, Tianjin group (Feng 2025, doi:10.3389/fonc.2025.1544278; earlier Liu 2020, doi:10.1038/s41419-020-2511-3, abstracts only, melanoma line in Liu 2020 not confirmed): readouts are PD-L1 on tumour endothelium and CD8 T-cell infiltration, measured in no anlotinib-treated melanoma patient; patient specimens in Liu 2020 are lung adenocarcinoma. No patient comparison. Under the retrodiction rule it would pair only with another drug's single-arm result (lenvatinib alone, NCT01136967), the same open question the checker raised for Yang 2024.",
+  "SK-MEL-31 xenografts expressing VEGFR2 R1032Q, lenvatinib (Corsini 2026, doi:10.1038/s41419-025-08404-3, abstract): extracellular-matrix readout with no human counterpart and no patient comparison.",
+  "cRGD-modified anlotinib micelles in a melanoma model (Zhang 2020, PMID 32428675, title only): a different formulation from the member drug's product; no patient comparison.",
+  "A375 xenograft, lenvatinib alone: same system as the draft's a375-xenograft-lenvatinib-tmz track (FDA review lists the study title only; data on file at Eisai). The lenvatinib-alone Phase 2 (NCT01136967) would score on that existing track, not a new one.",
+  "Eisai human melanoma xenograft panel behind the monotherapy Phase 2: no paper or indexed congress abstract found (PubMed, Crossref); ASCO 2013 abstract 9058 is a patient serum-biomarker analysis, not a model.",
+  "Cross-indication track for the pembrolizumab combination (Study 111 / other tumour types as the basis for LEAP-003 and LEAP-004): no source tying the melanoma programme to another indication's data was opened (Taylor 2020 and the LEAP-003 press release could not be opened), so not added under the working rule. Same for anlotinib's entry into melanoma on other indications' data.",
+  "In-silico or exposure-response dose models: the FDA clinical pharmacology review pools melanoma patients (N=182) into population PK and safety analyses, but no model set a melanoma dose; the 20 mg combination dose came from Phase 1b escalation.",
+  "Catequentinib (anlotinib) toxicology: no public source reached, so no safety or dose track (as the draft and check already record).",
+  "Patient-derived organoids, PDX co-clinical or ex-vivo drug-sensitivity use of a member drug in melanoma beyond the tracked Sun 2023 organoids and Smith 2024 acral PDX: none found.",
+  "Lead for existing tracks, not a new system: Mao 2026 (Nat Commun, doi:10.1038/s41467-026-73190-1, NCT04622566, abstract read) reports in paired mucosal-melanoma tumours that neoadjuvant pembrolizumab plus lenvatinib 'induced vascular normalization and increased T cell infiltration in non-responders', a patient-side readout for the engagement entries the draft marks not_measured (yummer17-syngeneic-melanoma, Eisai syngeneic); its primary endpoint (pCR 9.5%) was not met.",
+  "Lead for existing tracks, not a new system: Bi 2026 (Oral Dis, doi:10.1111/odi.70206, abstract read), retrospective pembrolizumab plus anlotinib in 41 advanced oral mucosal melanoma patients, ORR 41.4%, hypertension 29.3%: a later patient side for the omm-organoid-immune-coculture track."
+ ]
+}

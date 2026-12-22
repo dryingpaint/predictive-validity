@@ -1,0 +1,185 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/major-depressive-disorder-grin-pan-positive-modulators.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings after adjudication (dose 2 adjudicated same, so no untested_reason is owed)",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 18796308: DOI resolves to Zhang 2008 (epub 29 Aug 2008), quote verbatim. No human counterpart of slice LTP found; untested/no_prediction stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC9743962 full text. Slice LTP still has no human readout, so untested stands; but a human qEEG biomarker for zelquistinel is claimed by the sponsor (see missing)."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 23303054, epub 5 Dec 2012; quote verbatim in abstract. Opener, untested. The 3-10 mg/kg window is in full text, which I did not open."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2013,
+   "rule": "Checker 3: dose `same` on a target the model system never stated (the drafter's arithmetic); DRAFTER_BRIEF dose: whether the reached dose worked is efficacy, never dose. Would carry untested_reason not_measured.",
+   "note": "Preskorn abstract verbatim. The rat paper states rat doses, no human target; equating mg/kg is the drafter's pairing, and the evidence is that patients responded, which is efficacy. Rat brain target 30-100 nM never measured in people.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does a rat effective mg/kg window, given unscaled to patients, count as a stated regimen target when the evidence it held is response by dose? Not drafter arithmetic: Moskal 2014 states it. Year 2013."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (abstract and PMC9743962). Paper says rat exposures are a basis for predicting human plasma levels; no human PK is public in NCT03586427/NCT03726658. untested/not_measured stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 23303054 abstract verbatim, epub 5 Dec 2012. Opener, untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "rule": "Checker 3: a year later than the earliest public date (DRAFTER_BRIEF evidence rule 6)",
+   "note": "Status same supported (Ham-D17 primary, 116 subjects, abstract). Year too late: Moskal 2014 (doi:10.1517/13543784.2014.852536, epub 20 Nov 2013) already reports clinical antidepressant effect without psychotomimetic effects. A Dec 2012 congress/release is likely; search unavailable.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: earlier than the checker's 2013. Naurex release of 6 Dec 2012 (ACNP) reports the Phase 2a result; rat paper online 5 Dec 2012. Year set to 2012; same on the primary stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry read: NCT02932943 +0.3 (-1.07, 1.72) p=0.648, posted 2019-10-11; NCT02943564 +0.1; NCT02943577 -1.0; relapse trial p>0.46. Allergan 6 Mar 2019 release read, quote there verbatim. No peer-reviewed report found. Quote is an outcome title."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 33059355 abstract verbatim, epub 15 Oct 2020, after the Phase 3 failures: retrodiction, contra fits the rule. Chronic-stress work with rapastinel exists from 2014-2016 (PMIDs 25542689, 26997507), so model_first_use_year 2020 is doubtful; not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry NCT03586427 read: -8.6/-8.0/-9.5/-10.6 vs placebo -7.7, quote verbatim, posted 2022-08-02; PubMed entry date 26 Jul 2022. Contra either way; entry is marked retrodiction yet scored against the later trial (rule question)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 23303054 abstract verbatim. Opener, untested."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "rule": "Checker 3: a year later than the earliest public date (DRAFTER_BRIEF evidence rule 6)",
+   "note": "Preskorn abstract verbatim; same supported, and the Allergan 2019 release (read) agrees. Year too late: Moskal 2014 (epub 20 Nov 2013) states antidepressant activity without psychotomimetic side effects in clinical studies. On-target harm carries `modality`.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: Naurex release of 6 Dec 2012 states no psychotomimetic effects; rat battery online 5 Dec 2012, so prospective. Year set to 2012, earlier than the checker's 2013; same stands."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC9743962. Registry: 0 serious events in 200 zelquistinel patients (NCT03586427), 0 in NCT03726658 drug arms. No patient-side sentence found, so untested stands under rule 3. Earlier public tolerability statement not checkable."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2005,
+   "rule": "Checker 3: a year later than the earliest public date (DRAFTER_BRIEF evidence rule 6: a track opens at its own drug's first use)",
+   "note": "PubMed 19446371 quote verbatim, epub 14 May 2009. NCT01844726 re-read: BOLD 0.16 vs 0.08 p=0.10, accuracy 72.5 vs 75.2 p=0.57, terminated; untested/unsettled stands, prospective. Moskal 2005 (doi:10.1016/j.neuropharm.2005.06.006, epub 26 Jul 2005) already reports rat eyeblink learning.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: Moskal 2005 (PMID 16051282, epub 26 Jul 2005, abstract read) reports rat trace eyeblink learning; year set to 2005, source and quote moved to it. Untested/unsettled stands (rule 5)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 35882204 quote verbatim; first public 26 Jul 2022, after rapastinel Phase 3 results (posted 2019-10-11), so retrodiction; antidepressant-like in mice did not reproduce them: contra, not same. Effect size not seen (abstract only).",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Human qEEG engagement biomarker for zelquistinel: Gate Neurosciences release, 7 Nov 2023 (https://www.businesswire.com/news/home/20231107912541/en), says the apimostinel Phase 1 qEEG results 'validate similar qEEG biomarker observations with zelquistinel in prior clinical studies'. Tier 5, healthy volunteers; no model-side (rodent qEEG) source for zelquistinel was found, and the zelquistinel data themselves are not public. No human EEG for rapastinel was found (PubMed: only the rat study, Banerjee 2020).",
+  "Earlier public date for the rapastinel Phase 2a result: Moskal 2014, Expert Opin Investig Drugs, doi:10.1517/13543784.2014.852536, epub 20 Nov 2013 (abstract only). NCT01234558 primary completion was June 2012 and Burgdorf 2013 (epub 5 Dec 2012) says Phase II was under way; a December 2012 congress abstract or Naurex release may put it in 2012, which could not be searched.",
+  "Rapastinel repeat-dose Phase 2b trial NCT01684163 (completed April 2014, no posted results); the Preskorn 2015 abstract says it 'showed sustained therapeutic benefit with repeated dosing'. Not listed in patient_trials.",
+  "Rapastinel suicidality trial in MDD NCT03352453 (terminated, results posted 2020-08-14) and monotherapy/relapse trials NCT03614156, NCT03668600 (results posted 2020) are not named in the draft; none changes a status.",
+  "Burgdorf 2022 also ran zelquistinel in a 'chronic social deficit mouse model' and in phencyclidine hyperlocomotion (called target engagement); the first has no efficacy track of its own.",
+  "Earlier use of the rat learning track: Moskal 2005, Neuropharmacology, doi:10.1016/j.neuropharm.2005.06.006 (epub 26 Jul 2005; abstract read): GLYX-13 0.5-1.0 mg/kg IV enhanced trace eyeblink conditioning in rats. model_first_use_year of rat-learning-memory-tasks should be 2005, not 2009."
+ ],
+ "overall": "accept_with_corrections",
+ "unverified": [
+  "Whether the rapastinel Phase 2a result was public in 2012 (web search budget exhausted; Europe PMC refused).",
+  "Whether zelquistinel Phase 2 tolerability or efficacy was described publicly before the registry posting of 2 Aug 2022.",
+  "Preskorn 2015, Pothula 2021, Zhang 2008, Burgdorf 2013 and Moskal 2014 were read as abstracts only; Donello 2019's quoted comparison sentences were not re-read in full text.",
+  "No peer-reviewed report of the Phase 3 trials was found; the failure rests on four registry records and the Allergan release, all read."
+ ],
+ "rule_questions": [
+  "Dose: does a rat effective dose window in mg/kg, carried to patients without scaling, count as a regimen target the model stated? And can 'patients responded at that dose' be the evidence the target was reached, when the model's stated exposure (brain 30-100 nM) was never measured in people?",
+  "Retrodiction against a mixed prior record (one positive Phase 2, three negative Phase 3 trials of the sibling drug): which prior result decides retro versus contra?",
+  "A model result first public after a sibling drug's patient results but a week before its own drug's first patient result: is it scored as a retrodiction against the sibling, or prospectively against its own trial? Efficacy 5 marks retrodiction true and scores against the later trial.",
+  "Can a registry results table (numbers, no sentence) support a status? Efficacy 3 quotes an outcome title for a contra; safety 3 stays untested because the adverse-event tables give no sentence.",
+  "An on-target harm (dissociation) tested in the model for only one modality's drug: does the entry carry `modality` or stay pooled?",
+  "A human engagement biomarker known only from a sponsor release that names no model-side source: does it open an untested track, or is it left out until a model source is public?"
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/constipation-disorder-gucy2c-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in PubMed abstract (PMID 26558155). NCT05107219 read: results posted 2026-12-16, duodenal cGMP 1.46/1.52/0.84 pmol/mg, no analysis posted. Untested (unsettled) holds; see rule question 2."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in abstract. NCT01705938 first posted 2012-10-12, no results. Opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2019,
+   "rule": "CHECKER_BRIEF 3, first bullet: a contra from a pairing whose trial source attributes the result to conditions the model never tested should be untested",
+   "note": "Quote verbatim in abstract; registry NCT03300570 posted 2019-12-17, change -0.42 vs -0.22 pmol/mg, p=0.15. Source blames lack of delivery to distal rectum, which a cell assay never tested. Propose untested (not_measured), folded into opener.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "CHECKER_BRIEF 3, first bullet: a paired contra whose trial source blames delivery to the distal rectum, which a cell assay never tested, is untested; reason unsettled (rule 5). The bullet is not limited to efficacy."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Label sentence verbatim in bundle (also in ClinPharm review). Species still not public: pharmacology review 404 at FDA on recheck; no bundle file names species. model_id says rodent without a source."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Medical review sentence verbatim in bundle. Retro holds: animal data first public 2017, after Shailubhai 2013 (epub 2013-04-27) and linaclotide. Downstream tier correct."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Medical review sentence verbatim in bundle. Opener stands; earliest registered plecanatide trial is NCT01053962 (2010-01-22)."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Summary review clause verbatim. Shailubhai 2013 abstract confirms tolerance to 48.6 mg, public before the 2017 margin. Retro follows the retrodiction rule; margin_stated on a margin public after the trials is rule question 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Label sentence verbatim. Opener stands; whether normal-animal pharmacology is an efficacy model is rule question 4."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in abstract (PMID 28169285, epub 2017-02-07); primary endpoint; NCT01982240 results posted 2019-03-21. Retro holds: linaclotide, same target, worked first. Second phase 3 NCT02122471 belongs in patient_trials."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 2 (a result known only from a press release or SEC filing must be found; tier 5, trial_unreported) with rule 6 dating and the retrodiction rule for efficacy",
+   "note": "Opener quote verbatim in abstract. Result exists: Synergy 10-K (filed 2015-03-16) says SP-333 met the OIC phase 2 primary endpoint, announced 2014-11-19. Add tier 5 entry, retro, 2017 (model side public 2017), trial_unreported true.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Evidence rule 2 and rule 6 with the retrodiction rule: the 10-K reports the phase 2 primary endpoint met (2014); model side public 2017, so retro 2017, tier 5. A sibling-dosed model is allowed (product_in_model false)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Summary review sentence verbatim in bundle. Opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Miner 2017 diarrhoea sentence verbatim in abstract; monkey diarrhoea verbatim in summary review. Retro holds: plecanatide human safety public 2013, toxicology 2017."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Summary review sentence verbatim. No registered plecanatide trial dosed children under 6 (NCT03120520 12-17 y; NCT03596905 6-17 y, IBS-C). Untested (not_measured) holds. model_first_use_year 2017 is a publication date, unlike the 2010 proxies."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2012,
+   "rule": "DRAFTER_BRIEF retrodiction rule: a retrodiction is scored against the patient results public before it (retro when it reproduced them, contra when it did not); its first prospective prediction afterwards is a fresh entry",
+   "note": "Quote verbatim in abstract (PMID 22436048, epub 2012-03-21). Note is wrong: plecanatide's phase 2a constipation result was public 2010-10-06 (press release). The genotype was a retrodiction at publication; propose retro 2012, not an untested opener.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (efficacy is about the target): plecanatide phase 2a (2010-10-06) and linaclotide's trials were public before the genotype (2012), which reproduced them. Retro 2012; the draft's 'no member drug had reported' was wrong.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Miner 2017 quote verbatim in abstract (PMID 28169285, epub 2017-02-07); primary endpoint. Retro holds: plecanatide phase 2a (2010) preceded the genotype (2012). Linaclotide's dates not re-opened. Pairing is the drafter's; class level correct.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2012,
+   "rule": "DRAFTER_BRIEF retrodiction rule: a retrodiction is scored against the patient results public before it (retro when it reproduced them, contra when it did not); its first prospective prediction afterwards is a fresh entry",
+   "note": "Quote verbatim in abstract. Plecanatide's own patient safety result was public 2010-10-06: 14 days, 0.3-9 mg, 'no patients receiving plecanatide reported diarrhea'. The genotype is a retrodiction that did not reproduce it; low confidence, see rule question.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Retrodiction rule: plecanatide's own result (2010-10-06, no diarrhoea) preceded the genotype (2012), which did not reproduce it: contra 2012; entry 5 is the fresh prospective entry. Open: does a 14-day press-release trial count?",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Miner 2017 diarrhoea sentence verbatim in abstract. Stands as same/partial only as the first prospective prediction after the 2012 retrodiction entry (safety 4 as corrected); if adjudication folds the two, the status is not retro, since the earlier result showed no diarrhoea.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Dolcanatide (SP-333) phase 2 in opioid-induced constipation, NCT01983306: Synergy Pharmaceuticals 10-K for 2014, filed 2015-03-16 (https://www.sec.gov/Archives/edgar/data/1347613/000110465915020147/a15-1897_110k.htm): 'On November 19, 2014 we announced positive top-line results from a phase 2 trial ... in 289 patients with opioid-induced constipation (OIC). Preliminary analysis of the data indicates SP-333 met the study's primary endpoint ... statistically significant improvement in mean change from baseline in the number of spontaneous bowel movements during Week 4'. No p-values given; quote assembled from fragments returned by the fetch (near-verbatim). The draft's efficacy entry 3 says the result was not found.",
+  "Second plecanatide phase 3 in chronic idiopathic constipation, NCT02122471 (results posted 2019-03-14), the dose-ranging trial NCT01429987 (results posted 2017-11-29) and the phase 2a NCT01053962 (results posted 2020-01-02) are not in efficacy patient_trials; registry dates confirmed through the ClinicalTrials.gov API.",
+  "NCT03300570 registry numbers (dolcanatide vs placebo change in rectal cGMP -0.42 vs -0.22 pmol/mg, Wilcoxon p=0.15, 0% PD responders in both arms; grade 3+ diarrhoea 7.1% vs 0%) were not read by the drafter; they agree with the Weinberg 2021 abstract.",
+  "NCT05107219 also posts luminal-fluid cGMP (52.3 plecanatide vs 15.5 undosed, geometric means) and tissue phospho-VASP (0.20 vs 0.13), both in the same direction as duodenal tissue cGMP and both without a posted test; the draft cites only tissue cGMP.",
+  "Rat visceral-hypersensitivity models for plecanatide and dolcanatide (Boulete 2018, doi:10.3748/wjg.v24.i17.1888; the label's 'animal model of visceral pain') have no track; they predict abdominal pain, an IBS-C endpoint, so leaving them out of a constipation tile looks right but is not stated in the draft."
+ ],
+ "not_verified": [
+  "Species and design of plecanatide's animal pharmacology: the FDA pharmacology review still returns 404, and no other bundle file names them.",
+  "Papers read at abstract level only (Miner 2017, Weinberg 2021, Shailubhai 2015, Shailubhai 2013, Boulete 2018), through PubMed; Europe PMC refused the requests.",
+  "Whether plecanatide's T84 or animal data were public before 2015/2017 in a congress abstract or patent: web search budget was exhausted, so the 2015 and 2017 first-public dates rest on the draft.",
+  "The dolcanatide phase 2 press release itself (2014-11-19) was not retrieved; the result is from the sponsor's 10-K, which gives no p-values or per-dose numbers. Only the first 100,000 characters of the 10-K were read.",
+  "Models check: Fiskerstrand 2012, Romi 2012 and Miner 2017 read at abstract level only (PubMed). The plecanatide phase 2a press release (2010-10-06) was read in a news-medical.net reprint (https://www.news-medical.net/news/20101006/Synergy-reports-positive-results-from-plecanatide-Phase-IIa-clinical-trial-for-chronic-constipation.aspx), not from the sponsor; the page gives no patient count. Linaclotide's constipation trial dates, which the efficacy retrodiction also rests on, were not re-opened. Whether plecanatide's phase 1 volunteer data (congress abstract, 2009) reported diarrhoea was not checked."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does the 'trial source attributes the result to conditions the model never tested -> untested' rule apply to engagement? Dolcanatide raised cGMP in T84 cells; oral dosing did not raise it in the distal rectum, and the source blames delivery to that site. The same paper's stability-in-intestinal-fluid assay did use the T84 readout.",
+  "A registry record shows the model's readout moved in the predicted direction (duodenal cGMP 1.46 vs 0.84 pmol/mg, n=12 vs 14) with no statistical test posted: is that same with direction_only, or untested (unsettled)? And may an untested opener carry the later registry_date and patient numbers because a second untested entry is not allowed?",
+  "Dose: the checker brief lists margin_stated where no model source stated the margin before the trial as a failure, but the retrodiction rule scores a margin first public after the drug's own patient data as retro. Which governs: retro with margin_stated true, or untested?",
+  "Efficacy: the class had no constipation disease model, only secretion and transit pharmacology in normal animals. Is that a model relied on for efficacy (scored, here retro), or is the efficacy cell an empty list with the pharmacology scored under engagement only?",
+  "A member drug never run in the model (dolcanatide, product_in_model false) has a tier 5 patient result (2014) and the sibling's model data became public later (2017): does the result score on that track as retro dated 2017, or stay untested because the model made no prediction for that drug?",
+  "regulatory_reliance: juvenile-mouse deaths set a boxed warning and a contraindication under 6 years. Is a model used to restrict a label reliance, or only a model accepted in place of a trial?",
+  "Engagement retrodiction: do earlier patient results on a different readout tier (linaclotide stool and transit effects, public before the 2015 T84 paper) make a cGMP cell assay a retrodiction, or only an earlier human result on the same readout?",
+  "Models check, safety, human genetics: the drug's own earlier patient result (plecanatide phase 2a, press release 2010-10-06, 14 days at 0.3-9 mg, no diarrhoea reported) preceded the genotype (2012), so the genotype is a retrodiction. It did not reproduce that result (carriers have diarrhoea), and the later phase 3 (2017) showed diarrhoea as the most common adverse event. Is the track contra at 2012 then same at 2017 as a fresh prospective entry, or does a short, small trial reported only by press release not count as the patient result a retrodiction is scored against (leaving same, or retro, at 2017)?"
+ ],
+ "lint_models": "1 finding after the added tracks were merged: 'engagement | entry 3: latest entry of its track is untested without untested_reason' (not an entry of the added track)"
+}

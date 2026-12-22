@@ -1,0 +1,168 @@
+{
+ "tile": "osteoarthritis-oprd1-agonists",
+ "searched": [
+  "PubMed esearch: ADL5859 OR ADL5747 OR \"ADL-5859\" OR \"ADL-5747\" (12 papers; titles and dates read, abstracts of PMID 22700431, 36059958, 28001096, 25447299)",
+  "analyses/model-system-atlas/sources/manifest.csv grep for ADL (no rows: neither drug has an FDA or EMA review)",
+  "Blaine 2022 full text (PMC9428791, BioC) for ADL5859 seizure data in mice",
+  "Nozaki 2012 full text (PMC3422521): Europe PMC returned 503 and BioC had no record; abstract only",
+  "Adolor 10-K for 2009 (SEC EDGAR) for osteoarthritis, plasma variability, food effect, animal models",
+  "Adolor press release 29 Feb 2008 (SEC EDGAR 8-K exhibit) for the dental pain result",
+  "ClinicalTrials.gov API: NCT00979953 (arms, adverse events), NCT00993863, NCT00626275 (dates, results posting)"
+ ],
+ "added_models": [
+  {
+   "model_id": "adl5859-other-pain-trials",
+   "model": "ADL5859 phase 2a trials in other pain conditions (dental surgery, diabetic neuropathy, rheumatoid arthritis)",
+   "model_kind": "cross_indication",
+   "model_first_use_year": 2008,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "drug": "adl-5859",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "population": "Unselected (adults with painful knee osteoarthritis)",
+      "subjects": "patients",
+      "comparison_stated": false,
+      "model_src": "https://clinicaltrials.gov/study/NCT00993863",
+      "model_src_tier": 3,
+      "trial_unreported": true,
+      "patient_signal_reversed": false,
+      "print_year": null,
+      "registry_date": "2009-10-14",
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": false,
+      "imported_from": null,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "confidence_note": "Press release of 29 Feb 2008 read in full (8-K exhibit). The registry record NCT00993863 (first posted 2009-10-14) holds no results. The same release says the companies were 'planning to conduct an additional study of ADL5859 in treating pain associated with osteoarthritis'. Tie to the osteoarthritis program: Adolor's 10-K for 2009 (filed 2010-02-26, https://www.sec.gov/Archives/edgar/data/1076167/000119312510042406/d10k.htm): 'To date, we have studied ADL5859 in three Phase 2a clinical studies and in each case the compound has not achieved a statistically significant difference in efficacy versus placebo. Notwithstanding these results, we initiated an additional Phase 2a study'. Patient side is the 17 June 2010 press release; the registry record NCT00979953 (results posted 2015-05-07) agrees: week-2 pain change ADL5859 -1.77, placebo -2.20, oxycodone CR -2.24. No peer-reviewed report of the trial exists. The rheumatoid arthritis trial (NCT00626275, results posted 2015-07-01) is the model-side record with a working naproxen control, as the checker reports; I did not reread its results. Osteoarthritis press release (https://www.sec.gov/Archives/edgar/data/1076167/000110465910034818/a10-12253_1ex99d1.htm): 'neither oxycodone CR nor ADL5859 nor ADL5747 demonstrating a statistically-significant improvement over placebo'.",
+      "judgement": "ADL5859's three earlier failures (dental pain Feb 2008; diabetic neuropathy and rheumatoid arthritis pain Dec 2008) predicted no relief in osteoarthritis, and ADL5859 did not beat placebo there. Left untested because the osteoarthritis trial could not detect a known analgesic: oxycodone CR failed too despite clear opioid side effects (constipation 30, nausea 32 of 104). If that trial is ruled a valid test, this entry is same with comparison_stated false. Cross-indication admission rule is open, pending a ruling; admitted here because the sponsor's filings tie the osteoarthritis study to these trials. One entry, dated at the track's opening, because the status never changed; the osteoarthritis result became public on 17 June 2010.",
+      "year": 2008,
+      "status": "untested",
+      "source_tier": 5,
+      "epub_year": 2008,
+      "confidence": "medium",
+      "note": "ADL5859 showed no efficacy signal in dental pain (2008); the 2010 knee osteoarthritis trial showed none either, but its oxycodone control also failed.",
+      "short": "Failed elsewhere; osteoarthritis trial inconclusive",
+      "src": "https://www.sec.gov/Archives/edgar/data/1076167/000119312508043321/dex991.htm",
+      "srcLabel": "Adolor press release Feb 2008",
+      "quote": "Top-line results from a recently completed Phase 2a exploratory study in acute dental surgery pain, 33CL230 (Study 230), indicated that ADL5859 was generally well tolerated, but showed no efficacy signal in this model.",
+      "endpoint_role": null,
+      "outcome_tested": null,
+      "untested_reason": "unsettled",
+      "reason": "Active control failed too",
+      "patient_trials": [
+       {
+        "nct": "NCT00979953",
+        "registry_date": "2015-05-07",
+        "doi": null,
+        "quote": "The purpose of this study is to determine the efficacy of ADL5859 versus placebo and ADL5747 versus placebo in relieving pain in participants with osteoarthritis of the knee."
+       }
+      ]
+     }
+    ],
+    "dose": [
+     {
+      "drug": "adl-5859",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "population": "Unselected (adults with painful knee osteoarthritis)",
+      "subjects": "patients",
+      "comparison_stated": false,
+      "model_src": "https://clinicaltrials.gov/study/NCT00993863",
+      "model_src_tier": 3,
+      "trial_unreported": true,
+      "patient_signal_reversed": false,
+      "print_year": null,
+      "registry_date": "2015-05-07",
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": false,
+      "imported_from": null,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "confidence_note": "10-K for 2009 read (filed 2010-02-26). It also says: 'We modified the protocol design for the OA and PHN studies based on these findings'. What was modified is not stated; the registry record NCT00979953 posts no pharmacokinetic results, though the study was designed to evaluate pharmacokinetics. Adolor's 18 Dec 2008 release first reported the variability (per the draft; not reread).",
+      "judgement": "The dental-pain and neuropathy trials gave a pharmacokinetic warning, not an exposure target, and neither their plasma data nor the osteoarthritis trial's are public, so nothing can be scored. No separate 2008 opener: the first public statement tying these trials' exposure data to the osteoarthritis protocol is this filing. Cross-indication admission rule is open, pending a ruling; admitted here because the sponsor's filings tie the osteoarthritis study to these trials.",
+      "year": 2010,
+      "status": "untested",
+      "source_tier": 5,
+      "epub_year": 2010,
+      "confidence": "medium",
+      "note": "Plasma levels varied widely in the earlier ADL5859 trials, so the osteoarthritis protocol was changed; no exposure data are public.",
+      "short": "Variable exposure; no data public",
+      "src": "https://www.sec.gov/Archives/edgar/data/1076167/000119312510042406/d10k.htm",
+      "srcLabel": "Adolor 10-K 2009",
+      "quote": "In the Dental Pain and DPN studies, we observed a high degree of variability in plasma levels, a finding which we believe may have impacted the results.",
+      "untested_reason": "unpublished",
+      "reason": "Exposure data not public",
+      "blocked_by": null,
+      "margin_stated": null
+     }
+    ]
+   }
+  },
+  {
+   "model_id": "mouse-racine-seizure-assay",
+   "model": "Mouse seizure scoring (modified Racine scale) after δ agonist dosing",
+   "model_kind": "animal",
+   "model_first_use_year": 2022,
+   "prediction_level": "class",
+   "cells": {
+    "safety": [
+     {
+      "drug": "adl-5859",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "population": "Unselected (adults with painful knee osteoarthritis)",
+      "subjects": "patients",
+      "comparison_stated": false,
+      "model_src": "https://doi.org/10.3389/fphar.2022.914651",
+      "model_src_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "print_year": 2022,
+      "registry_date": "2015-05-07",
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": true,
+      "imported_from": null,
+      "magnitude": "direction_only",
+      "magnitude_basis": "Racine score about 1 in wild-type mice at 30 mg/kg vs no convulsion among 101 patients at 150 mg twice daily for 14 days",
+      "source_calls_it": "partial",
+      "confidence_note": "Full text read (PMC9428791). Mice were dosed intraperitoneally at 30 mg/kg, called equi-antinociceptive; patients took the drug orally. Patient side: registry NCT00979953 (results posted 2015-05-07), ADL5859 arm 2 serious events in 101 (biliary dyskinesia, COPD), no convulsion or seizure listed; first public in the 17 June 2010 press release ('well tolerated'). The paper says only that ADL5859 'was deemed safe enough to enter phase II clinical trials'; it does not set its mouse result beside the trial.",
+      "judgement": "Retrodiction by date: the mouse seizure data came twelve years after the patient result. Scored retro, partial: wild-type mice showed only weak seizure-like behaviour (Racine about 1), far below SNC80, which fits the absence of convulsions in patients but is not a clean zero. A stricter reading is contra (a seizure signal the patients did not show). Seizure scores rose in β-arrestin 1 knockout mice, which the authors call a poor model; not scored. Fourteen days in 101 patients is a weak test.",
+      "year": 2022,
+      "status": "retro",
+      "source_tier": 1,
+      "epub_year": 2022,
+      "confidence": "low",
+      "note": "ADL5859 gave weak seizure-like behaviour in wild-type mice, far less than SNC80; no convulsion occurred in 101 osteoarthritis patients.",
+      "short": "Weak mouse seizures; none in patients",
+      "src": "https://doi.org/10.3389/fphar.2022.914651",
+      "srcLabel": "Blaine 2022",
+      "quote": "SNC80, ADL5859 and ARM390 produce weak, but not non-existent seizure activity in wild-type mice",
+      "reason": "Weak mouse signal, no patient convulsions"
+     }
+    ]
+   }
+  }
+ ],
+ "considered_not_added": [
+  "Mouse locomotor activity and δ-receptor-eGFP knock-in internalization (Nozaki 2012): the abstract says the two drugs 'did not induce either hyperlocomotion or receptor internalization in vivo'; neither readout names a harm or a pharmacodynamic measure taken in people, and the full text was not reachable, so no comparison could be written.",
+  "Osteoarthritis-specific animal models (monoiodoacetate, meniscal transection) with ADL5859 or ADL5747: none among the 12 PubMed papers on the two drugs.",
+  "Human evoked-pain or healthy-volunteer pharmacodynamic model: none in the registry (checker's finding; phase 1 studies measured safety and pharmacokinetics only).",
+  "ADL5747 cross-indication track (post-herpetic neuralgia, NCT01058642): started January 2010, in parallel with the osteoarthritis trial, so it was not a basis for it.",
+  "Cross-indication safety (ADL5859 'generally well tolerated' in dental pain): the filings tie the osteoarthritis protocol to the earlier trials' efficacy and plasma-level findings, not to their safety; osteoarthritis has its own patient safety data.",
+  "Mouse forced swim test (Le Bourdonnec 2008; PMID 27044434): an antidepressant readout, no bearing on osteoarthritis pain.",
+  "β-arrestin 1 knockout mouse seizures (Blaine 2022): the authors call these mice 'a poor model system'; folded into the judgement of the wild-type seizure track, not a track of its own.",
+  "In-silico and cell assays (cryo-EM docking PMID 39333070, molecular dynamics PMID 35938617, In-Cell Western PMID 36225576, heteromer assay PMID 23097213): no patient comparison.",
+  "Le Bourdonnec 2008 and 2009 full texts (ACS paywall) were not reachable, so any rat system in them beyond the draft's two tracks is unverified."
+ ]
+}

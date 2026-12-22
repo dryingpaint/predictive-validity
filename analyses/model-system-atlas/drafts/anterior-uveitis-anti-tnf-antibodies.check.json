@@ -1,0 +1,182 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/anterior-uveitis-anti-tnf-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Urech (PMID 19293161, epub 2009-03-16) resolves; quote verbatim in abstract. No human readout of TNF neutralisation in the eye exists in Thiel, Pasquali or either registry record, so untested/no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ottiger (PMID 18757511, epub 2008-08-29) resolves; quote is the abstract's conclusion verbatim. Opener, untested. IOVS full text returned 403, so how 'therapeutic level' is defined was not read."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Thiel (PMID 23490328, epub 2013-03-13) resolves; quote verbatim. Aqueous target reached, vitreous undetectable 5 of 6: same + partial fits. NCT00820014 has no posted results. Earlier congress abstract not excluded; full text not read."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Pasquali full text (PMC9206391) read: quote verbatim, modelling sentence as the draft gives it. Trial measured serum only; no aqueous sampling. untested/not_measured holds. Whether licaminlimab was dosed in rabbits is not stated."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (unsettled: unreported or inconclusive); rule 2 tier 3",
+   "note": "Rosenbaum (PMID 8148240) resolves; quote verbatim. Status holds, but 'never reported' is wrong: EU register 2008-004862-24 posted a results summary 2016-07-22 (stopped early, 10 treated, efficacy not analysed). Unsettled because inconclusive, not unreported."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (unsettled)",
+   "note": "Dick 1996 (PMID 8647162) resolves; quote is the first clause of the sentence, verbatim, truncation disclosed. Same fix to the note as efficacy 1: the ESBA105 pilot has a 2016 EU register summary with no efficacy analysis."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Pasquali cites animal uveitis models through Dick 2004, so EAU is the system relied on. Dick 1996 predates patient anti-TNF uveitis data: prospective. Direction-only same at low confidence is fair; anterior-chamber effect in rats was a delay only."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Furrer (PMID 18757508) resolves; quote verbatim. No toxicology paper among the 11 PubMed records for either member. IOVS full texts returned 403, so no rabbit tolerability statement could be ruled out. Patient side missed the EU register summary."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Koizumi (PMID 12714660, in PubMed 2003-04-26) resolves; quote is the abstract's conclusion verbatim. Opener at first use, untested. Avunduk 2004 sentence in the confidence note also verbatim. Class level is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction: efficacy model first public after any drug's patient result on the target; reproduced, so retro",
+   "note": "El-Shabrawi (PMID 12466181, Dec 2002) resolves; quote verbatim. Koizumi public April 2003, after it, and reproduced the direction: retro, year 2003. Uncontrolled seven-patient series of a non-member; readouts differ (rat retina, patient anterior chamber).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "First prospective prediction after a retrodiction is a fresh entry scored as usual",
+   "note": "Pasquali full text (PMC9206391): quote verbatim. NCT02482129 results first posted 2017-08-28. Model public 2003, trial result 2017: prospective, so same, not retro. Direction only; non-member, subcutaneous in rats, no placebo arm.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Diaz-Llopis (PMID 17803432, in PubMed 2007-09-07) resolves; quote is the abstract's conclusion verbatim. Opener at first use, untested. Hosseini 2009 and Yuksel 2014 not opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction: efficacy model first public after any drug's patient result on the target; reproduced, so retro",
+   "note": "El-Shabrawi quote verbatim. Rabbit result public 2007, five years after the patient series, same drug and route, direction reproduced: retro, year 2007. Hosseini 2009 motive quote in the confidence note not re-opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "First prospective prediction after a retrodiction is a fresh entry scored as usual",
+   "note": "Pasquali quote verbatim in full text; registry posting 2017-08-28 sets the year. Rabbit system public 2007, before the licaminlimab result: prospective, so same. Direction only; full antibody by vein in rabbits, scFv drops in patients.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "rule": "A retrodiction that reproduced the patient result is retro; its first prospective prediction afterwards is a fresh entry scored as usual. The same system keeps the same model_id",
+   "note": "Johnsen-Soriano 2010 (PMID 20482400, in PubMed 2010-05-21) is this same system: infliximab and adalimumab in rat EIU, 'Both drugs ameliorated the histopathological score'. The system's latest result before 2017 predicted benefit; contra rests on 1993 and 1995 only.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Retrodiction rule: Johnsen-Soriano 2010 (PMID 20482400, verified) is this system's retro; the 2017 entry is its first prospective test afterwards, scored as usual. Open rule question: do the 1993/1995 pre-patient failures keep it contra?"
+  }
+ ],
+ "missing": [
+  "ESBA105 acute anterior uveitis pilot (NCT00823173 = EudraCT 2008-004862-24, protocol ESBA105CRD04) has a tier 3 results summary, first published 2016-07-22: https://www.clinicaltrialsregister.eu/ctr-search/trial/2008-004862-24/results . Terminated December 2010 for recruitment; 10 patients treated, 1 discontinued for an adverse event; 'no descriptive data analyses were carried out'; primary outcome 'no relevant or clinically significant systemic exposure to ESBA105 detected'; no deaths or SAEs, 6 patients with 13 AEs. The draft's notes, reasons and confidence_notes say the pilot never reported; statuses are unchanged but the wording and the safety cell's patient side should cite it.",
+  "Rat endotoxin-induced uveitis with etanercept (Koizumi 2003, https://doi.org/10.1167/iovs.02-0589, online 2003-04-25): 'Anti-TNF-alpha treatment reduces the LPS-induced increases in leukocyte rolling, adhesion, and vascular leakage'. Public after infliximab worked in HLA-B27 acute anterior uveitis patients (El-Shabrawi 2002, https://doi.org/10.1016/s0161-6420(02)01292-7, December 2002), so a retrodiction under the brief. The draft names it and three later EIU studies (Avunduk 2004, Diaz-Llopis 2007, Hosseini 2009; not opened by me) in a judgement field but gives them no track.",
+  "The rabbit model's stated low systemic exposure from drops (Furrer 2008: 25,000-fold below i.v.) was measured in people three times (Thiel 2013: detected in 17 of 55 serum samples, none a day later; the EU register summary for the ESBA105 uveitis pilot; Pasquali 2022: undetectable in most patients) and is scored on no track.",
+  "Licaminlimab multiple-ascending-dose study in healthy volunteers (Pasquali 2022: 'safe and well tolerated for the entire duration of drug administration (12 days) including the maximum dosing frequency of 12 drops/day for 5 days'): no registry record or paper found; not mentioned in the dose or safety cell.",
+  "Searched and not found: any member drug dosed in an animal uveitis model, a press release or filing reporting a failed uveitis trial of either member, or an earlier congress abstract of Thiel 2013 or of the licaminlimab trial (PubMed's 11 records for ESBA105/licaminlimab/LME636 and two web searches; Europe PMC and OpenAlex were unavailable).",
+  "Rat endotoxin-induced uveitis with infliximab or adalimumab (Johnsen-Soriano 2010, https://doi.org/10.3109/09273940903521964, PMID 20482400, in PubMed 2010-05-21): 'Both anti-TNF-alpha drugs were effective in reducing histopathological inflammation'; only infliximab partly prevented blood-aqueous barrier disruption. An anti-TNF antibody in rat EIU, so it belongs to the existing system rat-eiu-anti-tnf-antibody, which has no entry for it. Public after El-Shabrawi 2002, so a retrodiction that reproduced the patient result (retro, 2010), standing between the 1993 opener and the 2017 licaminlimab entry. [CHECKER_BRIEF / models]"
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A model result that post-dates a NON-member's patient result on the same target (etanercept in rat EIU, 2003, after infliximab in patients, 2002) is a retrodiction by the brief, but `drug` must be a member and no member had a patient result then. Does it get a `retro` entry on a member's track, or none as the draft decided?",
+  "Is rat EIU under an anti-TNF antibody (no effect 1993, worse 1995) the same system as rat EIU under a TNF receptor fusion (benefit 2003)? The draft keeps them apart by blocking agent for EIU, yet defines the EAU system by a receptor fusion. If one system, is the 2017 licaminlimab entry contra (prospective results) or same (latest result)?",
+  "The efficacy contra pairs systemic or intravitreal antibody to rodent TNF in rats with a topical scFv in patients. The 'model never run under the trial's regimen makes no prediction' rule is written under safety only. Does it apply to an efficacy pairing?",
+  "The licaminlimab trial was randomized against dexamethasone with no placebo and no between-arm inference, judged on a pre-set single-arm Bayesian bar (lower bound above 30%) in a disease that can remit untreated, with the comparator at 90%. The brief covers a single-arm trial with NO bar; is a pre-set bar met scored as a positive primary endpoint?",
+  "A registry results record that reports early termination and states efficacy was not analysed: is that `unsettled` with no new dated entry (as scored here), or does the 2016 posting open its own entry?",
+  "Is a model's stated low systemic exposure a dose prediction to score when patients' serum confirmed it, or outside the dose question because it is neither an exposure target nor a tolerability margin?",
+  "One system gave opposite results at different dates: anti-TNF antibody in rat EIU did nothing (1993) or worsened it (1995) before any patient result, then helped (2010, a retrodiction after infliximab worked in patients in 2002). No member had a patient result until 2017. Is the 2017 licaminlimab entry `same` (fresh entry after the 2010 retro, as the etanercept and rabbit tracks are scored) or `contra` (the system's only prospective results, and 'a failed model stays failed' if the non-member 2002 result already failed it)? [CHECKER_BRIEF / models]"
+ ],
+ "not_verified": [
+  "IOVS full texts of Ottiger 2008 and Furrer 2008 (403): the definition of therapeutic level and any ocular tolerability statement.",
+  "Full texts of Thiel 2013, Urech 2009, Rosenbaum 1993, Dick 1996 and De Vos 1995: abstracts only.",
+  "No FDA review bundle exists for either member (sources/manifest.csv has no row), so model_filed null could not be checked against a regulator document."
+ ]
+}

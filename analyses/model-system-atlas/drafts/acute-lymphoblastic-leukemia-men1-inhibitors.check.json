@@ -1,0 +1,242 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/acute-lymphoblastic-leukemia-men1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year as untested",
+   "note": "PMID 31821784 abstract carries the quote verbatim. Opener stands. model_filed true is the Applicant's filing only: FDA wrote the VTP-50469 studies were 'not reviewed for this application nor used to support the NDA'."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2023,
+   "rule": "Evidence rule 6 (dating): year is the earliest date the comparison was public, even when a later document is the source of the status",
+   "note": "Quote verbatim in the review. Issa 2023 (Nature, online 15 Mar 2023, full text read) reports the same pooled patient RNA-seq: MEIS1, HOXA9, PBX3 down, CD11b, CD14 up. Year should be 2023; the 2021 ASH abstract could not be opened.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status undisputed: same. Evidence rule 6 dates it at the earliest public patient result, not the 2024 review; engagement is a claim about the target, so pooled patients count. Year 2023 at latest (pooled ASH abstract, 2021)."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: opener at model_first_use_year, proxy allowed",
+   "note": "Quote verbatim; the next sentence reads 'The activity of revumenib was not evaluated in nonclinical models of ALL'. MV4;11 and MOLM-13 studies in rats and NSG mice are tabulated. 2019 is a proxy year, as the draft says."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dose table: target reached is same; the target belongs to the model system that stated it",
+   "note": "Quote verbatim, in an Applicant-written 'Data' paragraph; a second passage states 'Cavg above KMT2Ar IC90 in at least 90% of patients' from the xenograft model. Target reached, no margin stated. Issa 2023 gives no IC90 target, so 2024 holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: opener at model_first_use_year; sibling drug in the model is product_in_model false",
+   "note": "Abstract carries the quote verbatim. The review's Applicant text confirms the ALL case rested on VTP-50469 PDX; FDA set those studies aside, which the entry should say beside model_filed true."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2023,
+   "rule": "Evidence rule 6 (dating) with the single-arm rule: a response where the model predicted one is same",
+   "note": "Quote and numbers verified (3/16 CR/CRh 18.8%; 1 of 8 ALL/MPAL in pivotal cohort). Issa 2023 (15 Mar 2023) already reported morphologic remission in 4 of 10 ALL patients, so the direction was public in 2023. No registry results posted.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Single-arm rule: remissions where the PDX predicted them is same. Evidence rule 6 puts the year at 2023, when ALL remissions (4 of 10, Issa) were first public, though the 2024 review remains the status source."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5: untested with untested_reason when no admissible comparison exists",
+   "note": "No ziftomenib result in ALL patients found (PubMed, ClinicalTrials.gov). Ongoing ALL trial with no results: TINI 2, NCT05848687. The PDX was never dosed with ziftomenib and Kura did not rely on it; see rule questions."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: opener at model_first_use_year, proxy allowed",
+   "note": "Quote verbatim across a line break. Dog QTc increases at all doses in 14- and 28-day studies, reversible; sciatic nerve and spinal cord lesions in dogs and lens opacities in rats also in the review."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Safety: this disease's own patients set the status; a mixed cohort mostly from another disease is not this disease's data",
+   "note": "Quote verbatim; FDA Table 105 gives QT prolonged 4/19 ALL (21.1%). Issa 2023 already called the QT dose-limiting toxicity 'predicted in preclinical animal studies', but pooled (16% ALL), so 2024 stands unless pooled statements date it."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year as untested, proxy allowed",
+   "note": "Issa 2023 full text (PMC10060155): quote verbatim, Extended Data Fig. 1. Opener stands, but 2019 is an unsupported proxy: GEO GSE216730 was submitted Oct 2022, public 1 Mar 2023. Models are AML.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2023,
+   "rule": "Retrodiction rule: for engagement and efficacy a model result first public after a patient result on the same target is a retrodiction; one that reproduced the human data is retro, never same",
+   "note": "Legend quote verbatim. Mouse RNA-seq first public Mar 2023; pooled patient gene-expression fall was public at ASH 2021 (doi:10.1182/blood-2021-146944, 5 Nov 2021). Model postdates the patient result: retro, retrodiction true, year 2023.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: for engagement a model result first public (Mar 2023) after a same-target patient result (ASH, Nov 2021) is a retrodiction; post-dating alone suffices, and one that reproduced the human data is retro, never same."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year as untested, proxy allowed",
+   "note": "FDA review text: quote verbatim; review adds accuracy is moderate. Model built on trial PK, so first use 2024 and an untested opener stand. prediction_level class fits.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction rule (dose): the same drug's own earlier patient result makes the model a retrodiction; reproduced in part is retro with source_calls_it partial",
+   "note": "Quote verbatim. Review: model optimized on Arm A and Arm C patient PK, ~80%/90% of AUC/Cmax within 2-fold with posaconazole or isavuconazole, over-predicted with voriconazole or fluconazole. Retro and partial stand; year 2024.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year as untested, proxy allowed",
+   "note": "Quote verbatim; Extended Data Fig. 1 legend gives MOLM-13 survival and PDX burden in revumenib chow. FDA review confirms no nonclinical ALL model. Opener stands; 2019 proxy unsupported, first public Mar 2023.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2023,
+   "rule": "Retrodiction rule: for engagement and efficacy a model result first public after a patient result on the same target is a retrodiction; one that reproduced the human data is retro, never same",
+   "note": "Quote verbatim (4 of 10 ALL, exploratory by lineage). Model first public Mar 2023; revumenib responses were public at ASH 2021 (CRc 20/45, pooled). Model postdates target patient results: retro, year 2023. endpoint_role primary is wrong for an exploratory analysis.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: for efficacy a model first public (Mar 2023) after same-target patient responses (ASH 2021, pooled CRc 20/45) is a retrodiction; it reproduced them, so retro, never same. No source shows the mice predate patients."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year as untested, proxy allowed",
+   "note": "Adriaanse 2024 full text (PMC11173273): quote verbatim. Opener at 2024 stands. confidence_note is wrong that this is the only revumenib-dosed ALL system: FDA review lists sponsor assays in KOPN-8 and RS4;11.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction rule: for engagement and efficacy a model result first public after a patient result on the same target is a retrodiction; one that reproduced the human data is retro, never same",
+   "note": "Abstract quote verbatim. Published 2024, after ALL remissions (Issa, Mar 2023) and pooled responses (ASH 2021); paper cites the trials and says ALL numbers remain limited. Retro, retrodiction true, year 2024 and class level stand.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year as untested, proxy allowed",
+   "note": "FDA review text: quote verbatim, IC50 4.75 and 3.46 µM confirmed. GLP hERG is IND-enabling, so run before the Nov 2019 trial start; 2019 proxy opener stands. First public 2024.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Safety scored on direction on this disease's own patients; retrodiction for safety turns on the same drug's earlier patient result (open rule question on first-public dating)",
+   "note": "Quote verbatim; 13- and 6-fold margins confirmed. Assay ran before patients but was first public (2024) after QTc DLTs (ASH 2021). Kept same like the dog track; retro if first-public dating governs. Table 105 ALL count not re-read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Revumenib's own KMT2A-rearranged PDX and MOLM-13 mice with RNA-seq of target genes, published beside the patient RNA-seq in the same paper (Issa 2023, Nature, Extended Data Fig. 1, doi:10.1038/s41586-023-05812-3); the FDA review cites it as the in-vivo pharmacology for revumenib. No track in the draft; it is an AML PDX, product_in_model true, engagement and efficacy.",
+  "The same paper is a tier 1, earlier source for three draft entries: patient target-gene changes, ALL morphologic remission 4/10, and QT prolongation 'predicted in preclinical animal studies' (Issa 2023, online 2023-03-15). The draft read only its abstract.",
+  "Revumenib in KMT2A-rearranged ALL cell lines and primary patient samples in vitro, with acquired MEN1-mutation resistance (Adriaanse 2024, Int J Mol Sci, doi:10.3390/ijms25116020, PMID 38892207): an ex-vivo ALL system for the member drug, first public after the patient results, so a retrodiction track. Abstract read only.",
+  "MEN1 resistance mutations found in patients on revumenib and reproduced in PDX and cell-line models (Perner 2023, Nature, doi:10.1038/s41586-023-05755-9, PMID 36922589), cited by the FDA review. Whether any of its patients or models were ALL was not checked.",
+  "Safety harms the animals predicted and the draft did not score: dog sciatic nerve and spinal cord lesions (FDA lists peripheral neuropathy as an event of special interest and put the animal finding in labeling) and rat lens opacities (cataract is a labeled adverse reaction). ALL-only counts were not found in the review.",
+  "Not verified: the AUGMENT-101 Phase 1 ASH abstract (Blood 2021, doi:10.1182/blood-2021-146944, dated 2021-11-05) may carry ALL responses, QT prolongation and pharmacodynamics two years before the dates proposed here; the page refused automated fetch. Results of revumenib with chemotherapy in ALL (AUGMENT-102, COG AALL2121) were searched on PubMed and Crossref and not found.",
+  "Sponsor in-vitro antiproliferative assays of revumenib in KMT2A-rearranged ALL cell lines KOPN-8 and RS4;11 beside MV4;11 and MOLM-13 (IC50 12 to 24 nM), FDA multidisciplinary review NDA 218944, nonclinical pharmacology. Run before the trial, first public in the 2024 review. It is the same kind of system as the kmt2ar-all-cells-in-vitro-revumenib track, whose first use is set at 2024 and whose note calls Adriaanse the only revumenib-dosed ALL system.",
+  "AUGMENT-101 phase 1 ASH abstract, now opened through Crossref (Blood 2021, doi:10.1182/blood-2021-146944, 2021-11-05): pooled decrease in leukaemogenic gene expression, CRc 20/45, grade 3 QTc as the only DLT, 82% AML, no ALL breakout. It dates the pooled engagement and QT patient results to 2021 and makes the Issa 2023 mouse track a retrodiction."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose and safety: the xenograft exposure target and the dog toxicology were run before the trial but first became public (2024 FDA review; 2023 for the QT statement) after revumenib's own patient results (2021 congress, 2023 paper). Does 'first public after' make these tracks retrodictions scored retro, or does a model run before the trial and filed with the regulator stay prospective with a proxy year?",
+  "Dating for a disease that is a minority of a pooled trial: does a pooled statement (Issa 2023, 16% ALL) date the safety comparison, or only the first ALL-only breakout (2024 review)? Likewise, do ALL remissions reported in a Phase 1 whose primary endpoint was safety (4 of 10, 2023) date the single-arm efficacy entry, or only the Phase 2 primary endpoint broken out for ALL (3 of 16, 2024)?",
+  "Engagement has no own-disease rule: may a disease tile score engagement on pooled patient samples that are mostly another disease (AML), as the draft did, or is that untested/unsettled as it would be for safety?",
+  "A member drug with no model of its own in the tile: may the ziftomenib track open on a PDX system dosed only with a sibling compound that ziftomenib's sponsor did not rely on, and when that drug's ALL trials are running with no results (NCT05848687), is the untested_reason not_measured or unsettled?",
+  "Models check: the hERG and rabbit-wedge track is the dog-toxicology question again (run before the trial, first public in the 2024 review after the 2021 QTc result); left same pending that ruling. For the Issa 2023 chow PDX track no source shows the mice were run before patients, so first-public dating was applied and retro proposed."
+ ]
+}

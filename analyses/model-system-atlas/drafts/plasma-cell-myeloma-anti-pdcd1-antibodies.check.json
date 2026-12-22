@@ -1,0 +1,164 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/plasma-cell-myeloma-anti-pdcd1-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "rule": "Evidence rule 3; retrodiction scored retro only when it reproduced the human data",
+   "note": "Burova and Brahmer 2010 quotes verbatim in abstracts (PMID 28265006 epub 2017-03-06; 20516446). Abstract does not say binding was measured in vivo, so 'reproduced occupancy' is unshown. FDA 761097 review does hold huPD-1 MC38.Ova: model_filed true."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": null,
+   "note": "Full text (PMC10225222): quote and 'Target engagement was demonstrated' found. Registry results posting 2024-06-14 confirmed. Earlier congress report not checkable (web search exhausted, Crossref query no hit), so 2023 may be late."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Kumar 2021 full text read (PMC8317941): occupancy measured only in vitro on human and monkey PBMCs, none in the humanized mice. no_prediction holds for this track; see missing for the PBMC occupancy system."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in abstract. FDA 761097 review text: 'approximately 21 times higher based on AUC' and study REGN2810-TX-14153 found. Opener is untested by rule."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Decision 16; margin_stated needs a model source stating the margin before the trial",
+   "note": "Quote found; registry shows 0 DLTs in Phase 1 (3 patients). FDA review post-dates trial start (2018-02-21); the pre-trial margin statement is Burova 2017, which should be model_src. Margin regimen differs: rule question 4."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "FDA 761174 review: NOAEL sentence found. Registry NCT06655818: 1 participant with DLT, 4 enrolled, no expansion. Patients got belantamab mafodotin, so combination_with and population_group (stage_or_line) should match the efficacy entry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Hallett 2011 abstract (PMID 21536144, epub 2011-04-12): quote verbatim. Opener, sibling antibody, product_in_model false: correct."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF: a model never run under the regimen the trial used made no prediction (untested); combination rule covers the partner drug only",
+   "note": "Trial quote and ORR 11.8/25.0/22.2 confirmed (paper and registry). Hallett needed transplant plus vaccine; Kearl 2013 abstract: rejection 'when combined with lymphodepleting irradiation'. The trial gave neither, so the mouse made no prediction for it."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Registry read: whyStopped verbatim, 4 enrolled, dose-exploration ORR 25%, expansion ORR never measured. Results posted 2025-03-03; record first posted 2024-10-23, possibly already terminated, so year may be 2024 (history not read)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": false,
+   "rule": "Evidence rule 2 (a paper that points to a trial is not its source); rule 3",
+   "note": "DOI resolves to Guillerey 2018 (Crossref) but its abstract was not retrievable; quote unseen. Zhu 2020 model quotes confirmed in full text. Source states the clinical record in passing; Lesokhin 2016 abstract gives no myeloma response rate. Status: rule question 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": null,
+   "note": "Full text: sentence found, reference 19 is Zhu 2020, so the source sets model beside patients. Primary ORR test failed (one-sided p 0.13 and 0.20). contra with comparison_stated true holds."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in abstract; FDA text 'generally minimal to mild' found. The from-memory claim is sourced by title and date only: Papadopoulos, ASCO 2016 abstract (doi:10.1200/JCO.2016.34.15_suppl.3024, 2016-05-20), content unread. Judgement's reason for not calling retrodiction is not the rule: question 1."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "'No immune-related TEAEs were reported' found; Table 4 figures in confidence_note confirmed (grade 5: 3.0/5.4/17.1%; discontinuation 0/2.7/20.0%). Suggest source_calls_it partial: severe treatment-related events rose with cemiplimab."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "FDA 761174 quote found; registry: 2 of 4 serious events, 2 of 4 deaths, 3 with events of special interest. Unsettled holds. Patients got belantamab mafodotin: set combination_with."
+  }
+ ],
+ "missing": [
+  "Dostarlimab engagement: in-vitro PD-1 receptor occupancy on human and monkey PBMCs (Kumar 2021, doi:10.1080/19420862.2021.1954136, full text) against occupancy measured in solid-tumour patients in GARNET (FDA review of BLA 761174: 'sustained, consistent engagement of the receptor'). No track; the patient result was public first, so it would be a retrodiction.",
+  "Cemiplimab dose and safety: first-in-human abstract public 2016-05-20 (Papadopoulos, doi:10.1200/JCO.2016.34.15_suppl.3024; title and date confirmed, content not read), before Burova 2017. If the monkey study is dated by its publication, both monkey tracks need a retrodiction entry against it.",
+  "5T33 track: Kearl 2013 (doi:10.4049/jimmunol.1202005, PMID 23616570, abstract read) is named only in a confidence note; it states the regimen the model predicted for (lymphodepletion plus blockade), which no member-drug trial tested.",
+  "Mouse myeloma given an anti-PD-1 antibody directly: Guillerey 2018 (doi:10.1182/blood-2018-01-825265) used the Vk*MYC model and, as I recall, tested PD-1 blockade beside TIGIT blockade. Not verified (abstract not retrievable); worth a track if so.",
+  "Patient bone-marrow cells ex vivo with PD-1/PD-L1 blockade and lenalidomide (Gorgun 2015, Clin Cancer Res; cited from memory, DOI not verified). A patient-cell system for this class in myeloma with no track.",
+  "Lung-cancer mouse work on combined CD38 and PD-L1 blockade (Chen 2018, doi:10.1158/2159-8290.CD-17-1033) is reference 20 of the trial paper and the rationale its summary gives; the draft sets it aside as another disease's model.",
+  "Not searched for lack of web search: a congress abstract of NCT03194867 before 2023-03-03, a Sanofi notice ending the combination, and any GSK report of the dostarlimab sub-study before the 2025 registry posting. Lesokhin 2016 full text (nivolumab in myeloma) was not retrievable either."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose and safety retrodiction: a toxicology study run before first-in-human but first public (2017) after the same drug's patient results in another disease (2016). Is the model dated by publication, and does another disease's result make it a retrodiction when this tile's patients reported later?",
+  "Efficacy: the mouse showed blockade working only with transplant plus vaccine or lymphodepletion; the trial added the drug to an anti-CD38 antibody without those, and its authors do not blame their absence. Does the combination rule (contra) or the regimen-never-tested rule (untested) govern?",
+  "A retrodiction that tested a regimen with no earlier patient result (blockade with an anti-CD38 antibody, 2020): is it contra against earlier single-agent failures of non-member drugs, or untested until its own regimen is tried?",
+  "margin_stated: does a margin written against the human AUC of another regimen (350 mg every 3 weeks), in a review dated after the trial began, count as stated before the trial for 250 mg every 2 weeks with a partner drug?"
+ ]
+}

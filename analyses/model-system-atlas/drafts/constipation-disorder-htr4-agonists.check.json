@@ -1,0 +1,232 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/constipation-disorder-htr4-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is in Jeong's abstract (PMID 29139561). PMC full text read through a summariser: normal, not constipated, animals; received Jan 2017. Opener year 2013 is a proxy at first-in-human start (NCT01870674, Aug 2013)."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shin abstract quote verbatim; epub 2014-08-19. Jeong entered PubMed 2017-11-16 (issue epub 2018-01-06), Hussain 2017-05-18, so 2017 holds. Target-rule retrodiction applies. `drug` is YH12852 though the patients took relenopride: see rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lee full text (PMC7993265) read; quote verbatim, epub 2020-11-30. Gastric emptying is against baseline in 15 healthy volunteers only. No earlier congress abstract of this trial could be searched for (web search budget ran out)."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yin abstract quote verbatim (PMID 27418395). Opener 2012 is a proxy at NCT01523184 (posted 2012-02-01, start 2012-03)."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "rule": "Retrodiction: `retro` when it reproduced the patient results, `contra` when it did not",
+   "note": "Yin online 2016 confirmed (PubMed 2016-07-16, accepted 2016-07-10). Shin's abstract names gastric emptying half-time as a primary endpoint and reports no change in it; full text paywalled (403). If unchanged, the dogs' own readout was not reproduced."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lee full text: quote verbatim in Methods. Proxy year 2013."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Lee's Discussion. Predicted range is in Methods, the effect in Results; the paper never sets them side by side, so `comparison_stated: true` is generous, and `within_2x` on a 500-fold range reads better as direction_only. Status holds."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yin abstract quote verbatim. Margin is on dose (30 vs 0.1 mg/kg), no human dose derived."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shin quote verbatim in abstract; drug-rule retrodiction holds (Shin 2014, Yin 2016). `margin_stated: true` on a margin first stated after the trial: see rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jeong abstract quote verbatim. Full text: guinea pig fecal pellets; the dog readout was giant migrating contractions, plus clonidine-delayed gastric emptying. No constipation model."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Retrodiction by the target rule holds. Registry primary is colonic GC at 24 h; Shin's abstract names gastric emptying half-time as a second primary and reports no change in it. `note` should describe that co-primary."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. PubMed has the same 11 records, none on colonic transit in animals. One web search found no topline release for NCT01989234 (n=334, primary: improved bowel movement frequency at 12 weeks; no results posted). Further searches unavailable."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gilet quote verbatim (epub 2014-10-15). NCT02082457 (IBS-C, n=273, completed 2014-12, no results) has abdominal pain intensity in its primary endpoint, so a trial did measure pain: `untested_reason` fits `unsettled` better than `not_measured`. No press release searched."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Lee's introduction. The monkey telemetry is also in Jeong's full text (PMC5773938), public 2017, not only in Lee; the confidence_note is wrong on that."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6: `year` is the earliest date the comparison was public",
+   "note": "Lee quote verbatim. Jeong's full text already sets monkey telemetry (no effect on blood pressure, heart rate, ECG up to 60 mg/kg) beside no QT prolongation in NCT01870674, healthy men. Comparison public 2017; subjects there healthy_volunteers. Jeong read via summariser."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yin abstract quote verbatim."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shin quote verbatim in abstract; drug-rule retrodiction holds. The trial's ECG result is not in the abstract and the full text was refused, so the cardiac half is unverified."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Jeong's abstract (PMID 29139561); PMC full text read through a summariser: colonic muscle strip EC50 4 nM vs 12 nM for prucalopride. Opener 2013 is a proxy at first-in-human start; the data were public November 2017.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shin abstract quote verbatim (PMID 25148765, epub 2014-08-19). Jeong entered PubMed 2017-11-16 (issue epub 2018-01-06), so the tissue data post-date the patient result: target-rule retrodiction, `retro`, 2017 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lee full text (PMC7993265, epub 2020-11-30): quote verbatim; tissue EC50s in its introduction. `same` holds on direction; the potency rank is thin (prucalopride 2 mg, n=8, inside YH12852's 1-3 mg range). No congress abstract searched (web search unavailable).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Lee's introduction. Jeong's full text (public 2017) reports a hERG binding test, under 50% inhibition up to 1 µM; no current-block result or 13,800-fold margin seen in the part read, so `model` overstates the assay.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "2017 confirmed: Jeong's Discussion (PMC full text, via summariser) sets very low hERG affinity beside no significant QT prolongation in NCT01870674. Not a retrodiction: both first public together. `src` and epub year should be Jeong's, not Lee's.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "hERG channel assay for YH12852 (in vitro): Jeong 2018 full text (https://doi.org/10.1111/bph.14096, PMC5773938) reports low hERG affinity and a hERG IC50 / effective plasma concentration margin above 13,800-fold beside no QT prolongation in the human study NCT01870674; no track.",
+  "Guinea-pig postoperative ileus model for YH12852: Hussain 2017 (https://doi.org/10.1111/nmo.13094, epub 2017-05-18), the drug's first public animal data (charcoal transit, fecal pellet output); another condition, not compared with patients, no track.",
+  "Guinea-pig isolated distal colon (ex vivo contraction and propulsion, blocked by GR113808) for YH12852: Jeong 2018; no track.",
+  "Population PK-PD model of YH12852 fitted to the Phase 1/2a data: PMID 34085769 (https://doi.org/10.1002/psp4.12664, epub 2021-07-03); in silico, built after the trial, no track.",
+  "Trial results not found: relenopride 12-week Phase 2 in chronic idiopathic constipation (NCT01989234) and Phase 2 in IBS-C (NCT02082457), both completed December 2014 with no registry results. One web search found no press release for the first; the search budget then ran out, so SEC or Korean filings and the IBS-C trial were not searched.",
+  "Not checked: Shin 2015 full text (gastric emptying and ECG results, any congress abstract in 2014) and any congress abstract of the YH12852 Phase 1/2a trial before November 2020."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A target-rule retrodiction is scored against another member's patient result (YH12852's animals against relenopride's patients). Does `drug` name the track's drug (YH12852) or the drug whose patient result is compared (relenopride)?",
+  "A retrodiction's own readout (dog gastric emptying) was a primary endpoint in the earlier patient trial and apparently did not move, while a neighbouring readout (colonic transit) did. Is that `retro` with `partial`, or `contra`?",
+  "Guinea pig fecal output, dog colonic contractions and gastric emptying in three species sit under one `model_id`. Is one paper's multi-species pharmacology package one system, or one per species and readout?",
+  "Can a retrodiction on the dose question carry `margin_stated: true` when the margin was first stated after the drug's own patient data?",
+  "Is a dose prediction stated as a 500-fold human range (0.01-7 mg), reported only in the trial paper, a target that can score `same`, and does a paper holding both the range and the result without comparing them count as `comparison_stated: true`?",
+  "The tile's disease is constipation disorder. Does an IBS-C trial (NCT02082457, conditions IBS and constipation) count as this disease's patients, so that its unreported pain endpoint makes the rat pain model `unsettled` rather than `not_measured`?",
+  "Model and human result first appear in the same paper (monkey telemetry and human QT in Jeong 2018, the human study having finished in 2015). Is that prospective (`same`) or, on the drug rule, a retrodiction?"
+ ]
+}

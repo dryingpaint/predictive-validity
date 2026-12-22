@@ -1,0 +1,239 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/esophageal-cancer-vegfr-multikinase-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shi 2020 full text (PMC7365939): quote verbatim; CD31 fell in both anlotinib groups. Xu 2025 abstract reports immune-cell staining only, no vessel density, so untested/not_measured holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shi 2020 Methods: quote verbatim. The paper states no human dose, exposure target or margin; untested/no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Liu 2024 full text (PMC11055845): quote verbatim. Dosing was every 3 days, five times, not daily. No human target or margin stated; untested/no_prediction holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shi 2020 abstract and Table 2: quote verbatim; paper says 'our study did not include a monotherapy group'. Opener at 2020 (published 2020-07-10) is right; ALTER1102 full text cites no esophageal model."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF safety/efficacy: a model never run under the regimen the trial used made no prediction for it (untested); CHECKER_BRIEF 3, pairing on conditions the model never tested",
+   "note": "Huang 2021 quote verbatim in abstract; ASCO GI 2019 date via Crossref only. Grafts had no anlotinib-alone arm, and anlotinib+RT beat RT alone in 1 of 3 grafts. Draft's own safety entry refuses this pairing; make efficacy untested too.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Regimen rule and CHECKER_BRIEF 3, as applied to efficacy in earlier adjudications: the grafts had no anlotinib-alone arm, so they made no prediction for ALTER1102's monotherapy. Untested; the 2025 same follows on the track."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Fan 2025 abstract (PMID 40670666, epub 2025-07-16): quote verbatim; co-primary ORR and toxicity, single arm, ORR 90.0%. Same under the single-arm rule. Full text and any earlier congress report not checked (web search unavailable)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Liu 2024 abstract: quote verbatim; anlotinib-alone arm, n=7, tumour size and weight reduced against control. Opener at 2024 (published 2024-04-27) is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Monotherapy xenograft (2024) post-dates ALTER1102 monotherapy PFS gain (2019 abstract, 2021 paper; HR 0.46 confirmed in Huang full text). Retro at 2024 is right; regimen matches, unlike the graft track."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shi 2020 Discussion: quote verbatim; weights not different from control in any group (Table 2). Opener; not pairing it with ALTER1102 monotherapy is consistent with the unmodelled-regimen rule."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Fan 2025 abstract: quote verbatim; grade 3 events 5.0%, no grade 4. Matches the graft's anlotinib+RT group. Fistula and bleeding in the full text not verified. A 2026 anlotinib+CRT trial reports grade 3 or worse in 42.6% (see missing)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2024,
+   "rule": "DRAFTER_BRIEF retrodiction: for safety the same drug's own earlier patient result makes the model a retrodiction, scored retro when it reproduced it; rule 5 untested only when no admissible comparison exists",
+   "note": "Liu 2024 quote verbatim, but results show anlotinib mice lost weight against control (P<0.01). ALTER1102 full text (Table 2) reports weight loss in 19% on anlotinib against 5% on placebo, so the comparison exists: a retrodiction that reproduced it.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Drafter wrong on the facts: ALTER1102 Table 2 reports weight loss, 19% against 5%. Retrodiction rule (safety, same drug): mice lost weight against control, reproducing it. Retro, 2024; draft entry fixed. Open: data or statement as the prediction."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wu 2026 full text (PMC13266345, PMID 41838958, online 2026-03-16): quote verbatim; CD31 stated for the combination group only. No esophageal trial reports vessel density, so untested/not_measured holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wu 2026 Methods: quote is a verbatim fragment of the arm list (2 mg/kg per day, gavage). No human dose, exposure target or margin stated; untested/no_prediction holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gu 2022 Methods (PMC9452983): quote verbatim, 1.5 mg/kg intragastric for 2 weeks with weekly 6 Gy. No human target or margin stated; untested/no_prediction holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wu 2026 Results and abstract: quote verbatim; text gives only combination against monotherapy, no anlotinib-alone result against vehicle. Untested holds; not_measured (untried combination) would fit as well as no_prediction.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wu 2026 Results: quote verbatim (Supplementary Fig. S7D-S7F, not seen). Opener at 2026 is right; a separate system from the organoid grafts. Cell line and dose are not named for this experiment.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Huang 2021 abstract: quote verbatim; PFS 3.02 against 1.41 months, HR 0.46, epub 2021-02-14. Model public 2026, after the anlotinib-alone trial, same regimen: retro at 2026, never same. Lung colonisation is a loose counterpart of PFS.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gu 2022 Results: quote verbatim; three groups, no anlotinib-alone arm, so no pairing with ALTER1102 (consistent with the efficacy 2 correction). Opener at 2022 right. Gu's Discussion itself cites ALTER1102.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Fan 2025 abstract (PMID 40670666, epub 2025-07-16): quote verbatim, ORR 90.0%, single arm, co-primary ORR and toxicity. Model 2022 precedes it, so same under the single-arm rule, as efficacy 3. Patients not radioresistant; rule questions 2 and 3 apply.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wu 2026 Results: quote verbatim; organ histology and serum liver, kidney and cardiac markers normal, 'no detectable systemic toxicity'. Opener at 2026 is right; blood pressure, urine protein and weight not reported.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2026,
+   "rule": "DRAFTER_BRIEF retrodiction: retro only when the model reproduced the patient results public before it, contra when it did not; safety: a well-tolerated statement is scored, and silence is contradicted on a harm the species could have shown",
+   "note": "Huang 2021 Discussion: quote verbatim. Retrodiction by date is right, but the mice showed no toxicity while ALTER1102 had grade 3-4 events 37% against 11%, hypertension 54% against 16%, AST rise 17% against 4%, three bleeding deaths. Not reproduced: contra.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Retrodiction rule: retro only when the earlier patient result is reproduced. Mice showed no toxicity and normal liver markers; ALTER1102 had grade 3-4 events 37% against 11% and AST rises. Judged on data, not the authors' verdict: contra, 2026."
+  }
+ ],
+ "missing": [
+  "Single-arm phase 2 of anlotinib with concurrent chemoradiotherapy for postoperative lymph node recurrence of ESCC (PMID 42568634, Front Immunol, epub 2026-07-24): ORR 91.5%, grade 3 or worse treatment-related events 42.6%. It is the graft's best regimen (anlotinib + cisplatin + radiotherapy) and the regimen the graft's tolerability statement is about; the draft has neither an efficacy nor a safety entry for it.",
+  "ALTER1102 full text (doi:10.1002/cam4.3771, PMC7940231, Table 2): weight loss 19% on anlotinib against 5% on placebo, and three treatment-related deaths, all bleeding. The draft read the abstract only and says patient weight loss was not reported; this decides the TE-1 safety entry.",
+  "Retrospective comparisons of chemoradiotherapy with and without anlotinib in ESCC, earlier than Fan 2025: Technol Cancer Res Treat 2022 (PMID 35235470; PFS and OS longer with anlotinib, more hypertension), doi:10.51847/8nwnw8g11c (2022, propensity matched), doi:10.2147/dddt.s544203 (2025; ORR 86.7% against 61.8%). Not trials; see rule question 3.",
+  "Randomised phase 2 of neoadjuvant anlotinib plus chemotherapy against neoadjuvant chemoradiotherapy (Wang 2022, doi:10.3389/fonc.2022.908841; primary R0 resection 100% against 97.4%, not significant) is not in patient_trials; Li 2022 (doi:10.1186/s12916-022-02649-x, primary PFS, single arm) is listed there but unscored. See rule question 4.",
+  "Model systems with no track: Wu 2026 (doi:10.1158/0008-5472.CAN-25-4415), ESCC patient-derived organoid xenografts with an anlotinib-alone arm, not named in the draft; Gu 2022 (doi:10.1155/2022/5632744), radioresistant TE-1R/KYSE-150R xenografts with irradiation, named in a confidence_note only. Neither was compared with patients (abstracts read).",
+  "Shi's graft study also appeared as an ASTRO abstract (doi:10.1016/j.ijrobp.2020.07.1926, November 2020), after the July 2020 paper, so no year changes.",
+  "Not verified by the checker: Europe PMC returned 503 and the web search budget was used up, so no search was made for an earlier congress report of Fan 2025 (ChiCTR1900025752), a press release on a phase 3 failure, or a donafenib esophageal model beyond PubMed (none found; NCT02489201 terminated for 'Corporate policy adjustments', no results). The ASCO GI 2019 abstract text and the Fan 2025 full text were not read."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A model tested the drug only on top of another treatment (no monotherapy arm) and the earlier trial tested the drug alone: is the retrodiction `retro` with source_calls_it partial, or `untested` because the regimen was never modelled? The unmodelled-regimen rule is written under safety only.",
+  "Is radiotherapy a partner under the combination rule ('combined with another active drug'), and does a single-arm trial count as `same` when the partner alone gives a high response rate and the model's add-on effect over radiotherapy alone was seen in one of three grafts?",
+  "Do retrospective cohort comparisons (chemoradiotherapy with or without anlotinib, public 2022) count as patient results for efficacy? If so the graft track's first `same` dates from 2022, not 2025.",
+  "Does a combination trial with a partner the model never tested (paclitaxel plus cisplatin without radiotherapy; neoadjuvant chemotherapy) score on that model's track under the combination rule, or stay in patient_trials?",
+  "A harm visible in the model's data (weight loss against control) while the paper's stated claim is favourable tolerability against chemotherapy: is the data or the statement the model's safety prediction when scoring a retrodiction against the same drug's earlier trial?",
+  "A retrodiction on safety where the model reports no toxicity and the same drug's earlier trial calls its safety 'acceptable' while showing clear excess harm over placebo (grade 3 or 4 events 37% against 11%, three treatment-related deaths): do the two favourable overall verdicts make it `retro` (partial), or does the unreproduced harm make it `contra`? Hypertension and proteinuria were not monitored in the mice though the species can show them."
+ ]
+}

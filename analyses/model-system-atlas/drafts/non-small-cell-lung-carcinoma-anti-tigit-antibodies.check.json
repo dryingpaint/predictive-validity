@@ -1,0 +1,256 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-anti-tigit-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Johnston 2014 (PMID 25465800) abstract carries the quote verbatim. Guan 2024 full text confirms no on-treatment tumour biopsies in CITYSCAPE, so the opener stays untested."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Guan 2024 abstract and PMC full text read: quote verbatim, figure title on serum myeloid proteins found, epub 2024-02-28 after CITYSCAPE. Retrodiction that reproduced the patient signal: retro, downstream tier."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Johnston quote verbatim in abstract. Niu 2022 abstract reports safety, PK and response only, no pharmacodynamic readout. NCT02964013 start 2016-12-13 confirmed. No vibostolimab-specific model paper found on PubMed."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kim 2023 (PMC10540058) introduction carries the monkey sentence; it cites no earlier public source. NCT02794571 start 2016-05-23 confirmed. Untested, unpublished, is right for the opener."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kim 2023 states the 25- and 15-fold exposure multiples, no dose-limiting toxicity, 600 mg chosen on human receptor occupancy. Margin first public 2023, after 2020 patient tolerability: retro by the dose rule. See rule question 1.",
+   "rule": "Retrodiction: for dose only the same drug's own earlier patient result makes it one"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Johnston abstract states no dose, exposure or occupancy target for people; surrogate antibody. Untested, no_prediction."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Niu 2022 abstract: 2.1-700 mg tested, 200 mg taken forward, no model-derived target named. No public vibostolimab toxicology found. Untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Johnston quote verbatim in abstract; opener before any patient was dosed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cho 2022 abstract: quote verbatim; co-primary ORR 31.3% vs 16.2% and PFS HR 0.57 both favoured the combination. Year 2020 holds: ASCO abstract 9503 (2020-05) and registry results 2020-07-09."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Peters 2026 abstract (PMID 42507968): quote verbatim, PFS HR 0.78 and OS HR 0.87 both non-significant. Roche release of 2022-05-11 read: PFS co-primary not met. Year 2022 and contra hold."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Johnston quote verbatim in abstract; first-in-human start 2016-12-13 confirmed as proxy opener for the vibostolimab track."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry record read: quote and PFS analyses (HR 0.77 p=0.0910; HR 1.40 p=0.9622) match, posted 2024-04-02. Quote is the hypothesis, not a result. A 2023 congress report could not be searched; Merck release 2024-12-16 confirms phase 3 futility.",
+   "rule": "Dating: year is the earliest public date; rule 3: the quote must support the status",
+   "proposed_year": 2023,
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: does a trial in PD-1-refractory patients, a setting the mice never tested, set contra when the source attributes nothing? Stays contra. Rule 6 dating: year 2023 (ESMO IO abstract 121P, December 2023); draft year changed."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kim 2023 monkey tolerability sentence found in full text; not public before patients were dosed. Untested, unpublished."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cho 2022 abstract: quote verbatim; serious treatment-related events 21% vs 18%. Monkey statement public 2023 after patient safety 2020-22, so retro; partial is fair. CITYSCAPE immune-mediated split by arm not read.",
+   "rule": "Retrodiction: for safety only the same drug's own earlier patient result makes it one"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Niu 2022 abstract confirms no dose-limiting toxicities, pruritus 38% in anti-PD-1-naive NSCLC. Johnston abstract names no harm; no public vibostolimab toxicology found. Untested, no_prediction."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Han 2020 full text (PMC7577118), epub 2020-10-07: quote verbatim in abstract. Opener; granzyme B and perforin not measured in vibostolimab patients. Fischmann 2025 later states a mouse-patient myeloid comparison (see missing).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kareva 2025 full text (PMC11993286), epub 2025-02-08: quote verbatim. Opener for the tumour-occupancy output; paper says no tumour occupancy data were available. Untested, not_measured holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "A model first public after a patient result on the same target is a retrodiction; one that reproduced it is retro, never same",
+   "note": "Quote verbatim. Model public Feb 2025; blood occupancy it reproduces is cited to Bendell AACR 2020 (CT302), not Kim 2023. PK parameters were taken from reported curves. Retro, 2025 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (Kareva 2025, Figure S2A text). Predicted tumour occupancy at 400 and 600 mg has no patient measurement, and the model chose no tiragolumab dose. Untested, not_measured holds; margin_stated false is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Han 2020 abstract quote verbatim; full text confirms 7 of 10 complete responses with mIgG2a anti-TIGIT plus anti-PD-1. Opener at first public date 2020-10-07; a system separate from the Genentech one.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "A model first public after a patient result on the same target (member or not) is a retrodiction; retro, never same",
+   "note": "Cho 2022 abstract quote verbatim. Han epub 2020-10-07 follows CITYSCAPE (ASCO May 2020), so retro, 2020 holds. `drug` says vibostolimab but the patients compared received tiragolumab plus atezolizumab; see rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Fields rule: `drug` is the member drug whose patient result the entry compares. CITYSCAPE patients received tiragolumab, so the draft's `drug` is now tiragolumab; retro and 2020 stand."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2023,
+   "rule": "A `year` later than the earliest public date (registry posting, congress abstract, press release, epub, label, print)",
+   "note": "Fischmann 2025 quote verbatim (PMC12366625). KEYVIBE-002 was public in December 2023: ESMO Immuno-Oncology 2023 abstract 121P and Merck release 2023-12-07, same hazard ratios 0.77 and 1.40. Contra stands; year 2023, not 2024.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6 dating: KEYVIBE-002 was public December 2023 (ESMO IO abstract 121P, doi:10.1016/j.iotech.2023.100593; Merck release). Contra stands; draft year changed to 2023. PD-1-refractory rule question open, as on efficacy 5."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "A model result first public after a patient result on the same target is a retrodiction; one that reproduced it is retro, never same",
+   "note": "Added on adjudication (owed entry from `missing`). Fischmann 2025 full text (PMC12366625, epub 2025-08-18): quote verbatim, cites Guan 2024. Mouse myeloid data public after the patient data: retro, downstream tier, 2025. Guan 2024 not re-read.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Owed entry added on adjudication; retrodiction rule. `drug` is tiragolumab, the drug the patients compared received.",
+   "checked_by": "ADJ_TASK"
+  }
+ ],
+ "missing": [
+  "SKYSCRAPER-06 (tiragolumab + atezolizumab + chemotherapy vs pembrolizumab + chemotherapy, nonsquamous NSCLC; NCT04619797): primary endpoints not met, PFS HR 1.27, OS HR 1.33, grade 5 adverse events 10.1% vs 5.9%. Socinski 2026, https://doi.org/10.1001/jamaoncol.2026.0818. Changes no efficacy status (track already contra) but belongs in patient_trials and bears on the safety entry.",
+  "SKYSCRAPER-03 (tiragolumab + atezolizumab vs durvalumab after chemoradiation, stage III NSCLC; NCT04513925): primary endpoint not met, PFS HR 0.96 in PD-L1-positive. Wakelee 2026, https://doi.org/10.1016/j.annonc.2026.07.414. Belongs in patient_trials.",
+  "Guan 2024 (https://doi.org/10.1038/s41586-024-07121-9) re-ran the mouse combination with Fc variants: only Fc-active mIgG2a anti-TIGIT plus anti-PD-L1 rejected CT26 tumours, and not in FcγR-knockout mice. This efficacy retrodiction, public after the 2022 SKYSCRAPER-01 PFS miss, has no efficacy entry (see rule question 2).",
+  "Earliest public report of KEYVIBE-002 (NCT04725188; primary completion 2023-01-26, results submitted 2024-01-19): a 2023 congress abstract may predate the 2024-04-02 registry posting. Not found; web search was unavailable and Crossref refused the query.",
+  "No vibostolimab-specific model (mouse pharmacology or monkey toxicology) was found on PubMed or Crossref; the draft's choice to score vibostolimab on the class mouse system could not be improved on.",
+  "KEYVIBE-002 (NCT04725188) earliest public report found: ESMO Immuno-Oncology Congress 2023 abstract 121P (https://oncologypro.esmo.org/meeting-resources/esmo-immuno-oncology-congress-2023/mk-7684a-vibostolimab-vibo-plus-pembrolizumab-pembro-coformulation-with-without-docetaxel-in-metastatic-nsclc-after-platinum-chemotherapy-chemo-and-immunotherapy) and Merck press release 2023-12-07: PFS HR 0.77 (0.53-1.13) with docetaxel, 1.40 (0.96-2.02) without. Efficacy entries 5 and 8 dated 2024 from the registry posting should be 2023. [CHECKER_BRIEF / models]",
+  "Merck 18G10 mouse system, engagement: Fischmann 2025 (https://doi.org/10.1136/jitc-2024-008972) reports myeloid activation in CT26 tumours after anti-TIGIT with or without anti-PD-1 and states 'These data are consistent with the results observed in human peripheral blood mononuclear cells after treatment with anti-TIGIT and anti-PD-L1 combination therapy in a clinical trial' (citing Guan 2024, tiragolumab plus atezolizumab). A stated mouse-patient comparison public in 2025 after the patient data (2024): an engagement retrodiction, downstream tier, with no entry on this track. [CHECKER_BRIEF / models]"
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "A toxicology study run before first-in-human but first made public after the same drug's patient tolerability was public (tiragolumab monkey margin, Kim 2023): is it a retrodiction (retro) because of its public date, or a prospective prediction (same, margin_stated) because it was run and relied on before the trial? The checker list also faults margin_stated where no model source stated the margin before the trial.",
+  "When the same model system is re-run after patient results (Guan 2024 Fc-variant tumour-growth data, after CITYSCAPE and the SKYSCRAPER-01 miss), does it add a retrodiction entry on the existing prospective efficacy track, open a new model_id (Fc-active surrogate), or change nothing because the track is already contra?",
+  "KEYVIBE-002 enrolled patients refractory to PD-1/PD-L1 antibodies, a setting the checkpoint-naive mice never tested, but the registry source attributes nothing. Does such a trial set contra on its own, or should the vibostolimab contra wait for the first-line phase 3 futility (Merck release 2024-12-16, tier 5; registry 2025-08-26)? The year stays 2024 either way.",
+  "Merck 18G10 track, efficacy entry 7: the mouse system was run for vibostolimab but its retrodiction is scored against tiragolumab plus atezolizumab patients (CITYSCAPE). Should `drug` name the drug the patients received (tiragolumab) or the drug the system stands in for (vibostolimab)? The checker list faults a `drug` that does not match the patients compared. [CHECKER_BRIEF / models]"
+ ]
+}

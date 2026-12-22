@@ -1,0 +1,301 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/crohn-disease-anti-il6-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PubMed abstract (PMID 10802717). Untested/not_measured holds: registry and paper report CRP and calprotectin only. Danese 2019 does not cite Atreya; its rationale reference is the Allocca 2013 review."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Danese full text (PMC6839832). Opener stands. Phase 1 healthy-volunteer PK/PD was public by June 2012 (EULAR AB0724, doi:10.1136/annrheumdis-2012-eular.724), not first in Dec 2017 as confidence_note says."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Dose: `same` on a target the model system never stated (a sponsor trough, an MTD, the drafter's arithmetic); table row 'the model stated no exposure, occupancy or regimen target, nor a margin' is untested.",
+   "note": "Quote verbatim. The source states no exposure, occupancy or CRP target, only 'a range of CRP suppression'; a monotonic CRP fall is not a stated target reached. Registry results carry no CRP outcome. Propose untested, no_prediction.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose table row 1: the source states no exposure, occupancy or CRP target, only 'a range of CRP suppression', so nothing checkable was reached. Untested, no_prediction. Cross-indication admission rule is open; the status holds either way."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Opener at 2011 (ANDANTE first posted 2011-02-02) stands. Reliance on Atreya is inferred: Danese cites Allocca 2013 (review) and the Ito 2004 tocilizumab pilot, not Atreya."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Registry NCT01287897 posted 2016-01-21: 50 mg vs placebo p=0.0438 week 8, 0.0425 week 12; 10 mg n.s. Congress abstracts (ECCO, published 12 Feb 2016; DDW Apr 2016) are later, so 2016 holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the opening of the registry brief summary, verbatim. Start June 2012 and IV-or-SC loading then SC arms confirmed in the record; route mixed is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "whyStopped reads 'due to sponsor decision'; 72 enrolled; week 8 remission 17.6/33.3/0/18.8/12.5% with denominators 17/9/8/16/16, no analysis posted 2021-12-03. Unsettled holds. Stop reason not found: web search unavailable, SEC full-text search empty."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (PMID 21833686, epub 11 Aug 2011). Danese cites Gout as reference 11 for the perforation concern, so reliance is confirmed. Model reagent is an IL-6 receptor antibody, outside the class."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2016,
+   "rule": "Evidence rule 6: year is the earliest date the comparison was public (registry results posting), even when a later paper is the higher-tier source of the status.",
+   "note": "Quote verbatim; status same holds. Registry serious-event tables posted 2016-01-21 already list intestinal and large-intestine perforation in treated arms only, so the pairing was public in 2016. Registry also shows one placebo 'Abscess' SAE (1/69), against the note's none.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: status same stands; year is 2016, when registry serious-event tables (2016-01-21) made the perforation pairing public, not the 2017 epub."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (1.9 per 1,000 patient-years). Opener at the June 2012 trial start stands."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Registry SAE table confirmed: intestinal perforation 1/9 and 1/18, large-intestine perforation 1/9 (3 of 54), peritonitis 2 in the same arms, pelvic abscess 1; placebo 0/18. Quote is a table term, not a sentence: see rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (PMID 15057738). Opener at ANDANTE's 2011 registration stands. Admission as a model is open (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Danese full text (PMC6839832); pilot abstract: acute phase responses 'completely suppressed'. Same holds. Year may be 2012 (EULAR AB0724, unread). Admission as a model is open (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (PMID 10802717). Untested/not_measured holds: ANDANTE took no biopsies. Danese states the apoptosis rationale without citing Atreya; reliance runs through the Allocca review.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; primary endpoint was CDAI fall of 70 or more, as in ANDANTE. Opener at 2011 stands. Admission as a model is open (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Danese full text. Prospective (2004 against 2016), so same, partial; 49 against 19 points is 2.6x. Registry posting 2016-01-21 sets the year. Admission as a model is open (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Opener stands; the treatment inference is the abstract's closing sentence, drawn from the mouse and patient-cell data together.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Danese. Same in direction holds if an ex-vivo apoptosis readout carries an efficacy prediction; the one treatment inference in Atreya is now scored on two tracks (see rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (PMID 17077645, epub 14 Oct 2006). Drug 'class' and 2006 opener are right for a knockout. An earlier IL-6 knockout colitis paper exists (Naito 2004, DSS): see missing.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Danese. Same holds only if the 2004 tocilizumab Crohn result is not a patient result 'for the same target and action'; if it is, Gay 2006 post-dates it and this is retro (see rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (PMID 24379058, Dec 2013, no DOI). Antibody was given before DSS (prevention, acute injury). Opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Danese. Contra on direction follows the status table: model showed worse colitis, 50 mg met the primary. Model was prevention in acute DSS, not treatment of established disease; note should say so.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Full text (PMC6083435) reads '(odds ratio [OR] 0.948; ...'; the draft's quote drops 'odds ratio'. Opener stands; untested_reason is not needed here because entry 14 is the track's latest.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in full text; the authors call their result 'consistent with 2 RCTs'. Public 2018, after ANDANTE (registry 2016, paper 2017): retro, comparison stated, is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract, which also says 'incidence of adverse events was similar in all the groups'. A well-tolerated statement is a scored safety prediction. Opener stands. Admission as a model is open (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Danese. Contra holds if the track is admitted; registry serious-event tables (2016-01-21) already showed perforation in treated arms only, so 2016 is right. Admission as a model is open (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Untested holds. untested_reason 'unsettled' contradicts reason 'No named harm to compare', which under rule 5 is no_prediction.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Human genetics of IL6R (model_kind human_genetic, drug 'class') has no track: Parisinos 2018, Gastroenterology, doi:10.1053/j.gastro.2018.05.022 (epub 5 Jul 2018), rs2228145 scaled to reduced IL6R signalling lowers Crohn disease risk (OR 0.876, 95% CI 0.822-0.933). Public after ANDANTE (2016), so for efficacy it is a retrodiction (retro). An earlier IL6R 358Ala paper (Ferreira 2013, PLoS Genet) was not opened this session.",
+  "A mouse dosed with an anti-IL-6 ligand antibody, the class's own action, has no track and points the other way: Zhang 2013, Eur Rev Med Pharmacol Sci 17:3291-5, PMID 24379058 (no DOI): 'Mice treated with anti-IL-6 neutralizing antibodies show severe colitis' in acute DSS colitis. Prospective to ANDANTE; bears on efficacy (contra) and on the barrier harm in safety.",
+  "IL-6 knockout mouse in TNBS colitis (target knockout, drug 'class'): Gay 2006, doi:10.1159/000096656, IL-6-deficient mice partly protected. No track.",
+  "Atreya 2000 also reports an ex-vivo system, mucosal T cells from Crohn patients in which IL-6 trans-signalling blockade caused apoptosis (model_kind ex_vivo). The draft folds it into the murine model_id; it is a second system with no track.",
+  "The tocilizumab pilot in Crohn patients (Ito 2004, doi:10.1053/j.gastro.2004.01.012) is the second rationale Danese 2019 cites (reference 7, 'suggested a clinical benefit'). The draft sets it aside as a sibling target while using tocilizumab arthritis data as the safety model.",
+  "ANDANTE congress abstracts: ECCO OP015, J Crohns Colitis 10(suppl 1), doi:10.1093/ecco-jcc/jjw019.014, published 12 Feb 2016; DDW abstract 764, Gastroenterology 150(4) suppl, doi:10.1016/S0016-5085(16)30619-9, Apr 2016. Both later than the registry posting of 21 Jan 2016, so no efficacy year moves. Their text is paywalled and was not read; if they report CRP, a dose entry would date to 2016.",
+  "PF-04236921 phase 1 PK/PD in healthy subjects was public in June 2012 (EULAR AB0724, doi:10.1136/annrheumdis-2012-eular.724), earlier than the draft's 'first public Dec 2017'.",
+  "Not found: any press release, SEC filing or paper giving the reason the clazakizumab Crohn trial (NCT01545050) was stopped in Dec 2013. Web search was out of budget, SEC full-text search returned nothing for clazakizumab with Crohn, and PubMed has no report of the trial. No animal toxicology or colitis study of either member was found; the FDA source bundle has no rows for either drug.",
+  "IL-6 knockout mouse in DSS colitis is a separate system from the TNBS knockout track and earlier than it: Naito 2004, Int J Mol Med 14(2):191-6, PMID 15254764 (no DOI found), Aug 2004: 'DSS-induced inflammation appears to be significantly inhibited in IL-6-/- mice compared to wild-type mice.' No track. Grivennikov 2009 (doi:10.1016/j.ccr.2009.01.001) reports IL-6 protecting intestinal epithelial cells from apoptosis in the DSS-based colitis-associated cancer model; its abstract states no colitis-severity result and the full text was not read.",
+  "Engagement on the added pilot track may date to 2012, not 2017: healthy volunteers count for engagement, and EULAR AB0724 (doi:10.1136/annrheumdis-2012-eular.724, June 2012) is titled 'Safety, pharmacokinetics, and pharmacodynamics of a human anti-IL6 monoclonal antibody PF-04236921 in healthy subjects'. Its text was not reachable; if it reports CRP suppression, engagement entry 3 moves to 2012. The full model is Li 2018, doi:10.1111/bcp.13641.",
+  "Clazakizumab has no entries on any of the five added tracks (the models file sets them aside). Its registry serious events (3 perforations in 54 treated, none on placebo, posted 2021-12-03) would be a second drug on the pilot's safety track."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Is a member drug's own phase 1 PK/PD model in healthy volunteers and another disease a dose 'model system' (coded cross_indication), and is choosing regimens 'to provide a range of CRP suppression' a stated target? The draft rejects the same human data as a model for engagement and accepts it for dose.",
+  "The class is IL-6 ligand antibodies, but both model systems used an IL-6 receptor reagent (mouse anti-IL-6R; tocilizumab in arthritis). Is receptor-side evidence a sibling drug standing in (allowed, product_in_model false) or another drug class that the safety rule sets aside? The same choice decides whether the 2004 tocilizumab Crohn pilot is a model track.",
+  "Does a registry adverse-event table term ('Intestinal perforation') with its counts satisfy evidence rule 3's verbatim sentence, or is a tier 3 safety entry without a sentence untested?",
+  "A trial stopped by the sponsor with arm-level primary results posted but no analysis (clazakizumab, 8 of 49 against 3 of 17 in remission): unsettled, or contra because no arm beat placebo?",
+  "When the trial paper cites a review for its rationale (Danese 2019 cites Allocca 2013, not Atreya 2000), is the primary model paper behind the review the system the class relied on, or is reliance unshown?",
+  "Do the rules admit the Ito 2004 tocilizumab Crohn pilot as a model system at all? DRAFTER_BRIEF does not decide it. No model_kind fits: cross_indication is defined as 'another indication's data' and this is the tile's own disease. The 'do not widen' rule bars a sibling-target patient datum from scoring as the class's patient result but is silent on using it as the model side. The sibling-drug allowance (product_in_model false) is written for animals. The standing cross-indication rule is met on its source test (Danese 2019 cites the pilot as rationale), so the six entries are checked as scored, provisionally; none carries the required note line that the admission rule is open.",
+  "If the pilot is admitted because receptor blockade and ligand neutralisation are one target and action, the same reading makes Ito 2004 (Apr 2004) a patient result for retrodiction: Gay 2006 and Zhang 2013 post-date it, so efficacy 10 would be retro (not same) and efficacy 12 a contra retrodiction; Naito 2004 (Aug 2004) too. The draft treats the pilot as a model for the class and as another target for the retrodiction rule. Which holds?",
+  "Atreya 2000 draws one treatment inference from mouse colitis and patient cells together. With the ex-vivo cells split into their own track, does that inference score as efficacy `same` on both tracks, or does the ex-vivo track carry only its own readout (apoptosis, never measured in patients: untested, not_measured)?"
+ ],
+ "lint_models": "1 finding after the added systems were merged: dose | entry 2: latest entry of its track is untested without untested_reason (an existing track, pf04236921-phase1-crp-pkpd, not one of the five added)"
+}

@@ -1,0 +1,261 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/colorectal-cancer-anti-hgf-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF engagement; evidence rule 5 (not_measured)",
+   "note": "Burgess 2006 (PMID 16452232) quote verbatim in abstract. Gordon 2010 abstract (epub 2010-01-12) reports only total HGF rising, not c-Met phosphorylation. Untested, not_measured holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "evidence rule 6 (track opens at its drug's first use)",
+   "note": "Song 2013 (PMID 23851271) quote verbatim, the end of the abstract's last sentence. Opener untested is right. Retrodiction flag depends on rule question 3."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF step 4 (model is the system relied on) and 'two systems sharing one model_id'; engagement: the PD readout the model used",
+   "note": "Serum HGF was a model readout only in Kim 2017's human-HGF knock-in SCID mouse (same ELISA; fell below 1 ng/ml), not in the cell assays. Cell-assay track stays untested (not_measured); the same belongs on a knock-in-mouse track. Paper says total HGF.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Engagement rule: the PD readout the model used. Serum HGF was read in the knock-in mouse (Kim 2017), not the cell assays; that track holds the same. Cell-assay readouts were never measured in patients: not_measured."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "evidence rule 6 (opener, proxy allowed)",
+   "note": "Burgess 2006 quote verbatim in abstract. Opener untested is right; the IC90 was not public in 2006."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF dose table (target reached)",
+   "note": "Full text PMC4371780: quote matches ('IC 90' subscript). PMC full-text search found no earlier statement. A model margin did exist: Kakkar 2007 monkey study, 'well tolerated at doses up to 100 mg/kg', so margin_stated could be true."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "evidence rule 6 (opener)",
+   "note": "Kim 2017 (PMC5382562) quote verbatim in abstract; half-life 21.7 days confirmed. The paper gives toxicokinetics at 10, 50, 200 mg/kg but states no NOAEL, tolerability conclusion or concentration target."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "rule": "CHECKER_BRIEF: a dose ceiling (margin_stated) where no model source stated the margin before the trial",
+   "note": "Status same holds (target reached at 10 and 20 mg/kg). margin_stated true does not: the 200 mg/kg NOAEL and the 100 µg/ml target first appear in the 2020 trial paper, not in Kim 2017. No DLT was public 2018-05-20 (ASCO e14501).",
+   "adjudicated_status": "same",
+   "adjudication_note": "Dose table, target reached: status same stands, undisputed. margin_stated true fails CHECKER_BRIEF's margin rule: the NOAEL first appears in the 2020 trial paper. Rule question 4 (target first public in the trial paper) stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "evidence rule 6 (opener); 'What the model is' (no member drug in model)",
+   "note": "Liska 2011 (PMID 21098338, epub 2010-11-22) quote verbatim. It is reference 14 of Van Cutsem 2014, as stated. Trial began 2008-10-27, before the paper. Retrodiction flag depends on rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF efficacy: combination scored on the primary endpoint with combination_with",
+   "note": "Quote verbatim in Van Cutsem 2014. ASCO 2011 abstract 3500 read (2011-05-20): ORR 31% v 21%, posterior probability 0.93, 'met the prespecified criterion'. Year 2011 and NCT00788957 results date 2015-07-20 confirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "rule": "evidence rule 2 (every tier used to get the trial result right); evidence rule 5 (unsettled); single-arm rule",
+   "note": "Woo 2015 quote verbatim. But NCT04368507 is reported: ESMO 2023 abstract 643P (doi:10.1016/j.annonc.2023.09.1833). Its text was refused (403), so the ORR and the status are unknown to me. Kim 2017 calls the Woo antibody rabbit-human."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2007,
+   "rule": "evidence rule 5 (untested_reason unpublished is wrong); safety: a 'well tolerated' statement is a scored prediction; a model never run under the trial's regimen made no prediction",
+   "note": "Toxicology is public: Kakkar 2007 (PMID 17520181, epub 2007-05-23), monkeys, 'well tolerated at doses up to 100 mg/kg', gastric mucosa hemorrhage noted. Untested only because patients got it with panitumumab; reason is not unpublished. See rule question 5.",
+   "adjudicated_status": "drop",
+   "adjudication_note": "CHECKER_BRIEF: one system split across two model_ids. The toxicology is public (Kakkar 2007), so 'unpublished' is wrong on the facts; the cyno-pk-tox-rilotumumab track (safety 5, 6) carries this system. Rule question 5 stays open."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "evidence rule 6 (opener)",
+   "note": "Kim 2017 quote verbatim; 'critical cross-reactivity was not observed' confirmed. No harm, NOAEL or tolerability statement in the text. Opener untested is right."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF safety: a mixed cohort mostly from another disease is not this disease's data",
+   "note": "Kim 2020 (PMC7268171) quote verbatim; 13 of 39 colorectal, NOAEL and 64-fold weaker monkey binding confirmed. Untested holds for 2020. Phase 1 safety was public 2018-05-20 (ASCO e14501). A 2023 entry is owed: colorectal-only safety in ESMO 643P."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "evidence rule 6 (opener); DRAFTER_BRIEF retrodiction (engagement: any drug on the target), open as rule question 3",
+   "note": "Kim 2017 (PMC5382562, epub 2017-03-24) quote verbatim; doses, Quantikine ELISA and assay competition confirmed. Opener untested holds unless rule question 3 makes it a retrodiction of Gordon 2010 (then contra, total HGF rose).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF engagement (the PD readout the model used moved in dosed humans); retrodiction: first prospective prediction afterwards is scored as usual",
+   "note": "Kim 2020 (PMC7268171) quote verbatim. Contrary to confidence_note, it names the assay: the same R&D Quantikine ELISA as the mouse. Umikibart patient data post-date the mouse, so same holds, not retro, whichever way rule question 3 falls.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "evidence rule 6 (opener)",
+   "note": "Kakkar 2007 (PMID 17520181, epub 2007-05-23) quote verbatim in abstract; half-life 5.6 days confirmed. Abstract states a tolerated dose but no human dose or exposure target. Opener untested is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF dose, Decision 16 (a stated tolerated dose that held is same, margin_stated true); evidence rule 6 (dating)",
+   "note": "Gordon 2010 (PMID 20068101) quote verbatim in abstract; both DLTs confirmed. Margin was public in 2007, before the result. Year may be 2007: interim results were ASCO 2007 abstract 3551 (doi:10.1200/jco.2007.25.18_suppl.3551), text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "rule": "evidence rule 3 (a status needs a quotable sentence); efficacy single-arm rule; combination scored with combination_with",
+   "note": "Abstract 643P still unopenable (annalsofoncology 403, OncologyPRO 404, search budget spent). BioSpectator 2023-10-24, read, gives ORR 5.71%, DCR 82.9%, 35 patients. By its letter the single-arm rule scores 2 responses same; contra needs a preset bar, unseen.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF safety (a model never run under the trial's regimen made no prediction); evidence rule 3; rule question 5",
+   "note": "Quote not seen: abstract 643P unopenable. BioSpectator reports only adverse events within irinotecan's known range. Untested with no_prediction holds on either reading, since Kim 2017 names no harm or margin and the monkeys got no irinotecan.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "evidence rule 6 (opener); CHECKER_BRIEF: one system split across two model_ids",
+   "note": "Kakkar 2007 quote verbatim in abstract. Opener untested is right. This is the same system as the placeholder track rilotumumab-nonclinical-tox (safety entry 1, already corrected to Kakkar 2007): the two model_ids should be merged into one.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF safety: a mixed cohort mostly from another disease is not this disease's data (untested, unsettled)",
+   "note": "Gordon 2010 quote verbatim in abstract (40 patients, mixed solid tumours). Untested and unsettled holds; rule question 5 covers the panitumumab combination. Year may be 2007 if ASCO 2007 abstract 3551 reported the hemorrhage; text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Results of NCT04368507 (YYB101 plus irinotecan, metastatic or recurrent colorectal cancer) are public: Cha Y et al., ESMO 2023 abstract 643P, Ann Oncol Oct 2023, doi:10.1016/j.annonc.2023.09.1833. The draft calls the trial unreported in its context note, efficacy entry 3 and safety entry 3. Efficacy and safety each need a 2023 entry on the HCT-116 xenograft and monkey tracks. I confirmed title, authors and date only; the abstract text was refused.",
+  "Rilotumumab monkey pharmacokinetics and safety, public since 2007: Kakkar T et al., Pharm Res 2007;24:1910, doi:10.1007/s11095-007-9316-2, PMID 17520181 (single dose to 300 mg/kg, 4-week weekly dosing to 100 mg/kg 'well tolerated', gastric mucosa hemorrhage at mid and high dose, half-life 5.6 days). It is the model for rilotumumab's safety track and a stated tolerability margin for its dose track; the draft says no public toxicology exists.",
+  "Human-HGF knock-in SCID mouse (Hgf tm1.1(HGF)Aveo Prkdc scid/J) dosed with YYB-101 at 10, 50, 200 mg/kg: serum human HGF fell below 1 ng/ml within 30 minutes, by the same R&D Quantikine ELISA later used in patients (Kim 2017, doi:10.1038/emm.2017.21, Figure 5). This is the system whose readout Kim 2020 measured in patients; it has no engagement track.",
+  "Earliest public report of the YYB101 phase 1 trial: Lee J et al., ASCO 2018 abstract e14501, doi:10.1200/jco.2018.36.15_suppl.e14501 (2018-05-20): 22 patients, no DLT, dose-proportional PK, 4 of 8 colorectal with stable disease. It reports no serum HGF and no target concentration, so it moves the no-DLT and safety dates to 2018, not the engagement or target-reached dates.",
+  "Not searched: sponsor press releases, SEC filings and other congress abstracts for either drug in colorectal cancer. The session's web search budget was exhausted and Europe PMC refused every query.",
+  "Earliest public report of rilotumumab's first-in-human study: Gordon MS et al., ASCO 2007 abstract 3551, J Clin Oncol 25(18 suppl), doi:10.1200/jco.2007.25.18_suppl.3551 (2007-06-20, interim results). It may move dose entry 6 and safety entry 6 on the cyno-pk-tox-rilotumumab track from 2010 to 2007; only the Crossref record was seen, not the abstract text (CHECKER_BRIEF / models)."
+ ],
+ "overall": "accept_with_corrections",
+ "could_not_verify": [
+  "The text of ESMO 2023 abstract 643P (annalsofoncology.org returned 403; Crossref, OpenAlex and Semantic Scholar hold no abstract).",
+  "Gordon 2010 and Burgess 2006 beyond their abstracts, so whether Gordon 2010 already compared human troughs with the in-vitro IC90 or summarised the monkey toxicology.",
+  "Whether Woo 2015 used the humanized antibody (its title) or the rabbit-human parent (Kim 2017's description); the full text was not opened.",
+  "Dates of rilotumumab's single-agent phase 2 results in glioblastoma and renal cancer, which rule question 1 turns on."
+ ],
+ "rule_questions": [
+  "Efficacy retrodiction across diseases: does a patient result for the same target in another disease (rilotumumab alone in glioblastoma and renal cancer, reported around 2009 to 2011) make a later colorectal model (Liska, public 2010-11-22) a retrodiction, when efficacy counts patients of the context's disease only?",
+  "The HCT-116 xenograft with irinotecan (Woo, 2015-06-08) post-dates the 2011 colorectal result for rilotumumab with panitumumab. Post-dating alone makes it a retrodiction, but it tested a different partner drug. Is it a retrodiction, and if so is it retro, contra or untested against a result under conditions it never ran?",
+  "Engagement retrodiction and direction: the YYB-101 cell assays (2013) and knock-in mouse (2017) post-date Gordon 2010, where total HGF rose on rilotumumab. With umikibart serum HGF fell in the mouse and in patients. Are these models retrodictions, and does an opposite-direction change that depends on the assay count as reproducing the earlier patient result?",
+  "A dose target or margin that first becomes public in the trial paper itself, attributed to unpublished preclinical work (rilotumumab IC90 of about 75 µg/mL; umikibart 100 µg/ml and the 200 mg/kg monkey NOAEL): is it 'stated by the model system' for the status, and 'stated before the trial' for margin_stated?",
+  "Safety when the animal got the drug alone and this disease's patients got it only with another active drug (rilotumumab with panitumumab): does the 'never run under the regimen' clause make the monkey's 'well tolerated' untested, or does the efficacy combination exception extend to safety? If scored, is the unseen monkey gastric mucosa hemorrhage a wrong prediction?",
+  "The Liska model held no anti-HGF drug: HGF was added and the rescue was reversed by a MET kinase inhibitor or RNAi, a different target. Does the sibling-drug allowance (product_in_model false) cover a tool compound against the receptor rather than the ligand?",
+  "Is a congress abstract with a DOI in a journal supplement (ASCO 2011 and 2018, ESMO 2023) tier 1, and can it set a status when no full paper exists?"
+ ],
+ "lint_models": "1 finding after the models merge: engagement | entry 3: latest entry of its track is untested without untested_reason. It follows from the existing verdict on engagement entry 3 (proposed_status untested on the cell-assay track); the entry needs untested_reason not_measured if that proposal stands. None of the added tracks' entries has a finding."
+}

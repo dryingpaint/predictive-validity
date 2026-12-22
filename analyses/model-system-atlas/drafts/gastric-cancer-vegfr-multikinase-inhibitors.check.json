@@ -1,0 +1,195 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/gastric-cancer-vegfr-multikinase-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2004,
+   "rule": "Checker 3: a year later than the earliest public date; evidence rule 6 (track opens at the drug's first use in the model).",
+   "note": "Quote verbatim in Strumberg full text. Xenograft data were public Sept 2004 (doi:10.1016/S1359-6349(04)80156-3). Gastric sVEGFR-2 fall is public (2011 abstracts); the 2004 in-vivo anti-angiogenesis abstract (80147-2) could not be read for a model PD readout.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed. Year 2004 upheld under evidence rule 6 (track opens at the drug's first use in the model; Chang 2004, Crossref date); draft year and model_first_use_year changed. no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "note": "ASCO 2006 abstract 3040 (Crossref, 2006-06-20) states 'The target AUC, based on animal models (5 mg × h/L) was reached in all patients at 900 mg bid.' The earlier 'no exposure target' finding was wrong.",
+   "proposed_status": "same",
+   "proposed_year": 2006,
+   "rule": "Dose table: 'target reached' is same, on the track of the model system that stated the target; evidence rule 6 (earliest public date).",
+   "adjudicated_status": "same",
+   "adjudication_note": "Dose table: an animal-model target AUC was stated and reached, so same, 2006 (rule 6); not a retrodiction, margin_stated false. Draft entry fixed. Open: which animal system stated it (package or xenograft track)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2011,
+   "rule": "Efficacy: a combination with another active drug and a single-arm trial are both scored on the primary endpoint (combination_with set); checker 3 on single-arm designs; rule 6 for the 2004 opener.",
+   "note": "TEL0805 abstract read (OpenAlex): 48 patients, median PFS 140 d, ORR 67%. Draft's grounds fall: it is quotable, and xenografts were run with capecitabine (AACR 2005). Opener belongs at 2004; add 2011 same, direction_only, low confidence.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does a single-arm PFS with ORR 67% on a chemotherapy backbone score same against a non-gastric xenograft panel run with capecitabine alone (questions 1-3)? Opener year 2004 upheld (rule 6) and applied."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT02489214 read: first posted 2015-07-02, terminated at 13 for 'Corporate policy adjustments', no results. Title searches found no donafenib gastric animal study, only rat PK interaction papers from 2023. Assumed package stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; Strumberg states no animal toxicity finding or margin. Hepatic failure 3 of 16 in NCT04798781 confirmed, pooled with liver cancer. TEL0805 safety is now readable. Xenograft tolerability statement missed: see missing."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "'The primary endpoint is the safety.' is verbatim in the registry's detailed description. No results posted or published; no public donafenib toxicology found."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASCO 2006 3035 read (Crossref abstract, print 2006-06-20). Opener, untested, 2006 stand. srcLabel wrong: first author is Zuehlsdorf, Christensen second.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASCO GI 2011 113 read (Crossref). Abstract itself cites the phase 1 sVEGFR2 fall, so comparison stated and the cross-indication tie hold. Fall began on telatinib alone (A6, read). same, 2011, downstream stand.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASCO 2006 3040 read (Crossref). Opener, 2006 stand. Crossref lists Gelderblom first, Eskens last; srcLabel may be the presenter. Same abstract states an animal-model target AUC: see missing.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "e14575 read (OpenAlex, 2010-05-20). Phase 1 stated a regimen (900 mg bid, not an MTD) and tolerability; TEL0805 gave 900 mg bid with XP, 2 of 18 telatinib dose modifications, 'safe and feasible'. same, margin_stated, 2010 stand.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 22290114 abstract read (PubMed; epub 2012-01-30). Quote verbatim. Telatinib PK was public in 2006, so no prospective prediction: untested / no_prediction opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same abstract; quote verbatim. Model post-dates telatinib's own patient PK (2006), so retro, not same; retrodiction true is right. Telatinib's own ratio is not in the abstract (set range 0.2-1.8 fold); low confidence is apt.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASCO 2006 3040 read. Opener, untested, 2006 stand. Tie quote ('~250 pts with evidence of activity in gastric, renal, colorectal, and liver cancers') verbatim in e14575.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASCO 4122 read (OpenAlex). Primary endpoint is PFS (e14575); single arm with active XP, no bar. same follows the single-arm and combination rules; it turns on the open rule question 1 already on file. ASCO GI abstract 81 is earlier, same year.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASCO 2006 3040 read. Opener, untested, 2006 stand.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "e14575 read. same stands on hypertension, anorexia and tolerability. Note overstates: phase 1 abstract 3040 names neither hand-foot reaction nor fatigue (hand-foot is likely capecitabine's); pulmonary embolism and febrile neutropenia were not phase 1 named. partial is apt.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Telatinib xenograft data were first public in Sept 2004, not 2008: Chang et al., 'BAY 57-9352 ... broad anti-tumor activity as a single agent in preclinical models', Eur J Cancer Suppl 2(8):47, doi:10.1016/S1359-6349(04)80156-3, and Elting et al., 'anti-angiogenic activity in vitro and in vivo', doi:10.1016/S1359-6349(04)80147-2 (abstract texts not retrievable; titles and dates from Crossref). model_first_use_year and the opener year on the xenograft track should be 2004.",
+  "Telatinib + capecitabine in the Colo-205 xenograft (AACR 2005 abstract 2030, Proc Am Assoc Cancer Res 46; https://cancerres.aacrjournals.org/content/65/9_Supplement/475.3): telatinib 60 mg/kg tumour growth delay 16 d, capecitabine 30 d, combination 40 d 'with no toxicity'; 'The results of these studies support the combination of BAY 57-9352 with either capecitabine or paclitaxel in clinical studies'. This is the model side for the TEL0805 pairing and a stated tolerability prediction of the xenograft system with no safety track.",
+  "TEL0805 primary result, ASCO 2011 abstract 4122 (doi:10.1200/jco.2011.29.15_suppl.4122, 2011-05-20; text via OpenAlex): 'The median PFS was 140 d (range 46 to 341+)'; 'The ORR was 67% (CR 2.6%, PR 64.1%)'; 'The most common toxicities were G1/2 fatigue or GI; < 10% of pts discontinued treatment due to TEL AEs'; plasma sVEGFR2 fell a median 26% in 28 patients. Single-arm, with capecitabine and cisplatin.",
+  "Earlier and parallel TEL0805 reports the draft does not cite: ASCO 2010 e14575 (doi:10.1200/jco.2010.28.15_suppl.e14575; 19 enrolled, grade 3 toxicity in 5 of 18 including hypertension 1 and hand-foot skin reaction 2; best response PR 2, SD 4, PD 1 of 7); ASCO GI 2011 abstracts 81 and 113 (doi:10.1200/jco.2011.29.4_suppl.81, ORR 69% of 32; doi:10.1200/jco.2011.29.4_suppl.113, sVEGFR2 fell in nearly all gastric patients); AACR-NCI-EORTC 2011 abstract A6 (doi:10.1158/1535-7163.targ-11-a6, sVEGFR2 fall began by day 7 on telatinib alone, median maximum decrease 25%).",
+  "Phase 1 PD in patients was public in 2006, before Strumberg 2008: ASCO 2006 abstract 3035 (doi:10.1200/jco.2006.24.18_suppl.3035), sVEGFR-2 fell with dose and plateaued near 900 mg twice daily.",
+  "Not found: any publication of NCT04798781 giving the gastric cohort's size (registry posts one pooled arm, 15 evaluable, 0 responses); any results for NCT03817411 (registry primary endpoint is ORR, status unknown); any public donafenib efficacy or toxicology study in a gastric model. Europe PMC search was unavailable (503/504), so these negatives rest on OpenAlex title searches.",
+  "Animal-model exposure target for telatinib, missed by the draft's dose entry 1 (telatinib-nonclinical-package, untested / unpublished) and by this file's dose 1 verdict ('no exposure target or margin'): ASCO 2006 abstract 3040 (doi:10.1200/jco.2006.24.18_suppl.3040, 2006-06-20; text read via Crossref) states 'The target AUC, based on animal models (5 mg × h/L) was reached in all patients at 900 mg bid.' and 'BAY 57-9352 AUC increased dose proportionally up to 900 mg bid.' Under the dose table ('target reached' is same) that track should carry a 2006 entry: same, comparison_stated true, margin_stated false (no animal margin is given), phase 1 solid-tumour patients, not a retrodiction (the target is the animals', stated with the first human PK). TEL0805 then reported gastric levels that 'confirmed previous pharmacokinetic findings' (doi:10.1200/jco.2011.29.4_suppl.113). The entry's note that 900 mg twice daily was 'not on a model target' is contradicted. (CHECKER_BRIEF / models)"
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Single-arm trial whose primary endpoint is PFS, with an active chemotherapy backbone (TEL0805: median PFS 140 d, ORR 67%, telatinib + capecitabine + cisplatin). The single-arm rule says 'a response where the model predicted one is same', but a single-arm PFS has no direction without a comparator. Does the ORR decide it, is 140 d itself 'a response', or is the entry untested (unsettled)?",
+  "The only efficacy model is a xenograft panel with no gastric line (breast, colon, lung, prostate). Is that a model for the gastric context (scored, as the draft has it), or 'another indication's data', which makes the efficacy and engagement cells empty lists?",
+  "The xenograft was run with capecitabine alone (AACR 2005) and the trial added cisplatin. Does the combination rule score the trial against that model, or does the untested partner make it a regimen the model never ran?",
+  "The xenograft abstract says the telatinib + capecitabine combination had 'no toxicity' over 9 to 10 days in nude mice. Is that a scored safety prediction for TEL0805 (grade 3 events in 5 of 18, fewer than 10% stopping for telatinib events, called safe and feasible by the authors), and if so same or contra, or untested because the regimen and duration differ?",
+  "NCT04798781 pools PD-L1-positive gastric with liver cancer in one posted arm (0 of 15 responses) and the gastric share is unpublished. The mixed-cohort rule is written under safety only. Does it also bar an efficacy score here? If the pooled result were admitted it would turn a 2011 same into contra in 2024.",
+  "A track's status is unchanged but its opener year is too late (2008 against a 2004 public abstract). Is that a 'corrected' verdict with the same status and a new year, as recorded for engagement here, or 'confirmed' with a note?",
+  "Dose entry 1 has a 'confirmed' untested verdict on file, but ASCO 2006 abstract 3040 states an animal-model target AUC (5 mg × h/L) reached at 900 mg bid (see missing). The models check may not change an existing verdict: who re-opens it, and does the target, public only as one sentence in the phase 1 abstract with the animal data themselves unpublished, score same on the nonclinical-package track or on the xenograft track? (CHECKER_BRIEF / models)"
+ ]
+}

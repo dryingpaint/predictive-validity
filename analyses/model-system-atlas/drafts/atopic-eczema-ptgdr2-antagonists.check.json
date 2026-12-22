@@ -1,0 +1,260 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/atopic-eczema-ptgdr2-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Pettipher 2012 (PMID 22106101) resolves; quote in abstract, only abstract read. Epub Nov 2011; 2006 opener is a proxy from NCT01056692 start (Feb 2006, confirmed). Untested opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Singh 2013 (PMID 22496329) resolves, epub Apr 2012; quote in abstract (n=7, 200 mg twice daily, asthma). Paired; same stands. Abstract only; an earlier congress abstract was not searched."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sykes 2016 (PMID 26916831) resolves, epub Feb 2016; quote in abstract. Erpenbeck 2016 full text reports PK and calculated occupancy only, no ex-vivo readout. Untested/not_measured stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Satoh 2006 (PMID 16888024) resolves; quote in abstract. NCT02002208 lists EASI and flare rate only, no skin infiltrate or IgE. Untested/not_measured stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same source and quote. NCT01785602 posts EASI at weeks 4, 8, 12 only; registered 2013-02-07. Untested/not_measured stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Pettipher abstract gives potencies and rat/guinea-pig ED50 only, no human target; quote verbatim. NCT02002208 arm is 50 mg once daily. Untested/no_prediction stands; full text not read."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sykes 2016 quote in abstract. Opener; untested stands. Abstract states affinity and kinetics, no human exposure or occupancy target."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2016,
+   "rule": "Dose: `same` on a target the model system never stated (a sponsor trough, an MTD, the drafter's arithmetic); a target scores on the track of the model system that stated it.",
+   "note": "Quote verbatim (Erpenbeck full text). The ≥90% occupancy figure is the sponsor's calculation 'based on the observed human PK' and Kd; Sykes states no target, as with timapiprant, scored no_prediction. Propose untested.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose rule: a target scores on the track of the model that stated it. Sykes states affinity only; the occupancy target is the sponsor's calculation from human PK. Untested, no_prediction, as on the timapiprant track."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Erpenbeck 2016 full text (PMC5071756): NOAEL quote verbatim; it set the starting dose. Opener; untested stands. 2010 is a proxy (NCT01253603 registration not re-checked)."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote near-verbatim (source prints 'C max', '>25'). 'Well tolerated across the studied dose range (10-500 mg)' confirmed. Margin held in healthy volunteers; same stands. An erratum exists (cpdd.861), content not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Satoh 2006 quote verbatim in abstract; knockout and ramatroban, no member dosed. Opener; untested stands. Other mouse papers listed in confidence_note not re-opened."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT02002208: EASI -3.8 (SE 1.72) vs -6.1 (1.71), n 69/70, 50 mg once daily, posted 2016-12-08; EudraCT first version 19 Aug 2016. Quote is the endpoint description, verbatim. Contra stands; no press release found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Satoh quote verbatim in abstract. NCT01785602 first posted 2013-02-07. Opener; untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT01785602: -8.65 vs -6.95, n 76/27, 450 mg, posted 2015-12-15; EudraCT states no statistical analysis was planned. No sponsor synopsis found in two searches. Untested/unsettled stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NOAEL quote verbatim in Erpenbeck full text; no target organ named. Opener; untested stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry tables confirmed: serious events 1/76 vs 4/27 (atrial fibrillation on drug), nasopharyngitis 11/76 vs 1/27, diarrhoea 10/76 vs 2/27. Quote is the time-frame text, verbatim. Pairing year 2016 correct. Same stands, low confidence."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Barnes 2012 (PMID 21762224) resolves, epub 15 Jul 2011; quote in abstract, abstract only. NCT01057927 start 2007-01 confirmed, so the 2007 proxy holds. One regimen, no dose target; untested opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2016,
+   "rule": "Dose: was the target the model stated reached in humans; a sponsor's trough, an MTD or the drafter's arithmetic is not one. Status table: untested when there is no admissible comparison of the prediction with patient results.",
+   "note": "Pettipher 2014 states 25 mg once daily (asthma FEV1); arm text '50 mg orally once a day' verbatim. A protocol-assigned dose is not a patient result: no PK or dose-response in eczema. Propose untested, reason not_measured.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is a cross-indication track admitted when no source ties the eczema trial to the asthma data, and does a protocol-assigned dose above the asthma regimen count as \"target reached\" with no PK measured?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Barnes 2012 abstract: quote is its closing sentence. Full-analysis FEV1 7.1% vs 4.3% not significant; per-protocol P=0.037, as the entry says. Start 2007-01 confirmed. Untested opener stands if the track is admitted.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2016,
+   "rule": "Checker step 4: `model` is the system the class relied on for that question. Drafter brief, What the model is: a class taken to patients on another indication's data relied on no disease model. Rule 3: the quote supports the status.",
+   "note": "EASI -3.8 vs -6.1, no test, posted 2016-12-08: confirmed. No source ties the eczema trial to the asthma trials; eligibility has no eosinophil criterion; the quote states no result. Propose untested (no_prediction); contra only if cross-indication trials are admitted.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: the brief lists cross_indication as a model_kind yet calls another indication's data \"no disease model\"; is the asthma-trial track admitted with no source tying the eczema trial to it? Contra if admitted, else dropped."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Barnes 2012 abstract: adverse-event sentence verbatim. Pettipher 2014 abstract confirms 'no drug-related serious adverse events' in the 12-week trial. Untested opener stands if the track is admitted.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2016,
+   "rule": "Safety: a model never run under the regimen, dose schedule or patient population the trial used made no prediction for it: untested. Rule 3: the quote supports the status.",
+   "note": "Tables confirmed: serious 2/70 vs 6/71, other 52/70 vs 47/71. model_src Barnes ran 200 mg twice daily for 28 days in asthma; the trial gave 50 mg once daily for 16 weeks. Quote is a field label. Propose untested (no_prediction).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Safety rule: a model never run under the trial's regimen made no prediction. Asthma trials ran 200 mg twice daily for 28 days, not 50 mg daily for 16 weeks. Untested, no_prediction; track admission remains a rule question."
+  }
+ ],
+ "missing": [
+  "EudraCT 2013-001924-20 results (https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-001924-20/results) list a pre-specified ANCOVA, placebo v OC000459, with the p-value field shown as '<= 0.05' and no confidence limits; the draft says only that no interval is given. The field should be read directly and described, as it is the earliest public record (19 Aug 2016) of the timapiprant result.",
+  "No missed model system was found: web search returned no skin model dosed with OC000459 or fevipiprant, no patient-derived system compared with patients, and no regulator document (no member has an NDA; manifest rows say no NDA/BLA). The Europe PMC sweep for member drugs was refused, so this rests on two web searches.",
+  "No sponsor press release, SEC filing or Novartis results synopsis for either atopic dermatitis trial was found (two searches each returned registry records only)."
+ ],
+ "overall": "accept_with_corrections",
+ "unverified": [
+  "Pettipher 2012, Singh 2013, Sykes 2016 and Satoh 2006 were read as PubMed abstracts only; every quote from them is in the abstract.",
+  "EudraCT pages were read through a summarising fetch, not raw; curl was refused. The '<= 0.05' p-value field for OC000459 could be a result or a threshold.",
+  "Registration date of NCT01253603 (the 2010 proxy year on the fevipiprant openers) and the content of the Erpenbeck erratum (doi:10.1002/cpdd.861) were not checked.",
+  "Whether the Singh shape-change result or any fevipiprant result was presented at a congress before the dates used.",
+  "Models pass: WebSearch budget was used up (two queries not performed) and Firecrawl was off limits, so no search for a source tying the atopic dermatitis trial to the asthma trials, for a press release, or for a further missing model system could be run. Nothing was added to `missing`.",
+  "Models pass: Barnes 2012 and Pettipher 2014 read as PubMed abstracts only. The ClinicalTrials.gov history endpoint refused, so the arm text at first posting (2013-12-05) and the EudraCT first-public date (19 Aug 2016, from the first check) were not re-read.",
+  "Models pass: lint on the merged draft reports 1 finding, on an entry outside the added track: dose entry 3 (fevipiprant, human-crth2-in-vitro-pharmacology, drafted `same`) ends its track untested under the first check's proposed status and carries no untested_reason. The three corrections above would add the same finding for dose 7, efficacy 6 and safety 4 until a reason is set."
+ ],
+ "rule_questions": [
+  "Dose: when the model source gives only an affinity (Kd) and the sponsor's first-in-human paper computes occupancy from the observed human PK and calls it sufficient 'considering in vitro pharmacology data', is that a target the model stated (same, comparison_stated) or a sponsor calculation (untested, no_prediction)? The draft scores fevipiprant the first way and timapiprant the second.",
+  "Retrodiction by publication date: in-house pharmacology and toxicology run before first-in-human but first public after the drug's own patient results (fevipiprant registry results Dec 2015; Sykes Feb 2016, Erpenbeck Mar 2016; Pettipher Nov 2011 after the OC000459 asthma trial epub 2011). 'Post-dating alone makes it one' would make these retrodictions; the BACE1 house-style entry treats the same case as prospective.",
+  "Efficacy from a registry record with no statistical test: the draft scores timapiprant contra because the drug arm was numerically worse than placebo, and fevipiprant untested (unsettled) because it was numerically better with no test. Is direction without a test enough for contra but not for same, or should both be unsettled?",
+  "margin_stated: the NOAEL was used to set the starting dose but first made public in the paper that reports the human data. Does 'stated before the trial' mean existing before it or public before it?",
+  "The same NOAEL margin is scored same in dose (healthy volunteers) and same in safety (atopic dermatitis patients). When no harm appeared, may one null toxicology prediction score in both cells?",
+  "A track for a member drug never dosed in the model (knockout and sibling antagonists only) is opened at the system's first use (2006) for timapiprant and at the trial's registration (2013) for fevipiprant. Which year opens such a track, and should it be one 'class' track instead of two member tracks?",
+  "Ramatroban, a dual thromboxane/CRTH2 antagonist with patient results in allergic rhinitis from 2000, predates the 2006 mouse work. Does a non-selective drug's patient result on another disease count as a prior 'patient result for the same target and action' for the retrodiction rule?",
+  "Cross-indication patient trials as a model system (track oc000459-asthma-patient-trials): the drafter brief says a class taken 'straight to patients on another indication's data' relied on no disease model, yet `cross_indication` is a model_kind. Is a member drug's own trial in another disease a model track for this disease, and must a source show the sponsor relied on it? Here no source links NCT02002208 to the asthma trials (the modeller says so).",
+  "If such a track is admitted, the retrodiction rule turns on itself: the model result is a patient result for the same target (efficacy) and the same drug (dose, safety), and the 12-week asthma trial (public Jul 2014) follows the 28-day one (public Jul 2011). Which earlier patient results make a cross-indication model a retrodiction: only those in the tile's disease?",
+  "Dose on a cross-indication track: is a regimen a trial protocol assigned (50 mg once daily, above the 25 mg the asthma trial called sufficient) a 'target reached', with no PK or dose-response in the tile's disease? If so the comparison was public when both the registered arm (first posted 2013-12-05) and Pettipher (Jul 2014) were, i.e. 2014 rather than 2016.",
+  "Consistency within the models pass: the grass-pollen chamber, bronchial allergen challenge and eosinophilic esophagitis trial were set aside because their readouts have no atopic dermatitis counterpart; the asthma trials' FEV1 has none either."
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/chronic-hepatitis-b-virus-infection-ifnar1-ifnar2-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "retrodiction: engagement model public after a patient result on the same target",
+   "note": "Osborn 2002 (PMID 12388634) resolves; quote verbatim in abstract. Patient OAS induction on interferon alfa confirmed in Merritt 1992 abstract (PMID 1640114). Retro holds. Full text refused (403)."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2003,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included",
+   "note": "Bain 2006 Hepatol Res quote verbatim in abstract (epub 2006-05-30). OAS1 mRNA induction in dosed hepatitis C patients was reported at AASLD, Oct 2003 (Balan; natap.org/2003/AASLD/day8_2.htm). Status stands; year 2003."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: cell opens untested at model_first_use_year",
+   "note": "Osborn 2002 quote verbatim in abstract; 93 h subcutaneous half-life and 'less frequent dosing' are there. Opener is correctly untested."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2003,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included",
+   "note": "Bain 2006 J Hepatol quote verbatim in abstract (141 h). Human half-life up to 158 h, 'supports dosing every 2-4 wks', was public at AASLD Oct 2003. Year 2003. 'Same' rests on a qualitative regimen statement: see rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "retrodiction: efficacy model public after a patient result on the same target; sibling drug allowed with product_in_model false",
+   "note": "Bingfa 2009 (PMID 19407486, epub 2009-04-29) resolves; quote verbatim in abstract. Construct is an academic sibling, not a member, and no member sponsor relied on it: see rule question 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "efficacy: trial with no success bar scored on direction; several primary outcomes scored as the authors call the trial",
+   "note": "Colvin 2015 quote verbatim in abstract; HBV DNA and ALT fell, authors call efficacy similar to peginterferon. Crossref first record 2014-07-04; no earlier congress report found. HBeAg seroconversion, also primary, is not in the abstract. NCT00964665: no results posted."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "safety: a tolerability statement in an efficacy or PK paper is a scored prediction",
+   "note": "Abstract carries no tolerability statement, so untested/unpublished fits. Osborn 2002 full text was refused (403, no open copy), so a 'well tolerated' sentence in the body, which would be scored against the patients' lung-function decline, is not excluded."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: cell opens untested at model_first_use_year; rule 5 no_prediction",
+   "note": "Chang 2006 (PMID 16607939, print Mar 2006) resolves; quote verbatim in the English abstract. Cynomolgus PK only, no interferon response readout. Untested opener, 2006 and class level hold. Chinese full text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "retrodiction: engagement model public after a patient result on the same target is retro, never same",
+   "note": "Huang 2007 (PMID 17418549, epub 2007-02-25) resolves; quote verbatim in abstract. Monkey serum OAS rise postdates patient OAS1 induction (AASLD Oct 2003, per the earlier verdict), so retro, 2007. Species and dose not in abstract.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5: no_prediction (no human dose, exposure or margin stated); dose scored only on a target the model stated",
+   "note": "Chang 2006 quote verbatim in abstract. 68.2 h subcutaneous half-life and 67.9% bioavailability at 90 microg/kg are there; no human dose, interval or margin stated. Untested / no_prediction, 2006 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Earlier public date for the human side of engagement and dose: Balan et al., AASLD Oct 2003 (Phase 1/2, interferon-experienced hepatitis C): OAS1 mRNA about 9-fold at day 7 in all cohorts, half-life up to 158 h, 'supports dosing every 2-4 wks' (https://natap.org/2003/AASLD/day8_2.htm); EASL Apr 2004 poster repeats it, OAS1 induction sustained to 28 days (https://natap.org/2004/EASL/easl_19.htm). Balan 2006 Antivir Ther 11:35 (PMID 16518958) is the paper.",
+  "Monkey model for a sibling albumin-interferon alfa-2b fusion with no track: Huang 2007, Eur J Pharm Biopharm 67:301, doi:10.1016/j.ejpb.2007.02.015 (PMID 17418549, epub 2007-02-25): serum 2',5'-OAS activity raised for 14 days in monkeys. Public after the 2003 human OAS1 data, so an engagement retrodiction (product_in_model false).",
+  "Dose in this disease's own patients: Colvin 2015 (doi:10.1111/jgh.12671) is a pharmacokinetic evaluation of albinterferon every 2 or 4 weeks in HBeAg-positive hepatitis B. The brief makes a later patient PK source its own dated dose entry (2014); the PK values are in the paywalled full text, which neither side read.",
+  "The duck paper (Bingfa 2009) also reports STAT1, ISGF3 and OAS1 induction in HepG2 2.2.15 cells, an engagement readout of the same system that the draft scores for efficacy only.",
+  "Searched and not found: a hepatitis B animal model run with albinterferon itself; any public animal PK, PD or toxicology for the rHSA/IFN alpha-2a member (PubMed only; Europe PMC was down and Chinese-language journals were not searched); a press release or filing reporting a hepatitis B failure beyond the early stop of NCT00964665, which the draft records."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose: is a qualitative statement ('may offer the benefits of less frequent dosing', from a 93 h monkey half-life) a stated regimen target that can score `same`, or does a target need a number (an interval, exposure or occupancy), leaving this track `untested` / `no_prediction`?",
+  "Engagement and dose: the brief counts healthy volunteers. Do patients of another disease (hepatitis C here) count the same way on a hepatitis B tile, and is `population_group: other_disease` without `imported_from` the right coding?",
+  "Efficacy: a model run by an unrelated academic group on a sibling construct outside the member list, which no member's sponsor relied on, is the only hepatitis B model. Does it open a track assigned to a member drug, or is the cell an empty list because the class went to patients on interferon alfa's record?",
+  "Efficacy: a randomized, open-label, active-controlled trial stopped early, with several primary outcomes and no superiority or non-inferiority bar, is not one of the listed designs. Is it scored on direction like a single-arm trial (`same` here), or `untested` / `unsettled`, given one arm was inferior to peginterferon on HBV DNA?"
+ ],
+ "could_not_verify": "All sources read at abstract level. Full texts of Osborn 2002 (403) and Colvin 2015 (paywalled) were not open; Europe PMC returned 503. No FDA review exists in the bundle for either member (manifest has no rows)."
+}

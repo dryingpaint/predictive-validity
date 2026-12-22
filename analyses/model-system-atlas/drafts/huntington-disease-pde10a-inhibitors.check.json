@@ -1,0 +1,190 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/huntington-disease-pde10a-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Giampà 2010 full text (PMC2955524) read; quote verbatim, epub 2010-10-15. Opener untested stands. Giampà 2009 (rat, TP-10, activated CREB) used the readout for Huntington disease a year earlier, in another system."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Delnomdedieu abstract holds the quote; epub 2017-01-22; NCT01918202 has no results. Untested holds only if Beaumont 2016 reports no mouse occupancy; its full text was refused (cell.com, ScienceDirect 403), so the deciding fact is unchecked."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in full text. Giampà gives mouse free plasma above IC50 for about 4 h but no human exposure, occupancy or margin. Withdrawals 23/88, 13/95, 4/89 match NCT02197130. Beaumont's full text not seen."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract and full text. Prospective opener in 2010; TP-10 described as a very close analog of PF-2545920, so product_in_model false is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT02342548 why-stopped text matches. NCT02197130: TMS difference 1.52 (CI -0.45 to 3.49, p=0.2033) and -0.35 (p=0.7549). 2016 holds: HDBuzz 16 Dec 2016 reports Pfizer's 15 Dec announcement. No peer-reviewed Amaryllis report in PubMed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT02074410: terminated, 22 enrolled, primary completion 2014-10-15, no results; why-stopped text matches. Nov 2014 release holds no patient data. An October 2014 Omeros release with interim observations could not be retrieved (SEC 403, search budget spent)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "DOI resolves to Beaumont 2016; quote in abstract; epub 2016-12-01, two weeks before the Amaryllis announcement. Abstract names no compound: product_in_model true and the drug's identity stay unverified (full text refused)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "note": "Model side (abstract) reports circuit physiology and transcripts only, no motor readout; Amaryllis measured Total Motor Score. Status follows the surrogate, which no trial measured: untested, not_measured, outcome_tested negative.",
+   "proposed_status": "untested",
+   "proposed_year": 2016,
+   "rule": "DRAFTER_BRIEF efficacy: when the model predicted a surrogate and an outcome trial was run, set outcome_tested; the status still follows the surrogate. Rule 5: not_measured.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy surrogate rule: status follows the surrogate. The mice gave circuit physiology only; Amaryllis measured Total Motor Score, not that readout. Untested, rule 5 not_measured, outcome_tested negative, as efficacy 7. Year 2016 stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hebb abstract holds the quote; epub 2007-10-29, print May 2008. Papaverine is a non-member; opener untested is right. Same abstract: sub-chronic papaverine had little effect in R6/1 Huntington mice."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT02197130 results posted 2017-11-17; counts match (anxiety 12/87 vs 2/88, somnolence 16/87 vs 3/88, weight 15/87 vs 1/88). Note errs: chorea worsening at 20 mg was a tested secondary (p=0.015). Untested stands pending rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "8-K release of 2014-11-10 fetched; quote present as returned by the fetch. No exposure margin, finding or patient data in it. '13-week' is not in the text I saw. Tier 5 is the model's only source."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Giampà 2009 abstract (PMID 19281846) holds the quote verbatim; epub 2009-03-09, so 2009. TP-10 is an analog, product_in_model false. Opener untested and prospective: no patient result on the target in 2009.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Delnomdedieu abstract (PMID 28122201) holds the quote verbatim; print May 2017. Occupancy in healthy volunteers is not the rat's activated-CREB readout: untested, not_measured stands. Full text not seen.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Giampà 2009 abstract holds the quote verbatim (lesion 52% smaller at 2 weeks, held to 8). No motor readout in the abstract. Prospective opener, 2009, class level; untested is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT02342548 why-stopped text matches; NCT02197130 Total Motor Score differences 1.52 (p=0.2033) and -0.35 (p=0.7549) match. Rat readout is lesion size, measured in no trial: untested, not_measured, outcome_tested negative. 2016 as efficacy 2.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Diggle abstract (PMID 27058446) holds the quote verbatim; published 2016-04-07, before Amaryllis, so prospective. The harm prediction for an inhibitor is the drafter's reading, not the paper's. Track pairs carriers with the knock-in mouse under one model_id.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the registry outcome title. NCT02197130 results posted 2017-11-17: chorea difference at 20 mg 1.54 (p=0.0030) week 13, 1.21 (p=0.0149) week 26; 5 mg 0.36, 0.10. Untested, unsettled matches safety 2 pending the table-row rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Quinolinic-acid rat lesion model, TP-10 (Giampà 2009, doi:10.1016/j.nbd.2009.02.014, epub 2009-03-09): lesion 52% smaller, activated CREB raised, authors propose PDE10A inhibition for Huntington disease. An earlier Huntington model for the class with no track; it predates the 2010 openers.",
+  "TAK-063 in R6/2 mice (Harada 2016, doi:10.1124/jpet.116.237388, epub 2016-11-03): a sibling non-member on the same R6/2 system, six weeks before the Amaryllis result; clasping and open-field improved, rotarod not. Not mentioned on the R6/2 track.",
+  "PDE10A knockout mice and chronic TP-10 striatal gene expression (Kleiman 2010, doi:10.1124/jpet.110.173294, epub 2010-10-05): changes 'predicted to provide neuroprotective effects in models of Huntington's disease'. A target-knockout system (drug 'class') with no track.",
+  "NCT01806896 (28 days, 37 early Huntington patients, 'brain function' imaging, UHDRS Total Motor Score at day 28 among the primaries; results posted 2017-12-14) appears only under patient_trials. It is the nearest human counterpart to the mouse circuit readout and has no entry in engagement or efficacy.",
+  "Pfizer's announcement of 15 Dec 2016, reported by HDBuzz on 16 Dec 2016 (https://en.hdbuzz.net/229: 'the study drug didn't meet its primary endpoint'; no major safety issues). It is the public source for the 2016 date, which the draft rests on the extension record alone.",
+  "Not retrieved by drafter or checker: Omeros's October 2014 release on the Huntington trial and its OMS824 PET occupancy release (healthy volunteers). If the first reports patient observations it bears on efficacy entry 3 and on whether the 2016 models post-date a patient result.",
+  "From memory, not opened in this check: PET studies in Huntington gene carriers showing striatal PDE10A already reduced (MNI-659 and MP-10 tracer papers, 2014-2015). A human-side fact for the engagement cell; needs a source before use."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy, treatment stage: R6/2 mice were dosed from 4 weeks, before overt motor decline, and the trial enrolled manifest patients. The 'never run under the regimen or population the trial used: untested' rule is written under safety only. Does it apply to efficacy when no trial source attributes the failure to stage?",
+  "Efficacy, surrogate-only model: a model whose only readout is physiology (Beaumont 2016), no trial measuring that readout, and a negative outcome trial on a clinical score. Is it untested (not_measured) with outcome_tested negative, as the surrogate sentence reads, or contra because the paper presents the correction as benefit for the disease?",
+  "Quote from a registry table: Amaryllis registry results give a tested worsening of chorea at 20 mg (difference 1.21, p=0.015) and anxiety 12/87 vs 2/88, in the direction the papaverine mouse predicted, but only as table rows. Can a results-table row stand as the `quote` for `same`, or does rule 3 keep it untested?",
+  "Tier 5 as the model's only source: the rat toxicology finding for OMS824 is known only from a sponsor release, while rule 2 makes tiers 4-5 patient-side only with a tier 1-3 model_src. Is an untested opener allowed on that basis, or is the track dropped?",
+  "Retrodiction trigger: do small early patient studies of the class in this disease (OMS824's 28-day trial stopped October 2014; the mardepodect 28-day study completed January 2015, interim 'supported development') count as 'a patient result on the same target' that makes models first public in late 2016 (Beaumont, Harada) retrodictions, when those studies' results were unposted or unpublished at the time?",
+  "Human-genetic safety track (PDE10A loss-of-function carriers): the source reports the movement disorder but does not state a prediction for inhibitor drugs, so the on-target harm reading is the drafter's. Is such a track admitted, and may the carriers and the knock-in mouse of the same paper share one model_id?"
+ ],
+ "lint_after_models_merge": "1 finding (lint.py run 2026-12-17, after the added tracks were merged): 'efficacy | entry 5: latest entry of its track is untested without untested_reason'. It is not on an added track. Efficacy 5 (q175-r62-corticostriatal-physiology, drafted contra) carries the earlier checker's corrected verdict proposing untested, and the draft entry has no untested_reason. It clears when the adjudicator rules on that verdict: adjudicated contra removes it; adjudicated untested needs untested_reason not_measured on the draft entry, the reason the verdict's note and rule already give. The six added entries raise no finding."
+}

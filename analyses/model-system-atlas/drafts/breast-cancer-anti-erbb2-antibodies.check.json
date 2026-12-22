@@ -1,0 +1,254 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/breast-cancer-anti-erbb2-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Quote in Nordstrom 2011 full text. AACR 2010 abstract 2581 (doi:10.1158/1538-7445.am10-2581, Apr 2010) already reports this system for MGAH22: more ADCC than wild-type Fc, most with 158F donor cells. Opener and model_first_use_year should be 2010."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Musolino quote verbatim in abstract (epub 2008-03-17). Retro stands; model side public 2010, so year 2010. Wild-type-arm genotype dependence is read off Fig. 3, not stated in text."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bang quote verbatim in PubMed abstract. ASCO 2013 abstract 3004 of this Phase 1 has no ADCC result; ASCO 2015 abstract 523 text not retrievable, so 2015 is not excluded."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wei 2017 quote verbatim in PMC full text (epub 2017-05-02). No patient PD readout found for KN026; untested/not_measured stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim in Nordstrom 2011. AACR 2010 abstract 2581 (doi:10.1158/1538-7445.am10-2581, Apr 2010) already reports this system for MGAH22, monkey repeat-dose toxicology included, so opener year 2010."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Bang quote verbatim. Phase 1 was first public at ASCO 2013 (doi:10.1200/jco.2013.31.15_suppl.3004, 2013-05-20): 'MGAH22 was well tolerated', escalated to 6 mg/kg weekly, no cardiac toxicity. Margin held from 2013."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review quote verbatim in bundle. Proxy year 2015 not checkable. Nordstrom 2011 separately states a public human target (0.1 mg/kg) from the xenografts: see missing."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in FDA review (completed 2020-12-15; posting date not checked, may be 2021). Retro by dating is consistent with the rule."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wei 2017 quote verbatim; paper states no human exposure target or margin. Zhang 2022 full text not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim. AACR 2010 abstract 2581 (doi:10.1158/1538-7445.am10-2581, Apr 2010) already reports this system for MGAH22: enhanced activity on JIMT-1 in human-CD16A-158F mice. Opener year 2010."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim, but it shows only the line's origin; retro rests on one donor's course (rule question). Model public 2010, so year 2010 if the retro stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Rugo 2021 quote verbatim in abstract. 2019 holds: ASCO 2019 abstract 1000 (2019-05-20) gives PFS HR 0.76, P=0.033. NCT02492711 results posted 2022-11-23. MARGOT (2024) is missing: see missing."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim. AACR 2010 abstract 2581 (doi:10.1158/1538-7445.am10-2581, Apr 2010) already reports this system for MGAH22: greatest ADCC gain with 158F-carrier effector cells. Opener year 2010."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Musolino quote verbatim in abstract; the AACR 2010 abstract itself cites it. Retro stands; model side public 2010, so year 2010."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA quote verbatim; review sets it beside the ADCC genotype data. Year 2019 verified: ASCO 2019 abstract 1000 reports 158F carriers PFS HR 0.68 (0.52-0.90), P=0.005. V/V result not in that abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wei 2017 quote verbatim in PMC full text; xenografts are gastric and lung lines as the draft says."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. CLEOPATRA DOI 10.1056/NEJMoa1113216 verified: Baselga, N Engl J Med, PMID 22149875, epub 2011-12-07, before Wei 2017. Retro, partial stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2022,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Ma 2025 quote verbatim (online 2025-01-18). Trial first public at SABCS 2022, abstract PD18-08 (doi:10.1158/1538-7445.sabcs22-pd18-08): ORR 76.4%, primary ORR and DoR, cutoff 2022-03-26. Year 2022, not 2023. Earlier release not searched."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim. AACR 2010 abstract 2581 (doi:10.1158/1538-7445.am10-2581, Apr 2010) already reports this system for MGAH22, with the monkey repeat-dose study (no test-article findings). Opener year 2010."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Label quote verbatim; FDA review gives 1.9% LV dysfunction and no cardiac findings in monkeys. ASCO and SABCS 2019 abstracts say only 'safety comparable', so 2020 stands. Contra follows the rule as written (rule question)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wei 2017 quote verbatim. No public KN026 toxicology found (not searched beyond PubMed/Crossref); untested/unpublished stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "SABCS abstract read in full (Crossref); both quotes verbatim. NCT04425018 posted results agree: pCR 65/116 vs 24/54, difference 11.6 points, p=0.188. Primary not met, so contra; 2024, class, prospective stand. Model source resolves."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Same abstract, quotes verbatim; registry primary pCR 56% vs 44%, p=0.188. Trial enrolled only F carriers, the assay's pick; primary not met, contra. Patient level, 2024, prospective stand. No V/V arm; F/F vs F/V unreported."
+  }
+ ],
+ "missing": [
+  "MARGOT/TBCRC052 (SABCS 2024 LB1-02, doi:10.1158/1557-3265.sabcs24-lb1-02): randomized Phase 2 in CD16A FF/FV carriers with stage II-III HER2+ breast cancer, margetuximab vs trastuzumab, each with pertuzumab and paclitaxel; primary pCR 56% vs 46%, p=0.25, not met. A prospective test of the donor-cell ADCC patient-level prediction and of the hCD16A-158F xenograft; it would add a 2024 efficacy entry (contra under the rules as I read them) on both margetuximab tracks and change the cell's latest status. Its infusion-reaction rates (27% vs 15%) also bear on safety.",
+  "Dose track on jimt1-xenograft-hcd16a-158f-mouse: Nordstrom 2011 states 'the minimal effective human equivalent dose is approximately 0.1 mg/kg, estimated from a minimum effective dose of 1 mg/kg in xenograft models with human CD16A transgenic mice' and a monkey NOAEL of 150 mg/kg; ASCO 2013 abstract 3004 states escalation reached 6 mg/kg, 'well above the preclinically predicted minimally effective dose (0.1 mg/kg)'. A model-stated target, public before patient data, reached in 2013 with the comparison stated; the draft has no entry for it.",
+  "AACR 2010 abstract 2581 (doi:10.1158/1538-7445.am10-2581) as the first public use of all three margetuximab model systems; model_first_use_year 2010 on those tracks.",
+  "patient_trials dates: Rugo 2023 (doi:10.1200/JCO.21.02937) was online 2022-11-04; KN026 Phase 1 (Zhang) online 2021-11-22, first shown at ASCO 2020; NCT04165993, NCT03619681, NCT05838066, NCT06747338 have no posted results. KN026 neoadjuvant Phase 2 with docetaxel (ESMO 2023 247P, doi:10.1016/j.annonc.2023.09.445) is not listed."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement: is an ex-vivo assay run on patients' own blood cells (Musolino 2008 trastuzumab ADCC; Bang 2017 margetuximab ADCC) a patient result, or a model result that needs an in-vivo readout in dosed patients?",
+  "Efficacy retrodiction: can one donor patient's clinical course (JIMT-1 came from a patient who progressed on trastuzumab) be the patient result a retrodiction reproduces, or does the track stay untested until a trial?",
+  "Efficacy, patient-level prediction: an exploratory, not alpha-controlled genotype subgroup of the primary endpoint (SOPHIA CD16A) is scored with endpoint_role primary; the rules name only primary and poc_gate endpoints.",
+  "Efficacy: after a Phase 3 scored same, does a later randomized Phase 2 of the same drug in another stage and combination that missed its primary endpoint (MARGOT, numerically higher pCR, p=0.25) turn the track to contra? The rules cover another drug's contra, not the same drug's later miss.",
+  "Safety: the monkey showed no cardiac finding and patients had left ventricular dysfunction at a rate no higher than the trastuzumab arm, in patients pretreated with anti-HER2 drugs; contra as written, or a known class harm with no excess attributable to the drug?",
+  "MARGOT entries (efficacy 10, 11): source_tier 1 is given to a congress abstract with a DOI (SABCS 2024 LB1-02); the tier list names no congress abstract. The tier 3 registry record (NCT04425018, posted 2025-10-22) reports the same primary result (pCR 65/116 vs 24/54, p=0.188; the abstract says 56% vs 46%, p=0.25) and could be the status source.",
+  "MARGOT (efficacy 10, 11): a randomized Phase 2 primary endpoint that favoured the drug numerically (pCR +10 to 12 points) without significance, powered for +20, is scored contra as 'primary endpoint did not respond as predicted'. The rules do not say whether an underpowered, numerically favourable miss after the same drug's Phase 3 'same' is contra or untested (unsettled).",
+  "Efficacy 11: the assay's patient-level call is that F carriers gain most. MARGOT enrolled only F carriers, with no V/V comparator, so it tests whether the picked patients gain, not whether the assay picks between patients. Scored contra here; the rules do not decide this case."
+ ],
+ "could_not_verify": "WebSearch budget ran out and Europe PMC returned 503 midway; fc.py not used. Not opened: ASCO 2015 abstract 523 text, the 6 Feb 2019 MacroGenics release, any Alphamab release before SABCS 2022, the FDA review's posting date, the abstracts behind the three anbenitamab patient_trials quotes (their DOIs resolve to the named papers in Crossref)."
+}

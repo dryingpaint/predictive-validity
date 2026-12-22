@@ -1,0 +1,182 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/idiopathic-pulmonary-fibrosis-anti-il13-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMID 15034018 matches the DOI; quote verbatim in the abstract (PubMed date 2004-03-23). A knockout gives no drug PD readout, so untested / no_prediction holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; online publication precedes print.",
+   "note": "PMC4068948 full text read: 'Originally Published in Press ... on December 10, 2013'. Year and model_first_use_year should be 2013. Model read serum CC16 and BAL caspase 3; Parker's abstract reports neither, so untested stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; online publication precedes print.",
+   "note": "Full text: tralokinumab 3 mg/kg i.p. every other day from day 35; no human exposure, regimen or tolerability target stated, so untested / no_prediction holds. In press 10 Dec 2013, so year 2013."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Kolodsick 2004 abstract carries the quote verbatim; opener at 2004 is right. Murray 2014 and Maher 2021 both cite it as the genetic case."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (dating); CHECKER step 3, pairing whose trial source attributes the result to untested conditions.",
+   "note": "Abstract and registry (results 2017-05-15, primary FVC missed, 'terminated due to lack of efficacy') support contra. Parker full text is paywalled; an AstraZeneca stop notice from 2015-16 could not be searched (search budget exhausted), so 2017 is unconfirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; online publication precedes print.",
+   "note": "In press 10 Dec 2013. Not a retrodiction: QAX576 IPF trial NCT01266135 was terminated April 2013 with no results posted. Full text says 'Tralokinumab is currently being tested clinically'."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (dating); evidence rule 1 (comparison_stated).",
+   "note": "Contra supported by abstract and registry. Parker full text not obtainable, so whether it sets the SCID result beside the trial stays unchecked; false is the safe value. Earlier sponsor stop notice not searched; 2017 unconfirmed."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in the bundled FDA review 761180 (NOAEL 100 mg/kg/week, 26-week iv). Untested / unpublished holds. The 2012 opener is a proxy; the monkey work predates the IPF trial."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2021,
+   "rule": "Evidence rule 6 (dating): a paired comparison is dated at the later side's earliest public date.",
+   "note": "EMA Adtralza assessment report (22 Apr 2021): 'Tralokinumab was well tolerated in all repeat dose studies'; US label of Dec 2021 also gives monkey data. Year 2021, not 2022. Retro stands. EPAR lists IPF deaths 8 (6.1%) vs 2 (3.3%)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in the bundled FDA review 761306. Untested / unpublished holds for 2013; opener year is the IPF trial's registration (NCT01872689 first posted 2013-06-07), a proxy."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2023,
+   "rule": "Evidence rule 6 (dating): a paired comparison is dated at the later side's earliest public date.",
+   "note": "EMA Ebglyss assessment report (CHMP 14 Sep 2023) gives the monkey toxicology (NOAEL 25 mg/kg iv weekly, no treatment-related adverse effects); its posting date was not confirmed. Year 2023, not 2024. Maher's epub_year is 2020 (PubMed 2020-10-04)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMID 12356575 matches the DOI; quote verbatim in the abstract; print 2002-10-01, no online date listed. Full text not reachable, so the antibody's timing stays unread. Opener untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (dating); CHECKER step 3, pairing whose trial source attributes the result to untested conditions.",
+   "note": "Parker abstract and registry (terminated for lack of efficacy; results posted 2017-05-15) support contra; the abstract blames no untested condition. A sponsor stop notice before 2017 could not be searched, so 2017 is unconfirmed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMC5177927 full text: murine anti-IL-13 IgG (Genentech), 0.5 mg ip weekly, weeks 3 to 8 after irradiation. Online 2016-12-22. Untested holds; retrodiction false assumes no stop notice before that date, which was not searchable.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (dating); DRAFTER_BRIEF retrodiction rule (model first public after a patient result on the same target).",
+   "note": "Contra supported by Parker abstract and registry. Trial ended January 2016; Chung appeared 2016-12-22. An earlier public stop notice would make the track a retrodiction (still contra). Not searchable this run, so 2017 and retrodiction false are unconfirmed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Bleomycin mouse given anti-IL-13 antibodies (Belperio 2002, https://doi.org/10.1165/rcmb.2002-0009OC; Murray 2014 ref. 10): a sibling-antibody track (product_in_model false) closer to the class than a knockout; it has no track. Not read by me beyond the citation.",
+  "IL-13 transgenic (lung overexpression) mouse, fibrosis from IL-13 alone (Zhu 1999, https://doi.org/10.1172/JCI7325; cited by Maher 2021): no track. Citation seen in Maher's reference list only.",
+  "The humanized SCID model read serum CC16 and BAL caspase 3 after tralokinumab (Murray 2014 full text, Figure 5H-I); whether NCT01629667 measured serum CC16 in patients needs Parker's full text or supplement. If it did, the engagement track is scorable.",
+  "EMA Adtralza assessment report, 22 April 2021 (https://www.ema.europa.eu/en/documents/assessment-report/adtralza-epar-public-assessment-report_en.pdf): 10 deaths in the IPF trial, 8 on tralokinumab (6.1%; 5.5 per 100 PY) and 2 on placebo (3.3%; 2.9 per 100 PY). The safety cell does not mention it.",
+  "Not searched (web search budget exhausted): an AstraZeneca results or pipeline notice of the tralokinumab IPF stop before the 2017-05-15 registry posting (primary completion May 2015), and a Roche notice or congress abstract of RIFF before 2018-08-24.",
+  "Models check, not searched (web search budget exhausted; ClinicalTrials.gov version history and Europe PMC search refused): the date NCT01629667's status first read 'terminated, lack of efficacy' and any AstraZeneca notice of the stop before 2016-12-22, which decides whether the Chung 2016 radiation track is a retrodiction. No further model system found for the added tracks."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A target knockout (IL-13 absent for life, before injury) is paired with an antibody given to patients with established fibrosis. Is that a contra on the knockout track, or untested because the model never tested treatment of established disease?",
+  "For a toxicology track the drug's first use in monkeys predates the tile's disease programme and has no public date. Is the disease trial's registration year an acceptable opener, or should the track open at the drug's first-in-human year?",
+  "The trial paper calls safety acceptable, while a regulator document reports a numerical death imbalance in the same IPF patients (8 vs 2). Which sets the safety status against a clean toxicology prediction?",
+  "Does a registry status change to 'terminated for lack of efficacy', posted before any results, count as the earliest public date of the patient result?"
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/dry-age-related-macular-degeneration-c3-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and EC50s (136, 64 nM) found in the Syfovre pharmacology review. Opener. First-use year 2021 not independently checked; an earlier public record of the plasma assays was not searched for."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in the clinical pharmacology review, which also says no vitreous concentrations were observed at any dose. Untested, not_measured holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chi 2010 full text read (PMC3121953): both regimens, gel and peptide sequence confirmed. NCT01603043 regimen 0.4 mg per 50 uL monthly confirmed. Untested holds; the trial regimen became public in 2012, after this entry's year."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and initiation date 3-12-2014 found in the pharmacology review. Apellis S-1 (13 Oct 2017) already reported no drug-related histology in monkeys, without doses or a NOAEL; 'unpublished' is true of the margin only."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both review quotes found. No NOAEL disclosure before 2023 found; the 2017 S-1 gives no dose and came with FILLY's result, so retro and 2023 hold. Review's summary table says 28.4 mg, 3.78-fold by vitreous volume."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract and full text read (PMID 20711711). Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry record read: terminated, results first posted 2014-01-20, primary posted with zero analysed, quote verbatim. Untested, unsettled holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT02503332 first posted 2015-07-20 confirmed. Sibling-drug opener. Neither the FDA review nor the 2017 S-1 cites this monkey study for pegcetacoplan (see rule questions)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liao abstract verbatim, epub 2019-07-16. Year 2017 supported by the S-1 of 13 Oct 2017 (29%, p=0.008); the 24 Aug press release and the 0.1 alpha not retrieved. Same, direction only, follows the BACE1 house style."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Heier abstract verbatim; registry dates confirmed. Topline dated 9 Sep 2021 by Apellis 8-K: OAKS met, 'DERBY did not meet the primary endpoint'. Draft's note states this. Whether one missed replicate makes a contra is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yates abstract verbatim (PMID 17634448, epub 2007-07-18); odds ratios 1.7 and 2.6 confirmed. Pharmacology review cites human genetic evidence and no animal disease model."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same patient source as efficacy 4; 2017 supported by the S-1. Direction-only same is consistent with the rules. The FILLY genotype analysis the S-1 announces was not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same patient source as efficacy 5; 9 Sep 2021 topline confirmed by 8-K. Same DERBY rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chi 2010 full text: quote and the preceding gel sentence verbatim. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Registry quote, 4/7 against 0/3 product deposits and posting date confirmed. Not verified: whether POT-4's phase 1 (NCT00473928, no posted results) made deposits public before 2010; search was unavailable. If so the status is retro, not same."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in the pharmacology and summary reviews. Anterior vitreous cells in all treated groups including PEG control, none in vehicle, no dose response, as the draft says."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Label quote and 4%, 2%, <1% confirmed. Contra holds, low confidence. Patient inflammation was public 9 Sep 2021 (8-K); the monkey detail only in 2023, so 2023 stands. Draft omits the 2021 monkey study and later vasculitis."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT02461771 read by API: first posted 2015-06-03, results 2020-10-06, completed 2016-03-08; quote is the brief title. Opener, untested. Tie source is the clinical pharmacology review. Class level right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Review quote and 'no dose-limiting toxicity' found (bundle). It ties the 15 mg dose to this study, so the track is admitted; note keeps the open-rule line. No disclosure before the August 2017 topline found (one search; S-1 not re-read), so retro, 2017.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Pharmacology review (bundle): 21CATX-002, New Zealand White rabbit, initiated 4-16-2021, 6 males per group, days 1 and 30; quote found across line breaks. Opener at initiation, as the monkey track is dated. Untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Label quote and review text found: vitreal cells in 9/12 eyes, 'test item-related and non-adverse'; one eye inflamed, cause 'uncertain'. Run and public after the drug's own inflammation result (2017, 2021): retro, partial, 2023. registry_date 2020-10-06 belongs to the phase 1.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the current label (openFDA, set id b4434e61). 8-K of 17 Jul 2023 read: six events, ASRS notice 15 Jul, 0.01% per injection. Review: no retinal change in rabbits. Contra, low confidence, stands under the silence rule; rests on rule question 7.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Cynomolgus 2-month intravitreal study 21CATX-002 (initiated 4-16-2021; Syfovre pharmacology review, https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/217171Orig1s000PharmR.pdf): very slight to slight vitreal cells in 9/12 pegcetacoplan eyes 'considered test item-related and non-adverse', and one eye with prominent inflammation after the second dose ('uncertain if ... procedural ... or a direct APL-2 related effect'). A later run of the same monkey system that showed the inflammation patients had; the safety cell has no entry for it.",
+  "Retinal vasculitis after approval: six reports, ASRS ReST notification 15 Jul 2023 (Apellis 8-K 17 Jul 2023, https://www.sec.gov/Archives/edgar/data/1492422/000119312523188117/d510143d8k.htm); US prescribing information updated 30 Nov 2023 to add retinal vasculitis with or without occlusion, about 0.01% per injection (8-K, https://www.sec.gov/Archives/edgar/data/1492422/000119312523286826/d616555d8k.htm). None in the trials or the monkeys. Verified in this check; absent from the draft.",
+  "Apellis S-1 of 13 Oct 2017 (https://www.sec.gov/Archives/edgar/data/1492422/000119312517309813/d445089ds1.htm): first public statement found of the monkey intravitreal toxicology ('no evidence of APL-2-mediated histological changes at any of the doses tested'), of phase 1 tolerability at 5 to 20 mg in wet AMD, and of FILLY's primary result. Earlier than the 2023 review the draft dates the monkey data from; it gives no dose or NOAEL.",
+  "Apellis 8-K of 9 Sep 2021 (https://www.sec.gov/Archives/edgar/data/1492422/000119312521268814/d112979d8k.htm): the tier 5 source for the 2021 year the draft recalled; topline figures differ slightly from the Lancet paper (OAKS 22% and 16%; DERBY p=0.0528 and 0.0750).",
+  "FDA summary review (bundle, 217171Orig1s000SumR): the 12- and 18-month data 'did not demonstrate conclusive efficacy' and approval rested on 24-month data requested 2 Nov 2022. The draft does not show the regulator's reading of the 12-month primary.",
+  "FILLY genotype analysis: the 2017 S-1 says genetic markers were being analysed and Liao 2020 has human-genetics co-authors. A genotype-by-response result would be a patient-level entry on the human-genetic track. Full text not read here; unverified.",
+  "EMA refusal of Syfovre in 2024 (CHMP negative opinion, upheld on re-examination) on the ground that slower lesion growth did not give a meaningful benefit to patients: recalled, not retrieved (the EMA page returned no usable text). A regulator document the draft does not show; it would not change a status scored on the primary endpoint.",
+  "Models check: retinal vasculitis after approval has no entry on the 9-month monkey toxicology track (cyno-intravitreal-tox-9mo, safety). Patient side: six reports and ASRS notice of 15 Jul 2023 (8-K, https://www.sec.gov/Archives/edgar/data/1492422/000119312523188117/d510143d8k.htm); label updated 30 Nov 2023, about 0.01% per injection (8-K, https://www.sec.gov/Archives/edgar/data/1492422/000119312523286826/d616555d8k.htm; current label, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b4434e61-9ec9-4e0e-bd60-45aaa0a87e64). Model side: the Syfovre pharmacology review reports no retinal vascular finding in the monkeys, and the 2017 S-1 'no evidence of APL-2-mediated histological changes at any of the doses tested'. Status I would give: contra, year 2023, confidence low, retrodiction false (the monkey result was public before the first reports), magnitude direction_only; a monkey eye can show retinal vasculitis, but the group sizes cannot exclude an event at 1 in 10,000 injections, so untested is the looser reading (rule question 7). The track is already contra at 2023 on intraocular inflammation, so this entry adds a second missed harm and does not change the track's status."
+ ],
+ "could_not_verify": [
+  "The Apellis press release of 24 Aug 2017 itself (the S-1 of 13 Oct 2017 confirms the August 2017 analysis and the result, so the year 2017 stands either way).",
+  "Any congress or sponsor disclosure of the monkey intravitreal toxicology before October 2017, or of its NOAEL before the 2023 review. Web search was exhausted for the session.",
+  "Whether POT-4 phase 1 deposits were public before the 2010 monkey chapter (web search exhausted, PubMed search refused).",
+  "Liao 2020 and Heier 2023 full texts (abstracts only), including FILLY's pre-set alpha of 0.1.",
+  "The first public date of the plasma complement assays (engagement opener, 2021)."
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "Two replicate phase 3 trials share one primary endpoint; one met it and one missed it (DERBY, called a miss by the sponsor on 9 Sep 2021, and the FDA found the 12- and 18-month data not conclusive). Is the track same with source_calls_it partial, as drafted, or does the missed trial put a contra on it at 2021?",
+  "A model whose readout is a different lesion at an earlier disease stage (drusen in monkeys with early-onset degeneration) is scored same, direction only, against a geographic-atrophy growth primary, by analogy with the BACE1 house style. Is that right, or is it untested (not_measured) because no trial measured drusen?",
+  "May a sibling-drug track be opened on a model that no source shows the member drug's programme relied on? The FDA review and the 2017 S-1 cite human genetics and no animal disease model for pegcetacoplan.",
+  "A model result is first disclosed in a tier 5 document without numbers (S-1, Oct 2017: 'no histological changes at any dose') and with its NOAEL only in a 2023 review. Which date is 'first public' for the entry year and for the retrodiction test? And is it a retrodiction when the model result and the drug's first patient result appear in the same document, the study having run three years before any patient was dosed?",
+  "After a contra on a toxicology track, a later run of the same system (the 2021 two-month monkey study) shows the harm patients had. Does it stay inside the contra track, or is it a retro entry or a track of its own?",
+  "For dose and safety, does the same drug's earlier patient result in another disease (POT-4 phase 1 in neovascular AMD) count as 'the same drug's own earlier patient result' that makes a model a retrodiction for this disease?",
+  "A harm seen only after approval at about 1 in 10,000 injections (retinal vasculitis) is one no toxicology study of 30 animals could show. Is the model's silence on it scored?"
+ ]
+}

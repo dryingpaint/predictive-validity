@@ -1,0 +1,253 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/hepatocellular-carcinoma-fgfr-vegfr-multikinase-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2007,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first use in the model",
+   "note": "Marathe abstract quote verbatim (PubMed). Opener is late: Ayers 2007 (10.1158/0008-5472.CAN-06-4555) dosed L2987 xenografts with brivanib alaninate and read PD markers; parent compound in xenografts in Bhide 2006.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: a track opens at its own drug's first use. Ayers 2007 dosed L2987 xenografts with the prodrug, so 2007, not the parent's 2006. Draft year, source and untested_reason (unsettled) set."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2010,
+   "rule": "Retrodiction: for engagement and efficacy a model result first public after a patient result on the same target is a retrodiction; one that reproduced it is `retro`, never `same`",
+   "note": "Jonker quote verbatim in abstract. Patient DCE-MRI Ktrans/AUC60 falls were public June 2007 (ASCO abstr 3559, 10.1200/jco.2007.25.18_suppl.3559); mouse DCE-MRI first public Jan 2010. Earlier AACR mouse DCE-MRI not excluded.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: patient DCE-MRI falls were public at ASCO June 2007, the mouse DCE-MRI in 2010, and it reproduced them: retro, never same. Draft entry changed to match. Mixed-tumour admissibility question stays open."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Huynh 2008 quote verbatim in abstract; readouts are tumour pVEGFR-2 and microvessel density, which no brivanib HCC trial I found measured. Untested/not_measured stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim (epub 2011-10-23). Same six patient-derived lines with western-blot p-FGFR/p-PDGFR/p-VEGFR-2 were public at AACR April 2010 (LB-364, 10.1158/1538-7445.am10-lb-364). Status stands; year 2010.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: AACR April 2010 abstract LB-364 is the track's first public use. Year 2010, draft source changed to it. Untested, not_measured stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Song 2014 quote verbatim; AJR June 2014. Patient Ktrans fall public since ASCO 2007, so retrodiction holds with more margin than the draft states. Patients were mixed solid tumours, not HCC."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "note": "Abstract quotes verbatim (epub 2009-04-26). Predicted human dose still unread: Springer PDF returned HTML, no PMC copy. Cannot settle same/contra; untested/unsettled left as drafted. model_first_use_year should follow the 2007 opener."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Huynh 2008 abstract; abstract states no human exposure, regimen or margin. Full text not read."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim. Track's first public use is AACR April 2010 (LB-364: 50 and 75 mg/kg, 'Body weight was maintained up to 75 mg/kg TKI258'). Whether that sentence is a stated margin is a rule question.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: year 2010 from LB-364, draft changed. Untested, no_prediction stands; whether 'body weight was maintained' is a stated margin remains an open rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Huynh 2008 quote verbatim; Clin Cancer Res 1 Oct 2008. No HCC patient result for the class found public before it (first is ASCO May 2009)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2009,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first use in the model",
+   "note": "Park quote verbatim; NCT00355238 results posted 2023-12-01 confirmed. Interim results were public at ASCO May 2009 (Raoul, abstr 4577: 'Brivanib has activity as both first-line and second-line'); its tables with PFS not seen.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: a congress abstract dates the comparison. Raoul ASCO May 2009 states activity, so same at 2009; Park 2011 keeps the primary endpoint value. Draft year and source changed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first use in the model",
+   "note": "Llovet quote verbatim; no registry results for NCT00825955. BMS 10-K filed 2012-02-17: 'In December 2011, the Company reported that the Phase III BRISK-PS ... did not meet the primary endpoint'. Contra stands; year 2011.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: the sponsor announcement is the earliest public date; BMS 10-K says 'In December 2011'. Contra at 2011, draft year changed; Llovet 2013 stays the status source (rule 2)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim. Model first public AACR April 2010 (LB-364), still after the brivanib phase 2 interim (ASCO May 2009), so retro holds; year 2010, patient side Raoul 2009 rather than Park 2011.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6 and retrodiction rule: model first public April 2010 (LB-364), after the brivanib phase 2 interim (ASCO May 2009). Retro at 2010, patient side Raoul 2009; draft changed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cheng quote verbatim; NCT01232296 OS primary, results posted 2015-12-04; ASCO GI Jan 2015 gave OS HR 1.27 (0.89-1.80). LB-364 claimed dovitinib's effect 'greater than that of sorafenib', which supports contra. Active-comparator rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "note": "Tai quote verbatim; epub 2011-12-16. BRISK-PS failure was announced in December 2011, day not found: if before 16 Dec, the model postdates a class failure it did not reproduce and would be contra."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same trial and sources as efficacy 5; quote verbatim, registry date confirmed. Tai 2012 made no comparison with sorafenib in vivo in its abstract, so this rests on the active-comparator rule question more than entry 5."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yang quote verbatim (non-breaking hyphens); epub 2013-09-18, after BRISK-PS (Dec 2011 announcement; JCO epub 2013-08-26). Retrodiction that did not reproduce the OS miss: contra with retrodiction true is consistent with the brief."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2006,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim. Proxy opener is late: Bhide 2006 (10.1021/jm051106d, April 2006) says the prodrug 'is currently under evaluation in clinical trials'; phase 1 at ASCO June 2006. No tox findings public; Gong 2012 names rat and monkey only.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: Bhide 2006 places the prodrug in clinical trials, so the proxy opener is 2006; draft changed. Untested, unpublished stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim. Dovitinib was in patients by Sarker 2008 (10.1158/1078-0432.CCR-07-1466, April 2008), so the package predates 2011. Status stands, but a xenograft tolerability track is missing (see missing).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: dovitinib was in patients by Sarker 2008, so the proxy opener is 2008; draft changed. Untested, unpublished stands; the xenograft tolerability track stays in missing."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Allen 2009 (Crossref, Dec 2009) and Raoul ASCO 2009 (20 May 2009) quotes verbatim; mouse follows the patient interim, so retro. PNET model admitted: Llovet 2013 cites Allen 2011 (ref 20). Cross-indication admission rule is open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Llovet abstract quotes verbatim (PubMed); Allen 2011 PMC text: late switch still beat sorafenib alone (p=0.028), so contra holds. BMS 10-K opened: 'In December 2011' BRISK-PS missed OS. Llovet cites Allen (ref 20); citing sentence unread. Admission rule open."
+  }
+ ],
+ "missing": [
+  "Engagement, non-liver xenograft track: Ayers 2007 (https://doi.org/10.1158/0008-5472.CAN-06-4555) found collagen IV (Col4a1) modulated by brivanib alaninate in L2987 xenografts; serum collagen IV was then measured in patients (ASCO 2007 abstr 3559, https://doi.org/10.1200/jco.2007.25.18_suppl.3559) and in HCC patients (Raoul ASCO 2009 abstr 4577, https://doi.org/10.1200/jco.2009.27.15_suppl.4577: 'Treatment-induced reductions in serum Collagen IV'). No entry scores it; it is HCC-patient engagement data, which the DCE-MRI entry lacks.",
+  "Safety, patient-derived HCC xenograft track for dovitinib: Huynh AACR 2010 LB-364 (https://doi.org/10.1158/1538-7445.am10-lb-364) states 'Body weight was maintained up to 75 mg/kg TKI258', a tolerability statement the brief scores, against Cheng 2016 (diarrhoea 62%, 'well tolerated'). The safety cell holds only the unpublished toxicology package. Huynh 2008 and Huynh 2012 full texts were not read for the same statement on brivanib.",
+  "Efficacy, model side of the dovitinib contra: LB-364 compared dovitinib with sorafenib in the six patient-derived lines (T/C 0.04 vs 0.22 etc., 'antitumor effect of TKI258 was greater than that of sorafenib'). The draft cites only Huynh 2012 and dates the track from October 2011.",
+  "Patient side, earlier public dates the draft did not find: Jonker ASCO 2007 abstr 3559 and Rosen ASCO 2006 abstr 3051 (https://doi.org/10.1200/jco.2006.24.18_suppl.3051) for the phase 1; Raoul ASCO 2009 abstr 4577 for the HCC phase 2; Cheng ASCO GI 2015 abstr 237 (https://doi.org/10.1200/jco.2015.33.3_suppl.237); BMS 10-K for 2011 (https://www.sec.gov/Archives/edgar/data/14272/000119312512066416/d302058d10k.htm) for the December 2011 BRISK-PS announcement.",
+  "Patient-level prediction with no track: Huynh 2008 reports FGFR-1/2 expression correlated with brivanib sensitivity across the six lines; no trial selected or stratified on it. The draft records it in a judgement only; an untested patient-level track may be owed.",
+  "Not searched (web search budget exhausted, Europe PMC and Crossref search refused): the day of the December 2011 BRISK-PS press release, the BRISK-FL and BRISK-TA sponsor announcements, AACR abstracts of the brivanib mouse DCE-MRI and of brivanib in the patient-derived lines before October 2008, and the Marathe 2009 predicted human dose."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Active comparator: when a member drug's randomised trial has OS as primary against an active drug (dovitinib vs sorafenib) and shows no advantage, is that `contra` for a model that showed tumour growth inhibition? Does it matter that the model source itself claimed a greater effect than the comparator (LB-364 does, Tai 2012 does not)? The draft scores dovitinib vs sorafenib `contra` but says BRISK-FL alone would not set one.",
+  "Same-month ordering: a model paper online 16 December 2011 and a sponsor failure announcement dated only 'December 2011'. Which is taken as first when the day cannot be found, and is the model's first-public date its journal epub or an earlier congress abstract of the same data?",
+  "A xenograft efficacy paper says body weight was maintained at the efficacious mg/kg dose. Is that a dose margin (`margin_stated`), a safety prediction, or both, given the harm is to be counted once, and can it score when the paper states no human exposure?",
+  "Engagement patient side from a mixed solid-tumour phase 1 with no HCC breakdown: admissible for an HCC tile as healthy volunteers are, or `untested` until HCC patients are measured?",
+  "A single-arm trial's interim congress abstract states activity but its text does not give the primary endpoint value (tables not retrievable). Does it date the `same`, or does the entry wait for the first source that shows the primary endpoint?",
+  "Prodrug tracks: does the track for brivanib alaninate open at the parent compound's first xenograft use (BMS-540215, 2006) or at the prodrug's (2007)?",
+  "Other-tumour animal model (RIP1-Tag2 PNET mouse) scored against HCC trials: admitted here under the standing cross-indication working rule because Llovet 2013 lists Allen 2011 in its references and Allen 2011 names the HCC trials as its test. Is a reference-list citation enough, or must the trial paper state the model as the basis (citing sentence not read; Johnson 2013 reference list not retrievable)? If not admitted, efficacy 9 and 10 become untested / no_prediction."
+ ]
+}

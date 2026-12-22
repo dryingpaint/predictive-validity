@@ -1,0 +1,371 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/parkinson-disease-anti-snca-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. DOI resolves to Masliah 2011 PLoS One; quote is in the abstract. Masliah 2011 is retracted (PLOS ONE 2024;19(11):e0313936, PMID 39536007). The rules do not say what a retracted model source does to a track.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Opener stands. Latest entry of its track once engagement 2 is dropped: untested_reason no_prediction (rule 5, no human counterpart to the 2011 readouts). Source retracted 2024; marked, confidence low."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NEJM abstract only; quote verbatim. Registry results posted 2021-02-08. Fibre rescue is Games 2014 (mThy1 line, 1H7/5C1/5D12), not the 2011 line or 9E4. PASADENA was presented 15 Sep 2020; DaT content of that talk not retrieved.",
+   "adjudicated_status": "drop",
+   "adjudication_note": "Duplicate of engagement 6, the same Pagano 2022 comparison with model source Games 2014, which sits on that source's own track; one comparison counts once. Engagement 1 becomes the 9E4 track's latest entry, untested_reason no_prediction."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Abstract only; quote verbatim; epub 2018-10-28. Jankovic 2018 (patient serum α-synuclein fall, another member) was public earlier in 2018: see rule question on retrodiction."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NEJM abstract only; quote verbatim. Registry results posted 2021-11-23; Biogen release 3 Feb 2021 says primary and secondary endpoints missed, so 2021 holds. Hutchison 2024 not opened."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote found in the full text (PMC). Masliah 2011 is retracted (PLOS ONE 2024;19(11):e0313936, PMID 39536007).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Opener stands. Masliah 2011 was retracted in 2024; entry kept and marked, confidence low."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Checker brief 3: dose `same` on a target the model system never stated; dose table row 1 (model stated no exposure, occupancy or regimen target: untested, untested_reason no_prediction). comparison_stated would be false.",
+   "note": "Quote verbatim in full text. It is the sponsor's account of dose selection, published Oct 2021 after the results: no mouse or human exposure number, no mouse study cited, achieved exposure not shown. The mouse papers state only 10 mg/kg weekly.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose table row 1 and checker brief 3: Pagano 2021 gives no exposure number and names no mouse study, so the model stated no checkable target; untested_reason no_prediction. Sponsor-sentence rule question stays open. Model source retracted 2024."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Weihofen abstract only; quote verbatim. Brys 2019 full text confirms the top Phase 2 exposure was set from projected CSF binding saturation, not from the mice.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Opener stays untested at 2018 (owed-entry rule). Kuchimanchi 2020 states a mouse efficacious exposure, so no_prediction no longer holds; the scored comparison is dose entry 7, dated 2021."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote in the abstract. Masliah 2011 is retracted (PLOS ONE 2024;19(11):e0313936, PMID 39536007).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Opener stands. Masliah 2011 was retracted in 2024; entry kept and marked, confidence low."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NEJM abstract only; quote verbatim. 2020 verified: Prothena release of 6 May 2020 (SEC 8-K exhibit) says the study did not meet the primary objective. PADOVA registry date 2025-12-02 and Lancet quote confirmed.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: the model source, Masliah 2011, was retracted in 2024. Is a comparison whose model source was later retracted scored, dropped or marked? Kept contra under rule 7, marked, confidence low."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Abstract only; quote verbatim; epub 2018-10-28. No patient efficacy result on the target was public before it."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NEJM abstract only; quote verbatim. Registry: terminated for missing the primary outcome, results posted 2021-11-23. Biogen release of 3 Feb 2021 (SEC 8-K exhibit) confirms 2021. Both primaries (weeks 52 and 72) missed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Title only (PubMed has no abstract); DOI resolves to Singleton 2003. Untested is supported. route would be not_applicable for a genetic system with no dosed patients; biomarker_selected sits oddly in an unselected context."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote found in the full text (PMC). Masliah 2011 is retracted (PLOS ONE 2024;19(11):e0313936, PMID 39536007).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Opener stands. Masliah 2011 was retracted in 2024; entry kept and marked, confidence low."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jankovic abstract; quote verbatim. Registry: PASADENA one serious TIA on drug, none on placebo; PADOVA shows no vascular excess. The Phase 1b topline may have been public before 2018 (sponsor release not retrieved), which would move the year earlier.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: the no-vascular-change prediction rests only on Masliah 2011, retracted in 2024. Is a comparison whose model source was later retracted scored, dropped or marked? Kept same under rule 7, marked, confidence low."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote found in Brys 2019 full text; the sentence was written to explain a volunteer's ischaemic MRI finding. The toxicology itself is not public."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Evidence rule 5: untested_reason `unpublished` (the model's data, usually toxicology, are not public); rule 3 (the quote must support the status).",
+   "note": "Lang quote verbatim but names no vascular result. Registry matches the draft (one serious TIA at 3,500 mg, none on placebo). The prediction is one sponsor sentence about unpublished toxicology; the draft leaves prasinezumab's unpublished toxicology unscored.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 3: the Lang quote names no vascular result, so it cannot support same; rule 5: toxicology findings unpublished, untested_reason unpublished. Whether rule 2 lets a sponsor sentence score stays an open rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim in the PubMed abstract; print 9 Jul 2014. No retraction, concern or erratum on PubMed or Crossref (17 Dec 2026). Abstract names 1H7, 5C1, 5D12, not 9E4; full text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Both quotes verbatim in abstracts; registry results posted 2021-02-08. Contra holds as for entry 2, which is this same comparison (model_src Games 2014) on the 9E4 track: one of the two must go.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim in full text (PMC7499191); SPARK first posted 2017-10-24, model published Jul 2020. It follows prasinezumab's serum α-synuclein result in volunteers (Schenk, epub 2016): retrodiction question as for entry 3.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Abstract only; quote is the significance statement, source writes 'α-syn'. Liu cites Kuchimanchi (Crossref). Complexes rose with dose, measurable from 15 mg/kg. Online 2024 not confirmed beyond a June 2024 Crossref deposit. source_calls_it would be null.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract, which states no dose, exposure or margin. Untested, no_prediction supported; matches the pending correction of dose entry 2. Full text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim in abstract; full text confirms the three doses and exposure eightfold to ninefold below the rat NOAEL. The model is fitted to cinpanemab's own Phase 1 human pharmacokinetics; see rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lang quote verbatim; trial stopped for lack of efficacy, not toxicity. Same rests on the regimen being given: achieved SPARK serum or CSF exposure not read. The margin is the rat study's, not this model's. Low confidence.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim in abstract (closing sentence). No notice on PubMed or Crossref. Mice received sibling antibodies, product_in_model false is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "NEJM quote verbatim; primary differences −2.0 and −0.6 points, not significant. 2020 rests on the Prothena release the first check verified. Distinct from entry 2, whose model source is the retracted Masliah 2011.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim in abstract and full text (PMC10474108); published 1 Sep 2023, after both trials. Forward claims have no trial, so not_measured fits.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in full text; 26%, 76%, 97% uptake reductions at 250, 1,250, 3,500 mg confirmed. Authors treat uptake as a proxy for progression and say the null is unexplained: a retrodiction that did not reproduce, contra.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Same source and quote as entry 8, verbatim; source spells the drug 'prasineuzumab'. Untested, not_measured supported.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in full text; 80% reduction in uptake at 4,500 mg confirmed. Retrodiction that did not reproduce PASADENA's null, contra under the retrodiction rule.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Added on adjudication (owed entry). Kuchimanchi 2020 full text (PMC7499191): mouse efficacious exposure ~1,317 day*μg/mL, projected minimum efficacious dose ~164 mg; every SPARK dose exceeded it. Lang quote as verified for dose 6. Achieved exposure not read; low confidence.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Dose table row 2 (target reached): the fibril-mouse track's exposure target, public in 2020, was exceeded by every SPARK dose. Same at low confidence; no margin scored on this track.",
+   "checked_by": "ADJ_TASK"
+  }
+ ],
+ "missing": [
+  "Retraction of the track's founding source: Masliah 2011 (doi 10.1371/journal.pone.0019338) was retracted, PLOS ONE 2024;19(11):e0313936 (PMID 39536007). The draft does not mention it. Games 2014 (same senior author) was not checked for a notice.",
+  "Tier 5 dating sources the draft could not retrieve: Prothena release 6 May 2020, PASADENA did not meet the primary objective (https://www.sec.gov/Archives/edgar/data/1559053/000155905320000012/exhibit991q12020earningsre.htm); Biogen release 3 Feb 2021, SPARK did not meet its primary or secondary endpoints (https://www.sec.gov/Archives/edgar/data/875045/000087504521000005/exhibit991-q42020pressrele.htm).",
+  "PASADENA results were presented at the MDS Virtual Congress on 15 Sep 2020 (Prothena release 4 Nov 2020, https://www.sec.gov/Archives/edgar/data/1559053/000155905320000038/0001559053-20-000038.txt). If the DaT-SPECT result was shown there, engagement entry 2 dates to 2020, not 2021. Not confirmed.",
+  "A direct engagement readout with a human counterpart has no entry: 9E4 trafficked into the mouse CNS (Masliah 2011), and antibody was measured in patient CSF at about 0.3% of serum (Jankovic 2018, doi 10.1001/jamaneurol.2018.1487) and 0.13-0.56% (Brys 2019, doi 10.1002/mds.27738).",
+  "Games 2014 (doi 10.1523/JNEUROSCI.5314-13.2014; mThy1 line, antibodies 1H7, 5C1, 5D12) carries the fibre-loss prediction but is folded into the 2011 PDGF-beta/9E4 system's model_id; it may be its own system, opening in 2014.",
+  "Prasinezumab first-in-human healthy-volunteer study (Schenk et al., Mov Disord 2017) and the Phase 1b topline release were not opened here; either could date the prasinezumab safety comparison before 2018.",
+  "Retractions verified 17 Dec 2026. Masliah 2011 (doi 10.1371/journal.pone.0019338, PMID 21559417): PubMed 'Retracted Publication', RetractionIn PLoS One 2024 Nov 13;19(11):e0313936 (PMID 39536007); Crossref updated-by retraction 10.1371/journal.pone.0313936 dated 2024-11-13. Spencer 2017 (doi 10.1186/s40478-016-0410-8, PMID 28086964): PubMed 'Retracted Publication', RetractionIn Acta Neuropathol Commun 2026 Mar 26;14(1):70 (PMID 41888979); Crossref updated-by retraction 10.1186/s40478-026-02279-x dated 2026-03-26. Games 2014 (PMID 25009275): no retraction, expression of concern or erratum on PubMed, no update on Crossref; PubPeer and the journal site not checked; abstract only read.",
+  "Draft entries resting on the retracted Masliah 2011, to re-source or flag at adjudication: engagement 1 (opener; src and quote), dose 1 (opener; src and quote), efficacy 1 (opener; src and quote), safety 1 (opener; src and quote), efficacy 2 (model_src; water-maze benefit, no other source), safety 2 (model_src; the no-vascular-change prediction has no other source, so the cell loses its model side). Indirectly: dose 2 (Pagano 2021 names only 'the mouse model'; it sits on the 9E4 track and is already pending same → untested).",
+  "No draft entry cites Spencer 2017 as src or model_src (grep of the draft), so its retraction changes no entry.",
+  "Engagement 2 sits on the retracted track asyn-tg-mice-9e4 but its model_src is Games 2014, and it is the same comparison as engagement 6 on asyn-mthy1-line61-ct-antibodies. Keep one: drop engagement 2 (adjudicated_status drop) or it counts twice. Engagement 1 then becomes that track's latest entry and needs untested_reason (no_prediction: the 2011 readouts have no human counterpart) or lint will flag it.",
+  "Missing entry on an existing track (cinpanemab dose, asyn-pff-mice-biib054; draft dose 3 is untested, no_prediction and was confirmed on Brys 2019 alone). Kuchimanchi 2020 full text (PMC7499191, doi 10.1002/psp4.12538, published Jul 2020, before SPARK read out in Feb 2021), verified: 'The estimated efficacious exposure in mice was ~1,317 day*μg/mL ... Thus, the projected mean minimum pharmacologically efficacious dose is ~164 mg' and 'Based on preclinical mouse data, the minimal efficacy is expected at a dose that corresponds to a decrease of ~50% in aggregated α-syn brain ISF level; therefore, the low dose in the phase II study was selected to maintain the cinpanemab concentration in ISF at or above EC50'. The mice did state an exposure target; every SPARK dose (250 mg and up) exceeds 164 mg, so a 2021 dose entry on that track would be `same` at low confidence (the paper names no mouse study, calls the mouse data 'supportive information' because 'there is no reliable preclinical model for PD', and achieved SPARK exposure was not read). Dose 3's no_prediction no longer holds as the track's latest status.",
+  "Bearing on the pending safety 4 correction (cinpanemab, biib054-nonclinical-tox, same → untested, unpublished): Kuchimanchi 2020 names the study (26-week rat toxicology) and its NOAEL exposure (Table 2: AUCtau 5,580,000 h*µg/mL, Cmax 20,000 µg/mL; the 3,500 mg dose 'approximately eightfold to ninefold lower'). That is a public tolerability margin, which the rules score in dose, not safety; no toxicology finding (vascular or other) is public, so the safety correction still rests on rule 5 `unpublished`. The margin has no dose entry on biib054-nonclinical-tox; dose 6 carries it (margin_stated true) on the population-pharmacokinetic model, which did not generate it."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A model source that was later retracted (Masliah 2011, retracted 2024): does its track stand as the prediction the class relied on, or is it struck or marked?",
+  "Dose: a sponsor design paper says the dose was chosen to exceed the exposure effective in the mouse model, with no numbers and no achieved human exposure, published after the trial read out. Is that a target the model system stated?",
+  "Safety: unpublished toxicology known only from one sponsor sentence in a clinical paper. Rule 2 lets 'data not shown' score at low confidence; rule 5 makes unpublished model data `untested`. Which governs?",
+  "Engagement retrodiction: the cinpanemab mouse paper (Oct 2018) followed another member's patient engagement result on a different readout (free serum α-synuclein, Jun 2018). Is the 2018 opener a retrodiction when the earlier patient result is not one the model could reproduce?",
+  "Is DaT-SPECT, a disease-progression measure, an engagement readout because the mice measured striatal dopamine terminals, or does it belong to efficacy only? And does antibody reaching the CNS count as an engagement readout or as pharmacokinetics?",
+  "Two transgenic lines and four antibodies (9E4 in 2011; 1H7, 5C1, 5D12 in 2014) share one model_id because the sponsor describes them as one package. One system or two?",
+  "Is a population pharmacokinetic model fitted to the drug's own Phase 1 human data a model system whose regimen target scores in dose (cinpanemab-poppk-isf-binding), or the sponsor's dose arithmetic? If it scores, is the regimen being delivered enough for `same` when achieved exposure and the projected binding were not read?",
+  "A rat NOAEL margin reported inside a dose-model paper: does it score on the toxicology system's dose track or on the model that quoted it?",
+  "Retrodiction, engagement: the cinpanemab dose model (used 2017, public 2020) follows prasinezumab's serum α-synuclein fall in volunteers (Schenk 2017, epub 2016). Same question as for the 2018 fibril-mouse opener; if it is a retrodiction, engagement 8 cannot be `same`.",
+  "A simulated intermediate (neuronal uptake of aggregated α-synuclein), which the authors call a proxy for progression, scored in efficacy against the trials' primary endpoints (Geerts 2023): efficacy or engagement?",
+  "Retracted model source: should a comparison whose model source was later retracted (Masliah 2011, retracted 2024; efficacy 2 and safety 2 pair it with trial results, dose 2 rests on it indirectly) be scored, dropped, or marked? The entries are kept, marked and set to low confidence pending a ruling."
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/parkinson-disease-anti-snca-antibodies.json",
+  "run": "2026-12-17, after the added tracks were merged into the draft",
+  "findings": [
+   {
+    "cell": "dose",
+    "index": 2,
+    "finding": "latest entry of its track is untested without untested_reason",
+    "cause": "Lint reads the first check's pending proposed_status `untested` on this entry (prasinezumab, asyn-tg-mice-9e4; draft status `same`), the latest entry of its track; the draft entry has no untested_reason. Not caused by the merged tracks.",
+    "how_to_clear": "Adjudicate the verdict. If `untested` is upheld, set the draft entry's untested_reason to `no_prediction` (ADJ_TASK step 2; the mouse system stated no exposure target). If `same` is restored, adjudicated_status `same` clears it."
+   },
+   {
+    "cell": "safety",
+    "index": 4,
+    "finding": "latest entry of its track is untested without untested_reason",
+    "cause": "Lint reads the first check's pending proposed_status `untested` on this entry (cinpanemab, biib054-nonclinical-tox; draft status `same`), the latest entry of its track; the draft entry has no untested_reason. Not caused by the merged tracks.",
+    "how_to_clear": "Adjudicate the verdict. If `untested` is upheld, set the draft entry's untested_reason to `unpublished` (the toxicology findings are not public; Kuchimanchi 2020 gives only the rat NOAEL exposure). If `same` is restored, adjudicated_status `same` clears it."
+   }
+  ],
+  "note": "The 13 added entries raise no finding. Dropping engagement 2 as a duplicate would add one on engagement 1 unless it gets an untested_reason."
+ },
+ "lint_after_adjudication": {
+  "run": "2026-12-17",
+  "findings": [],
+  "note": "Dose 2 and safety 4 adjudicated untested with untested_reason set; engagement 2 dropped as a duplicate of engagement 6; dose 7 added on the fibril-mouse track."
+ }
+}

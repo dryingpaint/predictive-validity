@@ -1,0 +1,126 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/primary-sclerosing-cholangitis-nr1h4-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC3744065 full text: quote is the Fig. 3 legend; 0.03% w/w diet for 4 weeks. Opener untested in 2011 is right; Crossref first record 2011-07-11, print October 2011."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC8157171 full text: FGF19 -81 placebo, +476 at 5-10 mg; registry results 2018-05-30. Intercept 8-K of 2017-07-31 gives no FGF19, so 2018 stands. AASLD 2017 abstract and any pre-2011 human FGF19 result not checked."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC6767458 and PMC10568427 full text: C4 -23.2% at 100 mg (P 0.21), -30.5% at 30 mg (P 0.024); fasting FGF19 not raised at 100 mg. Mouse paper first recorded 2023-08-03, after registry 2019-03-12: retro, partial."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bundle text 207999Orig1s000PharmR.txt lines 201-202 carry the quote; tier 2. Opener untested at the 2016 review date is right."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "rule": "Checker brief: a dose ceiling (margin_stated) where no model source stated the margin before the trial; DRAFTER_BRIEF retrodiction rule for dose",
+   "note": "Quote is in the Kowdley 2020 abstract; 8-K confirms the 31 July 2017 topline. Unsettled: the margin was first public in 2016, after AESOP started (2015-02-09) and after obeticholic acid's own patient data; PSC exposure never compared with it."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract PMID 36573450 carries the quote; epub 2023-01-15. No public cilofexor toxicology found; NCT02943460 started 2016-11-29. Untested, unpublished stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC3744065: quote is in the abstract; Fig. 1B legend says INT-747 increased serum ALT and ALP. Opener untested in 2011 for PSC patients is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC8157171: quote verbatim; primary efficacy endpoint ALP at week 24. Intercept 8-K filed 2017-07-31 (exhibit 99.2) confirms the 2017 topline. Note should say safety was the other primary. Mouse paper cites an earlier PBC ALP fall: rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract PMID 41173015: quote near-verbatim (decimal points); stop dated 2022-09-26, results posted 2023-11-29. Gilead 8-K of 2022-10-27 does not mention PRIMIS; public date of the stop not found. Contra in 2023 either way; retrodiction flag rests on it."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF safety: a predicted harm that never appeared in patients is a wrong prediction: contra, magnitude opposite; this disease's patients set the status",
+   "note": "PMC3744065 quote verbatim. Mouse named a harm (liver injury worse); AESOP's 24-week controlled phase showed ALT and AST falling, bilirubin unchanged, no related SAE. The draft's dose cell scores the same data as clean. Add contra, opposite, 2017."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC6767458 quote verbatim; it cites only efficacy models. PMC10568427 makes no tolerability statement about the mice. PRIMIS pruritus 49% vs 36% confirmed in the abstract. Untested, unpublished stands."
+  }
+ ],
+ "missing": [
+  "Cross-indication basis for obeticholic acid: the PBC patient ALP response (Kowdley EASL 2011, J Hepatol 54:S13, cited as ref 57 by Baghdasaryan 2011; Gut 2011 doi:10.1136/gutjnl-2011-300857b.2) predicted an ALP fall in PSC and has no track (model_kind cross_indication); it matched AESOP in 2017.",
+  "Rat cholestasis models of obeticholic acid (6-ECDCA) that Fuchs 2023 (doi:10.1016/j.jhepr.2023.100874, refs 6-7, incl. doi:10.1021/jm025529g) names as the basis for the PBC and PSC trials have no efficacy track.",
+  "Cilofexor rat liver-fibrosis and portal-hypertension models, the only preclinical basis cited by the phase 2 paper (doi:10.1002/hep.30509 ref 15; later Schwabl 2021 doi:10.3390/biomedicines9010060), are named in the draft's judgement but have no cross_indication efficacy track.",
+  "Cilofexor 96-week open-label extension of the PSC phase 2 and the phase 1b study in PSC with compensated cirrhosis (doi:10.14309/ctg.0000000000000744) are not in patient_trials on the cilofexor efficacy entry.",
+  "Not found: a Gilead release or filing dating the PRIMIS futility stop (8-K of 2022-10-27 checked, no mention; EDGAR full-text search and the ClinicalTrials.gov history endpoint refused the request)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy retrodiction across diseases: obeticholic acid's ALP fall in PBC patients was public (EASL 2010 and 2011) before the 2011 Mdr2 mouse paper, which cites it. Does a patient result for the target in another disease make the mouse a retrodiction (contra from 2011), when efficacy counts the context's patients only?",
+  "Engagement retrodiction: does a human FGF19 or C4 result with the natural FXR ligand chenodeoxycholic acid (reported around 2006; not re-opened here) count as a patient result for the same target and action from any other drug, making the 2011 mouse engagement result a retrodiction?",
+  "Toxicology first public in an FDA review (2016) after the trial started (2015) and after the drug's own patient data in another disease: is it a retrodiction for dose, and does a margin stated before the trial mean filed with the regulator or public, and before trial start or before its result?",
+  "When an efficacy model shows the disease readout worsening on drug (ALT, ALP, fibrosis up), is that also a named safety harm to score in the safety cell, or is it counted once in efficacy?",
+  "If the PRIMIS futility stop was not public before the August 2023 mouse paper, is the cilofexor efficacy track one contra entry with retrodiction true, or a retro entry (phase 2 reproduced) followed by a prospective contra entry in the same year?"
+ ]
+}

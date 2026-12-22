@@ -1,0 +1,329 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-pi3k-pan-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "DOI resolves to Maira 2012 (PMID 22188813, epub 2011-12-21); quote verbatim in abstract. Note text is off: xenograft p-Akt data were public Apr 2010 (AACR abstract 4498, doi:10.1158/1538-7445.AM10-4498), not Dec 2011."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2010,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, congress abstract included; a pairing dates from the later of its two sides",
+   "note": "Retro holds: xenograft p-Akt first public Apr 2010 (AACR 4498), after pictilisib patient pAKT fall (ASCO May 2009, abstr 3538). BKM120 phase 1 was at ASCO 2010 (abstr 3003, text unread), so both sides public 2010.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retro, 2010. Rule 6 with the engagement retrodiction rule: xenograft p-Akt was first public April 2010 (AACR 4498, read), after pictilisib's patient pAKT fall (ASCO May 2009, abstract 3538, read). Draft year set to 2010."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Raynaud 2009 (PMID 19584227, epub 2009-07-07, PMC2718129 read); quote verbatim. NCT00876109 start 2007-10 confirmed on the registry; no results posted."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2009,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, congress abstract included; a pairing dates from the later of its two sides",
+   "note": "Sarker quote verbatim (PMC4287394). ASCO 2009 abstr 3538 (2009-05-20) already reports pAKT fall in platelet-rich plasma, so the pairing was public in 2009. Raynaud (Jul 2009) post-dates it: retro risk, rule question 1.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Same, 2009. Rule 6: ASCO 2009 abstract 3538 (read) reports the pAKT fall. No retrodiction on the facts: GDC-0941 xenograft PK/PD biomarkers were presented October 2008 (EORTC-NCI-AACR poster 217, title only). Draft year set to 2009."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Maira and Bendell full texts refused (403, no text), so no_prediction is untested by me too. AACR 4497 (Apr 2010) says activity 'at tolerated doses': a mouse margin, no human-checkable exposure target.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Untested, no_prediction (rule 5). AACR 4497 and 4498 read: activity 'at tolerated doses', but no exposure, occupancy or regimen target and no margin a human dose could be checked against. Maira and Bendell full texts not open access, unread."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Salphati 2011 (PMID 21838594, epub 2011-08-13); quote verbatim in abstract. Opener year 2007 is a proxy from the trial start; the quoted source is the earliest public statement of the dose prediction I found."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2011,
+   "rule": "DRAFTER_BRIEF 'What the model is': for dose only the same drug's own patient result, public earlier, makes the model a retrodiction; a retrodiction that reproduced it is `retro`, never `same`; plus rule 6 dating",
+   "note": "Sarker states target AUC 6 µM·h reached above 80 mg (verbatim). Earliest public source of that target found is Salphati, Aug 2011; pictilisib human PK was public from ASCO 2009. An earlier congress statement would restore same.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retro, 2011. Dose retrodiction rule (same drug's earlier patient result; post-dating alone): pictilisib PK was public May 2009 (ASCO 3538, read), the dose prediction August 2011 (Salphati). Draft rescored; opener given unpublished. Rule question 1 stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Maira abstract. Xenograft antitumour activity first public Apr 2010 (AACR 4497); opener year 2008 is a proxy from NCT01068483 start (2008-11, confirmed)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Vansteenkiste 2015 full text (PMC4646607): quote verbatim; 12-week PFS 23.3%/20.0% vs pre-set 50% bar. NCT01297491 is BASALT-1, results posted 2016-02-02, cites PMID 26098748. PubMed date 2015-06-23. Pairing and contra stand."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Maira abstract. AACR 4498 (Apr 2010) already says sensitivity is greatest in p110α-mutant or erbB2-overexpressing cells. model_kind ex_vivo for cell lines: see rule question 4."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC4646607. Primary endpoint failed in a PIK3CA/PTEN-selected cohort and the authors reject PIK3CA as predictive. The genotype contrast itself is exploratory: see rule question 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Spoerke quote verbatim (PMID 23136191). NCT01493843 completed 2016-03-30, no results or linked papers; PubMed finds none. Web search exhausted and EU CTR refused, so a posted result or sponsor disclosure is not excluded.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Owed-entries rule: opener stays untested. Drafter wrong on facts: FIGARO results are on the EU register (2011-002893-21, published 2017-04-13, read); every PFS primary missed. Scored contra, 2017, as appended efficacy 10."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Foukas 2006 (PMID 16625210, epub 2006-04-12); quote verbatim in abstract."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bendell quote verbatim in abstract. imported_from MONDO:0004992 is 'cancer' in MONDO (OLS, not obsolete), the id sibling NSCLC drafts use for mixed cohorts: correct. Year may be 2010 if ASCO abstr 3003 names hyperglycaemia; text unread."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC4646607; hyperglycaemia 39.7%, grade 3/4 23.3% in squamous, leading cause of discontinuation there. Diabetes exclusion confirmed. Registry date 2016-02-02 confirmed."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF safety: a statement that the drug was tolerated, or a named harm, even in an efficacy paper, is a safety prediction and is scored; rule 5 `unpublished` applies only when the model's data are not public",
+   "note": "Animal data are public: AACR 4497 (Apr 2010, before any BKM120 patient report) says active 'at tolerated doses' with 'transient increases in plasma insulin and glucose'. Hyperglycaemia followed in NSCLC patients (39.7%). Mood and liver silence: rule question 5.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Owed-entries rule: the 2008 toxicology opener stays untested, unpublished. AACR 4497 (read) is the xenograft animals' statement: tolerated doses, glucose rises. Scored same, 2015, as appended safety 9 on the xenograft track. Rule question 5 open."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Fokas 2012 (PMID 22108822, online 2011-11-22): quote verbatim in abstract, which names NVP-BEZ235 only. No open full text, so buparlisib in these xenografts (product_in_model true) rests on McGowan's citation alone."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "McGowan 2019 full text (PMC6522060, online 2019-04-13): quote verbatim; 10 of 15 responders, 20% median fall at the MTD, none at 50 mg. Cites Fokas for buparlisib in xenografts. No earlier patient hypoxia result found, so same, not retro."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Engelman 2008 (PMID 19029981, PMC2683415, online 2008-11-30): quote verbatim; Kras-mutant tumours did not respond to BEZ235 alone. Sibling drug, product_in_model false, as the brief allows."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Vansteenkiste full text (PMC4646607): quote verbatim; cites the PIK3CA-mutant mouse regressions. PIK3CA mutations were only 20.7% (squamous) and 45.2% (non-squamous) of tumours; authors reject PIK3CA mutation as a predictive marker. Contra rests on rule question 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in PMC4646607 introduction. Panel is sponsor data on file, first public with the trial paper (PubMed 2015-06-23); 2011 opener is a proxy from the trial start."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim; 12-week PFS 23.3% and 20.0% against the 50% bar. Contra stands either way: if first-public dating makes the panel a retrodiction (rule question 1), a retrodiction that did not reproduce the failure is still contra."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Hwang 2022 (PMID 35460881, online 2022-04-20): quote verbatim in abstract. Opener shares the year of the model's only result, a retrodiction; not_measured is arguable against no_prediction, status unaffected."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim; abstract says mice were tested 'as with patients receiving BKM120 in clinical trials'. BASALT-1 mood disorders 8 of 63 (12.7%) confirmed in PMC4646607 Table 4. Model post-dates the drug's own patient data: retro is right."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Raynaud 2009 (PMC2718129): quote verbatim, data not shown. Opener at 2007 is a proxy from the trial start. population_group here is other_disease while the same track's engagement and dose openers say unselected."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Sarker quote verbatim (PMC4287394); it lists presentations at EORTC-NCI-AACR Oct 2008 and ASCO 2009, before Raynaud (online Jul 2009), so retro holds by first-public date. Folkes 2008 full text unread: an earlier mouse tolerability statement would make it same (rule question 1)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "ADJ_TASK",
+   "note": "Added on adjudication. EU CTR results for 2011-002893-21 (NCT01493843, GO27912) read: PFS HR 0.89, 0.83, 1.04 overall; 0.81 (P=0.5388) PIK3CA-amplified; 0.71 (P=0.2199) PTEN loss/low. Pre-specified primaries, none met: contra, registry date 2017-04-13."
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "ADJ_TASK",
+   "note": "Added on adjudication. AACR 2010 abstract 4497 read (Crossref): 'at tolerated doses', 'transient increases in plasma insulin and glucose levels'. Patient quote is the sentence the checker verified at safety 3 (PMC4646607). Same, partial; mood and liver silence is rule question 5."
+  }
+ ],
+ "missing": [
+  "Earliest public BKM120 model data: AACR 2010 abstracts 4497 and 4498 (doi:10.1158/1538-7445.AM10-4497, doi:10.1158/1538-7445.AM10-4498; 17-21 Apr 2010): xenograft p-Akt, growth inhibition 'at tolerated doses' in mouse and rat, transient insulin and glucose rises. The draft dates all of this Dec 2011.",
+  "Earliest public patient data: pictilisib ASCO 2009 abstract 3538 (doi:10.1200/jco.2009.27.15_suppl.3538; PK dose-proportional, pAKT down in platelet-rich plasma, no grade 3-4 events at 15-60 mg) and EORTC-NCI-AACR Oct 2008 (listed in Sarker 2015); buparlisib ASCO 2010 abstract 3003 (doi:10.1200/jco.2010.28.15_suppl.3003, text not read).",
+  "No safety track for pictilisib's own model: Raynaud 2009 (doi:10.1158/1535-7163.MCT-08-1200) says of GDC-0941 in U87MG xenografts 'The therapy was well tolerated, and all groups of mice gained weight at similar rates to controls (data not shown)'. Patient side: Sarker 2015 (dose-limiting rash, hyperglycaemia grade 1-2) and in NSCLC Soria 2017 (doi:10.1016/j.ejca.2017.08.027) and Yamamoto 2017.",
+  "NSCLC models BASALT-1 itself cites have no track: PIK3CA H1047R mouse lung tumours regressing on NVP-BEZ235, a sibling dual PI3K/mTOR drug (Engelman 2008, doi:10.1038/nm.1890; product_in_model false), and Novartis's NSCLC cell-line panel (18 of 35 lines sensitive to buparlisib, 'data on file', Vansteenkiste 2015).",
+  "Sarker 2015 states the hyperglycaemia comparison for pictilisib ('predicted to be a hallmark toxicity of PI3K inhibition ... limited to grade 1-2'): a stated, milder-than-predicted comparison on the class safety track that the draft keeps only in a confidence note.",
+  "Japanese phase Ia/Ib of pictilisib (doi:10.1007/s10637-016-0382-3, epub 2016-08-27) includes non-squamous NSCLC patients: pAKT fall in platelet-rich plasma and combination dose-limiting toxicities; mentioned in a confidence note only, no entry.",
+  "Not checked: EU Clinical Trials Register results for Roche GO27912 (NCT01493843; the site rejected the request) and any Roche disclosure of its outcome. Maira 2012 and Bendell 2012 full texts could not be opened by the checker either.",
+  "Kelly 2014 (doi:10.1016/j.radonc.2014.02.007, PMID 24631147): McGowan 2019 cites it beside Fokas 2012 for buparlisib cutting tumour oxygen consumption in vitro, a second system behind the patient hypoxia result with no track of its own; decide whether it folds into pi3k-xenograft-tumour-hypoxia.",
+  "Still unverified after the models pass: the buparlisib dose opener (Maira 2012 and Bendell 2012 full texts refused), the FIGARO entry (NCT01493843, no posted results or paper), and Fokas 2012 full text (not open access; whether buparlisib itself was dosed in the hypoxia xenografts)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "1. Retrodiction by first-public date when the model work provably preceded the trial: pictilisib's target AUC set the 2007 trial's doses but is first public in Aug 2011, after pictilisib's own human PK (2009); likewise Raynaud's xenograft pAKT (Jul 2009) against human pAKT at ASCO May 2009. Is such a track `retro`, or does the brief mean models run after the clinical result?",
+  "2. A congress abstract with a DOI (AACR, ASCO supplements) dates an entry under rule 6, but which source_tier is it, and can it be the `src` or `model_src` that sets a status?",
+  "3. May a patient-level track (which genotype responds) be scored `contra` from an exploratory genotype comparison inside a single-arm trial, when the efficacy rule names the primary endpoint only?",
+  "4. Which model_kind is an immortalised cancer cell-line panel? The enum has no in-vitro value; the draft uses ex_vivo.",
+  "5. A xenograft efficacy source that says the drug was active 'at tolerated doses' and names an on-target harm: is that a safety entry on the xenograft's own model_id or a separate toxicology model_id, and is its silence on mood disorders and liver toxicity a harm the tumour-bearing mouse or rat could have shown?",
+  "6. Engagement and dose entries here rest on mixed solid-tumour phase 1 cohorts (population_group other_disease, imported_from null). The brief gives an import rule for safety only: are other-disease patients admissible for engagement and dose on a disease tile, and should imported_from be set?"
+ ],
+ "lint_after_models": "1 finding: dose entry 2 (gdc0941-xenograft-pkpd, pictilisib opener, 2007): latest entry of its track is untested without untested_reason. Not one of the added entries: it arises because the earlier verdict proposes retro for dose entry 3, which leaves the opener as the track's latest prospective entry. To clear: give dose entry 2 an untested_reason (unpublished fits first: the xenograft target AUC was not public until Salphati 2010-2011, after pictilisib's own patient PK), or adjudicate dose entry 3 back to same (rule question 1), after which the opener is no longer the latest entry.",
+ "adjudication": {
+  "by": "ADJ_TASK",
+  "missing_resolved": [
+   "Kelly 2014 (PMC4070024, read): folds into pi3k-xenograft-tumour-hypoxia, no track of its own. Buparlisib was tested in cell monolayers (oxygen consumption) and spheroids (hypoxia) only; its xenografts received NVP-BEZ235. In-vitro support with no patient readout of its own; noted in engagement 5's confidence_note. Whether buparlisib was dosed in the Fokas xenografts (product_in_model true) still rests on McGowan's citation.",
+   "GO27912 (NCT01493843, FIGARO) is reported: EU Clinical Trials Register results for EudraCT 2011-002893-21, first published 2017-04-13. Scored as efficacy 10.",
+   "AACR 2010 abstracts 4497 and 4498 and ASCO 2009 abstract 3538 were read through Crossref; ASCO 2010 abstracts 3003 and 2613 and EORTC-NCI-AACR 2008 posters 217 and 223 (doi:10.1016/S1359-6349(08)72149-9, doi:10.1016/S1359-6349(08)72155-4) have no open text."
+  ],
+  "still_unverified": [
+   "Maira 2012 and Bendell 2012 full texts (not in PMC, publisher refuses): a xenograft exposure target stated there would reopen dose entry 1.",
+   "EORTC-NCI-AACR 2008 poster 217: if it states pictilisib's target exposure, dose entry 3 is a prospective same; if poster 223 reports the patient pAKT fall, engagement entry 4 dates from 2008."
+  ],
+  "lint": "0 findings"
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/parkinson-disease-th-gch1-ddc-gene-therapy.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "DOI resolves to Azzouz 2002; quote verbatim in abstract. No trial measured tissue catecholamines, so untested/not_measured holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year = earliest public date; cell opens at model_first_use_year, proxy allowed)",
+   "note": "Abstract quote verbatim. Status stands. The macaque study preceded the trial (start 2008-01, registered 2008-03-03); open at 2008 by proxy, as the draft does for OXB-102, so the opener precedes the 2009 patient result.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: an opener may sit at a proxy year. The macaque work preceded the trial (started 2008-01), so the track opens in 2008. Draft year and model_first_use_year changed to 2008."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Palfi 2018 full text but gives no direction. Two reviews (PMID 25247369, 33128174) restate decreased raclopride binding. Lancet full text refused (403); 2014 as the first PET disclosure is not confirmed."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Badin 2019 abstract (PMC6685641, epub 2019-07-16). Opener, proxy year 2018 from SUNRISE-PD start 2018-10-17."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Model quote verbatim. Retro follows the dating rule (patient PET 2014, macaque PET 2019). Readouts differ (6-FMT AADC activity against raclopride displacement); whether that reproduces the patient result is a rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Rowe 2026 (PMC13602281, epub 2026-05-28). Patient PET never completed; untested/not_measured holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year = earliest public date; cell opens at model_first_use_year, proxy allowed)",
+   "note": "Abstract quote verbatim; it states no human dose. The macaque study preceded the trial (start 2008-01, registered 2008-03-03); open at 2008 by proxy, as the draft does for OXB-102, so the opener precedes the 2009 patient result.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: an opener may sit at a proxy year. The macaque work preceded the trial (started 2008-01), so the track opens in 2008. Draft year and model_first_use_year changed to 2008."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Quote verbatim in Palfi 2018. Whether the doses were scaled from the macaque dose (a review calls the first two 1X and 2X, PMID 20155994) needs the Lancet full text, refused 403. Doses were public by 2014.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5, no_prediction: no source read has the macaque work stating a human dose or margin. Lancet 2014 full text has no open copy; Palfi 2018 states no scaling. Held untested; rescore if the Lancet text shows scaling."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Badin states no human target. Note error: Table 1 gives OXB-102 4e6 and 2e7 TU and ProSavin 1e7 TU, so 4e6 is not one fifth of ProSavin's dose."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Rowe 2026. Untested/unsettled holds. Dose units differ by source: the 2019 sponsor release gave the lowest dose as 4.2e6 TU, Rowe gives 2.64e6 TU."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Azzouz 2002 abstract. Opener for the rat track."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2009,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year = earliest public date; cell opens at model_first_use_year, proxy allowed)",
+   "note": "Lancet abstract quote verbatim; same under the single-arm rule stands. Oxford BioMedica announced on 2009-10-16 that both doses improved motor function (34% UPDRS III off, high dose), restated in PMID 20155994. Year 2009, possibly 2008.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: year is the earliest public comparison. The sponsor announcement of 2009-10-16 (motor improvement), read as restated in PMID 20155994, dates it; the Lancet paper sets the status. Draft year changed to 2009."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year = earliest public date; cell opens at model_first_use_year, proxy allowed)",
+   "note": "Abstract quote verbatim. Status stands. The macaque study preceded the trial (start 2008-01, registered 2008-03-03); open at 2008 by proxy, as the draft does for OXB-102, so the opener precedes the 2009 patient result.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: an opener may sit at a proxy year. The macaque work preceded the trial (started 2008-01), so the track opens in 2008. Draft year and model_first_use_year changed to 2008."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2009,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year = earliest public date; cell opens at model_first_use_year, proxy allowed)",
+   "note": "Lancet abstract quote verbatim; same stands. Patient motor result public by the 2009-10-16 sponsor announcement (PMID 20155994). Year 2009. Registry lists safety as the only primary; the paper lists UPDRS III off as co-primary.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: same, 2009; draft year changed. The paper (2009-10-14) precedes the read announcement (2009-10-16), so prospective. Open rule question: would an earlier unread release make a model run before the trial a retrodiction?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Badin 2019 abstract. Opener, proxy year 2018."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Badin 2019, which sets macaque and ProSavin patient motor results side by side. Retro holds. OXB-102's own two-patient result (2019-03-14) also preceded the paper's July 2019 epub."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quotes verbatim in Rowe 2026. Primary outcome was safety, motor score secondary with no poc gate, so untested/unsettled holds. Patient motor data were first public 2019-03-14 (two patients); termination 2022."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year = earliest public date; cell opens at model_first_use_year, proxy allowed)",
+   "note": "Abstract quote verbatim. Status stands. The macaque study preceded the trial (start 2008-01, registered 2008-03-03); open at 2008 by proxy, as the draft does for OXB-102, so the opener precedes the 2009 patient result.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: an opener may sit at a proxy year. The macaque work preceded the trial (started 2008-01), so the track opens in 2008. Draft year and model_first_use_year changed to 2008."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lancet abstract quote verbatim; Palfi 2018 confirms 33 dyskinesia events in 11 patients. Contra holds. The 2009-10-16 release reported no adverse effects, so 2014 stands. Macaque levodopa exposure not checked (Jarraya abstract only)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Badin 2019; the regulatory-submission statement behind model_filed is there too. Separate system from the MPTP macaque: healthy animals, GLP."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year = earliest public date; cell opens at model_first_use_year, proxy allowed)",
+   "note": "Quote verbatim in Rowe 2026; same, direction only, stands. Patient tolerability was first public 2019-03-14 (sponsor release: no serious adverse events at 3 months, two patients). Year is the later side, 2019.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: toxicology published 2019-07-16, after the drug's own patient tolerability result (2019-03-14), but run before the trial: retro or same? Held at same. Rule 6: year 2019, the later side; draft year changed."
+  }
+ ],
+ "missing": [
+  "Patient side, tier 5: Oxford BioMedica announcement of 2009-10-16 (both dose levels well tolerated, motor function improved, 34% UPDRS III off at 6 months at the higher dose) and of 2010-06-14 (two-year results; 30% UPDRS III off in two of three low-dose patients), restated in PMC reviews PMID 20155994 and PMID 21607020 (http://www.oxfordbiomedica.co.uk/page.asp?pageid=59&newsid=259). The draft dates every ProSavin patient comparison 2014.",
+  "Patient side, tier 5: Axovant announcement of March 2019 on the first two SUNRISE-PD patients (3 months, lowest dose: 25-point, 42% UPDRS III off improvement, no serious adverse events), https://parkinsonsnewstoday.com/news/axo-lenti-pd-gene-therapy-shows-benefits-2-patients-phase-1-2-trial/ (2019-03-14), cited by Rowe 2026 as ref 9. The draft has no OXB-102 patient date before 2026. Later 2019-2020 cohort releases were not read.",
+  "Model with no track: human primary neurons transduced in vitro, where OXB-102 made more L-Dopa and dopamine than ProSavin (Stewart 2016, https://doi.org/10.1089/humc.2016.056, abstract read). It is the basis of the 'fivefold greater dopamine production' claim behind the OXB-102 dose; no patient readout exists to compare (untested).",
+  "Model readout with no entry: levodopa challenge in the OXB-102 MPTP macaques (Badin 2019, https://doi.org/10.1016/j.omtm.2019.07.002: locomotor response to L-Dopa fell from 9.28-fold to 1.76-fold after vector), the nearest model counterpart to the patients' on-medication dyskinesia and LEDD reduction.",
+  "Patient side, descriptive only: Senova 2025 (https://doi.org/10.1016/j.neurot.2025.e00629), eight ProSavin patients who later needed deep brain stimulation."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "The MPTP macaque paper (print 2009-10-14) may post-date the first ProSavin patient announcement (2009-10-16 read; first-cohort releases of 2008-2009 not read), yet the study ran before the trial and supported it. For the retrodiction test, does a model date from its first publication or from the proxy year of its use before the trial?",
+  "Same question for dose and safety on OXB-102: the cynomolgus GLP toxicology was first published 2019-07-16, after the drug's own patient tolerability result (2019-03-14), but was run for the regulatory submission before the 2018 trial start. Retro or same?",
+  "Does a retrodiction 'reproduce' a patient engagement result when the readouts differ (macaque 6-FMT PET of AADC activity against patients' raclopride displacement), or is that untested?",
+  "A track sits at retro and its drug's own trial then ends inconclusive: does the later untested entry replace the retro as the track's latest status, and is it dated at the first public patient data (2019), the termination (2022) or the paper (2026)?",
+  "When the only quotable tier 1 sentence says a readout changed without giving the direction, and the direction is known only from reviews (not admissible) and a paywalled primary paper, is the status same or untested?",
+  "Format, resolved on adjudication: safety notes 2 and 4 trimmed to the brief's 25 words."
+ ],
+ "could_not_verify": "Lancet 2014 full text (HTTP 403): raclopride direction at source, dose scaling from the macaque, dyskinesia wording. Jarraya 2009 and Azzouz 2002 read as abstracts. Oxford BioMedica and Axovant releases read only through restatements; web search was unavailable (session budget used up), Europe PMC rate-limited. No registry results for NCT00627588, NCT01856439, NCT03720418 (ClinicalTrials.gov API checked)."
+}

@@ -1,0 +1,256 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/benign-prostatic-hyperplasia-esr2-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the abstract (Greek letters spelled out). Online 2 Sep 2006. SERBA-1 = erteberel confirmed (checker_notes).",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in nature.com abstract; registry TPV and PSA flat against placebo. Contra follows the engagement rule on the mouse's own readout; the same datum is the efficacy gate (rule question 1). SERBA-1 = erteberel confirmed (checker_notes).",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2017,
+   "rule": "Engagement: did the PD readout the model used move in dosed humans; rule 5 untested_reason (no_prediction needs a readout with no human counterpart); dating rule 6 for the 2003 opener",
+   "note": "Opener is 2003 (PubMed epub 17 Dec 2003). Then add a 2017 contra: rats' LH rise (2004) and DHT fall (2011) were both measured in NCT00962390 and neither moved; 'no_prediction' does not fit.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Engagement rule: the rats' readouts (LH up 2004; DHT down 2011) were measured in NCT00962390 and neither moved, so rule 5 no_prediction fails. Contra, 2017 (rule 6); opener 2003. Open: which paper's readout is the prediction."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. No human exposure or regimen target stated; the 10x mouse margin is counted once, under safety (rule question 3). SERBA-1 = erteberel confirmed (checker_notes).",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2003,
+   "rule": "Dating rule 6: year is the earliest public date, epub included",
+   "note": "Status untested (no_prediction) stands. Year and model_first_use_year should be 2003: PubMed gives epub 17 Dec 2003 for PMID 14681200; print April 2004.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed: untested, no_prediction (rule 5). Rule 6: year is the earliest public date, so the opener and model_first_use_year are 2003 (epub 17 Dec 2003)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; opener at online date 2006. SERBA-1 = erteberel confirmed (checker_notes).",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim; abstract calls TPV the proof-of-concept end point, so poc_gate is right. Registry TPV and IPSS figures match the draft. Earlier disclosure not found (Crossref); registry history refused. SERBA-1 = erteberel confirmed (checker_notes).",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote is the abstract's last sentence, verbatim (Greek spelled out in OpenAlex). PNAS 22 May 2001. Knockout tied to no drug, so drug 'class' is allowed.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Trial quote verbatim; knockout abstract extends its finding to ERβ ligands as treatment, and the agonist trial failed its gate and primary. Contra supported; low confidence is right (prostate engagement unknown).",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2003,
+   "rule": "Dating rule 6: year is the earliest public date, epub included",
+   "note": "Status untested stands. Year and model_first_use_year should be 2003 (PubMed epub 17 Dec 2003; print April 2004).",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed: the opener stays untested. Rule 6: earliest public date governs, so year and model_first_use_year are 2003 (epub 17 Dec 2003)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the registry's primary-outcome description; PSA changes and p-values (0.47, 0.49, 0.82), prostate volume and results date 2017-05-19 match the record. Primary endpoint did not respond: contra.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; opener 2006. SERBA-1 = erteberel confirmed (checker_notes).",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; registry testosterone changes and adverse-event counts match the draft and show no dose trend. Predicted absence of a gonadal-hormone effect held in this disease's patients. SERBA-1 = erteberel confirmed (checker_notes).",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2003,
+   "rule": "Dating rule 6: year is the earliest public date, epub included",
+   "note": "Status untested (no_prediction) stands; registry serious events 2/86 against 0/29 match. Year and model_first_use_year should be 2003 (PubMed epub 17 Dec 2003).",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed: untested, no_prediction (rule 5; the rat paper names no harm). Rule 6: year and model_first_use_year are 2003 (epub 17 Dec 2003)."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 21232127 (doi resolves, published 13 Jan 2011): quote verbatim in abstract. No patient result for equol or any ERβ agonist in BPH was public then, so prospective; untested, 2011 and class level hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT00962390 re-opened: quote is the primary outcome description; results first posted 2017-05-19; PSA −0.1, −0.1, −0.3 vs −0.4, p 0.47/0.49/0.82. Model 2011 precedes it, so contra not retro. Out-of-class mechanism question stays open.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 17068134: quote verbatim in abstract; online 26 Oct 2006, print Feb 2007, so 2006 is right. Agonist unnamed in abstract; sibling drug, product_in_model false. Predates every patient result; untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 25348255: quote verbatim; abstract names TPV the proof-of-concept endpoint, so poc_gate holds. Epub 4 Nov 2014; registry TPV figures match (results posted 2019-04-08). Crossref shows no earlier result. Model 2006, so contra, not retro.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 20133657: quote verbatim in abstract; epub 1 Feb 2010. Europe PMC full text returned 500, so the agonist's name and host dosing were not confirmed. Predates the 2014 trial result; untested, class level hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Trial side as efficacy 8: quote verbatim, TPV gate, 2014. Model 2010 precedes it, so contra not retro. Contra rests on reading tissue apoptosis as predicting volume loss; the trial attributes its failure to nothing the model left untested.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 24323950: quote verbatim; epub 9 Dec 2013, before erteberel's first patient result (Nov 2014), so not retro. Full text unobtainable (Wiley 403, no open copy): exposure margins unverified. Registry lists no sperm or fertility measure; untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "LNCaP human prostate cells (in vitro): equol blocked the DHT-driven rise in PSA (Lund 2011, doi:10.1186/1477-7827-9-4, abstract read). Its human counterpart, PSA, was the primary endpoint of NCT00962390 and did not fall. No track.",
+  "The same 2011 paper's rat arm (Long-Evans, 1.0 mg/kg s.c., prostate weight and serum DHT down, LH unchanged) is cited only inside a judgement; under rat-equol-prostate it supplies the DHT readout the trial measured.",
+  "Aromatase-knockout mouse prostate hyperplasia treated with an ERβ agonist (McPherson 2007, Endocrinology, doi:10.1210/en.2006-0906): title and DOI confirmed through Crossref, content not read. A later animal model of the class with a sibling drug; no track.",
+  "A second ERβ-null mouse line (Antal 2008, PNAS, doi:10.1073/pnas.0712029105, 'absence of histopathological defects in nonreproductive organs'): title and DOI confirmed through Crossref, prostate finding not read. If it reports no prostate hyperplasia it is a separate knockout system that the 2014 trial does not contradict.",
+  "Norman 2006 cites a 229th ACS National Meeting presentation by Norman (2005) as its reference 7; if that showed the mouse prostate data, the cd1-mouse-ventral-prostate openers are 2005. Not verified."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "When the model's only PD readout is the same quantity as the trial's efficacy gate (mouse prostate weight, human prostate volume), is it scored under both engagement and efficacy, or does engagement stay untested for want of a target-level marker?",
+  "When the same model system's later paper reports different PD readouts from its first (equol in rats: LH up in 2004; LH unchanged and DHT down in 2011), which one is the model's prediction? Here every reading has a readout that men did not reproduce, which is why contra is proposed.",
+  "A selectivity margin stated only in animal dose multiples ('no effect at 10x the efficacious dose'), with no human exposure target: is it a dose margin (margin_stated) or a safety prediction, and can it score 'same' when no effective exposure was ever established in men?",
+  "Does a registry 'why stopped: insufficient efficacy' statement, posted before any results, date the comparison? NCT01097707 ended in 2011; the first result found is the paper online 4 Nov 2014.",
+  "A member drug whose model paper attributes the effect to a mechanism outside the class (equol sequestering DHT, with only modest ERβ affinity): does that model's track score for the ESR2-agonist tile?",
+  "A model whose readout is a tissue process (apoptosis in xenografted BPH tissue) and a trial that measured only gland volume: is the volume gate the readout's counterpart (contra, as drafted for human-bph-tissue-xenograft), or is the comparison untested because apoptosis was never measured in men?",
+  "Reproductive toxicology that names a harm at a multiple of an animal NOAEL (Hilbish 2013, rat sperm and reproductive-tissue atrophy at 10 mg/kg/day): when the trial measured testosterone and collected adverse events (NCT01097707: hypogonadism, low testosterone, gynaecomastia one man each on drug, none on placebo) but no sperm or fertility endpoint, is the named harm not_measured, or do the hormone readings score it?"
+ ],
+ "checker_notes": {
+  "serba1_identity": "Confirmed, so no verdict is marked unverified on this ground. (1) RCSB PDB entries 2I0G and 2I0J, deposited 2006-08-10 with Norman 2006 (J Med Chem) as primary citation, each hold one ligand, I0G: (3aS,4R,9bR)-4-(4-hydroxyphenyl)-1,2,3,3a,4,9b-hexahydrocyclopenta[c]chromen-8-ol, InChIKey XIESSJVMWNJCGZ-VKJFTORMSA-N; the paper's abstract says its crystal structures are of SERBA-1. (2) The FDA/NCATS substance record UNII 2ZUL6758TZ lists ERTEBEREL [USAN, INN], LY500307 and SERBA-1 as names of that one structure (PubChem CID 10286159 has the same InChIKey). (3) A peer-reviewed sentence: 'LY500307 (SERBA-1, erteberel) is a potent ... selective synthetic ERβ agonist developed by Eli Lilly and Company' (doi:10.3390/ijms23137159, full text read). The Roehrborn 2015 reference list (Crossref) cites Norman 2006 as its reference 7.",
+  "could_not_verify": "Full text of Norman 2006 and Roehrborn 2015 (paywalled; abstracts only). ClinicalTrials.gov version history for NCT01097707 (403), so the date the stopping reason was posted is unknown. Europe PMC search returned 503 and Semantic Scholar 429; not retried. No congress abstract or sponsor statement earlier than Nov 2014 was found through Crossref."
+ }
+}

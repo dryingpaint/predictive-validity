@@ -1,0 +1,175 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/psoriasis-vdr-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 2561444 is Morimoto 1989; quote verbatim in abstract. PubMed search found no maxacalcitol-treated patient skin study reading proliferation, differentiation markers or IL-8. Untested, not_measured stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. A tenfold culture potency ratio states no human exposure, regimen or margin; 25 µg/g came from Barker's dose-finding trial. Untested, no_prediction stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener; quote verbatim. Abstract shows 22-oxacalcitriol suppressed psoriatic fibroblasts while calcitriol did not, which bears on entry 2's year."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 1989,
+   "rule": "Retrodiction: a model result first public after a patient result for the same target is a retrodiction, scored when it is public (rule 6 dating); partial reproduction is retro with source_calls_it partial.",
+   "note": "Koizumi 1997 resolves, quote verbatim; retro is right. But the same model_id's 1989 paper already showed maxacalcitol suppressing psoriatic fibroblasts, after calcitriol (1986) and calcipotriol (1988) worked in patients. Retro dates from 1989, source_calls_it partial."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Barker 1999 (PMID 10468799) resolves; quote verbatim; PSI is a named primary; first public 1999-08, no epub. Prospective for maxacalcitol itself, so same, direction only. Earlier Japanese trial or congress date not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hau 2018 (PMID 30166055) resolves, epub 2018-08-24; quote verbatim. Post-dates Barker 1999, so retro. Preventive dosing (3 days before imiquimod) is noted by the drafter."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT00625326 read through the registry API: Deltanoid, first posted 2008-02-28, completed 2009-06, no results, no references; quote verbatim in brief summary. Web search found no publication. Untested, unpublished stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abe 1989 (PMID 2539984) resolves; quote verbatim. Mice dosed orally; opener untested is right."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2003,
+   "rule": "Safety: a model never run under the regimen or patient population the trial used made no prediction for it (untested); checker rule 3, first bullet: result attributed to conditions the model never tested.",
+   "note": "Ohigashi 2003 resolves, quote verbatim. It attributes hypercalcaemia to severe psoriasis and renal impairment; the rodents were healthy and dosed orally, never with ointment. The abstract names no rodent data, so comparison_stated true is also doubtful."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hosomi 2016 (PMID 27321871) resolves, epub 2016-06-16; quote verbatim, and the source itself says consistent with clinical observations. Maxacalcitol's own patient hypercalcaemia was public by 2003, so retro."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same registry record and quote as efficacy 5. The record states an intent to avoid hypercalcaemia, with no model data; untested, unpublished stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yoshioka 2018 (PMID 29775091) resolves; quote verbatim in abstract. Mice responded better dosed in the active period, a regimen claim the authors hedge ('might be helpful'); no patient dosing-time trial searched for by me. Untested, not_measured stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kondo 2000 (PMID 11194893) resolves, print 2000-11, no epub; quote verbatim. Organ culture of psoriatic epidermis, public after Barker 1999-08 and after calcitriol and calcipotriol worked in patients, so retro, 2000. No donor-level comparison: class level.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yoshioka 2018 resolves; quote verbatim. Public 2018, after Barker 1999, so retro, never same. The abstract gives maxacalcitol's effect only as a difference between dosing times, not against vehicle; full text not read, as the drafter says.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Satake 2018 (PMID 29476878) resolves, epub 2018-02-21; quote verbatim. Maxacalcitol's own patient hypercalcaemia was public by Ohigashi 2003-12, so retro. Authors are at Kyowa Kirin, which sells the calcipotriol/betamethasone comparator; the draft left affiliation unchecked.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Kondo 2000 (doi:10.1007/s004030000177): psoriatic and normal epidermis in organ culture, 22-oxacalcitriol and calcitriol both suppressed proliferation. Patient-derived tissue, a system with no track; public after Barker 1999, so an efficacy retro.",
+  "Satake 2018 (doi:10.1016/j.ejphar.2018.02.032): rats with imiquimod dermatitis given marketed ointments, serum calcium rose with maxacalcitol. Diseased skin, so a different system from Hosomi's rats; the draft names it only in a confidence note. Safety retro.",
+  "Sato-Deguchi 2012 (doi:10.1111/j.1365-2133.2012.10917.x): biopsies of psoriatic lesions with and without topical vitamin D3 analogue, lower IL-12/23 p40, IL-1 and TNF-alpha. Possible engagement comparison if maxacalcitol was among the analogues; the abstract does not say and IL-8 is not listed.",
+  "Bikle 1995 (doi:10.1111/1523-1747.ep12324474) and Komine 1999 (doi:10.1007/s004030050444): further keratinocyte culture results on the same system; Bikle found 22-oxacalcitriol considerably less effective than calcitriol, which bears on the retro's year and on source_calls_it.",
+  "Not verified by me either: Japanese Phase 3 trials and the approval review of the ointment, Barker 1999's serum calcium data, and the earlier hypercalcaemia cases Ohigashi analysed (they would move the 2003 year earlier if the contra stands). The second web search was refused (session budget), and Firecrawl was not used.",
+  "NCT00625326 enrolled 321 patients at 75, 150 and 300 µg/g against calcipotriene and placebo; COL-121 has no dose or engagement track although the trial was a dose-effect study. Nothing is public, so both would be untested."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A model run by a different route in healthy animals (oral or injected dosing) yields a general claim about the molecule (low calcaemic activity) that the programme carried into a topical indication, and patients on the ointment then showed the harm, chiefly with extensive plaques or renal impairment. Does the regimen rule make this untested, or is a molecule-level claim that a source sets beside the patient harm scored contra?",
+  "When the first paper on a retrodiction track reproduces the known benefit with the member drug but not with the reference drug whose patient result it post-dates (22-oxacalcitriol suppressed psoriatic fibroblasts, calcitriol did not), is that retro with partial at that year, contra, or left untested until a later paper reproduces both?",
+  "Are fibroblast cultures and keratinocyte cultures one system (cultured human skin cells) or two model_ids? If two, the keratinocyte track opens at Bikle 1995, not 1989 or 1997.",
+  "A member drug with a registered trial but no public model, identity or result: is a track with an assumed model_kind (animal) right, or should the cell hold nothing for that drug?"
+ ],
+ "lint_after_models": {
+  "checked_by": "CHECKER_BRIEF / models",
+  "findings": [
+   "safety | entry 2: latest entry of its track is untested without untested_reason"
+  ],
+  "note": "Not an added-track entry. Safety 2 (rodent-systemic-calcemic-assay, Ohigashi 2003) is drafted `contra`; the finding comes from the first check's pending correction (proposed_status `untested`), which lint applies, and the draft entry has no untested_reason. It clears at adjudication: with `contra` nothing more is needed; with `untested` the draft entry needs untested_reason (`no_prediction` fits: the rodents were healthy and dosed orally, never with ointment). The four added-track entries (dose 2, efficacy 6 and 7, safety 5) raise no finding."
+ }
+}

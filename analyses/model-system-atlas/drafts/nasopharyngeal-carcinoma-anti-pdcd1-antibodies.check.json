@@ -1,0 +1,250 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/nasopharyngeal-carcinoma-anti-pdcd1-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA multidisciplinary review BLA 761258 (bundle text): quote found twice. Opener; in-vitro occupancy not in Huang 2022, so first public 2025 as drafted."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in FDA review, beside the in-vitro figure. In-vitro occupancy absent from Huang 2022 (full text read), so public 2025, after other PD-1 antibodies' patient occupancy: retro holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Naing 2020 full text (PMC7073791): MLR IFN-γ and SEB IL-2 sentences present; paper reports no receptor occupancy in patients, only tumour CD8/PD-L1. Untested, not_measured holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same FDA sentence as engagement 1; opener."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (FDA review). Penpulimab's own patient PK/occupancy public 2021–2022 (Huang 2022 and its 2021 congress references) before the in-vitro target (2025): retro holds. Review gives 0.2 and 0.5 µg/mL, as noted."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NOAEL sentence verbatim; 13-week GLP monkey study, 4/15/60 mg/kg Q2W. Opener."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Phase Ia no-DLT sentence verbatim. Huang 2022 has no monkey data, so NOAEL first public 2025, after penpulimab's patient tolerability: retro. Earlier Chinese regulatory disclosure not searched."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Naing 2020: monkey tolerability sentence present (reader truncated it; opening words match). Opener."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Naing 2020. The 2016 abstract could not be opened (host unreachable); Naing's reference 15 is a J Clin Oncol 2016 supplement abstract and a search summary shows 58 patients, RP2D 400 mg Q4W. Retro basis corroborated, not read."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Naing 2020: RP2D and 'sufficient for PD-1 blockade' sentences present; no numeric concentration target in the paper. no_prediction holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review, Study E3174-B1701 (hPD-1 knock-in, MC38), nivolumab comparator. One copy of the sentence spells the drug 'pempulimab'. Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Huang 2022 full text: mouse result is 'data not shown'; ORR 29.7% sentence present, citing Ann Oncol 2021;32:S786 (congress, 2021). Model public 2022 after patient results: retro, year 2022 hold."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and status hold (PFS HR 0.45; also Huang S 2026, doi:10.1038/s41392-026-02645-0). Year not confirmed: data cutoff was 2024-04-29, so a 2024 sponsor or NMPA disclosure is possible; web search budget was exhausted.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Year 2025 holds: the models check found the sponsor's news lists show no AK105-304 result before March–May 2025 (NMPA approval, FDA approval, AACR). Status same under the fresh-entry rule."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Naing 2020 background sentence present. Cross-indication track for a drug with no disease model; whether this should be a track or nothing is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract (PMID 34433653): quote verbatim; PFS 1.9 vs 6.6 months, P=0.915. Registry primary outcome is PFS; results posted 2021-08-12, epub 2021-08-25. Full text not read; earlier congress report not searched."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review key findings of the 13-week monkey study; lymph-node cellularity noted as non-adverse. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Label-section sentence verbatim in the review. Monkeys public 2025 after penpulimab's patient harms: a retrodiction that did not reproduce them is contra by the letter. Whether healthy monkeys could show these harms is a rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Naing 2020: mononuclear infiltrates and 'consistent with the known biology' sentences present. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2021,
+   "rule": "DRAFTER_BRIEF, What 'the model' is: a retrodiction is scored against the patient results public before it; its first prospective prediction afterwards is a fresh entry scored as usual",
+   "note": "Abstract quote verbatim. Monkey data were public March 2020; the NPC result came in August 2021, after them. The retro belongs at 2020 against phase 1 safety; the 2021 NPC entry is a fresh prospective one: same, partial, retrodiction false.",
+   "adjudicated_status": "same",
+   "adjudication_note": "DRAFTER_BRIEF retrodiction rule: monkey data public March 2020, NPC result August 2021, so a fresh prospective entry: same, partial. Draft fixed. Open rule question: also carry a 2020 retro against phase 1 safety?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review BLA 761258 (bundle text), Study NCS105-00014: quote verbatim, SCID/Beige mice with Raji-PD-L1 cells and human PBMCs, 10 mg/kg IV. Study undated; 2017 is a proxy. Opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Huang 2022 full text (publisher XML): ORR 29.7% sentence verbatim; the Raji-PD-L1 xenograft is named as 'data not shown' in the same paper. Model public 2022 after patient responses: retro, year 2022 hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "HR 0.45 sentence verbatim in FDA review. Sponsor's English and Chinese news lists and its newswire list show no AK105-304 result in 2024; first reports are March-May 2025 (NMPA approval, FDA approval, AACR). HKEX filings not read. Year 2025 holds; same stands under the fresh-entry rule.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review secondary pharmacology: quote verbatim (wrapped over lines); no Fc-receptor binding and no macrophage IL-6/IL-8 release in the same passage. Opener. untested_reason 'unpublished' fits 2017 only: the data were published in 2022.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chen 2024 full text: quote verbatim; immune-related events 48.5%, grade 3 or higher 7.6%. Huang 2022 shows the macrophage data, public after penpulimab's own patient safety (2021): retro. Partial holds: FDA reports no cytokine release syndrome, infusion reactions 3.8%, profile like the class's.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Penpulimab, second filed efficacy model with no track: SCID/Beige mice bearing Raji-PD-L1 cells with human PBMCs, 10 mg/kg IV, greater tumour growth inhibition than isotype (FDA review BLA 761258, Study NCS105-00014; Huang 2022 doi:10.3389/fimmu.2022.924542, data not shown).",
+  "Penpulimab, safety prediction with no track: Fc-silenced IgG1 with no Fc-receptor binding, said to lower immune-related harms, and an in-vitro PBMC cytokine-release assay (IL-1β, IL-6, TNF-α) read by the applicant as low cytokine-release risk (FDA review BLA 761258, secondary pharmacology; Huang 2022 doi:10.3389/fimmu.2022.924542 sets the Fc design beside patient immune-related event rates; Chen 2024 doi:10.1038/s41392-024-01865-6).",
+  "Penpulimab, functional engagement assays with no track: IL-2 and IFN-γ secretion in mixed PBMC/dendritic-cell cultures and CMV-recall PBMCs (FDA review BLA 761258, Studies NCS105-00010, -00021, -00024).",
+  "Tier 1 report of AK105-304 missing from patient_trials: Huang S et al. 2026, doi:10.1038/s41392-026-02645-0 (interim PFS HR 0.45, data cutoff 2024-04-29; grade 3 or higher immune-related events 4.1%).",
+  "Not searched (web search budget exhausted, Europe PMC refused): a press release or filing reporting AK105-304 before 2025, a congress report of the spartalizumab NPC trial before August 2021, and any nasopharyngeal patient-derived or humanised-mouse model compared with patients for this class."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A model first public (2022) after other drugs of the class had already reported the same trial design in this disease (anti-PD-1 plus gemcitabine-platinum, first-line NPC, 2021): is the member drug's own later phase 3 (2024–25) a fresh prospective `same`, or still a retrodiction because the target-level answer was known before the model was public?",
+  "A drug with no disease model, taken into the disease on the class's results elsewhere: the brief says the cell is an empty list, yet `cross_indication` is a model_kind. When another member has a model in the same cell, is a cross-indication track (here scored contra) right, or should that drug contribute no track?",
+  "Healthy cynomolgus monkeys showing no adverse findings under PD-1 blockade, against immune-related harms in patients: is that silence a harm 'the species could have shown' (contra), given another antibody's monkeys showed mild mononuclear infiltrates, or a harm the model cannot show (untested)? The answer applies to every PD-1 tile.",
+  "When a retrodicting model's own-drug patient result and its own-disease patient result fall on either side of the model's publication date (spartalizumab safety: phase 1 2016, monkey data 2020, NPC 2021), should the track carry a `retro` entry against the earlier, other-disease result and then a fresh `same`, or one entry only?"
+ ]
+}

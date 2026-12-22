@@ -1,0 +1,357 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/acute-myeloid-leukemia-idh1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chaturvedi 2013 (PMID 23954893, epub 2013-08-16) resolves; quote verbatim in the abstract. Opener with a non-member proxy, untested."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2014,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating: earliest public date, press release or congress abstract included; a pairing is dated at the later of its two sides)",
+   "note": "Review quote verbatim; ex-vivo reports -055/-057 are in the review. Patient plasma 2-HG fall was public 2014-11-19 (Agios release, EORTC-NCI-AACR), so the pairing dates to 2014, not 2015. Order against the ASH 2014 abstract not verified."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Popovici-Muller full text (PMC5900343): quote and 92.0/95.2% verbatim; online 2018-01-19. Retro stands. model_filed true is unsupported: the FDA review text has no HT1080 study, only the AML PDX."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Review section 5, report AG120-N-093: quote verbatim. First public in the 2018 review, after 2014 patient 2-HG data; retro stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Caravella 2020 (PMID 31971798) resolves; quote verbatim in abstract. Crossref gives online 2020-01-23, PubMed epub 2020-02-12; year unchanged. HCT116 design confirmed in the 215814 review. Retro stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "215814 review: quote verbatim; patient plasma 2-HG text ('suppressed at all doses tested') also found. Retro by date stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Popovici-Muller full text has no human dose, exposure or margin statement; review's 'Dose selection was based on results of the dose-escalation part' verbatim. Untested/no_prediction stands. model_filed true unsupported for HT1080."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim. Review's 1- to 12-fold margins are the applicant's after-the-fact AUC comparison; no NOAEL/HNSTD margin stated beforehand in the review text. Untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same source and quote as engagement 1; opener with non-member proxy."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2014,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating: earliest public date, press release or congress abstract included; a pairing is dated at the later of its two sides)",
+   "note": "DiNardo 2018 (PMID 29860938, epub 2018-06-02) quote verbatim in abstract. Remissions in the same single-arm trial were public 2014-11-19 (7 of 14 evaluable responded, 4 CR; Agios release), not first in 2017. Prospective order within Nov 2014 unverified."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Review quote verbatim (AG120-N-093). Retro with 'partial' is a defensible reading: differentiation reproduced, huCD45+ burden unchanged over 21 days. See rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "215814 review quote verbatim; CR+CRh 35% and primary endpoint confirmed in review and de Botton abstract; NCT02719574 results posted 2025-06-26. Retro under the target rule stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Review quote verbatim, with 0.7 and 2.3 times clinical AUC. NCT02074839 first posted 2014-02-28. Opener, unpublished."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both quotes verbatim (QT 'based on both nonclinical and clinical safety findings'; hepatic injury 14% 'consistent with nonclinical data'). comparison_stated true is right. Not-retro follows the house-style CF toxicology entry; see rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "215814 review quote verbatim (28-day monkey study). NCT02719574 first posted 2016-03-25. Opener, unpublished."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim, in the Applicant's Position text, followed by the QTc 'did not translate' sentence. Hepatotoxicity 23% in the pivotal cohort confirmed. Same with 'partial' stands."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Quote verbatim but it is the applicant's position; FDA's own text says 'Phototoxicity may also occur' and the label carries the rat finding. The review text has no photosensitivity assessment or sun precaution, so whether patients were measured is unknown."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Losman 2013 (PMID 23393090, epub 2013-02-07): quote verbatim in abstract. FDA review confirms TF-1 IDH1-R132H is the line. Opener, no member drug, untested stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2014,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating: earliest public date, press release or congress abstract included; a pairing is dated at the later of its two sides)",
+   "note": "Patient quote in review (line-wrapped); model text 'intracellular 2-HG protein levels (>99%)' found. TF-1 data are in the ASH 2014 abstract; patient 2-HG public 2014-11-19, so pairing dates 2014. Order within Nov 2014 unverified; retro if abstract was later.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Intlekofer 2018 (PMID 29950729, epub 2018-06-27), PMC6121718 author manuscript: 'in concert with IDH2 R140Q in trans allowed for 2HG production that was resistant to inhibition by enasidenib'. Opener with sibling enzyme and drug; untested stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract quote verbatim. Text: Ba/F3 IDH2 in-cis cells resisted enasidenib, 'we would predict that in cis mutations may be identified', then the ivosidenib S280F patient. Model and patient public the same day; same and patient level stand. See rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Reinbold 2022 (PMC9378673): quote verbatim after 'Consistent with the biochemical data ... and prior clinical results'. Ivosidenib run in S280F cells four years after the 2018 patient; retro stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Reinbold 2022 quote verbatim; FT-2102 lowered 2-HG in R132C/S280F cells though less potent on the isolated enzyme (IC50 1.3 uM). No olutasidenib data in S280F carriers in the 215814 review; untested stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Review of NDA 211192: quote verbatim; '12/21/2017, the applicant submitted supporting files for the physiologically based' model found. Opener at filing year, untested stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote in review, line-wrapped ('The PBPK model exhibited a trend of under prediction at lower doses, and over-prediction at higher doses'); 'still acceptable' found. Fitted to the drug's own human PK; retro with partial stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Losman 2013 quote verbatim in abstract; abstract also says transformation is reversible. Opener, no member drug, untested stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2014,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating: earliest public date, press release or congress abstract included; a pairing is dated at the later of its two sides)",
+   "note": "Model text verbatim in review ('partially restored EPO-induced expression of both HBG1/2 and KLF-1'). Patient quote not re-read; the tile's checker confirmed it. Remissions public 2014-11-19, so 2014 as for efficacy 2; retro if the ASH abstract was later.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "DiNardo 2021 (PMC7771719): quote found with 'mIDH1' typeset 'm IDH1'; ORR 78.3% (18 of 23) found. Phase 1b results public 2017-12-07 (ASH abstract 639, Crossref), before AACR April 2018; retro stands. TF-1 identity of the line unverified (AACR page 403).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Montesinos 2022 (PMID 35443108): quote verbatim in abstract, HR 0.33. Randomised, primary EFS met, combination_with set; first prospective test after the retrodiction, same stands. Year 2021 not re-checked. Model identity unverified as in efficacy 7.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Review of NDA 211192: quote verbatim (line-wrapped, including the stray 'for'). Opener dated to first-in-human, as the tile's toxicology opener; untested stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Model quote verbatim; hERG IC20 3000 nM, 'QTc prolongation is a significant clinical risk' and 17.2 msec found. Contra stands on either reading; by first-public date the assay post-dates ivosidenib's own QT reports, so retrodiction true is the open rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Review of NDA 215814: quote verbatim (study FT-2102-PH-008). Opener at 2016 as the tile's olutasidenib toxicology opener; untested stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote found (table cell, line-wrapped); '8%' reviewer comment found. Review ties hERG to QTc prolongation in the in-vivo study, so same with partial stands. First public after olutasidenib's own patient QT data: retro under the open safety-dating rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "HOVON150/AMLSG 29-18 (ivosidenib + intensive chemotherapy, newly diagnosed IDH1-mutant AML, phase 3): primary endpoint EFS met, HR 0.32, ASH 2026 plenary and NEJM doi:10.1056/NEJMoa2612594 (seen in news coverage only, onclive.com and ascopost.com, December 2026). A patient trial for efficacy `patient_trials` with combination_with; changes no status.",
+  "TF-1 IDH1-R132H engineered cell line (intracellular 2-HG, EPO-induced differentiation block) run with ivosidenib: named in the title of the ASH 2014 abstract the draft cites (doi:10.1182/blood.v124.21.3734.3734) and has no track. Abstract text not read.",
+  "No model track for the azacitidine combination that AGILE (NCT03173248, EFS HR 0.33) and HOVON150 tested; a sponsor cell-line combination study (ivosidenib + azacitidine in a mutant-IDH1 AML cell model, AACR 2018 abstract) is recalled but was not retrieved or verified.",
+  "First patient results were public 2014-11-19 (Agios press release at EORTC-NCI-AACR: plasma 2-HG to healthy-volunteer levels; 7 of 14 evaluable responded, 4 CR; biospace.com / fiercebiotech.com copies of the release). The draft dates patient 2-HG to 2015 and remissions to 2017.",
+  "Rabbit Langendorff perfused heart, olutasidenib (FT-2102-PH-009): 'no significant olutasidenib-related effect on QT interval' up to 30 uM (FDA review of NDA 215814, nonclinical cardiovascular section), against QTc prolongation in 8% of patients and a 6.2 msec mean increase. No track; listed in models.json considered_not_added."
+ ],
+ "overall": "accept_with_corrections",
+ "could_not_verify": [
+  "Europe PMC search returned 503; the ASH 2014 abstract (Hansen) text and its online release date were not read, so whether the ex-vivo ivosidenib data preceded the 2014-11-19 patient results is open. Crossref dates the abstract 2014-12-06.",
+  "Whether the HT1080 xenograft result for ivosidenib was disclosed at a congress before 2018.",
+  "The posting date of the NDA 215814 review (2022 or early 2023).",
+  "The AGILE NEJM quote was confirmed in the PubMed abstract; HOVON150 was seen in news coverage only.",
+  "Models check: the AACR 2018 abstract 4956 text (aacrjournals.org 403, Europe PMC 503), so that its 'mutant IDH1 AML cell model' is the TF-1 IDH1-R132H line is unverified (efficacy 7 and 8 sit on that track); the ASH 2014 abstract's online release date (ashpublications.org 403)."
+ ],
+ "rule_questions": [
+  "Congress abstract dating: the ex-vivo ivosidenib abstract carries a journal date of 2014-12-06 and the first patient 2-HG and remission data were released 2014-11-19. Does the abstract's online release (ASH posts abstracts weeks before the meeting) or its journal issue date set the model's public date? On the issue date both `same` entries (engagement 2, efficacy 2) become `retro`.",
+  "Single-arm phase 1 with interim reports: is the efficacy entry dated at the first public response data from the trial (2014, dose escalation, 14 evaluable patients) or at the first report of the pre-specified primary efficacy population (ASH 2017, CR+CRh 30.4% of 125)?",
+  "Filed toxicology first public in the FDA review, after the same drug's patient safety data were public: the draft scores it prospective (`same`/`contra`), as the CF house-style entry does, but the brief says post-dating alone makes a retrodiction for dose and safety on the same drug's own earlier patient result. Which governs?",
+  "A harm the model predicted (rat phototoxicity) that the applicant says 'has not been identified in clinical trials', where no trial assessment of it is described and FDA still writes it may occur: `contra` with magnitude opposite, or `untested` (`not_measured`)?",
+  "Efficacy retrodiction in an AML PDX that reproduced differentiation but not a fall in leukaemic burden: is the patient result to reproduce the remission (burden) or the mechanism (differentiation)? `retro` partial or `contra`?",
+  "HT1080 (endogenous R132C fibrosarcoma, ivosidenib) and HCT116 (engineered knock-in colorectal, olutasidenib) share one model_id as 'IDH1-mutant cell-line xenograft': one system or two?",
+  "Models check: a prediction and the patient who confirms it first public in the same paper (Intlekofer 2018, engagement 10), where the source says the model predicted the in-cis route and the cell work used the sibling enzyme and drug: prospective `same` on the authors' wording, or `retro` because the order cannot be dated independently?"
+ ]
+}

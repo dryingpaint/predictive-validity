@@ -1,0 +1,384 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-map2k1-2-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gilmartin 2011 (PMID 21245089) abstract holds the quote verbatim; FDA PharmR lists mouse report UH2008/00051/02 with NSCLC xenografts and pERK. Opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating (rule 6): earliest public date; a pairing dates from the later side",
+   "note": "Quote verbatim in bundle ClinPharmR; retro is right. Year unchecked: Gilmartin's abstract cites the phase 1 at ASCO 2010; if that abstract showed biopsy pERK the pairing dates from 2011. ASCO page unreadable.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Dating rule 6: ASCO 2010 abstract 2503 (read) reports biopsy pERK and Ki67 falls, so the pairing dates from the later side, Gilmartin 2011. Retro stands; draft year set to 2011."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle PharmR. Report 2012N139008 ('minimum biologically active target concentration ... sensitive BRAF mutant lines') is listed there; the target rests on cell lines, see rule question on model_kind."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dating (rule 6): earliest public date, congress abstract included",
+   "note": "Infante 2012 abstract (PMID 22805291) and ClinPharmR ('exceed the pre-clinical target concentration of 10.4 ng/mL') both verbatim; same holds. Year may be 2010 (ASCO phase 1 abstract); ASCO page unreadable, not settled.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Dating rule 6: ASCO 2010 abstract 2503 (read) states no comparison with the preclinical target concentration; Infante 2012 is the earliest public statement. Same stands at 2012."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Gilmartin abstract. Opener stands; see rule question on whether earlier unselected-NSCLC MEK failures make this model a retrodiction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Blumenschein 2015 abstract (PMID 25722381): PFS primary, futility, HR 1.14, verbatim. Registry: results submitted 2013-06-06, posted 2014-05-26, consistent with 2013. ASCO 2013 abstract itself unreadable. Comparator was docetaxel: rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Trial and Ji 2007 (PMID 17510423) quotes verbatim in abstracts; CI-1040 is not a member, product_in_model false is right. Track has no 2007 opener; retrodiction question as for the xenograft."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Planchard 2016 abstract (PMID 27283860): single arm, primary investigator-assessed response 63.2%, verbatim; combination scored on primary with partner named. Registry 2017-12-07 confirmed. ASCO 2015 abstract unreadable; enrolment ended Jan 2015, so 2015 is plausible."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Riely 2023 abstract (PMID 37270692): primary ORR by independent review, 75% and 46%, verbatim; epub 2023-06-04, registry 2023-10-30 confirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Flaherty 2012 abstract (PMID 23020132), epub 2012-09-29, quote verbatim. Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 1: a trial paper that merely cites the model is a pairing, not a statement",
+   "note": "Status same holds. The quote is the paper's rationale sentence, not a side-by-side result, so comparison_stated should be false (hatched). ASCO 2015 abstract not readable."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2016,
+   "rule": "Dating (rule 6): the year is the earliest public date, sponsor press release included",
+   "note": "Dummer 2018 quote verbatim. COLUMBUS topline was public earlier: EDGAR lists an Array BioPharma 8-K press release dated 2016-09-26 on COLUMBUS meeting its primary endpoint (0001144204-16-125155; exhibit text refused, index only).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dating rule 6: Array's press release of 2016-09-26 gave the COLUMBUS topline (PFS 14.9 vs 7.3 months), so the year is 2016; the entry's source and verbatim quote are the published report (Dummer 2018, PMID 29573941), named in confidence_note with the release. Opener stays untested. Cross-indication admission rule open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 1: a trial paper that merely cites the model is a pairing, not a statement",
+   "note": "Status same holds, quote verbatim. For efficacy the abstract only names melanoma efficacy as background, so comparison_stated should be false; the authors' explicit comparison is on safety only."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle PharmR, with early euthanasia for skin and gut toxicity in rats. Opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Trial quote verbatim; FDA sentence 'animal toxicities were predictive of clinical toxicities except for ocular toxicity' verbatim in PharmR. Retro by the same-drug rule (Infante 2012). Eye events in the NSCLC trial still unchecked: full text refused."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2016,
+   "rule": "Dating (rule 6): the year is the earliest public date, sponsor press release included",
+   "note": "Dummer 2018 quote verbatim. Same dating point as efficacy 8: Array's COLUMBUS press release is dated 2016-09-26 in EDGAR; whether it described tolerability was not read (exhibit refused).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dating rule 6: Array's press release of 2016-09-26 called the combination generally well-tolerated, so the year is 2016; the entry's source and verbatim quote are the published report (Dummer 2018, PMID 29573941), named in confidence_note with the release. Opener stays untested. Cross-indication admission rule open."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Riely 2023 conclusion states the comparison verbatim ('safety profile consistent with that observed in the approved indication in melanoma'); comparison_stated true is right. One grade 5 intracranial haemorrhage noted by the draft."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle (210498 MultidisciplineR). 2010 is no longer a proxy: AACR 2010 abstract 2515 (Lee, doi:10.1158/1538-7445.AM10-2515) reports ARRY-162 xenografts with decreased tumour phospho-ERK; untested_reason 'unpublished' could be dropped.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2017,
+   "rule": "Dating: earliest public date; a pairing dates from the later side",
+   "note": "Bendell quote verbatim (abstract); FDA model quote verbatim. Retro stands. Model side was public in 2010 (AACR 2010 abstract 2515 (Lee, doi:10.1158/1538-7445.AM10-2515): tumour growth inhibition correlates with decreased phospho-ERK in xenografts), so the pairing dates from Bendell, 2017.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Dating rule 6: xenograft pERK was public in AACR 2010 abstract 2515 (read), so the pairing dates from Bendell 2017. Retro stands (target rule); draft year set to 2017."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle; review also holds the 45 mg ophthalmic-toxicity sentence. No preclinical exposure target in the review or in the AACR 2010 abstract; untested/no_prediction stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Bendell full text (PMC5344293, introduction). AACR 2010 abstract 2515 (Lee, doi:10.1158/1538-7445.AM10-2515) names NSCLC xenografts A549 and Calu6 with efficacy, so 2010 is a verified public date.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Riely quote verbatim in abstract (PMID 37270692); FDA xenograft text confirmed in bundle. Single arm, primary endpoint, combination_with set; same stands. Model public 2010, before any BRAF-selected NSCLC result.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Li 2018 quote verbatim in abstract (PMID 29945997). Opener; mice had selumetinib. Model (2018-06) predates the first S1507 report (ASCO 2019).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2019,
+   "rule": "Dating: a year later than the earliest public date (congress abstract)",
+   "note": "Quote verbatim in Gadgeel abstract; contra stands. S1507 was first public at ASCO 2019 (abstract 9021, doi:10.1200/jco.2019.37.15_suppl.9021): no difference between KRAS subtypes, trend to worse PFS in G12C. Year 2019, still after Li 2018.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Dating rule 6: S1507 first public at ASCO 2019 (abstract 9021, read): no difference between KRAS subtypes. Contra stands, after Li 2018; draft year set to 2019."
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chen 2012 quote verbatim in abstract (PMID 22425996). Opener; mice had selumetinib, not a member drug.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Dating: a year later than the earliest public date (congress abstract)",
+   "note": "Quote verbatim in Gadgeel abstract; same stands on the primary endpoint. ASCO 2019 abstract 9021 already reported 'met the primary endpoint ... RR of 33%' against the 17% bar, so the year is 2019, not the 2021 registry posting.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Dating rule 6: ASCO 2019 abstract 9021 (read) reports the primary endpoint met, response rate 33% against the 17% bar. Same stands; draft year set to 2019."
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Manchado 2016 quote verbatim in abstract (PMID 27338794). Model built on approved trametinib after the 2013 patient failure; untested/no_prediction opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Blumenschein quote verbatim in abstract (PMID 25722381). ASCO 2013 abstract 8029 read via Crossref: PFS HR 1.14, stopped for futility, so the failure was public in 2013; model 2016 is retro, dated 2016.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle; rat skin and renal mineralisation and 'Ophthalmoscopy: No remarkable findings' confirmed. Year 2009 remains a proxy (no study dates in the review; AACR 2010 says safety studies were complete).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Riely quote verbatim in abstract; FDA 'consistent with the severe dermatologic reactions reported clinically' verbatim in bundle. Animal findings public 2018, after Bendell 2017 harms: retro by the same-drug rule stands. NSCLC rash and eye rates not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle PharmR, with 'to further characterize the cardiac toxicity noted during the clinical development'. Opener at first public date, no_prediction; stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Planchard 2017 quote verbatim in abstract (PMID 28919011); FDA 'similar to that reported in humans' verbatim. Retro stands. ASCO 2013 abstract and Planchard 2016 body text (PMC4993103) name no ejection-fraction fall; its tables were not read, so 2016 remains possible.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Flaherty quote verbatim in abstract (PMID 23020132). Opener; admitted because Planchard 2016 cites melanoma as the basis (cross-indication admission rule open).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Planchard 2016 full text (PMC4993103), with 'Similar to experience in melanoma, pyrexia ...'. Stated comparison; same stands. ASCO 2015 abstract 8006 exists (Crossref, 2015-05-20) but its text was not readable, so 2015 is possible.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Binimetinib's FDA package IS in this tile's bundle: manifest.csv rows 'non-small cell lung carcinoma / MAP2K1/2 inhibitors', appl 210498 (label and MultidisciplineR, http://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210498Orig1s000MultidisciplineR.pdf), plus the 2023 trametinib review 217513. The draft left binimetinib engagement, dose and animal toxicology unscored on the ground that it was absent.",
+  "Binimetinib rat and cynomolgus monkey repeat-dose toxicology (no track): 210498 MultidisciplineR states 'The major target organ in rats was the skin, consistent with the severe dermatologic reactions reported clinically' and names the gut as the major target organ in monkeys; a stated comparison for the safety cell.",
+  "Binimetinib xenograft pharmacology (no track): 210498 MultidisciplineR reports tumour growth suppression and pharmacodynamic activity in A375 (BRAF) and Hs944T (NRAS) melanoma xenografts in nude mice (studies RD-2010-00964, RD-2012-50080); candidate engagement and efficacy opener for binimetinib.",
+  "SWOG S1507, trametinib plus docetaxel in KRAS-mutant NSCLC (Gadgeel 2023, doi:10.1158/1078-0432.CCR-22-3947, PMID 37233987, abstract read): single arm, response rate 34% overall, 28% in G12C. The paper states the comparison itself: 'Contrary to preclinical studies, the combination showed no improvement in efficacy in G12C patients.' A patient-level preclinical prediction contradicted, and a member-drug combination trial on the KRAS tracks; neither is in the draft.",
+  "Trametinib in Kras-mutant lung tumour mice after the patient failure (Manchado 2016, Nature, PMID 27338794; found by PubMed search, abstract not read in this run): a likely retrodiction track for the KRAS question.",
+  "Dabrafenib plus trametinib melanoma safety read across to BRAF V600E NSCLC (Planchard 2016 full text, PMC4993103) remains unscored, as the draft says; the full text could not be fetched in this run either.",
+  "The mouse heart study run after left-ventricular dysfunction appeared in patients (bundle PharmR: 'decreased ventricular performance in mice ... appear to correlate with decreased LVEF reported clinically') is a stated retrodiction with no entry.",
+  "Source for the binimetinib xenograft track's first public date: Lee et al., AACR 2010 abstract 2515 (doi:10.1158/1538-7445.AM10-2515, text read via Crossref): xenograft efficacy in HT29, BxPC3, MIA PaCa2, A549, LoVo, Calu6, DU145 and COLO 205, and 'tumor growth inhibition correlates with decreased phospho-ERK levels in tumor xenografts'. It replaces the 2010 proxy and moves the engagement pairing to 2017.",
+  "S1507 first public report: ASCO 2019 abstract 9021 (doi:10.1200/jco.2019.37.15_suppl.9021, text read via Crossref); the KRAS docetaxel and G12C entries dated 2021 from the registry should date from 2019."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does a patient result in unselected NSCLC make a later biomarker-specific model a retrodiction? CI-1040 and other MEK inhibitors had been tried in unselected NSCLC before Ji 2007 and Gilmartin 2011 were public; the draft treats both models as prospective because no KRAS- or BRAF-selected result existed. The brief's wording (same target and action, any drug) has no population condition, yet the draft applies the stricter reading to engagement and the looser one to efficacy.",
+  "A randomised trial against an active comparator (docetaxel) that fails its primary endpoint while the member drug shows a 12% response rate: is the model's prediction of tumour inhibition contradicted, or did the model never test superiority to chemotherapy (untested)? Confirmed as contra on the primary-endpoint rule.",
+  "A preclinical target concentration derived mainly from cell lines (report 2012N139008) with xenograft PK/PD alongside: which model_kind does it take, given the enum has no in-vitro value, and does it count as a target 'stated by a model system' rather than a sponsor figure?",
+  "A cross-indication track shared by two drugs: the binimetinib melanoma result (2016) became public after the trametinib NSCLC result (2015). Is the binimetinib track's opener a retrodiction of the known NSCLC response, with PHAROS 2023 then its first prospective test?",
+  "When a track's mice were dosed only with a sibling outside the member list (product_in_model false), does the track still need an untested opener at model_first_use_year? The two Ji 2007 tracks have none and lint passes."
+ ],
+ "could_not_verify": "WebSearch budget was exhausted and ascopubs.org returned no abstract text, so the ASCO 2010, 2013 and 2015 abstracts were not read; Europe PMC full text for PMC4855243 and PMC4993103 and the SEC exhibit were refused. All papers were checked at abstract level; FDA quotes were checked in the bundle text."
+}

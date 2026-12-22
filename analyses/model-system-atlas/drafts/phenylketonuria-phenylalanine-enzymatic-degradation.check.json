@@ -1,0 +1,371 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/phenylketonuria-phenylalanine-enzymatic-degradation.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 10051643 abstract holds the quote. Unpegylated PAL proxy opener, untested is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sarkissian 2008 and Hoskins 1980 abstracts both hold the quoted text. Mouse PAL results post-date the 1980 oral PAL patient result, so retro follows the post-dating rule."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2009,
+   "rule": "Evidence rule 6: year is the earliest public date (press release); paired year is the later of the two sides (2008, 2009). Source: BioMarin 8-K EX-99.1 filed 2009-07-30 (Q2 2009 results)",
+   "note": "Longo 2014 abstract holds the quote (epub 2014-04-14). BioMarin's Q2 2009 release says it 'reported encouraging results from the Phase I PEG-PAL study' that quarter; the Phe figure in that release was not read."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Isabella 2018 abstract holds the quote; epub 2018-08-13. Earlier congress or filing disclosure of the mouse data (2017) not checked."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the abstract. Patient Phe lowering by PAL (1980, 2009/2014) was public before the strain's mouse result, so retro stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 6: earliest public date (sponsor presentation), later of the two sides (Isabella epub 2018-08-13). Source: https://www.sec.gov/Archives/edgar/data/1527599/000115752319001887/a52081362_ex991.htm",
+   "note": "Puurunen 2021 abstract holds the quote. Synlogic's 2019-08-20 8-K deck marks the healthy-volunteer biomarker data 'Presented in September 2018' and adds the PKU patient data; the September 2018 release itself was not opened."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Isabella 2018 abstract. Separate system from the mouse; opener is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Both quotes verbatim in the Isabella 2018 and Hoskins 1980 abstracts. Retro by post-dating."
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 6: earliest public date. Source: https://www.sec.gov/Archives/edgar/data/1527599/000115752319001887/a52081362_ex991.htm",
+   "note": "Same patient source and same dating error as entry 6: human hippurate and trans-cinnamate data were presented in September 2018 and August 2019."
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text (PMC8298439) holds the quote and states the comparison with healthy-volunteer hippurate. The clinical data were public from 2018, so retro stands whichever date is used."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Sarkissian 2008 abstract. Opener."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "FDA review text reads 'weekly SC administrations ... stable plasma Phe levels over the entire week in male ENU2 mice'; the draft drops four words. No first-in-human dose derived from the mouse was found in the review."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the abstract. Full text of Isabella 2018 not read, so a human dose projection there is not ruled out."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6: earliest public date. Source: https://www.sec.gov/Archives/edgar/data/1527599/000115752319001887/a52081362_ex991.htm",
+   "note": "Status untested stands. The 2 x 10^11 CFU single-dose MTD and its gut dose limit were public in Synlogic's 2019-08-20 8-K deck, two years before the paper."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Sarkissian 1999 abstract. Proxy opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Both abstracts hold the quoted text. Retro by the post-dating rule, resting on one 1980 patient given a non-member oral enzyme; see rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2016,
+   "rule": "Evidence rule 6: earliest public date (sponsor press release). Source: https://www.sec.gov/Archives/edgar/data/1048477/000156459016016967/bmrn-ex991_6.htm",
+   "note": "Harding 2018 abstract could not be opened (Europe PMC and PubMed refused). BioMarin's 8-K says PRISM-2 'met the primary endpoint of change in blood Phe compared with placebo (p<0.0001)', announced March 21, 2016. Registry primary outcome matches."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Isabella 2018 abstract. Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. PRISM-2 was public from March 2016, which strengthens the retrodiction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2021,
+   "rule": "Evidence rule 6: earliest public date (sponsor press release); single-arm rule unchanged. Source: https://www.sec.gov/Archives/edgar/data/1527599/000119312521276762/d234976dex993.htm",
+   "note": "Vockley 2023 abstract holds the quote. Synlogic's 2021-09-20 release gave the SYNB1618 interim in 8 patients: 20% lower fasting Phe and 40% lower labelled Phe after a meal challenge."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Charbonneau 2021 full text. Pairing with Hoskins 1980 is the drafter's; low confidence is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2021,
+   "rule": "Evidence rule 6: earliest public date. Source: https://www.sec.gov/Archives/edgar/data/1527599/000119312521276762/d234976dex993.htm",
+   "note": "Quote verbatim in the Vockley abstract. The interim was public 2021-09-20, two months after the model paper, so still prospective. The release gives SYNB1618's fasting Phe fall as 20% and calls the result 'consistent with prospective biomarker-driven modeling'."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Sarkissian 2008 abstract. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Longo 2014 abstract holds the quote; antibodies in mice and in all patients agree. Whether the 2009 phase 1 release reported antibodies was not read. The mouse's silence on anaphylaxis is rule question 2."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "FDA review holds the quote with a different hyphen character, and the 'translatability to humans ... is unknown' sentence. Label confirms arteritis at 3 times human AUC. Retro partial follows the post-dating rule; see rule question 3."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the abstract. No regulator review exists for the strain; Isabella 2018 full text not read, so an animal tolerability statement there is not ruled out."
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EDGAR exhibit 99.2 (filed 2018-09-04) holds the quote; volunteers only, patients not yet dosed. Opener untested is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Charbonneau 2021 full text holds the clause; the 2019-08-20 EDGAR deck carries the 'Equivalent Activity' slide, so 2019 stands. Same as the strain's first prospective patient comparison; no 2018 retro entry drawn (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC13053713 full text read: BCAT is checked against 6-h urinary hippurate from Charbonneau 2021 at four dose levels, 5% error. Healthy-volunteer data public since 2018, so retro, proximal and 2026 stand.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Exhibit holds the sentence (exponent flattened) and 'will be administered 7x10 10 CFU'. Regimen and ceiling stated before patients; opener untested is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "2019-08-20 deck slide holds both sentences. Patients got the volunteer-chosen regimen and tolerated it; same drug had no earlier patient result, so same, not retro. Puurunen full text paywalled.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Exhibit holds the sentence. Volunteers have no blood Phe readout to lower, so untested with no_prediction is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Exhibit holds the sentence; no drug-related serious events. Opener before any patient was dosed; untested is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Puurunen abstract (epub 2021-07-22) holds the quote but pools volunteers and patients; full text paywalled. Patient half rests on the 2019 deck ('well-tolerated in PKU patients', no discontinuations). Same at low confidence stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bundle review text holds the nephrology quote and 'No clear evidence of target organ toxicity'. Rat data first public 2018, after Longo 2014, so retro; partial versus contra is the open monkey-track rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Pegvaliase phase 2 (NCT00925054, single arm, primary outcome blood Phe concentrations): BioMarin 8-Ks of 2010-2011 schedule its top-line results for mid-2011. Under the single-arm rule it would set efficacy 'same' on the mouse-pegvaliase track before PRISM-2 (2016). The draft lists it only under patient_trials; the result announcement itself was not found.",
+  "Anaphylaxis with pegvaliase (boxed warning; FDA review 761079 'Summary of Adjudicated Anaphylaxis Cases', N=285) has no dated safety entry on the ENU2 mouse track after 2014; the draft mentions it only inside a judgement.",
+  "The monkey toxicology track (pegvaliase-monkey-tox) has no dose entry although it stated a margin: NOAEL 1 mg/kg twice weekly, arteritis at 3 mg/kg twice weekly, about 3 times human AUC at 40 mg/day (FDA review and label section 13.2).",
+  "The mechanistic model track (Charbonneau 2021, doi:10.1038/s42003-021-02183-1) has no dose entry; the paper says >20% Phe lowering is feasible 'at doses that are safe and well-tolerated', and Synlogic's 2021-09-20 deck says SYNB1618 'achieved prespecified 20% Phe lowering target' at 1e12 live cells (https://www.sec.gov/Archives/edgar/data/1527599/000119312521276762/d234976dex993.htm).",
+  "SYNB1934, the successor strain from the same mouse and model work, later stopped in phase 3 (Synpheny-3) by my recollection; not verified in this check and outside the member list, but the draft does not mention it.",
+  "Not searched because web search was unavailable: EMA EPAR for Palynziq, any patient-derived or in-vitro system for the class, and a 2017 first disclosure of the SYNB1618 mouse and monkey data.",
+  "Healthy-volunteer track (synb1618-healthy-volunteer-tracer-challenge): the later volunteer bridging study of the solid SYNB1618 formulation that set the phase 2 (Synpheny-1) dose has no dose or safety entry against Vockley 2023 (doi:10.1038/s42255-023-00897-6; abstract: four participants discontinued for adverse events). The bridging study's own source was not found in this check."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does one 1980 patient on a non-member oral plant PAL count as 'a patient result for the same target and action' strong enough to make every later PAL model a retrodiction for efficacy as well as engagement? It turns the pegvaliase mouse track's first scored entry from untested into retro.",
+  "Pegvaliase anaphylaxis: is the ENU2 mouse's silence a miss on a harm the species could have shown (contra), when the FDA review reports anti-drug IgG in the mice but no source says they were watched for hypersensitivity?",
+  "A toxicology study run before the first patient but first public in the 2018 FDA review: is it a retrodiction for safety by post-dating, and if so is monkey arteritis that patients never showed 'retro, partial' (mechanism reproduced) or 'contra, opposite' (predicted harm absent)?",
+  "The same monkey immune-complex finding carried a stated NOAEL and exposure margin. Is it counted in dose (model predicted the harm, margin misplaced) or in safety, given 'count the harm once'?",
+  "When a sponsor release gives an interim result of a single-arm trial (8 of 20 patients, 2021) and the paper gives the final primary endpoint (2023), which dates the entry, and does the sponsor's 'prespecified 20% Phe lowering target' count as a success bar set in advance?",
+  "A sponsor release that says only that 'encouraging results' were reported (pegvaliase phase 1, 2009) without the readout: does it date the comparison, or does the first source that gives the number?",
+  "Healthy-volunteer arm as a model track: its 2018 strain-metabolite result post-dates PAL patient results (Hoskins 1980, Longo 2014). Does the engagement track need a 2018 retro entry before the 2019 'same', as the mouse and monkey tracks carry, when volunteers' blood Phe cannot reproduce the earlier patient result?"
+ ]
+}

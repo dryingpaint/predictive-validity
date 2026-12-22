@@ -1,0 +1,230 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/atopic-eczema-jak1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA PharmR 211675 text: quote verbatim under study R&D/12/446 (healthy rats, 14 days). Tier 2 correct. Opener, untested."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "rule": "DRAFTER_BRIEF retrodiction: a model result first public after a patient result for the same target is a retrodiction",
+   "note": "Quote verbatim in PubMed abstract 30886973. An ACR meeting abstract (Voss et al., rat models and healthy volunteers together; recalled as 2013) exists but returned 403; if 2013 it predates Namour 2015 and the entry may be `same`, year 2013."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Vazquez abstract quote verbatim. FDA review 213871 has no pSTAT in dosed people; it reports IL-31, IP-10, hsCRP and TARC falls (B7451006). Untested, not_measured holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim: rat 26-week NOAEL 20 mg/kg/day, 13-fold; dog 39-week NOAEL 1.5 mg/kg/day, about 2-fold, both against the 15 mg dose. Opener."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract 31786154; registry results 2020-07-16 confirmed. The 2017 press release does not move the year: the toxicology was public only with the 2019 FDA review, and a pairing takes the later side."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in FDA review 213871 (rat 6-month, NOAEL 30 mg/kg/day; monkey NOAEL 75 mg/kg/day). Opener."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2021,
+   "rule": "DRAFTER_BRIEF evidence rule 6: a paired comparison is dated when both sides are first public",
+   "note": "Quote verbatim in abstract 32711801. The EMA Cibinqo assessment report, first published 17 Dec 2021, already gives the rat and monkey toxicology, so 2021 not 2022. FDA review states no general-toxicology exposure multiple; margin_stated rests on the NOAEL alone."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cosgrove 2013 abstract (PMID 24581322): quote verbatim, 299 client-owned dogs, oclacitinib. Neither FDA review names an eczema model (no hit for atopic or dermatitis model). Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gooderham quote and 43.8%/29.6% vs 5.8% primary IGA verbatim; registry results 2018-05-16 confirmed, so 2018 holds. JADE MONO-2 settled: doi 10.1001/jamadermatol.2020.1406 (PMID 32492087), quote in `missing`; registry 2020-04-21 confirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Cosgrove 2013 opener on the upadacitinib track; quote verbatim."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date, including a sponsor press release, even when a later paper sets the status",
+   "note": "AbbVie release of 7 Sept 2017 retrieved: all doses met the primary endpoint for NCT02925117, EASI change 74/62/39% vs 23%. Dog side public 2013, so year 2017. Paper quote verbatim; Measure Up registry dates confirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shin 2024 abstract (PMID 39379428): quote verbatim; abrocitinib lowered IgE, IL-4, IL-13 but did less than the test compound on lesions and eosinophils. Retro with partial holds. Abrocitinib's route in mice not stated in the abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zuo 2025 abstract (PMID 41301837): quote verbatim, oral abrocitinib, dermatitis severity unchanged. `contra` follows the retrodiction rule as written; the study was built for touch-evoked itch (see rule question)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in FDA review 213871 for the rat 6-month study; the monkey 39-week study reads the same. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2021,
+   "rule": "DRAFTER_BRIEF evidence rule 6: a paired comparison is dated when both sides are first public",
+   "note": "Reviewer's comment quote verbatim. Animal data were public in the EMA assessment report of 17 Dec 2021 and patient infections from 2020, so 2021 not 2022. No platelet finding in the review's rat or monkey text, as the draft says."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Vazquez abstract quote verbatim (JAK2 homodimer, erythropoietin and thrombopoietin sparing expected). Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gooderham platelet quote verbatim; FDA review confirms a dose-related platelet fall. Registry record of 2018-05-16 lists no platelet term (5% threshold), so 2019 holds. A 2018 congress report was not searched."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in FDA PharmR 211675 (dog 39-week: interdigital skin inflammation, one demodicosis); rat lymphoid depletion also there. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2020,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date, including a sponsor press release",
+   "note": "Label quote verbatim. AbbVie's Measure Up 1 release of 18 June 2020 (search excerpt, page not opened) already reported infections and eczema herpeticum; animal side public 2019. Eczema herpeticum there was 1.1% at 30 mg against 1.4% on placebo."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMID 33156550 abstract: quote verbatim; 167 Phase 2b subjects, logistic models, 48%/29% predicted at 15 mg. Online 2020-12-05; 2018 is the allowed opener proxy (Phase 3 began mid-2018). Untested opener, class level holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Lancet abstract (PMID 34023008): quote verbatim; EASI-75 70%/60%, vIGA 48%/39% at 15 mg. AbbVie release of 18 June 2020 opened and confirms co-primaries met before the model went online 2020-12-05: retro, year 2020, within_2x hold."
+  }
+ ],
+ "missing": [
+  "Upadacitinib Phase 2b press release, retrieved: AbbVie, 7 Sept 2017, https://news.abbvie.com/2017-09-07-AbbVies-Upadacitinib-ABT-494-Meets-Primary-Endpoint-in-Phase-2b-Study-in-Atopic-Dermatitis (NCT02925117; all doses met the primary endpoint; no new safety signals, no herpes zoster). Moves efficacy entry 4 to 2017; does not move dose entry 2.",
+  "JADE MONO-2 paper for patient_trials NCT03575871: Silverberg 2020, JAMA Dermatol 156(8):863-873, doi 10.1001/jamadermatol.2020.1406, PMID 32492087. Quote (abstract, verbatim): \"Monotherapy with once-daily oral abrocitinib was effective and well tolerated in adolescents and adults with moderate-to-severe AD.\"",
+  "ACR meeting abstract, Voss et al., 'Pharmacodynamics of a Novel Jak1 Selective Inhibitor in Rat Arthritis and Anemia Models and in Healthy Human Subjects' (https://acrabstracts.org/abstract/pharmacodynamics-of-a-novel-jak1-selective-inhibitor-in-rat-arthritis-and-anemia-models-and-in-healthy-human-subjects/): sets rat and healthy-volunteer NK-cell and reticulocyte data side by side for ABT-494. Page returned 403; year (recalled as 2013) and text not confirmed. Bears on engagement entry 2.",
+  "AbbVie Measure Up 1 top-line release, 18 June 2020 (https://news.abbvie.com/2020-06-18-RINVOQ-TM-upadacitinib-Monotherapy-Shows-Improvement-in-Skin-Clearance-and-Itch-in-First-Phase-3-Study-for-Atopic-Dermatitis): earliest Phase 3 efficacy and infection data in eczema patients; seen as a search excerpt only.",
+  "EMA Cibinqo assessment report EMA/647846/2021, first published 17 Dec 2021 (https://www.ema.europa.eu/en/documents/assessment-report/cibinqo-epar-public-assessment-report_en.pdf): abrocitinib rat and monkey toxicology public before the 2022 FDA review. It gives the rat 6-month NOAEL as 45 (females) and 70 (males) mg/kg, where the FDA review gives 30 mg/kg/day.",
+  "No further model track found: one search turned up no upadacitinib study in a mouse eczema model and no abrocitinib model beyond Shin 2024, Zuo 2025 and the itch-only alloknesis work the draft already names. No unreported trial failure was found, but SEC filings and AdCom documents were not searched.",
+  "Human JAK1 gain-of-function genotype with severe atopic dermatitis and eosinophilia, treated with a JAK inhibitor: Del Bel et al., J Allergy Clin Immunol 2017, doi:10.1016/j.jaci.2016.12.957, PMID 28111307 (online 2017-01-19; PubMed record confirmed, no abstract, full text not read). A human-genetic system for the class with no track."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement retrodiction: which earlier human result counts as 'the same target and action' for a JAK1-selective class? Only another JAK1-selective drug (filgotinib, 2015), or also tofacitinib, a pan-JAK inhibitor whose human pSTAT data were public before either member's rat data existed?",
+  "Is a congress abstract that reports the rat data and the healthy-volunteer data together a stated, prospective comparison that dates the entry, when the full paper came five years later?",
+  "Efficacy model: client-owned dogs with spontaneous atopic dermatitis given oclacitinib, a non-member sibling, in a veterinary trial neither sponsor cited. Is that a model the class 'relied on', or should efficacy be an empty list since both drugs went into eczema on arthritis-model data?",
+  "Dose margin: does a NOAEL with no stated multiple of human exposure count as a stated margin (margin_stated true), and must the margin have been public before the trial or only run before it?",
+  "Dating a paired dose or safety entry: does another regulator's earlier document (EMA assessment report, Dec 2021) set the year when the draft cites the FDA review (2022) as the model source?",
+  "A retrodiction run for a different readout (touch-evoked itch) that reports no change in the dermatitis score: `contra`, or `untested` because the study was not dosed or powered for lesions?",
+  "Safety: is a design expectation stated in a discovery paper's abstract (JAK1 selectivity spares thrombopoietin signalling) a scoreable prediction of the in-vitro selectivity track?"
+ ]
+}

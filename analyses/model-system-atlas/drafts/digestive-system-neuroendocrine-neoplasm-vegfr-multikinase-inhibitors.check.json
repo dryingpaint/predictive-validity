@@ -1,0 +1,101 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/digestive-system-neuroendocrine-neoplasm-vegfr-multikinase-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ge 2016 (PMID 27602110) abstract holds the quote. No vessel readout from dosed neuroendocrine patients found. Mu 2015 (doi:10.3109/09553002.2015.1062574) is an earlier famitinib xenograft vessel-density readout, a different xenograft."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Xie 2018 (PMID 29446853) abstract and PMC5891194 hold the quote; CD31 measured in SW620 xenografts. No patient vessel readout in this disease found."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yu 2014 (PMID 25920197) English abstract holds the quote; no exposure target or margin stated. Liu 2018 measured famitinib plasma levels in this disease's patients but gives no target to score."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in PMC5891194 full text. The paper gives mouse doses and cites the 12 mg clinical dose as already in use; no human target or margin stated."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is in Pietras 2005 abstract but describes imatinib/SU11248 with cyclophosphamide, not a VEGFR inhibitor alone. NCT01994213 names only famitinib's phase 1; no source ties the trial to these mice. No result found.",
+   "rule": "CHECKER_BRIEF 4: model is the system the class relied on; DRAFTER_BRIEF: no disease model relied on gives an empty list"
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same source and quote as entry 1. NCT03457844 (status unknown, last updated 2018-09-11) names no model; only case reports of anlotinib in neuroendocrine carcinoma found, no trial result.",
+   "rule": "CHECKER_BRIEF 4: model is the system the class relied on; DRAFTER_BRIEF: no disease model relied on gives an empty list"
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Xie 2013 (PMID 23126373) abstract holds the quote. No safety result from the neuroendocrine trial found. PMID range suggests online in late 2012, so year 2013 may be one late; online date not verified."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is in the Xie 2018 abstract. No safety result from NCT03457844 found; the paper itself cites anlotinib's manageable toxicity at 12 mg in earlier trials."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Zhong 2018 (PMID 29620050, online 5 Apr 2018) read at PMC6256268: bioavailability estimate found; no exposure target, human dose or margin from the animals. Published after anlotinib's phase 1, so any later score is retro. NCT03457844 has no results.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Liu 2018, Bioanalysis, doi:10.4155/bio-2017-0258 (PMID 29863414): famitinib and metabolite plasma concentrations measured in gastroenteropancreatic neuroendocrine tumour patients. It is the only published patient data from this disease for either member; it reports an assay, not efficacy, safety or a dose target, so it changes no status but belongs in the dose track's confidence_note.",
+  "Mu 2015, Int J Radiat Biol, doi:10.3109/09553002.2015.1062574 (PMID 26073526): famitinib reduced microvessel density in CNE-2 nasopharyngeal xenografts, a famitinib vessel readout one year before the BGC-823 one the engagement track opens on.",
+  "Search limits: PubMed and Crossref returned no trial paper or indexed congress abstract for NCT01994213 or NCT03457844 (16 anlotinib neuroendocrine hits are case reports or other organs). Web search ran once before its budget ran out and Europe PMC returned 503, so ASCO, ESMO and CSCO abstract books and Chinese-language journals were not searched; Grillo 2018 (doi:10.1530/ERC-17-0531), which reviews famitinib in neuroendocrine tumours, could not be opened (403)."
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "Efficacy, both tracks: no member drug was run in a neuroendocrine model and no source ties either trial to the sunitinib RIP1-Tag2 mice (the famitinib registry record cites only its phase 1; the likelier basis is sunitinib's patient result in pancreatic neuroendocrine tumours). Is the cell an empty list (no disease model relied on) or an untested sibling-drug track with product_in_model false? If the track stays, should its quote be a sunitinib-alone result rather than the chemo-switch combination sentence?",
+  "Safety, both tracks: this disease has no patient safety data for the class, which is the condition under which a harm from another disease is imported. Must famitinib's liver enzyme rises (phase 1, mixed solid tumours) and anlotinib's harms in other cancers then be imported and scored (as retrodictions where the model followed the drug's own patient result), or may the track stay untested as drafted?"
+ ]
+}

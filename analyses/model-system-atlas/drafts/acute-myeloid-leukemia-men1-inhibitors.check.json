@@ -1,0 +1,273 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/acute-myeloid-leukemia-men1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Krivtsov 2019 (PMID 31821784) full text and abstract read; quote verbatim. Sibling VTP50469, product_in_model false; opener untested is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2021,
+   "rule": "Evidence rule 6: year is the earliest public date (congress abstract) even when a later paper is the higher-tier source",
+   "note": "Issa 2023 quote verbatim in full text. But the ASH 2021 abstract (doi:10.1182/blood-2021-146944, text read) already reports gene expression decreased in patients; status same stands, year 2021.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: status same is undisputed; the ASH 2021 abstract already reported the patient target-gene fall, so the comparison dates to 2021, not the 2023 paper."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review 220305 quote verbatim (study KO-PD-0019). No patient target-gene readout in review; label 12.2 says time course of pharmacodynamic response is unknown. Lancet Oncol 2024 full text not read."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote is the published abstract (verbatim in PubMed). Krivtsov states a ~1 uM plasma target for the sibling VTP50469 only; revumenib's own target was not public, so unpublished holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review 218944 quote verbatim, with 'Cavg above KMT2Ar IC90 in at least 90% of patients'; it sits beside Applicant text. Issa 2023 full text has no IC90 target. Retro by dating; see rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review 220305 quote verbatim; no IC90, target or efficacious exposure stated anywhere in the review text. 200 mg futility and 600 mg 25% CR+CRh confirmed in the review. no_prediction is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed abstract (author manuscript abbreviates AML). December 2019 precedes the first menin-inhibitor patient result; prospective opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "JCO abstract quote verbatim (PMID 39121437). ASH 2023 abstract text read: 22.8% CR+CRh passed the pre-set boundary, 83% AML. Year 2023 and same on the phase 2 primary endpoint hold."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review quote verbatim. AACR-NCI-EORTC 2017 abstract text read (Burrows, LB-A27): KO-539 cleared NPM1-mutant PDX leukaemia, so the track is prospective and 2017 holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "JCO abstract quote verbatim (PMID 40997296, online September 2025). Single arm, primary endpoint met; same holds. KMT2A-r monotherapy development was discontinued (FDA review); see rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed abstract; full text shows growth inhibition in MLL-r lines, not in wild-type lines. Opener untested is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2021,
+   "rule": "Evidence rule 6: year is the earliest public date (congress abstract) even when a later paper is the higher-tier source",
+   "note": "Issa 2023 quote verbatim. ASH 2021 abstract (text read) already says the 9 patients with wild-type MLL and NPM1 did not respond, stated against the preclinical mechanism: year 2021. endpoint_role null: rule question.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: may a patient-level track score same on a non-primary subgroup observation (endpoint_role null), or must it stay untested without a poc_gate? Year is 2021 by rule 6 (ASH abstract)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Perner 2023 quote verbatim in the PubMed abstract (PMID 36922589); PMC full text refused (429). First public March 2023, after patient results: retro is right."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review 218944 quote verbatim. Dog QTc finding not found public before patients' QT result; opener untested/unpublished holds."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Issa 2023 quote verbatim. ASH 2021 abstract text read: grade 3 QTc was the only DLT, public November 2021, before the animal finding was public. Retro by the same-drug dating rule."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review 220305 quote verbatim (GLP telemetry study KO-TOX-0022, 40-200 mg/kg). Same passage reports hERG block near free Cmax."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA quote verbatim; review gives mean QTcF +8.25 ms; label 5.2 and 12.2 give QTc prolongation 12%, 7% above 500 ms. Dogs showed none: contra holds. hERG assay, bundled in this model_id, was positive."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Krivtsov full-text quote verbatim; blood counts unchanged in the next sentence. Left untested for a sibling molecule; the brief says a no-toxicity statement is scored. See rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Uckelmann 2020 (PMID 32001657) abstract and PMC full text read; quote verbatim. Sibling VTP-50469, January 2020, before any menin-inhibitor patient result; opener untested, class level, year 2020 hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF 3, first failure: same from a pairing whose result came under conditions the model never tested is untested",
+   "note": "Arellano 2025 quote verbatim in abstract. Uckelmann full text: knock-in mice were treated only while pre-leukaemic (prevention); established NPM1c AML was tested in PDX, the xenograft track. Topline date 2024-11-12 not re-opened.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Checker brief 3 and drafter efficacy rule: Uckelmann full text re-read; knock-in mice were treated only while pre-leukaemic (prevention), which no trial measured. Established NPM1c AML was the PDX track. Untested, not_measured."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review 218944 bundle text: quote is the verbatim first clause of the sentence. Rat lens data first public in the November 2024 label and review; opener untested/unpublished at the 2019 proxy holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review quote verbatim; 12 of 117 with new lens abnormalities, 1 cataract TEAE, label lists cataract. Applicant had reported none, so no earlier public patient result: same not retro, partial. See rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chandrasekharappa 1997 (PMID 9103196) abstract read; quote verbatim. Opener untested, human_genetic, drug class, year 1997 hold. model_first_use_year predates the class; brief allows a proxy opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Evidence rule 5, untested_reason unsettled: patients were measured but the result is inconclusive",
+   "note": "FDA quote verbatim, but the next sentences say primary versus secondary hyperparathyroidism is not clear and longer follow-up is needed; no endocrine neoplasm, the harm the genetics predicts, was reported. Propose untested, unsettled.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5, unsettled: FDA could not tell primary from secondary hyperparathyroidism and asked for longer follow-up; no endocrine tumour, the harm the genetics predicts, was seen. Patients measured, result inconclusive."
+  }
+ ],
+ "missing": [
+  "Dog and rat toxicology harms other than QT on the revumenib track: FDA review 218944 says dog nerve-fibre degeneration (sciatic nerve, spinal cord) means 'there is a risk for peripheral neuropathy in patients' and rat lens opacities predict cataract; the same review reports peripheral neuropathy (3.4% at the recommended dose) and cataract and paraesthesia among adverse reactions. Neither named harm is scored. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218944Orig1s000MultidisciplineR.pdf",
+  "Human MEN1 loss-of-function genetics (model_kind human_genetic, drug 'class') as a safety model: FDA review 218944 cites MEN1 syndrome (parathyroid, pancreatic islet, pituitary tumours) and reports hyperparathyroidism in revumenib patients 'as might be expected with chronic menin inhibition'. No track. Same URL.",
+  "Npm1c knock-in mouse and NPM1-mutant PDX treated with VTP-50469 (Uckelmann 2020, doi:10.1126/science.aax5863; cited as the model in the ASH 2021 abstract) is a different system from the KMT2A-r cell-line xenograft but shares its model_id; its patient test, the AUGMENT-101 NPM1-mutant cohort (doi:10.1182/blood.2025028357, CR+CRh 23.4%), appears only under patient_trials and changes no status. DOIs taken from the draft, not re-opened.",
+  "Revumenib's own xenografts (MOLM-13, KMT2A-r PDX, NPM1-mutant PDX; Issa 2023 Extended Data, doi:10.1038/s41586-023-05812-3, and study SP-BIO-014 in FDA review 218944) have no product_in_model true entry; the revumenib track rests on the sibling only.",
+  "Combination trials with a member drug (revumenib or ziftomenib with venetoclax-azacitidine or intensive chemotherapy) against the combination xenograft work; the ziftomenib review itself reports ziftomenib plus AC220 (quizartinib) in PDX mice. No combination entry in the draft. Trial sources not searched in this check (web search not run; Europe PMC and Crossref refused part-way).",
+  "Ziftomenib KMT2A-r result: the MV4;11 and MOLM13 xenografts are KMT2A-r, yet FDA review 220305 records that monotherapy development in KMT2A-r leukaemia was discontinued and that the 200 mg cohort closed for futility. The draft mentions it in a note only. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/220305Orig1s000MultidisciplineR.pdf",
+  "Revumenib rat and dog toxicology, endocrine organs: FDA review 218944 reports dose-dependent increases in thyroid, parathyroid and pituitary gland weights with hypertrophy, beside raised parathyroid hormone (34%) and hyperparathyroidism in patients. A further safety entry for the rat and dog toxicology tracks, not a new model; unscored. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/218944Orig1s000MultidisciplineR.pdf"
+ ],
+ "overall": "accept_with_corrections",
+ "not_verified": [
+  "Lancet Oncol 2024 ziftomenib phase 1 paper (PMID 39362248) and Blood 2025 NPM1 cohort paper (PMID 40332046): PMIDs resolved by DOI search, text not read (Crossref and Europe PMC refused).",
+  "Perner 2023 full text (PMC10157896 refused); abstract only.",
+  "No web search for press releases, SEC filings or EMA documents was run; sponsor topline dates for both pivotal trials are assumed to fall in the same years as the draft's (2023, 2025).",
+  "Whether the revumenib dog QT finding was public before November 2021 (for example in a sponsor filing) was not searched."
+ ],
+ "rule_questions": [
+  "A patient-level track (which genotype responds) can only be tested on a subgroup observation, never a primary endpoint. The draft scores it same with endpoint_role null (0 of 8 or 9 unselected patients responded). Is that admissible, or must a non-primary efficacy comparison stay untested unless it is a poc_gate?",
+  "Dose: the xenograft study predates the clinic, but the exposure target it gave (Cavg above the KMT2A-r IC90) was first public in the FDA review, after the drug's own patient PK. The draft scores retro on the disclosure date. Does the date the target became public, or the date the model was run and filed, decide retrodiction when the regulator's review is the only source?",
+  "Ziftomenib's KMT2A-r xenografts predicted activity in KMT2A-r leukaemia; monotherapy enrolment of those patients was closed after differentiation syndrome and few responses, and the pivotal endpoint was NPM1-mutant only. Is the track same on the NPM1-mutant primary endpoint (as drafted), or does the abandoned genotype make it contra or split the population into two contexts?",
+  "A sibling molecule's 'no overt signs of toxicity' statement in an efficacy paper (VTP50469 in mice): the brief says such a statement is scored and that a sibling is allowed with product_in_model false, but the patients' harms (QT, differentiation syndrome) are ones the drafter holds the mouse or the sibling could not show. Untested, or contra?",
+  "The ziftomenib cardiac model_id bundles the hERG assay (positive, IC50 close to free Cmax) with dog telemetry (negative). They disagree, and patients' QTc rose. Are they one system (the draft: contra) or two tracks, with the hERG assay matched and the dog contradicted?",
+  "A phase 1 dose-escalation trial whose primary endpoint is safety reports a response rate (revumenib CR/CRh 22% at ASH 2021, 30% in Nature 2023). The draft waits for the phase 2 primary endpoint (2023). Does the single-arm rule let the earlier phase 1 response open the efficacy comparison?",
+  "Safety: a toxicology finding run and filed before the trial (rat lens opacities) first became public in the same regulator review and label that first reported the matching patient finding. The same-drug rule makes it a retrodiction only when the patient result was public earlier, so the draft scores same. Is simultaneous disclosure same, or retro as for the dog QT entry?"
+ ]
+}

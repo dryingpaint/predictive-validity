@@ -1,0 +1,391 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/attention-deficit-hyperactivity-disorder-slc6a2-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "1 finding, exit 0: efficacy | empty cell (no model relied on). Treated as informational because DRAFTER_BRIEF allows an empty list; see rule_questions.",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Smith 2015 full text read (PMC4368888, PMID 25522383). Quote verbatim. NCT01458340 started 2011-12, so the 2011 proxy holds. untested_reason sits on an opener that is not the track's latest entry."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Epub 2014-12-13 confirmed. Prior human NET PET verified: Logan 2007 (PMID 17707807, atomoxetine, [11C]MRB, epub 2007-06-08) and, cleaner, Sekine 2010 (PMID 20309528, nortriptyline, dose-dependent occupancy). Retro stands. 5.5/1.21 = 4.5-fold; n=8."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review text read; studies 812V-Pharm2019-023 and -018 confirmed. PubMed shows no human viloxazine NET occupancy study. Rule 5 lists a readout with no human counterpart under no_prediction, which fits before not_measured."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same Smith 2015 sentence; rat-projected NET EC50 5.5 ng/mL and 4, 10, 20 mg PET doses confirmed in full text."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Occupancy range reached; paper states steady-state NET occupancy above 75% at 4 mg. No margin stated. Ampreloxetine's ADHD failure was public 2013-11-13 (8-K), before this paper: see rule question on retrodiction."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract only (PMID 32856281, entered 2020-08-29; print Jan 2021). Quote verbatim. Registry posting 2022-03-14 confirmed. The >75% is model-anticipated from the PET EC50, so magnitude within_2x has no comparable rat quantity; direction_only fits better."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review quote verbatim; rat Cmax 12.7 vs clinical 3.9 µg/mL at 400 mg confirmed. The study stated no human dose or exposure target, so untested, no_prediction."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Section 7.6.1 quote verbatim. Convulsions at ≥130 (rat), ≥173 (mouse), ≥39 mg/kg/day (dog): 1.5, 1 and 1.5 times MRHD by mg/m2. The 2007 proxy rests on 809V-Tox2007 study numbers."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Review: no seizures in controlled Phase 2/3; three in uncontrolled 812P310; seizure history excluded. NCT03247530 posted 2021-06-02. Viloxazine's earlier antidepressant use predates the tox studies: see rule question on retrodiction (status stays contra)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Study 809V-Tox2007-031 confirmed: single oral 5, 25, 50 mg/kg, n=4; no ECG or pressure change; heart rate down 4-9%. Quote verbatim."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Contra holds beyond the single dose: the review's 4- and 13-week dog studies also showed decreased heart rate (95 vs 134 bpm, week 12). Patients: ≥15 bpm rise in 14-31% vs 10% on placebo. Confidence can be medium."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Davids 2002 abstract read (PMID 12023542, print Jun 2002). Quote verbatim. Rats got desipramine and nisoxetine i.p.; no member drug was ever run, so the track opens at the sibling's use (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Post-dates desipramine and tomoxetine ADHD trials (not re-read), so retro by date. The abstract compares stimulants, not NET inhibitors, with patients: source_calls_it 'match' is the drafter's reading.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Johnson 2020 abstract: quote verbatim. Supernus 8-K read: topline 2016-10-11, primary met at 200-400 mg. NCT02633527 posted 2021-10-27. Prospective after the retro, so same is allowed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Davids 2002 abstract read (PMID 12023542, print Jun 2002). Quote verbatim. Rats got desipramine and nisoxetine i.p.; no member drug was ever run, so the track opens at the sibling's use (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Post-dates desipramine and tomoxetine ADHD trials (not re-read), so retro by date. The abstract compares stimulants, not NET inhibitors, with patients: source_calls_it 'match' is the drafter's reading.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "8-K of 2013-11-13 read; quote verbatim, no cause offered. NCT01458340 primary p=0.60 and 0.48, posted 2022-03-14. Dose track reached its occupancy target, so efficacy is as the trial showed: contra.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Liu 2008 abstract (epub 2008-03-16): quote verbatim. untested_reason sits on an opener that is not the track's latest entry; the judgement says 'stays untested' while the track ends contra.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Retro by date; partial is right, water-maze learning is not the patient endpoint. Model and patient drug are both atomoxetine, a non-member (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Turner abstract (epub 2012-12-22): quote verbatim. A failed retrodiction is contra by rule. Doses 0.15-0.3 mg/kg oral are far below other rat studies and the authors blame SHR stress: low confidence is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Dommett abstract (epub 2014-06-14): quote verbatim; the source itself questions SHR predictive validity, so comparison_stated true holds. Contra stands on this entry alone.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Liu 2008 abstract (epub 2008-03-16): quote verbatim. untested_reason sits on an opener that is not the track's latest entry; the judgement says 'stays untested' while the track ends contra.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Retro by date; partial is right, water-maze learning is not the patient endpoint. Model and patient drug are both atomoxetine, a non-member (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Turner abstract (epub 2012-12-22): quote verbatim. A failed retrodiction is contra by rule. Doses 0.15-0.3 mg/kg oral are far below other rat studies and the authors blame SHR stress: low confidence is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Dommett abstract (epub 2014-06-14): quote verbatim; the source itself questions SHR predictive validity, so comparison_stated true holds. Contra stands on this entry alone.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Navarra abstract (epub 2007-06-27): quote verbatim; Long Evans rats, atomoxetine i.p. The abstract names atomoxetine's ADHD approval.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Robinson abstract (epub 2007-07-18): quote verbatim. It sets the rat result beside atomoxetine's clinical use and its stop-signal effect in volunteers and patients: comparison_stated true and retro hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Johnson 2020 abstract: quote verbatim. Supernus 8-K read: topline 2016-10-11, primary met at 200-400 mg. NCT02633527 posted 2021-10-27. Prospective after the retro, so same is allowed; the model side is Robinson 2008.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 18,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Navarra abstract (epub 2007-06-27): quote verbatim; Long Evans rats, atomoxetine i.p. The abstract names atomoxetine's ADHD approval.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 19,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Robinson abstract (epub 2007-07-18): quote verbatim. It sets the rat result beside atomoxetine's clinical use and its stop-signal effect in volunteers and patients: comparison_stated true and retro hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 20,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "8-K of 2013-11-13 read; quote verbatim, no cause offered. NCT01458340 primary p=0.60 and 0.48, posted 2022-03-14. Dose track reached its occupancy target, so efficacy is as the trial showed: contra.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 21,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chamberlain 2006 abstract read (PMID 16469930, print 2006-02-10). Quote verbatim. The abstract says noradrenaline reuptake inhibition; atomoxetine 60 mg is in the full text (PMC1867315), not re-read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 22,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Retro by date. subjects reads healthy_volunteers though the comparison is with earlier ADHD patients (other retro entries say patients); the abstract does not mention ADHD, so paired is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 23,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Johnson 2020 abstract: quote verbatim. Supernus 8-K read: topline 2016-10-11, primary met at 200-400 mg. NCT02633527 posted 2021-10-27. Prospective after the retro, so same is allowed; a single-dose volunteer task paired with an 8-week symptom trial.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 24,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chamberlain 2006 abstract read (PMID 16469930, print 2006-02-10). Quote verbatim. The abstract says noradrenaline reuptake inhibition; atomoxetine 60 mg is in the full text (PMC1867315), not re-read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 25,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Retro by date. subjects reads healthy_volunteers though the comparison is with earlier ADHD patients (other retro entries say patients); the abstract does not mention ADHD, so paired is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 26,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "8-K of 2013-11-13 read; quote verbatim, no cause offered. NCT01458340 primary p=0.60 and 0.48, posted 2022-03-14. Dose track reached its occupancy target, so efficacy is as the trial showed: contra.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Viloxazine rat ex-vivo NET occupancy (67-94% at clinically relevant concentrations): Drugs R D 2026, doi:10.1007/s40268-026-00543-y, PMID 41931242 (abstract read). A second engagement system for viloxazine with no track; no human NET occupancy exists to compare, so it would be untested and a retrodiction.",
+  "Repeat-dose dog ECG and heart rate (4-week and 13-week dog toxicity studies) in the same FDA review (211964Orig1s000IntegratedR): decreased heart rate after repeat dosing. Belongs on the dog cardiovascular track, whose model text names only single-dose telemetry.",
+  "Tier 5 source for the ampreloxetine failure the drafter could not open: Theravance 8-K dated 2013-11-13, https://www.sec.gov/Archives/edgar/data/1080014/000110262413001386/theravance8k.htm ('TD-9855 did not meet the primary efficacy endpoint of symptom reduction as measured by AISRS'). It sits on no track while efficacy is empty.",
+  "No ADHD disease model was found for either member (PubMed: viloxazine with rat or mouse and ADHD returns only microdialysis, serotonin and PK papers), so the empty efficacy cell stands. Garcia-Olivares 2024 exists as PMID 38249320, doi:10.2147/JEP.S433524; Yu 2020 is PMID 32943948, epub 2020-08-25.",
+  "NK1-receptor knockout mouse dosed with atomoxetine (hyperactivity and impulsivity reduced): Pillidge 2014, Pharmacol Biochem Behav, doi:10.1016/j.pbb.2014.10.008, PMID 25450119 (title only read). A further sibling-drug efficacy system with no track; it would be a retrodiction.",
+  "DAT-knockout mouse dosed with atomoxetine (cognitive and motor effects dissociate): Psychopharmacology 2014, doi:10.1007/s00213-013-3212-8, PMID 23912772, epub 2013-08-03 (title only read). Sibling-drug efficacy system with no track; a retrodiction."
+ ],
+ "not_verified": [
+  "Kanodia 2021 beyond its abstract; Yu 2020 and Garcia-Olivares 2024 full texts.",
+  "Whether the TD-9855 rat occupancy data were shown at a congress before Dec 2014 (it would still post-date Logan 2007 and Sekine 2010).",
+  "The older literature on immediate-release viloxazine and seizures; only the FDA review's summary of it was read."
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "lint.py reports the empty efficacy cell as a finding and CHECKER_BRIEF sends a draft with lint findings back unchecked, yet DRAFTER_BRIEF requires an empty list when no disease model was relied on. Is that finding informational?",
+  "Dose retrodiction: ampreloxetine's ADHD Phase 2 failure was public on 2013-11-13, before the rat occupancy model was first public (2014-12-13). Does a same-drug patient result on another question (efficacy) make a dose track a retrodiction when the model was run before any patient was dosed?",
+  "Safety retrodiction: viloxazine had decades of patient exposure as an immediate-release antidepressant, with postmarketing seizure reports, before the 2007 toxicology studies. Does the same drug's earlier patient record in another disease and formulation make the ADHD safety tracks retrodictions (contra either way)?",
+  "untested_reason for rat brain interstitial NE: rule 5 puts 'a readout with no human counterpart' under no_prediction, which fits first; the draft chose not_measured. Which applies when a counterpart could in principle be measured but never has been?",
+  "Models check, efficacy: no member drug was ever run in the four added systems (atomoxetine, desipramine or nisoxetine only). Rule 6 says a track opens at its own drug's first use in the model, not at the system's first use for another drug; the sibling-drug case allows product_in_model false. Can a member's track open, and its trial be scored same or contra, when the member itself was never in the model? The draft does so on three systems (viloxazine same 2016, ampreloxetine contra 2013).",
+  "Models check, efficacy: efficacy is a claim about the target, and atomoxetine had answered it in patients before any of these models ran. The brief lets a retrodicting model score its 'first prospective prediction afterwards' as usual, so viloxazine's 2016 trial is same. Is a later class member's trial a prospective test of a model that only ever reproduced a known result, or should such a track stay retro?",
+  "Models check, efficacy: the SHR track's retro and contra entries rest on atomoxetine on both sides (model drug and patient drug), a non-member. The retrodiction rule scores against any drug's patient result, while 'only member drugs score'. Does a non-member's failed retrodiction put contra on both members' tracks and keep their own trials off it?",
+  "Models check, efficacy: viloxazine's Phase 1/2 in adults (NCT01107496, 2010) has adverse events as registered primary and CAARS as secondary (p=0.041); Supernus's 2016 release calls it 'positive Phase IIa results'. If the sponsor's efficacy secondary counts as a proof-of-concept gate, viloxazine's first prospective entry dates before 2016. The draft leaves it unscored."
+ ]
+}

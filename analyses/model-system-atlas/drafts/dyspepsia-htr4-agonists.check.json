@@ -1,0 +1,147 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/dyspepsia-htr4-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jeong abstract quote verbatim (PMID 29139561; PMC copy is abstract only). Opener stands, but animal gastric-emptying data were public at DDW 2016 (doi:10.1016/S0016-5085(16)31237-9) and the paper was online Nov 2017, not 2018."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lee 2021 full text read (PMC7993265, epub 2020-11-30); quote verbatim; retro is right. Year unchecked against the UEG Week Oct 2017 abstract of the same trial (doi:10.26226/morressier.59a6b348d462b80290b5501d), which I could not open."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2004,
+   "rule": "Evidence rule 6 (a track opens at its drug's first use in the model; congress abstract dates) and rule 5 (untested_reason: unpublished does not fit)",
+   "note": "Quote is in Tack 2012 (PMC3491670), which cites a public source for it: Dennis 2004, Gastroenterology 126:A641, DDW abstract. Dog data are not unpublished; track opens 2004. Abstract unread; if admissible, pair with Camilleri (online 2006-12-13) as retro, partial.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 3: the dog result cannot be quoted from an admissible source, so untested. Dennis 2004 DDW abstract is public, so rule 5 reason is unsettled, not unpublished. Open: may an abstract serve as model side."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jeong abstract quote verbatim. No human dose or exposure target in the abstract; opener stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lee 2021 quote verbatim; 0.05-3 mg given, inside the stated 0.05-7.1 mg range; breath test had no placebo arm. Whether the 2017 UEG abstract makes this a retrodiction is a rule question; abstract not readable."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jeong abstract quote verbatim. ClinicalTrials.gov NCT02567578: terminated, 12 enrolled, 'Technology transfer', primary OTE responders, first posted 2015-10-05, no results. No congress or Korean report sought: web search budget exhausted."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2004,
+   "rule": "Evidence rule 6 (track opens at its drug's first use in the model) and rule 5 (untested_reason)",
+   "note": "NCT00630370 confirmed: terminated, 6 enrolled, first posted 2008-03-07, no results. Status stands; opener is 2004 (Dennis 2004 DDW abstract, cited by Tack 2012) and the reason is unsettled, not unpublished.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5: both agree untested. The dog data are public as a 2004 DDW abstract, so unpublished does not fit first; NCT00630370 stopped at 6 unreported, so unsettled."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lee 2021 quote verbatim (introduction). Opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lee 2021 quote verbatim; the paper itself links monkey telemetry, hERG affinity and absent human QT change. No dyspepsia patients in the cohort (healthy plus functional constipation): import of an absent harm is a rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Camilleri abstract quote verbatim (PMID 17187586; online 2006-12-13, so epub_year 2006). Untested stands, but cardiac data are not filings-only: ACG 2005 abstract (doi:10.14309/00000434-200509001-00105) and thorough-QT DDW 2010 abstract (doi:10.1016/S0016-5085(10)60753-6). Reason should be unsettled."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "OpenAlex record of the DOI (ACG 2005 conference abstract, 2005-09-01) read; quote verbatim. Untested opener at 2005 stands; the abstract dates the track (rule 6). A separate system from the hERG track."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2005,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF safety (patients of the tile's own disease decide; only a harm is imported; volunteers are said to count for engagement and dose only) and evidence rule 2 (tier 1 is a peer-reviewed paper; rule 6 names congress abstracts for dating only)",
+   "note": "Quote verbatim; not a retrodiction (both sides first public together). But only healthy volunteers, in an abstract with no numbers or full paper: no dyspepsia patient measured, NCT00630370 unreported. Untested, reason unsettled.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Safety rule: the tile's own patients decide and only a harm is imported; healthy volunteers count for engagement and dose only. No dyspepsia patient measured, NCT00630370 unreported: untested, unsettled (rule 5)."
+  }
+ ],
+ "missing": [
+  "Naronapride dog model is public: Dennis D, Palme M, Irwin I, Druzgala P, Teichman S. ATI-7505 is a novel, selective 5HT(4) receptor agonist that causes gastrointestinal prokinetic activity in dogs. Gastroenterology 2004;126:A641 (DDW abstract; cited in Tack 2012, doi:10.1111/j.1365-2036.2012.05011.x, as the source of the quoted sentence and of the hERG statement). Abstract text not read.",
+  "Naronapride cardiac safety, public sources above tier 5: Palme M et al. Cardiac Safety and Phase I Clinical Data for ATI-7505. Am J Gastroenterol 2005;100:S58, doi:10.14309/00000434-200509001-00105; thorough QT study, Gastroenterology 2010;138(5):S-164, doi:10.1016/S0016-5085(10)60753-6 ('Show NO ECG Effects at Therapeutic and Supra-Therapeutic...'). Titles from Crossref only; texts not read (HTTP 402).",
+  "YH12852 animal gastric-emptying data were public before Jeong: DDW 2016 abstract Sa1708, Gastroenterology 2016;150(4):S352-S353, doi:10.1016/S0016-5085(16)31237-9; guinea pig postoperative ileus abstract, DDW 2015, doi:10.1016/S0016-5085(15)32249-6. Text not read (HTTP 403).",
+  "YH12852 human results were public before Lee 2021: UEG Week 2017 abstract 'YH12852 ... Increases Stool Frequency in Healthy Volunteers and Patients with Functional Constipation', doi:10.26226/morressier.59a6b348d462b80290b5501d (Crossref date 2017-10-19). Could move the 2020 entries to 2017; abstract body not retrievable.",
+  "Visceral hypersensitivity models with no track, neither compared with patients: YH12852 'reduced visceral hypersensitivity' in preclinical studies (Lee 2021 citing Jeong 2018); ATI-7505 in a rodent model of colonic hypersensitivity, DDW 2009, doi:10.1016/S0016-5085(09)60141-4.",
+  "Not searched (WebSearch budget exhausted, Firecrawl barred): press, congress or Korean reports of NCT02567578 and NCT00630370; the two trials have no registry results."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Is a congress abstract printed in a journal supplement (DOI, no PMID, no full paper) admissible as the model side of a comparison, and at which tier, or does it only date a track? It decides naronapride engagement: untested from 2004, or retro (partial) in 2006 against Camilleri 2007. If it only dates, which untested_reason fits a model public as an abstract alone?",
+  "Dose and safety retrodiction when the animals were run before the first human trial but the model's stated prediction (the 0.05-7.1 mg range, the monkey telemetry) first became public after the same drug's human results were shown at a congress (UEG Week 2017 against Lee 2020): same or retro?",
+  "Safety when no patient of the tile's disease was measured: may a predicted absence of harm be imported from another disease's patients, and do healthy volunteers count? The draft scores YH12852 same on healthy volunteers plus constipation patients but leaves naronapride untested on a healthy-volunteer thorough QT study."
+ ]
+}

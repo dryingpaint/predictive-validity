@@ -1,0 +1,181 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/gastroesophageal-reflux-disease-htr4-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote is in Tack 2015 introduction (PMC4681320 full text). Opener; animal data unpublished, 2007 is a proxy year as the draft says."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Same sentence, PMID 25530111 epub 2014-12-21. Retro by the target rule holds. Both sides are 'unpublished data', so low confidence is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in PMID 27010235 abstract (print April 2016, no epub date). Contra rests on gastroparesis-symptom patients; see rule question. EudraCT results posting date not checkable (register returned nothing)."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in PMID 19717010 abstract (epub 2009-04-01). PubMed holds one record for PF-00885706; no human motility data found. Web search unavailable."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Opener. Quote in Tack 2015; no animal dose figure is public."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "rule": "CHECKER_BRIEF 3: a retrodiction scored `same` (should be `retro`); for dose and safety the same drug's own earlier patient result makes it one. DRAFTER_BRIEF: post-dating alone makes it one.",
+   "note": "Quote verbatim in Tack 2015 discussion. The animal-derived dose was first public 2014-12-21, after revexepride's own patient results (NCT01370863 posted 2013-06-07; NCT01472939 with patient PK 2014-04-15). within_2x has no numbers behind it.",
+   "proposed_status": "retro",
+   "proposed_year": 2014,
+   "adjudicated_status": "retro",
+   "adjudication_note": "DRAFTER_BRIEF retrodiction rule: the animal dose was first public 2014-12-21, after revexepride's own patient results (registry 2013-06-07, patient PK 2014-04-15); post-dating alone decides. Open: whether those earlier results must carry the compared quantity."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in Komada 2009 abstract. Abstract states a dog minimum effective dose and PK/PD correlation, no human target; full text not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Opener. Both GERD trial papers cite animal and healthy-volunteer gastric emptying as rationale (Shaheen adds 'Shire, unpublished data'); no reflux model cited."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in Shaheen 2015 (PMC5024018). Registry primary matches; results posted 2014-04-15, epub 2015-02-19. Retrodiction scored contra is consistent. NCT01370863 ended early (recruitment, variability), fairly left unscored."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "ClinicalTrials.gov: NCT00730665 terminated, sponsor hold for operational reasons, 81 enrolled, no results, no linked paper. No press release or filing search was possible (web search budget exhausted)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in Shaheen 2015 discussion. Untested stands for the unnamed sponsor toxicology, but a published cardiac model for this drug exists and has no track (see missing)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in Komada 2009 abstract. It is an in-vitro binding panel (hERG), not the dog system the model_id names. Patient safety unreported, so untested stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "DOI resolves to PMID 16501067 (epub 2006-02-24); quote verbatim in abstract. Opener, untested stands: no human study measured stomach contractility. Pairing with gastric emptying instead is the open engagement rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "DOI resolves to PMID 16331294; quote verbatim in abstract. PubMed gives no epub date; entry date 2005-12-07 supports 2005. Opener before any revexepride patient data, untested stands."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2014,
+   "rule": "CHECKER_BRIEF 3: a `year` later than the earliest public date. DRAFTER_BRIEF 6: a paired comparison is dated at the later of its two sides, at the earliest public date.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote and heart-rate figures verbatim in Shaheen 2015 (PMC5024018); model side abstract only (PMID 19154432, epub 2009-01-13). Not retro: pig data predate patient results. Status same holds; patient heart rate was already public in Tack 2015 (epub 2014-12-21).",
+   "adjudicated_status": "same",
+   "adjudication_note": "DRAFTER_BRIEF rule 6: dated at the earliest public patient side. Tack (online 2014-12-21) already gave patient heart rate, the pig atria's own readout; year 2014. Status same undisputed; pig data predate patient results."
+  }
+ ],
+ "missing": [
+  "Pig stomach and pig left atrium in vitro, run with revexepride under its code names (M0003, R149402; PubChem lists both as synonyms): De Maeyer 2006, https://doi.org/10.1124/jpet.106.101329 (gastric versus cardiac 5-HT4 responses), and De Maeyer 2009, https://doi.org/10.1111/j.1476-5381.2008.00007.x (M0003 gives only very weak atrial responses; authors conclude it 'emphasizes the cardiac safety of this class'). A prospective ex_vivo safety track for revexepride: patients' ECGs raised no cardiac concern in Shaheen 2015, though heart rate one hour after dosing rose with dose (+5.5 bpm at 2.0 mg against -1.5 on placebo). Abstracts only read.",
+  "The same pig gastric cholinergic preparation is a published model of revexepride's prokinetic action from 2006, so the draft's statement that revexepride's model data were first public in December 2014 holds only for the in-vivo gastric emptying studies.",
+  "Not searched (web search budget exhausted, Firecrawl barred): congress abstracts for revexepride's healthy-volunteer gastric emptying study, the EU register results date for EudraCT 2007-004997-23, and any Pfizer or Shire release on PF-00885706 or revexepride being dropped."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose: animal work done before the clinic but first made public (one sentence, December 2014) after the same drug's patient results were on the registry. Is it a retrodiction when the quantity compared (the healthy-volunteer dose-response) was first public in that same paper and the earlier postings gave only reflux outcomes and patient PK?",
+  "Engagement: the readout moved in healthy volunteers (asserted, unpublished) and did not move in a published placebo-controlled trial in another disease's patients at the same doses. Is the track contra, or same with source_calls_it partial; and can another disease's patients set an engagement status?",
+  "Efficacy: the model relied on measured a mechanism (gastric emptying in animals), never reflux or regurgitation, and no reflux trial measured emptying. Is a missed symptom primary a contra for that model or untested (not_measured), given that the trial paper attributes the miss partly to functional-heartburn patients and the symptom instrument?",
+  "Safety (pig atria, added track): the model measured atrial force and rate, not QT, yet the trial's 'no cardiac concerns' rests mostly on QT and rhythm readings. Does the paired `same` date from the first public patient heart rate (Tack, December 2014: +2.3 against +1.4 beats/min at day 29, 67 patients, trial stopped early) or from the ECG statement (Shaheen, February 2015)?"
+ ]
+}

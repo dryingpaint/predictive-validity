@@ -1,0 +1,26 @@
+{
+ "tile": "dry-eye-syndrome-nr3c1-agonists",
+ "searched": [
+  "Draft, check file (missing list) and tile spec in drafts/tiles_two.json",
+  "sources/manifest.csv for mapracorat, AL-38583, dry eye NR3C1 rows: no FDA/EMA review exists (no NDA/BLA)",
+  "PubMed: mapracorat OR BOL-303242-X OR ZK-245186 (17 papers, titles read; abstracts of PMID 20011631 and 20824100 read)",
+  "PubMed: cilomilast AND (dry eye OR ocular OR conjunctivitis) (PMID 22577075 abstract read)",
+  "PMC full text: mapracorat AND \"dry eye\" AND (desiccating OR scopolamine OR mouse model); mapracorat AND \"dry eye\" AND trial AND (predict* OR translat*): reviews only, no model-to-patient comparison",
+  "PMC full text: \"AL-38583\" (one hit, PMC8539950)",
+  "ClinicalTrials.gov API: all trials of mapracorat / BOL-303242-X / ZK-245186 (14) and of AL-38583 (3: NCT00893139, NCT01001091, NCT00881673)",
+  "PubChem and NCATS GSRS synonym lists for cilomilast and name lookups for AL-38583",
+  "SEC EDGAR: Alcon Inc. Form 20-F for fiscal 2008, 2009 and 2010 searched for AL-38583, cilomilast, PDE4, glucocorticoid receptor",
+  "WebSearch: refused (session budget used up); Europe PMC search: 503; Firecrawl barred"
+ ],
+ "added_models": [],
+ "considered_not_added": [
+  "Primary human ocular cells (corneal epithelial cells, conjunctival fibroblasts and others) challenged with LPS or IL-1beta, cytokine release (Zhang 2009, PMID 20011631, Mol Vis, epub 2009-12-08): a different system from the draft's hyperosmolar-stress assay (different stimulus), a general ocular inflammation assay not specific to dry eye; no patient comparison exists because NCT01163643 posted no cytokine readout.",
+  "Human conjunctival fibroblasts and epithelial cells under allergic stimuli (PMID 23878502), eosinophil assays (PMID 22194647, 24959069), RelB and MKP-1 mechanism assays (PMID 25245083, 22898817): allergic-conjunctivitis or mechanism systems, no dry eye patient comparison.",
+  "Rabbit paracentesis model of ocular inflammation (Shafiee 2011, same paper as the draft's atropine rabbits): bears on post-cataract inflammation, not dry eye.",
+  "Mouse desiccating-stress dry eye dosed with classical corticosteroids (for example dexamethasone as comparator in Sadrai 2012, PMID 22577075): never run with a member drug and no source ties it to mapracorat's dry eye program; pairing it with NCT01163643 would be the adder's own comparison across drugs, so not added.",
+  "Cross-indication tracks (mapracorat post-cataract inflammation Phase 2/3 NCT00905450, NCT01230125, NCT01298752, NCT01591161, NCT01591655; allergic conjunctivitis NCT01289431; atopic dermatitis trials): no citable source ties the dry eye program to those data, so not added under the standing cross-indication rule.",
+  "Rodent skin models and thymus/skin-atrophy safety models for ZK 245186 (Schaecke 2009, PMID 19422381) and dog skin model (PMID 27425245): dermatology systems, no dry eye patient comparison.",
+  "AL-38583 models: no preclinical paper under this code in PubMed or PMC; NCT00893139 has no posted results. See the report on the code's identity (Alcon's Form 20-F for 2009 describes its 2009 dry eye entrant as cilomilast, a PDE4 inhibitor).",
+  "In-silico / QSP dose models, human genetics, patient-derived cells, human challenge models for this class in dry eye: none found."
+ ]
+}

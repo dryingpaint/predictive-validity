@@ -1,0 +1,206 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/major-depressive-disorder-grin2b-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Garner 2015 full text (PMC4777252) holds the quote. Human occupancy there is modelled from plasma, never measured; untested/not_measured stands. 2004 is a proxy year."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote found in Garner 2015 full text (subscript formatting only differs). Opener; the 400 nM target is derived from human temporal cortex Ki and human unbound fraction, with animal occupancy as the check."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 1 (a stated comparison puts model and patient results side by side); dose target scores on the model system that stated it; dose retrodiction by the same drug's earlier patient result",
+   "note": "Addy abstract (PMID 19491335, epub 2 June 2009) holds the quote and names a 400 nM target, not its source. comparison_stated true is not shown by the abstract; as a pairing with Garner 2015 it dates 2015 and is retro."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Maeng abstract (PMID 17643398, epub 23 July 2007) holds the quote; precedes Preskorn 2008. Sibling drug, product_in_model false is right. Earlier forced swim use of the class not searched (search budget spent)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ibrahim 2012 full text holds the quote; registry results posted 2011-04-07, primary MADRS -2.04, P=.272, 5 enrolled. Paper says findings support preclinical work (Li 2010, Maeng 2008). Both patient_trials quotes found in the S-1 and 2016 release."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry: terminated, 8 enrolled, no results; whyStopped matches the quote. Evotec's release of 18 May 2011 calls it voluntary (recruitment, toxicology profile, dosing) and names no hold; the note should say so. Primary was safety, not efficacy."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lei abstract (PMID 32147667, epub 8 March 2020) holds the quote and calls the drug 'in phase II'. Post-dates three failed trials; a retrodiction that did not reproduce them is contra."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote found in Garner 2015 full text (subscript formatting only). Rats: transient dose-dependent pressure rise at 0.3-1 mg/kg. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2015,
+   "rule": "Safety: where this disease's patients were measured, their result sets the status; a retrodiction that did not reproduce the patient results public before it is contra",
+   "note": "Addy quote verbatim in abstract. But depressed patients were measured before the rat data were public: no pressure change in Ibrahim 2012 (n=5) or Clin301-201 at 8 mg (n=137, S-1). The rise it reproduces is Parkinson's patients' and volunteers'.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Safety rule: where this disease's patients were measured, their result sets the status. Depressed patients showed no pressure change (2012, 2015) before the rat data; a retrodiction not reproducing them is contra. Year 2015 stands. Open: whether healthy volunteers count."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2016,
+   "rule": "contra: a failed model stays failed on its track; a later entry turns it back only on a tier 1-4 source with patient_signal_reversed",
+   "note": "Quote verbatim in the 29 Nov 2016 release; no rates or placebo comparison. On its own a match, but if entry 2 is contra this tier 5 source cannot turn the track back. Conditional on entry 2's adjudication.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Contra rule: a failed model stays failed on its track; only a tier 1-4 source with patient_signal_reversed turns it back. This is tier 5, no rates. Year 2016 stands. Open: can a harm appearing at higher dose move it."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote found in Garner 2015 full text (subscript formatting only). Vacuolation has no readout in living patients; no_prediction is defensible. See rule question on scoring 'no neurotoxicity' against absent dissociative effects."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry whyStopped matches the quote. The hold appears only there; Evotec's 18 May 2011 release cites 'the need to sharpen the toxicology profile' and a possible altered dosage scheme. No EVT-101 toxicology found public; untested/unpublished stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Fernandes abstract (PMID 26325093, epub 29 Aug 2015) holds the quote. No human EVT-101 occupancy or channel-binding measurement found, so untested stands. Abstract gives no EVT-101 route; in vivo MK-801 binding may fit no_prediction better than not_measured.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2010 full text (PMC3116441, print 20 Aug 2010) holds the quote; its reference 13 is Preskorn 2008. Ro 25-6981 active in novelty-suppressed feeding, after traxoprodil's positive trial (Dec 2008): retrodiction that reproduced it, retro, 2010.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ibrahim 2012 full text (PMC3438886) holds the quote and says its findings support preclinical work, citing Li 2010 (ref 13). Li 2010 preceded the 2011-04-07 registry posting, so prospective; primary MADRS missed, contra, as on entry 2.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Li 2011 abstract (PMID 21292242, epub 3 Feb 2011) holds the quote. Public after Preskorn 2008 and before the rislenemdaz registry results (7 Apr 2011); reproduces traxoprodil's positive result with a sibling drug: retro, 2011.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Ibrahim 2012 full text; its reference list does not include Li 2011, so a pairing is right. Model epub 3 Feb 2011 precedes the 7 Apr 2011 results posting: prospective, primary missed, contra, 2011.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Skolnick abstract (PMID 25858023, epub 10 Apr 2015) holds the quote. Ro 25-6981 active in both mouse tests after rislenemdaz's pilot missed its primary: retrodiction that did not reproduce it, contra, as on entry 4. Authors blame clinical dosing; see rule questions.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Evotec press release, 18 May 2011 (https://www.evotec.com/news/phase-ii-study-with-nr2b-sub-type-selective-nmda-antagonist-in-treatment-resistant-depression-voluntarily-terminated): EVT-101 Phase 2 voluntarily terminated for recruitment difficulty, with 'the need to sharpen the toxicology profile' and 'a potential requirement for an altered dosage scheme'; it names no FDA hold. The draft's EVT-101 notes rest on the registry's whyStopped alone.",
+  "Li 2010 (https://doi.org/10.1126/science.1190287): Ro25-6981 in rat forced swim, learned helplessness and novelty-suppressed feeding; Ibrahim 2012 cites it with Maeng 2008 as the preclinical work its findings support. Same forced swim system, so no new track, but it is half of the stated comparison and is not named.",
+  "Rislenemdaz's own rat forced swim test (Cerecor, run 2014, public in the S-1 of 12 June 2015 and Garner 2015, ED50 0.3-0.7 mg/kg): the draft gives it no entry. Clin301-203 (primary missed, release of 29 Nov 2016) is its first prospective test with product_in_model true and is not shown as a dated entry on the forced swim track.",
+  "Clin301-201 blood pressure in 137 depressed patients at 8 mg (S-1, 12 June 2015: 'There was no detectable pattern of blood pressure increase either at pre-dose clinic measurements or transiently after dosing.'): this disease's own patient safety result, used in the draft only inside a confidence_note.",
+  "Not searched, web search budget exhausted after one query: any EVT-101 preclinical depression or toxicology model, earlier forced swim work with GluN2B-preferring drugs (eliprodil, ifenprodil, traxoprodil), a Cerecor 10-K giving blood pressure rates for Clin301-203, and the 2015 Clin301-201 poster.",
+  "Models check: PubMed and Europe PMC searches for tail suspension, novelty-suppressed feeding or chronic stress studies with Ro 25-6981 earlier than the added tracks' first-use years (2010, 2011, 2015) returned empty responses and were not retried; the first-use years are unchecked. No further model system found."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose: a trial paper names a target concentration and says it was exceeded, but the model derivation was first public six years later (Garner 2015). Is that a stated comparison dated at the trial paper (same, 2009), or a pairing dated 2015 and so a retrodiction (retro)? The draft dates the rat telemetry from the same 2015 paper the second way.",
+  "Dose: the 400 nM target comes from human temporal cortex binding affinity and human plasma protein binding, with rat, dog and rhesus occupancy confirming the method. Is the animal occupancy system the model that stated the target, or is this an in-vitro human target with no animal track?",
+  "Safety: this disease's patients showed no blood pressure change at 4-8 mg (n=5 paper, n=137 SEC filing) while healthy volunteers on ambulatory monitoring and Parkinson's patients showed a rise at the same doses. Do healthy volunteers count with the disease's patients for a safety retrodiction (retro, partial), or do the disease's patients alone decide (contra)?",
+  "Safety: after a contra at the low dose, the predicted harm appears in this disease's patients at a higher dose (12-20 mg, tier 5, no rates). patient_signal_reversed describes a patient signal fading, not one appearing; does the track stay contra, and does a tier 5 source ever move it?",
+  "Efficacy: a pilot stopped at 5 of 21 planned patients missed its primary while the paper calls its secondary results a match with the rodent work. Is an underpowered, early-stopped trial a contra on its primary, or unsettled until the first adequately sized trial (here 2015)?",
+  "Safety: a rat study finding no Olney lesions is a 'no neurotoxicity' statement. Is the absence of dissociative or psychotomimetic effects in patients its human counterpart (same), or is there none (untested, no_prediction)?",
+  "A registry whyStopped field and the sponsor's press release give different reasons for a termination (FDA hold versus voluntary, recruitment). Which does the note follow, and is a registry record without results tier 3?",
+  "Efficacy (models check): a model paper run after a failed trial shows a sibling drug active and attributes the clinical failure to insufficient dosing (Skolnick 2015). The untested rule for unmodelled conditions names the trial source in a pairing; does a model source's own stated attribution leave the retrodiction contra, or make it untested?",
+  "Efficacy (models check): novelty-suppressed feeding was split from forced swim as a separate readout of the same paper (Li 2010), while tail suspension and tetrabenazine-induced ptosis from one paper (Skolnick 2015) share one model_id. Is each behavioural readout its own system, or each paper's battery one?"
+ ]
+}

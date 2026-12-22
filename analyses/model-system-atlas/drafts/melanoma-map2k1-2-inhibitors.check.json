@@ -1,0 +1,313 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/melanoma-map2k1-2-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in bundle PharmR (NDA 204114). Opener by proxy to NCT00687622 first posting 2008-06-02, confirmed on the registry."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dating: earliest public date; engagement retrodiction by any earlier patient result on the target",
+   "note": "Quote verbatim in Infante 2012 abstract; FDA ClinPharm confirms paired-biopsy pERK fall. Phase 1 was presented at ASCO 2010 and AACR-NCI-EORTC 2010; abstracts unread, so year and retrodiction flag are unchecked."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in bundle PharmR. It is the sponsor's 2012 re-analysis of cell-line data, as the draft says; target itself predates the trial."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; source itself compares with the preclinical target. Trough of 12 ng/mL is drafter arithmetic. ASCO 2010 abstract unread; year could be 2010."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Bundle ClinPharmR has the sentence with 'pre- clinical' broken across a line. Strengthening entry; status unchanged."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in bundle PharmR."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim; primary endpoint PFS; NCT01245062 results first posted 2013-03-15 as recorded; epub 2012-06-04. Member drug, BRAF V600E/K only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Liu 2023 abstract (2023-09-21). Post-dates NEMO and pimasertib trials, so retro holds. NCT numbers and results dates match the registry. Models not shown to be NRAS melanoma."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Gilmartin 2011 abstract (epub 2011-01-18). FDA PharmR describes the same panel (report UH2007/00097/00)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2011,
+   "rule": "Retrodiction: a model first public after a patient result on the same target is retro, never same; year is the later of the two sides",
+   "note": "Falchook 2012 states the melanoma data were presented at ASCO 2010 and ESMO 2010, before Gilmartin (Jan 2011). Full text also reports NRAS-mutant response 0% (n=11), so only the BRAF arm reproduced: partial.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: the phase 1 melanoma responses by BRAF status were public at ASCO and ESMO 2010, before the panel (Gilmartin, January 2011). The panel reproduced the BRAF arm only: retro with source_calls_it partial, year 2011."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Greger 2012 abstract (epub 2012-03-02). Filed report 2011N113694 confirmed in bundle ClinPharmR."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2012,
+   "rule": "Retrodiction: a model first public after a patient result on the same target is retro, never same",
+   "note": "Kim 2013 full text: presented at Perspectives in Melanoma (Sept 2011) and SMR (Nov 2011), before Greger (Mar 2012). Trial is NCT01037127 (results posted 2014-03-31); it had a futility bar (null RR 10%), unlike the note.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: the pretreated cohort's lack of response was presented in September 2011, before the clones (Greger, March 2012). The clones reproduced it: retro, never same, year 2012. The futility bar does not bear on a retro."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in bundle PharmR."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both quotes found (PharmR summary; CrossR 'No clear signs of ocular toxicity'). Rat and dog ophthalmoscopy unremarkable; eye was examined, so contra on silence is supported."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote in bundle review 210498 (line-break hyphen). Untested, 2010 hold. But untested_reason 'unpublished' is wrong: AACR April 2010 abstract 2515 (doi 10.1158/1538-7445.am10-2515) reported ARRY-162 xenograft pERK falls.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2010,
+   "rule": "Retrodiction rests on the model result's first public date; dating: earliest public date (congress abstract)",
+   "note": "Quote verbatim. Model was not first public in 2018: AACR 2010 abstract 2515 reports xenograft pERK falls, before the paired trametinib biopsies (2012). No binimetinib patient tumour pERK found, so untested (not_measured), the drafter's own fallback.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule counts any drug on the target: paired biopsies on selumetinib showed pERK falling in 2008 (Adjei, PMID 18390968), before the April 2010 abstract. Retro stands, dated 2010 not 2018; binimetinib's own patient pERK stays unmeasured."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle review 210498; Hs944T report RD-2012-50080 confirmed. Untested, 2010 hold. untested_reason 'unpublished' is wrong: AACR 2010 abstract 2515 reported ARRY-162 xenograft growth inhibition (HT29, COLO 205).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2013,
+   "rule": "Retrodiction rests on the model result's first public date; single-arm trial scored on its primary endpoint against the predicted direction",
+   "note": "Quote verbatim. Binimetinib xenograft data were public in April 2010 (AACR abstract 2515), before its phase 2 (epub 2013-02-13), NEMO and COLUMBUS, so not a retrodiction. Single-arm phase 2, 20% responses in each genotype: same, 2013.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Retrodiction rests on the model's first public date: the xenograft data were public in April 2010, before binimetinib's phase 2 (2013). First prospective test, single-arm rule: responses in both genotypes as predicted, so same, 2013."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Greger 2012 abstract, epub 2012-03-02; FDA sentence on additive xenograft inhibition found in bundle. Sponsor reports are 2011, and ASCO 2011 abstract CRA8503 already states the preclinical combination result, so 2011 is defensible.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "Efficacy: a model first public after a patient result on the same target and action is a retrodiction, scored retro, never same",
+   "note": "Trial quotes verbatim (abstract); results posted 2013-11-21. ASCO 2011 abstract CRA8503 (June 2011) reported the combination in patients, 13 of 16 responding, before Greger (March 2012). Model post-dates a patient result: retro. Randomised part was then unreported.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: the model (March 2012) post-dates the uncontrolled ASCO 2011 responses of the same trial but precedes its randomised part (September 2012). Is that part the 'first prospective prediction afterwards' (same), or is the trial already known (retro)?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and primary endpoint verbatim in Long 2014 abstract; NCT01584648 results posted 2014-08-15, year 2014 holds. If entry 11 becomes retro, this is the first prospective test and 'strengthens' should be dropped.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2008,
+   "rule": "Dating: a track opens at its own drug's first use in the model; year no later than the earliest date",
+   "note": "Quote verbatim. Status holds. Year proxy is late: the 28-day studies supported the first trials, and ARRY-438162 was already in a rheumatoid arthritis trial posted 2008-04-02 (NCT00650767), before the cancer phase 1.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dating rule 6: untested is agreed. A track opens at its drug's first use; NCT00650767 (ARRY-438162, rheumatoid arthritis) was first posted 2008-04-02, confirmed on the registry, so the opener is 2008."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote, skin and QTc sentences, both 'Ophthalmoscopy No remarkable findings' rows and the 60 to 45 mg cut all found in bundle. Contra holds either way; by public date (2018, after binimetinib's own eye toxicity) retrodiction should be true.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle PharmR 204114; study 2011N128277_00 listed as a 3-week mouse investigative study. Untested opener, 2011 proxy from the report number, holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim, with '3- to 7-fold higher than the clinical exposure'. Study run to characterise toxicity already seen in patients: retro, 2013 (review; METRIC results posted 2013-03-15) hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Study UH2007/00108/00 found; the review gives its report date as June 18, 2006, a year before the report-number proxy. Contractile force fell at 10 and 30 µM only. Untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; FDA pairs it with clinical LVEF decrease. Study run before patients (report 2006), so same holds on run date. First public 2013, after trametinib's own LVEF findings: retro if the public date governs (open rule question 2).",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Binimetinib has no track, and the draft says its review is not in the bundle. It is: sources/210498/210498Orig1s000MultidisciplineR.txt (manifest context 'melanoma / MAP2K1/2 inhibitors', https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210498Orig1s000MultidisciplineR.pdf). It gives A375 (BRAF) and Hs944T (NRAS) xenograft growth suppression and pERK data, to be compared with COLUMBUS (NCT01909453, with encorafenib, primary PFS, results posted 2021-07-12) and NEMO (NCT01763164).",
+  "Binimetinib safety: the same review says the rat's major target organ was skin, 'consistent with the severe dermatologic reactions reported clinically', and rat ophthalmoscopy had 'No remarkable findings', against retinopathy and retinal vein occlusion in patients.",
+  "Trametinib with dabrafenib: bundle PharmR (NDA 204114) lists A375P F11s xenograft combination reports 2011N120928 and 2012N132871, and Greger 2012 says the combination overcomes resistance. No track compares these with the combination trials (COMBI-d, COMBI-v), which the rules score with combination_with set.",
+  "NRAS arm of the genotype panel: Falchook 2012 full text (PMC4109286) reports 0 responses in 11 BRAF-wild-type NRAS-mutant patients against 20% in NRAS-wild-type, where the panel predicted RAS-mutant sensitivity. The draft calls this arm unreported.",
+  "Cardiac: bundle PharmR summary pairs reduced contractile force in the rabbit ventricular wedge and reduced ventricular performance in mice with the LVEF decrease seen in patients; mentioned in confidence_note only.",
+  "Kim 2013 cites Atefi 2011 (PLoS One, cross-resistance of BRAF-inhibitor-resistant melanoma lines to MEK inhibitors) as the preclinical model its cohort A corroborates; an earlier system than Greger 2012. I did not open it.",
+  "Pimasertib: no model source searched successfully (Europe PMC refused the queries); not checked.",
+  "[models check] Binimetinib's xenograft data were public long before the 2018 review: AACR 2010 abstract 2515, 'Preclinical Development of ARRY-162' (doi 10.1158/1538-7445.am10-2515, April 2010; BRAF-mutant HT29 and COLO 205 xenograft growth inhibition, pERK decreased in tumours), and EORTC-NCI-AACR 2010 abstract 162 (doi 10.1016/S1359-6349(10)71867-X, not opened). The binimetinib tracks should date the model from these.",
+  "[models check] Dabrafenib plus trametinib in patients was first public at ASCO 2011 (abstract CRA8503, doi 10.1200/jco.2011.29.18_suppl.cra8503: 16 evaluable, 13 partial responses), before Greger 2012. Earlier BRAF-plus-MEK combination models with non-member drugs (PLX4720 with selumetinib, 2009-2010 papers) were not opened and have no track."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A later-in-class drug whose own model data became public after earlier MEK inhibitors' patient pERK results and after its own phase 1 congress report (ASCO 2010): is a retro entry required at the model's public date (2011), and can the same phase 1's 2012 paper still count as the 'first prospective prediction afterwards'?",
+  "The draft opens tracks in 2008 by proxy (internal report numbers, IND) but the model was first public in 2011. Does the retrodiction test use the proxy date at which the model existed or the public date?",
+  "A partly held patient-level prediction (BRAF-mutant patients responded more; NRAS-mutant patients did not, not significant, n=11): same with partial, or contra?",
+  "A single-arm cohort that did have a futility bar, where the model predicted no response and none was seen: the single-arm rule covers only trials with no bar set in advance.",
+  "model_kind has no value for a purely in-vitro cell-line system: the draft codes the genotype panel 'animal' and the resistant clones 'ex_vivo'.",
+  "[models check] The combination model (Greger, March 2012) post-dates an uncontrolled patient result on the combination (ASCO, June 2011), whose own background sentence states the preclinical result. Is the later randomised comparison against dabrafenib alone (September 2012) the 'first prospective prediction afterwards', scored same after a retro entry, or is the phase 3 the first?",
+  "[models check] Binimetinib's models (public April 2010) post-date patient results of non-member MEK inhibitors (selumetinib, PD-0325901; not opened here). The tile scores trametinib prospectively despite them; if they count, the binimetinib engagement and efficacy entries are retrodictions dated 2010, not 2018."
+ ]
+}

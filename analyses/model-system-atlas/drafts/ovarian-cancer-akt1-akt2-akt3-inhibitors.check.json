@@ -1,0 +1,208 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/ovarian-cancer-akt1-akt2-akt3-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Dumble 2014 full text (PMC4076210): quote verbatim, BT474 in SCID mice confirmed. No on-treatment patient pathway readout found in either trial abstract. Untested stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yang 2004 abstract quote verbatim. Garrett full text: IHC fall 'too small to draw firm conclusions', western blot no difference. Table 3 does list one ovarian patient (35 mg/m2, 2+ to 1+), which the draft missed."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Dumble states no human target, so untested_reason reads better as no_prediction than not_measured. Patient PK exists (Spencer 2014, haematological cancers; abstract only) and was not set against 3 µM."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Behrens 1986 abstract quote verbatim. NCT01690468 terminated, no results (registry checked). Infusion trials in cervix and breast (Garrett Table 1) not checked for drug levels; see rule question on other-disease PK."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Dumble full text; SKOV3 in athymic nude mice confirmed. Opener year 2012 is a proxy; publication was June 2014."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2016,
+   "rule": "Evidence rule 6: year is the earliest public date, including a congress abstract",
+   "note": "Quote verbatim in abstract; registry posting 2018-04-02 confirmed. An ASCO abstract of this trial is dated 2016-05-20 (doi:10.1200/JCO.2016.34.15_suppl.2551); its body could not be opened (sign-in), so that it reported the Part II response rate is inferred.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status undisputed: same (single-arm rule). Rule 6: ASCO abstract of 2016-05-20, body read, gives ORR 32.1% in the platinum-resistant cohort, so year 2016; draft year and source changed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; PFS 4.3 vs 4.1 months, registry results 2026-10-19 confirmed. Primary completion 2023-10-31; a 2024 sponsor announcement could not be searched for, so 2025 is unverified as earliest.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Status undisputed: contra. Year-only correction under rule 6: same PROFECTA-II topline release of 2024-01-28 as efficacy 11, so draft year 2025 changed to 2024."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (Dumble abstract and text). Herzog abstract reports only a phospho-AKT IHC subgroup, HR 0.4 (0.12-1.00), called exploratory. Untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Registry: NCT01690468 terminated ('change in strategic focus'), 15 enrolled, no results. A sponsor report was not searchable. 'unsettled' may fit better than not_measured."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Garrett: no single-agent activity in mixed solid tumours; at least one ovarian patient was enrolled (Table 3), contrary to the draft's note. One patient does not make it this disease's data."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Dumble full text; glucose 'minimally affected' after 100 mg/kg also confirmed."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2016,
+   "rule": "Evidence rule 6: year is the earliest public date, including a congress abstract",
+   "note": "Quote verbatim in abstract. Contra kept: rash DLTs rose with afuresertib dose. Year likely 2016, the ASCO abstract of the same trial (doi:10.1200/JCO.2016.34.15_suppl.2551); its body was not readable, so that it reported the rash is inferred.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Status undisputed: contra. Rule 6: ASCO abstract of 2016-05-20, body read, reports the three grade 3 rash DLTs, so year 2016; draft changed. Combination-trial safety rule question stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Stronach 2011 abstract (PMID 22131882): quote verbatim. Proxy opener, afuresertib never run in these lines. Model post-dates triciribine's 2010 solid-tumour result; retrodiction falls under the open cross-disease rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2016,
+   "rule": "Evidence rule 6: year is the earliest public date, including a congress abstract or sponsor press release",
+   "note": "ASCO 2016 abstract body read (OpenAlex copy, dated 2016-05-20): ORR 32.1% (15.9-52.4), CA125 52.0%, and it names AKT/DNA-PK platinum re-sensitisation in ovarian lines as the basis. Same stands; year 2016.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status undisputed: same (single-arm rule). Rule 6: same ASCO 2016 abstract, body read, so year 2016; draft year and source changed. Kept as a pairing (rule 1)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Stronach abstract; API-2 is triciribine. NCT01690468 terminated without posted results per the earlier registry check. A Prescient report could not be searched for (search budget exhausted). Untested, unsettled, stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Mabuchi 2002 abstract (PMID 12087097, epub 2002-06-26): quote verbatim. No class drug, proxy opener. Herzog 2025 lists it as reference 16 (Europe PMC). Predates any AKT-inhibitor patient result, so prospective.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2024,
+   "rule": "Evidence rule 6: year is the earliest public date, including a congress abstract or sponsor press release",
+   "note": "Herzog quote verbatim in abstract; PFS 4.3 vs 4.1 months, HR 0.7, P=0.139. Contra stands. Laekna's topline release of 28 Jan 2024 reported the missed primary endpoint (Fierce Biotech, published 2024-01-29, archived that day). Year 2024.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Status undisputed: contra, primary PFS endpoint missed. Rule 6: Laekna topline release of 2024-01-28 (Fierce Biotech, 2024-01-29), so year 2024; paper stays the source."
+  }
+ ],
+ "missing": [
+  "Congress abstract of NCT01653912: Blagden et al., J Clin Oncol 2016;34(15_suppl):2551, dated 2016-05-20, 'Phase I/II dose-escalation and expansion study of afuresertib + carboplatin and paclitaxel in recurrent ovarian cancer' (doi:10.1200/JCO.2016.34.15_suppl.2551). Title and date confirmed through the DOI record; abstract body not read.",
+  "Model with no track: the platinum-resensitisation models the trial itself names as its basis. Blagden 2019 abstract (doi:10.1158/1078-0432.CCR-18-2277): 'Preclinically, AKT kinase inhibition restores drug sensitivity in platinum-resistant tumors.' The afuresertib plus carboplatin and paclitaxel trial tested that prediction directly; the draft scores it on the single-agent SKOV3 xenograft instead. The underlying model paper was not identified.",
+  "Patient exposure for the dose cell: Spencer 2014, Blood (doi:10.1182/blood-2014-03-559963, epub 2014-07-29), first-in-human afuresertib in haematological cancers: MTD 125 mg/day (liver-test DLTs at 150 mg), dose-proportional Cmax and AUC, half-life about 1.7 days. Abstract only; the Cmax value to set against 1500 ng/mL was not obtained.",
+  "Garrett 2011 Table 3 (PMC4612514) lists an ovarian cancer patient at 35 mg/m2 with tumour p-AKT 2+ before and 1+ on treatment; the draft says no ovarian case is identified.",
+  "Not found, not searchable in this run (web search budget exhausted): the first public date of the PROFECTA-II result (primary completion 2023-10-31; Herzog 2025 is the earliest verified), and any Prescient Therapeutics report of NCT01690468.",
+  "Patient-derived ovarian organoids (Reichenbach 2025, doi:10.1016/j.isci.2025.113999): abstract confirms afuresertib sensitivity by KRT17 level in organoids only, no comparison with patients' responses; the draft's decision not to enter it holds.",
+  "ASCO 2016 abstract of NCT01653912 now read (doi:10.1200/JCO.2016.34.15_suppl.2551, 2016-05-20; text from the OpenAlex record): Phase II ORR 32.1% (95% CI 15.9-52.4) in the platinum-resistant cohort, median PFS 7.1 months, CA125 ORR 52.0%; DLTs of grade 3 rash, one at 125 mg and two at 150 mg, MTD 125 mg. This settles the two pending year corrections (efficacy 2 and safety 2, 2018 to 2016) and moves efficacy 8 with them. The abstract states the preclinical basis itself ('intra-nuclear activation of AKT by DNA-dependent protein kinase inhibits cisplatin-mediated DNA damage in OC cell lines, which is reversible through AKT inhibition'), so the paired-line comparison is stated by the trial source, not only a pairing.",
+  "PROFECTA-II first public date found: Laekna topline release of 2024-01-28, reported by Fierce Biotech on 2024-01-29 (https://www.fiercebiotech.com/biotech/after-gsk-and-novartis-hand-offs-laeknas-drug-fails-ovarian-cancer-trial; Wayback snapshot 20240129234923): primary PFS endpoint missed, HR 0.744 (95% CI 0.502-1.102). Efficacy 3 (SKOV3 track, entered 2025) should move to 2024 with efficacy 11. The release itself was not opened; the year rests on the news article's publication date.",
+  "Still not searched (web search budget exhausted): any Prescient Therapeutics report of NCT01690468 (triciribine/PTX-200 with carboplatin in platinum-resistant ovarian cancer). If interim responses were announced, efficacy 9 would be scoreable rather than unsettled."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy retrodiction across diseases: the SKOV3 afuresertib result (public 2014, proxy 2012) post-dates Garrett 2010, where triciribine showed no single-agent activity in AKT-activated mixed solid tumours (one ovarian patient). The retrodiction rule names the target, not the disease; the efficacy rule counts this disease's patients only. Is the SKOV3 track a retrodiction? The draft says yes for engagement and no for efficacy.",
+  "Safety from a combination trial: the mice had afuresertib alone, the patients had it with carboplatin and paclitaxel. The combination exception is written for efficacy only. Is a dose-limiting harm that tracks the member drug's dose scoreable (contra), or is the triplet a regimen the model never ran (untested)?",
+  "Dose is a claim about the drug, and healthy-volunteer PK counts. Does patient PK from another disease (Spencer 2014 for afuresertib; the 1980s triciribine infusion trials in cervix and breast) score the dose track of an ovarian tile, or only ovarian patients?",
+  "A mouse exposure-response observation with no stated human target (3 µM for 61% phospho-PRAS40 inhibition): is that no_prediction or a checkable target that is not_measured?",
+  "Engagement where the trial authors call the fall preliminary (IHC fell at the top two doses, western blot unchanged, conclusion 'suggest that treatment inhibits tumor p-AKT'): same with source_calls_it partial, or untested (unsettled)?",
+  "Triciribine's 1986 ovarian models were run when the drug was regarded as a nucleoside analogue, before it was identified as an AKT inhibitor (2004). Do they belong on an AKT-inhibitor tile's tracks?"
+ ]
+}

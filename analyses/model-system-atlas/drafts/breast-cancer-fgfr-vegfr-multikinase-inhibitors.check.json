@@ -1,0 +1,227 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/breast-cancer-fgfr-vegfr-multikinase-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 20460524 is Dey 2010 (epub 2010-05-11); quote verbatim in the abstract, the only text read. Opener, untested."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 21976540 (epub 2011-10-05), abstract only. One patient's paired biopsy. The 2008 ASCO abstract of this trial gave VEGF and DCE-MRI only, so 2011 holds. Sarker 2008 pERK result predates the model: see rule question 2."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 21212416 (epub 2011-01-06), quote verbatim in abstract. Soria 2014 full text refused (403) for me too; its abstract gives no pharmacodynamic result, so whether a patient DCE-MRI or biomarker readout exists stays unchecked."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract only. Dey 2010 abstract states no human exposure, regimen or margin; the 2010 trial-design abstract (TPS122) gives the 500 mg 5-on/2-off schedule with no model-derived target. Untested, no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract only. Bello 2011 gives active, tolerated mouse doses and no human target. Soria 2014 abstract confirms escalation 5 to 30 mg on toxicity, not a model target. Untested holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Dey 2010 abstract, quote verbatim. Opener, untested, 2010."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included, even when a later paper is the higher-tier source.",
+   "note": "Status holds, year does not. ASCO 2011 abstract 508 (doi:10.1200/jco.2011.29.15_suppl.508, issued 2011-05-20) reported the non-amplified groups: no partial responses, stable disease at 4 months in 29% and 11%.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6 (dating): status agreed; the non-amplified patient result was public at ASCO on 2011-05-20, so the entry's year is 2011, not 2013."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2013,
+   "rule": "What the model is: a model first public after a patient result on the same target is a retrodiction; post-dating alone makes it one (retrodiction: true).",
+   "note": "Status and year hold; retrodiction should be true. HBCx2 data first public 2013-05-08 (epub); the phase II patient result was public 2011-05-20 at ASCO. No earlier HBCx2 report found in Crossref.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Retrodiction rule: a retrodiction is scored retro or contra, so the flag sits on entry 4; this opener stays untested. Rule 5: untested_reason unsettled, the later fulvestrant trial stopped early."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2013,
+   "rule": "What the model is: a retrodiction that reproduced the human data is `retro`, never `same`; CHECKER_BRIEF 3, retrodiction scored `same`.",
+   "note": "ASCO 2011 abstract 508 (2011-05-20) reported 13% unconfirmed responses in FGFR1-amplified HR+ patients, two years before the xenograft data (2013-05-08). Retro, source_calls_it partial, retrodiction true. Year stays 2013, the later side.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: xenograft data first public 2013, after the ASCO 2011 patient result; reproduced it in part, so retro, never same. Draft entry fixed. Open: model claim made in the same abstract as the patient result."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bello 2011 abstract, quote verbatim. PMID 23270924 (epub 2012-12-27) confirms MDA-MB-231 and MX-1 breast xenografts; whether the 2011 panel held a breast line was not checked. Opener, untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2019,
+   "rule": "CHECKER_BRIEF 3: population_group must match the patients compared; efficacy is scored on the primary endpoint (here each cohort's pre-set response bar).",
+   "note": "The xenografts are not FGFR1-amplified and the entry is coded unselected, yet `same` rests on the amplified cohort. The two non-amplified cohorts missed their bars (0%, 15%). The draft scored dovitinib's matching case contra. Rule question 3.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "CHECKER_BRIEF 3, population match, and efficacy primary endpoint: the xenografts are not FGFR1-amplified and both non-amplified cohorts missed their pre-set bars. Open rule question 3: cohort-wise scoring versus the authors' reading."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract only: Dey 2010 abstract names no harm or tolerability claim. Musolino 2017 abstract calls adverse events mostly low grade; the grade 3 hypertension figures in confidence_note were not re-read."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bello 2011 abstract, quote verbatim: 'well-tolerated oral doses administered daily'. Opener, untested, 2011."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 31619444 (epub 2019-10-16), quote verbatim in abstract. No results report of FINESSE before 2019 found (2014 and 2015 abstracts are design only). The 2012 ESMO breast abstract (Dienstmann) could not be read for hypertension."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2011,
+   "rule": "What the model is: a model result first public after a patient result for the same target is a retrodiction; post-dating alone makes it one (retrodiction: true).",
+   "note": "Crossref abstract of SABCS P3-17-11 (2011-12-15) read in full; quote verbatim. Status and year hold; retrodiction should be true: the phase II result was public at ASCO 2011-05-20 (date confirmed, text not readable).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Retrodiction rule: post-dating holds (SABCS 2011-12 after ASCO 2011-05), but a retrodiction is scored retro or contra; entry 8 carries the flag. The opener stays untested without it, as lint requires."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Andre 2013 abstract. Not `same`: model (Dec 2011) post-dates ASCO May 2011. Retro versus contra turns on HBCx-3's FGFR1 status, which neither stage could read; non-amplified HR+ patients had 3%. ASCO abstract text unread.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2016,
+   "rule": "What the model is: a model result first public after a patient result for the same target is a retrodiction; post-dating alone makes it one (retrodiction: true).",
+   "note": "PMC5167242 full text: quote verbatim, Table 2 best T/C 24% and 20% against 41% at 5 mg/kg, published 2016-12-15. Status and year hold; retrodiction should be true: Soria 2014 breast responses were public first.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Retrodiction rule: post-dating holds (2016 after Soria 2014), but a retrodiction is scored retro or contra; entry 10 carries the flag. The opener stays untested without it, as lint requires."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC5167242 full text: quote verbatim in abstract; the paper cites 4 confirmed and 2 unconfirmed responses among 12 FGF-aberrant breast patients as its starting point. Retrodiction, retro, partial, 2016 hold. Models are lung, as the draft says.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 31619444 (epub 2019-10-16), quote verbatim in abstract; full text not read. Model 2016 precedes FINESSE, so prospective. Each cohort had a pre-set Simon bar; only the FGFR1-amplified one met it. Same, partial holds (15% non-amplified).",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Earliest public patient result for dovitinib in breast cancer: Andre et al., ASCO 2011 abstract 508, J Clin Oncol 29(15_suppl):508, doi:10.1200/jco.2011.29.15_suppl.508, issued 2011-05-20 (data cut January 2011; repeated at the ASCO Breast Cancer Symposium, doi:10.1200/jco.2011.29.27_suppl.289, 2011-09-20). It dates the non-amplified contra to 2011 and makes the HBCx2 track a retrodiction.",
+  "A member drug's own model with no track: Shi et al., SABCS 2011 poster P3-17-11, doi:10.1158/0008-5472.sabcs11-p3-17-11 (December 2011). Dovitinib 20 and 40 mg/kg in three patient-derived breast xenografts: regression in ER+ HBCx-3, strong inhibition in HER2+ HBCx-5, weaker in triple-negative HBCx-15. Public after the ASCO 2011 patient result, so a retrodiction.",
+  "Patient pharmacodynamic result that predates the Dey 2010 model: Sarker et al. 2008, doi:10.1158/1078-0432.CCR-07-1466, phase I in advanced solid tumours, phosphorylated ERK in blood cells modulated in 5 of 14 patients. Not in the draft; bears on whether the 4T1/67NR engagement track opens as a retrodiction.",
+  "Earliest breast cancer patient result for lucitanib: Dienstmann et al., ESMO 2012, 'Significant antitumor activity of E-3810 in patients with FGFR1 amplified breast cancer', doi:10.1016/s0923-7534(20)32898-2 (September 2012). Abstract text not retrievable; the draft cites only the 2014 paper of the same cohort."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "The HBCx2 track's model_id covers an animal xenograft and in-vitro cell lines. The ASCO 2011 abstract that first reported the patient result also states, without data, that dovitinib was active in FGFR1-amplified tumour cell lines. Are the cell lines a separate track, and is a model claim first public in the same document as the patient result a retrodiction or a stated prospective comparison?",
+  "For engagement, does a patient result on a different readout count as 'a patient result on the same target'? Sarker 2008 reported phosphorylated ERK changes in blood cells of dovitinib patients two years before Dey 2010 showed pFRS2 and ERK falls in mouse tumours. If it counts, the 4T1/67NR engagement track needs a 2010 `retro` entry before the 2011 `same`.",
+  "A single-arm trial with several biomarker cohorts, each with its own pre-set response bar, met the bar only in the biomarker-positive cohort, and the model is biomarker-negative. Is the model's track scored on the matching cohorts alone (contra), or on the trial as its authors call it (same, partial)? FINESSE and the lucitanib xenograft panel turn on this.",
+  "A retrodiction on a subtype panel whose FGFR1 status is not stated (HBCx-3, ER+) regressed; HR-positive patients responded almost only when FGFR1-amplified (25% vs 3%). Is it scored on HR status alone (retro, partial) or on the non-amplified HR-positive patients (contra) when the model's biomarker status is unknown?"
+ ],
+ "lint": "1 finding after the models merge: efficacy | entry 3: latest entry of its track is untested without untested_reason (HBCx2 opener; entry 4 is proposed retro, so entry 3 is the track's latest prospective entry)"
+}

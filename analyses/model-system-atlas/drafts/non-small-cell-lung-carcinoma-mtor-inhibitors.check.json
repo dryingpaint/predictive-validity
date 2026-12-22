@@ -1,0 +1,215 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-mtor-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction, target rule for engagement",
+   "note": "Mita 2008 and Rivera 2011 abstracts read; quote verbatim. Patient PD for AP23573 was already public in 2004 (EJC Suppl abstr 411, doi:10.1016/s1359-6349(04)80418-x), so retro holds. Earlier xenograft abstracts not searched (search budget spent)."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6, dating: earliest public date of both sides",
+   "note": "Xenograft substrate modulation was public Apr 2012 (AACR abstr 917, doi:10.1158/1538-7445.AM2012-917); tumour p-S6 fell in 8/10 paired biopsies at ASCO May 2012 (doi:10.1200/jco.2012.30.15_suppl.3004). Year and model_first_use_year 2012, not 2015.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6 dating: both sides read in Crossref (AACR abstr 917, Apr 2012; ASCO abstr 3004, May 2012, p-S6 down in 8/10 biopsies). Status undisputed; draft year, source and quote moved to 2012."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction, drug rule for dose: the same drug's earlier patient result; dating by earliest public date of both sides",
+   "note": "Rivera 2011 abstract states a regimen (intermittent schedules), no exposure or margin. Patients were on QDx5 every 2 weeks by 2004 (ASCO abstr 3076). PubMed and Crossref show no AP23573 model report before 2011; web search unavailable.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dose table: target reached is `same`; target stated by the model system",
+   "note": "Basu 2015 full text (PMC4512239) states the target: MCF7 xenografts >70% TGI at 4500 nM.h free weekly AUC; patients averaged 11050 nM.h. Magnitude can be filled. model_first_use_year should be 2012 (AACR abstr 917), with a 2012 opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: cell opens untested at first use; sibling drug allowed",
+   "note": "Wislez 2005 abstract read; quote verbatim. CCI-779 in K-ras(LA1) mice, product_in_model false. No NSCLC patient result for an mTOR inhibitor predates 2005 that I know of, so prospective."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy is scored on the trial's primary endpoint",
+   "note": "ASCO abstract read via Crossref. A registry record exists that the draft missed: EU CTR 2008-005942-22 (Merck synopsis, posted 2016-05-22). Primary PFS met its one-sided 0.1 bar, but enrolment stopped for pre-specified futility. Set registry_date; say so in note.",
+   "adjudicated_status": "same",
+   "adjudication_note": "EU register synopsis read (posted 2016-05-22): primary PFS met its one-sided 0.1 bar in 28 randomised; enrolment stopped for futility. Year stays 2012 (ASCO); registry_date set. RULE QUESTION 2 stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction, target rule for efficacy (see rule question 1)",
+   "note": "Momcilovic 2015 abstract read; quote verbatim. By the letter of the target rule this model post-dates mTOR-inhibitor results in NSCLC (ridaforolimus 2012), so retrodiction would be true; the drafter's genotype argument is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Co-primary endpoints: scored as the authors call the trial; year is the earliest public date",
+   "note": "Middleton 2025 full text: quote verbatim, cites Momcilovic 2015 (ref 21) for the KL mice. Nature 2020 body read (PMC7116732): B2D 2/25 responses, B2S closed for futility, so 2020 holds. WCLC Sept 2019 abstract (doi:10.1016/j.jtho.2019.08.060) unread; may be 2019."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2024,
+   "rule": "A pairing whose trial ran under conditions the model never tested is `untested`",
+   "note": "Decaudin full text: squamous PDXs got AZD2014 with carboplatin plus paclitaxel 3-weekly, and the gain was 'non-significantly improved' (100% vs 83%). The trial gave weekly paclitaxel alone. Quote is a registry outcome title. untested_reason unsettled.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Decaudin full text read: AZD2014 with carboplatin-paclitaxel, gain non-significant; trial gave weekly paclitaxel alone. Conditions the model never tested: untested. Reason not_measured fits first under rule 5 (checker: unsettled)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "rule": "Evidence rules 3 and 5: the quote must support the status; a prediction no trial measured is `untested` (not_measured)",
+   "note": "Rivera 2011's claim is no immunosuppression on intermittent dosing. The Mita 2008 abstract reports mouth sores and rash and nothing on immunosuppression or infection, so nothing was reproduced. See rule question 4. Full texts not opened.",
+   "proposed_status": "untested",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rules 3 and 5: the model's claim (no immunosuppression on intermittent dosing) was not measured in the patient source, so nothing is reproduced: untested, not_measured. Not held as a rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5: untested_reason unsettled",
+   "note": "ASCO abstract quote verbatim. The EU CTR synopsis says only that adverse events matched the known ridaforolimus profile and does not mention infection, so the comparison stays unsettled."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6: a track opens at its own drug's first use in the model",
+   "note": "AZD2014 xenografts were public Apr 2012 (AACR abstr 917), so the opener is 2012. Guichard 2015 full text not read; a tolerability statement there would be a scorable safety prediction against the 2012 phase 1 fatigue and mucositis.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: track opens at the drug's first use in the model, AACR 2012 abstr 917 (read). Draft year and source moved to 2012; no_prediction kept, Guichard 2015 full text unread."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "A retrodiction that did not reproduce the patient result is `contra`",
+   "note": "Middleton 2025 full text (PMC11897347, online 2025-03-11): quote verbatim; trial failure public 2020, so retrodiction. Paper reads the cells as explaining failure (AKT/FOXO rebound at 24 h), not as a comparison; comparison_stated true is generous.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: a track opens untested at first use; cross-indication working rule",
+   "note": "AACR 2012 abstract 931 resolves in Crossref (Apr 2012; AZD2014 with paclitaxel in five ovarian cell lines, no xenograft), so 2012 holds. Wong Te Fong quote verbatim. Basu 2018 cites that paper as the combination's preclinical basis.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Single-arm trial with no success bar: scored on its primary endpoint against the model's direction",
+   "note": "ClinicalTrials.gov API: terminated, results posted 2018-07-03, 0 CR and 0 PR of 11 (upper limit 23.8%); quote is the outcome title. Basu 2018 8/23 quote verbatim (online about 2018-07-16). Trial used the 50 mg dose Basu calls poorly tolerated.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: a track opens untested at its own drug's first use in the model",
+   "note": "Added on adjudication: 2012 opener for the vistusertib xenograft track, which dose entry 2's verdict asked for. AACR 2012 abstract 917 read through Crossref; quote verbatim; it states no exposure or human dose.",
+   "checked_by": "ADJ_TASK"
+  }
+ ],
+ "missing": [
+  "Registry results for the ridaforolimus KRAS trial: EU Clinical Trials Register 2008-005942-22, Merck clinical study report synopsis posted 2016-05-22 (https://www.clinicaltrialsregister.eu/ctr-search/trial/2008-005942-22/results). Interim analysis on 1 Dec 2010 stopped enrolment for futility (response at 8 weeks below 2%, 8-week PFS rate 43% against a 50% bar); primary PFS in the 28 randomised: 16.7 vs 7.3 weeks by investigator, 21.6 vs 7.3 weeks and HR 0.53, one-sided p 0.06 by independent review; response 1/79. The draft says no registry results exist.",
+  "Earlier public dates for the vistusertib xenograft track: AACR 2012 abstract 917 (doi:10.1158/1538-7445.AM2012-917, xenograft and primary explant growth inhibition with mTORC1 and mTORC2 substrate modulation) and ASCO 2012 abstract 3004 (doi:10.1200/jco.2012.30.15_suppl.3004, MTD 50 mg twice daily, AUCss 7.4 ug.h/mL, p-S6 down in 8/10 paired tumour biopsies). The track opens in 2012 in engagement, dose and safety.",
+  "Institut Curie PDX panel, vistusertib alone (Decaudin 2024, doi:10.3390/cancers16162785, full text): AZD2014 monotherapy 'had no antitumor effect in our PI3K-altered PDX panel', which includes STK11-mutant models. That reproduces the 2020 monotherapy failure in STK11-deficient patients: a `retro` monotherapy track on nsclc-pdx-curie, in place of the combination `contra`.",
+  "The model the vistusertib plus weekly paclitaxel trials went into patients on is not tracked: AZD2014 with paclitaxel in human ovarian cancer models (AACR 2012 abstract 931, doi:10.1158/1538-7445.am2012-931; Basu 2018, doi:10.1093/annonc/mdy245, PMID 30016392, gives raised p-S6K and chemotherapy resistance in ovarian cancer as the rationale). The squamous NSCLC results (8/23 in the phase 1 expansion per the draft, 0/11 in NCT02403895) belong against that track, if the adjudicator accepts a cross-tumour model. I read only the first part of the Basu 2018 abstract and did not see the 8/23 sentence.",
+  "National Lung Matrix Trial first results at WCLC, Sept 2019 (J Thorac Oncol 14:10 suppl, PL02.09, doi:10.1016/j.jtho.2019.08.060): not read; if it reported the vistusertib cohorts, efficacy entry 4 dates to 2019.",
+  "Patient PD for ridaforolimus was public in 2004, not first in 2008: EJC Supplements 2004 abstract 411 (doi:10.1016/s1359-6349(04)80418-x) and ASCO 2004 abstract 3150 (doi:10.1200/jco.2004.22.90140.3150). Whether ridaforolimus xenograft schedule and skin-graft data were public before 2004 (ARIAD congress abstracts, 2002-2004) was not checked; it decides retro against same on dose entry 1 and safety entry 1."
+ ],
+ "not_verified": [
+  "Mita 2008, Rivera 2011, Guichard 2015, Wislez 2005 and Momcilovic 2015 were read as abstracts only.",
+  "Web search budget ran out after one search: no search for pre-2004 AP23573 xenograft abstracts, for the WCLC 2019 abstract text, or for press releases and SEC filings on either drug in NSCLC.",
+  "The Basu 2018 quote in patient_trials (8/23, mPFS 5.8 months) was not seen.",
+  "Models pass: EU Clinical Trials Register synopsis 2008-005942-22 not opened. Rivera 2011 and Mita 2008 read as abstracts only. A pre-2004 AP23573 xenograft or skin-graft abstract was looked for in PubMed and Crossref only (none found); web search was unavailable.",
+  "Models pass: the registry gives no reason for stopping NCT02403895 at 11 of 40 planned patients."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Target rule for efficacy retrodiction and a patient-level model: the KL mouse (2015) predicts a genotype (STK11-deficient) no trial had tested, but mTOR inhibitors already had NSCLC patient results (ridaforolimus in KRAS-mutant, 2012). Is the model a retrodiction, and if so what is its 2015 entry scored against? The 2020 contra stands either way, as its first prospective prediction.",
+  "A trial whose primary endpoint met its pre-specified bar in the randomised subset (28 of a planned 76) but whose enrolment was stopped for pre-specified futility on the lead-in (response rate and 8-week PFS rate): is efficacy `same` on the primary endpoint, or scored as the sponsor called the trial?",
+  "A congress abstract with a DOI is coded tier 1 in this draft. Is it tier 1, and does a tier 3 registry synopsis of the same trial then set the status?",
+  "A safety retrodiction where the earlier patient source does not measure the model's named claim (no immunosuppression on intermittent dosing) but reports general tolerability: `retro` with partial, or `untested` (not_measured)?",
+  "A combination pairing where the model's chemotherapy backbone differs from the trial's (carboplatin plus paclitaxel every 3 weeks in PDX, weekly paclitaxel alone in patients): is that the same regimen for scoring, or a condition the model never tested?",
+  "A single-arm trial stopped early with no stated reason (NCT02403895, 0 responses in 11 of 40 planned) at a dose the phase 1 expansion found poorly tolerated, while that expansion had 8/23 responses at the reduced dose without response as its primary endpoint: is the cross-indication ovarian track `contra` on the primary-endpoint rule, or `untested` (unsettled)?"
+ ]
+}

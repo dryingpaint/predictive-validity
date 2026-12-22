@@ -1,0 +1,201 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/hepatitis-c-virus-infection-ppia-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Goto 2006 abstract (PMID 16564500, online 29 Mar 2006) read; quote verbatim. It calls the NIM811 finding recent; Watashi 2005 (10.1016/j.molcel.2005.05.014) abstract does not name NIM811, so 2006 stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF dose table row 3 (target never reached in humans: dose contra, efficacy untested); CHECKER_BRIEF 3, first bullet (trial source attributes the result to conditions the model never tested)",
+   "note": "Quote verbatim in Lawitz 2011 abstract. Hopkins & Gallay 2012 (10.3390/v4112558) reports the trial's authors blame suboptimal clinical dosing and propose 1,600 mg/day. Full text and concentrations unread. Public before 2011 (Puyang, Feb 2010).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "CHECKER_BRIEF 3, first bullet: the trial's authors lay the monotherapy failure to dosing below the replicon's steep dose response (review text read), a condition the replicon never tested. Whole-blood PK only, so dose stays untested. untested_reason unsettled."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Hopkins 2010 abstract; EC50 0.10 and EC90 0.35 uM re-read from PMC text through WebFetch. NCT01290965 start April 2007 confirmed. An AASLD 2008 replicon abstract (no. 1814) exists, not retrieved."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Hopkins 2012 abstract. Hopkins 2010 reference list gives the patient result as J Hepatol 2009;50(Suppl 1):S36, so 2009 holds. Flisiak 2008 abstract read; retrodiction by date is right."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ma 2006 abstract quote verbatim; the attainable fragment re-read in PMC text. Review 10.3390/v4112558 full text: Lawitz 2011 reports whole-blood PK only, no plasma levels, so nothing can be set against 1 uM. Its authors call dosing suboptimal, but give no number. Untested stands; note should say so. Lawitz full text unread.",
+   "checked_by": "CHECKER_BRIEF + CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; 13-fold sentence re-read in PMC text. No human target stated there. But the replicon EC90 was later set against patient troughs: see missing."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Ma 2006 abstract (PMID 16940091). Print September 2006; Goto 2006 is the earlier report of the year."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF dose table row 3 (target never reached in humans: dose contra, efficacy untested); CHECKER_BRIEF 3, first bullet (trial source attributes the result to conditions the model never tested)",
+   "note": "Quote verbatim in abstract. A review reports the authors attribute the monotherapy failure to suboptimal dosing, which the dose table scores as untested here. The peginterferon arm then needs its own entry. NCT00983060: no results, no report found.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "CHECKER_BRIEF 3, first bullet: trial's authors attribute no antiviral effect alone to suboptimal dosing and propose 1,600 mg/day (review text read). Dose table row 3 unproven: no plasma levels. Peginterferon arm needs its own combination_with entry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Hopkins 2010 abstract; online 23 Nov 2009 confirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. NCT01290965 lists plasma HCV RNA as a primary outcome, no results posted, registered 2011-02-07. 300 and 600 mg/day gave minimal change (10.3390/v4112558); worth adding to the note."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry record read: week 4 undetectable 1/8 against 0/2, week 12 3/8 against 0/2, results posted 2017-08-18; quote verbatim. Arm is labelled 600 mg. An earlier congress or press report could not be searched."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; PMC text confirms no significant cytotoxicity below 30 uM (CC50 above 30 uM)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Lawitz 2011 abstract. Same rests on reading a cytotoxicity assay as a safety model; see rule question. If dosing was below the replicon's level, the match was made at sub-target exposure."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Review 10.3390/v4112558 adds thrombocytopenia from 200 mg/day and triglyceride rises. No published NIM811 animal toxicology found among 24 PubMed records."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; no significant cytotoxicity over 72 h re-read in PMC text."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote re-read in PMC text through WebFetch, with 'No evidence of a dose-limiting toxicity was observed.' Retro holds on documented dates; an AASLD 2008 abstract showing the cell data earlier would make it same. Not retrieved."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Daito 2014 abstract (PMID 24786893, online 29 Apr 2014) read; quote verbatim. Class level fits. The model post-dates SCY-635's 2012 patient interferon data, so retrodiction should be true here; the track's status is entry 6's retro.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Opener (rule 6) makes no comparison, so it keeps retrodiction false; lint allows the flag only on retro or contra. The post-dating is carried by entry 6, retro with retrodiction true, which sets the track's status."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hopkins 2012 abstract (PMID 22425702, online 13 Mar 2012) and Daito 2014 abstract read; quote verbatim. Model two years after the patient result: retro, never same. Partial is right; year 2014 is the later side.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "SCY-635 dose on the replicon track: patient 8-hour plasma levels at 900 mg/day stayed at or slightly below the replicon EC90 (463 ng/mL) and virus fell; 300 and 600 mg/day gave minimal change. Reported in Hopkins & Gallay 2012 (doi:10.3390/v4112558, a review) from Hopkins 2012 (doi:10.1016/j.jhep.2012.02.024). The draft treats the replicon's 1 uM as NIM811's dose target but gives SCY-635 no replicon dose track.",
+  "NIM811 with peginterferon (2.85 against 0.56 log, Lawitz 2011) against the replicon's interferon-combination result (Ma 2006): folded into the monotherapy entry, with no entry carrying combination_with.",
+  "Patient results before the 2006 replicon papers for the same target from a non-member drug: cyclosporin A with interferon in chronic hepatitis C (Inoue 2003, doi:10.1007/s00535-002-1104-5), cited in Ma 2006.",
+  "Earlier public dates not retrieved: NIM811 patient results were public by February 2010 (Puyang 2010 abstract, doi:10.1128/AAC.01236-09); SCY-635 replicon data at AASLD 2008 (abstract 1814, cited in doi:10.3390/v4112558).",
+  "Sponsor reason for stopping, absent from the context note: Novartis discontinued NIM811 for hepatitis C as weaker than alisporivir (doi:10.3390/v4112558).",
+  "note fields over the 25-word limit: engagement 1: note is 27 words (limit 25); engagement 2: note is 31 words (limit 25); engagement 4: note is 28 words (limit 25); dose 1: note is 30 words (limit 25); dose 2: note is 28 words (limit 25); efficacy 1: note is 26 words (limit 25); efficacy 2: note is 27 words (limit 25); efficacy 4: note is 28 words (limit 25); efficacy 5: note is 33 words (limit 25); safety 2: note is 28 words (limit 25); safety 3: note is 27 words (limit 25)",
+  "Replicon cells read for interferon secretion and interferon-stimulated gene expression with SCY-635, set beside the patients' plasma interferons and 2'5'OAS-1 in one paper (Hopkins 2012, doi:10.1016/j.jhep.2012.02.024): a stated comparison on the hcv-replicon-huh7-cyclophilin track that its engagement cell lacks."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Is an in-vitro effective concentration (1 uM NIM811, called likely attainable; SCY-635 EC90) a stated exposure target for the dose cell? The draft says yes for NIM811 and no for SCY-635.",
+  "When the trial's authors attribute a monotherapy failure to suboptimal dosing but no concentration is set against the model's target, is that enough to move efficacy to untested and dose to contra, or must the exposure be quoted?",
+  "The dose table makes efficacy untested when the target was never reached. Does engagement become untested too, or stay contra because the readout did not move in dosed humans?",
+  "NIM811 failed alone and worked with peginterferon in one report at the same dose. Is the combination its own entry (same, combination_with), and can it stand if the monotherapy entry is contra on the same track?",
+  "Does cyclosporin A plus interferon in patients (Inoue 2003) count as a patient result for the same target and action, making the 2006 replicon interferon-combination prediction a retrodiction, although cyclosporin is immunosuppressive and was never given alone?",
+  "Is a cytotoxicity readout in replicon cells a safety model whose silence is scored against patient tolerability, when the only harms patients showed (platelets, bilirubin) are ones cells cannot show?"
+ ]
+}

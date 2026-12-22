@@ -1,0 +1,275 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/achromatopsia-cngb3-replacement-gene-therapy.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 21576125 resolves; quote verbatim in abstract. Opener, untested at 2011 is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 38971478, epub 2024-07-05; quote verbatim. Abstract names no vector; Farahbakhsh 2022 ties the group to NCT03001310. That paper's CNGB3 child (Tr3) showed no cone signal in 2022, n=1: possible earlier year. fMRI as ERG counterpart is a call."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 27003752; quote verbatim. NCT02599922 lists acuity, light aversion and colour vision only, no ERG, no results posted. not_measured fits."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 20378608; quote verbatim in abstract. Sibling AAV5 vector, product_in_model false is right. No human ERG public for the AGTC vector."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Carvalho full text (PMC3140821) searched: no tolerability, toxicity or human dose statement. Safety cell gives the same paper `unpublished`, this cell `no_prediction`; one reason should be used for both."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text (PMC4851175) read: 'these doses bracket the doses planned for a phase 1/2 clinical trial (450 ul at concentrations from 2e11 to 2e12 VG/ml)'. Opener is right."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2021,
+   "rule": "Evidence rule 6: year is the earliest public date (sponsor press release / SEC filing)",
+   "note": "Quote verbatim in the Feb 2022 release. Tolerability of 1.1e12 (group 5a, and all adults) was public in the 8-K of 2021-09-23 (https://www.sec.gov/Archives/edgar/data/1273636/000119312521280681/d232417dex991.htm). Status same holds; year should be 2021.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status not in dispute: same stands (dose table, target reached and tolerated, margin_stated). Evidence rule 6: tolerability of 1.1e12 was public in the 2021-09-23 8-K, so year 2021."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener; quote verbatim in abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 37172884; quote verbatim; registry results posted 2023-03-08 (acuity change -0.44, -0.58, +1.78, +1.45 letters by dose group). Scored on secondaries with endpoint_role null; primary was safety. Kept because every assessment was null. See rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener for the AGTC drug on the mouse; quote verbatim."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2019,
+   "rule": "Efficacy: primary endpoint governs unless a secondary is the pre-specified poc_gate; rule 5 untested_reason unsettled (result unreported, inconclusive)",
+   "note": "Quote verbatim (Jun 2021 release). Post hoc sponsor responder counts on perimetry, not a registered outcome; untreated eye also improved; registered acuity and colour vision unreported. Not a primary or poc_gate result. First responder claim was 2019-09-26 (https://www.sec.gov/Archives/edgar/data/1273636/000119312519255961/d811598dex991.htm).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy rule: primary endpoint or pre-specified poc_gate governs; single-arm trials score on the primary. Post hoc sponsor responder counts are neither; registered secondaries unreported. Rule 5: untested, unsettled."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener; quote verbatim in abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2019,
+   "rule": "Efficacy: primary endpoint governs unless a secondary is the pre-specified poc_gate; rule 5 untested_reason unsettled (result unreported, inconclusive)",
+   "note": "Same patient datum as efficacy 4, paired with the dog: sponsor-selected responders on unregistered secondaries, uncontrolled. Propose untested (unsettled); if same stands, the year is 2019, not 2021.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Same patient datum as efficacy 4. Efficacy rule: only the primary or a pre-specified poc_gate scores; sponsor-selected responders on unregistered measures do not. Rule 5: untested, unsettled."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Carvalho full text has no tolerability statement; MeiraGTx toxicology not found. Patient inflammation (9 of 23; registry: uveitis serious in 2) rightly left unscored."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; full text also says dosing 'was well tolerated' with 'no clinically important toxicology findings'. Opener is right."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2021,
+   "rule": "Evidence rule 6: year is the earliest public date (sponsor press release / SEC filing)",
+   "note": "Quote verbatim, and says 'as previously reported': the SUSARs were first disclosed 2021-09-23 (https://www.sec.gov/Archives/edgar/data/1273636/000119312521280681/d232417dex991.htm), with a second CNGB3 child SAE. Contra holds; adults at the top dose had no comparable inflammation. Year should be 2021.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Status not in dispute: contra stands (safety rule, a well-tolerated statement is a scored prediction). Evidence rule 6: SUSARs first public in the 2021-09-23 8-K, so year 2021."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 27003753; quote verbatim. Full text adds that oral corticosteroids should be considered in the clinical trial."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2021,
+   "rule": "Evidence rule 6: year is the earliest public date (sponsor press release / SEC filing)",
+   "note": "Status same supported: dose-related inflammation in macaques, severe inflammation only at the top paediatric dose. First public 2021-09-23 (https://www.sec.gov/Archives/edgar/data/1273636/000119312521280681/d232417dex991.htm), so year 2021, not 2022.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status not in dispute: same stands (predicted dose-related inflammation appeared). Evidence rule 6: first public in the 2021-09-23 8-K, so year 2021."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Status fine. The chorioretinitis is in Komaromy 2010 itself (full text: 'In 3 of the 17 eyes injected with the rAAV5-PR2.1-hCNGB3 vector, a multifocal chorioretinitis developed'); that sentence should be the quote, and the year is settled as 2010."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2021,
+   "rule": "Evidence rule 6: year is the earliest public date (sponsor press release / SEC filing)",
+   "note": "Same supported in direction with a sibling AAV5 vector. First public 2021-09-23 (https://www.sec.gov/Archives/edgar/data/1273636/000119312521280681/d232417dex991.htm): year 2021. model_src can be Komaromy 2010 (doi:10.1093/hmg/ddq136), which reports the chorioretinitis.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status not in dispute: same stands, sibling vector allowed with product_in_model false. Evidence rule 6: first public in the 2021-09-23 8-K, so year 2021."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 32305965, full text (PMC7183301) read; quote verbatim. Accepted 2019-06-21, PubMed date 2019-08-30, print 2020: year 2019 right. Opener, untested. Vector is neither member product; no clinical product named.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 38971478, epub 2024-07-05; quote verbatim. Mouse paper (2019-08-30) precedes the first patient disclosure on record (2019-09-26, not re-opened: SEC refused), so prospective, not retro. Same fMRI-for-ERG call and possible 2022 year as index 2.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read; quote verbatim, 2019 right. Opener, untested. The paper states no human dose, margin or tolerability, so no dose or safety entry is owed. The class's trials began before this model was public.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 37172884; quote verbatim. ClinicalTrials.gov NCT03001310 results first posted 2023-03-08, primary outcome safety: year 2023 right. Prospective (model 2019). Contra on secondaries with endpoint_role null, as index 2; rule question 1 applies. Vector differs from the trial's.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "AGTC 8-K exhibit of 2021-09-23: first disclosure of the paediatric SUSARs (one in the CNGB3 trial), a second CNGB3 child with an inflammation SAE, and no comparable inflammation at group 5a or in any adult. https://www.sec.gov/Archives/edgar/data/1273636/000119312521280681/d232417dex991.htm",
+  "AGTC 8-K exhibit of 2019-09-26: first efficacy claim for the CNGB3 vector (light discomfort improved in 1 of 3 mid-dose and 2 of 3 high-dose patients at three months). https://www.sec.gov/Archives/edgar/data/1273636/000119312519255961/d811598dex991.htm",
+  "Farahbakhsh 2022 (doi:10.1093/brain/awac226, PMC9679164): the one CNGB3 child treated in NCT03001310 (Tr3) showed no new cone signal; an earlier, n=1 engagement datum for AAV-CNGB3.",
+  "Komaromy 2013 (PMID 23568263, Mol Ther): older CNGB3 dogs were not rescued by AAV alone, only after CNTF. An age limit stated by the dog model before the adult trials; no track and not used to qualify the adult results.",
+  "Ye 2016, cone-specific promoters (PMID 26603570, Hum Gene Ther): the AGTC PR1.7 promoter work, including the GFP expression study in nonhuman primates the macaque paper cites as a basis for the starting dose; no track.",
+  "Zhang 2019 (PMID 32305965, J Biomed Res): AAV human CNGB3 in an all-cone Cngb3 mouse; a later model with no track, to be dated against the Sept 2019 patient disclosure."
+ ],
+ "overall": "accept_with_corrections",
+ "not_verified": [
+  "Michaelides 2023 full text (paywalled): whether cone ERG was recorded and whether the paper compares itself with the mouse data.",
+  "Anderson 2024 full text: the vector and trial of the nine adults (abstract only; Europe PMC refused).",
+  "Any sponsor disclosure of NCT03001310 results before the 2023-03-08 registry posting."
+ ],
+ "rule_questions": [
+  "A first-in-human, single-arm gene therapy trial whose primary endpoint is safety: may its efficacy secondaries be scored with endpoint_role null? The single-arm rule says 'scored on its primary endpoint'. I kept contra where a peer-reviewed report says no efficacy assessment changed, and proposed untested where the only result is sponsor-selected responder counts.",
+  "Does one treated patient (the CNGB3 child in Farahbakhsh 2022) open a comparison and set its year, or does the year wait for the group result (Anderson 2024)?",
+  "The model's readout was cone ERG and no human cone ERG is public. Is a cone-isolating fMRI and psychophysics result an admissible human counterpart (contra), or is the readout not_measured?",
+  "The harm appeared only in children at the top concentration, which adults tolerated and which lies above the clinical range the macaque paper stated. Does the mouse statement 'well tolerated' at a higher concentration (1 ul) count as contradicted, and is concentration or total vector genomes the quantity compared?",
+  "A dog harm seen with a sibling vector of a different capsid and promoter (AAV5-PR2.1) that matches a patient harm with the clinical vector: same on the dog track, or set aside as another product?"
+ ]
+}

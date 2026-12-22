@@ -1,0 +1,173 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/atopic-eczema-cma1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (not_measured)",
+   "note": "Quote verbatim in Terakawa 2008 abstract (PMID 18996112, epub 2008-10-29). NCT00717769 outcomes are EASI, IGA, pruritus, insomnia, PK, adverse events: no skin-cell or chymase readout. Untested stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (unpublished)",
+   "note": "PubMed holds one ASB17061 model paper (aortic aneurysm, PMID 31128093); no dermatitis model. NCT01756898 start 2012-11-28 confirmed; it has no PD outcome. Untested stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 3; dose: a target scores only on the model's own statement",
+   "note": "Quote verbatim in Ogata 2011 abstract (epub 2011-06-12). Registry PK confirmed: total 99.8 and 27.2 ng/mL at 50 mg tid; no unbound fraction. Full text closed to me too (Unpaywall: closed), so its Phase 2a comparison stays unread."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dose: a target scores on the track of the model system that stated it",
+   "note": "Quote verbatim in Ogata 2011 abstract. Registry Cavg 21.88 ng/mL at 20 mg confirmed. No ASB17061 dose target is public; the SUN13834 target does not transfer. Untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (cell opens at model_first_use_year)",
+   "note": "Quote verbatim in Terakawa 2008 abstract. Watanabe 2007 (PMID 17255959, epub 2007-01-25) resolves, but it has no abstract and the JID page returned 403, so that it dosed SUN13834 rests on Terakawa's sentence."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy: primary endpoint; evidence rule 6 (dating)",
+   "note": "Registry numbers confirmed: EASI change day 29 -6.70 vs -4.70, ANCOVA p=0.006; days 15 and 22 also p<0.05. Results posted 2021-04-21. No earlier disclosure found; a 2013 review still lists Phase II. model_src not opened."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (track opens at its own drug's first use)",
+   "note": "Quote verbatim in Terakawa 2008 abstract. The DNFB system was run with non-member chymase inhibitor SUN-C8257 in 2002 (PMID 12065690), so model_first_use_year 2008 may be the drug's, not the system's: see rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy: primary endpoint governs; partial agreement is same + partial",
+   "note": "Same registry record. Pruritus change at day 29 confirmed -0.9 vs -0.7 (secondary, no analysis posted). EASI primary carries the status; partial flag is reasonable."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "What the model is: sibling-dosed animals allowed, product_in_model false",
+   "note": "Opener on the sibling-drug system. Trial start 2012-11-28 and 370 enrolled confirmed in NCT01756898. No ASB17061 dermatitis-model paper exists in PubMed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "What the model is: sibling-dosed animals allowed; efficacy: primary endpoint",
+   "note": "IGA 0/1 responders at day 29 confirmed 20/91, 21/90, 19/92, 18/93; no test posted. EASI -3.43 vs -2.75 confirmed. Results posted 2021-02-16; no press release or pipeline notice found. Contra follows the sibling rule; see rule question 1."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (unpublished)",
+   "note": "Serious events confirmed 3/120 placebo, 0/120 and 0/30 on drug. Participant flow: 10 of 11 non-completers on 200 mg tid were 'sponsor decision', 1 adverse event, so the dropped arm is not toxicity evidence. No animal safety statement in the abstracts."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (unpublished)",
+   "note": "Serious events confirmed: 1/92 on 5 mg (bilateral clubfoot), 0 on placebo. Nasopharyngitis 13/92 placebo vs 25/92, 24/93, 17/93 confirmed. No ASB17061 toxicology is public."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (cell opens at model_first_use_year)",
+   "note": "Quote verbatim in Mao 1996 abstract (PMID 8774571, Lancet 1996-08-31); odds ratio 2.17, 100 eczema patients and 100 controls confirmed. No member had patient data by 1996: opener, untested, class level, year 1996 stand."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Evidence rule 5 (no_prediction): a model that gave nothing checkable in people is untested; contra needs a prediction that was wrong. Evidence rule 7: use what was known at the entry's date.",
+   "note": "Registry confirmed: IGA responders 20/91, 21/90, 19/92, 18/93, posted 2021-02-16. Mao's abstract gives no direction for the BstXI variant's effect on chymase, and two later studies (PMID 9748697, 11173969) found no association. Untested, no_prediction.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 5 (no_prediction): Mao 1996 reports an association with no direction for the variant's effect on chymase, so nothing checkable about inhibition; contra needs a wrong prediction in direction. Untested."
+  }
+ ],
+ "missing": [
+  "Human genetics of the target: CMA1 variants associated with eczema (Mao et al., Lancet 1996;348:581-3, PMID 8774571; title and citation confirmed on PubMed, text not read). A human_genetic system for the class (drug 'class') that predates both trials and has no track.",
+  "Earlier use of the DNFB chronic-dermatitis mouse with a non-member chymase inhibitor, SUN-C8257 (Tomimori et al., Lab Invest 2002;82:789-94, PMID 12065690, doi:10.1097/01.LAB.0000018827.78602.F4): bears on model_first_use_year of dnfb-mouse-dermatitis, not on a status.",
+  "ASB17061 has no efficacy track on dnfb-mouse-dermatitis although its engagement opener sits on that system; the contra is carried on ncnga-mouse-dermatitis only.",
+  "Ogata 2011 full text (doi:10.1016/j.intimp.2011.05.025) discusses the Phase 2a study; neither side read it. If it states the predicted dose against the 50 mg tid result, the dose entry becomes a stated comparison dated 2011 and the efficacy year may move to 2011.",
+  "Not a miss: no press release, SEC filing or regulator document reporting either trial was found (two web searches; Daiichi Sankyo pipeline notices not located). INVA8001 is ASB17061 re-licensed to Invea Therapeutics (Front Med 2026, PMC13288762); that paper cites only the registry record for the eczema trial."
+ ],
+ "overall": "accept",
+ "could_not_verify": [
+  "Watanabe 2007 full text (JID page returned 403): the compound dosed in NC/Nga mice and any tolerability statement.",
+  "Ogata 2011 and Terakawa 2008 full texts (paywalled): abstracts only.",
+  "The first registered version of NCT00717769 (history endpoint returned nothing), so whether day 29 EASI was the primary before the amendment.",
+  "Europe PMC search was unavailable (503); PubMed and PMC were used instead."
+ ],
+ "rule_questions": [
+  "A member drug with no public model data of its own (ASB17061) failed in patients, and its only model track is a system dosed with a sibling member (product_in_model false). Its dose cell is untested because no target was ever stated for it. Is the efficacy status contra, or untested (unsettled) because nothing shows the drug reached an exposure the model would call effective?",
+  "The registry's primary outcome is EASI change 'at each visit' with no multiplicity control, and the protocol was amended mid-trial to drop an arm and redefine the efficacy analyses. Which visit governs: end of treatment (the drafter's choice), all visits, or the first? Here three of four on-treatment visits favour the drug, so the status does not turn on it.",
+  "When a member has no model data of its own, does it get a sibling-dosed track on every system the class used (NC/Nga and DNFB), or on one? The draft gives ASB17061 an engagement opener on DNFB and efficacy entries on NC/Nga only.",
+  "Is model_first_use_year the system's first use with any drug of the mechanism, member or not (DNFB chronic dermatitis with SUN-C8257, 2002), or with a member drug (2008)?"
+ ]
+}

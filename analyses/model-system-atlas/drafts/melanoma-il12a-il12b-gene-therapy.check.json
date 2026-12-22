@@ -1,0 +1,242 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/melanoma-il12a-il12b-gene-therapy.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lucas 2002 (PMID 12027550) resolves; quote verbatim in abstract. Opener at the system's first use; untested is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Daud 2008 abstract carries the quote; epub 2008-11-24. Paired, proximal, same holds. A Nov 2006 congress poster of this phase 1 (10.1016/s1359-6349(06)70345-7) exists; text unread, so the year may be 2006."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2013,
+   "rule": "Evidence rules 3 and 6: a quotable patient result exists and the congress abstract dates it; status table `same`",
+   "note": "Komita quote verbatim. But ASCO 2013 (10.1200/jco.2013.31.15_suppl.3022) reports ligand-dose-dependent IL-12 in patients, and Nemunaitis 2014 (10.1186/1479-5876-12-S1-O11) sets mouse and patient IL-12 side by side. Not unsettled.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Owed-entries rule: the 2009 opener stays untested. The patient result dates to ASCO 2013 (rule 6), so `same` is appended as engagement 6. Open: retro or same for a model post-dating Daud 2008."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Lucas 2002 abstract. No human dose, exposure or margin stated in the abstracts read; untested with no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Komita quote verbatim. Ligand timing rule is not an exposure target. Registry confirms one dose-limiting toxicity each at 160 mg daily, 160 mg and 120 mg alternate-day. Untested, no_prediction holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Lucas 2002 abstract; opener at 2002."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kang 2001 (PMID 11426466, April 2001) reports transient regressions in four of nine before Lucas (June 2002). Retrodiction by date, reproduced: retro holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2014,
+   "rule": "Evidence rule 6: year is the earliest public date, congress abstract included",
+   "note": "Status same holds; quote verbatim; registry posting 2019-09-26 confirmed. Phase 2 responses were public at ASCO 2014 (10.1200/jco.2014.32.15_suppl.9025, title only seen) and Melanoma Bridge Dec 2014 (10.1186/1479-5876-13-S1-O11: 31%, 9/29).",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: status undisputed; Melanoma Bridge Dec 2014 abstract read (31%, 9/29), ASCO May 2014 title seen. Draft year set to 2014, source and quote to that abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "SEC exhibit opened: quote verbatim, 10.2% of 98 against pre-specified 17%. Registry has no results (status unknown, updated 2023-03-27). Tier 5 with trial_unreported is right; combination scored on primary endpoint."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Komita 2009 (PMID 19444303) resolves; quote verbatim in abstract; opener at 2009."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Daud 2008 online 2008-11-24, Komita online 2009-05-15: retrodiction by date; regression reproduced, so retro holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "rule": "Evidence rule 6: year is the earliest public date, congress abstract included",
+   "note": "Untested holds: registry primary endpoint is adverse events; two partial responses confirmed. Patient results were public at ASCO 2013 (clinical activity in 5 of 7 at 100 mg or more). The quote is the model's, not the registry's.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: untested undisputed (safety primary). ASCO May 2013 abstract read; draft year set to 2013, source and quote to it. Open: whether an untested entry dates to the congress or the registry posting."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Lucas 2002 abstract; opener before the 2006 toxicity study."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Heller 2006 abstract: no significant toxic effects, no serum IL-12 rise. Daud abstract: minimal systemic toxicity, transient pain the major adverse effect. Quoted sentence is full-text, not seen. Possible 2006 congress date as engagement 2."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Komita quote verbatim. Registry confirms cytokine release syndrome in 3 and dose-limiting toxicity in 3. ASCO 2013 and Melanoma Bridge 2013 abstracts say nothing on reversal after stopping ligand. Unsettled holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC4108925 full abstract re-read: quote verbatim. Opener for direct-injection Ad-RTS-mIL-12 in B16F0; untested right. 2013 rests on the Dec 2013 meeting; Crossref dates the printed abstract 2014-05-06. Earlier-abstract search not possible (web search exhausted).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Daud 2008 tumour IL-12 and ASCO May 2013 (Crossref 2013-05-20) precede the mouse report, so retro, not same; class level right. ASCO abstract gives serum IL-12, not tumour mRNA; the note's 'IL-12 rises' holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Abstract gives one vector dose and about 200 mg/m2 ligand in chow for mice, no human dose, exposure target or margin. Untested with no_prediction holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim: growth fell in treated and untreated flank tumours. Opener at the first public mouse report; untested right. Year 2013 as engagement 4.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. ASCO 2013 text confirmed via Crossref: activity in 5 of 7 at 100 mg or more, injected and non-injected lesions shrank, public May 2013 before the mice. Retro holds; safety-primary trial not scored as efficacy.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim, from the conclusions. Results report no mouse toxicity finding; 'well tolerated' follows the patient sentence. Untested with no_prediction holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication (owed entry for engagement 3). ASCO 2013 abstract (Crossref, published 2013-05-20) carries the quote verbatim; IL-12 rose only at ligand 100 mg or more, as Komita 2009 predicted. Paired; `same` at 2013.",
+   "checked_by": "ADJ_TASK"
+  }
+ ],
+ "missing": [
+  "Model with no track: B16F0 mice given intratumoral Ad-RTS-mIL-12 plus activator ligand in chow, the product's own mouse surrogate, reported beside the melanoma patients' tumour IL-12 mRNA and clinical activity in one source (Nemunaitis 2014, Melanoma Bridge Dec 2013, https://doi.org/10.1186/1479-5876-12-S1-O11, PMC4108925). The draft says direct Ad-RTS-mIL-12 B16 data were not found in a citable source.",
+  "Ad-RTS-hIL-12 melanoma phase 1 at ASCO 2013 (Linette, https://doi.org/10.1200/jco.2013.31.15_suppl.3022): 14 treated, clinical activity in 5 of 7 at ligand 100 mg or more, 4-fold rise in peak serum IL-12 and IFN-gamma, called well tolerated. Dates this drug's patient results to 2013, not the 2025 registry posting.",
+  "Tavo phase 2 (NCT01502293) before the 2019 registry posting: ASCO 2014 abstract 9025 (https://doi.org/10.1200/jco.2014.32.15_suppl.9025, abstract text not opened) and Melanoma Bridge Dec 2014 (https://doi.org/10.1186/1479-5876-13-S1-O11: best overall response 31%, 9 of 29).",
+  "Tavo phase 1 congress reports before Daud 2008, texts not opened: EORTC-NCI-AACR Nov 2006 poster 340 (https://doi.org/10.1016/s1359-6349(06)70345-7) and ASCO 2011 abstract 2574 (https://doi.org/10.1200/jco.2011.29.15_suppl.2574). They may move the engagement and safety `same` from 2008 to 2006.",
+  "KEYNOTE-695 investigator-assessed response rate of 18.8% in 101 patients, reported earlier as the key secondary endpoint (named in the 3 Apr 2023 release); not listed in patient_trials.",
+  "Not searched (web search budget exhausted; Europe PMC and E-utilities search refused): press releases or SEC filings on the end of the Ad-RTS-hIL-12 melanoma programme, the 2014 congress abstract of NCT01397708, and later tavo mouse models run with anti-PD-1."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A congress abstract with a DOI (ASCO supplement, J Transl Med meeting supplement) dates an entry under rule 6, but the tier list does not place it. Can it set a status, and at which source_tier?",
+  "The dendritic-cell RheoSwitch model (2009) post-dates the patient tumour IL-12 rise in Daud 2008. The draft marks it a retrodiction for efficacy but not for engagement. Is the engagement opener a retrodiction too, and is the 2013 ligand-dose-dependent IL-12 in patients its first prospective prediction (`same`) or part of the `retro`?",
+  "The product's own mouse result (Ad-RTS-mIL-12 in B16F0) first became public in the same abstract as its patient data. Is that a new model_id scored `retro`, or a stated comparison scored `same`?",
+  "KEYNOTE-695 tested tavo with pembrolizumab in anti-PD-1-refractory patients, a population the mice never modelled. It shares model_id, drug and route with the monotherapy `same`, so its `contra` takes the track. Does a different population_group open a separate track?",
+  "Where a trial's primary endpoint is safety and the entry stays `untested`, is its year the first public patient result (2013 congress) or the cited registry posting (2025)?",
+  "Intratumoral is not in the route list; the draft codes it not_applicable on every entry."
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/irritable-bowel-syndrome-tph1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liu 2008 (PMID 18192499) resolves; quote verbatim in the abstract, which is all I read. Liu dosed LP-533401/LP-615819; LX1031's own mouse numbers (33/51/66%) are in the 2007 abstract, seen only as cited in Camilleri 2010 full text."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Brown 2011 full text (PMC4905727): quote verbatim, epub 2011-05-18. Engelman 1967 resolves by title only. Human 5-HIAA fall was public by the 10-K filed 2009-03-06, so 2009 holds. Brown cites Freiman 2009 (Neurogastroenterol Motil 21:250) for Phase 1."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lexicon 10-K filed 2011-03-16 read: 'LX1031 and LX1033 demonstrated dose-dependent reductions of serotonin levels in the gastrointestinal tract of multiple species'. Track opens 2011, not 2012; product_in_model becomes true. Release of 2010-11-05 says only IND-enabling studies completed. (First pass, superseded on the year: Liu 2008 (PMID 18192499) resolves; quote verbatim in the abstract, all I read. No LX1033 animal data found. Opening year 2012 not verified: a Phase 1 completion release exists (fetch refused), so first use predates Phase 2.)",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): a track opens at its own drug's first use in the model, and an entry's year is the earliest date the comparison was public, here a sponsor filing or release.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: track opens at LX1033's first use; 10-K filed 2011-03-16 (read) first states its animal data. Year 2011, src and product_in_model true applied to the draft."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lexicon release of 2011-08-09 read: Phase 1 LX1033 cut plasma (p<0.001) and urinary (p<0.01) 5-HIAA versus placebo. Comparison public in 2011, in healthy volunteers; status retro unchanged. The 2013 patient result repeats it. (First pass, superseded on the year: 10-K FY2013 read through WebFetch: quote verbatim. Lexicon release of 2013-12-03 (BioSpace) says the same, so 2013 holds. Whether LX1033's Phase 1 reported 5-HIAA earlier was not verified.)",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): a track opens at its own drug's first use in the model, and an entry's year is the earliest date the comparison was public, here a sponsor filing or release.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: Phase 1 5-HIAA fall was public in Lexicon's release of 2011-08-08 (read). Year 2011, healthy volunteers, source and quote changed in the draft; retro stands, 2013 patients repeat it."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liu 2008 (PMID 18192499) resolves; quote verbatim in the abstract, which is all I read. Camilleri 2010 full text: dose selection rested on urinary 5-HIAA and plasma 5-HT in people; no human dose or margin stated from the mice."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opening year follows the track: LX1033 animal data first stated in the 10-K filed 2011-03-16, Phase 1 began March 2011. No dose, exposure or margin from animals is public, so untested, unpublished holds. (First pass, superseded on the year: Liu 2008 (PMID 18192499) resolves; quote verbatim in the abstract, which is all I read. No LX1033 dose-setting animal data found; the 2013 release mentions only completed long-term toxicology studies, without data.)",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): a track opens at its own drug's first use in the model, and an entry's year is the earliest date the comparison was public, here a sponsor filing or release.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opening year follows the track, 2011 (10-K filed 2011-03-16, read); applied. No animal dose, exposure or margin is public: untested, unpublished (rule 5)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liu 2008 (PMID 18192499) resolves; quote verbatim in the abstract, which is all I read. Abstract reports gut 5-HT depletion and a ferret emesis result, no bowel-symptom readout."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2009,
+   "rule": "Evidence rule 6 (dating): the year is the earliest public date, here the sponsor's November 2009 top-line report, even when a later paper sets the status.",
+   "note": "Quote verbatim; registry week-4 primary 23/43 vs 20/47 confirmed, results posted 2010-12-02. Lexicon's FY2009 10-K (filed 2010-03-08) says top-line data were reported November 2009: year should be 2009. Status left to the rule question.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does the paper's primary (same, partial) or the registered week-4 primary (contra) govern? Year 2009 applied under rule 6: top-line November 2009, 10-K filed 2010-03-08, read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opening year follows the track: 2011 (10-K filed 2011-03-16), not the Phase 2 start proxy of 2012. The 10-K gives gut serotonin reduction only, no symptom model, so untested holds. (First pass, superseded on the year: Liu 2008 (PMID 18192499) resolves; quote verbatim in the abstract, which is all I read. No LX1033 symptom model found. Opening year 2012 not verified (see engagement 3).)",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): a track opens at its own drug's first use in the model, and an entry's year is the earliest date the comparison was public, here a sponsor filing or release.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opening year 2011 (10-K filed 2011-03-16, read); applied. Filing gives gut serotonin reduction only, no symptom model: untested; the 2013 contra entry follows."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "10-K quote verbatim; NCT01494233 primary is change in stool consistency at 4 weeks, no results posted. The 2013-12-03 release agrees and adds a positive secondary (pain responders 47% vs 33%) and adjusted analyses, which do not govern."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liu 2008 (PMID 18192499) resolves; quote verbatim in the abstract, which is all I read. Brain 5-HT sparing is in the abstract; the no-affective-harm reading is worded only in Camilleri 2010, a review."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2009,
+   "rule": "Evidence rule 6 (dating): the year is the earliest public date, here the sponsor's November 2009 top-line report.",
+   "note": "Quote verbatim; registry adverse events 11/49, 11/54, 13/52 confirmed; one insomnia discontinuation in the paper. Tolerability was in the November 2009 top-line report (FY2009 10-K): year should be 2009.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: tolerability was in the November 2009 top-line (10-K filed 2010-03-08, read); year 2009 applied. Status same as both sides; the safety rule question stays open."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opening year follows the track: 2011 (10-K filed 2011-03-16). That filing states brain serotonin unaffected in animals, without data; the 2011-08-09 release says well tolerated in Phase 1. Status untested unchanged. (First pass, superseded on the year: Liu 2008 (PMID 18192499) resolves; quote verbatim in the abstract, which is all I read. Sponsor reported LX1033 well tolerated (2013 release, 10-K); no animal toxicology or brain-sparing data for it are public.)",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): a track opens at its own drug's first use in the model, and an entry's year is the earliest date the comparison was public, here a sponsor filing or release.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opening year 2011 (10-K filed 2011-03-16, read); applied. Brain sparing stated without data, toxicology not public: untested, unpublished (rule 5)."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liu 2008 abstract (PMID 18192499): quote verbatim. Walther 2003 and Cote 2003 (epub 2003-11-03) resolve, so 2003 holds. Untested, unsettled fits: the only earlier human result was pCPA, outside the class.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Brown 2011 full text: quote and 'No significant changes in whole-blood 5-HT' verbatim. Retro, not same: pCPA 1967 predates the knockout. Earliest LX1031 5-HIAA statement found is Lexicon's release of 2009-02-25, so 2009 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liu 2008 quote verbatim (abstract). No symptom readout or stated prediction from the knockout. Li 2011 abstract (PMID 21677183) gives no Tph1 knockout transit number and postdates LX1031's 2009 result, so it could only be a retrodiction.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cote 2003 abstract (PMID 14597720): quote verbatim, epub 2003-11-03. Brown 2011 full text reports no cardiac measurement and unchanged whole-blood 5-HT, so untested, not_measured holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Tph1 knockout mouse has no track (drug \"class\"): Lexicon's stated origin of the class. Liu 2008 abstract: 'Mice lacking Tph1 contain little to no 5-HT in the blood and GI tract while maintaining normal levels in the brain' (https://doi.org/10.1124/jpet.107.132670); the LX1031 abstract is titled 'From mouse knockout to investigational drug' (Am J Gastroenterol 2007;102:S961). Whole-blood 5-HT did not change in IBS patients (Brown 2011), which bears on it.",
+  "Earliest public date of the LX1031 Phase 2 result: Lexicon 10-K for FY2009, filed 2010-03-08, 'We reported top-line data in November 2009 from a Phase 2 clinical trial' (https://www.sec.gov/Archives/edgar/data/1062822/000106282210000015/form10k_2009.htm). The November 2009 release itself was not retrieved.",
+  "Lexicon press release of 2013-12-03 on the LX1033 Phase 2 trial, which the draft says it did not retrieve (https://www.biospace.com/lexicon-pharmaceuticals-inc-completes-phase-2-study-of-lx1033-in-ibs-d): primary not met; pain responder rate 33% placebo vs 47% at 500 mg three times daily (p<0.05); adjusted analyses favoured that dose; a 12-week Phase 2b was planned.",
+  "LX1033 Phase 1 in healthy volunteers (a Lexicon release titled 'LX1033 Successfully Completes Phase 1 Clinical Trial'; page refused, date and content not read). If it reported 5-HIAA, LX1033's engagement comparison and its track opening are earlier than 2013 and 2012.",
+  "Earlier public statement of LX1031 Phase 1 urinary 5-HIAA reduction: Lexicon 10-K for FY2008, filed 2009-03-06 (https://www.sec.gov/Archives/edgar/data/1062822/000106282209000020/form10-k_2008.htm). It keeps the engagement year at 2009 unless a 2008 release exists; none was searched (web search budget exhausted).",
+  "Not scored, for the record: the ferret cisplatin-emesis model in Liu 2008 (LP-615819) is a disease model for another indication with a non-member compound. No visceral-pain, transit or post-infectious model with LX1031 or LX1033 was found; Camilleri 2010 says none had been reported."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "LX1031 efficacy: ClinicalTrials.gov registers relief at week 4 as the primary (not significant, 53% vs 43%); the paper calls the prespecified primary weekly relief across four weeks and reports it significant at week 1 only, at the high dose, per protocol, with no multiplicity control. Does the tier 1 paper's definition govern (`same`, partial, as the authors call it) or the registered endpoint (`contra`)? The co-primary rule does not cover a registry/paper mismatch.",
+  "Efficacy on a pharmacodynamic-only model: the mice are normal animals with gut 5-HT content as the only readout, and the draft itself calls symptom relief an implied prediction. Is that a model relied on for efficacy (scored `same`/`contra` as drafted), a model that made no efficacy prediction (`untested`, `no_prediction`), or no disease model at all (empty efficacy cell)?",
+  "Safety: is brain 5-HT sparing in mice a stated safety prediction (no affective harm) when the model source reports it as pharmacology and only a later review (Camilleri 2010) words it as a harm prediction? And does a 28-day adverse-event table with no mood instrument measure it, or is the entry `untested`, `not_measured`?",
+  "Engagement retrodiction through an older non-selective drug: pCPA (1967, carcinoid syndrome) inhibits both TPH isoforms and is outside the class. The rule says any other drug on the same target and action makes the later model a retrodiction; does that hold when the model's new claim (gut-selective depletion) is one the earlier drug could not show?"
+ ]
+}

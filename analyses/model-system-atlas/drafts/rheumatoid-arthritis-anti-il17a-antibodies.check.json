@@ -1,0 +1,235 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/rheumatoid-arthritis-anti-il17a-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lubberts 2004 (PMID 14872510) abstract has the quote verbatim. Ixekizumab abstracts report CRP, not serum IL-6, so untested stands; see rule question on CRP."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT01909427 official title matches; first posted 2013-07-26, no results posted. PubMed lists no preclinical CNTO 6785 paper. Mease abstract reports PK and anti-drug antibodies only."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is in the bundled FDA PharmR text (Report bTDR08); Liu 2016 abstract agrees. Model first public 2016, after 2010 patient results on the target, so retrodiction should be true; status stays untested."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Lubberts abstract. Registry arms of NCT00966875 are 3-180 mg sc as stated. No model-stated human dose found in the PharmR text; NOAEL question recorded."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the registry intervention description of NCT01909427, verbatim. No public model work for CNTO 6785, so no stated target."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Lubberts abstract; model text matches that abstract (score, radiographs, histology). FDA PharmR confirms Lilly's surrogate-antibody CIA study (bTDR11)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Genovese 2010 (PMID 20131262): DAS28 week 10 was the primary efficacy endpoint, -2.3 vs -1.7, P<=0.05; iv. Earlier congress abstract not checked (search budget exhausted), so 2010 may be late."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same opener as entry 1 on the sc track; quote verbatim in the abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2012,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating: earliest public date, congress abstract included)",
+   "note": "Status same holds (primary dose-response met, P=0.031). MDedge (2014-03-19) says Genovese presented these Phase 2 results at EULAR 2012; the abstract itself was not opened. Year 2012, not 2014."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry title verbatim; first posted 2013-07-26. Opener only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Mease 2018 (PMID 29093159, epub 2017-11-01) quote verbatim; authors conclude no clinical efficacy and do not blame untested conditions. Registry has no results. Earlier congress abstract not searched."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chabaud 1999 (PMID 10323452) quote verbatim. Opener stands; whether this is an efficacy system at all is the question raised on entries 8, 10, 12."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF efficacy: when the model predicted a surrogate the status follows the surrogate; CHECKER_BRIEF step 4 (the system the class relied on for that question)",
+   "note": "Trial quote is verbatim, but the explant predicted lower IL-6, a surrogate, and made no clinical claim. Phase 1 abstract reports no IL-6. Propose untested (not_measured)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chabaud quote verbatim; opener on the sc track."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF efficacy: when the model predicted a surrogate the status follows the surrogate; CHECKER_BRIEF step 4 (the system the class relied on for that question)",
+   "note": "Same issue as entry 8: explant readout is IL-6, patients' IL-6 not reported (CRP fell). Propose untested; if kept as same, year is 2012 (EULAR), as efficacy entry 4."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry title verbatim; opener only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF efficacy: when the model predicted a surrogate the status follows the surrogate; CHECKER_BRIEF step 4 (the system the class relied on for that question)",
+   "note": "Trial quote verbatim, but a failed ACR20 does not contradict an IL-6 explant readout that no trial measured. Propose untested (not_measured)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote is in bundled FDA PharmR (study 6180-918; line break inside 'adverse effect'). Review gives no start date for it; 2007 proxy is reasonable beside the 9-month study's 6-20-07."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Genovese 2010 quote verbatim; no dose-related adverse events. Monkey data first public in the 2016 review, after this drug's 2010 result, so retro in 2016 follows the dose/safety retrodiction rule."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA PharmR study 7608-478: quote verbatim, initiation 6-20-07, injection-site reactions stopped dosing in one animal at 50 mg/kg."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Genovese 2014 quote verbatim; infections 25% vs 19% and 27% vs 25% as stated. Partial retro is defensible; contra if monkey silence on infection counts. Injection-site reactions in patients unchecked."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "rule": "DRAFTER_BRIEF 'What the model is' (untested means a model existed) and evidence rules 3-4 (quote must support the entry; never invent a citation)",
+   "note": "Registry title is verbatim but names no model. No public source shows a CNTO 6785 toxicology study, its species or design; PubMed has none. The track rests on an assumption; propose removing it."
+  }
+ ],
+ "missing": [
+  "Ixekizumab Phase 2 RA results were presented at EULAR 2012 (MDedge report dated 2014-03-19, https://mdedge.com/content/new-interleukin-17-inhibitor-improved-ra-phase-ii-trial); the congress abstract itself was not opened.",
+  "Two further ixekizumab (LY2439821) Phase 1 trials in rheumatoid arthritis are on ClinicalTrials.gov and absent from the draft: NCT01236118 (posted 2010-11-08) and NCT01253265 (posted 2010-12-03), both with results posted 2016-05-26. Neither is the 2010 intravenous Phase 1 paper's trial, for which no registry record was found.",
+  "Lilly's own surrogate anti-mouse IL-17 monoclonal antibody in mouse collagen-induced arthritis (Report bTDR11, FDA PharmR 125521) is the member drug's own filed model; the draft folds it into the Lubberts 2004 track and cites it only in a judgement.",
+  "Engagement and dose carry no intravenous ixekizumab track, though the intravenous Phase 1 (Genovese 2010) reported pharmacokinetics and pharmacodynamics; efficacy and safety do carry one.",
+  "Not verified, because the session's web search budget ran out and Europe PMC refused: any ACR/EULAR abstract of the ixekizumab Phase 1 trial before 2010, any congress abstract or press release for the CNTO 6785 trial before 2017-11-01, and any sponsor statement on stopping either programme in rheumatoid arthritis.",
+  "The 8-week monkey study's 2007 year stays a proxy: the FDA review gives no initiation date for study 6180-918."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A member drug reached Phase 2 with no public non-clinical data (CNTO 6785). Is an assumed toxicology study a track (untested, unpublished), or is that drug simply absent from the safety cell?",
+  "An ex-vivo patient-tissue system whose only readout is a biomarker (synovium explant IL-6) and whose paper makes no treatment claim: is it an efficacy track scored on the trial's clinical primary endpoint, an engagement track, or neither?",
+  "Mouse serum IL-6 fell on anti-IL-17; patients' C-reactive protein fell on ixekizumab and serum IL-6 was not reported. Does C-reactive protein count as the human counterpart (same, downstream), or is the readout not measured?",
+  "A retrodicting monkey study was silent on infection; patients had a small, untested excess of infections (25% vs 19%). Is that retro with partial, or contra?",
+  "A toxicology study states a no-adverse-effect level but no effective exposure. Is that a dose margin (margin_stated) on its own dose track, or a safety prediction only, as the draft scored it?",
+  "For a drug never run in the model, does the track open at the surrogate paper's year (ixekizumab, 2004, before the drug existed) or at the drug's first public trial registration (CNTO 6785, 2013)? The draft uses both.",
+  "Is a trade-press report that results were presented at a named congress enough to move an entry's year when the congress abstract itself was not opened?",
+  "Secukinumab is an anti-IL-17A antibody with rheumatoid arthritis trials but is not in this tile's member list. Does its absence from the reviewed class table stand? (Recalled, not re-verified in this check.)"
+ ]
+}

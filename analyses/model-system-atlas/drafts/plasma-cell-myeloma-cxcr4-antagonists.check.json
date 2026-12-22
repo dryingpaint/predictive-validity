@@ -1,0 +1,290 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/plasma-cell-myeloma-cxcr4-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abraham 2007 (PMID 17525235, epub 2007-05-24) resolves; quote verbatim in abstract. Opener untested is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liles 2003 clause verbatim in abstract (epub 2003-07-10). Plerixafor human result predates the 2007 mouse paper, so retro on the target rule holds; year 2007 is the later side."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2010,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date (congress abstract); DRAFTER_BRIEF rule 6 dating",
+   "note": "Peled 2014 quote verbatim. Same result (20.6 x10^6/kg at 900 ug/kg, citing animal models) was public as ASH abstract 2260, Blood 116(21), 2010-11-19, doi:10.1182/blood.V116.21.2260.2260. Status same stands; year 2010.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 dating: ASH 2010 abstract 2260 read (Crossref, 2010-11-19); it reports the same CD34+ result and names the animal models. Year 2010; draft entry redated and sourced to the abstract."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sukhtankar 2023 (PMID 37539772) quote verbatim. NCT00822341 start 2008-04 confirmed on registry; 2008 opener is a proxy, mouse data first public 2023."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; mouse and volunteer data in one paper. Human mobilization by plerixafor (2003) predates any burixafor mouse result, so retro holds on either dating reading."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA integrated review text: quote verbatim under 'Nonclinical Data: Study BL-8040-PHARM-001-REP'. Study undated; 2018 opener is a proxy (GENESIS start 2018-03-23 confirmed)."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "rule": "DRAFTER_BRIEF retrodiction (dose: the same drug's own earlier patient result)",
+   "note": "Quote and the >90% occupancy sentence verbatim; target reached, so same fits the dose table. Could not establish that the assay preceded the sponsor's own human PK at 0.9-1 mg/kg (dosed from 2008); retro if it did not.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: the assay is undated and first public in the 2023 review; target reached, so same on the dose table. Does the sponsor's earlier human PK make an undated filed assay a retrodiction (run date or first-public date)?"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Abstract gives a mouse time course and no human dose, exposure or margin target; untested / no_prediction is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abraham 2007 synergy clause verbatim in abstract. Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Flomenberg 2005 (epub 2005-05-12) quote verbatim. Patient side is plerixafor (non-member) in a mixed myeloma and lymphoma cohort; it only establishes the retrodiction. Retro supported."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2020,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date (press release); DRAFTER_BRIEF rule 6 dating",
+   "note": "Crees 2023 quote verbatim; registry results 2023-11-07 confirmed. BioLineRx release 2020-10-30: interim analysis statistically significant on the primary endpoint, enrollment stopped at 122. Release seen through a search summary only. Year 2020.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 dating: BioLineRx release of 2020-10-30 read in full; planned interim on the primary endpoint was statistically significant and enrollment stopped. Year 2020; draft redated. Open rule: whether an interim without numbers sets the year."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Beider 2011 (epub 2010-12-05) quote verbatim. No response-endpoint trial found. ASH 2009 abstract 3857 (Blood, 2009-11-20; not read) may open the track a year earlier. ASH 2010 only counted blood CD138+ cells."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Sukhtankar 2023 sentence, verbatim. Opener proxy 2008."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PLoS One 2023 (PMID 37878624) quote verbatim (start of its sentence); mouse sentence also present. NCT02104427 results posted 2017-12-13 confirmed, so the 2023 mouse paper is a retrodiction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2024,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date (congress abstract); DRAFTER_BRIEF rule 6 dating",
+   "note": "Registry confirmed: outcome title verbatim, 0/4 and 17/19, posted 2026-11-19. Triplet result public at ASH 2024 (Blood 144 Suppl 1:4858, 2024-11-05: 4 of 4 met primary); ASH 2025 says primary endpoint met. Doublet arm appears only in 2026.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 dating: ASH 2024 abstract read (Crossref, 2024-11-05); 4 of 4 on the triplet met the primary endpoint. Year 2024; draft redated and resourced. Open rules: interim dating; doublet arm (0 of 4, 2026) partial or contra."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review quote verbatim (28-day rat and dog SC studies). NCT01010880 start 2008-10 confirmed; opener year is a proxy."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; review gives unbound margins ~2-fold rat, ~1-fold dog, matching magnitude_basis. Filed toxicology first public in the review is scored same, as in the house-style CF entry. Safety-pharmacology and tumour-cell mobilization left unscored."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim (human side). No public animal toxicology for burixafor found; no regulator review in the bundle (manifest: no NDA/BLA). untested / unpublished is right."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review text (bundle) read. Pre-trial PK/PD analysis is undated and unpublished, so untested holds. Year 2018 is a proxy: GENESIS posted 2017-08-11, started 2018-03-23; the registry states no dose, so no earlier date is shown.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Review read: the model was fitted to six studies including GENESIS (BL-8040.SCM.301), and >90% occupancy was measured on GENESIS CD34+ cells. Fitted to the trial it is compared with, so retro, not same. Year 2023 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Study BL-8040-Tox-100-REP found in the review's nonclinical tables; undated there. Opening the track at 2023, its first public date, is the only supportable year. EC50 2.4 and 4.3 µg/mL as noted.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "OBP quote found, with 'Motixafortide' capitalised and a line break. Reactions in dosed people were public years before the assay (2017 at latest), and the review says tryptase rose. Retro supported; year 2023.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Study IPM-BLN-2016-02 found; 20 healthy donors, 0.1 to 1000 µg/mL. Year 2016 rests only on the study number, as the draft says; first public 2023. Untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Stated conclusion (no allergenic potential) against reactions in dosed people; a failed retrodiction is contra under the stated-prediction rule. Open point: the test reads IgE-type activation, the reactions are put down to direct mast-cell activation, which could make it untested.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Safety rule: a stated conclusion (no allergenic potential) is a prediction and is scored; the could-not-show exception covers silence only. Donors were unexposed, so the test read direct activation. A failed retrodiction is contra."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Dog study 20080202PCCP found (3/sex/group, GLP); quote matches across a line-break hyphen. Year 2008 is read from the study number, before the first patient trial. Untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Heart-rate quote found; GENESIS blood-pressure and supratherapeutic QTc sentences found. Dog study predates human dosing, so not retro on run date (same open rule as safety 2). TQT results posted 2025, so 2023 is earliest. Same/partial holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Engagement, motixafortide: ASH 2010 abstract 2260 (doi:10.1182/blood.V116.21.2260.2260, 2010-11-19) reports the Phase 1 mobilization result three years before Peled 2014 and names the animal models.",
+  "Efficacy, motixafortide: BioLineRx release 2020-10-30 on the GENESIS interim analysis (https://www.prnewswire.com/il/news-releases/biolinerx-announces-positive-results-from-interim-analysis-of-genesis-phase-3-trial-of-motixafortide-bl-8040-in-stem-cell-mobilization-301163726.html).",
+  "Efficacy, burixafor: ASH 2024 (doi:10.1182/blood-2024-208805) and ASH 2025 (doi:10.1182/blood-2025-1050) interim abstracts of NCT05561751, triplet only; Tandem 2026 abstract doi:10.1016/j.jtct.2025.12.306 not read.",
+  "Safety, no track: in-vitro mast-cell degranulation assays (PSCMCs and primary human cutaneous mast cells, FDA review NDA 217159 Figures 29-30, MRGPRX2 proposed) run to explain patients' hypersensitivity; a retrodiction for motixafortide.",
+  "Safety, no track: tumour-cell mobilization. ASH 2010 counted blood CD138+ myeloma cells after BKT140 (rose in 6 of 6 at low doses); the label warns of it and the review says it 'has not been well studied'. No animal prediction was located.",
+  "Safety, unscored on the tox track: rat neurobehavioural and dog cardiovascular safety-pharmacology findings and muscarinic M1-M5 binding (FDA review 13.1.2-13.1.3) against the thorough-QT study BL-8040.TQT.103.",
+  "Engagement, no track: WBC rise in the 28-day rat and dog studies ('consistent with HSC mobilization', FDA review) and engraftment of mobilized cells in NSG mice, each with a human counterpart (WBC/CD34+ rise; GENESIS engraftment).",
+  "Motixafortide healthy-volunteer study BL-8040.02 / NCT02073019 (Abraham 2017, doi:10.1158/1078-0432.CCR-16-2919) has no dated entry of its own in engagement or safety; it is named only in confidence notes.",
+  "Efficacy, xenograft track: ASH 2009 abstract 3857 (doi:10.1182/blood.V114.22.3857.3857, 2009-11-20), a possible earlier opener; not read.",
+  "Not searched: SEC filings, EMA documents and any burixafor toxicology in patents or investigator brochures. The shared web-search budget ran out and ashpublications.org refused fetches; ASH text was read from Crossref records."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Plerixafor, approved for myeloma mobilization, is not a member of this tile. The draft uses it only as 'another drug on the target' to make the 2007 mouse work a retrodiction. Is its absence from the member list intended, given it is the class's first drug in this disease?",
+  "Retrodiction dating when a sponsor study is first public in an FDA review: the draft dates the burixafor mice by publication (retro) but the motixafortide toxicology and occupancy assay by when they were presumably run (same). For dose, does the sponsor's own earlier human PK at the dose make an undated in-vitro occupancy target a retrodiction?",
+  "A single-arm trial with two cohorts and no success bar: the triplet met the primary endpoint (17/19) and the doublet did not (0/4), and the mice predicted both. Is that same with partial, or contra for the doublet on the same track, and is the doublet a second entry dated 2026?",
+  "Does an interim result set an entry's year: a DMC statement of statistical significance on the primary endpoint with no numbers (GENESIS, 2020), or a four-patient interim congress abstract of a single-arm trial (burixafor, 2024)? Or is it the first full readout (2021; 2025)?",
+  "Is a cell-line receptor-occupancy assay a model system that can state a dose target (the draft codes it ex_vivo), when the plasma figure of 800 ng/mL is the applicant's protein-binding translation of the assay's 3 nM?"
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/essential-tremor-gabr-pan-positive-modulators.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested, not_measured)",
+   "note": "Althaus 2020 full text read (PMC8265595): rat EEG β power offered as a possible clinical biomarker, no human data. PubMed search for a human EEG readout of either member returned none. Hoffmann 2020 Phase 1 text has no EEG."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dose table row 1 (no exposure, occupancy or regimen target, nor a margin, stated for this use)",
+   "note": "Quote found in the bundled FDA review text. The review has no essential tremor passage, so no model stated a tremor target. Year 2014 is a proxy, as the draft says."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Checker brief: a dose ceiling needs a model source that stated the margin before the trial",
+   "note": "Quote found in the bundled FDA review text. The NOAEL margin is against the 50 mg depression dose and first public in 2023, after tremor patients were dosed (results announced November 2017). See rule question 2."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy: primary endpoint governs unless a secondary was pre-specified as the proof-of-concept gate",
+   "note": "Kralic full text read (PMC1052003): diazepam and allopregnanolone exacerbated tremor. Registry primaries are all safety. Sage 10-Q (2015-11-06) confirms the 3 Sep 2015 release: p=0.046, 33% vs 16%, called successful. No gate named; see rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6 (dating: earliest public date, including a sponsor press release, even when a later record is the higher-tier source)",
+   "note": "Registry numbers confirmed. Part A results were public 2 Nov 2017 (Sage release in 8-K, 10-Q); Part C and the move to SAGE-324 in the 10-K of 22 Feb 2018. Year should be 2017. Status kept; see rule question 3.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6 (earliest public date): Part A results were in Sage's 2 Nov 2017 release, so year 2017; registry record still sets the status. Untested, unsettled; checker's rule question 3 stays open."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested, unpublished)",
+   "note": "Quote found in the bundled FDA review text. The sponsor's rat and dog infusion studies were not public before the 2019 review."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction, dose and safety: the same drug's own earlier patient result",
+   "note": "Registry counts confirmed (fatigue 4/17, dizziness 3/17, sedation 1/17 open-label; fatigue 1/25 blinded). Sage's 2015 10-K reported fatigue and dizziness at higher doses, so patients preceded the 2019 review. Quote's clinical comparison is with depression patients. See rule question 4."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested, unpublished)",
+   "note": "Quote found in the bundled FDA review text. Toxicology studies first public in 2023. Hoffmann 2020 (epub 2019) says sedation was anticipated from preclinical animal studies, without giving the data."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction, dose and safety: the same drug's own earlier patient result",
+   "note": "Registry counts confirmed (Part A capsules 4/14, 3/14, 2/14; Part C 5/18, 4/18, 2/18). Tremor patients' events were public in November 2017, not 2021; the 2023 year and retro status are unchanged."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2000,
+   "rule": "Retrodiction rule: for engagement a model result first public after a patient result for the same target and action, from a member or any other drug, is a retrodiction; one that reproduced the human data is retro",
+   "note": "Quote verbatim in abstract (PMID 10867962, print May 2000). Benzodiazepines already raised human EEG beta power (Grözinger 1998, doi:10.1055/s-2007-979299, 'known changes'); Slawecki likens the profile to benzodiazepines. Retrodiction true, retro at 2000. See rule question.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (engagement: any drug, same target and action): benzodiazepines, GABA-A positive modulators, raised human EEG beta before 2000; Slawecki's rats reproduced it. Retro, 2000. Open: whether a different binding site counts."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction rule: a retrodiction's first prospective prediction afterwards is a fresh entry scored as usual; engagement: healthy volunteers count; partial agreement is same with source_calls_it partial",
+   "note": "Quote verbatim in abstract (PMID 17470385, epub 30 Apr 2007); model_src abstract reread. First human EEG with allopregnanolone, after the 2000 rat result, so prospective for this drug. Beta rise reported in men only: partial. Class-level and 2007 hold."
+  }
+ ],
+ "missing": [
+  "Sponsor record of the brexanolone trial (NCT02277106), tier 5: Sage 10-Q filed 2015-11-06, https://www.sec.gov/Archives/edgar/data/1597553/000119312515370112/d18262d10q.htm, and 10-K filed 2016-02-29, https://www.sec.gov/Archives/edgar/data/1597553/000119312516485683/d111598d10k.htm. Both restate the 3 Sep 2015 announcement: kinetic tremor by accelerometer p=0.046, clinician ratings p=0.056, 33% vs 16% responders, 44% responders in the 17-patient open-label extension, fatigue and dizziness most common, one discontinuation for hypotension. The draft read this only through a news report.",
+  "Sponsor record of the zuranolone trial (NCT02978781), tier 5, earlier than the registry posting the draft dates from: Part A in the release of 2 Nov 2017 (8-K exhibit, https://www.sec.gov/Archives/edgar/data/1597553/000119312517334565/d471723dex991.htm) and the 10-Q filed 2017-11-02 (https://www.sec.gov/Archives/edgar/data/1597553/000156459017020982/sage-10q_20170930.htm): 8 of 12 capsule patients improved at least 30% on the TETRAS upper limb kinetic score at Day 7, described as the pre-established criterion for moving to the next part; Part B stopped before it enrolled enough patients. Part C in the 10-K filed 2018-02-22 (https://www.sec.gov/Archives/edgar/data/1597553/000156459018002772/sage-10k_20171231.htm): 16% improvement at Day 15, not statistically significant, and development for essential tremor moved from SAGE-217 to SAGE-324.",
+  "No model with a missing track was found. PubMed search (neurosteroid, allopregnanolone, brexanolone or zuranolone with harmaline) returned only Handforth 2023 (ganaxolone, not a member, doi:10.5334/tohm.760), which the draft already notes. Sage's 10-K filings for 2015 and 2017 name no animal tremor model for either drug.",
+  "Not checked: the AAN 2016 poster for the brexanolone trial, and whether rat EEG data for zuranolone were public before Althaus 2020 (for example in Martinez Botella 2017, doi:10.1021/acs.jmedchem.7b00846, abstract only read), which would move the engagement opener earlier.",
+  "Models pass (rat-eeg-high-frequency-power-allopregnanolone): no further model system found. Seen but not tracks: Friess 1997 (doi:10.1152/ajpendo.1997.272.5.E885), oral progesterone in nine healthy men, sleep EEG power above 15 Hz 'tended to be elevated', attributed in part to allopregnanolone; progesterone is not a member, and the rat counterpart is sleep EEG (Damianisch 2001, already considered). Not searched: full texts of Slawecki 2000 and van Broekhoven 2007, and congress abstracts earlier than April 2007."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A trial whose registered primary endpoints are all safety measures, which the sponsor titled a proof-of-concept study and announced as successful on one of several efficacy measures (p=0.046), with no single efficacy measure named in advance as the gate: is efficacy untested (unsettled), or does the sponsor's announced measure govern as a poc_gate? Here the second reading makes the brexanolone entry contra, since the knockout mice showed worsening.",
+  "A toxicology margin stated against another indication's dose and first public after this disease's patients were dosed, where this disease never had an effective exposure established: is dose untested (no_prediction), or is the margin scored as a retrodiction against the doses the patients tolerated?",
+  "A multi-part trial with a primary endpoint per part, where one open-label part met a success criterion the sponsor says was set in advance (on a measure other than the registered primary), another open-label part improved without significance, and the randomized part stopped at 4 vs 4: is it unsettled, or does the single-arm rule score the open-label response against a model that predicted none (contra)? The single-arm rule covers only trials with no bar set in advance.",
+  "Safety on a sponsor toxicology track first public after the patient data, when the same harm (sedation with allopregnanolone in animals) was in the open literature long before the trial: is the track a retrodiction by its own publication date, or does the earlier literature make it a prospective prediction (same), or a separate track?",
+  "A model run with a member drug that predicts no benefit (allopregnanolone worsened tremor in the knockout mice) and that the sponsor did not cite: does it open the efficacy track for a sibling member never dosed in it (zuranolone, product_in_model false), or is that cell an empty list because no disease model was relied on?",
+  "Engagement retrodiction against a non-member drug at another site of the same receptor: benzodiazepines raised human EEG beta power long before the 2000 rat allopregnanolone study, which reproduced that direction. Do benzodiazepines count as 'the same target and action' for a GABR (pan) positive-modulator tile, making the opener retro at 2000 (proposed here), or does only a neurosteroid-site drug count, leaving it untested until the 2007 human allopregnanolone EEG?"
+ ]
+}

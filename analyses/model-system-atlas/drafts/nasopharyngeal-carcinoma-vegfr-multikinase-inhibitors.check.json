@@ -1,0 +1,243 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/nasopharyngeal-carcinoma-vegfr-multikinase-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year with status untested",
+   "note": "DOI resolves to Mu 2015 (PMID 26073526, Int J Radiat Biol 91:771, epub 2015-09-21). Quote verbatim in the abstract. Opener at 2015 is right; full text refused (HTTP 403), so abstract only."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction: for engagement, a model first public after a patient result on the same target, member drug or not, is a retrodiction scored retro when it reproduced it",
+   "note": "Lim 2011 (PMID 21712450, epub 2011-06-28) quote verbatim in abstract. Retro by date holds. Mu's abstract reports the vessel fall only for famitinib plus radiation; the drug-alone arm is unread. Rests on rule question 1."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "rule": "Engagement: did the PD readout the model used move in dosed humans",
+   "note": "Chen 2018 quote verbatim (PMC6235389 full text; epub 2018-11-01). Patients had ultrasound perfusion on famitinib alone; the mouse readout was histological vessel density, reported for the radiation combination. Same or not_measured is rule question 1. Earlier congress report not searched.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: Chen 2018 read; quote holds. Is ultrasound perfusion in patients the xenograft's microvessel-density readout moving (same) or a readout no trial measured (untested)? Also open: combination-arm model against drug-alone patients; prospective after a sibling drug's result."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dose: a sponsor's trough, an MTD or the drafter's arithmetic is not a model's target; no stated target or margin is untested",
+   "note": "Chen 2018 full text confirms the 25 mg limit is cited to Zhou 2013, the solid-tumour phase 1, not to a model. Mu's mouse dose is still unread (publisher 403); the abstract states no human target or margin."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year with status untested",
+   "note": "Quote verbatim in Mu 2015 abstract (91% combined, 35% radiation, 46% famitinib). Opener at 2015 stands; registry shows famitinib's nasopharyngeal trials posted 2011, before any public disease model."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction: a model first public after a patient result on the same target is scored against it, retro when reproduced",
+   "note": "Lim 2011 quote verbatim in abstract; clinical benefit rate 54.5%, 2 partial responses of 33 confirmed. Retro at 2015 by date holds. Sunitinib (Hui 2011) is an earlier patient result of the same kind and does not move the year."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy: a member drug combined with another active drug is scored on the trial's primary endpoint with combination_with set; a single-arm trial is scored on its primary endpoint",
+   "note": "Ding 2023 quote verbatim in full text (PMC10319986); primary endpoint response rate, Simon two-stage bar met with 6 of 18. NCT04346381 has no posted results. Year 2023 stands unless a congress report exists; that search could not be run.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: same trial as efficacy 5 and 7; ASCO 2022 abstract e18031 (read) dates the response rate at 2022. Status same undisputed; draft year and source changed to match."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "rule": "Safety: a statement that the drug was well tolerated, even in a paper about efficacy, is a safety prediction of that model and is scored",
+   "note": "Mu 2015 full text refused again, so a body-weight or tolerability sentence cannot be excluded. If present it scores against Chen 2018: two dose-limiting toxicities at 25 mg with chemoradiotherapy, single-agent stage 'generally well tolerated'. Patient quotes verified."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "What the model is: animals dosed with a sibling drug are allowed, product_in_model false; each cell opens at model_first_use_year untested",
+   "note": "Hui 2010 (PMID 20467883, epub 2010-05-15) quote verbatim in abstract. Opener 2010 right. Chen 2018 names sunitinib's preclinical results in this disease as background but cites two TNP-470 papers, not Hui.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "rule": "Engagement: did the PD readout the model used move in dosed humans",
+   "note": "Chen 2018 quote verbatim (PMC6235389); 2018 holds; not a retrodiction (model 2010, first patient results 2011). Xenograft microvessel density against ultrasound perfusion is rule question 1, as for engagement 3, here with a sibling drug as well.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: Chen 2018 read; quote holds. Is ultrasound perfusion in patients the sunitinib xenograft's microvessel-density readout moving in humans (same), or a readout no trial measured (untested, not_measured)?"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year with status untested",
+   "note": "Yu 2014 (PMID 25920197, Yao Xue Xue Bao Dec 2014, no DOI) quote verbatim in the English abstract. Opener 2014 stands; not disease-specific, which dose allows. Chinese full text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction: for dose only the same drug's own earlier patient result makes a model one; it is retro when it reproduced the human data, never same",
+   "note": "Quote verbatim in abstract; ratios 1.63 and 1.57, within 2-fold. Observed human data preceded the model (famitinib phase 1, Zhou 2013), so retro is right. The model named no dose or margin; exposure only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "What the model is: animals dosed with a sibling drug are allowed, product_in_model false; each cell opens at model_first_use_year untested",
+   "note": "Hui 2010 quote verbatim in abstract (conclusions). Opener 2010 right: sunitinib's own phase 2 here was epub 2011-02-11 (PMID 21317222), after the model. An earlier congress report of that trial could not be searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2022,
+   "rule": "Evidence rule 6: year is the earliest public date of the comparison, congress abstract included",
+   "note": "Ding 2023 quote verbatim (PMC10319986). Status same holds under the combination rule (rule question 4). ASCO 2022 abstract e18031 (doi:10.1200/jco.2022.40.16_suppl.e18031, June 2022) already reported 5 of 15 responding, 33.3%: year 2022, not 2023.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: ASCO 2022 abstract e18031 (read; published 2022-06-01) reports response rate 33.3%, 5 of 15, on the primary endpoint. Same stands; year 2022, draft source moved to the abstract. Combination rule question stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Working rule for cross_indication tracks (admission rule open): admitted when the trial paper cites the other indication's data as its basis",
+   "note": "Admitted: Ding 2023 full text cites endometrial, liver and kidney combination trials (refs 11-15) directly before the quoted hypothesis. NCT04346381 first posted 2020-04-15. The open-rule line is in confidence_note, not note.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2022,
+   "rule": "Evidence rule 6: year is the earliest public date of the comparison, congress abstract included",
+   "note": "Quote verbatim; model_src Rini 2019 is Ding's reference 14. Same on the pre-set response bar holds. ASCO 2022 abstract e18031 (doi:10.1200/jco.2022.40.16_suppl.e18031, June 2022) made the 33.3% response rate public: year 2022. Admission rule open.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: ASCO 2022 abstract e18031 (read) made the 33.3% response rate public in June 2022. Same stands; year 2022, draft source moved to the abstract. Cross-indication admission rule is open."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "rule": "Safety: a statement that the drug was well tolerated, even in a paper about efficacy, is a safety prediction of that model and is scored",
+   "note": "Quote verbatim in Hui 2010 abstract; no famitinib trial here gave docetaxel, so untested fits the abstract. Publisher full text refused, so a single-agent tolerability sentence cannot be excluded; whether a sibling drug's tolerability scores famitinib is undecided.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Working rule for cross_indication tracks (admission rule open): admitted when the trial paper cites the other indication's data as its basis",
+   "note": "Admitted, more weakly than efficacy: Ding cites the other cohorts (refs 16-19) for the regimen in Methods and compares toxicity in Discussion. Those papers date from 2021-2022; a 2020 congress report was not checked.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2022,
+   "rule": "Evidence rule 6: year is the earliest public date of the comparison, congress abstract included",
+   "note": "Quote verbatim; model_src Qu 2021 is Ding's reference 17. Same with partial holds; necrosis follows in the next sentence. ASCO 2022 abstract e18031 (doi:10.1200/jco.2022.40.16_suppl.e18031, June 2022) reported grade 3 or worse events in 46.7% with pharyngeal necrosis and haemorrhage: year 2022.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: ASCO 2022 abstract e18031 (read) reports grade 3+ events 46.7% with pharyngeal necrosis and haemorrhage; kidney cohort public 2021. Same, partial stands; year 2022. Stated comparison is Ding 2023, kept as source. Admission rule open."
+  }
+ ],
+ "missing": [
+  "Sibling-drug disease model with no track: sunitinib in nasopharyngeal carcinoma cell lines and xenografts (Hui 2011, Invest New Drugs, PMID 20467883, public 2010), a VEGFR multikinase inhibitor in this disease's model before famitinib entered patients in 2011. It would be a product_in_model: false track; I matched it by PubMed search and did not open it, and Chen 2018 does not cite it.",
+  "Chen 2018 states its own rationale: 'Preclinical studies have demonstrated that both famitinib and sunitinib are synergistic with radiation [32, 33]', where 32 is Mu 2015 and 33 is Schueneman 2003 (SU11248 with fractionated irradiation in murine tumour models, PMID 12873999; not nasopharyngeal). The draft's judgement says Chen cites Mu only for synergy, which is right, but the trial calls that its basis, so the radiation prediction has a stated source link the draft could quote.",
+  "Unreported trials confirmed on ClinicalTrials.gov, no results posted and no linked publication: NCT01392235 (famitinib alone, 58 patients, primary clinical benefit rate, completed 2015-04), NCT01462474 (posted results none; published as Chen 2018), NCT02698111 (donafenib, phase 1/2, 20 enrolled, terminated for 'Corporate policy adjustments'), NCT05020925 (SHR-1701 with famitinib, status unknown; not in the draft). PubMed returns no results paper for any of the three unpublished ones.",
+  "Tier 4 source the draft does not use: Hu 2026, single-arm meta-analysis of PD-1/PD-L1 inhibitors with apatinib, anlotinib or famitinib in recurrent or metastatic nasopharyngeal carcinoma (doi:10.1002/cam4.72340, PMID 42811914); pooled grade 3 or worse nasopharyngeal necrosis 14%. It changes no status.",
+  "Not searched: congress abstracts (ASCO, ESMO, CSCO) for Ding 2023, Chen 2018, the single-agent phase 2 and the donafenib trial. The session's web search budget was used up after one query, which found nothing for NCT01392235. Donafenib's lack of a track is therefore confirmed from the registry and PubMed only.",
+  "Congress report the draft does not use: Chen M-Y et al., ASCO 2022 abstract e18031, 'Camrelizumab plus famitinib in patients with recurrent or metastatic nasopharyngeal carcinoma: Data from an open-label, multicenter phase II basket study' (doi:10.1200/jco.2022.40.16_suppl.e18031, published 2022-06-01; NCT04346381): 15 patients, response rate 33.3%, grade 3 or worse treatment-related events 46.7%. It dates the camrelizumab comparison at 2022 on every track that uses Ding 2023, including efficacy 3 (verdict already written, not changed here).",
+  "No further model system found by the models check. Not searched: a congress report of sunitinib's phase 2 in this disease before May 2010, which would make the sunitinib xenograft a retrodiction for efficacy (web search budget used up after one query)."
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "Engagement readout identity: the model measured microvessel density by histology; patients were measured by perfusion imaging (DCE-CT, contrast ultrasound). Is that the model's readout moving in humans (same/retro, downstream), or a readout no trial measured (untested, not_measured)?",
+  "A retrodicting model's 'first prospective prediction afterwards': does a later result for a member drug count as prospective when the same readout had already moved in patients on a sibling drug before the model was public (perfusion fell on pazopanib in 2011, model 2015, famitinib perfusion 2018)? As written the 2018 entry is same; the model could not have been wrong in a new way.",
+  "A model's arm matched to the wrong regimen: the abstract reports the vessel fall for famitinib plus radiation, and both patient comparisons are of drug alone. Does a combination-arm model readout predict the single-agent patient readout, or is it a condition the model did not test?",
+  "Combination rule on a model that cannot carry the partner: a nude-mouse xenograft cannot respond to a PD-1 antibody, and the trial's authors say they cannot tell the combination's effect from famitinib's. The rule scores it same; should the only prospective efficacy match on a track be allowed to rest on that alone while the single-agent phase 2 (NCT01392235) is unreported?",
+  "Cross-indication track with two source sets under one model_id: the efficacy cell rests on other drugs in other tumours (axitinib, lenvatinib or bevacizumab with a PD-1 or PD-L1 antibody; product_in_model false), the safety cell on the same famitinib and camrelizumab regimen in the basket trial's other cohorts (product_in_model true). One system or two? If two, the safety system's first public year is 2021 unless a 2020 congress report exists, not the 2020 registration.",
+  "Retrodiction on a cross-indication track: other tumours' combination results (2019 onwards) became public after single-agent patient results on this target in this disease (pazopanib and sunitinib, 2011). Read literally the efficacy rule makes the source a retrodiction, yet it cannot reproduce a result in a disease it never studied. The draft scores only the 2023 comparison; is an earlier retro or contra entry owed?",
+  "Sibling-drug safety: when the animals carried a sibling drug (sunitinib) and safety is a claim about the drug, does a tolerability statement in that model score against the member drug's patients at all?"
+ ]
+}

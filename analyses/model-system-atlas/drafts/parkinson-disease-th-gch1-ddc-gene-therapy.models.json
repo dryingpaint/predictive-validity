@@ -1,0 +1,27 @@
+{
+ "tile": "parkinson-disease-th-gch1-ddc-gene-therapy",
+ "searched": [
+  "Draft, check.json (missing list, rule questions) and the tile spec in tiles_two.json read; manifest.csv has no rows for ProSavin or OXB-102 (no NDA/BLA), so there is no FDA review text to grep",
+  "Europe PMC search: ProSavin OR OXB-102 OR AXO-Lenti-PD (347 hits, first 100 titles read for model systems; the rest are off-topic matches)",
+  "PubMed esearch: (ProSavin OR OXB-102 OR AXO-Lenti-PD OR (equine infectious anemia virus AND tyrosine hydroxylase AND cyclohydrolase)) NOT review: 14 records, all titles read",
+  "PubMed abstracts: 27470285 (Stewart 2016, human neuronal cells), 24412048 (Palfi 2014), 21070114 (Stewart 2011 producer cell line), 23461548, 19262613, 20127558, 24581302, 25799659",
+  "Europe PMC full text: PMC13602281 (Rowe 2026), PMC6685641 (Badin 2019), PMC6157351 (Palfi 2018), searched for rat, in-vitro, toxicology, dose-scaling, levodopa-challenge, PET and dyskinesia statements",
+  "Lancet 2014 full text (doi 10.1016/S0140-6736(13)61939-X): Unpaywall reports no open copy and no repository copy, HAL has none, PubMed lists no PMC id; not read",
+  "Patient-level uses (patient-derived cells or organoids, ex-vivo sensitivity), human challenge, human genetic and in-silico or QSP dose models for the two member drugs: looked for among the titles above, none found",
+  "Second Europe PMC query for rat, toxicology, organoid and in-silico work on the member drugs returned HTTP 502 and was not retried"
+ ],
+ "added_models": [],
+ "considered_not_added": [
+  "Human neuronal cells transduced in vitro (Stewart 2016, https://doi.org/10.1089/humc.2016.056, abstract read): OXB-102's vector made more L-Dopa and dopamine than ProSavin, and Rowe 2026 cites it for 'at least a fivefold greater dopamine production per transduced cell'. No patient comparison: SUNRISE-PD's PET imaging was never completed and no source states a human dose from these cells. The system was built after ProSavin's patient result.",
+  "Levodopa challenge in the OXB-102 MPTP macaques (Badin 2019): a readout of the system the draft already tracks as mptp-macaque-striatal-lentivector, not a separate system. 'No behavioral adverse events were observed during L-Dopa challenge in any group' bears on the draft's safety track for on-medication dyskinesia.",
+  "MPTP macaques with established levodopa-induced dyskinesia given ProSavin (Jarraya 2009): same system as the draft's macaque track; abstract only, paper not open.",
+  "In-vivo expression study of the OXB-102 vector (Stewart 2016, 'expression of all three dopamine enzymes in vivo'): species not given in the abstract, full text not open; no patient comparison.",
+  "Producer-cell-line comparability studies of ProSavin in vivo (Stewart 2011, PMID 21070114): a manufacturing comparison of transduction and immunogenicity, with no prediction compared with patients.",
+  "ProSavin toxicology and biodistribution studies: Badin 2019 refers to 'previous pre-clinical analyses of ProSavin' but cites only Jarraya 2009 and the Lancet paper; no separate published study found.",
+  "AAV vectors carrying TH, GCH1 and AADC in rats and macaques, and AADC-only gene therapy: products outside the member list, with no source tying them to ProSavin or OXB-102 patient results.",
+  "People with TH or GCH1 deficiency (dopa-responsive dystonia) as a human genetic system: no source found that compares it with the class's patient results.",
+  "Cross-indication track: none; both member drugs were tested only in Parkinson disease.",
+  "Senova 2025 (https://doi.org/10.1016/j.neurot.2025.e00629): eight ProSavin patients who later had deep brain stimulation; patient-side description, not a model system.",
+  "Not verified for the draft's ProSavin dose entry: whether the Lancet 2014 paper says the three doses were scaled from the macaque dose. Its full text has no open copy; Palfi 2018 (full text) gives the doses and no scaling statement."
+ ]
+}

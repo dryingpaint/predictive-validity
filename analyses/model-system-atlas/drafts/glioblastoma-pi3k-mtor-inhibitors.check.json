@@ -1,0 +1,162 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/glioblastoma-pi3k-mtor-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested, not_measured)",
+   "note": "Heffron quote verbatim in PMC4834666. Wen 2020 full text (eScholarship author manuscript) read: patient PD was FDG-PET and tissue drug levels; tissue assays were PTEN/PIK3CA only, no pAKT. Untested stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (opener at model_first_use_year)",
+   "note": "Quote verbatim in Heffron full text. NCT01547546 start 2012-04 confirmed. model_id differs from the efficacy track although both include subcutaneous U87; one system should keep one slug."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dose table: target reached, stated margin held",
+   "note": "Full text: 45 mg exceeded the 60% TGI exposure in 7 of 8 patients; Fig 1B names U87 subcutaneous xenograft, citing Salphati 2016, so model_src should be that. ASCO 2016 abstract text not retrievable; 2016 date unverified."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (opener); retrodiction rule",
+   "note": "Quote verbatim in Salphati 2016 abstract (PMID 27638506, epub 2016-09-16). Heffron states the subcutaneous-as-surrogate line verbatim. Voxtalisib glioma patient data (2013-15) predate publication but not the 2012 proxy; see rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy: primary endpoint; evidence rule 2 (tier 5, trial_unreported)",
+   "note": "Both 6-K exhibits fetched from EDGAR: 2022 quote and 2024 patient_trials quote verbatim; 14.77 vs 13.84 and 8.05 vs 9.69 months confirmed. Registry: paxalisib alone 45 then 60 mg, no results posted. 2022 vs 2024 dating is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested, unsettled)",
+   "note": "Quote verbatim in Beaufils 2017 abstract. NCT02850744: terminated, start 2015-07, completed 2017-11, no results. A bimiralisib glioblastoma cell model exists (Yang 2020, U87/U251), published after termination; status unchanged."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested, unpublished)",
+   "note": "Quote verbatim in Wen 2020 abstract and full text; the full text describes no toxicology studies. The xenograft 'well tolerated' statement is left unscored in safety; see missing and rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (opener at model_first_use_year)",
+   "note": "Quote verbatim in Salphati 2024 abstract (PMID 38197324, epub 2024-01-15); full text not read. Opener at first public date; no earlier public statement of a model-predicted human dose known. Class level correct.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction rule (dose: same drug's own earlier patient result); rule 6 (year is the later side)",
+   "note": "Wen 2020 quote verbatim in abstract (epub 2020-01-14); model quote verbatim in Salphati abstract. Model public 2024, after paxalisib's own patient dose data: retro, not same. NCT03522298 confirms 60 mg starting cohort. Partial fits: 56 mg exceeds the recurrent MTD.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (opener at model_first_use_year)",
+   "note": "Quote verbatim in Zhang abstract (PMID 40973484; print 2026-02, copyright 2025). Full text embargoed. Models answer a class question, not patient selection, so class level stands. Abstract does not say every single-agent arm used paxalisib.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction rule (efficacy: any earlier patient result on the target); evidence rule 2 (tier 5, trial_unreported)",
+   "note": "Kazia 6-K exhibit refetched from EDGAR: quote verbatim (1 Aug 2022). Model first public 2025, so retro, year 2025. Model side abstract only: it reports monotherapy resistance but no single-agent paxalisib effect size, so the match rests on low-confidence wording.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (opener at model_first_use_year)",
+   "note": "Quote verbatim in Duchatel 2024 full text (PMC10940093, published 2024-02-06). NSG and C57BL/6J tumour-naive mice at 10 mg/kg/day confirmed. Run 'to address the reported hyperinsulinemia/hyperglycemia seen in clinical studies', so never prospective.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction rule (safety: same drug's own earlier patient result); safety: this disease's patients measured",
+   "note": "Quote verbatim in abstract; text says 'Consistent with previous results of patients treated with PI3K inhibitors', so comparison_stated holds. Retro, 2024 correct. Registry confirms 13/30 non-serious and 4/30 serious hyperglycaemia, but posted 2025-03-24, after the entry's year.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Safety: no track for the U87 xenograft tolerability statement ('Each of these doses was well tolerated', Heffron 2016, doi:10.1021/acsmedchemlett.6b00005). The brief scores such a statement as a safety prediction; patients had dose-limiting stomatitis at 45 mg and mucosal inflammation at 65 mg (Wen 2020), and stomatitis and hyperglycaemia at 75 mg (ASCO 2022, doi:10.1200/JCO.2022.40.16_suppl.2047).",
+  "Dose: Salphati 2024 (Xenobiotica, doi:10.1080/00498254.2024.2303586, epub 2024-01-15; abstract only) fits a PK/PD model to the subcutaneous U87 xenograft with human PBPK and states 'a dose of 56 mg may be efficacious in humans'. Published after paxalisib's own patient PK (2020), so a dose retrodiction on the U87 track (patients: MTD 45 mg recurrent, 60 mg newly diagnosed).",
+  "Dose: the Phase 2 in newly diagnosed unmethylated glioblastoma (NCT03522298; primary endpoint dose-limiting toxicities; MTD 60 mg; ASCO 2020 doi:10.1200/JCO.2020.38.15_suppl.2550, ASCO 2022 doi:10.1200/JCO.2022.40.16_suppl.2047, registry results 2025-03-24) is a later patient dose source with no dated entry; it changes no status.",
+  "Dose: the model side Wen 2020 cites for the exposure target is Salphati 2016 (doi:10.1124/dmd.116.071423, Fig 1B legend: 'exposure targets from a U87 (PTEN null) subcutaneous xenograft model'), not Heffron 2016; the draft's judgement inferred Heffron from the abstract.",
+  "Model ids: the U87 system carries three slugs (mouse-brain-u87-pakt, u87-xenograft-exposure-target, u87-gs2-orthotopic-gbm-mouse); the efficacy slug's own description includes the subcutaneous U87 that the dose slug names.",
+  "Efficacy/patient-level: patient-derived glioblastoma organoids, primary cells and xenografts treated with paxalisib (Zhang 2026, Neuro Oncol, doi:10.1093/neuonc/noaf224; abstract only) report resistance to PI3K inhibition alone. Published after GBM AGILE, so a retrodiction candidate with no track.",
+  "Engagement: Ellingson's MR-PET analysis of the Phase 1 (SNO 2019 doi:10.1093/neuonc/noz175.704; Clin Cancer Res paper, data doi:10.1158/1078-0432.c.6529167) and ESMO 2022 abstract 280O on paxalisib pharmacodynamics in the Phase 2 (doi:10.1016/j.annonc.2022.07.414) were not read by drafter or checker; a patient pAKT readout there cannot be excluded.",
+  "Bimiralisib: Yang 2020 (Oncol Rep, doi:10.3892/or.2020.7472) treats U87 and U251 glioblastoma cells with PQR309; PMID 31618458 (J Neurochem 2020, dual PI3K/mTOR plus AKT inhibition in glioblastoma) was not opened. Neither changes the untested status.",
+  "Not found by the checker either: a peer-reviewed or congress report of the GBM AGILE paxalisib arm (Europe PMC rate-limited, web search budget exhausted), the text of the ASCO 2016 abstract (doi:10.1200/JCO.2016.34.15_suppl.2012, published 2016-05-20), and any paxalisib toxicology."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "GBM AGILE dating: in August 2022 the arm 'did not meet pre-defined criteria for continuing to a second stage' while the sponsor, still blinded, said this allowed no inference on outcome; survival medians were first public in July 2024. Is the contra dated 2022 or 2024?",
+  "A xenograft paper's 'well tolerated' line is used as the dose margin (margin_stated true, held). Is it also scored as its own safety track, given patients showed stomatitis, mucositis and hyperglycaemia the mouse did not report, or does 'count the harm once' keep it out of safety?",
+  "Does a member drug whose only cited model is not a model of the tile's disease (bimiralisib: rat xenograft of unstated tumour type, brain penetration) open an untested efficacy track, or is it left out so that only disease models open tracks?",
+  "Retrodiction when the model was run before, but first public after, another drug's patient result at the same target: voxtalisib glioma data were public 2013-2015, the paxalisib models were run by 2012 and published in 2016. The brief says 'first public'; the draft uses the 2012 proxy.",
+  "The Phase 1 cohort was 70% WHO grade IV and 30% grade III glioma. The 80% rule is written for biomarker contexts and efficacy; does a mixed high-grade glioma cohort count as glioblastoma patients for dose, engagement and safety?"
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "tile": "hepatocellular-carcinoma-fgfr-vegfr-multikinase-inhibitors",
+ "searched": [
+  "Read the draft, its check file (missing list) and the tile spec (members: brivanib alaninate, dovitinib); sources/manifest.csv has no FDA review rows for either member",
+  "PubMed: brivanib AND (RIP1-Tag2 OR evasive resistance OR pancreatic neuroendocrine)",
+  "PubMed: (brivanib OR dovitinib) AND hepatocellular AND (organoid OR patient-derived OR ex vivo OR orthotopic OR rat)",
+  "PubMed: (brivanib OR dovitinib) AND (predict* OR translat*) AND (pharmacokinetic* OR PBPK OR modeling) AND (preclinical OR xenograft OR mouse)",
+  "PubMed: (brivanib OR dovitinib OR TKI258) AND hepatocellular AND (biomarker OR FGF19 OR FGFR) AND (xenograft OR mice)",
+  "Europe PMC reference lists of Llovet 2013 (BRISK-PS), Johnson 2013 (BRISK-FL) and Finn 2012 (second-line phase 2) for the model papers they cite",
+  "PMC full text of Allen 2011 (PMC3156934): doses, survival comparisons, tolerability statements, statement on the HCC trials",
+  "Crossref abstracts of Allen 2009 (10.1158/1535-7163.TARG-09-B16) and Raoul 2009 (10.1200/jco.2009.27.15_suppl.4577)",
+  "ClinicalTrials.gov API: results posting dates for NCT00825955 and NCT00858871 (none posted)"
+ ],
+ "added_models": [
+  {
+   "model_id": "rip1-tag2-pnet-mouse-vegf-evasive-resistance",
+   "model": "RIP1-Tag2 transgenic mouse of pancreatic neuroendocrine tumour that relapses on VEGF-pathway inhibitors (Allen, Walters, Hanahan; brivanib first line and second line after DC101 or sorafenib)",
+   "model_kind": "animal",
+   "model_first_use_year": 2009,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "model_id": "rip1-tag2-pnet-mouse-vegf-evasive-resistance",
+      "model": "RIP1-Tag2 transgenic mouse of pancreatic neuroendocrine tumour that relapses on VEGF-pathway inhibitors (Allen, Walters, Hanahan; brivanib first line and second line after DC101 or sorafenib)",
+      "model_kind": "animal",
+      "prediction_level": "class",
+      "model_first_use_year": 2009,
+      "drug": "brivanib alaninate",
+      "route": "oral",
+      "subjects": "patients",
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "model_filed": false,
+      "product_in_model": true,
+      "imported_from": null,
+      "source_calls_it": null,
+      "population_group": "stage_or_line",
+      "combination_with": null,
+      "endpoint_role": "primary",
+      "outcome_tested": null,
+      "year": 2009,
+      "status": "retro",
+      "retrodiction": true,
+      "model_src": "https://doi.org/10.1158/1535-7163.TARG-09-B16",
+      "epub_year": 2009,
+      "print_year": 2009,
+      "registry_date": "2023-12-01",
+      "magnitude": "direction_only",
+      "magnitude_basis": "model: tumour stasis first line and reduced tumour size second line after VEGF-inhibitor failure; patients: single-arm phase 2 interim reported as activity in both lines; not commensurable",
+      "population": "Unselected advanced HCC, first line (n=55) and second line after an angiogenesis inhibitor, mostly sorafenib (n=41); single-arm phase 2 interim",
+      "confidence": "low",
+      "confidence_note": "Both sides are congress abstracts read in full on Crossref. The patient abstract's tables (response and PFS figures) were not retrievable. The mouse is a pancreatic neuroendocrine tumour model, not HCC. The abstract says brivanib; the dosed form (alaninate prodrug) is not stated.",
+      "src": "https://doi.org/10.1158/1535-7163.TARG-09-B16",
+      "srcLabel": "Allen 2009",
+      "quote": "Thus, while brivanib has clear benefits in second line therapy following failure of VEGF inhibitors, it may in some indications, as illustrated by this PNET model, be even more efficacious when used in a first line setting.",
+      "note": "Retrodiction by date: the mouse result (late 2009) followed the HCC phase 2 interim (ASCO May 2009), which reported activity first line and after sorafenib.",
+      "short": "Mouse result followed phase 2 interim",
+      "patient_trials": [
+       {
+        "nct": "NCT00355238",
+        "registry_date": "2023-12-01",
+        "doi": "10.1200/jco.2009.27.15_suppl.4577",
+        "quote": "Brivanib has activity as both first-line and second-line post-sorafenib systemic treatment in HCC."
+       }
+      ],
+      "judgement": "Efficacy is a claim about the target, so a model first public after a same-mechanism patient result is a retrodiction; Raoul ASCO 2009 (20 May 2009) precedes this abstract (Mol Cancer Ther December 2009 supplement). It reproduced activity in both lines, hence retro and no untested opener, as the draft does for tracks born retrodictions. The same abstract also says brivanib could not reverse regrowth once sorafenib had been allowed to fail; the phase 2 interim cannot test that. If the single-arm interim is held too weak to be 'the clinic knowing the answer', this entry becomes an untested opener."
+     },
+     {
+      "model_id": "rip1-tag2-pnet-mouse-vegf-evasive-resistance",
+      "model": "RIP1-Tag2 transgenic mouse of pancreatic neuroendocrine tumour that relapses on VEGF-pathway inhibitors (Allen, Walters, Hanahan; brivanib first line and second line after DC101 or sorafenib)",
+      "model_kind": "animal",
+      "prediction_level": "class",
+      "model_first_use_year": 2009,
+      "drug": "brivanib alaninate",
+      "route": "oral",
+      "subjects": "patients",
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "model_filed": false,
+      "product_in_model": true,
+      "imported_from": null,
+      "source_calls_it": null,
+      "population_group": "stage_or_line",
+      "combination_with": null,
+      "endpoint_role": "primary",
+      "outcome_tested": null,
+      "year": 2011,
+      "status": "contra",
+      "retrodiction": false,
+      "model_src": "https://doi.org/10.1158/1078-0432.CCR-10-2847",
+      "epub_year": 2013,
+      "print_year": 2013,
+      "registry_date": null,
+      "magnitude": null,
+      "magnitude_basis": "model: survival longer on second-line brivanib than on continued sorafenib (p=0.002 early switch, p=0.028 late switch) and on first-line brivanib than sorafenib (p=0.001); patients: OS HR 0.89 (95.8% CI 0.69-1.15) vs placebo after sorafenib; first-line OS HR 1.06 vs sorafenib, non-inferiority not met",
+      "population": "Unselected, advanced HCC after sorafenib failure or intolerance (BRISK-PS, n=395, placebo-controlled)",
+      "confidence": "medium",
+      "confidence_note": "Allen 2011 read in full text (PMC3156934); Llovet 2013 and Johnson 2013 at abstract level. Both trial papers list Allen 2011 in their references (Europe PMC), but their text was not read, so the comparison is paired, not stated. Year 2011 rests on the sponsor's December 2011 announcement as quoted by the checker from the BMS 10-K (https://www.sec.gov/Archives/edgar/data/14272/000119312512066416/d302058d10k.htm), which I did not open; its day is unverified and does not matter here, since the model was public from 2009. ClinicalTrials.gov shows no posted results for NCT00825955 or NCT00858871.",
+      "src": "https://doi.org/10.1200/JCO.2012.47.3009",
+      "srcLabel": "Llovet 2013",
+      "quote": "In patients with HCC who had been treated with sorafenib, brivanib did not significantly improve OS.",
+      "reason": "Phase 3 missed OS after sorafenib",
+      "note": "Mice lived longer on second-line brivanib after sorafenib; BRISK-PS (December 2011) missed OS against placebo, and BRISK-FL missed non-inferiority to sorafenib first line.",
+      "short": "BRISK-PS missed OS after sorafenib",
+      "patient_trials": [
+       {
+        "nct": "NCT00825955",
+        "registry_date": null,
+        "doi": "10.1200/JCO.2012.47.3009",
+        "quote": "Median OS was 9.4 months for brivanib and 8.2 months for placebo (hazard ratio [HR], 0.89; 95.8% CI, 0.69 to 1.15; P = .3307)."
+       },
+       {
+        "nct": "NCT00858871",
+        "registry_date": null,
+        "doi": "10.1200/JCO.2012.48.4410",
+        "quote": "Our study did not meet its primary end point of OS noninferiority for brivanib versus sorafenib."
+       }
+      ],
+      "judgement": "Paired by me. Allen 2011 itself names these trials as the test: 'Initial insight into the predictive value of these preclinical results and implications may come from current clinical trials comparing brivanib and sorafenib in HCC'. Contra on OS, the endpoint the mouse survival trials read. Two cautions: the mouse comparator second line was continued sorafenib, the trial's was placebo; and the model itself found second-line brivanib 'less beneficial when initiated later', after progression, which is the BRISK-PS population, so a reader could call the second-line result a partial match. The first-line claim (brivanib survival above sorafenib) is contradicted outright by BRISK-FL (HR 1.06), public later (JCO online August 2013; announcement date not checked), so the track ends contra either way."
+     }
+    ]
+   }
+  }
+ ],
+ "considered_not_added": [
+  "RIP1-Tag2 mouse, engagement, dose and safety cells: Allen 2011 reads tumour vascularity and hypoxia (no HCC trial measured them in tissue), gives mouse mg/kg only (75 mg/kg from a dose-response) and makes no tolerability statement in its main text (supplement not read), so only efficacy is written",
+  "Orthotopic HCC cell-line xenograft for dovitinib (Chen 2012, https://doi.org/10.1186/1479-5876-10-245): the same system as the draft's hcc-human-cell-line-xenograft-mouse; no new track",
+  "Dovitinib on non-liver xenografts and its plasma FGF23 / PBMC pERK readouts in phase 1: the system is the draft's human-tumour-xenograft-mouse-non-liver; a dovitinib track on it was not searched within budget",
+  "Serum collagen IV (Ayers 2007 L2987 xenografts vs Raoul ASCO 2009 HCC patients: 'Treatment-induced reductions in serum Collagen IV appear to correlate with long term outcome'): a real HCC-patient engagement comparison, but on the draft's existing non-liver xenograft track, so it is left to the check/adjudication pass",
+  "Neoadjuvant dovitinib in HCC (Woei-A-Jin 2021, https://doi.org/10.1002/onco.13901: intratumoral perfusion fell; plasma VEGF-A, VEGF-D, PlGF rose): patient engagement data for dovitinib that the draft's dovitinib engagement tracks do not use; existing systems, so not added here",
+  "FGFR-1/2 expression as a predictor of brivanib sensitivity across the patient-derived HCC lines (Huynh 2008): patient-level claim on a system the draft tracks; no trial selected or stratified on it, so no comparison found",
+  "RCC tumorgraft model for dovitinib (Sivanand 2012) and FGFR1-amplified breast xenograft HBCx2 (Andre 2013): compared with patients of other diseases only; no source ties them to the HCC programme",
+  "Patient-derived HCC organoids, ex-vivo drug sensitivity or PDX co-clinical use of brivanib or dovitinib: none found",
+  "In-silico / QSP dose models: none found for HCC; the animal-to-human dose prediction of Marathe 2009 is on the draft's track and its predicted human dose is still unread (full text unreachable)",
+  "Cross-indication tracks (colorectal for brivanib, renal cell for dovitinib): no source found that cites the other indication's data as the basis of the HCC programme; not added under the standing rule"
+ ]
+}

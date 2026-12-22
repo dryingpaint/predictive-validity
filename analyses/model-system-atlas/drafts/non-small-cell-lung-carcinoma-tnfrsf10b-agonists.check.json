@@ -1,0 +1,227 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-tnfrsf10b-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 20150762 abstract carries the quote verbatim; Herbst 2010 abstract gives only 'did not appear to be associated with tumor response'. Full texts refused, so the direction of human caspase-3 stays unread."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 24045184 abstract carries the quote verbatim; epub 2013-09-17. Opener for tigatuzumab in the imaging model.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: the track opens at the model's first public use, EORTC-NCI-AACR 2010 abstract 240 (Nov 2010; ICRT 2012 abstract read), not the 2013 paper. Opener stays untested; year and model_first_use_year set to 2010."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "rule": "Retrodiction (DRAFTER_BRIEF, What the model is); track = one model_id for one member drug",
+   "note": "Dates and quote check out (Doi epub 2010-12-16; Burvenich 2013-09-17). Whether tumour imaging of tigatuzumab 'reproduces' conatumumab occupancy on blood monocytes, on a conatumumab track the model never ran, is undecided: rule question 1.",
+   "adjudicated_status": "drop",
+   "adjudication_note": "Wrong on the facts: the imaging model was public Nov 2010 (EJC Suppl abstract 240), before Doi (2010-12-16), so no retrodiction. Prospectively, monocyte occupancy of another antibody is not the model's readout: drop. Open: cross-drug retro tracks."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2013,
+   "rule": "Dating (rule 6: earliest public date, later of the two sides); retrodiction: a model first public after a patient result on the same target is scored retro, never same",
+   "note": "Public before 2015: AACR 2013 abstract 1174 (Apr) and ASCO 2013 abstract 2583; JCO paper says 'Presented in part' at ASCO 2013. Patient result predates the model paper (Sep 2013): retro (partial), 2013. NCT01220999 results posted 2019-09-23.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Retrodiction rule: the mouse imaging was public Nov 2010 (congress abstract), before AACR 2013 abstract 1174 (read), so prospective. Status table: partial agreement is same, partial. Rule 6: year 2013; src moved to the AACR abstract."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Herbst, Doi and Paz-Ares full texts refused (403 / abstract only), so whether the 20 mg/kg target came from xenograft exposure is still open; untested/no_prediction stands on abstracts only.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose table row 1: no model-stated target or margin in any readable source; untested, no_prediction stands. Herbst 2010 full text still unread, so the origin of the 20 mg/kg target stays open."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read through NCBI PMC (PMC3234651): quote verbatim, 5/15/42 mg/kg twice weekly, no liver enzyme or histology change. Epub 2010-04-05."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Forero-Torres abstract carries the quote; its introduction calls the monkey toxicology 'unpublished results', so the patient result (Feb 2010) preceded the model paper (Apr 2010). Retro, 2010 holds."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2012,
+   "rule": "Dating (rule 6): congress abstract is the earliest public date",
+   "note": "Status holds; year is late. ASCO 2012 abstract 7536 (Von Pawel, 2012-05-20, doi 10.1200/jco.2012.30.15_suppl.7536) reports the same trial: 10 mg/kg then 8 mg/kg every 3 weeks, 'T was well tolerated'.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does the efficacy-only combination rule extend to an antibody-alone monkey margin scored against a chemotherapy-combination trial, or is it 'never run under the regimen' (untested)? Rule 6 year applied: 2012, ASCO abstract 7536 (read)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 18304965 abstract carries the quote verbatim; epub 2008-02-27."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2012,
+   "rule": "Dating (rule 6): congress abstract is the earliest public date",
+   "note": "Contra holds (primary PFS 5.4 vs 4.3 months, HR 0.96). Year is late: ASCO 2012 abstract 7536 reported these numbers on 2012-05-20. NCT00991796 has no posted results.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: ASCO 2012 abstract 7536 (2012-05-20; read) carries the primary PFS result, so year 2012 and src moved to it. Efficacy combination rule: scored on the primary endpoint; contra stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 20150762 abstract carries the quote verbatim (PubMed epub 2010-04-20). No earlier controlled DR5-agonist efficacy result was found, so not a retrodiction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 23370314 abstract carries quote and HRs; primary endpoint PFS per NCT00534027, no posted results. Only the phase 1b part was found at a congress (ASCO 2009 e19048); web search ran out, so a pre-2013 phase 2 report is not excluded."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 18304965 abstract carries the quote verbatim; Kimotsuki 2010 full text also cites it for hepatocytes spared."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2012,
+   "rule": "Dating (rule 6): congress abstract is the earliest public date",
+   "note": "Status holds and is better supported than drafted: ASCO 2012 abstract 7536 says 'the only increased grade 3/4 toxicity was grade 3 neutropenia', so no liver signal. Year should be 2012. Reck hepatic table still unread.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does the efficacy-only combination rule extend to antibody-alone hepatocytes scored against a chemotherapy-combination trial, or is it 'never run under the regimen' (untested)? Rule 6 year applied: 2012, ASCO abstract 7536 (read)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Herbst abstract carries the quote verbatim. A PubMed search for conatumumab toxicology, monkey or hepatocyte studies returned no toxicology paper; Kaplan-Lefko full text was refused, so a tolerability statement there is not excluded."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Wilson quote verbatim in abstract (PMID 21251615, epub Jan 2011). Subset HR 0.47 (0.16-1.35), n=25, first public in ASCO 2012 abstract 7536 (2012-05-20), repeated in Reck 2013, which cites Wilson. Wilson's own genotype prediction unread.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5: a non-significant trend in a 25-patient genotype subset (CI 0.16-1.35), no OS difference, is inconclusive: untested, unsettled stands. Rule 6: opener stays 2011 (model's first use); the 2012 ASCO result changes no status, so patient_trials."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Paz-Ares FCGR3A quote verbatim in abstract (PMID 23370314, epub Feb 2013; no earlier report found). It cites Wilson. Untested/unsettled, 2011, patient level hold. Wilson's reported variant is FCGR2A 131H per Tuthill 2014; trial split FCGR3A.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5: a non-significant OS trend in FCGR3A V carriers (CI 0.43-1.23), PFS by genotype unreported, is inconclusive: untested, unsettled stands at the 2011 opener. Open: rule question 5, unsettled or not_measured when the trial split another variant."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "ADJ_TASK",
+   "note": "Added on adjudication from the missing list: Tuthill 2014 (PMC4240732, full text read; public 2014-06-09), a stated post-trial comparison citing Paz-Ares 2013. Retro, 2014, new ex-vivo track. Open: model is ovarian cells. Graves 2014 still unread."
+  }
+ ],
+ "missing": [
+  "Earlier public report of the tigatuzumab NSCLC phase 2 trial: Von Pawel et al., ASCO 2012 abstract 7536, doi:10.1200/jco.2012.30.15_suppl.7536 (PFS HR 0.96, OS HR 0.95; 10 mg/kg loading then 8 mg/kg every 3 weeks; grade 3 neutropenia 16% vs 4%). Moves three entries to 2012.",
+  "Earlier public reports of the CS-1008 colorectal imaging trial: Ciprotti et al., AACR 2013 abstract 1174 (doi:10.1158/1538-7445.am2013-1174) and ASCO 2013 abstract 2583 (doi:10.1200/jco.2013.31.15_suppl.2583); registry NCT01220999, results first posted 2019-09-23 (registry_date is null in the draft). Abstract texts were not opened.",
+  "A model with no track: Fc-gamma-receptor cross-linking as the patient-level predictor of DR5 antibody activity (Wilson 2011, Cancer Cell, PMID 21251615, shown with drozitumab, a non-member; conatumumab needs a cross-linker in vitro, Kaplan-Lefko 2010). Both NSCLC trials tested it in patients: tigatuzumab FCGR subset PFS HR 0.47 (0.16-1.35), no OS difference (Reck 2013); conatumumab FCGR3A V-carriers OS HR 0.72 (0.43-1.23) (Paz-Ares 2013).",
+  "Conatumumab phase 1b in NSCLC with paclitaxel/carboplatin: Paz-Ares et al., ASCO 2009 abstract e19048 (doi:10.1200/jco.2009.27.15_suppl.e19048), an earlier patient source for dose and safety in this disease; not opened.",
+  "Zoog 2010 (PMID 20623688): Colo205 fine-needle-aspirate caspase-3 assay carried into colorectal and NSCLC patient aspirates; cited only in a confidence note, and its patient-side result was not read by either side.",
+  "Models pass: patient-derived ovarian cancer cells with their own Fc-gamma-receptor immune cells, dosed with conatumumab (Tuthill 2014, Oncogene, PMID 24909167, PMC4240732, first public 2014-06-09; full text read). Fc-receptor cross-linked AMG 655 'never reached' the killing of TRAIL, and the paper sets this beside the failed trials, citing Paz-Ares 2013: 'such xenograft models are not predictive of the potential clinical efficacy of AMG655 and dulanermin'. A stated, post-trial comparison (retrodiction) on conatumumab efficacy in another tumour type; no track. Graves is a co-author.",
+  "Models pass: Graves 2014 (Cancer Cell, PMID 25043603, epub 2014-07-17) still unread: cell.com and sciencedirect returned 403, not in PMC. Whether antibody alone reproduced the clinical failure, and in which lines, is open; Tuthill 2014 above is the readable companion.",
+  "Models pass: inhibitory Fc-gamma-receptor IIB mice (Li and Ravetch 2012, PNAS, PMID 22723355, PMC3390832): 'Anti-DR5 antibodies of the type currently in clinical trials have weak FcγRIIB binding and thus are compromised'. Abstract-level only; no patient comparison read, so a lead, not a track."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A model that is a retrodiction because of another member drug's earlier patient result: does the retro entry sit on that other drug's track (a model_id/drug pair the model never ran, product_in_model false) or on the model's own drug track? And does a different readout (blood-monocyte occupancy vs tumour imaging uptake) count as 'reproduced'?",
+  "A trial designed on the model (registered 2010) whose result reached a congress months before the model paper appeared (Apr vs Sep 2013): is the model a retrodiction on public dates alone? If so, is tumour uptake in 63% with no dose-dependent saturation 'retro, partial' or 'contra'?",
+  "Dose and safety from antibody-alone systems (monkey NOAEL, hepatocytes) scored 'same' against a chemotherapy-combination trial with excess neutropenia: the combination exception is written for efficacy only. Does it extend to dose and safety, or is this 'never run under the regimen' and so untested?",
+  "An 'unpublished' toxicology opener dated by proxy (2007, trial registration) whose src and quote are a 2010 patient paper: is a patient-side quote admissible on an opener for a model with no public source?",
+  "Models pass: a patient-level track whose model named one genotype (Wilson 2011 is cited for FCGR2A 131H) while the conatumumab trial split patients on another (FCGR3A V158F, Paz-Ares 2013): is the latest untested entry unsettled (patients measured, inconclusive) or not_measured (the model's own readout was not the one split)? The tigatuzumab trial's subset took FCGR2A-H131R or FCGR3A-V158F genotypes (ASCO 2012 abstract 7536), so the question bears on conatumumab only. Wilson's full text was refused, so which variants it tested is unread."
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-tnfrsf10b-agonists.json",
+  "findings": [
+   "engagement | entry 2: latest entry of its track is untested without untested_reason"
+  ],
+  "cause": "Not from the added track (efficacy 5 and 6 both carry untested_reason). The engagement 4 verdict proposes retro, which lint rule 5 drops from the tigatuzumab imaging track, leaving its 2013 opener (engagement 2) as the track's latest prospective entry, and that opener has no untested_reason.",
+  "how_to_clear": "Adjudicate engagement 4. If retro stands, the drafter sets untested_reason on engagement 2 (not_measured fits: the mouse saturation prediction has had no patient imaging result since the model paper). If adjudicated_status is same or contra, the finding goes without an edit.",
+  "after_adjudication": "Cleared: engagement 4 adjudicated same (prospective), so the tigatuzumab imaging track no longer ends on its opener. Lint prints 0 findings."
+ }
+}

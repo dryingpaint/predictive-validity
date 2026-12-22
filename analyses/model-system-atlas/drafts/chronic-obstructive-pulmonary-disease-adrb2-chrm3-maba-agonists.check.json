@@ -1,0 +1,155 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/chronic-obstructive-pulmonary-disease-adrb2-chrm3-maba-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "2014 opener holds: ERS 2014 abstract 4864 (doi 10.1183/13993003/erj.44.suppl_58.4864), read in full from Crossref, reports nebulised LAS191351 (=AZD8871, per Aparici 2019 title) in dogs. Dogs only; guinea-pig data first public 2019."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2017,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date (congress abstract); DRAFTER_BRIEF rule 6",
+   "note": "Retro confirmed (dog 2014 after batefenterol, Wielders epub 2013-02-21). COPD single-dose trial was an ERS congress abstract in September 2017 (PA1798, title-level), before the 2018-11-08 registry posting."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jude 2023 abstract (PMID 36672178) carries the quote verbatim; published 2023-01-06, after all patient results. Retro with partial is right: only non-muscarinic agonists were used."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener holds. ERS 2014 abstract 4864 (doi 10.1183/13993003/erj.44.suppl_58.4864), read in full from Crossref: LAS191351 half-life >24 h at the highest dose devoid of heart-rate effects (10 ug/kg); safety margin >25."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date (congress abstract); DRAFTER_BRIEF rule 6",
+   "note": "Status same stands, not retro: the 2014 abstract itself states >24 h duration and the heart-rate margin, before navafenterol's first patient result. Year moves to 2017 (ERS 2017 PA1798, title-level). Confidence can rise from low."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the title; Crossref holds no abstract text for PA3020. NCT01498081, NCT02109406, NCT01283984, NCT01445782, NCT03097380 all completed without posted results. Untested (unsettled) fits."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener holds on the 2014 dog abstract; quote verbatim in Aparici 2019 abstract. Batefenterol paper (doi 10.1183/09031936.00165712) online 2013-02-21, so later entries on the track are retrodictions."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date (congress abstract); DRAFTER_BRIEF rule 6",
+   "note": "Retro confirmed; quote verbatim in Singh 2022. The two-week trial NCT02971293 was an ERS oral abstract in September 2018 (OA1656, repeated doses in COPD, title-level), before the 2019 letter and registry posting."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener holds. ERS 2014 abstract 4864 (doi 10.1183/13993003/erj.44.suppl_58.4864), read in full from Crossref: heart-rate effects reduced, margin >25, no potassium change, predicts reduced cardiac effects in humans. Salivation appears only in the 2019 paper."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date (congress abstract); DRAFTER_BRIEF rule 6",
+   "note": "Status same stands, not retro: dog heart-rate, potassium and glucose findings were public in 2014, and patients showed no clinically significant change in the same three. Year moves to 2017 (ERS 2017 PA1798, title-level)."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ERS 2014 abstract 4863 read in full from Crossref (published 2014-09): EFS guinea-pig trachea, quote verbatim. No navafenterol patient data before 2017, so untested (not_measured) opener at 2014 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2017,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date (congress abstract); DRAFTER_BRIEF rule 6",
+   "note": "Quote verbatim in Singh 2020 conclusion (PMC7487995). Retro holds: tissue public 2014, after batefenterol's 2013 COPD result. Year moves to 2017 (ERS 2017 PA1798, title-level, Crossref 2017-09), as for engagement 2.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Aparici 2019 abstract (PMID 31085697, epub 2019-05-13). ERS 2014 abstract 4863 has no human bronchi and Crossref shows no earlier report, so first public 2019, after the patient results: retro, year 2019, class level hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Earlier public dates for the navafenterol patient results: ERS 2017 PA1798 (COPD single dose, doi 10.1183/1393003.congress-2017.pa1798) and PA1811 (asthma, doi 10.1183/1393003.congress-2017.pa1811); ERS 2018 OA1656 (repeated doses in COPD, doi 10.1183/13993003.congress-2018.oa1656) and PA778 (healthy males, doi 10.1183/13993003.congress-2018.pa778). Titles and dates from Crossref; abstract text not readable (ERS site blocks fetches).",
+  "The ERS 2014 dog abstract (doi 10.1183/13993003/erj.44.suppl_58.4864) is quotable in full from Crossref and is the better source for the four 2014 openers than the 2019 paper: 'Both compounds may provide sustained bronchodilation and a reduced potential for cardiac effects in humans.'",
+  "Companion ERS 2014 abstract 4863, in-vitro characterisation of LAS190792 and LAS191351 (doi 10.1183/13993003/erj.44.suppl_58.4863): may date the human isolated bronchus system to 2014, before navafenterol's patient results; the draft gives that system no track. Not read.",
+  "Navafenterol trials the draft does not name: NCT02814656 (multiple ascending doses, COPD, results posted 2019-02-15) and NCT03159442 (multiple ascending doses, COPD, completed 2017, no results posted).",
+  "AZD2115 dose-FEV1 modelling abstract (ERS 2015 PA2128, doi 10.1183/13993003.congress-2015.pa2128) implies AZD2115 patient FEV1 data were shown in 2015; title-level only, so whether it reports the phase 2 results is unverified."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does a congress abstract known only by title, authors and session date (text unreadable) set an entry's year? Three year corrections here (2018 to 2017, 2019 to 2018) rest on ERS titles that name the trial but whose results text could not be read.",
+  "Guinea pig and dog acetylcholine challenge share one model_id, but only the dog was public (2014) before navafenterol's own patient results; guinea-pig and salivation data first appeared in 2019. Should they be two tracks, with the guinea pig a retrodiction for dose and safety?"
+ ],
+ "not_verified": "No web search for press releases or EMA documents was run (class stopped at phase 2; registry lists every trial as completed, none terminated). Aparici 2019 and Jude 2023 read at abstract level; ERS 2015, 2017 and 2018 abstracts at title level."
+}

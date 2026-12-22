@@ -1,0 +1,276 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/amyotrophic-lateral-sclerosis-tnnc2-tnni2-tnnt3-activators.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2009,
+   "rule": "Evidence rule 6 / checker rule: a `year` later than the earliest public date (congress abstract, press release)",
+   "note": "Quote in Russell 2012 full text. Sponsor's 2010 posters cite the rat in vitro/in situ data at Experimental Biology 2009, so the track opens in 2009, not at a 2010 proxy."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 / checker rule: a `year` later than the earliest public date (congress abstract, press release)",
+   "note": "Quote in Hansen 2014. The paper says the findings were a Society for Neuroscience poster, November 2010; that poster shows rat EDL beside the human data. Year 2010; prospective, since rat data were public in 2009."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed abstract (epub 12 Feb 2015). Retro stands: reldesemtiv rat data post-date the 2010 human tirasemtiv result. A December 2013 congress may have shown them earlier; not confirmed."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2015,
+   "rule": "Evidence rule 6 / checker rule: a `year` later than the earliest public date (congress abstract, press release)",
+   "note": "Quote in Andrews 2018. Sponsor announced the volunteer tibialis anterior force result on 19 June 2015 (SMA Researcher Meeting poster; search summary and BioCentury 27 Jul 2015, release page 404). Year 2015, not 2016."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Hwee 2014 full text; ref 17 is the single-dose ALS patient study (Shefner 2012 abstract read). Retro is right. AAN 2012 mouse abstract not opened."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Hwee 2014 methods. The mouse paper states no human exposure target or margin; untested / no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 / checker rule: a `year` later than the earliest public date (congress abstract, press release)",
+   "note": "Quote in Hansen 2014. Volunteer assay was public in 2010 (ICNMD and Society for Neuroscience posters), so the track opens in 2010 and model_first_use_year is 2010. Status unchanged; patient concentrations not found."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "Evidence rule 6 / checker rule: a `year` later than the earliest public date (congress abstract, press release)",
+   "note": "Quote in Andrews 2018. Reldesemtiv volunteer force data were announced June 2015 (seen in search summary only), so 2015 rather than 2016. Status unchanged."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and week-2 peaks (1.05, 2.4, 3.79 µg/mL) in Shefner 2021 full text; source itself compares with the volunteer study. Registry posting 2020-09-11 confirmed. Whether AAN May 2019 showed PK not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Hwee 2014. Opening year 2012 rests on an AAN abstract I did not open. Paper also reports chronic dosing lengthened survival (HR 0.66), a second efficacy prediction the note omits."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; ALSFRS-R primary p = 0.114. Registry posting 2020-03-31 confirmed. April 2014 topline date not re-opened. Contra on the primary is right; secondaries are not a poc gate."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; SVC primary p = 0.56; registry 2020-06-19 confirmed. Abstract says poor tolerability may have contributed: see rule question. Track already contra from BENEFIT-ALS."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Shefner 2021 full text; primary p = 0.11. Sibling-drug track is allowed. A December 2013 sponsor release mentions troponin activators in ALS models without naming the compound; reldesemtiv SOD1 data not confirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote, futility stop and the −1.1 ALSFRS-R difference in Shefner 2025 full text (PMC11933997); registry 2024-12-05 confirmed. Year 2023 holds either way (futility public March 2023)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "Evidence rule 6 / checker rule: a `year` later than the earliest public date (congress abstract, press release)",
+   "note": "Quote in Andrews 2018. Opener should be 2015, when the volunteer force result was announced (search summary only); system first-use year is 2010."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Shefner 2021 abstract; paper says FORTITUDE-ALS was designed 'Based on these data' from the volunteer study. Paired contra on the primary is supported."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Shefner 2025. Second failure on the same track; contra stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Hwee 2014; statement concerns survival only. Leaving it unscored is defensible but turns on a rule question: read as 'no toxicity' it would be a failed retrodiction (contra)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Andrews 2018. That paper never mentions brain penetration; no nonclinical tolerability data for reldesemtiv were public by then. Untested / unpublished holds."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "note": "Quote and dizziness rates in Shefner 2021. Model side unverified: Collibee 2021 abstract has no brain-penetration data and post-dates the trial. First public date of the claim not found, so retro versus same is open."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 / checker rule: a `year` later than the earliest public date (congress abstract, press release)",
+   "note": "Quote in Russell 2012 full text (PMC3296825). Sponsor's Society for Neuroscience poster, November 2010, already shows human IIa, IIx/d skinned-fibre calcium sensitisation, so the track opens in 2010 and model_first_use_year is 2010. Status unchanged.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 / checker rule: a `year` later than the earliest public date (congress abstract, press release)",
+   "note": "Quote in Hansen 2014 (PMC4260123). Fibre data first seen public November 2010 (SfN poster); volunteer result public July 2010 (ICNMD poster, no fibre panel). Retro stands; both sides public in 2010, not 2012. Experimental Biology 2009 abstract has no human fibres.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Alave Reyes-Furrer 2021 full text (PMC8516940); peak force +46.3% at 20 µM confirmed. No human study of tirasemtiv measuring stimulated force after 2021 found; untested / not_measured holds. Preprint date not searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the discussion; the paper also names tirasemtiv a 'known human muscle force inducer' and cites only Russell 2012. Model built in 2021, after the 2010 volunteer result: retro, class level, direction only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Tirasemtiv on the healthy-volunteer force-frequency system has no efficacy track. The volunteer result was public in 2010 (Hansen 2014, doi 10.1002/mus.24239, states a Society for Neuroscience poster, November 2010; sponsor posters https://cytokinetics.com/wp-content/uploads/2015/10/2010_Neuroscience.pdf and .../ICNMD2010_Poster.pdf), before BENEFIT-ALS (2014) and VITALITY-ALS (2017), so the drafter's reason for leaving it out no longer holds.",
+  "Volunteer tolerability of tirasemtiv as a safety or dose-margin prediction: Hansen 2014 says tirasemtiv 'was well tolerated at doses up to 2000 mg' with a dose-limiting effect ascribed to an off-target central effect, and the 2010 ICNMD poster tabulates dizziness; in VITALITY-ALS 34.2% stopped tirasemtiv against 12.2% on placebo (doi 10.1080/21678421.2019.1612922). No track scores this.",
+  "Earlier public dates for the rat system: the 2010 sponsor posters cite 'The Fast Skeletal Troponin Activator, CK-2017357, Increases Skeletal Muscle Force in vitro and in situ', Experimental Biology 2009, and show rat EDL in situ data beside the human data.",
+  "Sponsor release of 10 December 2013 (Society on Sarcopenia, Cachexia and Wasting Disorders; https://www.acnnewswire.com/press-release/english/15117/) reports fast skeletal troponin activators in preclinical models of ALS and heart failure and CK-2127107 non-clinical calcium-sensitisation data; it may date the reldesemtiv rat data to 2013 and may include an ALS model for reldesemtiv. Compound not named for the ALS model in what I read.",
+  "Repeated-dose tirasemtiv in ALS patients (Shefner 2013, doi 10.3109/21678421.2013.822517): dizziness the most common adverse event and trends on ALSFRS-R, public before BENEFIT-ALS; not cited in the draft's safety or efficacy cells.",
+  "Earlier public date for the human skinned-fibre system: the sponsor's Society for Neuroscience poster, November 2010 (https://cytokinetics.com/wp-content/uploads/2015/10/2010_Neuroscience.pdf), has a panel 'Human IIa, IId/x Skinned Muscle Fibers' beside the volunteer force data. The human-vastus-lateralis-skinned-fibres track should open in 2010, not 2012. No further model system without a track was found in the models pass."
+ ],
+ "overall": "accept_with_corrections",
+ "could_not_verify": [
+  "Press releases at ir.cytokinetics.com returned 404; the June 2015 reldesemtiv volunteer date and the April 2014, November 2017, May 2019 and 2023 topline dates were not opened at source.",
+  "AAN 2012 abstract P05.169 for the SOD1 mouse was not opened.",
+  "Hwee 2015 and Collibee 2021 read as abstracts only; Shefner 2016 and Shefner 2019 as abstracts only.",
+  "No FDA review exists for either member in sources/manifest.csv."
+ ],
+ "rule_questions": [
+  "Efficacy retrodiction: the SOD1 mouse was first public (2012) after single-dose ALS patient studies of the same drug had reported exploratory functional gains (2011-2012) but before any trial with an efficacy primary. Does an exploratory or pharmacodynamic patient result count as 'a patient result on the same target' that makes the efficacy track a retrodiction?",
+  "Safety: is 'no deleterious effect of chronic tirasemtiv exposure', said of a survival analysis, a statement that the drug 'showed no toxicity' and so a scored safety prediction? If so the mouse is a failed retrodiction (contra) against the dizziness already reported in patients, though a mouse may not be able to show dizziness.",
+  "Safety and dose retrodiction say 'the same drug's own earlier patient result': do healthy-volunteer adverse events for that drug count, or only patients of the disease? It decides retro versus same for the reldesemtiv brain-penetration track.",
+  "A model-side property (limited brain penetration) is asserted only in the trial paper, with no public model data before the trial. Is the trial paper's sentence an admissible model source, or is the track untested / unpublished?",
+  "VITALITY-ALS authors say poor tolerability 'may have contributed' to the null result. Is a hedged attribution to dose-limiting intolerance 'conditions the model never tested' (untested) when no model stated a dose target or margin, or does the dose table's 'no stated margin' row apply only when the dose was never reached by anyone?",
+  "A human-challenge system in healthy volunteers is scored on the efficacy cell (volunteer force gain versus ALS trial primaries). Is a pharmacodynamic assay in volunteers a model for efficacy, or only for engagement and dose?",
+  "When a correction changes only the year or model_first_use_year and not the status, is the verdict 'corrected' (as recorded here, with proposed_status equal to the draft's) or 'confirmed' with a note?"
+ ]
+}

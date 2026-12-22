@@ -1,0 +1,309 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/head-and-neck-squamous-cell-carcinoma-pan-her-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gonzales 2008 (PMID 18606718) abstract holds the quote. Opener untested is right. Abstract names no phospho readout; that rests on the FDA review (lines 998-1002, 1211-1214), public 2018."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "engagement: did the PD readout the model used move in dosed humans; rule 5 untested_reason not_measured (no trial measured the model's readout); readout_tier proximal is wrong, the human markers are downstream",
+   "note": "Settled. Jänne full text (PMC3048920): skin biopsies read pERK1/2, pSTAT3, Ki67; pERK1/2 and Ki67 fell; no phospho-EGFR. The panel's readout is EGFR/HER2 autophosphorylation (FDA review, public 2018), never measured in patients. Gonzales full text not obtained. First pass: Jänne full text (PMC3048920): skin markers were pERK1/2, Ki67, pSTAT3, p27, not phospho-EGFR, so readout_tier is downstream, not proximal. Model-side phospho-EGFR not seen in a 2008-public source; an earlier ASCO date not checked.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Engagement rule: the readout the model used (EGFR/HER2 phosphorylation) was not measured in patients; skin was read on pERK1/2 and Ki67 only. Untested, rule 5 not_measured, set on the draft."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Williams 2014 full text read; quote found. Post-dates Jänne 2011, so retro. Ki-67 fell in FaDu tumours and in patient skin; phospho-EGFR itself was not the human readout."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Crossref abstract of Jackson 2015 read in full; quote found (source typo 'Try1092' kept). No patient tumour p-EGFR found in McLean 2022 abstract or the 2016 press release."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same quote, found. Retro follows the target-level rule literally; the human side is dacomitinib skin pERK/Ki67, another drug and readout. Same track and year as entry 4: see rule questions."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2011,
+   "rule": "dose table: target reached is same; evidence rule 1 (comparison_stated: true); rule 5 untested_reason",
+   "note": "Opener is right, but the track does not end here. Jänne 2011 full text: 'Systemic exposure at doses ≥30 mg/day exceeded the threshold concentrations for efficacy predicted from non-clinical studies'. A stated comparison: same, 2011; no_prediction is wrong.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Owed-entry rule: the 2008 opener stays untested. Jänne 2011's stated exposure-above-threshold comparison (dose table: target reached is same) is scored at its own year as dose entry 8, appended."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ather 2013 full text (PLOS XML) read; quote found. No steady-state HNSCC plasma level against the cutoff was found."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in full text; authors cite phase 1 PK [24]. Retro holds. Magnitude: the 1 µM growth cutoff is 3-5x the 200-300 nM human maximum, so off_by_2-5x fits better than within_2x."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in the Crossref abstract. Mouse dose was matched to the human 150 mg/m2 exposure, so the human dose came first. The tarloxotinib phase 1 report was not retrieved by me either."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "dose: a target scores on the track of the model system that stated it; a sponsor's trough, an MTD or your own arithmetic is not one",
+   "note": "Quote found in McLean abstract. The 'target' is the phase 1 MTD the mouse dose was fitted to, and no patient PK was reported, so target reached is not shown. Propose untested (not_measured).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose rule: an MTD is not a model-stated target; the mouse regimen was fitted to the human MTD and no patient PK was reported. Untested; rule 5 first fit is no_prediction, set on the draft."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gonzales abstract holds the quote; NCT00768664 start 2008-11-04 confirmed on ClinicalTrials.gov. Panel tumour types not checked in full text."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2010,
+   "rule": "rule 6 dating: year is the earliest public date, congress abstract included",
+   "note": "Status same holds (ORR 12.7%, primary met; registry results 2021-02-09 confirmed). Year too late: ASCO abstracts of this trial exist, 20 May 2010 (10.1200/jco.2010.28.15_suppl.5531) and 2011 (…29.15_suppl.5561). Abstract text not read; 2011 at latest.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: ASCO 2010 abstract 5531 read (20 May 2010): 2 of 28 partial responses, stage 2 opened; primary met at ASCO 2011. Same holds; year 2010 is right. Draft year, source and quote changed to match."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ather full text read; quote found. Retro by date holds, more so with the trial public at ASCO 2010/2011 rather than Oct 2012; the note's date should follow efficacy 2."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kim 2015 abstract (epub 25 Nov 2014): quote found, primary endpoint ORR, single arm. NCT01449201 has no posted results (confirmed). Same on direction is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Williams full text read; quote found; five-day 5 mg/kg regimen confirmed. Retro by date."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kim abstract quote found; Williams (May 2014) precedes Kim (Nov 2014). Single-agent comparison is fair; radiation claim untested as the draft says."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Crossref abstract quote found. Retro with partial follows the target-level rule; human side is dacomitinib's trials."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "McLean abstract quote found. Year 2016 verified at source: Threshold 8-K exhibit 99.1, 29 Sept 2016: 'of the 22 SCCHN patients who were assessed ... none achieved a confirmed partial response'. Registry: terminated, lack of efficacy, no results."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "FDA review text line 1025 holds the quote (line-wrapped). Opener with 2008 proxy is right; no earlier public toxicology found."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "FDA review lines 1029-1032 hold the quote and the epithelial atrophy finding. Retro holds: dacomitinib's own patient harms were public first. Abdul Razak abstract confirms diarrhoea 15.9%, acneiform dermatitis 8.7%."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Williams full text: quote found; dosing was days 1-5 only. Untested under the regimen rule is right."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Crossref abstract quote found; no harm named. McLean abstract says only 'Treatment was well tolerated'; adverse-event table not seen."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wilson 2021 full text (PMC7677653; epub 8 Nov 2020) holds the quote; immunoblots from two mice per arm. Jänne 2011 measured no phospho-EGFR in patients, so untested (not_measured) is right. Class level and 2020 hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found. Jänne 2011 full text: skin biopsies showed 'a reduction in Ki67 and pMAPK' and a dose-dependent fall in pERK1/2, public Jan 2011. Model public Nov 2020, so retro; downstream tier is right. Skin, not tumour.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in the Wilson discussion. The paper states no human exposure target and no tolerability margin (no body-weight result reported), so untested (no_prediction) is right as the opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same sentence, found; the authors make the comparison themselves, citing the recurrent-HNSCC trial. The 45 mg dose was public years before Nov 2020, so retro. No exposure on either side; within_2x rests on the word 'similar'.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the abstract's last sentence. Text confirms 3 of 5 UT-SCC-14 tumours undetectable with radiation. No efficacy trial of dacomitinib with radiation found; Prawira 2016 was not re-opened by me.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found; Table 2 gives time to triple volume 9.0 to 38.8 and 33.3 to 87.7 days. The introduction cites the 21% response rate. Model public Nov 2020, after both phase 2 trials: retro, not same.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication (owed entry for dose 1). Jänne 2011 full text (PMC3048920) holds the quote and cites Gonzales 2008 for the threshold; a stated comparison, target reached: same, 2011.",
+   "checked_by": "ADJ_TASK"
+  }
+ ],
+ "missing": [
+  "Dose, erbB xenograft panel, dacomitinib: Jänne 2011 (doi:10.1158/1078-0432.CCR-10-1220, full text PMC3048920) states exposure at ≥30 mg/day exceeded the efficacy threshold concentrations predicted from non-clinical models. A stated dose comparison with no entry.",
+  "Earlier public results of NCT00768664: ASCO 2010 abstract 5531 (Le Tourneau, doi:10.1200/jco.2010.28.15_suppl.5531) and ASCO 2011 abstract 5561 (Siu, doi:10.1200/jco.2011.29.15_suppl.5561). Titles and dates confirmed through Crossref; texts not read.",
+  "Tier 5 source for the 2016 tarloxotinib failure: Threshold Pharmaceuticals 8-K exhibit 99.1, 29 Sept 2016, https://www.sec.gov/Archives/edgar/data/1183765/000114420416126108/v449729_99-1.htm (read). The draft cites it from trade press only.",
+  "Jänne 2011 names the skin markers (pERK1/2, Ki67, pSTAT3, p27) and reports a dose-dependent fall in pERK1/2 and Ki67; the draft says the marker is not named.",
+  "A later HNSCC model with no track: dacomitinib with gedatolisib and fractionated radiation in head and neck cancer models (PMID 33251343, 2021). A retrodiction by date; title seen only.",
+  "Not found (searches unavailable: WebSearch budget spent, Firecrawl barred): an earlier congress date for the phase 1 skin-biopsy result, for Kim 2015, and for the Ather cell-line work; EMA documents were not searched."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Is a congress abstract with a DOI (Jackson 2015, AACR-NCI-EORTC) a tier 1 source and an admissible model_src, or does tier 1 need a full peer-reviewed paper? Five entries and the whole tarloxotinib model side rest on it.",
+  "Target-level retrodiction: does 'the same target and action' reach earlier EGFR or pan-erbB inhibitors outside the member list (gefitinib, erlotinib, lapatinib, canertinib had patient results, some in HNSCC, before 2008)? If so the 2008 xenograft panel is a retrodiction for engagement and efficacy.",
+  "Engagement where the model read phospho-EGFR in tumour and patients were read on pERK1/2 and Ki67 in skin: same with readout_tier downstream, or untested (not_measured) because the model's own readout was never measured in people?",
+  "Dose where the mouse regimen was back-fitted to the exposure of the human MTD and patients then received that MTD: is the regimen a model-stated target (same), a retrodiction only, or no prediction (untested)?",
+  "One track (FaDu, tarloxotinib, iv) carries an untested and a retro engagement entry in the same year: which is the track's latest status when the prospective claim is unmeasured and the retro rests on another member drug?"
+ ]
+}

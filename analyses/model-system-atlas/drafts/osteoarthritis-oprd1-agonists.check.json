@@ -1,0 +1,208 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/osteoarthritis-oprd1-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5: untested, no_prediction (readout with no human counterpart)",
+   "note": "PMID 22700431 (epub 2012-06-13) abstract holds the quote verbatim. Registry lists five ADL5859/ADL5747 trials, all pain-score; no human occupancy or biomarker study. Full text not reachable for me."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5: untested, no_prediction (readout with no human counterpart)",
+   "note": "Same source and check as entry 1; ADL5747's two registry trials (NCT00979953, NCT01058642) measured pain scores only."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dose table row 1: the model stated no exposure, occupancy or regimen target, nor a margin",
+   "note": "PMID 18788723 abstract holds the quote and names no model or target. Adolor's 2009 10-K reports plasma-level variability and a food effect, a sponsor PK finding, not a model target. Full text unread, so no_prediction is unconfirmed."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dose table row 1: the model stated no exposure, occupancy or regimen target, nor a margin",
+   "note": "PMID 19694468 abstract holds the quote verbatim; it gives relative potency only. Registry confirms 150 mg twice daily. Full text unread, so no_prediction is unconfirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each track opens untested at its own drug's first use in the model",
+   "note": "Quote verbatim in the abstract but names no rat model. Dental-pain failure of ADL5859 was public 2008-02-29, before this paper (epub 2008-09-13); whether that makes the track a retrodiction is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Evidence rule 5, untested_reason unsettled: patients were measured but the result is inconclusive; checker rule 3, result attributed by the trial source to something other than the drug",
+   "note": "Registry numbers match (-1.77 vs -2.20, no analysis). Oxycodone CR -2.24 did not beat placebo despite clear opioid effects (constipation 30, nausea 32 of 104), and the sponsor cites high placebo response: no assay sensitivity. Year 2010 right.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5, unsettled: oxycodone CR failed too despite clear opioid side effects, so the trial could not detect a known analgesic; patients measured, result inconclusive. Open rule question: a failed active control is not named in the brief."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each track opens untested at its own drug's first use in the model",
+   "note": "Quote verbatim in abstract. Under the same-target rule as written this 2009 rat result postdates ADL5859 patient failures (Feb and Dec 2008), so retrodiction should be true; status stays untested. Raised as a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Evidence rule 5, untested_reason unsettled: patients were measured but the result is inconclusive; checker rule 3, result attributed by the trial source to something other than the drug",
+   "note": "Registry numbers match (-1.57 vs -2.20; about 2.4 standard errors worse than placebo from the posted SDs). Same failed oxycodone control as entry 2, so the trial could not detect a known analgesic. Year 2010 right.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5, unsettled: same trial as efficacy 2; its oxycodone CR control failed, so ADL5747's shortfall against placebo is inconclusive, not a wrong prediction. Open rule question: failed active control."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Retrodiction is scored against the patient results public before it; efficacy counts patients of the context's disease only; evidence rule 5 unsettled",
+   "note": "Retrodiction flag is right (epub 2012-06-13, trial public 2010-06-17). The only osteoarthritis result it could reproduce is the trial without assay sensitivity. Abstract wording differs: 'both ADL5859 and ADL5747 showed efficient pain-reducing properties'.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Retrodiction rule and rule 5: retro or contra needs a patient result to reproduce; the only osteoarthritis result is inconclusive (failed oxycodone control). Open rule question: whether other diseases' conclusive failures score it."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Retrodiction is scored against the patient results public before it; efficacy counts patients of the context's disease only; evidence rule 5 unsettled",
+   "note": "As entry 5. If the osteoarthritis trial is ruled a valid test, contra with retrodiction true stands for both mouse entries.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "As efficacy 5: the one osteoarthritis result public before the mouse data is inconclusive, so nothing to reproduce (rule 5, unsettled). Open rule question: scoring against the rheumatoid arthritis failure."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 3: no quotable sentence, so untested",
+   "note": "The 2008 abstract makes no safety statement. Patient side exists and is benign (registry: 2 serious events in 101, neither a convulsion; press release 'well tolerated'), so the full text would probably move this to same."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: track opener, untested",
+   "note": "Quote verbatim in the PMID 19694468 abstract. The abstract does not name the safety system; the convulsion and hyperlocomotion description rests on Nozaki 2012, whose full text I could not open."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Safety: a statement that the drug was well tolerated is a safety prediction and is scored; dose and safety retrodiction only on the same drug's own earlier patient result",
+   "note": "Press release sentence verbatim (8-K exhibit filed 2010-06-21). Registry agrees for ADL5747: 1 serious event in 99 (cerebral haemorrhage), constipation 5, nausea 5, somnolence 4 vs placebo 4, 4, 8. Year 2010 right."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "Evidence rule 6 and checker rule 3: year is the earliest public date; a cell opens at the track's first use",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "10-K quote verbatim (filed 2010-02-26). Adolor's 18 Dec 2008 release, reread, already reports 'a high degree of variability' in ADL5859 plasma levels, to be addressed 'before we will commence additional trials': open at 2008. Untested, unpublished stands.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: year is the earliest public date. The 18 Dec 2008 release, read, already reports the plasma-level variability; draft year set to 2008 on that source. Untested, unpublished stands. Cross-indication admission rule open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5, untested_reason unsettled; cross-indication working rule (a sponsor filing ties the programs)",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Feb 2008 release and 10-K tie both verbatim. Naproxen now reread: registry 1.95 vs placebo 1.12, ADL5859 1.20 (SE 0.24); Dec 2008 release calls it significant. The neuropathy trial's duloxetine control failed, so only two earlier failures are clean."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dose and safety: the same drug's own earlier patient result makes a model a retrodiction; one that reproduced part of it is retro with source_calls_it partial",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMC9428791 full text: quote is the heading of Results 3.1; 30 mg/kg intraperitoneal, n = 6, Racine about 1. Registry: no seizure among 101. Retro (2022 after 2010) right; partial versus contra is a judgement, raised as a rule question."
+  }
+ ],
+ "missing": [
+  "No peer-reviewed report of NCT00979953 exists as far as I could find: the registry record lists no references, and a PubMed search for ADL5859 or ADL5747 returns 12 papers, none a clinical trial report. The registry record and the 17 June 2010 press release are the only patient sources.",
+  "ADL5859 acute dental pain (third molar extraction, Study 33CL230, NCT00993863, single dose, ibuprofen control, 201 patients): first public in Adolor's release of 28-29 Feb 2008 (8-K exhibit filed 2008-02-29, https://www.sec.gov/Archives/edgar/data/1076167/000119312508043321/dex991.htm): 'ADL5859 was generally well tolerated, but showed no efficacy signal in this model.' The draft's judgement names only the Dec 2008 failures; this one is ten months earlier and precedes the first rat paper. The registry holds no results for it.",
+  "ADL5859 rheumatoid arthritis Part A (NCT00626275, results posted 2015-07-01; release of 18 Dec 2008): naproxen separated from placebo and ADL5859 200 mg did not. It is the one member-drug trial with a working positive control, in an inflammatory joint pain, but in another disease; not scorable on this tile under the disease rule, worth a line in the draft's judgement.",
+  "Adolor's 10-K for 2009 (filed 2010-02-26, https://www.sec.gov/Archives/edgar/data/1076167/000119312510042406/d10k.htm) says plasma-level variability 'may have impacted the results' of the dental and neuropathy trials and that food changed absorption, so the osteoarthritis protocol was modified. No exposure data from the osteoarthritis trial are public (the registry posts none), so whether patients reached any exposure is unknown.",
+  "No further model system compared with patients was found for the two member drugs: no osteoarthritis-specific animal model (for example monoiodoacetate) with either drug, no human evoked-pain or healthy-volunteer pharmacodynamic study in the registry."
+ ],
+ "overall": "accept_with_corrections",
+ "could_not_verify": [
+  "Full text of Nozaki 2012 (PMC3422521): the PMC page refused the fetch and Europe PMC timed out, so the mouse efficacy quote ('In conclusion, our study shows that...') and the sentences on rats and hyperlocomotion were checked against the abstract only.",
+  "Full text of both Le Bourdonnec papers (ACS paywall): which rat model, any exposure target, any safety statement for ADL5859.",
+  "Whether the rat inflammatory pain data for ADL5859 were public before the journal paper (a congress abstract before Feb 2008). Adolor's release of 5 Dec 2007 says only that 'on the basis of preclinical evaluation in animal models of human conditions, a Delta agonist may show effect in inflammatory pain'."
+ ],
+ "rule_questions": [
+  "A placebo-controlled trial whose active control (oxycodone CR, with clear opioid side effects) also failed to beat placebo, and whose sponsor cites a high placebo response: is the member drug's failure on the primary endpoint a `contra`, or `untested` with reason `unsettled` because the trial showed it could not detect a known analgesic? The brief names neither assay sensitivity nor a failed active control. Here both member drugs were numerically worse than placebo, ADL5747 by about 2.4 standard errors.",
+  "For engagement and efficacy, does a patient result for the same target in ANOTHER disease make a later model result a retrodiction on this disease's tile? ADL5859 failed in acute dental pain (public Feb 2008) and in diabetic neuropathy and rheumatoid arthritis pain (Dec 2008); the rat papers are Sept 2008 and Aug 2009. The retrodiction rule has no disease limit, the efficacy rule counts this disease's patients only. If yes, both rat tracks are retrodictions with no osteoarthritis result to be scored against at their date.",
+  "When is a model result 'first public' for dating a retrodiction: the peer-reviewed paper, or an earlier sponsor statement that names no model (Adolor, Dec 2007: animal models suggest effect in inflammatory pain)?",
+  "A retrodiction whose only same-disease patient result is itself inconclusive: is it `untested` (nothing to reproduce), or scored against the same target's conclusive failures in other diseases (the retrodiction rule's 'including a failure of another drug it did not reproduce')?",
+  "Safety retrodiction (models check): a mouse assay run after the trial shows weak seizure-like behaviour (Racine about 1, behavioural arrest) where patients had no convulsion. Is that `retro` with `source_calls_it: partial` (no convulsion in either), or `contra` (a signal the patients did not show)?"
+ ],
+ "lint_after_models": "2 findings: efficacy entry 2 and efficacy entry 4 (rat-fca-paw-pressure, adl-5859 and adl-5747): latest entry of its track is untested without untested_reason. Both arise from the first check's proposed status untested on the two contra entries, not from the added entries (the two mouse entries, 5 and 6, carry the same proposal but are retrodictions, which the rule skips). To clear: adjudicate the two verdicts. If adjudicated_status is contra the findings go; if it is untested, the drafter sets untested_reason \"unsettled\" on efficacy entries 2 and 4 (the failed oxycodone control), as the added cross-indication entry already has."
+}

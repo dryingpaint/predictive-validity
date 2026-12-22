@@ -1,0 +1,311 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/gastric-cancer-anti-pdcd1-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Re-OCRed review pages 32-50: sentence is verbatim. 'Occupancy' absent from 761232/761417 texts and from the EMA assessment report, so no human readout found."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mo 2018 PDF read in full: quote verbatim, published online 14 May 2018, no preclinical data in it. That the animal package is not public was not independently testable (search budget spent)."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in re-OCRed review. Note text is off: the monkey study was public in the EMA assessment report (EMA/CHMP/359838/2023), not first in 2024."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2023,
+   "rule": "Evidence rule 6: year is the earliest date the comparison was public; a paired comparison is the later of its two sides",
+   "note": "Quote verbatim (Applicant's Position); flat exposure-response in 761417 and registry date 2025-02-14 confirmed. EMA report of 20 July 2023 already gives the monkey NOAEL of 30 mg/kg, so the comparison dates to 2023.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: EMA report of July 2023 (read: NOAEL 30 mg/kg, no sign of toxicity) predates the FDA review. Retro stands; draft year and source moved to 2023."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both sentences verbatim in Mo 2018 abstract. No animal dose rationale in the full text. Non-publication of the package not independently verified."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC6006217 read through WebFetch: quote present, A431 plus human PBMC in NOD/SCID, no gastric tumour, citation date 23 April 2018. A431/BCCO-028/BCLU-054 studies confirmed as filed in the review."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ATTRACTION-2 verified in PubMed (PMID 28993052, epub 2017-10-06): OS 5.26 v 4.14 months, HR 0.63, primary endpoint. It predates Zhang 2018, so retro holds. See rule question on KEYNOTE-061."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6 (earliest public date) with the single-arm rule the draft applies to camrelizumab's phase 1 on the same model",
+   "note": "Quote, HRs, epub 2024-05-28, registry date and the ASCO GI 2023 interim confirmed. But tislelizumab plus chemotherapy gave 46.7% responses in a single-arm gastric cohort (Xu 2020, epub 2020-06-19), an earlier prospective match.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 with the single-arm rule: Xu 2020 (46.7% responses) is the earliest result; registry lists ORR as primary. Draft moved to 2020. RULE QUESTION kept: the paper names safety primary, ORR secondary."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER step 4: model must be the system the class relied on for that drug; a track is a model used for one member drug; efficacy on a non-primary endpoint needs poc_gate",
+   "note": "Quote verbatim, epub 2018-12-03 (PMID 30508306). Camrelizumab's sponsor never used or relied on BeiGene's tislelizumab mice; ORR was not the phase 1 primary endpoint. Peng 2026 and congress dates not checked.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy scores the primary endpoint: NCT02742935's only primary outcome is adverse events. Untested at 2018; the track's first primary-endpoint result (Peng 2021, ORR 58.3%) added as entry 12. Sibling-model rule question stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sentence verbatim in re-OCRed review (study RO1-VIVO-135). EMA 2023 report lists report 135 among in-vivo studies without describing the model."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; 86.7% TGI at 10 mg/kg read in the OCRed table too. Retro holds for either year; EMA's 2023 report cites report 135 without naming the model, so 2024 stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Note text is off: the study was public in the EMA 2023 assessment report, before the 2024 FDA review."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2023,
+   "rule": "Safety: a statement of no toxicity is a scored prediction; a retrodiction that fails to reproduce known patient results is contra; rule 6 dating; a failed track stays failed",
+   "note": "imAE sentence found in 761417 (line break only); FDA infiltrate sentence verbatim. First public reading was EMA's 2023 'No sign of toxicity was observed', after patients' immune events were known: a retrodiction that did not reproduce them.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rules 6 and 7, no-toxicity statement is a scored prediction: EMA's 2023 reading postdates patients' immune events and did not reproduce them. Draft moved to contra, 2023. Rule question on FDA's later reading stays open."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Mo 2018 full text (30 of 36 with capillary hemangioma not rechecked). Gastric rates from Peng 2026 not checked. Untested is the conservative call."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract verbatim (PMID 30541416, epub 2018-12-12), after Mo 2018 (14 May 2018), so retro for the same drug. Earlier patient data were a mixed cohort; Huang's gastric abstract does not mention the harm."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC6343799; SHR-1210-IgG1 is the comparator in that assay. No occupancy target stated, so untested/no_prediction holds. Epub date not re-fetched. Protocol text gives the sponsor IC50 in nM; its figure axis is ug/mL.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC6162236; Mo 2018 epub 2018-05-14 (PubMed), before Finlay's December 2018 epub. Blockade data postdate patient occupancy and agree in direction: retro, 2018, as drafted.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed abstract (PMID 31223453, epub 2019-06-03). The abstract gives no single-agent camrelizumab number, so an untested opener at 2019 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Protocol PDF re-read: quote verbatim, Table 7 shows 20.40% (p=0.38), 63.07% (p=0.001), 8 mice per group; registry upload 2023-07-04. Partial retro fits the rule's 'reproduced part'. Xu 2019, the camrelizumab-apatinib gastric cohort, is the uncited patient side.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2023,
+   "rule": "A model first public after a patient result is a retrodiction against it; its first prospective prediction afterwards is a fresh entry; evidence rule 6: year is the earliest public date, congress abstract included",
+   "note": "Quote verbatim (PMID 38167806), but this trial was an SSRN preprint by March 2023 (doi:10.2139/ssrn.4380067), before the mouse data: retro. First result afterwards is DRAGON IV at ESMO, October 2023 (doi:10.1016/j.annonc.2023.09.1425; title seen only): same, 2023.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Retrodiction rule and rule 6: Lin's trial was a preprint (2023-03-08) before the mouse data; first result afterwards is DRAGON IV, ESMO October 2023. Same, 2023; draft re-sourced to DRAGON IV (ESMO title only seen)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC12396847. The culture antibody is named only as anti-PD-1; patients received camrelizumab. Opener in the same paper as the comparison; untested at 2025 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (abstract). Model built after the 16 patients' responses: retro. Fibroblast effect held 'regardless of whether they were treated with anti-PD-1', so partial at most; see rule question. NCT04208347's camrelizumab arm also gives apatinib; the paper names SOX only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed abstract (PMID 10485649, Immunity August 1999). Predates every member drug, so not a retrodiction; untested opener holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim (PMID 30508306, epub 2018-12-03). Direction-only match holds; immune reading of the lung death is the drafter's. Tislelizumab's gastric subset at ESMO 2017 (doi:10.1093/annonc/mdx367.021, abstract not read) may date this to 2017.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication. Quote verbatim in protocol section 1.5.1.4. Monkey MTD public 2023, after Mo 2018 showed no dose-limiting toxicity: retro on the margin half. Whether an MTD without a human dose target is a stated margin is a rule question.",
+   "checked_by": "ADJ_TASK / added on adjudication"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication. Quote verbatim in protocol section 1.5.1.4 ('well-tolerated', no histopathological changes). Public 2023, after capillary growths were known in patients (Mo 2018) and not reproduced: contra. Rule questions on monkey receptor binding and the mixed cohort stay open.",
+   "checked_by": "ADJ_TASK / added on adjudication"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication. Peng 2021 abstract read through Crossref (online 2021-03-25): quote verbatim, 'Primary endpoint was objective response rate'; registry primary outcome ORR, results posted 2024-01-11. Same, 2021; an earlier congress date was not checked.",
+   "checked_by": "ADJ_TASK / added on adjudication"
+  }
+ ],
+ "missing": [
+  "EMA assessment report for Tevimbra (EMA/CHMP/359838/2023, adopted 20 July 2023; https://www.ema.europa.eu/en/documents/assessment-report/tevimbra-epar-public-assessment-report_en.pdf): describes the 13-week monkey study P14-057-CD (NOAEL 30 mg/kg, 'No sign of toxicity was observed'), a second monkey study with an early euthanasia at 60 mg/kg, and the xenograft studies 126-128 and 135. It makes tislelizumab's monkey data public in 2023, not 2024.",
+  "Tislelizumab single-arm gastric results before RATIONALE-305: Xu 2020, Clin Cancer Res (doi:10.1158/1078-0432.CCR-19-3561, epub 2020-06-19; NCT03469557), confirmed ORR 46.7% in 15 first-line G/GEJ patients with chemotherapy. The phase 1 gastric cohort (NCT02407990; Desai 2020, doi:10.1136/jitc-2019-000453) was not opened by drafter or checker; if presented before April 2018 it belongs in the retro entry.",
+  "Finlay 2019 (doi:10.1080/19420862.2018.1550321) reports camrelizumab's binding to human and cynomolgus PD-1 and its PD-1/PD-L1 blockade potency, so part of camrelizumab's in-vitro engagement data is public; it states no occupancy prediction.",
+  "Failures of non-member anti-PD-1 antibodies in gastric cancer public before the model data, cited from memory and NOT verified this run: pembrolizumab KEYNOTE-061 (sponsor press release December 2017; Lancet 2018) and KEYNOTE-062 (2019). They bear on whether the 2018 and 2024 retrodictions are retro or contra.",
+  "Not done: a search of press releases, SEC filings and congress abstracts for a failed gastric trial of camrelizumab or tislelizumab (web search budget exhausted; Europe PMC and PubMed web refused). The camrelizumab phase 3 NCT03813784 result in all randomised patients (Peng 2026, doi:10.1136/bmj-2025-086115) and the congress dates of the camrelizumab trials stay unverified. Checked only: NCT03472365 results posted 2024-01-11; NCT04208347, NCT03813784 and NCT02742935 have no posted results.",
+  "Camrelizumab's monkey toxicology is public: NCT03092895 protocol, section 1.5.1.4 (https://cdn.clinicaltrials.gov/large-docs/95/NCT03092895/Prot_000.pdf; dated 2018-05-12, uploaded to ClinicalTrials.gov 2023-07-04, checked in the registry API). Acute study: 'The maximum tolerated dose (MTD) of SHR-1210 was \u2265 800 mg/kg.' Four-week study at 20, 50 and 100 mg/kg weekly: 'well-tolerated in both sexes' and 'No changes in organ weight, gross lesions, or histopathological changes associated with SHR-1210 were observed.' The same protocol reports skin capillary hyperplasia in 81.8% of 258 phase 1 patients. So the camrelizumab-nonclinical-package entries (engagement 2, dose 3, safety 3), their untested_reason 'unpublished', the model label '(not public)' and the tile note are right only up to 2023. Their earlier 'confirmed' verdicts stand for the 2016 openers; each track needs a 2023 entry. Safety: contra (retrodiction; the monkeys' clean histopathology did not reproduce the capillary growths already known in patients), by the reasoning of the safety 2 verdict. Dose: retro (tolerated to 100 mg/kg weekly; patients had no dose-limiting toxicity to 400 mg), or untested/no_prediction if an MTD with no human dose target is not a stated margin. Engagement: the protocol gives binding affinity (human 6.9 and 3.0 nM, monkey 4.1 nM, rat none), PD-1/PD-L1 blockade and monkey PK, but no animal occupancy or PD, so the reason becomes no_prediction.",
+  "Xu 2019, Clin Cancer Res (doi:10.1158/1078-0432.CCR-18-2484, epub 2018-10-22; ASCO abstract doi:10.1200/jco.2018.36.15_suppl.4075, May 2018; NCT02942329): camrelizumab plus apatinib in gastric or oesophagogastric junction and liver cancer patients. It is the direct patient counterpart of the mouse combination in efficacy 8, which cites only a chemotherapy-containing regimen. The abstract gives 30.8% of 39 responding overall and 8 of 16 liver patients, which leaves about 4 of 23 gastric patients (checker's subtraction, full text not read): no better than camrelizumab alone, which bears on the retro-versus-contra call.",
+  "Lin's neoadjuvant trial (efficacy 9) was public as an SSRN preprint before the mouse data: doi:10.2139/ssrn.4380067, Crossref record created 2023-03-08, same title and first author (abstract not opened). DRAGON IV's first interim analysis was presented at ESMO in October 2023: Annals of Oncology abstract 1512MO, doi:10.1016/j.annonc.2023.09.1425 (title seen, abstract text not opened).",
+  "Tislelizumab gastric and oesophageal subsets of its phase 1, ESMO 2017: Desai et al., Annals of Oncology September 2017, doi:10.1093/annonc/mdx367.021 (title seen, abstract not read). An earlier gastric cohort on a member drug than Huang 2019; if it reports immune-related events, the knockout track's first match (safety 6) dates to 2017."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Two regulators read the same monkey study differently: EMA (2023) 'No sign of toxicity was observed', the applicant 'no treatment related toxicity, including inflammation and immunotoxicity', FDA (2024) immune-cell infiltrates 'consistent with the class'. Which reading is the model's prediction, and does the earlier public one set the track (contra, which a later reading cannot turn back)?",
+  "A retrodiction is contra when it fails to reproduce 'a failure of another drug'. In gastric cancer anti-PD-1 results before the mouse data were mixed (nivolumab ATTRACTION-2 positive; pembrolizumab KEYNOTE-061 negative, if its December 2017 release is confirmed). Is a tumour-inhibition result retro on the positive trial or contra on the failed one?",
+  "May a member drug be scored on another sponsor's model that it never used and its sponsor never relied on (camrelizumab on BeiGene's tislelizumab xenograft, product_in_model false), or does the sibling-drug allowance need the drug to have gone into patients on that model's data?",
+  "A single-arm cohort whose registered primary endpoint is safety, with response a secondary or exploratory endpoint (camrelizumab phase 1; tislelizumab phase 2 NCT03469557): does the single-arm rule score its response rate, and if so does the earliest such cohort date the track's first same?",
+  "Safety retrodiction where the same drug's earlier patient data came from a mixed solid-tumour phase 1 (36 patients, few gastric): does the mixed-cohort rule ('not this disease's data') leave the Finlay 2019 screen untested for this tile, or does a molecule-specific harm later confirmed in gastric patients keep it retro?",
+  "The tile's members are camrelizumab and tislelizumab only; nivolumab and pembrolizumab, which carry most of the gastric patient evidence for this mechanism, are not members. Is that intended for this disease's tile?",
+  "A retrodiction whose model effect did not depend on the drug: in the organoid-fibroblast-T-cell co-culture, podoplanin-positive fibroblasts lowered T-cell activation with and without anti-PD-1, while the patient result is response to anti-PD-1 plus chemotherapy by fibroblast type. Is that retro with 'partial', or untested (no_prediction) because the model showed nothing about response to the drug?",
+  "Camrelizumab's capillary growths are attributed to off-target binding of human receptors (Finlay 2019). Does a monkey's clean histopathology count as silence 'on a harm the species could have shown' when the antibody's binding to the monkey versions of those receptors is unknown?",
+  "Is a monkey MTD or tolerated dose stated in mg/kg, with no human dose, exposure or occupancy target beside it, a 'stated tolerability margin' under Decision 16 (camrelizumab dose 4 scored retro on it), or is the entry untested with no_prediction?",
+  "When the registry lists objective response among a single-arm trial's primary outcomes and the paper names safety and tolerability primary with response secondary (tislelizumab NCT03469557, efficacy 3), which governs the single-arm rule?"
+ ]
+}

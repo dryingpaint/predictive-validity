@@ -1,0 +1,250 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/asthma-anti-il33-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 19508862, epub 2009-06-07; abstract only. Opener, untested stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract read (PMID 34523807, epub 2021-09-29). Status stands. Year not settled: ATS May 2020 abstract A4269 of the phase 2 trial may report the eosinophil fall; page refused (403). The June 2019 release gives no eosinophil result."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry record read: day-22 eosinophil difference -0.058, p=0.57; results posted 2023-08-16; 2018-09-24 SEC exhibit read. Untested/unsettled stands. Eosinophil analysis had 11 vs 13 patients, not 12 vs 13."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 19198610, epub 2009-02-08; abstract only. Opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract read (PMID 34523807, epub 2021-09-29). Status stands. Year not settled: ATS May 2020 abstract A4269 of the phase 2 trial may report the eosinophil fall; page refused (403). The June 2019 release gives no eosinophil result. Smith 2017 (epub 2017-03-08) model side confirmed."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry record read: day-22 eosinophil difference -0.058, p=0.57; results posted 2023-08-16; 2018-09-24 SEC exhibit read. Untested/unsettled stands. Eosinophil analysis had 11 vs 13 patients, not 12 vs 13."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry read: first posted 2017-04-13, completed, no results posted; primary outcome text verbatim; REGN3500 IV. Opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 41160665, epub 2025-10-29; abstract has 'IL-4Ralpha'. Retro stands: challenge ended March 2019, after etokimab's 2018 eosinophil release. No earlier congress abstract found in Crossref."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim; no model stated a human dose, exposure or margin. Untested/no_prediction stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim. Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, sponsor press release included; a paired comparison takes the later of its two sides",
+   "note": "NEJM abstract and registry (22% vs 41%, OR 0.42, p=0.02; combination p=0.07) confirm same. Topline was public 2019-06-21: Regeneron/Sanofi release 2019-06-21 (archived 2019-07-20: http://web.archive.org/web/20190720154802/https://investor.regeneron.com/news-releases/news-release-details/regeneron-and-sanofi-announce-positive-topline-phase-2-results). Year 2021 -> 2019."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry primaries read: exacerbations 1 vs 1, FEV1 is a secondary. Untested/unsettled stands. patient_trials quote is verbatim in the 2018-09-24 SEC exhibit; >=300/uL entry criterion is in that exhibit, not the registry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim. Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, sponsor press release included; a paired comparison takes the later of its two sides",
+   "note": "Status same stands; Smith 2017 quote confirmed. Primary met was public in the 2019-06-21 release (see efficacy 2). Year 2021 -> 2019."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry primaries read: exacerbations 1 vs 1, FEV1 is a secondary. Untested/unsettled stands. patient_trials quote is verbatim in the 2018-09-24 SEC exhibit; >=300/uL entry criterion is in that exhibit, not the registry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "ERS abstract DOI 10.1183/13993003.congress-2018.oa1944 resolves, dated 2018-09-15; JACI epub 2019-09-25. Abstract reads 'Thus IL-33 blockade might ameliorate'. Retrodiction status turns on rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, sponsor press release included; a paired comparison takes the later of its two sides",
+   "note": "Status same stands. Model side public 2018-09 (congress), trial side 2019-06-21 (release, see efficacy 2), so the pairing dates to 2019, not 2021."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry primaries read: exacerbations 1 vs 1, FEV1 is a secondary. Untested/unsettled stands. patient_trials quote is verbatim in the 2018-09-24 SEC exhibit; >=300/uL entry criterion is in that exhibit, not the registry."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kosloski abstract quote verbatim; Wechsler 'similar in all four trial groups' confirmed; NCT02999711 posted 2016-12-21. No public toxicology found. Untested/unpublished stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "SEC exhibit quote verbatim; registry: any event 6 vs 5, serious 0 vs 0. Untested stands. A tier 3 record of this trial exists, so trial_unreported is doubtful. October 2016 phase 1 date not checked."
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "S-1/A of 2015-12-23 opened: sentence present (IC50 printed with a subscript), followed by the whole-blood assay plan. Tier 5 opener, untested stands; class level as an opener. First S-1 not opened, also 2015.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry API read: results posted 2023-08-16; 4 vs 4, baseline 702 vs 2,491 ng/L, day-8 change -378 (n=3), most later values below LLOQ in both arms, no analysis. Untested/unsettled stands. 2018-09-24 release not re-read for this readout (SEC search refused).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 41160665, epub 2025-10-29; abstract only, quote verbatim. Opener of a 2025 system, untested stands. Abstract does not say whether mice got the clinical antibodies; class level stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 41160665 abstract, quote verbatim; the source states the comparison. Mouse result first public 2025-10-29, after itepekimab patient results (2019-2021), so retro, not same. Year 2025 stands; no earlier public challenge-study result found (registry has none).",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Source: Regeneron/Sanofi release 2019-06-21 (archived 2019-07-20: http://web.archive.org/web/20190720154802/https://investor.regeneron.com/news-releases/news-release-details/regeneron-and-sanofi-announce-positive-topline-phase-2-results). It states the phase 2 trial 'met the primary endpoint of improvement in loss of asthma control when comparing REGN3500 monotherapy to placebo', and adverse events 61.6% vs 64.9% placebo. Dates the itepekimab efficacy result 2019.",
+  "Source: ATS 2020 congress abstract of the phase 2 trial (10.1164/ajrccm-conference.2020.201.1_meetingabstracts.a4269, May 2020), a public date between the release and the NEJM paper; not opened (403). It may move the itepekimab engagement year to 2020.",
+  "Chronic house-dust-mite mouse, itepekimab plus dupilumab: Asrat 2025 (10.1126/scitranslmed.adu3759) states the comparison itself ('As observed in mice, combination treatment in individuals with allergic asthma did not provide additional benefit compared to monotherapy'). No entry carries it; it would be a stated-comparison retrodiction with combination_with dupilumab.",
+  "Ex-vivo whole-blood IL-33-induced interferon-gamma assay for etokimab (phase 1 healthy-volunteer abstract, 10.1016/j.jaci.2016.12.286, Feb 2017; a registered secondary of NCT03469934). An ex-vivo engagement system with no track; registry values not read.",
+  "Tozorakimab (MEDI3506), an anti-IL-33 antibody outside the tile's member list: asthma phase 2a NCT04570657 missed its FEV1 primary (difference 0.036 L, p=0.27 and 0.004 L, p=0.47; registry results 2024-01-30). The draft does not mention it."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy retrodiction across diseases: the Allinne house-dust-mite mouse (first public 2018-09) post-dates etokimab's atopic dermatitis patient result (2017) but precedes any asthma patient result. Does a patient result on the same target in another disease make an efficacy model a retrodiction, when the efficacy cell counts only this disease's patients?",
+  "A primary endpoint tested in two arms against placebo, the member drug alone (met) and the member drug plus another active drug (missed, p=0.07): is the combination arm its own entry with combination_with, scored contra on the same track, or folded into the monotherapy entry as the authors call the trial?",
+  "Tozorakimab is an anti-IL-33 antibody with a failed asthma phase 2a but is not a listed member. Is the member list incomplete, or does a same-mechanism drug outside the list stay unscored on prospective tracks?",
+  "Two sponsors' unpublished toxicology programmes (itepekimab, etokimab) share one placeholder model_id. Is that one system or two?"
+ ]
+}

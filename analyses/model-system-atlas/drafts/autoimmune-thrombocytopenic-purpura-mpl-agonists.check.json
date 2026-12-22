@@ -1,0 +1,125 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/autoimmune-thrombocytopenic-purpura-mpl-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "DOI resolves to Yoshida, Exp Hematol (PMID 29274361), epub 2017-12-20; quote verbatim in abstract. Mouse also in FDA review 210923 (2018). Earlier public record (Japan 2015 review) not checked."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Retro holds under the target-level rule: mouse public Dec 2017, after human platelet rises. Lusutrombopag's own healthy-volunteer rise (PMID 27209291, 2016) is the closer human side; eltrombopag PMID not re-opened. src is the model paper, not a patient source."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT01054443 results posted 2021-02-24; week-6 change -3566, +21978, +8235, -2809 per uL (placebo, 0.5, 0.75, 1.0 mg), no test. Quote is the stop reason. Unsettled fits. EU register shows no public results."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "FDA review section 5: mice dosed 0.3-10 mg/kg, dose-dependent platelet rise; no human exposure, regimen target or margin stated from them. no_prediction fits. Paper full text not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener; quote verbatim in abstract; year 2017 is the epub. Healthy knock-in mouse, not an ITP model, as the draft says."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Retro under the target-level rule (eltrombopag ITP responses public 2007, before the mouse). Human side cited by PMID in note only and not re-opened; src is the model paper."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2021,
+   "rule": "CHECKER_BRIEF 3: same/contra from a pairing whose trial source attributes the result to conditions the model never tested should be untested; DRAFTER_BRIEF evidence rule 5, unsettled (inconclusive result)",
+   "note": "Registry verified: responders 0/20/0/0 %, trend p=0.431, 20 of a planned ~60 enrolled, stopped for underdosing (0.5-1.0 mg). The trial source blames a dose the mouse set no target for; propose untested, unsettled. 'opposite' overstates it.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Dose table, DRAFTER_BRIEF: no model-stated target sends the result to efficacy as the trial showed, and a too-low dose that failed is contra there. Primary endpoint missed; sponsor stopped for no effect. Magnitude 'opposite' overstates."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in FDA review 210923 (bundle lines 917, 998); rat kidney/PT-APTT and dog ALT findings match. ITP AE tables: one renal vein thrombosis at 1.0 mg confirmed. ITP comparison public 2021, opener 2018; status unchanged."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "DOI is Yoshida, Exp Hematol (PMID 29274361), epub 2017-12-20; quote verbatim in abstract. FDA review 210923 gives Ba/F3-hMpl EC50 84.0 nM. Opener untested, class level fit. Japan's 2015 review report, a possibly earlier public record, not checked."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Katsube (PMID 27209291) first public May 2016, cell paper Dec 2017: retro, not same; year 2017 is the later side. Quote verbatim but is the aim sentence; the abstract's 'well described ... the platelet response' is the result sentence."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "NCT01054443 re-opened: results posted 2021-02-24, 20 enrolled, stop reason verbatim; week-6 change -3566, +21978, +8235, -2809 per uL, no test (response trend p=0.431). Untested/unsettled fits; prospective, not retro."
+  }
+ ],
+ "missing": [
+  "Human c-Mpl Ba/F3 cells and human marrow CD34+ megakaryocyte colony assays for lusutrombopag (same paper, https://doi.org/10.1016/j.exphem.2017.12.005; FDA review 210923 section 5, EC50 84 nM): an ex-vivo engagement system with no track.",
+  "Healthy-volunteer platelet rise and PK/PD model for lusutrombopag (Katsube 2016, PMID 27209291): the same drug's own human engagement datum, public before the mouse paper; the draft's retro cites eltrombopag and liver-disease patients instead.",
+  "No missed failure found: no paper, congress abstract or EU register result for the ITP trials (NCT01054443, NCT01129024; EudraCT 2009-016950-42 shows no public results); NCT06287567 (3-6 mg, completed 2025) has no posted or published result. Totrombopag: no public model or ITP trial found (PubMed, ClinicalTrials.gov)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A trial stopped early for underdosing where the model stated no dose target: the dose table's first row sends the result to efficacy 'as the trial showed' (contra), while the checker rule on results attributed to untested conditions, and five patients per arm, point to untested/unsettled. Which governs?",
+  "When a track's retro entry is followed by a prospective patient result that is inconclusive, does the new untested (unsettled) entry replace retro as the track's latest status (engagement here), or is the inconclusive result recorded without changing the status?",
+  "Can a healthy, non-disease animal (platelet rise in a knock-in mouse) carry an efficacy retro against a disease trial's primary endpoint, and should a paired retro's src be the patient source rather than the model paper?"
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/alzheimer-disease-pde9a-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hutson 2011 abstract (PMID 21619887, epub 2011-05-19) has the quote. Crossref confirms the Nicholas ICAD abstract, July 2009, title only. Opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Verhoest 2012 abstract (PMID 22780914, epub 2012-07-25) sets rodent and human CSF cGMP side by side. 2009 rests on the ICAD abstract title, which names both species; human magnitude unread."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Rosenbrock 2019 abstract (PMID 31578258) has the quote; NCT01343706 first posted 2011-04-28. Opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Retrodiction by dating holds. Rodent data were public earlier in 2015 than AAIC: ICOSR, March 2015 (Schizophr Bull 41 Suppl 1 S36, cited by Frölich 2019 ref 10). Year unchanged."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2015,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included",
+   "note": "Boland 2017 abstract has the quote, but the human CSF cGMP study was presented at ICOSR March 2015 (Moschetti 2016 ref 19, title only) and called proven in Moschetti 2016. Year 2015, not 2017.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: year is 2015, the ICOSR March 2015 abstract (Moschetti 2016 ref 19, re-read). Status stays same: rat and human results were public together, so the model does not post-date this drug's human result."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Quote is in Hutson 2011 abstract. Schwam 2014 full text is paywalled and unread by both sides; whether it states a rodent-derived exposure rationale for 25 mg q12h could not be checked."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote in Frölich 2019 full text, minus 'Moreover,' and a citation. Moschetti 2016 says first-in-human doses came from enzyme affinity and dog PK allometry 'including a safety margin', no number: not a rodent-track target."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hutson 2011 abstract has the quote; NCT00930059 first posted 2009-06-30. Hutson 2011 is a Merck paper on Pfizer's drug; the sponsor's own rodent cognition data are Kleiman 2012 (epub 2012-02-10)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Schwam 2014 abstract has both quotes; ADAS-cog primary, difference -0.31. Registry results 2020-11-19 confirmed. 2011 rests on the AAIC July 2011 abstract title, which does not state the outcome. Model (May 2011) precedes it."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Verhoest 2012 abstract has the quote; Crossref confirms Kleiman AAIC July 2010 Tg2576 poster. No trial measured synapse density. Schwam 2014 cites this model as rationale: see rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Rosenbrock 2019 abstract has the quote. Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "BI 409306 rodent memory data first public 2015 (ICOSR March, then AAIC July), after PF-04447943's failure (2011): retrodiction that predicted benefit, contra under the retrodiction rule."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Frölich 2019 full text read (PMC6371616): NTB primary, no difference; study 1 is 128 of 457. Registry dates confirmed. AAIC July 2018 oral (doi:10.1016/j.jalz.2018.06.2397) predates the posting; year still 2018."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Schwam 2014 abstract has the quote. Abstracts of Hutson 2011, Verhoest 2012, Kleiman 2012, Claffey 2012 give no animal tolerability statement; full texts unread. No regulator review exists."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Frölich 2019 discussion; it reports no eye events in patients. Note's 'no public animal counterpart' is wrong: Moschetti 2016 ties the visual events to PDE9A in retina via a knockout mouse (see missing)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kroker 2014 abstract (PMID 24746365, epub 2014-03-26) has the quote; mice got BAY 73-6691, a Boehringer paper. Opener stands. Full text paywalled; no earlier congress disclosure searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Schwam 2014 abstract has the quote. Contra and 2014 hold either way. Retrodiction rests on the AAIC July 2011 oral (doi:10.1016/j.jalz.2011.05.2009, title only); Schwam 2014 itself came out after Kroker's epub.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Frölich 2019 full text (PMC6371616) has the quote and both patient_trials quotes; NTB primary, no benefit. It does not cite Kroker 2014: a pairing, as recorded. Prospective contra, 2018.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Vardigan 2011 abstract (PMID 22070409, epub 2011-11-09, Merck) has the quote; PF-04447943 was the drug dosed. Opener stands. Full text paywalled.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Schwam 2014 abstract has the quote and the -0.31 difference. Contra holds either way. Year 2011 and retrodiction rest on the AAIC July 2011 oral, confirmed by title only; a web search found no text of its outcome.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Dhingra 2014 full text (PMC4073215) has the quote in abstract; knockout mice from Pfizer; no drug or side-effect forecast in the paper. Opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Safety: patients of the tile's own disease decide; where this disease's patients were measured, their result sets the status. Healthy volunteers are named as counting only for engagement and dose",
+   "note": "Moschetti 2016 (PMC5061793) has the quote, citing Dhingra (ref 16). But the events are in healthy men at 100 mg and above; AD patients were measured (Frölich 2019, Schwam 2014) with no eye-event signal reported. Not same.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Safety rule: the tile's own patients decide. Alzheimer patients were measured and show no settled eye signal; the visual events are in healthy volunteers above patient doses. No trial recorded an ERG: untested, not_measured."
+  }
+ ],
+ "missing": [
+  "Safety, drug 'class': Pde9a knockout mouse retina (altered photopic ERG; Dhingra 2014, doi:10.3389/fnmol.2014.00060, public 2014-06-27). Moschetti 2016 (doi:10.1111/bcp.13060) states the comparison: 'There is evidence that the occurrence of visual phenomena is linked to PDE9A action', after dose-related photopsia and chromatopsia in healthy volunteers at 100 mg and above. Frölich 2019 reports no eye events in AD patients at 10-50 mg daily. No track.",
+  "Dose, osoresnontrine: dog PK allometric scaling plus enzyme affinity set the first-in-human dose range 'including a safety margin' (Moschetti 2016, doi:10.1111/bcp.13060, Methods). No number is given; the draft's dose cell does not mention it.",
+  "Efficacy, edelinontrine: rat attention task with a scopolamine deficit (Vardigan 2011, doi:10.3109/01677063.2011.630494, epub 2011-11-09), public after the July 2011 trial result; a retrodiction on the rodent cognition assays that the draft does not list.",
+  "Earlier public dates the draft did not find: BI 409306 rodent target engagement and cognition, and the human CSF cGMP proof-of-mechanism study, were all presented at the 15th International Congress on Schizophrenia Research, March 2015 (Schizophr Bull 2015;41 Suppl 1; Frölich 2019 refs 10 and 13, Moschetti 2016 refs 8, 12 and 19).",
+  "Patient side, osoresnontrine efficacy: AAIC July 2018 oral O1-12-02 (doi:10.1016/j.jalz.2018.06.2397) reported the two Phase 2 trials before the registry posting. A sponsor press release was not searched for (web search budget unused; Europe PMC refused).",
+  "Safety, osoresnontrine, patient side of the knockout-retina track: Brown 2018 (doi:10.1007/s40120-017-0085-5, PMC5990500) cites Dhingra 2014 for the visual events and reports eye-related events at similar frequency in all groups, placebo included, in schizophrenia patients. Another disease, but a second stated comparison the track does not show.",
+  "Safety, class: PDE9 localisation in rat and human retina (ex vivo), offered as the explanation of the transient visual effects in people. Seen only in a web-search summary; the source was not identified or opened (possibly doi:10.1007/s00228-022-03274-6). Unverified lead, no track."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A member's rodent PD result and its own human PD result were first public at the same congress (BI 409306, March 2015), both after another drug's human result on the target. Is the member's own human comparison a fresh prospective entry (same) or part of the retrodiction (retro only)?",
+  "A sponsor says first-in-human doses covered an 'estimated therapeutic range including a safety margin' derived from dog PK allometry and enzyme affinity, with no number. Is that a stated dose prediction or margin (and on which track), or no_prediction?",
+  "A target-knockout mouse predicts a retinal effect; visual events appeared in healthy volunteers at 100 mg and above but are not reported in the disease's patients at 10-50 mg. Do healthy volunteers count as this disease's safety data, or does the patients' result decide?",
+  "A disease model's structural readout (Tg2576 spine density) is cited by the trial paper as rationale, and the trial failed its cognitive primary without measuring synapses. Is that track not_measured, or scored against the primary endpoint?"
+ ]
+}

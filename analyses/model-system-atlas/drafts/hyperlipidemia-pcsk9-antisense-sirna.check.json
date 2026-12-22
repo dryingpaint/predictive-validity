@@ -1,0 +1,247 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/hyperlipidemia-pcsk9-antisense-sirna.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 18695239 abstract (epub 2008-08-11) holds the quote verbatim; i.v. lipid-nanoparticle siRNA, so product_in_model false is right. Opener, untested."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Status same stands; year 2016 should be 2015. Archived Business Wire release of 2015-08-30 (ESC congress) read: phase 1 PCSK9 knockdown up to 86%, mean maximum 82%; LDL-C mean maximum fall 64%. First pass: Quote verbatim in PMID 27959715 abstract. Paper's introduction gives inclisiran's own monkey figures (>80% PCSK9) as unpublished data, not compared, so paired stands. The 2015 congress showing could not be checked (search budget exhausted); year may be 2015.",
+   "proposed_year": 2015,
+   "checked_by": "CHECKER_BRIEF; CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date of the comparison, sponsor press release included",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: year is the earliest public showing. Archived 2015-08-30 ESC release read (PCSK9 knockdown up to 86%); draft year set to 2015. Status same stands; the forerunner question stays rule question 1."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Protocol PDF (v3.0, 14 Nov 2019) downloaded; quote verbatim, percentages redacted. NCT03427710 start 2018-02-07 and NCT04164888 results posting 2025-02-13 confirmed on the registry."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry results read: PCSK9 day 57 -81.1, -85.5, -83.4% vs -7.4% placebo, each P<0.0001; primary outcome. Monkey side first public 2025, after inclisiran's human result, so retro holds. Quote is the monkey side only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 16554528 abstract holds the quote verbatim; 28%/88% and 15%/47% figures match. Opener, untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PMID 28306389 abstract (epub 2017-03-17); primary endpoint is LDL-C at day 180 on the registry; results posted 2019-05-17. 28% vs 52.6% is within 2x. ORION-4 and VICTORION-2P have no posted results, so outcome_tested null stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same source and quote as engagement 1; verbatim in the abstract. Opener, untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the abstract; primary endpoint met. Fitzgerald 2017 introduction gives inclisiran monkey LDL-C lowering of about 60%, so magnitude could be within_2x. An earlier day-90 interim showing (late 2016) was not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Protocol quote verbatim (53% and 70% LDL-C reductions, apoB tracked). Opener, untested; year 2018 is a proxy from the first-in-human start date."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry: primary is the PCSK9 fall (met); LDL-C secondary -51.2, -61.2, -59.2% vs -10.9% at day 57. Retro holds on date. Efficacy rests on a pharmacodynamic primary, see rule question 2."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the FDA pharmacology review text in the bundle. NCT02314442 start 2014-12 confirmed; opening year is a proxy."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Status same stands; year 2022 should be 2021. EMA report read (first published 2021-01-06 on the product page): NOAEL margins 48.9-fold (rat) and 99.6-fold (monkey) by AUC against the 300 mg clinical dose. First pass: Quote verbatim; monkey 19-fold and rat 8-fold margins and 1,833 treated patients confirmed. EMA page dates the EPAR 2021-01-06; its text was refused (HTTP 429), so year 2021 rather than 2022 is likely but unread. See rule question 3.",
+   "proposed_year": 2021,
+   "checked_by": "CHECKER_BRIEF; CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date of the comparison, sponsor press release included",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: EMA report (first published 2021-01-06) states the NOAEL margin against the 300 mg dose; draft year set to 2021 and source to the EMA report. Status same stands; rule question 3 stays open."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Protocol quote verbatim; monkey NOAEL 30 mg/kg/dose and rat 20 mg/kg/dose stated, exposures and patient doses redacted. Untested, unpublished is right. Adverse-event counts (8/12, 10/13, 6/12 vs 9/12) match the registry."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the FDA pharmacology review (sentence fragment, as the draft says). Opener, untested."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Status same stands; year 2022 should be 2021. EMA report (first published 2021-01-06) gives both sides: injection-site findings in the 29-week rat study, and injection-site events in 8.2% on inclisiran vs 1.8% on placebo. First pass: Label quote near-verbatim (two-column text interleaved). Table: injection-site reaction 8.2% of 1,833 vs 1.8% of 1,822. Rat injection-site finding confirmed in the review. Year may be 2021 through the EPAR (2021-01-06), unread.",
+   "proposed_year": 2021,
+   "checked_by": "CHECKER_BRIEF; CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date of the comparison, sponsor press release included",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: EMA report (first published 2021-01-06) holds both the rat injection-site finding and the patients' 8.2% vs 1.8%; draft year set to 2021, source to the EMA report. Status same stands."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Protocol quote verbatim; toxicology findings are redacted. One serious event on dose A and none elsewhere per the registry. Untested, unpublished is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMID 18695239 abstract (epub 2008-08-11) holds the quote verbatim; lipidoid-nanoparticle forerunner siRNA, so product_in_model false is right. Opener, untested."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in PMID 27959715 abstract. Year 2015 verified: archived Business Wire release of 2015-08-30 read, mean maximum PCSK9 knockdown 82%. The 2008 mouse result precedes any human result, so same; rule question 1 applies."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in the FDA clinical pharmacology review (bundle). End-of-Phase 2 meeting dated 2017-04-06 there, so the 2017 proxy holds; the 6-monthly interval was not run in phase 2. Opener, untested."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Both quotes verbatim. Simulation ran before phase 3 (EOP2, April 2017) and its regimen held, so same. The EMA report does not describe the simulation, so 2022 stands. First public after phase 3: rule questions 3 and 4."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMID 27908689 abstract (epub 2016-11-29) holds the quote verbatim; odds ratio 1.29 (1.11 to 1.50) per 1 mmol/L lower LDL-C and fasting glucose +0.09 mmol/L confirmed. Opener, untested."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF evidence rule 5: `unsettled` (patients were measured, but the result is inconclusive); safety `contra` needs a predicted harm that never appeared",
+   "note": "EMA quote verbatim (published 2021-01-06). Same report: worse glucose-control shifts 25.2% vs 21.7%, hyperglycaemia 1.4% vs 0.8%. The predicted glucose rise ran the predicted way and 18 months cannot exclude OR 1.29: untested, unsettled.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5 unsettled: safety contra needs a predicted harm that never appeared; glycaemic shifts ran the predicted way and 18 months cannot exclude OR 1.29. Draft set to untested, unsettled. What duration makes absence count stays open."
+  }
+ ],
+ "missing": [
+  "Inclisiran's own monkey pharmacology was public in 2014, not first in the FDA review as the draft's judgement says: Alnylam press releases of 2014-10-28 and 2014-12-01 (https://investors.alnylam.com/press-release?id=15166, https://investors.alnylam.com/press-release?id=15221) and an AHA presentation of 2014-11-17 report up to 92-96% PCSK9 knockdown and up to 77% LDL-C lowering in monkeys. Seen through a search summary only; the releases were not opened. Fitzgerald 2017 (PMC5778873) repeats the figures in its introduction as unpublished data. A product_in_model true opener for the inclisiran track could be dated 2014.",
+  "EMA public assessment report for Leqvio, first published 2021-01-06 per https://www.ema.europa.eu/en/medicines/human/EPAR/leqvio (authorised 2020-12-09). Likely the earliest public statement of the toxicology margin and of patient injection-site reactions; the PDF could not be read (HTTP 429), so no year correction is proposed.",
+  "Human-PCSK9 transgenic mice (Frank-Kamenetsky 2008, https://doi.org/10.1073/pnas.0805434105) lowered plasma PCSK9 on siRNA and are named in the draft's note but have no engagement track.",
+  "Not checked, search budget exhausted after one query: the 2015 congress showing of inclisiran phase 1 results; any press release or abstract of the cepadacursen phase 1 or phase 2a trials (the registry lists no publications for NCT04164888 or NCT03427710); a late-2016 interim showing of ORION-1.",
+  "Cardiovascular outcome trials: ORION-4 (NCT03705234, primary completion 2026-10) and VICTORION-2P (NCT05030428, primary completion 2027-05) are active with no posted results, so outcome_tested null is supported by the registry.",
+  "Models check: no further system found. Inclisiran's own result in human-PCSK9 transgenic mice (ED50 2 mg/kg) is stated in the EMA report (first published 2021-01-06), after the human data; on the hpcsk9-transgenic-mouse track it would be a retro reading only.",
+  "Models check: the 2015-08-30 phase 1 release is readable at http://web.archive.org/web/20210308134149/https://www.businesswire.com/news/home/20150830005024/en/ (tier 5); it moves engagement entries 2 and 6 to 2015."
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "A member drug's track is scored `same` on a forerunner drug's 2008 monkey result (product_in_model false), while the member's own monkey data were first public in 2014, after people were dosed with the forerunner (2013). Does the forerunner's prospective result govern, or is the member's own later model result the one scored, making the entry `retro`?",
+  "A trial whose primary endpoint is the engagement readout (percent change in PCSK9) is scored in efficacy on that primary, with LDL-C secondary. Does a pharmacodynamic primary count as the efficacy endpoint, or is efficacy `untested` until a trial with a lipid primary reports?",
+  "Toxicology run and filed before the trials but first public after the drug's own patient results is scored `same` with margin_stated true (as the house-style example does). The brief dates dose and safety retrodiction by the patient result being public earlier, and the margin relative to the 300 mg clinical dose was written by the reviewer after the trials. Is this `same` or `retro`, and does a reviewer's later fold-multiple count as a margin stated before the trial?",
+  "An in-silico dosing model fitted to the drug's own phase 1 and 2 patient data predicts a regimen no trial had run, and is first public (FDA review) after phase 3 reported. Is it a model system with a prospective prediction (`same`), a retrodiction (`retro`), or not a track at all because it is built from the drug's own patient results?",
+  "A genetic harm prediction (lifelong PCSK9 variants, odds ratio 1.29 for type 2 diabetes) is met by an 18-month pooled trial with no excess of new-onset diabetes but small glycaemic shifts in the predicted direction. Is that `contra` (predicted harm not seen) or `untested`, `unsettled`, and what trial size or duration makes absence count?"
+ ]
+}

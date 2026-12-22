@@ -1,0 +1,297 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/hereditary-angioedema-klkb1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the 2020 review bundle. Opener at first-in-human start (NCT02448264, May 2015) holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date (press release, congress abstract, registry, epub, label, print)",
+   "note": "Quote verbatim; retro holds (ecallantide earlier). Dose-related kallikrein inhibition in healthy volunteers was public 2015-10-08, in patients 2017-02-27. The release shows no in-vitro numbers.",
+   "earlier_source": "BioCryst 8-K 2015-10-08, sec.gov/Archives/edgar/data/882796/000117184315005441/newsrelease.htm",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6 (dating): dose-related kallikrein inhibition in dosed volunteers was public in the 2015-10-08 8-K (read); year 2015, retro stands. RULE QUESTION kept: the release shows no in-vitro numbers."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Near-verbatim in the 2025 review (line breaks). Opener 2018 matches NCT04349800 start 2018-01-04."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date (press release, congress abstract, registry, epub, label, print)",
+   "note": "Full text read (PMC9544254); quote verbatim, 12 HAE patients confirmed. Retro holds. Healthy-volunteer PD plus the HAE-plasma assay were public 2018-07-31.",
+   "earlier_source": "KalVista 8-K 2018-07-31, sec.gov/Archives/edgar/data/1348911/000156459018017996/kalv-ex991_6.htm",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6 (dating): the 2018-07-31 8-K (read) reports kallikrein inhibition in dosed volunteers and the HAE-plasma assay at EAACI 2018; both sides public, year 2018, retro stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Note is wrong that the target came later: the 2015 release already cites a predicted target therapeutic range. Opener status holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date (press release, congress abstract, registry, epub, label, print)",
+   "note": "Quote verbatim. Same holds, prospectively: 2015 release says volunteers' levels 'met or exceeded a predicted target therapeutic range'; the 2017-02-27 release names it '4 – 8 times the EC50'.",
+   "earlier_source": "BioCryst 8-K 2015-10-08, sec.gov/Archives/edgar/data/882796/000117184315005441/newsrelease.htm",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 and dose rule (healthy-volunteer PK counts): 2015-10-08 8-K (read) says levels met a predicted target range; year 2015, same stands. RULE QUESTION kept: target from assay on dosed plasma, numbers not shown."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Near-verbatim in the 2025 review. Opener holds."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date (press release, congress abstract, registry, epub, label, print)",
+   "note": "Quote verbatim. Volunteer levels 'well above those needed to protect kininogen from cleavage in activated HAE patient plasma' were public 2018-07-31; the IC90 wording is 2025.",
+   "earlier_source": "KalVista 8-K 2018-07-31, sec.gov/Archives/edgar/data/1348911/000156459018017996/kalv-ex991_6.htm",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 and dose rule (healthy-volunteer PK counts): 2018-07-31 8-K (read) puts volunteer levels above those the HAE-plasma assay required; year 2018, same stands."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Opener holds."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; 110 mg at 4.7-fold EC50 and 218/300 mg dropped for GI events confirmed. Margin first public in the 2020 review, computed on observed human AUC: see rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Opener holds."
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (section 13.1.4.6; Table 55 daily monkey 0.20x confirmed). Same caveat on when the margin was stated: see rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 11956243 resolves to Han 2002; quote verbatim in abstract. DX-88 is not a member; product_in_model false is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date (press release, congress abstract, registry, epub, label, print)",
+   "note": "PMID 30044938 resolves; quote verbatim in abstract. Same holds. APeX-1 interim was public 2017-02-27 (63% fewer attacks, p=0.006); final results September 2017.",
+   "earlier_source": "BioCryst 8-K 2017-02-27, sec.gov/Archives/edgar/data/882796/000117184317001134/exh_991.htm",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: paired comparison dates to the later side. Mouse 2002; APeX-1 interim (63% fewer attacks, p=0.006) public in the 2017-02-27 8-K (read). Year 2017, same stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same source and quote as entry 1; verbatim in abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2021,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date (press release, congress abstract, registry, epub, label, print)",
+   "note": "PMID 36774155 resolves; quote verbatim in abstract. Same holds. Phase 2 primary endpoint (p=0.0010) was released February 2021; the 2021-03-11 quarterly release repeats it.",
+   "earlier_source": "KalVista 8-K 2021-03-11, sec.gov/Archives/edgar/data/1348911/000156459021012582/kalv-ex991_6.htm",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: paired comparison dates to the later side. Mouse 2002; phase 2 primary endpoint (p=0.0010) released February 2021, per the 2021-03-11 8-K (read). Year 2021, same stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the 2025 review, section 13.1.1.3. Whether the 2022 discovery paper showed the rat data earlier was not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Retro holds whatever the rat data's first date, since kallikrein inhibitors had treated attacks since 2009. Earlier publication of the rat study not checked."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Opener holds."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "rule": "DRAFTER_BRIEF safety: a predicted harm that never appeared in patients is a wrong prediction: contra, magnitude opposite",
+   "note": "Quote verbatim. Review: phospholipidosis 'consistent finding in rats and monkeys' at margins 0.1-0.8, 'not observed in humans'. QT, liver and GI matched. Rule conflict recorded as a question.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: QT, liver and GI harms matched; phospholipidosis, predicted at margins 0.1-0.8, was absent in patients. Does the safety rule (absent predicted harm: contra, opposite) override same with partial when other harms matched?"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Opener holds."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 38819658 resolves; quote verbatim in abstract. Model side in the 2025 review confirmed. QTc at 3,000 mg lies above the exposure the monkey reached, so no prediction was contradicted."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the 2025 review bundle, section 13.1.1.3. Opener at first-in-human start (2018) is a proxy; the animal study has no public date before the review. Untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim, same section. Animal result first public in the 2025 review, after kallikrein inhibition in dosed people (2018 release, earlier siblings): retro, never same. The review gives no doses or timepoints; direction only is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the 2020 review bundle. The 2025 review confirms 16 adolescents were in the fitted data, so no separate prediction: untested opener holds. 2020 is the first public use found.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; Table 10 ratios confirmed. Doses simulated from the adult model before Trial 304: not retro. Target was Cmax and trough; trough met in all cohorts, cohort 1 Cmax 1.73x, two doses changed (150 to 132, 78 to 72 mg). Same/partial holds; 2025 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Earlier public sources the draft did not use (tier 5, SEC 8-K exhibits): BioCryst 8-K 2015-10-08, sec.gov/Archives/edgar/data/882796/000117184315005441/newsrelease.htm (phase 1: kallikrein inhibition and predicted target range in healthy volunteers); BioCryst 8-K 2017-02-27, sec.gov/Archives/edgar/data/882796/000117184317001134/exh_991.htm (APeX-1 interim: attack rate, trough 11-32x EC50, target 4-8x EC50, one ALT >3x ULN); KalVista 8-K 2018-07-31, sec.gov/Archives/edgar/data/1348911/000156459018017996/kalv-ex991_6.htm (KVD900 phase 1 PK/PD); KalVista 8-K 2021-03-11, sec.gov/Archives/edgar/data/1348911/000156459021012582/kalv-ex991_6.htm (phase 2 results of February 2021).",
+  "Rat and monkey dosed in vivo with sebetralstat, plasma kallikrein inhibition measured ex vivo (IC50 152 nM rat, 3.2 nM monkey): FDA review 219301 section 13.1.1.3. An animal engagement system with no track.",
+  "Kininogen (HK) cleavage readout in dextran sulfate-activated plasma: Duckworth 2022 (doi:10.1111/cea.14122) and KalVista's EAACI 2018 presentation. The draft folds it into the kallikrein activity assay; it is a proximal readout measured separately in volunteers and patients.",
+  "Second berotralstat NDA in the bundle (219776, 2025 label and review) was not used; not opened in this check either.",
+  "Not verified in this run (web search budget exhausted, Europe PMC refused): a berotralstat discovery paper (J Med Chem 2021), berotralstat's on-demand phase 2 trial ZENITH-1, and people with inherited prekallikrein deficiency as a human-genetic safety system.",
+  "Outside the member list, for the record only: avoralstat (BCX4161), an oral kallikrein inhibitor whose phase 3 failed in 2016, and KVD824, stopped in 2022 for liver enzyme rises. Neither scores on this tile; both from memory, not re-sourced.",
+  "Models check, existing field: rat-carrageenan-paw-edema model_first_use_year 2018 is too late for the system. Kenniston 2014 (doi:10.1074/jbc.M114.569061, PMID 24970892, epub 2014-06-26; abstract read: 'subcutaneous DX-2930 reduced carrageenan-induced paw edema in rats') used the same rat model for the sibling antibody lanadelumab. The field describes the system, and this tile already dates the C1 inhibitor-deficient mouse at a sibling's use (ecallantide, 2002), so the system's first use is 2014. The sebetralstat track's own entries (efficacy 5 opener 2018, efficacy 6 retro 2025) keep their years and statuses: a track opens at its own drug's first use, and retro holds either way. The 2014 date is for the model in this drug class, not the model's first use anywhere."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Safety: animals predicted several harms; some appeared in patients (QT at high dose, liver enzymes, GI) and one seen at sub-clinical margins (phospholipidosis) did not. Is the track same with partial, or contra with magnitude opposite?",
+  "Dose: is an exposure target computed from the assay run on dosed people's plasma (ex vivo EC50 or IC90) a target 'the model system stated', or a sponsor's target that leaves the entry untested?",
+  "Dose: does margin_stated hold when the animal margin is first public in the FDA review after the trials and is computed against the observed human AUC?",
+  "Dating: does a sponsor release that reports a 'predicted target therapeutic range' or 'on-target inhibition' without showing the model's numbers make the model side public, so a paired comparison can be dated to it?",
+  "Safety: a QTc rise in healthy volunteers at a supratherapeutic dose, above the exposure the monkey telemetry reached, with no signal in the disease's patients. Is the model's silence untested for that harm or contradicted?",
+  "First-use year where a sibling outside the member list used the system earlier and a member was later dosed in it itself: model_first_use_year describes the system (2014 for rat paw edema, Kenniston, lanadelumab), but the brief also says each cell opens at model_first_use_year and that a track opens at its own drug's first use (2018). Does the cell get a 2014 untested opener with product_in_model false, or does the 2018 opener stand with the field at 2014? The same question reaches the added track rat-monkey-dosed-plasma-kallikrein if monkeys dosed with DX-2930 and read for kininogen cleavage in their plasma (Kenniston 2014) count as the same system; they differ in readout and route."
+ ]
+}

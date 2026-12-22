@@ -1,0 +1,274 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/metabolic-dysfunction-associated-steatohepatitis-slc10a2-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Rao 2016 (PMID 27655848) author manuscript read; quote in its abstract. Chey 2011 and Simren 2011 abstracts confirm C4 rose on A3309 in constipation patients (epubs May 2011). Retrodiction that matched: retro."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Salic 2019 full text (epub 2019-06-24): quote found, citing the clinical studies. Palmer 2018 abstract confirms the faecal bile acid and C4 rise in volunteers. Retro stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yamauchi 2021 abstract only (epub 2021-01-04); quote verbatim there. Elobixibat's 2011 C4 rise in patients predates it, so retro stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Rao 2016 full text: Fig. 1 legend quote found; SC-435 at 60 ppm in diet (~11 mg/kg/day); no human dose, exposure target or margin stated. untested/no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Salic 2019 full text: quote found; no human-dose or margin statement anywhere in the text. Palmer 2018 abstract says Phase 1 guided the Phase 2 dose. untested stands."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yamauchi 2021 is paywalled. Abstract quote verbatim and it states no human dose, but a dose or margin statement in the full text was not ruled out."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Rao 2016 manuscript reads 'improved NAFLD Activity Score (NAS) in HFD-fed mice'; the PubMed abstract matches the draft word for word. Opener untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Newsome 2020 abstract quote verbatim; registry posted 2019-11-25, week-48 responders 9/30 vs 5/13. Shire reported the study discontinued in June 2018 without a reason; results reached EASL in April 2019. Year 2019 holds unless the 2018 notice counts."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Same Rao 2016 quote as efficacy 1. Elobixibat was never dosed in this model; Albireo's filings name its own unpublished elobixibat/A4250 nonclinical NASH studies as the trial's basis (see missing)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6 (year is the earliest public date, a sponsor press release included). Efficacy: the primary endpoint must respond 'as predicted', and the model stated nothing on the primary's readout (evidence rule 5).",
+   "note": "Registry quote and numbers verified (LS difference -0.40, p=0.029; liver fat -0.43 vs +0.09). Albireo's release of 2020-08-18 reported these results: year 2020. Rao's mice gave no serum LDL-C prediction, so the primary cannot agree with the model.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy scores the primary; the mice predicted nothing on serum LDL-C: untested, no_prediction (rule 5). Year 2020 per rule 6 (Albireo release 2020-08-18, read). Open: can failed secondary liver readouts score contra?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Salic 2019 abstract and full text: quote found; the paper says the mouse study ran in parallel with NCT02787304. Opener stands; see efficacy 6 for what was public before it."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2019,
+   "rule": "Retrodiction (DRAFTER_BRIEF, 'What the model is'): for engagement and efficacy a model first public after a patient result on the same target is a retrodiction; one that did not reproduce it is contra.",
+   "note": "Newsome 2020 abstract quote verbatim. Volixibat's failure was public before the mouse paper (epub 2019-06-24): study discontinued June 2018, results at EASL April 2019. Set retrodiction true; status stays contra, year 2019.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Retrodiction rule: EASL April 2019 abstract (doi 10.1016/s0618-8278(19)30270-1) predates Salic, epub 2019-06-24; not reproduced, so contra with retrodiction true. Year stays 2019. Whether the June 2018 stop notice counts stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yamauchi 2021 abstract only; quote verbatim. Retrodiction that did not reproduce volixibat's failure: contra. Elobixibat's own flat liver readouts were also public first (Albireo, 2020-08-18), not 'later in 2021' as the judgement says."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Rao 2016 full text: quote found; no mention of diarrhoea, and 'tolerance' appears only as glucose tolerance. untested/no_prediction stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Salic 2019 full text: quote found at the start of Results. An explicit no-diarrhoea statement is a scored safety prediction; opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Newsome 2020 abstract quote verbatim; registry counts 38/49, 35/49, 35/49 vs 10/49 verified. Contra stands. Probably a retrodiction: Phase 1 looser stools (2018) and the EASL 2019 report preceded the mouse paper. Flag only."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Iwaki 2023 full text (epub 2023-10-31): quote found. Registry NCT04006145 diarrhoea 5/23 vs 0/24 verified; Albireo's 2020 release gave 3 of 23 drug-related. Retro stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Rao 2020 full text (PMC7052288, epub 2020-02-25): quote is the Figure 1 title. Volixibat's Phase 1 faecal bile acid and C4 rise (2018) predates it: retro, 2020. Sibling SC-435 on an animal track, admitted as product_in_model false.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Matye 2021 full text (PMC8346663, epub 2021-05-07): quote in abstract; paper cites Newsome 2020 (ref 18). Retro, 2021 stand. Flag: the sentence ties faecal bile acids to clinical diarrhoea, not to a patient measurement; comparison_stated reads false.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sugiyama 2023 abstract (epub 2023-09-04): quote verbatim. Patient serum bile acids posted 2021-09-27 with no test, so untested/unsettled stands. Flag: the model postdates that result, so retrodiction should be true.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Rao 2020 abstract and full text: quote found. Published after the volixibat registry results (2019-11-25); the choline-deficient arm showed no fall in liver triglyceride or NAS. Retro, partial, 2020 stand. Paper cites no ASBT inhibitor trial.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Matye 2021 full text: quote found at the head of the combination section; introduction says volixibat 'failed to demonstrate additional benefits against NASH' (ref 18, Newsome 2020). Retrodiction after the failure: retro, partial, 2021 stand.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sugiyama 2023 abstract only: quote verbatim. Elobixibat's flat liver readouts were public first (Albireo 2020-08-18; registry 2021-09-27): retro, 2023. Scored on liver readouts, not the met LDL-C primary; depends on the open efficacy 4 rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Rao 2020 abstract quote found. NCT02787304 (posted 2019-11-25) does report fibrosis stage, baseline to week 48: 1.8 to 1.5, 2.2 to 2.2, 1.5 to 2.1 on 5, 10, 20 mg; placebo 1.4 to 1.3; 8-13 per arm, untested. Unsettled stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Albireo press release, 2020-08-18 (8-K exhibit 99.1, https://www.sec.gov/Archives/edgar/data/1322505/000110465920096568/tm2028898d1_ex99-1.htm): elobixibat Phase 2 in NAFLD/NASH 'achieved the primary endpoint of reduction of LDL-C but did not achieve proof-of-concept for other key NASH measures'; development discontinued. Dates efficacy 4 to 2020 and is the tier 5 record the draft could not retrieve.",
+  "Shire Q2 2018 results, 2018-07-31 (8-K exhibit 99.1, https://www.sec.gov/Archives/edgar/data/936402/000093640218000052/erq22018-exhibit991.htm): 'In June 2018, Shire announced that the phase 2 clinical study of SHP626 has been discontinued.' No reason is given. First public sign of the volixibat stop, a year before the Salic mouse paper.",
+  "Newsome et al., EASL International Liver Congress, April 2019: congress abstract of the volixibat NASH interim results, cited in Iwaki 2023 (https://doi.org/10.1097/HC9.0000000000000285) as terminated for lack of efficacy. I did not open the abstract itself. It predates Salic 2019 and the registry posting.",
+  "Albireo's own nonclinical NASH studies of elobixibat and A4250 (odevixibat), unpublished: the 10-K for 2018 (https://www.sec.gov/Archives/edgar/data/1322505/000155837019001601/albo-20181231x10k.htm) and the 2020 release ('Following promising results in preclinical studies') name these, with constipation and cholesterol trial data, as the basis for the elobixibat trial. This is the system elobixibat went into patients on; the draft uses Rao 2016 instead. No track.",
+  "Rao et al. 2020, Front Med, PMID 32158763 (epub 2020-02-25): SC-435 in choline-deficient L-amino-acid-defined diet mice, where the hepatoprotective effect of ASBT inhibition was attenuated. A later model, published after volixibat's failure, that has no track (title and date read only).",
+  "Sugiyama et al. 2023, Hepatol Int, PMID 37666952: elobixibat in a mouse NASH model (liver tumours, microbiome, bile acids). A member drug's own model with no track (title read only).",
+  "Iwaki 2023 has an elobixibat-alone group (group E) with liver readouts; only its diarrhoea finding is entered. A retrodiction efficacy entry against elobixibat's 2020 patient liver readouts could be scored on the hfhf-cholesterol-mouse-elobixibat track.",
+  "Sibling-drug models after the failure, no track: Matye 2021, Cell Mol Gastroenterol Hepatol, PMID 33965587 and Matye 2022, Liver Res, PMID 36819659 (ASBT inhibitor with FGF15 or obeticholic acid in experimental NASH); van de Peppel 2020, PMID 33079450 (Asbt inactivation, effect depends on dietary fat); Ge 2018, PMID 30573812 (IMB17-15 in high-fat-fed hamsters). Titles read only.",
+  "NCT04235205 (elobixibat with colestyramine, Yokohama City University): registry shows completed 2021-09-30 with no results posted (last update 2021-11-16), and a PubMed search for elobixibat with NAFLD/NASH terms returned no results paper, only the 2020 protocol. Confirms the draft: nothing to score."
+ ],
+ "overall": "accept_with_corrections",
+ "could_not_verify": [
+  "WebSearch was exhausted and the Europe PMC search service returned 503, so no general web search for further press releases or congress abstracts was run; SEC full-text search, PubMed and ClinicalTrials.gov were used instead.",
+  "Yamauchi 2021 and Newsome 2020 were read as PubMed abstracts only; Chey 2011, Simren 2011 and Palmer 2018 as abstracts. Rao 2016, Salic 2019 and Iwaki 2023 were read in full text.",
+  "The June 2018 Shire announcement itself and the EASL 2019 abstract were not opened; each is known from a later document that reports it.",
+  "Models pass: Sugiyama 2023 read as PubMed abstract only (paywalled); the mouse serum bile acid numbers and any dose statement were not read. Europe PMC returned no JSON, so Newsome 2020's full text was not opened; its fibrosis numbers are from the NCT02787304 registry record."
+ ],
+ "rule_questions": [
+  "Efficacy 4: the trial's primary endpoint (serum LDL-C) is a readout the model never measured or predicted, while the liver readouts the model did predict were secondary and did not improve. The sponsor called the trial proof-of-concept and said proof-of-concept was not achieved for NASH measures, but no secondary was pre-specified as the gate. Is this `same` on the primary, `untested` because the model made no prediction for the primary, or `contra` on the model's own readouts?",
+  "Does a sponsor notice that a trial was discontinued, giving no reason and no data (Shire, June 2018), count as the patient result being public, for the entry's year and for deciding whether a later model is a retrodiction? Here it would move efficacy 2 from 2019 to 2018.",
+  "Safety retrodiction: the rule says only the same drug's own earlier patient result makes a model a retrodiction. Do healthy-volunteer and type 2 diabetes Phase 1 tolerability findings (volixibat, 2018) count as that earlier result when the tile's own patients were reported later? Safety 3 is contra either way.",
+  "For a member drug never dosed in the published model (elobixibat on the SC-435 mouse track), should the track be the published sibling-drug model or the sponsor's own unpublished studies that its filings name as the basis for the trial (which would be `untested`, `unpublished`)?",
+  "Sibling-drug animal tracks (SC-435 in CDAA mice, GSK2330672 in HFCFr mice): neither drug is a tile member (members: elobixibat, volixibat). I admitted them under DRAFTER_BRIEF ('dosed with a sibling drug: allowed, product_in_model false') with drug = volixibat; the cross-indication working rule covers model_kind cross_indication only, and none of the three added tracks is one. If a tying source is to be required of sibling-drug tracks as well: Matye 2021 cites the volixibat NASH trial (Newsome 2020, ref 18) and passes; Rao 2020 cites only the volixibat mouse paper (Salic 2019), no trial, and would fall to untested/no_prediction on all three of its entries, as would the draft's older hfd-mouse-sc435-asbt track.",
+  "Engagement 6 and safety 5: a model first public after the patient result, where that patient result is inconclusive (no test posted, or 8-13 biopsies per arm). Is the entry untested/unsettled with retrodiction true, or does an inconclusive patient result leave the model prospective (retrodiction false), as drafted? For safety 5 the model drug (SC-435) is also not the drug whose patient result came first (volixibat)."
+ ],
+ "lint_after_models": {
+  "checked_by": "CHECKER_BRIEF / models",
+  "findings": [
+   "efficacy | entry 4: latest entry of its track is untested without untested_reason"
+  ],
+  "note": "Not an added-track entry. Efficacy 4 (hfd-mouse-sc435-asbt, elobixibat) is drafted `same`; the finding comes from the existing verdict's proposed_status `untested`, and the draft entry has no untested_reason. It clears when the adjudicator sets adjudicated_status: with `same` or `contra` nothing more is needed; with `untested` the draft entry needs untested_reason (`no_prediction` fits: the mice gave no serum LDL-C prediction). The seven added-track entries raise no lint finding."
+ }
+}

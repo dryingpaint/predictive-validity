@@ -1,0 +1,188 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/breast-cancer-anti-erbb3-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Schoeberl 2017 full text (PMC5516865): quote verbatim; no dosed-patient tumour p-ErbB3 found. Untested/not_measured stands. Denlinger 2021 full text not open; abstract reports no tumour PD."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mukai 2016 full text (PMC5084669): quote verbatim. Wakui 2014 full text confirms serum soluble HER3 rose in all patients and no tumour HER3 activation readout. Lum 2009 abstract B167 resolves (title only)."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Schoeberl 2017. No source setting patient troughs against the 100 ug/ml goal found; Denlinger 2021 read as abstract only (half-life, steady state, no troughs). Untested/unsettled stands, not fully verified."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Mukai 2016. Lum 2009 abstract B167 (doi:10.1158/1535-7163.TARG-09-B167) exists, so the 2009 opening year holds; its text was not read."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2014,
+   "rule": "Evidence rule 6 (year is the earliest date the comparison was public) with dose rule 'Healthy-volunteer PK counts; a later patient PK source is its own dated entry'",
+   "note": "Quote and troughs (14.9, 39.0 ug/mL) verbatim in Mukai. But Wakui 2014 (epub 18 Jan 2014) already states the 15 ug/mL nonclinical target and patient troughs of 28.5 and 34.2 ug/mL above it. Date the match 2014.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 with the dose rule (healthy-volunteer PK counts, so any dosed-human PK does): Wakui 2014 set patient troughs of 28.5 and 34.2 ug/mL against the 15 ug/mL target. Same, year 2014."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Curley 2015 abstract. Untested opener stands, but note and untested_reason are wrong: the model was public in April 2013 (AACR abstract 1072, doi:10.1158/1538-7445.AM2013-1072), before the trial read out."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2013,
+   "rule": "Retrodiction rule (a model first public after the patient result) and evidence rule 6 (a paired comparison is dated at the later of its two sides)",
+   "note": "Quote and HR 0.772 verbatim; registry medians 15.9 vs 10.7 confirmed. Model was public April 2013 (AACR abstract 1072), trial miss Nov-Dec 2013: a prospective contra, not a retrodiction. Year 2013, retrodiction false.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Contra on either reading (retrodiction rule: benefit in mice, primary PFS missed). Rule 6: model public April 2013 (AACR 1072), miss Nov 2013, so year 2013. Retrodiction flag waits on the checker's rule question about earlier target results."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Schoeberl 2010 abstract: quote verbatim; online March 2010. Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Efficacy: the trial's primary endpoint governs, a secondary only as a pre-specified poc_gate; evidence rule 5 (unsettled: patients measured, result inconclusive)",
+   "note": "Quote verbatim; HR 0.26 and 1.41 match the registry, which labels the analysis POST_HOC; ASCO 2014 abstract 587 exists. A retrospective subgroup is neither the primary endpoint nor a pre-specified gate: propose untested, unsettled.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: may a patient-level track score same on a biomarker subgroup of the primary endpoint (PFS, heregulin-high; registry post hoc, paper predefined, never confirmed) when the trial missed in all comers, or is it untested, unsettled?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Wang 2013 abstract: quote near-verbatim (draft drops the leading words); online 29 Oct 2013. Registry confirms both seribantumab breast Phase 2 trials enrolled HER2-negative patients. Untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Garrett 2013 abstract: quote verbatim. NCT01512199 terminated, no results posted; but its Phase 1b part was reported at SABCS 2013 (Carraro, P4-16-09: 6 patients, 2 CR, 2 PR). Single-arm, safety primary: untested stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Schoeberl 2017; registry serious events 7/56 vs 11/59 confirmed. No public MM-121 toxicology found. Xenograft papers' full texts not checked for tolerability statements."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Mukai 2016; no DLT confirmed there and in Wakui 2014. No public U3-1287 toxicology found. Earliest breast patient safety is Carraro SABCS 2013 (one grade 3 QTc prolongation), not cited."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6 (year is the earliest date the comparison was public, congress abstract included; a track opens at its own drug's first use in the model)",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in Odintsov 2021 abstract (epub 6 Apr 2021). Patil 2025 full text: no tumour phospho-HER3. Untested/not_measured stands. Same-titled EORTC-NCI-AACR abstract, Oct 2020 (doi:10.1016/s0959-8049(20)31105-9, title only): open at 2020.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed: untested, not_measured. Rule 6 (congress abstract counts; track opens at the drug's first use in the model): Odintsov's EORTC-NCI-AACR abstract, Eur J Cancer Oct 2020 (Crossref metadata, title only), so year 2020."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6 (year is the earliest date the comparison was public, congress abstract included; a track opens at its own drug's first use in the model)",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in abstract. Patil 2025 and registry confirm 4 breast of 54, none in cohort 1 (ORR 10/29), no breast response. Untested/unsettled stands; prediction_level patient fits. Model public Oct 2020 (ENA abstract): year 2020.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed: untested, unsettled (mixed-cohort rule; 4 breast of 54). Rule 6: the models were public in the Oct 2020 EORTC-NCI-AACR abstract (title only), so year 2020. Retrodiction question stays with the checker's rule question."
+  }
+ ],
+ "missing": [
+  "Curley et al., AACR 2013 abstract 1072 (doi:10.1158/1538-7445.AM2013-1072): the MCF-7Ca letrozole + MM-121 xenograft was public in April 2013, before the exemestane trial read out; it also reports lower total and phospho-ErbB3 in treated tumours.",
+  "Wakui 2014 (doi:10.1007/s00280-014-2375-2, PMC3931937, epub 18 Jan 2014): states the 15 ug/mL nonclinical target trough and mean patient troughs of 28.5 and 34.2 ug/mL above it in Japanese solid-tumour patients, an earlier dose match for patritumab than Mukai 2016.",
+  "Carraro et al., SABCS 2013 abstract P4-16-09 (doi:10.1158/0008-5472.SABCS13-P4-16-09): Phase 1b part of NCT01512199 (patritumab 18 mg/kg + trastuzumab + paclitaxel, HER2+ metastatic breast cancer, n=6): no DLT, one grade 3 QTc prolongation, PK consistent with earlier studies, 2 CR and 2 PR. The draft says this trial reported nothing.",
+  "Patient-side records of NCT01151046 the draft cites only through BioCentury: Higgins et al., ASCO 2014 abstract 587 (doi:10.1200/jco.2014.32.15_suppl.587) and Finn et al. 2017 abstract A14 (doi:10.1158/1557-3265.PMCCAVULN16-A14, final analysis; calls the heregulin analysis preplanned and reports a significant overall-survival difference). The sponsor press release of 26 Nov 2013 is the earliest report of the miss; its text could not be opened, so whether it already reported the heregulin subgroup (which would date that entry 2013) is unverified.",
+  "Saeki et al., ASCO 2015 abstract 584 (doi:10.1200/jco.2015.33.15_suppl.584) is the first public report of the Mukai trial (May 2015); abstract text not retrieved.",
+  "Hettman et al. 2009 abstract B161 (doi:10.1158/1535-7163.TARG-09-B161) covers HER2-negative as well as HER2+ breast models of U3-1287; no patritumab trial in HER2-negative breast cancer was found, so no track is owed.",
+  "Not verified (web search budget exhausted; Europe PMC search and PubMed E-utilities refused): any model behind the neoadjuvant paclitaxel + MM-121 trial in HER2-negative disease (NCT01421472), an I-SPY 2 patritumab + trastuzumab result, LoRusso 2013 and Denlinger 2021 full texts, and tolerability statements in the xenograft papers' full texts.",
+  "Odintsov et al., EORTC-NCI-AACR 2020 abstract (Eur J Cancer 138 suppl 2, doi:10.1016/s0959-8049(20)31105-9, Oct 2020; title only read): the NRG1-fusion seribantumab models were public a year before the Clin Cancer Res paper, so the track's model_first_use_year and opening year are 2020.",
+  "Still not verified after the models search: an I-SPY 2 patritumab arm (no PubMed record or web result found) and any breast model behind the neoadjuvant paclitaxel + MM-121 trial (NCT01421472; only ovarian models found in Schoeberl 2017)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A patient-level track (prediction_level: patient) whose only patient evidence is a retrospective biomarker subgroup of a trial that missed its primary endpoint in all comers, labelled post hoc in the registry and never confirmed prospectively: is that `same`, or `untested` with `unsettled`? The efficacy rule names only the primary endpoint and a pre-specified gate.",
+  "For efficacy and engagement, which earlier patient result makes a model a retrodiction: any report on the target, including a Phase 1 in mixed solid tumours with stable disease only (U3-1287, ASCO 2011), or only an efficacy result in the tile's disease? Under the first reading the MCF-7Ca xenograft (public April 2013) is still a retrodiction.",
+  "Does a dose target first shown reached in a mixed solid-tumour Phase 1 (Wakui 2014, one breast patient) date the dose match for this tile, as healthy-volunteer PK would, or does the match wait for PK in the tile's own disease (Mukai 2016, public 2015)?",
+  "NRG1-fusion models (public 2020) post-date patient results for HER3 blockade: failed breast trials in unselected patients (2013) and an NRG1-fusion lung response to another anti-HER3 antibody (GSK2849330, 2018). The retrodiction rule names the target, not the disease or the selected population: is this track a retrodiction (`retro` against the lung response), or prospective because no NRG1-fusion breast patient result existed? The draft has retrodiction false."
+ ],
+ "lint_after_models": "1 finding: efficacy entry 4 (erbb-network-model-xenograft-hrg): latest entry of its track is untested without untested_reason (arises from the earlier verdict's proposed status untested; not one of the added entries)"
+}

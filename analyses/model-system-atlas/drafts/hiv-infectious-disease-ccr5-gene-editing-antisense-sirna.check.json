@@ -1,0 +1,196 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/hiv-infectious-disease-ccr5-gene-editing-antisense-sirna.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Perez 2008 (PMID 18587387, epub 2008-06-29) read on PMC; quote found in Discussion; 27.5% vs 8.5% enrichment confirmed. Opener untested is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Perez quote verbatim. Tebas 2021 seen at abstract level only, so the 'no detectable differences' claim in confidence_note was not re-read. Untested/unsettled stands; no mRNA-product animal study found (search budget ran out)."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tebas 2014 full text: quote verbatim; -1.81 vs -7.25 cells/day, P=0.02 on medians (means not significant). Sangamo 10-K (2012-02-23) reports 2011 engraftment and persistence only, no selective advantage, so 2014 stands. CROI 2011 abstracts not retrieved."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Perez 2008 Discussion. Text search found no human cell dose, engraftment target or tolerability margin. Untested/no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same Perez quote; sibling track, no model dose statement for the mRNA product. Tebas 2021 dose rationale seen at abstract level only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Liu 1996 abstract (PMID 8756719) carries the quote verbatim; abstract only. All six registered SB-728 trials have adverse-event primaries (ClinicalTrials.gov API), so untested/unsettled follows the brief. See rule questions."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Perez abstract; 8,300 vs 60,100 copies/ml confirmed. Tebas 2014 primary was safety; 1.2 log10 fall P=0.07 confirmed. NCT01543152 registry primary title reads 'Treatment-emergent Adverse Events', not the patient_trials quote. Sangamo 10-K gives 2011 viral-load claims the draft lacks."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Perez quote verbatim; Tebas 2021 abstract confirms modest rebound delay against historical controls and eventual loss of control. NCT02388594 primary is adverse events, no results posted. Peto-Peto P value not re-read (abstract only)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Liu 1996 abstract (abstract only). Opener untested is right."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Perez Discussion. Perez gives CCR2 off-target as 4.1% (draft note says about 5%) and predicts its loss well tolerated. Opener untested is right."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same Perez quote; sibling-track opener, product_in_model false is right."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tebas 2014 quote verbatim, status same supported. But Sangamo's 10-Q filed 2011-05-06 already said SB-728-T 'was well-tolerated' in aviremic HIV subjects (data shown Q1 2011), so the comparison was public in 2011.",
+   "proposed_status": "same",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, including a sponsor press release or SEC filing"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tebas 2014 quote and the single transfusion-reaction SAE confirmed; NCT01543152 shows 2 SAEs in 26. Same supported, but tolerability was public in Sangamo's 10-Q of 2011-05-06 (tier 5), so the year should be 2011.",
+   "proposed_status": "same",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, including a sponsor press release or SEC filing"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Tebas 2021 abstract; NCT02225665 results (2021-02-09) show 0/3 and 0/5 serious events. Grade 3-4 counts not re-read. An earlier congress report (possibly CROI 2019) could not be searched, so 2021 is unverified as earliest."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Perez 2008 (PMID 18587387, epub 2008-06-29): quote verbatim in abstract; body not re-read (PMC gave abstract only). Sangamo's 2005 CROI release says culture challenge assays were still to come. Opener untested stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Perez quote verbatim (abstract). Tebas 2021 on jci.org: share of edited CD4 cells showed 'no detectable differences between groups' and 'no consistent trend'; no edited-against-unedited decline. Untested/unsettled and product_in_model false stand.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tebas 2014 (PMC4084652): quote and -1.81 against -7.25 cells/day (P=0.02, medians) verbatim. Perez predates it, so same, not retro. EDGAR full-text search finds no patient survival advantage in Sangamo filings before the 10-K of 2014-02-24; congress abstracts unsearched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Dean 1996 quote verbatim (abstract, PMID 8791590). Tebas 2014 and both Tebas 2021 quotes found; 2021 also reports no difference in time to rebound. Safety objectives, tiny groups: untested/unsettled stands. Sangamo's 2013 heterozygote release is absent (see missing).",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Sangamo SEC filings as the earliest patient-side record (tier 5): 10-Q filed 2011-05-06 ('treatment of aviremic HIV-infected subjects with SB-728-T was well-tolerated') and 10-K filed 2012-02-23 (Q1 2011: well-tolerated, 'durable engraftment and persistence of SB-728-T'; September 2011: 'a statistically significant relationship between SB-728-T and the reduction of HIV/AIDS viral load'; January 2012: correlation between engrafted biallelically modified cells and viral-load reduction in treatment interruption). https://www.sec.gov/Archives/edgar/data/1001233/000119312511130974/d10q.htm ; https://www.sec.gov/Archives/edgar/data/1001233/000119312512073470/d280209d10k.htm . The draft dates every patient comparison to Tebas 2014 and gives no SB-728-902/-1002 viral-load data in patient_trials.",
+  "A patient-level track: CCR5 delta-32 heterozygosity as the predictor of who responds (heterozygotes progress more slowly; one edit gives a biallelic null cell). Tested in patients: patient 205 in Tebas 2014 (doi:10.1056/NEJMoa1300662), the heterozygote cohort of NCT01252641, and Tebas 2021, whose stated aim was to 'determine whether individuals heterozygous for CCR5 delta-32 preferentially benefit' (doi:10.1172/JCI144486). The draft folds this into a judgement note on the class-level genetics track.",
+  "The in-vitro CCR5-tropic HIV challenge of ZFN-edited primary human CD4 T cells in Perez 2008 (doi:10.1038/nbt1410): edited cells showed a survival advantage 'to levels comparable to those obtained with naturally occurring homozygous CCR5-delta-32 cells'. It is a second system with the same engagement readout as the mouse and has no track.",
+  "The CCR5 delta-32 homozygous stem-cell transplant in an HIV-infected patient (Huetter 2009, doi:10.1056/NEJMoa0802905), cited by Tebas 2014 as rationale: not placed as a model track or as the earlier patient result for the retrodiction test (see rule questions).",
+  "Not checked because web search was exhausted: congress abstracts (CROI 2011 and later, ICAAC 2011, CROI 2019 for the mRNA product), SB-728-1101 press releases, and any animal study of the mRNA-edited product.",
+  "Models check, heterozygote track (patient side, tier 5): Sangamo press release of 2013-09-12 (8-K exhibit filed 2013-09-17, ICAAC late-breaker) reports viral load undetectable during treatment interruption in three of seven evaluable CCR5 delta-32 heterozygotes given SB-728-T (two of six in SB-728-902 cohort 5, one from the phase 1 trial), with no wild-type comparison arm. https://www.sec.gov/Archives/edgar/data/1001233/000119312513369153/d598583dex991.htm . The efficacy entry's patient_trials and confidence_note cite only Tebas 2014, Tebas 2021 and the 10-K of 2014-02-24; the entry stays untested, but this is the earliest public heterozygote outcome.",
+  "Models check: no further model system found for the added tracks. Web search was exhausted, so congress abstracts (CROI 2011 onward, ICAAC 2011 and 2013) and any earlier public report of the in-culture challenge (before the Perez epub of 2008-06-29) remain unsearched."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Every trial of the class is single-arm with a safety primary endpoint. The single-arm rule says to score on the primary endpoint against the direction the model predicted, but a safety primary has no efficacy direction. Is efficacy then untested (as drafted), or does the reported antiviral secondary (viral load in treatment interruption: 1.2 log10 fall, P=0.07, rebound in all six; sponsor's 2011 'statistically significant relationship') score the mouse's viral-load prediction?",
+  "Does the delta-32 homozygous transplant patient (public at CROI in February 2008, NEJM 2009) count as 'a patient result for the same target and action' from 'any other drug'? If so the NOG mouse result (epub 2008-06-29) is a retrodiction for engagement and efficacy, and the 2014 engagement entry would be retro, not same. A transplant is not a drug and the rule does not say.",
+  "A tier 5 source that predates the peer-reviewed paper sets the year, but the entry's src, quote and source_tier here are the later tier 1 paper. Should a re-dated entry keep the tier 1 source and quote with the earlier year, or cite the SEC filing with trial_unreported true until 2014?",
+  "On the human-genetics safety track, 'no obvious phenotype' in people lacking CCR5 in every cell is scored same from infusions where 11 to 28% of infused CD4 T cells were edited. Is a general 'well tolerated' statement an admissible test of an on-target prediction when the exposure is that partial, or is it untested (not_measured)?",
+  "The mRNA-product tracks open in 2008 as sibling tracks of a mouse study that never used that product, and their latest untested entries rest on a 2021 trial while carrying year 2008. Should a sibling track that stays untested get a second dated entry when its drug's patient data appear?"
+ ]
+}

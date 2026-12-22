@@ -1,0 +1,342 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/cystic-fibrosis-elane-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; one that reproduced the result is retro, never untested/same",
+   "note": "Quote verbatim in PMID 21791628 abstract. Aerosol AAT (McElvaney 1991) and rSLPI (1992) already lowered airway elastase activity in CF patients, so this model result, first public 2011, is a retrodiction that reproduced them. See rule question 1.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: do alpha-1 antitrypsin and SLPI given to patients in 1991-92 count as another drug on the same target and action (the class table keys antitrypsin as SERPINA1 replacement, not ELANE inhibitor)? If yes, retro."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PMID 23391369 abstract; DOI resolves. Same assay in vitro and ex vivo in volunteers and COPD patients. A prospective entry after the retrodiction, so same stands. No earlier congress date found; none searched beyond Crossref."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; one that reproduced the result is retro, never untested/same",
+   "note": "Quote verbatim in abstract. Same retrodiction point as entry 1: elastase inhibition in the CF airway was shown in patients in 1991 and 1992, before this rodent result was public.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: do alpha-1 antitrypsin and SLPI given to patients in 1991-92 count as another drug on the same target and action (the class table keys antitrypsin as SERPINA1 replacement, not ELANE inhibitor)? If yes, retro."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2011,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date (congress abstract counts); CHECKER_BRIEF 3: a year later than the earliest public date",
+   "note": "Quote verbatim in PMID 22267768 abstract; registry desmosine 0.68 vs 0.97 confirmed. Same/partial is defensible. The trial was presented at ATS May 2011 (abstract A6122, title seen, text not retrievable), so year is 2011. Full text refused (403).",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: earliest public date is the ATS May 2011 abstract A6122, the date engagement 9 and efficacy 8 already use; status stands, draft year set to 2011. Rests on a title only (rule question 3)."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "DRAFTER_BRIEF status table (same: model prediction agreed with patient result) and evidence rule 5 (untested only when nobody compared); untested_reason 'unpublished' does not hold once the model result is public",
+   "note": "Patient quote verbatim in PMID 31501052 abstract. Model data are public: ATS 2009 A5668 'POL6014 Inhibits Human NE-Induced Acute Lung Injury in Mice'. Paired with Barth (epub 2019) it is same, direct; system: HNE-instilled mouse, first used 2009.",
+   "adjudicated_status": "drop",
+   "adjudication_note": "Dropped: a placeholder, not a system. POL6014 model data are public (ATS 2009, ERS 2013, FASEB 2017) and sit on the tracks of the systems they were run in; rule 5 'unpublished' no longer holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. No human exposure target or margin in the Stevens abstract; Gunawardena abstract ties 60 mg to volunteer ex-vivo inhibition. Full text of Stevens 2011 not read by drafter or by me."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2009,
+   "rule": "DRAFTER_BRIEF evidence rule 6: a track opens at its own drug's first use in the model",
+   "note": "Untested stands: public POL6014 abstracts (ATS 2009, ERS 2013: maximal effect at 2 mg/kg intranasal) state no human target, and toxicology is unpublished. Track opens 2009, not 2015. Multiple-dose results (EU CTR, 2022) show dose-dependent FEV1 falls; note omits them.",
+   "adjudicated_status": "drop",
+   "adjudication_note": "Dropped: a placeholder, not a system. POL6014 model data are public (ATS 2009, ERS 2013, FASEB 2017) and sit on the tracks of the systems they were run in; rule 5 'unpublished' no longer holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Opener stands as untested unless rule question 1 makes it a retrodiction; earlier CF trials of AAT gave no clear efficacy result to reproduce (Martin 2006 primary not met; Griese 2007 lung function unchanged)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2011,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date (congress abstract counts); CHECKER_BRIEF 3: a year later than the earliest public date",
+   "note": "Quote verbatim in abstract; registry primaries confirmed null (sputum neutrophil ratio 1.07 vs 1.10, FEV1 -0.02 vs 0.01 L). Contra supported. Earliest public date is the ATS May 2011 abstract A6122, so year 2011. Full text refused.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: earliest public date is the ATS May 2011 abstract A6122, the date engagement 9 and efficacy 8 already use; status stands, draft year set to 2011. Rests on a title only (rule question 3)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. The abstract names bronchiectasis and COPD, not cystic fibrosis, as the diseases these models serve; see rule question 5."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2011,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date (congress abstract counts); CHECKER_BRIEF 3: a year later than the earliest public date",
+   "note": "Quote verbatim; registry sputum neutrophil ratio 1.07 vs 1.10 confirmed. Contra supported if a smoke model belongs on this tile. Year 2011 for the same reason as entry 2.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: earliest public date is the ATS May 2011 abstract A6122, the date engagement 9 and efficacy 8 already use; status stands, draft year set to 2011. Rests on a title only (rule question 3)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2009,
+   "rule": "DRAFTER_BRIEF evidence rule 5 (untested_reason: first that fits; data are public, so not 'unpublished') and rule 6 (track opens at the drug's first use in the model)",
+   "note": "Untested stands; reason is wrong: model data are public (ATS 2009; ERS 2013 smoke mice, BAL neutrophils -65%) and no trial had an efficacy primary, so not_measured, opening 2009. NCT03748199 is reported (press release 2021-03-01; EU CTR results 2022-06-26).",
+   "adjudicated_status": "drop",
+   "adjudication_note": "Dropped: a placeholder, not a system. POL6014 model data are public (ATS 2009, ERS 2013, FASEB 2017) and sit on the tracks of the systems they were run in; rule 5 'unpublished' no longer holds."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; registry serious events 0 of 26 vs 2 of 29 confirmed. No public AZD9668 toxicology found by me either. Sputum bacteriology result needs the full text, which was refused."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim; toxicology still not public (FASEB 2017 only names rat and cynomolgus as tox species). Note omits EU CTR 2018-002550-71: bronchospasm-type symptoms 6 of 6 at 80 mg twice daily, FEV1 -14 points, two discontinuations."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PMID 9585238 abstract. No excess infection in either trial (alvelestat registry; lonodelestat EU CTR, no serious events). Untested/unsettled kept; whether the literal rule makes it contra opposite is rule question 4."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the title, verbatim in Crossref (ATS 2009 A5668, April 2009). Abstract text not openable: publisher 403, OpenAlex and Semantic Scholar hold none. An untested opener needs no more; route and readouts in the mice unread. Rule question 3.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Patient quote verbatim in PMID 31501052 abstract (epub 2019-09-06). Model side is a title only, which states the result; if rule question 3 rejects titles this is untested. Mouse readout is injury: downstream, not direct. Makes draft engagement 5 redundant.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PMID 21791628 abstract (epub 2011-07-26). 2008 proxy matches the draft's other alvelestat tracks. Same exposure to rule question 1 as entries 1 and 3: if the natural antiproteases count, this opener is retro.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PMID 22267768 abstract; sputum elastase activity, a secondary, did not change in this disease's patients. Contra, direct, defensible; the blood counterpart sits on the whole-blood track. 2011 rests on ATS A6122, title only; text public January 2012.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF 'What the model is' and CHECKER_BRIEF 3: for engagement and efficacy a model result first public after a patient result on the same target and action, from a member drug or any other, is a retrodiction; retro when it reproduced the result (partial allowed), contra when it did not, including another drug's failure",
+   "note": "Quote verbatim in the Crossref abstract (April 2017). First public after alvelestat's patient results: blood elastase inhibited ex vivo (2013), cystic fibrosis sputum activity unchanged (2011). A retrodiction reproducing part: retro, partial, retrodiction true. Independent of rule question 1.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "'What the model is': first public April 2017, after alvelestat's patient results (sputum activity unchanged 2011, blood elastase inhibited 2013); it reproduced part, so retro, partial. Draft fixed. Rule question 8 stays open."
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Patient quote verbatim in PMID 31501052 abstract; model side read in full (Crossref). First prospective test after the 2017 result, so same stands. ECFS June 2017 abstract WS01.4 is a title only in Crossref, so 2019 kept.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Crossref abstract (ERS 2013, abstract 1762, September 2013). Mouse dose-response and lung-over-plasma exposure, no human target or margin. Opens at lonodelestat's own first use. With entry 4, makes draft dose 2 redundant.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim on the EU register results page, read by curl; first version published 2022-06-26; FEV1 was a primary safety measure. Toxicity-limited dosing with no model-stated margin is untested, no_prediction, per the dose table. Rule question 6 open.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the ATS 2009 title, verbatim in Crossref; abstract text not openable. Public before alvelestat's 2011 trial, so prospective. Register confirms safety primaries only: untested, not_measured. Makes draft efficacy 5 redundant.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "rule": "DRAFTER_BRIEF 'What the model is' and CHECKER_BRIEF 3: for engagement and efficacy a model result first public after a patient result on the same target and action, from a member drug or any other, is a retrodiction; retro when it reproduced the result (partial allowed), contra when it did not, including another drug's failure",
+   "note": "Quote verbatim in the Crossref abstract. First public September 2013, after alvelestat left sputum neutrophils unchanged in cystic fibrosis (2011), a null it did not reproduce. As the rule reads: contra, retrodiction true. Same reading as efficacy 8.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "'What the model is': first public September 2013, after alvelestat's 2011 null on sputum neutrophils, which it did not reproduce: a retrodiction scored contra. Draft fixed. Rule questions 5 and 8 stay open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PMID 24678594 abstract; 2014, after the 2011 trial, so retrodiction true is right and contra follows the rule's wording. A call: oral alvelestat left sputum elastase activity unchanged. Elborn full text refused; its own attribution unread.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim on the EU register results page (published 2022-06-26). Toxicology still not public: Korkmaz 2017 only names rat and cynomolgus as species. Untested, unpublished stands. Sponsor press release of 2021-03-01 not opened: web search budget exhausted.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PMID 24678594 abstract. Class-level knockout, drug 'class', not a retrodiction for safety. No excess infection in two short trials; untested, unsettled matches the draft's other knockout track and waits on rule question 4.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "POL6014 model data are public as congress abstracts, so the lonodelestat tracks are not 'unpublished': Lagente et al., ATS 2009 A5668, 'POL6014 Inhibits Human NE-Induced Acute Lung Injury in Mice' (https://doi.org/10.1164/ajrccm-conference.2009.179.1_MeetingAbstracts.A5668); Chevalier et al., ATS 2009 A5652 (https://doi.org/10.1164/ajrccm-conference.2009.179.1_MeetingAbstracts.A5652). Titles and authors read through Crossref; the abstract texts could not be opened.",
+  "POL6014 in a 4-day tobacco-smoke mouse model, intranasal 0.1-10 mg/kg: BAL neutrophils -65% at 2 mg/kg, lung levels high, plasma low (Sellier-Kessler et al., ERS 2013, https://doi.org/10.1183/13993003/erj.42.suppl_57.1762; abstract text read). Also a monocrotaline pulmonary hypertension model (https://doi.org/10.1183/13993003/erj.42.suppl_57.P483, title only).",
+  "POL6014 potency on soluble and membrane-bound human NE and on rat and cynomolgus NE, 'which makes these species appropriate to test the in vivo efficacy and toxicology' (Korkmaz et al., FASEB J 2017, https://doi.org/10.1096/fasebj.31.1_supplement.993.1; abstract text read). No toxicology result or margin is given.",
+  "Lonodelestat multiple-dose study NCT03748199 / EudraCT 2018-002550-71 is reported, not unreported: Santhera press release 2021-03-01 ('In all cohorts, a transient, near complete inhibition of elastase activity was observed after inhalation'; 'good tolerability'), and EU Clinical Trials Register results first published 2022-06-26 (https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-002550-71/results): bronchospasm-type symptoms 1/6 (80 mg once daily), 3/6 (160 mg once daily), 6/6 (80 mg twice daily), 2/6 (40 mg once daily, 28 days) vs 1/8 placebo; mean FEV1 % predicted change at day 15 of -7.3, -11.7, -14.0, -2.9 vs +0.9; two discontinuations and two interruptions for adverse events; no serious events. Read through a page summary, first 100,000 of 109,674 characters; sputum elastase results were not in the part read. The press release's 'good tolerability' and the registry's FEV1 falls disagree; the registry is the higher tier.",
+  "Earlier public date for the alvelestat cystic fibrosis trial: Elborn et al., ATS May 2011, abstract A6122, 'Effect Of The Oral Neutrophil Elastase Inhibitor, AZD9668, In Patients With Cystic Fibrosis' (https://doi.org/10.1164/ajrccm-conference.2011.183.1_MeetingAbstracts.A6122). Title and authors only; text not opened.",
+  "Earlier public dates for the lonodelestat single-dose studies: ECFS June 2017 abstracts WS01.4 (patients, https://doi.org/10.1016/S1569-1993(17)30159-5) and 61 (volunteers, https://doi.org/10.1016/S1569-1993(17)30426-5). Titles only, so whether the sputum elastase result was shown in 2017 is unverified; the engagement year proposed is the paper's 2019.",
+  "Earlier elastase inhibitors' patient data in cystic fibrosis, for the retrodiction rule (abstracts read): McElvaney 1991, aerosol alpha-1 antitrypsin, 12 patients, 'suppressed neutrophil elastase in the respiratory epithelial lining fluid' (PMID 1671425); McElvaney 1992, aerosol recombinant SLPI, active NE 'significantly decreased (P < 0.03)' (PMID 1357002); Martin 2006, inhaled recombinant AAT, 39 patients, placebo-controlled, primary sputum NE activity not significantly different (PMID 16372352); Griese 2007, inhaled AAT 4 weeks, 52 patients, no placebo, sputum elastase activity and neutrophils fell, 'no effect on lung function' (PMID 17050563); Gaggar 2016, inhaled alpha1-proteinase inhibitor (PMID 26321218, abstract not read). None is a member drug. EPI-hNE4 (DX-890) has model papers (PMID 16627747, 20932306) but I found no published patient result.",
+  "Not verified this run, from memory: neutrophil elastase knockout crossed onto the betaENaC-overexpressing mouse (a cystic-fibrosis-like lung disease model), Gehrig et al. 2014, Am J Respir Crit Care Med. If it exists as recalled it is a disease-relevant class-level model with no track here."
+ ],
+ "could_not_verify": [
+  "Full texts of Elborn 2012 and Barth 2020 (both publishers returned 403; Europe PMC refused): every quote was checked against the PubMed abstract, and Elborn's numbers against the ClinicalTrials.gov results record. Not checked: sputum bacteriology in Elborn 2012, the adverse events at 960 mg and any nonclinical summary in Barth 2020.",
+  "Text of the ATS 2009, ATS 2011 and ECFS 2017 congress abstracts (titles, authors and dates only, from Crossref).",
+  "Lonodelestat toxicology: nothing public found. Web search budget ran out after one search, so a sponsor or annual-report statement on toxicology or on why development stopped was not searched for.",
+  "Whether the Stevens 2011 full text states a human exposure target or tolerability margin for AZD9668."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "1. Retrodiction, any-drug rule: do aerosol alpha-1 antitrypsin and recombinant SLPI (natural protein antiproteases that also inhibit other proteases, given to cystic fibrosis patients in 1991-2007) count as 'another drug on the same target and action' as selective ELANE inhibitors? If yes, every AZD9668 and POL6014 engagement and efficacy model result (first public 2009-2011) is a retrodiction. I proposed retro on the two alvelestat engagement openers on that reading and left efficacy alone.",
+  "2. For efficacy under question 1, which earlier result is 'the patient result' to reproduce when the earlier trials had no clear efficacy answer (Martin 2006 missed a sputum NE-activity primary; Griese 2007 was uncontrolled with lung function unchanged)? A model predicting benefit would be contra against them, before its own drug was ever tried.",
+  "3. Is a congress abstract with a DOI in a journal supplement an admissible model source (tier 1), and can its title serve as the quote when the title states the result and the abstract text cannot be retrieved? The lonodelestat engagement correction rests on this.",
+  "4. ELANE knockout mice predict worse Gram-negative defence. Is a lifelong complete knockout a prediction for weeks of partial pharmacological inhibition (else 'never run under the regimen' makes it untested), and if it is, do a 56-patient 4-week trial and a 32-patient 2-4 week trial with no excess infection make it contra, opposite?",
+  "5. Does a cigarette-smoke (COPD) model belong on a cystic fibrosis tile when the model paper names bronchiectasis and COPD but not cystic fibrosis, and the drug had no cystic fibrosis model?",
+  "6. Does results posting on the EU Clinical Trials Register (2022-06-26) fill registry_date and count as a tier 3 record when the ClinicalTrials.gov record of the same trial has no results?",
+  "7. Two drugs run in the same kind of model by different sponsors (human NE instilled into rodent lung: AZD9668 oral, POL6014 inhaled): one model_id with two tracks, or two systems?",
+  "8. (models check) Does a drug's own model result that is first public after another member's patient result count as a retrodiction scored against that other drug, when tracks are per drug and route and the other drug missed in the airway? POL6014's isolated-neutrophil assay (April 2017) and smoke mice (September 2013) both post-date alvelestat's cystic fibrosis trial (2011), whose oral dosing left sputum elastase activity unchanged. Read literally the rule gives retro (partial) and contra, which I proposed; the Scnn1b knockout's contra (efficacy 8) rests on the same reading and on rule question 4.",
+  "9. (models check) The draft's three pol6014-nonclinical-pharmacology entries (engagement 5, dose 2, efficacy 5; 'unpublished') are a placeholder, not a system: the public POL6014 model data now sit on the tracks of the systems they were run in. They should be dropped from the draft; pol6014-nonclinical-tox stays, its data are still not public."
+ ]
+}

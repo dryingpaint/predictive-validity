@@ -1,0 +1,269 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/myelodysplastic-syndrome-cd33-directed-depleters.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim in PubMed abstract (PMID 23770776, epub 2013-06-14). Same model was at ASH 2012 (Blood 120:3589, doi:10.1182/blood.V120.21.3589.3589; Crossref title/date only, body 403): open 2012, model_first_use_year 2012.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed. Rule 6: a congress abstract dates the entry; ASH 2012 abstract 3589 (2012-11-16) read in full via Crossref, same AML lines and xenografts. Draft year and model_first_use_year set to 2012, source and quote to that abstract."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Read in full (PMC5552472, epub 2017-01-18). MDS Symposium abstract 286 (Leuk Res Apr 2015, doi:10.1016/S0145-2126(15)30287-3) names BI 836858 in its title (body unread): open 2015. ASH 2014 abstract 4597 body, read via Crossref, names 'mAb33.1', not BI 836858, so 2014 is unsupported. Quote drops '(ADCC)'.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed. Rule 6: MDS Symposium abstract 286 (April 2015) names BI 836858 and MDS in its title; draft year set to 2015. Rests on a title only (rule question 3); mAb33.1 at ASH 2014 stays rule question 6."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read (PMC9614517, epub 2022-06-23). Paper states the contrast with its ref 12; registry (2020-12-21) has no PD outcome. Supplementary Fig S2 unread; no earlier congress report could be searched. 'opposite' magnitude doubtful (no change, not reversal)."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim in PubMed abstract (PMID 23770776, epub 2013-06-14). Same model was at ASH 2012 (Blood 120:3589, doi:10.1182/blood.V120.21.3589.3589; Crossref title/date only, body 403): open 2012, model_first_use_year 2012. Abstract states no exposure, regimen or margin.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed. Rule 6: a congress abstract dates the entry; ASH 2012 abstract 3589 (2012-11-16) read in full via Crossref, same AML lines and xenografts. Draft year and model_first_use_year set to 2012, source and quote to that abstract."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry read via API: quote verbatim; results posted 2018-12-21; dose reductions 4/13 and 1/6. Model full text unread (paywalled), so 'no stated target' rests on the abstract."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Read in full (PMC5552472, epub 2017-01-18). MDS Symposium abstract 286 (Leuk Res Apr 2015, doi:10.1016/S0145-2126(15)30287-3) names BI 836858 in its title (body unread): open 2015. ASH 2014 abstract 4597 body, read via Crossref, names 'mAb33.1', not BI 836858, so 2014 is unsupported. Full text has no dose, exposure or regimen statement.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed. Rule 6: MDS Symposium abstract 286 (April 2015) names BI 836858 and MDS in its title; draft year set to 2015. Rests on a title only (rule question 3); mAb33.1 at ASH 2014 stays rule question 6."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; DLTs 0/0/1/0/2 in registry posted 2020-12-21; paper says no PK parameters calculated. Eksioglu full text states no dose target, so no_prediction holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim in PubMed abstract (PMID 23770776, epub 2013-06-14). Same model was at ASH 2012 (Blood 120:3589, doi:10.1182/blood.V120.21.3589.3589; Crossref title/date only, body 403): open 2012, model_first_use_year 2012.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed. Rule 6: a congress abstract dates the entry; ASH 2012 abstract 3589 (2012-11-16) read in full via Crossref, same AML lines and xenografts. Draft year and model_first_use_year set to 2012, source and quote to that abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry: phase 2 ORR, CR, HI all zero participants analysed; quote and whyStopped verbatim. The CASCADE link in 'note' is the drafter's inference and no source for it was checked (search budget exhausted)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Read in full (PMC5552472, epub 2017-01-18). MDS Symposium abstract 286 (Leuk Res Apr 2015, doi:10.1016/S0145-2126(15)30287-3) names BI 836858 in its title (body unread): open 2015. ASH 2014 abstract 4597 body, read via Crossref, names 'mAb33.1', not BI 836858, so 2014 is unsupported.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed. Rule 6: MDS Symposium abstract 286 (April 2015) names BI 836858 and MDS in its title; draft year set to 2015. Rests on a title only (rule question 3); mAb33.1 at ASH 2014 stays rule question 6."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; registry shows 0 HI-E/HI-N/HI-P/transfusion independence, primaries MTD and DLT. Untested stands under the single-arm rule, but hematologic response WAS measured: untested_reason should be 'unsettled', not 'not_measured'. See rule question 2."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim in PubMed abstract (PMID 23770776, epub 2013-06-14). Same model was at ASH 2012 (Blood 120:3589, doi:10.1182/blood.V120.21.3589.3589; Crossref title/date only, body 403): open 2012, model_first_use_year 2012. Abstract carries no tolerability statement.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed. Rule 6: a congress abstract dates the entry; ASH 2012 abstract 3589 (2012-11-16) read in full via Crossref, same AML lines and xenografts. Draft year and model_first_use_year set to 2012, source and quote to that abstract."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry numbers match: deaths 8/13 and 0/6, serious events 9/13 and 4/6, drug-related serious 4/13 and 4/6. Quote is an outcome title. No public cynomolgus toxicology found by me either (not searchable this run)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Read in full (PMC5552472, epub 2017-01-18). MDS Symposium abstract 286 (Leuk Res Apr 2015, doi:10.1016/S0145-2126(15)30287-3) names BI 836858 in its title (body unread): open 2015. ASH 2014 abstract 4597 body, read via Crossref, names 'mAb33.1', not BI 836858, so 2014 is unsupported. Full text makes no tolerability or harm statement.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed. Rule 6: MDS Symposium abstract 286 (April 2015) names BI 836858 and MDS in its title; draft year set to 2015. Rests on a title only (rule question 3); mAb33.1 at ASH 2014 stays rule question 6."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; IRR 77.8%, neutrophil decrease 29.6% (22.2% drug-related), no on-treatment fatal AE. Eksioglu full text has no safety claim, so no_prediction holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract read in full via Crossref (Blood 124(21):3739, 2014-12-06); quote verbatim. Registry has no PD outcome. AACR 2015 sentence in judgement verbatim; ASH 2015 abstract 3785 also readable via Crossref (gammaH2AX, cleaved PARP, CD33 upregulation). Untested, not_measured holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract read in full via Crossref (Blood 124(21):3739, 2014-12-06); quote verbatim. 30 mcg/kg with Ara-C in TF1-a confirmed. Neither this nor the ASH 2015 abstract (200 and 30 mcg/kg, 'subtherapeutic') states a human exposure, regimen or margin.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry read via API (results posted 2018-12-21); quote verbatim. Model abstract read in full. Arms 5 and 10 mcg/kg, 13 and 6 participants. No dose target in either combination abstract, so no_prediction holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract read in full via Crossref (Blood 124(21):3739, 2014-12-06); quote verbatim. Opener year 2014 holds; no earlier report of the combination found. AML lines only, no MDS model. ASH 2015 adds HEL 92.1.7 to TF1-a and KG-1.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Registry read via API (results posted 2018-12-21); quote verbatim. Model abstract read in full. Phase 2 ORR, CR and HI report zero participants; whyStopped verbatim. 8-K exhibit 99.1 (2017-06-19) read: suspension sentence verbatim. Suspension was public in 2017; 2018 matches the single-agent track.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract read in full via Crossref (Blood 124(21):3739, 2014-12-06); quote verbatim. No tolerability, body-weight or toxicity statement in it or in the ASH 2015 abstract ('well-tolerated' there describes the clinical need only).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry read via API (results posted 2018-12-21); quote verbatim. Model abstract read in full. Deaths 8/13 and 0/6, serious events 9/13 and 4/6; quote is the outcome title. Both combination abstracts are silent on tolerability; the single-agent track uses 'unpublished' for the same gap.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Earlier public date of the SGN-CD33A xenograft model: Sutherland et al., ASH 2012, Blood 120(21):3589, doi:10.1182/blood.V120.21.3589.3589 (Crossref date 2012-11-16; body not read, publisher returned 403).",
+  "The combination model behind the azacitidine trial has no track or mention: SGN-CD33A with hypomethylating agents in AML xenografts, Sutherland et al., ASH 2014, Blood 124(21):3739, doi:10.1182/blood.V124.21.3739.3739, and ASH 2015, Blood 126(23):3785, doi:10.1182/blood.V126.23.3785.3785 (titles only; bodies 403). They may state combination tolerability, which would bear on the dose and safety cells.",
+  "Earlier public dates of the BI 836858 MDS-marrow model: Eksioglu et al., MDS Symposium 2015, Leuk Res 39 suppl, abstract 286, doi:10.1016/S0145-2126(15)30287-3 (title names BI 836858); Eksioglu et al., ASH 2014, Blood 124(21):4597, doi:10.1182/blood.V124.21.4597.4597 (title says 'humanized anti-CD33 antibody'; body 403).",
+  "Unread and possibly carrying preclinical toxicology or PK for the ADC: Kennedy et al., AACR 2015 abstract DDT02-04, doi:10.1158/1538-7445.AM2015-DDT02-04.",
+  "Not searched (WebSearch budget exhausted, Europe PMC search 503): a sponsor press release or SEC filing on the 2017 halt of vadastuximab trials, which would source the draft's inferred reason for the MDS trial's stop; the BI 836858 AML phase 1 PD report (Komrokji 2022 ref 14); any congress abstract of the BI 836858 MDS trial before June 2022."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement retrodiction: patient engagement results for other CD33 depleters (gemtuzumab, lintuzumab) predate the BI 836858 MDS-marrow model. Read literally the model is a retrodiction; the draft says so in its efficacy judgement but sets retrodiction false in engagement. Does an earlier engagement result on a different readout (CD33 saturation, not MDSC depletion) make it one, and is the 2022 entry then still a plain contra?",
+  "Efficacy, BI 836858: a single-arm phase 1 whose primaries are MTD and DLT, zero hematologic responses in 27 patients on secondary endpoints, and a paper saying the sponsor stopped for lack of single-agent efficacy while the registry says strategic reasons. Untested (no efficacy primary, no pre-specified gate) or contra? If untested, is the reason 'unsettled' because the readout was measured?",
+  "Is a congress abstract known only from its Crossref title and date (body unreadable) enough to move a track's opening year and model_first_use_year, or must the abstract text be read?",
+  "The same drug failed the same readout (NK activation) in AML patients, public about 2021 per Komrokji's ref 14. Does another disease's patient engagement result date or score this tile's engagement entry, given that healthy volunteers count for engagement?",
+  "Engagement magnitude when a predicted fall simply did not occur: 'opposite' or null?",
+  "BI 836858 opener year: ASH 2014 abstract 4597 (same laboratory, same assays, the n=9 colony result) calls the antibody 'mAb33.1' and never names BI 836858. Does it open the track at 2014 without a source identifying mAb33.1 as BI 836858, or does the track open at the first abstract naming the drug (MDS Symposium 2015, title only)?",
+  "SGN-CD33A + hypomethylating-agent xenograft (first public 2014): gemtuzumab's patient results on CD33 predate it, so read literally its engagement and efficacy entries are retrodictions, as on the single-agent track (question 1). All are untested, so no status changes; should retrodiction be true?"
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/hypertriglyceridemia-apoc3-antisense-sirna.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 23542898 abstract carries the sentence verbatim; epub 2013-03-29. Opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Conclusion sentence verbatim in the abstract; animals and phase 1 volunteers in one paper, so comparison_stated true and proximal readout are right."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim; retro is right (volunteer result 2013 precedes epub 2014-07-03). Set product_in_model false: Prakash Table 1 gives a 3'-GalNAc3 conjugate of the volanesorsen sequence (GN3-ApoC3-M), not ISIS 678354."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract states no human dose, exposure or regimen target. Full text refused (HTTP 403), so a dose statement in the body is not excluded."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF 3: `same` on a target the model system never stated (a sponsor trough, an MTD, the drafter's arithmetic); DRAFTER_BRIEF dose table row 1 (`untested`, no_prediction)",
+   "note": "EPAR text read: exposure-response 'cannot directly be translated to man', doses under 10 mg/kg untested in monkeys; the 5 mg/kg figure is the applicant's later Emax fit, and the mg/kg equivalence is the drafter's arithmetic.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "DRAFTER_BRIEF dose: a target scores only when the model system stated it. The 5 mg/kg figure is the sponsor's later fit, which the EPAR says cannot be translated to man. Untested, no_prediction."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Monthly-dosing sentence verbatim in abstract. Set product_in_model false (3'-GalNAc3 conjugate, not olezarsen itself)."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2019,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (earliest public date) and dose: 'Healthy-volunteer PK counts'",
+   "note": "Tardif sentence verbatim. Alexander 2019 (PMID 31329855, 10.1093/eurheartj/ehz209) already showed 60 mg every 4 weeks lowering apoC-III 89% in volunteers with raised triglycerides; healthy-volunteer PK counts, so the year is 2019.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6 and 'healthy-volunteer PK counts': Alexander 2019 abstract read, 60 mg every 4 weeks reached. Draft entry moved to 2019 on that source. Sibling-conjugate track question stays open."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote at review section on thrombocytopenia; NCT02900027 start 2016-09 confirmed on ClinicalTrials.gov. model_first_use_year 2011 is a proxy no source read dates."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote found ('well- tolerated' across a line break). Table 40: monkey NOAEL 6 mg/kg/wk, 6x by BSA; patient side 'none were severe' found. Margin public only in the review; posting date not checked. See rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sentence verbatim in the abstract; no hypertriglyceridemia patient result public at epub (2013-03-29)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim; primary endpoint (percent change in APOC3) met, NCT01529424 has no posted results. Year 2015 not checked against 2013-2014 sponsor releases or congress abstracts of this phase 2 (web search unavailable).",
+   "proposed_year": 2013,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (earliest public date)",
+   "adjudicated_status": "same",
+   "adjudication_note": "Year raised on adjudication from the check's missing list: 8-K of 2013-08-06 reports this phase 2's triglyceride reductions. Draft year set to 2013. Animal paper online 2013-03-29 precedes it: same, not a retrodiction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Pollin 2008 abstract (PMID 19074352), print 2008-12-12. Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Pairing of Pollin 2008 with Gaudet 2015 supports direction-only `same`. Same year caveat as efficacy 2.",
+   "proposed_year": 2013,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (earliest public date)",
+   "adjudicated_status": "same",
+   "adjudication_note": "Year raised on adjudication from the check's missing list: 8-K of 2013-08-06 reports this phase 2's triglyceride reductions. Draft year set to 2013. Carrier paper 2008 precedes it: same, not a retrodiction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2022,
+   "rule": "DRAFTER_BRIEF: a model first public after a patient result is a retrodiction (this one was public before); evidence rule 6, a track opens at its own drug's first use in the model",
+   "note": "Review quote found. But Prakash 2014, this track's own model_src elsewhere, already reported the conjugate lowering plasma triglycerides 11-13-fold more potently in transgenic mice, before any verified patient result: opener 2014, then `same` at Tardif 2022.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: Prakash's mouse triglyceride result (July 2014) followed the phase 2 patient result the sponsor reported in 2013 (8-K), same target. Retro, draft entry redated 2014 on Prakash. Sibling-conjugate question open."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Tolerability sentence verbatim in the abstract; scored as a safety prediction per the brief."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "'No safety concerns were identified in this short-term study' verbatim in Gaudet 2015 abstract; paired `same` supported.",
+   "adjudication_note": "Checked on adjudication: the 8-K of 2013-08-06 carries no safety or tolerability statement for this drug, so year 2015 and status stand; no retrodiction (safety follows the drug)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "note": "COMPASS quote verbatim in abstract. Could not read Graham 2013 full text (HTTP 403), so whether platelets were measured is unknown; the abstract sentence names liver only. Year 2019 not checked against 2016-2018 releases and the 2018 advisory committee."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EPAR sentence verbatim (EMA/180717/2019, p. 41). Opener year 2011 is a proxy; no study dates found."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EPAR states the monkey-patient comparison verbatim. Year 2019 stands unless the May 2018 FDA advisory committee briefing made the same comparison; not checked."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the review; phase 1 start 2016-09 confirmed."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote found across a line break; review has separate CS8 (hypertriglyceridemia) safety results, so this disease's patients were measured. Posting year 2025 taken from the URL path, not checked."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in the review text bundle (Study No. 20-1d52). Opener `untested`/unpublished stands. Year 2020 is a proxy from the study number; the review gives no study date."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Review states IC50 0.18 µM and 82% maximal mRNA knockdown. First public with the review (signed 2024-12-19, URL path 2025), after apoC-III fell in dosed people (2013 on): `retro` is right. Posting date not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Maeda 1994 (PMID 8089130, J Biol Chem 1994-09-23) abstract carries the sentence verbatim; pii matches the DOI. No APOC3-lowering drug existed: opener stands, drug `class`."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "CHECKER_BRIEF 3: a `year` later than the earliest public date (registry posting, congress abstract, press release, epub, label, print)",
+   "note": "Gaudet 2015 quote verbatim; knockout (1994) predates every patient result, so `same` not `retro`. But the sponsor's 8-K of 2013-08-06 already reports this phase 2's significant triglyceride reductions: year 2013. https://www.sec.gov/Archives/edgar/data/874015/000110465913060188/a13-18013_1ex99d1.htm",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: 8-K of 2013-08-06 read, phase 2 triglyceride reductions public in 2013. Draft year set to 2013; knockout (1994) predates it, so same, not retro."
+  }
+ ],
+ "missing": [
+  "Alexander 2019, Eur Heart J, PMID 31329855, https://doi.org/10.1093/eurheartj/ehz209 (NCT02900027): olezarsen in volunteers with raised triglycerides; apoC-III down 89% and triglycerides down 66% on 60 mg every 4 weeks, no platelet count reductions. No entry cites it; it dates olezarsen's monthly regimen (dose) to 2019 and gives olezarsen its own human engagement result.",
+  "Prakash 2014 (https://doi.org/10.1093/nar/gku531) full text: the GalNAc conjugate lowered plasma triglycerides as well as apoC-III in human APOC3 transgenic mice, so the olezarsen efficacy track opens in 2014; the draft opens it in 2025.",
+  "Digenio 2016, Diabetes Care, PMID 27271183, https://doi.org/10.2337/dc16-0126: volanesorsen 300 mg weekly in type 2 diabetes with hypertriglyceridemia, triglycerides down 69%; a patient trial of this disease not listed in patient_trials.",
+  "Not searched (web search budget exhausted; fc.py barred): 2013-2014 sponsor releases and congress abstracts of the volanesorsen phase 2, the December 2016 COMPASS topline release, the May 2018 FDA advisory committee briefing for volanesorsen, and any 2017-2020 release of the olezarsen phase 1/2 and phase 2 results. Each could move a year earlier (efficacy 2 and 4, safety 3 and 5, dose 4, and the proposed efficacy 5).",
+  "No track for APOC3 loss-of-function carriers on safety (the genetics track exists for efficacy only); no source comparing carriers' health with patients' harms was looked for.",
+  "Isis Pharmaceuticals 8-K exhibit 99.1 filed 2013-08-06 (https://www.sec.gov/Archives/edgar/data/874015/000110465913060188/a13-18013_1ex99d1.htm): 'Isis reported Phase 2 data on ISIS-APOCIII Rx in patients with high to severely high triglycerides on stable fibrates ... statistically significant reductions in triglycerides and apoC-III'. An earlier public date for the volanesorsen phase 2 than Gaudet 2015; it also bears on the year of efficacy 2 and 4 and safety 2 (found in the models check; those verdicts are left as written). The exact first release (mid-2013) was not opened."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Filed toxicology whose NOAEL margin became public only in the approval review, after the trials: is `same` with margin_stated true right (drafter: filed toxicology run before the clinic is prospective), or does 'no model source stated the margin before the trial' bar it? Applies to dose 6.",
+  "Are a drug's pharmacology animals and its toxicology animals (same species, same sponsor) one system or two? Here the pharmacology track is `contra` for thrombocytopenia that the toxicology track of the same drug predicted (`same`), so one harm is counted on both sides.",
+  "Does a 3'-GalNAc3 conjugate of the volanesorsen sequence (Prakash 2014) belong on the olezarsen track as a sibling (product_in_model false), or does olezarsen's track open only with ISIS 678354's own data (public 2025)? Efficacy 5, engagement 3 and dose 3-4 turn on it.",
+  "For efficacy, does triglyceride lowering in healthy volunteers (Graham 2013), or in volunteers enrolled for raised triglycerides (Alexander 2019), count as 'a patient result for the same target' that makes a later model result a retrodiction, or that scores an efficacy entry?",
+  "Is a sponsor's exposure-response fit to monkey pharmacology, first public in a regulator's report after the patient dose was set, a dose target 'the model stated'? Dose 2 is `untested` if not."
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/chronic-obstructive-pulmonary-disease-pde4-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Villetti 2015 (PMID 25576073, epub 2015-01-09) resolves; quote verbatim in abstract. Opener; 2011 is a proxy from NCT01703052's start date, confirmed on the registry."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Grootendorst 2007 (PMID 17573446, epub 2007-06-15) resolves; quote verbatim. Mouse data public January 2015, after roflumilast's COPD sputum result, so retro holds. Patients compared took non-member roflumilast while drug says tranimilast."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "rule": "Engagement: did the PD readout the model used move in dosed humans; contra = the model predicted wrongly for a drug in this context",
+   "note": "Singh 2019 full text read (PMC6688371). The mouse readout was neutrophil number; sputum neutrophil numbers did not change, and the authors call that surprising rather than blaming triple therapy. Mediators were not the model's readout.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Engagement rule: the readout the model used must move in dosed humans. The mouse readout was airway neutrophil number; sputum neutrophil number did not change and the authors do not blame triple therapy. Mediators were not the mouse readout."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Villetti 2015 quote verbatim in abstract. A margin is stated (50- to 150-fold over the rat anti-inflammatory ED50); no human exposure or regimen target is given, as the draft says."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "Dating (rule 6): year is the earliest public date of the comparison; dose: healthy-volunteer PK counts",
+   "note": "Singh 2020 quote verbatim; same holds on the stated margin. Year is late: Cenacchi 2018 (epub 2018-01-04) reports first human studies with no emetic effect at all doses; Mariotti 2018 gives healthy-volunteer tolerability. Asthma 2016 not read.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status agreed; stated emesis margin held (margin_stated). Rule 6: PIONEER was public 2019-09-28 (ERS abstract OA262, Crossref), draft year set to 2019. Dose is a drug claim, so 2016 asthma or 2018 volunteer tolerability may date it earlier."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Villetti 2015 quote verbatim in abstract. Opener, proxy year as in engagement."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Grootendorst 2007 quote verbatim. Retro holds: class benefit in COPD was public before the 2015 mouse data. FEV1 was not this crossover study's primary endpoint; roflumilast's pivotal trials are the proper patient side, as the draft admits."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Singh 2020 (epub 2020-09-22) resolves; quote verbatim. Registry primary is pre-dose FEV1 at week 12 (NCT02986321, no results posted). Earlier congress abstract not searched (search budget spent). magnitude holds the string \"null\"."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EMA PDF downloaded; quote verbatim. It is a sponsor-written notification, so tier 5 fits better than 2. Chiesi's own press release of 23 September 2025 reports the PILASTER miss; year 2025 stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT00874497 limitations text verbatim; results posted 2017-04-17, NCT00917150 on 2021-04-30. Untested/unsettled holds, but a tetomilast lung model exists (Baila 2012, rabbit elastase emphysema), so the track belongs on it, not on roflumilast smoke mice."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Villetti 2015 quote verbatim in abstract. Opener. The same abstract gives a 14-day rat inhalation NOAEL of 4.4 µmol/kg per day, which the draft leaves untracked."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Dating (rule 6): year is the earliest public date of the comparison",
+   "note": "Singh 2020 quote verbatim; same holds. COPD patients were measured earlier: Singh 2019 full text (epub 2019-08-09) reports gastrointestinal adverse events in 12.1%, 10.2% and 10.3% on 800 µg, 1600 µg and placebo.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status agreed. Rule 6: COPD patients were public in 2019 (EU register 2019-01-06, Singh 2019 epub, PIONEER ERS abstract 2019-09-28); draft year set to 2019. Safety is dated by the tile's own disease patients."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "note": "No quote is given and none is needed for untested. NCT00917150 resolves with results posted 2021-04-30; the diarrhoea counts in note were not checked. A PubMed search (13 tetomilast lung records) found no toxicology paper."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Baila 2012 (PMID 22466552) resolves; quote verbatim in abstract. Opener; lung 8-OHdG and apoptosis have no counterpart among the registered outcomes of NCT00874497 or NCT00917150, so untested/not_measured holds. Year 2012, class level hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Moretto 2015 (PMID 25576075) resolves; quote verbatim in abstract. Opener, untested; 2011 is a proxy from the first human study's start, as on the tile's other CHF6001 tracks. Class level holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Timmer 2002 (PMID 11865966) quote verbatim. Cell data public January 2015, after roflumilast's ex-vivo TNFα fall in dosed patients, so retro holds; year 2015 is the later side. Patients took non-member roflumilast while drug names the member.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Singh 2019 full text (PMC6688371): quote verbatim; 800 µg p=0.057. First result for the member drug after the cell data, so same, not retro. EU register posted results 2019-01-06 (2015-005550-35), before the August epub; year 2019 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Moretto 2015 quote verbatim in abstract, including its 'liposaccharide'. Opener; no endotoxin challenge of tanimilast in people was found, so untested/not_measured holds. Proxy year 2011 as on the other tracks.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hohlfeld 2008 (PMID 18374614) quote verbatim. Rodent data public 2015, after roflumilast's segmental endotoxin result in volunteers, so retro holds; year 2015. Patient side is non-member roflumilast while drug names the member.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Villetti 2015 (PMID 25576073) quote verbatim in abstract, 'lower than' as printed; full text not open. Opener, untested; NOAEL 4.4 µmol/kg per day against 0.03-0.45 anti-inflammatory doses is a stated margin. Proxy year 2011.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Singh 2016 (PMID 27373438) quote verbatim. Stated NOAEL margin held on repeat dosing, so same with margin_stated. Not shown to be a retrodiction: a congress abstract of human tolerability before January 2015 was not searched (search budget exhausted).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Baila 2012 quote verbatim in abstract. Opener, untested; dosing was for 4 weeks before elastase, as the note says. No online-first date found, year 2012 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Calverley 2009 (PMID 19716960) quote verbatim; prebronchodilator FEV1 was a primary endpoint. Rabbit data public 2012, after the class's COPD lung-function benefit, so retro holds, year 2012. Patients took non-member roflumilast.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT00874497 limitations text verbatim (registry API); results first posted 2017-04-17, NCT00917150 on 2021-04-30, both started March 2009. Early-stopped pilot, so untested/unsettled holds on the drug's own rabbit track. Cochrane quote not re-opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cenacchi 2018 (PMID 29307855) quote verbatim in abstract. Opener, untested, at the paper's online year 2018; nothing in the abstract dates the distribution work earlier.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cenacchi 2018 abstract states the comparison itself; quote verbatim. The drug's own human tolerability was public in 2016 (Singh 2016), before these rodent data, so retro holds; year 2018.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Singh 2019 full text: quote verbatim; gastrointestinal events 12.1%, 10.2%, 10.3%. First COPD report after the rodent data, so same; authors call 32 days too short. EU register posted results 2019-01-06 (diarrhoea 3/58, 1/59, 0/58); year 2019 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Tetomilast's own lung model: oral tetomilast attenuated elastase-induced emphysema in rabbits (Baila 2012, https://doi.org/10.1248/bpb.35.494, PMID 22466552). The draft says no tetomilast COPD model exists and sets its trials against roflumilast smoke mice.",
+  "A source that states the model-to-human tolerability comparison for tanimilast: Cenacchi 2018 (https://doi.org/10.1016/j.ejps.2017.12.030, epub 2018-01-04), Mdr1 limits brain distribution in rodents, 'confirmed by the results of the first human studies, where CHF6001 was safe and with no emetic effect at all the evaluated doses'. It would make the dose or safety comparison stated rather than paired.",
+  "Healthy-volunteer tolerability and PK for tanimilast, up to 4800 µg single and 2400 µg twice daily: Mariotti 2018 (https://doi.org/10.2147/COPD.S174156, epub 2018-10-18). The draft says healthy-volunteer data were not read.",
+  "Ex-vivo whole-blood LPS-stimulated TNFα as an engagement readout measured in dosed COPD patients: Singh 2019 reports 1600 µg 'significantly decreased TNFα ex-vivo (after incubation with lipopolysaccharide)'. The matching in-vitro human-cell work (CHF6001 I, PMID 25576075; Lea 2019, doi 10.1016/j.cyto.2019.154739) has no track.",
+  "The rat 14-day inhalation toxicology NOAEL (4.4 µmol/kg per day) in Villetti 2015 is a stated tolerability margin with no dose or safety track.",
+  "Chiesi press release of 23 September 2025 reporting that PILASTER missed its primary and secondary endpoints (https://newsite.chiesi.com/en/media-hub/news/tanimilast-phase-3-pilaster-study-copd-results), and the 3 November 2025 programme discontinuation (https://www.chiesi.com/en/tanimilast-program-discontinuation/). Found by search, not opened.",
+  "Cochrane review 2020 (https://doi.org/10.1002/14651858.CD002309.pub6) pools the 84-patient tetomilast trial; a tier 4 patient-side record for tetomilast in COPD.",
+  "Not checked: a congress abstract of PIONEER before September 2020, a human LPS-challenge study of tanimilast, and the Villetti full text (no open copy). Europe PMC search refused and the web search budget ran out.",
+  "PIONEER was public in 2019: ERS congress abstract OA262 (Eur Respir J 2019;54 suppl 63, https://publications.ersnet.org/content/erj/54/suppl63/oa262). Found by search, page returned 403 and was not read. It would move the draft's 2020 PIONEER entries (efficacy, safety, dose) to 2019.",
+  "EU Clinical Trials Register results for the 32-day COPD biomarker study (EudraCT 2015-005550-35, NCT03004417) were first posted 2019-01-06 (https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-005550-35/results), before Singh 2019's epub; the Singh 2019 entries record no registry_date.",
+  "Not checked on the added tracks: a congress abstract of tanimilast's human tolerability before January 2015 (it would make the rat 14-day NOAEL a retrodiction), the Villetti 2015 full text, and the Chiesi PILASTER press release. Web search budget ran out."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A retrodiction scored against a non-member drug's patient result (roflumilast): should the entry's drug be the member whose model it is, or does 'drug must match the patients compared' apply? The two rules point opposite ways.",
+  "Engagement when the model's own readout (neutrophil number) did not move in patients but related mediators did: contra on the readout, or same with source_calls_it partial?",
+  "Is a sponsor-written notification that a regulator publishes (EMA PIP discontinuation notice) tier 2 or tier 5?",
+  "For a safety entry, do healthy-volunteer results date the comparison (as they do for dose), or only patients of the tile's disease?",
+  "Do an 11-day smoke mouse (airway neutrophils, intranasal drug) and a 7-month smoke mouse (emphysema, oral drug) share one model_id, and whose first use sets model_first_use_year?",
+  "Is background therapy given in every arm (formoterol, inhaled triple therapy) a combination_with partner?"
+ ]
+}
