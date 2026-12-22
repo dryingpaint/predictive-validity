@@ -14,7 +14,7 @@
  "modality_groups": [
   "small molecule"
  ],
- "class_share": 0.04,
+ "class_share": 0.048,
  "cells": {
   "engagement": [
    {
@@ -886,7 +886,7 @@
       "nct": "NCT01177813",
       "registry_date": "2010-08-09",
       "doi": "10.1016/S2213-8587(13)70084-6",
-      "quote": "Compared with placebo, adjusted mean differences in change from baseline HbA1c at week 24 were -0\u00b774% (95% CI -0\u00b788 to -0\u00b759; p<0\u00b70001) for empagliflozin 10 mg, -0\u00b785% (-0\u00b799 to -0\u00b771; p<0\u00b70001) for empagliflozin 25 mg"
+      "quote": "Compared with placebo, adjusted mean differences in change from baseline HbA1c at week 24 were -0·74% (95% CI -0·88 to -0·59; p<0·0001) for empagliflozin 10 mg, -0·85% (-0·99 to -0·71; p<0·0001) for empagliflozin 25 mg"
      }
     ],
     "drug": "empagliflozin",
@@ -1345,7 +1345,7 @@
     "short": "Empagliflozin tox: no renal risk predicted",
     "src": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/204629Orig1s000PharmR.pdf",
     "srcLabel": "FDA Pharmacology review 2014 (empagliflozin)",
-    "quote": "Results at the lowest exposures in rats (\u22645x clinical dose) and dogs (\u226419x) indicate that empagliflozin would not be a renal toxicant in human subjects at the clinical dose of 25mg per day, taken chronically.",
+    "quote": "Results at the lowest exposures in rats (≤5x clinical dose) and dogs (≤19x) indicate that empagliflozin would not be a renal toxicant in human subjects at the clinical dose of 25mg per day, taken chronically.",
     "judgement": "Track opens when empagliflozin's toxicology first became public, in the 2014 approval package (Bogdanffy 2014, online 2014-09-26, is the sponsor's paper on the same studies). Stated predictions: no renal toxicity at the clinical dose; male-mouse renal tumours (45x) and male-rat Leydig-cell tumours (26-42x) not expected in humans. System as run here: Wistar Han rat and CD-1 mouse 2-year studies, 52-week dog.",
     "model_id": "sglt2-rodent-tox",
     "model": "Rat 2-year carcinogenicity and chronic toxicology (SD rat, CD-1 mouse, dog)",

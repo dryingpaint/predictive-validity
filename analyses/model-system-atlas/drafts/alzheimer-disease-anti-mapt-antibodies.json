@@ -5,16 +5,17 @@
  "disease": "Alzheimer disease",
  "mondo_id": "MONDO:0004975",
  "population": "Amyloid-positive early-to-moderate AD (zagotenemab: intermediate tau-PET)",
- "mechanism": "anti-MAPT antibodies",
+ "mechanism": "MAPT blockers",
  "note": "Four N-terminal/conformational anti-tau antibodies cut tau in FTD-mutant (P301L/P301S) mice and all failed in amyloid-positive early-to-moderate AD despite engaging N-terminal tau; a human AD-seed assay had called them weak in 2018.",
  "programs": null,
  "loa": null,
- "label": "Alzheimer's (anti-tau mAb)",
+ "label": "Alzheimer's (tau blockers)",
  "regulatory_reliance": false,
  "modality_groups": [
-  "antibody"
+  "antibody",
+  "small molecule"
  ],
- "class_share": 0.053,
+ "class_share": 0.066,
  "cells": {
   "engagement": [
    {
@@ -494,7 +495,8 @@
     "route": "iv",
     "population_group": "biomarker_selected",
     "combination_with": null,
-    "untested_reason": "no_prediction"
+    "untested_reason": "no_prediction",
+    "modality": "antibody"
    },
    {
     "year": 2022,
@@ -534,7 +536,8 @@
     "drug": "semorinemab",
     "route": "iv",
     "population_group": "biomarker_selected",
-    "combination_with": null
+    "combination_with": null,
+    "modality": "antibody"
    },
    {
     "year": 2023,
@@ -576,7 +579,8 @@
     "route": "iv",
     "population_group": "biomarker_selected",
     "combination_with": null,
-    "untested_reason": "no_prediction"
+    "untested_reason": "no_prediction",
+    "modality": "antibody"
    }
   ],
   "efficacy": [

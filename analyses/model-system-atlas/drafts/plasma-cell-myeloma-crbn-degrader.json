@@ -1,6 +1,6 @@
 {
  "mechanism_key": "CRBN|degrader",
- "order": 1183,
+ "order": 232,
  "area": "Oncology",
  "disease": "plasma cell myeloma",
  "mondo_id": "MONDO:0009693",
@@ -14,7 +14,7 @@
  "modality_groups": [
   "small molecule"
  ],
- "class_share": 0.025,
+ "class_share": 0.038,
  "cells": {
   "engagement": [
    {

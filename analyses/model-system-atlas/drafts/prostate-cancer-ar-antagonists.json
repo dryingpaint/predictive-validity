@@ -1,20 +1,20 @@
 {
  "mechanism_key": "AR|antagonist",
- "order": 22,
+ "order": 181,
  "area": "Oncology",
  "disease": "Prostate cancer",
  "mondo_id": "MONDO:0008315",
  "population": "Unselected",
- "mechanism": "AR antagonists",
+ "mechanism": "AR blockers",
  "note": "Apalutamide was built on castrate LNCaP/AR xenografts and darolutamide on castration-resistant VCaP xenografts; every scored patient datum is from castration-resistant disease.",
  "programs": null,
  "loa": null,
- "label": "Prostate cancer (AR antagonists)",
+ "label": "Prostate cancer (AR blockers)",
  "regulatory_reliance": false,
  "modality_groups": [
   "small molecule"
  ],
- "class_share": 0.055,
+ "class_share": 0.066,
  "cells": {
   "engagement": [
    {

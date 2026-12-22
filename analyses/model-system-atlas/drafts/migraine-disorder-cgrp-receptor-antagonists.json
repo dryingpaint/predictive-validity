@@ -1,6 +1,6 @@
 {
  "mechanism_key": "CGRP receptor|antagonist",
- "order": 16,
+ "order": 165,
  "area": "Neurology",
  "disease": "migraine disorder",
  "mondo_id": "MONDO:0005277",
@@ -12,9 +12,10 @@
  "label": "Migraine (gepants)",
  "regulatory_reliance": false,
  "modality_groups": [
+  "antibody",
   "small molecule"
  ],
- "class_share": 0.138,
+ "class_share": 0.172,
  "cells": {
   "engagement": [
    {
@@ -220,7 +221,8 @@
     "drug": "mk-3207",
     "route": "oral",
     "population_group": "unselected",
-    "combination_with": null
+    "combination_with": null,
+    "modality": "small molecule"
    },
    {
     "year": 2014,
@@ -262,7 +264,8 @@
     "drug": "mk-3207",
     "route": "oral",
     "population_group": "unselected",
-    "combination_with": null
+    "combination_with": null,
+    "modality": "small molecule"
    },
    {
     "retrodiction": false,
@@ -303,7 +306,8 @@
     "route": "oral",
     "population_group": "unselected",
     "combination_with": null,
-    "untested_reason": "no_prediction"
+    "untested_reason": "no_prediction",
+    "modality": "small molecule"
    },
    {
     "retrodiction": true,
@@ -343,7 +347,8 @@
     "drug": "ubrogepant",
     "route": "oral",
     "population_group": "unselected",
-    "combination_with": null
+    "combination_with": null,
+    "modality": "small molecule"
    }
   ],
   "efficacy": [

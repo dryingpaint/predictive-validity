@@ -1,6 +1,6 @@
 {
  "mechanism_key": "TOP1|inhibitor",
- "order": 1173,
+ "order": 236,
  "area": "Oncology",
  "disease": "ovarian cancer",
  "mondo_id": "MONDO:0008170",
@@ -14,7 +14,7 @@
  "modality_groups": [
   "small molecule"
  ],
- "class_share": 0.034,
+ "class_share": 0.048,
  "cells": {
   "engagement": [
    {

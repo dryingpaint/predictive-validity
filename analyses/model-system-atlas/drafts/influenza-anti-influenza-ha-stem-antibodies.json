@@ -5,16 +5,17 @@
  "disease": "influenza",
  "mondo_id": "MONDO:0005812",
  "population": "Unselected (influenza A, outpatient or hospitalised)",
- "mechanism": "anti-influenza HA stem antibodies",
+ "mechanism": "influenza HA stem blockers",
  "note": "Five stem antibodies that protected mice and ferrets, three of them also active in inoculated volunteers; gedivumab then failed in patients, VIS410 and MEDI8852 were never settled, CT-P27 shortened symptoms in one unpublished trial, and none advanced.",
  "programs": null,
  "loa": null,
- "label": "Influenza (HA stem antibodies)",
+ "label": "Influenza (HA stem blockers)",
  "regulatory_reliance": false,
  "modality_groups": [
-  "antibody"
+  "antibody",
+  "peptide"
  ],
- "class_share": 0.238,
+ "class_share": 0.286,
  "cells": {
   "engagement": [
    {
@@ -566,7 +567,8 @@
     "short": "Projected 15-45 mg/kg efficacious dose",
     "src": "https://doi.org/10.1080/19420862.2016.1167294",
     "srcLabel": "Gupta 2016",
-    "quote": "A single intravenous dose ranging from 15 to 45 mg/kg was predicted to achieve efficacious exposure in humans."
+    "quote": "A single intravenous dose ranging from 15 to 45 mg/kg was predicted to achieve efficacious exposure in humans.",
+    "modality": "antibody"
    },
    {
     "year": 2016,
@@ -604,7 +606,8 @@
     "short": "Projected dose and clearance verified",
     "src": "https://doi.org/10.1080/19420862.2016.1167294",
     "srcLabel": "Gupta 2016",
-    "quote": "The predicted clearance and projected efficacious doses in humans for MHAA4549A have been verified in a Phase 1 study and Phase 2a study, respectively."
+    "quote": "The predicted clearance and projected efficacious doses in humans for MHAA4549A have been verified in a Phase 1 study and Phase 2a study, respectively.",
+    "modality": "antibody"
    },
    {
     "year": 2020,
@@ -643,7 +646,8 @@
     "short": "Projected exposure reached in patients",
     "src": "https://doi.org/10.1002/jcph.1652",
     "srcLabel": "Deng 2020",
-    "quote": "MHAA4549A serum and nasopharyngeal exposures were confirmed in all MHAA4549A-treated patients."
+    "quote": "MHAA4549A serum and nasopharyngeal exposures were confirmed in all MHAA4549A-treated patients.",
+    "modality": "antibody"
    },
    {
     "year": 2013,
@@ -681,7 +685,8 @@
     "short": "Challenge picked 3,600 mg or more",
     "src": "https://doi.org/10.1007/s40262-017-0564-y",
     "srcLabel": "Deng 2018",
-    "quote": "MHAA4549A showed nonlinear PKs in nasopharyngeal swab samples, which will guide future dose selection to achieve the high drug concentrations needed at the site of action for efficacy."
+    "quote": "MHAA4549A showed nonlinear PKs in nasopharyngeal swab samples, which will guide future dose selection to achieve the high drug concentrations needed at the site of action for efficacy.",
+    "modality": "antibody"
    },
    {
     "year": 2020,
@@ -720,7 +725,8 @@
     "src": "https://doi.org/10.1002/jcph.1652",
     "srcLabel": "Deng 2020",
     "quote": "MHAA4549A serum and nasopharyngeal exposures were confirmed in all MHAA4549A-treated patients.",
-    "reason": "Challenge dose reached; it did not work"
+    "reason": "Challenge dose reached; it did not work",
+    "modality": "antibody"
    },
    {
     "year": 2015,
@@ -760,7 +766,8 @@
     "src": "https://doi.org/10.1073/pnas.1502374112",
     "srcLabel": "Tharakaraman 2015",
     "quote": "VIS410, administered at 50 mg/kg, protected DBA mice infected with A/Anhui/2013 (H7N9), resulting in significant survival benefit upon single-dose (-24 h) or double-dose (-12 h, +48 h) administration (P < 0.001).",
-    "reason": "No exposure target from the mice"
+    "reason": "No exposure target from the mice",
+    "modality": "antibody"
    },
    {
     "retrodiction": false,
@@ -800,7 +807,8 @@
     "model": "Neutralization of influenza A isolates in cell culture (in-vitro potency, EC50/IC50)",
     "model_kind": "ex_vivo",
     "prediction_level": "class",
-    "model_first_use_year": 2011
+    "model_first_use_year": 2011,
+    "modality": "antibody"
    },
    {
     "retrodiction": false,
@@ -842,7 +850,8 @@
     "model": "Neutralization of influenza A isolates in cell culture (in-vitro potency, EC50/IC50)",
     "model_kind": "ex_vivo",
     "prediction_level": "class",
-    "model_first_use_year": 2011
+    "model_first_use_year": 2011,
+    "modality": "antibody"
    }
   ],
   "efficacy": [

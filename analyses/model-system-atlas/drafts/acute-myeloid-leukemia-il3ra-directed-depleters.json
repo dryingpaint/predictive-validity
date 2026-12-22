@@ -1,6 +1,6 @@
 {
  "mechanism_key": "IL3RA|depleter",
- "order": 1009,
+ "order": 220,
  "area": "Oncology",
  "disease": "acute myeloid leukemia",
  "mondo_id": "MONDO:0018874",
@@ -12,10 +12,11 @@
  "label": "AML (CD123 depleters)",
  "regulatory_reliance": false,
  "modality_groups": [
+  "ADC",
   "cell therapy",
   "protein"
  ],
- "class_share": 0.023,
+ "class_share": 0.035,
  "cells": {
   "engagement": [
    {

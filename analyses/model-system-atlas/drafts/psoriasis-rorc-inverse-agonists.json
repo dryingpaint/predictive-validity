@@ -1,6 +1,6 @@
 {
  "mechanism_key": "RORC|inverse_agonist",
- "order": 3,
+ "order": 183,
  "area": "autoimmune",
  "disease": "psoriasis",
  "mondo_id": "MONDO:0005083",
@@ -14,7 +14,7 @@
  "modality_groups": [
   "small molecule"
  ],
- "class_share": 0.05,
+ "class_share": 0.072,
  "cells": {
   "engagement": [
    {

@@ -1,20 +1,21 @@
 {
  "mechanism_key": "ERBB2|binder_neutralizer",
- "order": 1054,
+ "order": 224,
  "area": "Oncology",
  "disease": "breast cancer",
  "mondo_id": "MONDO:0007254",
  "population": "HER2-positive (ERBB2-overexpressing or amplified)",
- "mechanism": "anti-ERBB2 antibodies",
+ "mechanism": "ERBB2 blockers",
  "note": "Margetuximab's Fc-receptor mouse and donor-cell assays foretold a PFS gain over trastuzumab that sat in CD16A-158F carriers without a survival gain; anbenitamab's xenografts foretold activity that two Phase 3 trials confirmed.",
  "programs": null,
  "loa": null,
- "label": "Breast cancer (anti-HER2 antibodies)",
+ "label": "Breast cancer (HER2 blockers)",
  "regulatory_reliance": false,
  "modality_groups": [
-  "antibody"
+  "antibody",
+  "small molecule"
  ],
- "class_share": 0.015,
+ "class_share": 0.023,
  "cells": {
   "engagement": [
    {
@@ -219,7 +220,8 @@
     "route": "iv",
     "population_group": "biomarker_selected",
     "combination_with": null,
-    "untested_reason": "not_measured"
+    "untested_reason": "not_measured",
+    "modality": "antibody"
    },
    {
     "model_id": "cynomolgus-repeat-dose-tox",
@@ -260,7 +262,8 @@
     "population_group": "other_disease",
     "combination_with": null,
     "margin_stated": true,
-    "reason": "Stated tolerability margin held in patients"
+    "reason": "Stated tolerability margin held in patients",
+    "modality": "antibody"
    },
    {
     "model_id": "margetuximab-nonclinical-pd-trough-target",
@@ -300,7 +303,8 @@
     "route": "iv",
     "population_group": "biomarker_selected",
     "combination_with": null,
-    "untested_reason": "unpublished"
+    "untested_reason": "unpublished",
+    "modality": "antibody"
    },
    {
     "model_id": "margetuximab-nonclinical-pd-trough-target",
@@ -340,7 +344,8 @@
     "route": "iv",
     "population_group": "biomarker_selected",
     "combination_with": null,
-    "reason": "Target public only after patient PK"
+    "reason": "Target public only after patient PK",
+    "modality": "antibody"
    },
    {
     "model_id": "her2-xenograft-n87-calu3-nude-mouse",
@@ -381,7 +386,8 @@
     "population_group": "biomarker_selected",
     "combination_with": null,
     "untested_reason": "no_prediction",
-    "reason": "Model stated no dose target"
+    "reason": "Model stated no dose target",
+    "modality": "antibody"
    }
   ],
   "efficacy": [

@@ -1,6 +1,6 @@
 {
  "mechanism_key": "PDE4|inhibitor",
- "order": 25,
+ "order": 127,
  "area": "other",
  "disease": "atopic eczema",
  "mondo_id": "MONDO:0004980",
@@ -14,7 +14,7 @@
  "modality_groups": [
   "small molecule"
  ],
- "class_share": 0.062,
+ "class_share": 0.059,
  "cells": {
   "engagement": [
    {

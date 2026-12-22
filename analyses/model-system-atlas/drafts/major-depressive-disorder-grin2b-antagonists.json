@@ -1,11 +1,11 @@
 {
  "mechanism_key": "GRIN2B|antagonist",
- "order": 1125,
+ "order": 230,
  "area": "Psychiatry",
  "disease": "major depressive disorder",
  "mondo_id": "MONDO:0002009",
  "population": "Unselected (treatment-resistant or inadequately responding depression)",
- "mechanism": "GRIN2B antagonists",
+ "mechanism": "GRIN2B blockers",
  "note": "Rodent forced swim results predicted an antidepressant effect that three rislenemdaz trials did not show on their primary endpoints, and the rat blood pressure rise was not seen in depressed patients at the trial doses; EVT-101 was halted without results.",
  "programs": null,
  "loa": null,
@@ -14,7 +14,7 @@
  "modality_groups": [
   "small molecule"
  ],
- "class_share": 0.032,
+ "class_share": 0.048,
  "cells": {
   "engagement": [
    {

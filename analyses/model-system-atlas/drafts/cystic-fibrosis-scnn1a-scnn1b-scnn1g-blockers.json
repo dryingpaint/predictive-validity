@@ -1,6 +1,6 @@
 {
  "mechanism_key": "SCNN1A/SCNN1B/SCNN1G|blocker",
- "order": 1081,
+ "order": 225,
  "area": "Respiratory",
  "disease": "cystic fibrosis",
  "mondo_id": "MONDO:0009061",
@@ -12,9 +12,10 @@
  "label": "Cystic fibrosis (ENaC blockers)",
  "regulatory_reliance": false,
  "modality_groups": [
+  "peptide",
   "small molecule"
  ],
- "class_share": 0.047,
+ "class_share": 0.093,
  "cells": {
   "engagement": [
    {
@@ -181,7 +182,8 @@
     "untested_reason": "unpublished",
     "src": "https://doi.org/10.1124/jpet.107.130443",
     "srcLabel": "Hirsh 2008",
-    "quote": "Amiloride and 552-02 were tested in vivo for MC activity in sheep immediately and 4 to 6 h after aerosol dosing."
+    "quote": "Amiloride and 552-02 were tested in vivo for MC activity in sheep immediately and 4 to 6 h after aerosol dosing.",
+    "modality": "small molecule"
    },
    {
     "subjects": "patients",
@@ -223,7 +225,8 @@
     "quote": "Translating these dose-response data to human equivalent doses, predicted that substantially larger doses of each candidate, than were evaluated in clinical studies, would likely have been required to achieve a prolonged enhancement of MCC in pwCF.",
     "reason": "Explains the failure after the fact",
     "blocked_by": null,
-    "margin_stated": null
+    "margin_stated": null,
+    "modality": "small molecule"
    },
    {
     "subjects": "patients",
@@ -266,7 +269,8 @@
     "quote": "Translating these dose-response data to human equivalent doses, predicted that substantially larger doses of each candidate, than were evaluated in clinical studies, would likely have been required to achieve a prolonged enhancement of MCC in pwCF.",
     "reason": "Patient trial too small to settle",
     "blocked_by": null,
-    "margin_stated": null
+    "margin_stated": null,
+    "modality": "small molecule"
    }
   ],
   "efficacy": [

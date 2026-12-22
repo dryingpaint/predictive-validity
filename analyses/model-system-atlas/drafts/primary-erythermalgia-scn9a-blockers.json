@@ -1,6 +1,6 @@
 {
  "mechanism_key": "SCN9A|blocker",
- "order": 180,
+ "order": 1263,
  "area": "Neurology",
  "disease": "primary erythermalgia",
  "mondo_id": "MONDO:0007571",
@@ -14,7 +14,7 @@
  "modality_groups": [
   "small molecule"
  ],
- "class_share": 0.75,
+ "class_share": 0.5,
  "cells": {
   "engagement": [
    {

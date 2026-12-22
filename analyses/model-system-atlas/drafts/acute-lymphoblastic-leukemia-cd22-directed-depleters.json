@@ -1,6 +1,6 @@
 {
  "mechanism_key": "CD22|depleter",
- "order": 1005,
+ "order": 219,
  "area": "Oncology",
  "disease": "acute lymphoblastic leukemia",
  "mondo_id": "MONDO:0004967",
@@ -15,7 +15,7 @@
   "ADC",
   "cell therapy"
  ],
- "class_share": 0.062,
+ "class_share": 0.094,
  "cells": {
   "engagement": [
    {

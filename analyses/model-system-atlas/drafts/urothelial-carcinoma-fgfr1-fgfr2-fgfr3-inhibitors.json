@@ -1,6 +1,6 @@
 {
  "mechanism_key": "FGFR1/FGFR2/FGFR3|inhibitor",
- "order": 1237,
+ "order": 235,
  "area": "Oncology",
  "disease": "urothelial carcinoma",
  "mondo_id": "MONDO:0040679",
@@ -14,7 +14,7 @@
  "modality_groups": [
   "small molecule"
  ],
- "class_share": 0.08,
+ "class_share": 0.12,
  "cells": {
   "engagement": [
    {

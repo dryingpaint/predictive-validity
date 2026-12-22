@@ -1,20 +1,21 @@
 {
  "mechanism_key": "MET|binder_neutralizer",
- "order": 1094,
+ "order": 227,
  "area": "Oncology",
  "disease": "gastric cancer",
  "mondo_id": "MONDO:0001056",
  "population": "MET-positive by immunohistochemistry (HER2-negative in the onartuzumab trials)",
- "mechanism": "anti-MET antibodies",
+ "mechanism": "MET blockers",
  "note": "Xenografts predicted benefit from two anti-MET antibodies, but neither onartuzumab with chemotherapy nor emibetuzumab alone, dosed above its xenograft exposure target, helped MET-positive gastric cancer.",
  "programs": null,
  "loa": null,
- "label": "Gastric cancer (anti-MET antibodies)",
+ "label": "Gastric cancer (MET blockers)",
  "regulatory_reliance": false,
  "modality_groups": [
-  "antibody"
+  "antibody",
+  "small molecule"
  ],
- "class_share": 0.05,
+ "class_share": 0.075,
  "cells": {
   "engagement": [
    {
@@ -218,7 +219,8 @@
     "short": "15 ug/mL trough target; outcome unread",
     "quote": "The projected human efficacious dose of 10 to 30 mg/kg Q3W should achieve the target TSC of 15 μg/mL.",
     "untested_reason": "unsettled",
-    "margin_stated": false
+    "margin_stated": false,
+    "modality": "antibody"
    },
    {
     "subjects": null,
@@ -258,7 +260,8 @@
     "note": "A 60 ug/mL trough was tied to at least 90% tumour growth inhibition in MKN45 xenografts and used to choose clinical doses.",
     "short": "MKN45 sets 60 ug/mL trough",
     "quote": "Moreover, LY2875358 has potent antitumor activity in both HGF-dependent and HGF-independent (MET-amplified) xenograft tumor models.",
-    "margin_stated": false
+    "margin_stated": false,
+    "modality": "antibody"
    },
    {
     "subjects": "patients",
@@ -299,7 +302,8 @@
     "note": "Troughs at every dose exceeded the MKN45 threshold; the gastric phase 2 used the top dose and reported similar pharmacokinetics (Sakai 2017).",
     "short": "Troughs exceeded xenograft threshold",
     "quote": "geometric mean trough concentrations of LY2875358 on Day 1 of Cycle 2, which ranged from 87.1 to 251 μg/mL in the 5 cohorts, exceeded the 60 μg/mL threshold associated with ≥90 % tumor growth inhibition in the MKN45 xenograft model",
-    "reason": "Xenograft trough target exceeded in patients"
+    "reason": "Xenograft trough target exceeded in patients",
+    "modality": "antibody"
    },
    {
     "subjects": "patients",
@@ -340,7 +344,8 @@
     "note": "Patient pharmacokinetics supported 15 mg/kg every 3 weeks to reach the KP4-derived minimum tumoristatic concentration. Open: retro if phase 1 pharmacokinetics were public before Xiang's target.",
     "short": "Patient PK reaches xenograft target",
     "quote": "the PK of onartuzumab support dosing regimens of 15 mg/kg every 3 weeks or doses equivalent to achieve the target minimum tumoristatic concentration in patients",
-    "reason": "Xenograft exposure target reached in patients"
+    "reason": "Xenograft exposure target reached in patients",
+    "modality": "antibody"
    }
   ],
   "efficacy": [

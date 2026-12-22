@@ -1,20 +1,21 @@
 {
  "mechanism_key": "C5|binder_neutralizer",
- "order": 10,
+ "order": 177,
  "area": "Hematology",
  "disease": "Paroxysmal nocturnal hemoglobinuria",
  "mondo_id": "MONDO:0100244",
  "population": "Unselected",
- "mechanism": "anti-C5 antibodies",
+ "mechanism": "C5 blockers",
  "note": "No animal has PNH and most members bind only human C5, so the class relied on an in-vitro complement hemolysis assay in human serum, human-C5 mice or cynomolgus monkeys for duration, and human C5-deficiency genetics for infection risk.",
  "programs": null,
  "loa": null,
- "label": "PNH (anti-C5)",
+ "label": "PNH (C5 blockers)",
  "regulatory_reliance": false,
  "modality_groups": [
-  "antibody"
+  "antibody",
+  "peptide"
  ],
- "class_share": 0.444,
+ "class_share": 0.556,
  "cells": {
   "engagement": [
    {
@@ -295,7 +296,8 @@
     "drug": "crovalimab",
     "route": "sc",
     "population_group": "unselected",
-    "combination_with": null
+    "combination_with": null,
+    "modality": "antibody"
    },
    {
     "year": 2018,
@@ -334,7 +336,8 @@
     "drug": "ravulizumab",
     "route": "iv",
     "population_group": "unselected",
-    "combination_with": null
+    "combination_with": null,
+    "modality": "antibody"
    },
    {
     "year": 2018,
@@ -374,7 +377,8 @@
     "drug": "crovalimab",
     "route": "sc",
     "population_group": "unselected",
-    "combination_with": null
+    "combination_with": null,
+    "modality": "antibody"
    },
    {
     "retrodiction": false,
@@ -413,7 +417,8 @@
     "drug": "ravulizumab",
     "route": "iv",
     "population_group": "unselected",
-    "combination_with": null
+    "combination_with": null,
+    "modality": "antibody"
    },
    {
     "retrodiction": false,
@@ -454,7 +459,8 @@
     "drug": "ravulizumab",
     "route": "iv",
     "population_group": "unselected",
-    "combination_with": null
+    "combination_with": null,
+    "modality": "antibody"
    },
    {
     "retrodiction": false,
@@ -494,7 +500,8 @@
     "route": "sc",
     "population_group": "unselected",
     "combination_with": null,
-    "untested_reason": "unpublished"
+    "untested_reason": "unpublished",
+    "modality": "antibody"
    },
    {
     "retrodiction": true,
@@ -535,7 +542,8 @@
     "drug": "crovalimab",
     "route": "sc",
     "population_group": "unselected",
-    "combination_with": null
+    "combination_with": null,
+    "modality": "antibody"
    }
   ],
   "efficacy": [

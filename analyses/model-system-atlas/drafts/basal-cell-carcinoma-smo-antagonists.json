@@ -1,6 +1,6 @@
 {
  "mechanism_key": "SMO|antagonist",
- "order": 1052,
+ "order": 223,
  "area": "oncology",
  "disease": "basal cell carcinoma",
  "mondo_id": "MONDO:0020804",
@@ -14,7 +14,7 @@
  "modality_groups": [
   "small molecule"
  ],
- "class_share": 0.4,
+ "class_share": 0.6,
  "cells": {
   "engagement": [
    {

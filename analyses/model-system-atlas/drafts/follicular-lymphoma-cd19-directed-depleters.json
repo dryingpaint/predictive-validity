@@ -12,9 +12,10 @@
  "label": "Follicular lymphoma (CD19 CAR-T)",
  "regulatory_reliance": false,
  "modality_groups": [
+  "ADC",
   "cell therapy"
  ],
- "class_share": 0.088,
+ "class_share": 0.118,
  "cells": {
   "engagement": [
    {
@@ -213,7 +214,8 @@
     "route": "iv",
     "combination_with": null,
     "drug": "axicabtagene ciloleucel",
-    "population_group": "unselected"
+    "population_group": "unselected",
+    "modality": "cell therapy"
    },
    {
     "year": 2015,
@@ -253,7 +255,8 @@
     "route": "iv",
     "combination_with": null,
     "drug": "lisocabtagene maraleucel",
-    "population_group": "unselected"
+    "population_group": "unselected",
+    "modality": "cell therapy"
    }
   ],
   "efficacy": [

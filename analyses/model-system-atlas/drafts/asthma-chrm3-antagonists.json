@@ -1,6 +1,6 @@
 {
  "mechanism_key": "CHRM3|antagonist",
- "order": 1037,
+ "order": 222,
  "area": "Respiratory",
  "disease": "asthma",
  "mondo_id": "MONDO:0004979",
@@ -14,7 +14,7 @@
  "modality_groups": [
   "small molecule"
  ],
- "class_share": 0.023,
+ "class_share": 0.034,
  "cells": {
   "engagement": [
    {
