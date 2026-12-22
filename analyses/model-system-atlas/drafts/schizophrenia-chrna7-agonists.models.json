@@ -16,9 +16,129 @@
   "Europe PMC: (members OR alpha7 nicotinic agonist) AND (abuse OR dependence OR withdrawal OR drug liking) AND (human OR volunteers OR patients) NOT nicotine[TITLE] - 0 hits",
   "Europe PMC core abstracts read: Wong 2018 (PMID 29522184), Horti 2014 (25145965), ABT-126 abuse liability 2017 (28579351), Szigeti 2020 (32818803), Ihnatovych 2019 (30710073), Mazurov 2012 (23126648), Lewis 2017 meta-analysis (28065843), Geerts 2013 QSP (23887686), PHA-543613 aged-rat PVT 2024 (37994990)",
   "ClinicalTrials.gov v2 API, query.intr = AZD0328 (5 studies), TC-5619 (5), ABT-126 (14): no biomarker, occupancy or challenge study with posted results; NCT00912431 (ABT-126 CSF + unspecified exploratory biomarkers, HV), NCT00687141 (AZD0328 elderly HV MTD with cognitive dose-response secondary) and NCT01043458 (ABT-126 PK in schizophrenia) have no results and no publication",
-  "Full text (PMC HTML) of Haig 2016 NPP (PMC5061881), Walling 2016 (PMC4753586) and Lieberman 2013 (PMC3629385) grepped for occupancy / preclinical / biomarker / dose-selection / abuse statements: Haig 2016 states 'Receptor occupancy studies have not been performed with ABT-126'; Lieberman 2013 dose range rests on Hauser 2009 (the tracked rodent system); Walling 2016 reports no plasma-concentration/SANS relation (patient-side only)"
+  "Full text (PMC HTML) of Haig 2016 NPP (PMC5061881), Walling 2016 (PMC4753586) and Lieberman 2013 (PMC3629385) grepped for occupancy / preclinical / biomarker / dose-selection / abuse statements: Haig 2016 states 'Receptor occupancy studies have not been performed with ABT-126'; Lieberman 2013 dose range rests on Hauser 2009 (the tracked rodent system); Walling 2016 reports no plasma-concentration/SANS relation (patient-side only)",
+  "Gap pass, AQW-051: Europe PMC (\"AQW051\" OR \"AQW-051\" OR \"AQW 051\") - 49 hits; primary papers Feuerbach 2015 BJP (rodent memory tasks + phase I; abstract from PMC4337702 record, body via page summary), Barch 2016 PNPBP (fMRI trial NCT00825539; full text PMC6432789 read), Di Paolo 2014 and Trenkwalder 2016 (Parkinson dyskinesia, other indication)",
+  "Gap pass, AQW-051: ClinicalTrials.gov v2 API query.term=AQW051 - 7 studies, none with posted results; schizophrenia studies NCT00825539, NCT01163227, NCT01730768 each link a Novartis Clinical Trial Results Database synopsis (trialResultId 10383, 12543, 12903), all three PDFs downloaded and read",
+  "Gap pass, AQW-051: Crossref for the ECNP 2013 abstract 'Pharmacological characterisation and phase I evaluation in healthy volunteers of the nAChR agonist, AQW051' (doi:10.1016/S0924-977X(13)70451-6) - resolves, text not readable (ScienceDirect 403, no abstract in Crossref/OpenAlex); EU clinical trials register query AQW051 returned nothing parseable",
+  "Gap pass, APN1125: Europe PMC (APN1125 OR \"APN-1125\" OR \"APN 1125\") - 1 hit, the review Yang 2017 Acta Pharm Sin B (PMC5687317, read: rat novel object recognition listed; phase 1/2 'suspended ... for business reasons'); PubMed esearch APN1125 - no APN1125 paper",
+  "Gap pass, APN1125: ClinicalTrials.gov v2 API query.term=APN1125 - NCT02331433 (healthy-volunteer single ascending dose, completed, no results) and NCT02724917 (phase 1b/2a in schizophrenia, safety/PK outcomes only, suspended, no results); SEC EDGAR full-text search \"APN1125\" - 0 hits; WebSearch 'APN1125 alpha7 nicotinic partial agonist CoMentis schizophrenia results auditory gating novel object recognition' - registry mirrors only",
+  "Gap pass, APN1125: Crossref for Koelsch 2015 'APN1125: A clinical stage α7 nicotinic acetylcholine receptor partial agonist' (Biochem Pharmacol 97:636, doi:10.1016/j.bcp.2015.08.042) - resolves, meeting abstract text not readable (ScienceDirect 403, no abstract in Crossref/OpenAlex)"
  ],
- "added_models": [],
+ "added_models": [
+  {
+   "model_id": "rodent-memory-screens-aqw051",
+   "model": "Normal-rodent memory screens: mouse object recognition and social recognition, aged-rat water maze",
+   "model_kind": "animal",
+   "model_first_use_year": 2015,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "model_id": "rodent-memory-screens-aqw051",
+      "model": "Normal-rodent memory screens: mouse object recognition and social recognition, aged-rat water maze",
+      "model_kind": "animal",
+      "model_first_use_year": 2015,
+      "prediction_level": "class",
+      "drug": "aqw-051",
+      "route": "oral",
+      "population": "Unselected",
+      "population_group": "unselected",
+      "combination_with": null,
+      "product_in_model": true,
+      "imported_from": null,
+      "patient_signal_reversed": false,
+      "trial_unreported": false,
+      "model_filed": null,
+      "year": 2015,
+      "status": "untested",
+      "retrodiction": false,
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": null,
+      "model_src_tier": null,
+      "subjects": null,
+      "epub_year": 2015,
+      "print_year": 2015,
+      "registry_date": null,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "confidence": "medium",
+      "confidence_note": "Abstract read from the PMC record (PMC4337702); the body was read only through a page summariser. An ECNP congress abstract of 2013 (doi:10.1016/S0924-977X(13)70451-6) may have disclosed the rodent data earlier; its text could not be read, so the track is dated by the paper (online 2015-01-12).",
+      "note": "AQW051 given orally improved learning and memory in mouse object recognition and social recognition and in the aged-rat water maze; the paper names schizophrenia as an intended indication.",
+      "short": "Rodent memory tasks improved",
+      "src": "https://doi.org/10.1111/bph.13001",
+      "srcLabel": "Feuerbach 2015",
+      "quote": "AQW051 administered over a broad dose range facilitated learning/memory performance in the object recognition and social recognition test in mice and the water maze model in aged rats.",
+      "endpoint_role": null,
+      "untested_reason": "not_measured",
+      "judgement": "As a prospective prediction the track stays untested: every AQW051 schizophrenia result was already public when the rodent paper appeared and no trial was run afterwards, so the only comparison is the retrodiction entry that follows (untested_reason not_measured: no trial measured the prediction after it was made)."
+     },
+     {
+      "model_id": "rodent-memory-screens-aqw051",
+      "model": "Normal-rodent memory screens: mouse object recognition and social recognition, aged-rat water maze",
+      "model_kind": "animal",
+      "model_first_use_year": 2015,
+      "prediction_level": "class",
+      "drug": "aqw-051",
+      "route": "oral",
+      "population": "Unselected",
+      "population_group": "unselected",
+      "combination_with": null,
+      "product_in_model": true,
+      "imported_from": null,
+      "patient_signal_reversed": false,
+      "trial_unreported": false,
+      "model_filed": null,
+      "year": 2015,
+      "status": "contra",
+      "retrodiction": true,
+      "comparison_stated": false,
+      "source_tier": 3,
+      "model_src": "https://doi.org/10.1111/bph.13001",
+      "model_src_tier": 1,
+      "subjects": "patients",
+      "epub_year": null,
+      "print_year": null,
+      "registry_date": "2014-10-29",
+      "magnitude": "direction_only",
+      "magnitude_basis": "direction of change in CPAL errors vs placebo",
+      "source_calls_it": "miss",
+      "confidence": "medium",
+      "confidence_note": "The patient record is the sponsor's results synopsis on the Novartis Clinical Trial Results Database (linked from NCT01730768; 'Publication: None'), read as a registry results record; ClinicalTrials.gov itself has no posted results. If the unread 2013 congress abstract carried the rodent data, the 12-week result would be a prospective miss dated 2014 instead; the status is contra either way.",
+      "note": "12-week trial of 10 mg/day in 147 stable patients (CAQW051A2207): week-4 CPAL primary effect size -0.002 (P=0.503), no gain on CogState or MCCB composites. Results posted 2014-10-29, before the rodent paper (online 2015-01-12). Design: non-confirmatory, one-sided 10% test.",
+      "short": "12-week trial missed its cognition primary",
+      "src": "https://www.novctrd.com/ctrdweb/trialresult/trialresults/pdf?trialResultId=12903",
+      "srcLabel": "Novartis CAQW051A2207 results 2014",
+      "quote": "Visual learning and Memory as measured by the selected CogState test CPAL did not show clinically meaningful improvement from baseline compared to the placebo after 4 weeks of once daily oral administration of 10 mg AQW051",
+      "endpoint_role": "primary",
+      "outcome_tested": null,
+      "patient_trials": [
+       {
+        "nct": "NCT01730768",
+        "registry_date": "2014-10-29",
+        "doi": null,
+        "quote": "Visual learning and Memory as measured by the selected CogState test CPAL did not show clinically meaningful improvement from baseline compared to the placebo after 4 weeks of once daily oral administration of 10 mg AQW051"
+       },
+       {
+        "nct": "NCT01163227",
+        "registry_date": "2014-09-05",
+        "doi": null,
+        "quote": "The analysis in a representative chronic schizophrenic population (Part A) of the CPAL measurement, suggested that AQW051 had a moderate effect on cognition."
+       },
+       {
+        "nct": "NCT00825539",
+        "registry_date": "2013-11-18",
+        "doi": "10.1016/j.pnpbp.2016.06.013",
+        "quote": "Effects on brain activation were generally not associated with changes in cognitive performance."
+       }
+      ],
+      "judgement": "A retrodiction by dating alone: the rodent result was first public (2015-01-12) after patient results for the same target and action (AZD0328 2010, TC-5619 2013-12-16) and after AQW051's own posted results (fMRI study 2013-11-18, single-dose study 2014-09-05, 12-week study 2014-10-29). It showed a memory benefit the 12-week primary did not, so it failed to reproduce the known result: contra, not retro. The single-dose crossover (CAQW051A2205) favoured 2 mg on CPAL (P=0.035) but not GMLT, with no dose response; the later, longer trial governs. Barch 2016 (fMRI primary, no consistent effect; epub 2016-06-28) is the only peer-reviewed patient record and changes no status. Calling the sponsor results database tier 3 rather than tier 5 is a judgement."
+     }
+    ]
+   }
+  }
+ ],
  "considered_not_added": [
   "Human [18F]ASEM PET alpha7 occupancy (Wong 2018, doi:10.1093/ijnp/pyy021; Horti 2014, doi:10.1007/s11307-014-0779-3): human occupancy was measured for DMXB-A only (17-49% at 60-200 nM) and the 2014 blocking data are mouse, with DMXB-A, EVP-6124 and varenicline; Haig 2016 states 'Receptor occupancy studies have not been performed with ABT-126' and no member has a human occupancy datum, so there is nothing to compare",
   "Human P50 sensory gating / MMN / P300 biomarker studies: every dosed-human gating study found is DMXB-A, tropisetron, CDP-choline+galantamine, the PAM AVL-3288 or EnVivo's EVP-6124 biomarker study (press release cited by Lieberman 2013 and Walling 2016); no member drug was ever read out on gating, so no track can open",
@@ -34,7 +154,11 @@
   "AZD0328 NCT00687141 (13-day MTD study in 112 elderly healthy volunteers, 2007, secondary 'cognitive dose response relationship'): no results posted, no publication; a possible human PD datum that cannot be verified",
   "Patient exposure-response in Walling 2016 (no relationship between TC-5619 plasma concentration and SANS change) and ABT-126 sparse PK in Haig 2016: patient-side data with no model prediction to compare against",
   "ABT-126 in the MPTP macaque (Parkinson's dyskinesia, 2015), ABT-126 Alzheimer's trials (Gault 2015/2016), TC-5619 ADHD and AD studies: other indications; they transfer only to safety via imported_from, which the in-disease safety entries make unnecessary",
-  "Non-member alpha7 agonists with their own model-patient pairs (Hayward 2017 low-attentive rat 5C-CPT with encenicline; DBA/2 gating and human P50 with DMXB-A; BMS-933043, RG3487, AQW051, PHA-543613 aged-rat PVT): outside the member list, so they cannot score this context"
+  "Non-member alpha7 agonists with their own model-patient pairs (Hayward 2017 low-attentive rat 5C-CPT with encenicline; DBA/2 gating and human P50 with DMXB-A; BMS-933043, RG3487, AQW051, PHA-543613 aged-rat PVT): outside the member list, so they cannot score this context",
+  "AQW-051 is a member of this tile (the earlier line listing AQW051 among non-member agonists is superseded): its rodent memory screens are added as rodent-memory-screens-aqw051. Not opened for AQW-051: engagement (no human occupancy or PD counterpart of a rodent readout was found; the fMRI study's BOLD primary has no rodent counterpart), dose and safety (the abstract of Feuerbach 2015 states no exposure target, margin or animal toxicology; the body was not read directly, so no quote)",
+  "AQW-051 fMRI study as a human model system (Barch 2016, doi:10.1016/j.pnpbp.2016.06.013): the paper offers task fMRI in patients as 'a model for evaluating potential response', but it was run in schizophrenia patients and never compared with a later patient outcome in the paper; it is a patient-side record of the rodent track, not a separate system",
+  "AQW-051 in MPTP monkeys and the Parkinson dyskinesia and Alzheimer/MCI trials (Di Paolo 2014, Trenkwalder 2016, NCT00582855): other indications",
+  "APN1125 rat novel object recognition (listed in Yang 2017, PMC5687317; primary source is the unread meeting abstract Koelsch 2015, doi:10.1016/j.bcp.2015.08.042): no patient result exists to compare (NCT02724917 suspended with no results, NCT02331433 healthy-volunteer PK with no results, no publication), and no readable tier 1-3 model source, so no track"
  ],
  "gaps": [
   {
@@ -61,6 +185,16 @@
    "lead": "Checked-and-not-missing items (Hayward 2017 encenicline 5C-CPT, DMXB-A gating, ABT-126 preclinical, AbbVie registry, other-indication trials)",
    "outcome": "none",
    "detail": "Non-member drugs (encenicline, DMXB-A) are outside the member list; no ABT-126 preclinical efficacy paper or posted AbbVie results exist; ADHD/AD trials are other indications already made unnecessary by in-disease safety entries"
+  },
+  {
+   "lead": "AQW-051 (AQW051, Novartis)",
+   "outcome": "added",
+   "detail": "rodent-memory-screens-aqw051, efficacy: opens 2015 untested (Feuerbach 2015), then 2015 contra as a failed retrodiction against the 12-week CPAL-primary miss posted 2014-10-29 (Novartis results synopsis for NCT01730768); Barch 2016 fMRI trial and the single-dose study NCT01163227 listed as patient trials"
+  },
+  {
+   "lead": "APN1125 (CoMentis)",
+   "outcome": "none",
+   "detail": "No published model-to-patient comparison: the only preclinical record is a 2015 meeting abstract (doi:10.1016/j.bcp.2015.08.042, not readable) cited by a review for rat novel object recognition, and neither trial (NCT02331433, NCT02724917 suspended) has results or a publication; searched Europe PMC, PubMed, ClinicalTrials.gov, Crossref, OpenAlex, SEC EDGAR full text, WebSearch"
   }
  ]
 }

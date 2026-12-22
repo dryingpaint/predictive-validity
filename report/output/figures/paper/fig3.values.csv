@@ -11,8 +11,8 @@ family,The cause put into a model,,syngeneic_tumour,Tests it in another species,
 family,The cause put into a model,,xenograft_cell_line,Tests it in another species,21,48,0.25580158337456704,0.6047134551495013
 family,The cause put into a model,,cell_line_cancer,Perturbs the target outside the patient,3,12,0.0,0.5555555555555556
 family,The cause put into a model,,genetic_disease_model,Tests it in another species,0,11,0.0,0.0
-group,Driven by another trigger,provoked_disease+healthy_system_symptom,,,47,160,0.18181818181818182,0.4238510937186433
+group,Driven by another trigger,provoked_disease+healthy_system_symptom,,,47,161,0.18180569430569432,0.4206780538302275
 family,Driven by another trigger,,metabolic_disease_model,Tests it in another species,12,23,0.2853896103896104,0.76
 family,Driven by another trigger,,inflammatory_disease_model,Tests it in another species,19,68,0.13460365853658535,0.46153846153846156
 family,Driven by another trigger,,allergen_challenge_human,Tests causation in people,1,10,0.0,0.2312499999999974
-family,Driven by another trigger,,behaviour_cns_model,Tests it in another species,1,17,0.0,0.21428571428571427
+family,Driven by another trigger,,behaviour_cns_model,Tests it in another species,1,18,0.0,0.21428571428571427

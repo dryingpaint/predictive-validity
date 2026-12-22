@@ -1,6 +1,6 @@
 # What a preclinical "yes" was worth
 
-Built on the 186 tracked tiles of the atlas (2,535 tracks, 1,122 with a compared outcome; 1,246 model systems),
+Built on the 186 tracked tiles of the atlas (2,547 tracks, 1,123 with a compared outcome; 1,251 model systems),
 as stored on 2026-12-16. A track is one model system for one member drug by one route; a prediction published
 after the patient result it is scored against is a retrodiction and is not counted. Main figure
 `atlas_lessons.*` (two panels), supplementary `atlas_lessons_families.*`, caption `atlas_lessons_caption.md`,
@@ -82,11 +82,11 @@ bleeding, a type 2 diabetes excess that PCSK9 variants predicted) are the other 
 
 ## 3. Families (supplementary figure and `family_rates*.csv`)
 
-The 1,246 systems fall into 29 families (keyword rules in `families.py`, 102 hand overrides in `overrides.csv`).
+The 1,251 systems fall into 29 families (keyword rules in `families.py`, 102 hand overrides in `overrides.csv`).
 The family forests are supplementary because a family's rate follows the classes it served: in never-approved
 classes every large family's yes collapsed (induced inflammatory models 9 of 57, cell-line xenografts 4 of 20,
 patient-derived cells 0 of 9), in approved classes most held. Read as "which yes to discount", not as a
-ranking, the table says: transgenic disease models 1 of 22, rodent behaviour and cognition 1 of 17, allergen
+ranking, the table says: transgenic disease models 1 of 22, rodent behaviour and cognition 1 of 18, allergen
 challenge in people 1 of 10 (six tiles), induced inflammatory and joint models 19 of 70;
 patient-derived xenografts (7 of 26) did no better than cell-line xenografts (23 of 51), inside approved classes
 too (PDX 6 of 17 against 19 of 31), and patient cells or organoids (14 of 27) only matched cell lines (17 of 31).

@@ -187,6 +187,111 @@
    "rule": "Evidence rule 6 (dating); retrodiction rule",
    "note": "Mian ASH 2013 abstract (Blood 122:3907, online 2013-11-15): PF-114 50 mg/kg prolonged survival of BCR/ABL and T315I CML-like mice vs ponatinib. Opener year 2013, untested holds. Retrodiction flag arguably true (post-dates ponatinib T315I data).",
    "checked_by": "CHECKER_BRIEF / dates"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zabriskie 2015 (PMC4536190, epub 2015-02-13) read in full: forecast for baseline mutations 250/253/255/359 is followed by 'Further follow-up on these patients was not available'. Opener 2015, untested/unsettled holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction rule (DRAFTER_BRIEF): post-dating alone makes it one",
+   "note": "Quote and the six emergent mutations confirmed in PMC4536190 (F317L ranked sensitive, E459K untested, so partial). Kim 2014 epub 2014-04-04 precedes the IC50s: retro, not same. Kim's mutation table itself not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "PubMed abstract carries the quote (T315I a superscript); PMC6803074 body confirms L248R/Y253H/E255V/T315I IC50s. Opener 2019 untested holds. But ASH 2019 shows T315I patients were enrolled and progressed; untested_reason text is wrong on that.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction rule: efficacy model first public after a patient result on the same target",
+   "note": "PMC6803074: Patient 1 native, CCyR and MMR; Patient 2 E255V, progressed on 174 mg; quote verbatim. Cells and patients published together after years of TKI genotype results: retro under the efficacy rule. n=2, low confidence apt.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Immunoblot sentence found in PMC4536190 (quote is its first clause). Cell lines only, no mouse data in the paper. No earlier IY5511 model record in Crossref. Opener 2015 untested holds; retrodiction flag arguably true, as for vamotinib entry 9.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction rule: retro, never same",
+   "note": "Quote verbatim in PMC4536190; source states the comparison. Kim 2014 abstract: MCyR 65% by 12 months (primary), epub 2014-04-04, before the 2015 cell data: retro. RERISE quote verbatim in Kwak 2017 abstract. No registry results for either NCT.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC6803074 Results opens with the quote (IC50 7 nM). Cell lines only. Opener 2019 untested holds. Same Ba/F3 assay also feeds the mutant-panel track (entries 12-13), as O'Hare 2009 does for ponatinib.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Efficacy single-arm rule; evidence rule 6 (dating); retrodiction rule",
+   "note": "Cortes 2025 abstract (epub 2025-02-07): 44/63 and 12/16 MCyR, single arm, phase 2 underpowered; quote verbatim. Registry results posted 2026-05-13 (API). ASH 2019-2022 abstracts are phase 1 only, so 2025 holds for the phase 2 primary. Retro, paired.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the last sentence of Wang 2023's abstract (published 2023-11-20); PMC10659179 body confirms radotinib 0.38 uM changed no assay. Opener 2023 untested holds for the radotinib track.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction rule (safety: same drug's own earlier patient result); retro with partial when it reproduced part",
+   "note": "Wang quote verbatim; it cites Kwak 2017 only. Do 2020 (PMC7187446): treatment-related CV events 10%/6% vs 1%, arterial events at 400 mg, untested statistically. Radotinib's own results precede 2023: retro; partial defensible, contra arguable. Kwak's CV table not read.",
+   "checked_by": "CHECKER_BRIEF / models"
   }
  ],
  "missing": [
@@ -195,7 +300,8 @@
   "Missing track: ex vivo drug-sensitivity profiling of patient leukemia cells, 'Drug response profiling can predict response to ponatinib in a patient' (Blood Cancer J 2015, https://www.nature.com/articles/bcj201513), patient-level, single case.",
   "Missing failure: EPIC phase 3 ponatinib vs imatinib first-line (NCT01650805; Lipton 2016 Lancet Oncol, doi:10.1016/S1470-2045(16)00080-2, PMID 27083332) terminated early for arterial occlusive events (7% vs 2%); primary endpoint not evaluable. Bears on safety (thrombosis) and should be noted in efficacy.",
   "Missing dose evidence: OPTIC dose-ranging (Cortes 2021 Blood, PMC9728404) kept responses after reduction to 15 mg, whose trough is below the 40 nM screen threshold; relevant to whether the screen's exposure target was over-stated.",
-  "Vamotinib's own preclinical model (Mian 2015 Leukemia, PF-114 in Ba/F3 T315I and mouse) is cited by Turkina 2025; draft records vamotinib only under patient_trials without naming this model source."
+  "Vamotinib's own preclinical model (Mian 2015 Leukemia, PF-114 in Ba/F3 T315I and mouse) is cited by Turkina 2025; draft records vamotinib only under patient_trials without naming this model source.",
+  "Missing comparison, vodobatinib on baf3-bcr-abl1-mutant-ic50-panel: ASH 2019 phase 1 abstract (Cortes, Blood 134 Suppl 1, doi:10.1182/blood-2019-129751, online 2019-11-13) gives outcomes by baseline genotype: 'Pts with T315I mutations had disease progression in Cycle 1' (two enrolled before the exclusion), and cytogenetic responses in 2 of 11 chronic-phase patients with mutations (F317L, G250E). The draft says T315I was excluded and never tested; this is a later patient-level entry (2019) for the panel's T315I call."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -203,6 +309,8 @@
   "Does a member drug's own preclinical model (flumatinib's HH-GV-678 cell/mouse work, vamotinib's PF-114 work) share the track of another member's model of the same type, or is it its own track ('a member drug's own model' is listed as a missing-track type)?",
   "Dose: a screen-stated exposure target was reached (same), but a later trial (OPTIC) showed efficacy below it. Is that an over-prediction (source_calls_it over_predicted / magnitude) on the dose track or out of scope because the target was reached?",
   "Patient-level mutation track: when the screen flagged compound-mutant vulnerability but its headline claim was complete suppression at 40 nM, does later clinical compound-mutant escape at above-40 nM exposure score contra or same/partial?",
-  "Can a short (median ~6 months, n=51) phase 1 with no arterial occlusive events score `same` for a vascular-safety prediction when the reference drug's events accrued over years (vamotinib safety 5)?"
+  "Can a short (median ~6 months, n=51) phase 1 with no arterial occlusive events score `same` for a vascular-safety prediction when the reference drug's events accrued over years (vamotinib safety 5)?",
+  "Safety retrodiction (radotinib safety 7): the in-vitro result reproduces the 12-month trial data its source cites but not a later, numerically higher and statistically untested cardiovascular event rate public before the model (RERISE 48 months). Is that retro + partial, contra, or untested/unsettled?",
+  "Efficacy dating for a phase 1/2 single-arm trial (vodobatinib efficacy 17): major cytogenetic responses were public from the phase 1 part (ASH 2019) as a secondary endpoint; the phase 2 primary endpoint was first public in 2025. Does the entry date at the first public responses or at the primary endpoint?"
  ]
 }
