@@ -1,0 +1,221 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/alpha-1-antitrypsin-deficiency-serpina1-antisense-sirna.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 24355919 abstract (epub 2013-12-20) holds the quote verbatim; ASO is a non-member, untested is right. Opener sits at the sibling's 2013 use; fazirsiran's own PiZ data were public 2017-10-23 (see rule question)."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 6: year is the earliest date the comparison was public (congress abstract, press release), even when a later paper is the higher-tier source",
+   "note": "Quote verbatim in Wooddell 2020 full text. Retro stands on the house reading, but both sides were public earlier: ARO-AAT PiZ data 2017-10-23 (AASLD LB-21, Arrowhead release), volunteer data Nov 2018. Year 2018, not 2020.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (engagement: any drug on the target): fazirsiran's PiZ data (2017-10-23) post-date ARC-AAT's human knockdown (2016). Retro stands; rule 6 dates it 2018, when volunteer data were public."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EudraCT 2018-001362-41 summary attachment read: quote verbatim, posted 2021-07-14. NCT03767829 terminated, no results. No public ALN-AAT02 animal data found in PubMed or web search; untested/unpublished holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Wooddell 2020. The paper derives quarterly dosing from volunteers, not mice; no human exposure or regimen target is stated from the PiZ mouse. untested/no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6: earliest public date, press release or congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim. The toxicology was not unpublished until 2020: Arrowhead's 2017-10-23 release reports rat and NHP safety up to 300 mg/kg, about 100 times the expected human dose. Opener year and model_first_use_year 2017.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opener stays untested. Arrowhead's 2017-10-23 release (opened) reports rat and NHP safety to 300 mg/kg, so the track opens 2017, not at a 2018 proxy."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "Retrodiction, dose and safety: only the same drug's own earlier patient result makes a model one; dose table row 'stated effective exposure tolerated, dosed to target without that toxicity' = same with margin_stated",
+   "note": "Quote verbatim. The margin (300 mg/kg tolerated in NHP, ~100x the human dose) was public 2017-10-23, before first dosing (2018-03) and volunteer tolerability (2018-11). Not a retrodiction: same, margin_stated true, year 2018.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Retrodiction rule, dose: only the drug's own earlier human result counts. Release opened: 300 mg/kg margin public 2017-10-23, before first dosing. Same, margin_stated, 2018. Open: may a tier 5 release date the model side?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Guo abstract holds the fibrosis sentence verbatim; no patient had been treated in 2013. untested opener is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "NEJM abstract (PMID 35748699) holds the quote; primary endpoint is liver Z-AAT (registry agrees), single arm. Sept 2020 release on four biopsies found in search; model side public by 2017/2020. Registry dates 2025-04-20 and 2024-12-30 confirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "EudraCT summary: 'No PiZZ patients were enrolled in Part B; therefore, the clinical efficacy of ALN-AAT02 was not' evaluated; registry why-stopped text matches. untested holds; unpublished before unsettled follows rule 5."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6: earliest public date, press release or congress abstract included",
+   "note": "Quote verbatim in Wooddell 2020. Same finding as dose entry 2: rat and NHP safety up to 300 mg/kg was public 2017-10-23, so the opener is 2017, not a 2018 proxy.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opener stays untested; rat and NHP safety to 300 mg/kg was public 2017-10-23 (release opened), so the track opens 2017."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "Retrodiction, dose and safety: only the same drug's own earlier patient result makes a model one; rule 6 dating",
+   "note": "Quote verbatim. Clean rat/NHP safety was public 2017-10-23, before any human dosing; volunteer tolerability public Nov 2018 (AASLD late-breaker). A prospective prediction that held: same, year 2018, not retro 2020.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Retrodiction rule, safety: only the drug's own earlier human result counts. Clean rat/NHP safety public 2017-10-23, before any human dosing; prospective and held. Same, 2018. Open: may a tier 5 release date the model side?"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "NEJM abstract holds the quote and the four serious events; SEQUOIA abstract confirms no discontinuations and stable lung function. same 2020 holds; if entry 2 becomes same this entry changes no status."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Guo 2014 abstract and full text read (epub 2013-12-20): quote verbatim; non-member ASO in cynomolgus monkeys, no human SERPINA1 knockdown yet. untested 2013 holds. Full text gives about 70% maximal plasma AAT reduction, 80% liver mRNA.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 6: year is the earliest date the comparison was public; engagement retrodiction: model first public after a patient result on the same target",
+   "note": "Quote verbatim in Wooddell 2020 less its citation to Turner 2018, whose ARC-AAT data it describes. retro holds on the house reading, but both sides were public by 2018 (Turner epub 2018-03-21; fazirsiran volunteers Nov 2018). Year 2018.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (engagement): the primate comparison for fazirsiran post-dates human knockdown of the target (ARC-AAT). Retro stands; rule 6 dates it 2018, when both sides were public."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2013,
+   "rule": "A year later than the earliest public date; a cell opens at model_first_use_year",
+   "note": "Wooddell quote verbatim (published 2020-05-07). The genotype was stated as this class's rationale earlier: Guo 2014 full text (epub 2013-12-20), 'AAT-null patients develop emphysema but are free of liver diseases'. Opener and model_first_use_year 2013, not 2020.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 and cell-opening rule: opener stays untested; Guo 2014 (epub 2013) already states the null genotype as the class rationale, so it opens 2013."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "NEJM abstract holds the quote; primary endpoint liver Z-AAT, single arm, so direction decides: same. Not retro: the genotype prediction was public in 2013 and May 2020, before the first patient liver result (Sept 2020). Year 2020 holds; model_src could be Guo 2014.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2013,
+   "rule": "A year later than the earliest public date; the quote must be the model's own prediction",
+   "note": "Quote verbatim in Wooddell 2020 but concerns PiZZ patients, not null genotypes. The genotype's lung prediction is in Guo 2014 (epub 2013): null patients develop emphysema, lung risk 'needs to be carefully evaluated'. Opens 2013; untested/unsettled after one-year follow-up holds.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: stays untested/unsettled (rule 5; one-year follow-up cannot test a decades-long harm). The genotype's lung prediction is in Guo 2014 (epub 2013); opens 2013."
+  }
+ ],
+ "missing": [
+  "Arrowhead release and AASLD late-breaking poster LB-21, 2017-10-23: ARO-AAT (fazirsiran) serum AAT knockdown in PiZ mice and NHPs, and rat and NHP safety up to 300 mg/kg, public before first-in-human. https://arrowheadpharma.com/en-us/newsroom/arrowhead-presents-promising-preclinical-data-development-aro",
+  "Rat toxicology for fazirsiran (same 2017 release: no clinical laboratory or histopathology findings up to 300 mg/kg) has no track; volunteers and PiZZ patients later showed no treatment-limiting toxicity.",
+  "Non-human primate pharmacology has no engagement track: ARO-AAT lowered serum AAT in NHPs (2017 release), and the sibling ASO gave about 80% reduction in monkeys (Guo 2014, doi:10.1172/JCI67968), against 79% to >91% in volunteers.",
+  "Dose cell has no patient entry: PiZZ patients received 200 mg on day 1, week 4 and every 12 weeks with no discontinuation (Strnad 2022, doi:10.1056/NEJMoa2205416), the counterpart of safety entry 3.",
+  "The earliest human knockdown for the target is ARC-AAT's congress data of 2016 (International Liver Congress and AASLD Liver Meeting releases, Arrowhead), not Turner's March 2018 epub; the engagement note dates it 2018.",
+  "No missed failure found: phase 3 NCT05677971 is recruiting (primary completion 2029-01-17, no results); no press release or filing reporting a fazirsiran or ALN-AAT02 patient failure turned up. Not verified: full texts of Strnad 2022 and Clark 2024, the Sept and Nov 2020 release texts (search summaries only)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement: the PiZ system's knockdown prediction was public for sibling drugs (ASO 2013) before any human result, but the member's own PiZ data (2017) came after a non-member's human knockdown (ARC-AAT, 2016). Is the member track retro or same?",
+  "Dating and retrodiction: does a tier 5 press release or congress poster make the model side public (here the 2017 rat/NHP safety at 300 mg/kg, called preliminary, with the word NOAEL only in the 2020 paper), when model_src must be tier 1-3? Dose and safety flip from retro to same on this.",
+  "The phase 2 primary endpoint is liver Z-AAT, the target's own product. Is a trial whose primary endpoint is a proximal PD measure scored under efficacy, or does it belong to engagement with efficacy left untested until the fibrosis trial?",
+  "Opener year: 'each cell opens at model_first_use_year' (2013, sibling ASO) against 'a track opens at its own drug's first use in the model' (2017 for fazirsiran). Which year opens a member track on a system first used for a non-member?",
+  "For dose and safety, do healthy-volunteer results count as the drug's 'own patient result' that makes a later-published model a retrodiction, and does a later patient cohort then earn a fresh prospective entry (the draft adds one in safety but not in dose)?"
+ ]
+}

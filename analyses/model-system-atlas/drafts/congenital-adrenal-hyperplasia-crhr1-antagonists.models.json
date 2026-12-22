@@ -1,0 +1,31 @@
+{
+ "tile": "congenital-adrenal-hyperplasia-crhr1-antagonists",
+ "searched": [
+  "Draft, checker verdicts (missing list, rule questions) and tile spec in drafts/tiles_two.json read",
+  "Spruce S-1 filed 2020-09-18 (sec.gov/Archives/edgar/data/1683553/000119312520249221/d902020ds1.htm): full text scanned for rat, dog, monkey, adrenalectomized, receptor occupancy, animal model, preclinical/nonclinical studies, toxicology",
+  "Spruce 10-K filings for 2021, 2022, 2023, 2024 and 2025 (EDGAR, CIK 1683553): same scan of each full text",
+  "PubMed esearch: tildacerfont OR SPR001 OR LY2371712 (7 records, all clinical papers, reviews or commentaries)",
+  "PMC full text of Sarafoglou 2021 (PMC8530725, doi:10.1210/clinem/dgab438): scanned for preclinical, nonclinical, rat, dog, occupancy, animal, in vitro, toxicology, affinity",
+  "ClinicalTrials.gov API: tildacerfont OR SPR001 OR LY2371712 (six Spruce trials; no Lilly-registered trial, no healthy-volunteer challenge study)",
+  "Eli Lilly patent WO2008036579A1 (Google Patents page): which example is tildacerfont and which example the rat data belong to",
+  "FDA integrated review of NDA 218808/218820 (crinecerfont): population PK, simulation, PBPK, exposure-response, mouse model, knockout, receptor occupancy, CRF/CRH challenge in healthy subjects",
+  "Europe PMC full-text search (tildacerfont AND rat/preclinical/occupancy): refused, not retried",
+  "Crossref bibliographic search for tildacerfont / SPR001 congress abstracts: refused, not retried",
+  "SEC EDGAR full-text search for tildacerfont with rats / receptor occupancy / adrenalectomized: returned no usable response, not retried",
+  "WebSearch (tildacerfont preclinical rat ACTH occupancy; EMA orphan designation summary): not performed, the session's search budget was used up"
+ ],
+ "added_models": [],
+ "considered_not_added": [
+  "Tildacerfont's own animal pharmacology (the purpose of this pass): no tier 1-3 source found. PubMed holds no tildacerfont, SPR001 or LY2371712 animal paper; the phase 2 paper's full text has one mechanism sentence and no animal data; no regulator review exists. The sibling stand-in on the tildacerfont engagement and efficacy tracks therefore cannot be replaced with the drug's own data.",
+  "Tildacerfont preclinical receptor-occupancy dose prediction: Spruce S-1 (2020-09-18) and every 10-K through 2023 say 'Based on preclinical data, receptor occupancy of at least 90% was predicted to be achieved at a dose of less than 400mg' and that the flat phase 2 dose response 'corresponds with the initial predicted receptor occupancy data based on preclinical experiments'. No species, assay, dose or exposure is given in any filing. Tier 5 only, and tiers 4-5 cannot be a model_src, so it opens no dose track (the checker's open rule question).",
+  "Tildacerfont preclinical ACTH and androgen-precursor statement: the same filings say 'In preclinical studies, we showed that blocking the binding of CRF to this receptor decreased ACTH production and the production of hormones and androgens such as 17-OHP and A4'. No species or study is named and it is not worded as a tildacerfont result. Tier 5 only; not added.",
+  "Eli Lilly patent WO2008036579A1 (thiazole pyrazolopyrimidines as CRF1 antagonists): tildacerfont's chemical name is listed as an example (read as Example 16), but the rat data quoted in the text (ex vivo cerebellar sauvagine binding, 65% inhibition at 10 mg/kg oral; volume of distribution 7.2 L/kg; clearance 23.6 mL/min/kg) are given for Example 15. A patent is not an admissible source tier, and the example numbering was read through a page summary, not checked against the PDF. Not added.",
+  "Tildacerfont toxicology: the S-1 says only that 'certain toxicology studies' were completed in 2019; no species, finding or margin is public. Already carried in the draft as tildacerfont-nonclinical-package (untested, unpublished).",
+  "Population PK model for crinecerfont's pediatric weight-band doses (FDA review 12.1.1.2-12.1.1.3 and 20.5): fitted to patients' own PK data, so not a preclinical or mechanistic model compared with patients. FDA accepted its simulation for the 10 to <20 kg band, which the phase 3 trial did not enrol ('the Applicant relied upon popPK modeling and exposure matching'); no patient in that band was measured, so there is no comparison either. This may bear on the tile's regulatory_reliance flag.",
+  "Exposure-response models for crinecerfont (FDA review 12.1.2): fitted to phase 3 data after the fact to describe it; not a prediction.",
+  "Human CRF/CRH challenge or receptor-occupancy study with a member drug: none found in the FDA review (occupancy appears only for rat pituitary and brain) or in the registry for tildacerfont.",
+  "21-hydroxylase-deficient mouse dosed with a CRF1 antagonist: none found in the FDA review or the tildacerfont sources, as the draft and checker also report.",
+  "CRF1 knockout mice (FDA review: less anxiety-like behaviour under stress): cited for the depression rationale, with no adrenal androgen or CAH readout; no comparison with CAH patients.",
+  "Crinecerfont depression-trial data as a cross-indication track: no source was found that cites it as the basis for the CAH program's efficacy or dose, so it is not admitted under the standing cross-indication rule."
+ ]
+}

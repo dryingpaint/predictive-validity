@@ -101,8 +101,8 @@ def rule_findings(q: str, e: dict, prev: dict | None) -> list[str]:
     return out
 
 
-TILES = os.path.join(HERE, "tiles.json")
-MEMBERS = {(t["mondo_id"], t["mechanism_key"]): t["members"] for t in json.load(open(TILES))} if os.path.exists(TILES) else {}
+TILES = [os.path.join(HERE, f) for f in ("tiles.json", "tiles_two.json")]  # tracked tiles, second-tier tiles
+MEMBERS = {(t["mondo_id"], t["mechanism_key"]): t["members"] for p in TILES if os.path.exists(p) for t in json.load(open(p))}
 
 
 def lint(paths: list[str]) -> tuple[Counter, list[tuple[str, str, str]]]:

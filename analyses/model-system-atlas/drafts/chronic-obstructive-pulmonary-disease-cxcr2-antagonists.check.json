@@ -1,0 +1,312 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/chronic-obstructive-pulmonary-disease-cxcr2-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Busch-Petersen 2017 (PMID 28611093) full text read; quote found. Opener; rat data first public 2017-06-13, NCT01209052 started 2009-10-15."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Retro holds (Miller 2015 public first). But 'This value' is the human in-vitro pIC50, so comparison_stated should be false; rat 6.05 vs human 6.8 is 5.6-fold, off_by_>5x."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nicholls 2015 abstract only (epub 2015-03-03); quote found. Species of the LPS model not given in the abstract, so 'rodent' and the shared model_id are unverified."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Leaker 2013 (epub 2013-12-16) quote found; NCT00860821 has no posted results. AZD8309 is a non-member, which the engagement retrodiction rule allows. Retro, year 2015 stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2015,
+   "rule": "CHECKER 3: a retrodiction scored same (should be retro); a year later than the earliest public date (congress abstract). DRAFTER rule 6 and 'What the model is': engagement model first public after a patient result on the same target.",
+   "note": "De Soyza abstract quote found, but the same trial was an ERS 2013 congress abstract (Pavord, Eur Respir J 2013;42 Suppl 57:P1593), before the animal data (2015-03-03). Retrodiction, not a prospective match. Abstract text itself not opened (access denied).",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (engagement): ERS 2013 abstract P1593 reports the 69% sputum-neutrophil fall (p=0.004), public before the animal data (2015-03-03). A reproduced known result is retro, never same; year 2015."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Pedersen 2018 full text read; quote found; AZD5069 at 100 µM on COPD blood neutrophils with autologous sputum. product_in_model false is right for the danirixin track."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Keir 2020 (PMC7682717) read; quote found, ref 7 is Pedersen 2018. 35 mg twice daily, 19 of 24 randomised (14/5), elevated sputum NETs required. NCT03250689 results posted 2019-11-08. Contra stands at low confidence."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Busch-Petersen 2017 quote found. Paper reports haematology only; no NOAEL or margin stated."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lazaar 2020 (PMC7291447) quote found. Untested is right: no model source states the margin. For the same reason margin_stated should be null, not true. Registry results 2019-11-29 precede the 2020 year used."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is in the Busch-Petersen abstract. Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Rennard 2015 abstract quote found; NCT01006616 results posted 2014-11-17, rat paper 2017-06-13. Retro holds, but danirixin's own phase 2a (registry 2017-05-18) was inconclusive: source_calls_it should be partial."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lazaar 2020 quote found; NCT03034967 results posted 2019-11-29. Primary E-RS:COPD flat in 614 patients. Authors say placebo effect 'prohibited any conclusions'; contra kept, see rule question. No 2018 results announcement found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nicholls 2015 abstract only; quote found. Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Rennard registry results (2014-11-17) precede Nicholls (2015-03-03): retro. Kirsten 2015 (NCT01233232, results 2015-05-19) had a safety primary; its quote is in the abstract."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Busch-Petersen 2017 quote found. Dogs showed mild neutrophil increases at 30 mg/kg/day, not a fall; consistent with the note."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found; source sets preclinical and clinical findings side by side. Miller 2015 (danirixin's own volunteer result) public first, so retro. Lazaar 2018 and 2020 neutrophil statements also found."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Uddin 2017 (PMC5286957, epub 2016-10-14) read; quote found. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found. Kirsten 2015 (epub 2015-02-11) public first: retro, partial. The monkey neutrophil-count result is 'data not shown', so confidence should be low under evidence rule 2."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Uddin 2017 quote found; class-worded claim, monkeys dosed with AZD5069 only."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lazaar 2020 quote found; pneumonia 5% at 50 mg vs under 1% on placebo (N=102 each), 10 of 12 in ICS users. Authors name host defence as the mechanism risk. Contra stands at low confidence; see rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT01972776 record read through the API; quote is its brief summary. Start 2013-11. No QBM076 nonclinical publication found."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "whyStopped quote found; results posted 2016-03-24. Serious 'hepatic enzyme increased' 2 and 'hepatotoxicity' 1 of 14. The record's caveat gives more: three of 21 had up to 17-fold transaminase rises."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Holz 2010 (PMID 19643947, online 2009-07-30) abstract; quote found. Opener, untested: AZD5069 never run in a challenge. Opens at the system's first use because no member was dosed; class level right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "rule": "CHECKER 3: a year later than the earliest public date (congress abstract); DRAFTER rule 6.",
+   "note": "De Soyza abstract quote found; registry results 2015-10-08. The same 69% result was an ERS 2013 congress abstract (P1593), so year is 2013. Challenge (2009) predates it: prospective, same stands; bronchiectasis patients, low confidence.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status undisputed: challenge (2009) predates the patient result, so prospective and same. Rule 6 dating: ERS 2013 abstract P1593 reports the 69% fall, so the year is 2013."
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Busch-Petersen 2017 full text read (online 2017-06-13); quote found. Human whole-blood pIC50 6.41, three donors. Opener; 2009 is the first-in-human start (NCT01209052, 2009-10-15), a proxy.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read; quote found and 'This value' is the human in-vitro pIC50 of 6.4. In-vitro data first public 2017, after Miller 2015: retro, year 2017. Abstract gives 6.3, text 6.41; 2.5-fold stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bloomer 2017 (PMID 28385615, online 2017-04-03) abstract; quote found. Opener; 2015 proxy is the start of NCT02453022 (2015-05-18), whose title matches free base vs HBr with omeprazole.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote found in abstract; source says the phase 1 study followed the simulation and NCT02453022 has no posted results, so not retro; year 2017. Simulated numbers unseen; the model stated a formulation prediction, not an efficacy exposure target.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Holz 2010 abstract; quote found. Opener, untested: danirixin never dosed in a challenge study.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lazaar 2020 abstract quote found; results posted 2019-11-29, year 2019. Challenge (2009) predates every CXCR2 patient result: prospective, not retro. Contra kept as for efficacy 3; the efficacy prediction is implicit and authors call efficacy inconclusive.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Earlier public date for the AZD5069 bronchiectasis sputum-neutrophil result: Pavord I, De Soyza A, Elborn JS, et al. Efficacy and safety of AZD5069, a CXCR2 antagonist in adult bronchiectasis. Eur Respir J 2013;42 Suppl 57:P1593 (ERS Annual Congress 2013; cited in Chalmers 2015, https://publications.ersnet.org/content/erj/45/5/1446).",
+  "Human inhaled-challenge models (ozone, LPS) as a model system with no track of their own (model_kind human_challenge): Holz 2010 (SCH527123), Lazaar 2011 (SB-656933), Leaker 2013 (AZD8309, https://doi.org/10.1186/1465-9921-14-137). Lazaar 2020 names 'preclinical and human models of neutrophilic airway inflammation' as the basis for the danirixin trial. All three drugs are non-members, so product_in_model false.",
+  "A dose track for azd-5069 on the cynomolgus 39-week study: Uddin 2017 states dosing 'at multiples of predicted human therapeutic exposure' with no neutrophil fall, while Kirsten 2015 (https://doi.org/10.1016/j.pupt.2015.02.001) had already shown 13-40% falls and 4 discontinuations at 50-80 mg twice daily.",
+  "MK-7123 reduced sputum neutrophils in COPD patients (Rennard 2015, https://doi.org/10.1164/rccm.201405-0992OC; registry results 2014-11-17): an earlier same-target COPD patient result for the lung-neutrophilia engagement tracks, not cited there.",
+  "Jurcevic 2015 (https://doi.org/10.1111/bcp.12724), the human side of safety entry 4, is named only in confidence_note.",
+  "Not found after searching: a QBM076 nonclinical paper, a cigarette-smoke animal model run with a member drug, a sponsor announcement of the danirixin stop dated before the registry posting."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement in patients of another disease (AZD5069 in bronchiectasis) on a COPD tile: healthy volunteers count for engagement, but the brief does not say whether another disease's patients do, nor whether imported_from applies outside safety.",
+  "Efficacy: a completed 614-patient trial whose primary endpoint did not move, where the authors write that placebo and study effects 'prohibited any conclusions on the efficacy'. Contra on the primary, or untested with untested_reason unsettled (inconclusive)?",
+  "Safety: a class-worded 'host defence preserved' claim from healthy monkeys given a sibling drug, scored contra on another member's COPD patients when 10 of 12 pneumonias were in inhaled-steroid users. Does the 'never run under the patient population the trial used' clause make this untested?",
+  "Efficacy retrodiction: when the only positive prior patient result is a non-member's (MK-7123, one of three doses) and the member's own earlier result was inconclusive, is that retro, retro with partial, or untested?",
+  "One model_id for LPS/ozone lung neutrophilia run in two sponsors' laboratories, with the species of one unseen (abstract only): one system or two?",
+  "A dose entry left untested because the margin is known only from the trial paper: may it carry margin_stated true, and is its year the registry posting of the dosing (2019) or the paper that mentions the margin (2020)?",
+  "A retro entry whose source compares human in-vitro potency with human in-vivo potency, with the animal assay reported alongside: is comparison_stated true, and is magnitude computed on the animal number?"
+ ]
+}

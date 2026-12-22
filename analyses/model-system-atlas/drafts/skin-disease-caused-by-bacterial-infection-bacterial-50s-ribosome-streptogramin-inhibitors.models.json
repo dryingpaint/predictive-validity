@@ -1,0 +1,21 @@
+{
+ "tile": "skin-disease-caused-by-bacterial-infection-bacterial-50s-ribosome-streptogramin-inhibitors",
+ "searched": [
+  "PubMed: XRP2868 OR 'XRP 2868' OR NXL103 OR 'NXL 103' OR flopristin OR linopristin (12 records, all read at title or abstract level)",
+  "Europe PMC full-text search: NXL103 OR NXL-103 OR 'NXL 103' OR flopristin (42 hits)",
+  "ClinicalTrials.gov API: NXL103 OR NXL-103 OR XRP2868 OR flopristin (NCT00949130 skin, NCT00653172 pneumonia; neither has posted results)",
+  "AstraZeneca clinical trials site, study NXL103/2002 (no results, no publication)",
+  "Web search: NXL103 phase II ABSSSI linezolid results; AstraZeneca NXL103 discontinued / outcome",
+  "FDA bundle manifest: context listed with 'no NDA/BLA'",
+  "Politano & Sawyer 2010 review (PMC3033781) and Expert Opin Drug Discov 2013 review (PMC3750092) read as pointers to models and trials"
+ ],
+ "added_models": [],
+ "considered_not_added": [
+  "In-vitro PK/PD model simulating NXL103 500 mg every 12 h against MRSA and S. pyogenes (Vidaillac 2011, doi 10.1016/j.ijantimicag.2011.04.023): built for skin infection, but no patient result exists to compare it with (the ABSSSI trial is unreported); abstract-level read.",
+  "Murine systemic S. aureus infection and intracellular S. aureus models (Pace et al., ECCMID 2009 poster): congress poster only, text could not be opened; no patient comparison.",
+  "Mouse pneumonia models with S. pneumoniae and H. influenzae (Girard et al., ICAAC 2007 poster): bear on pneumonia, not skin infection; poster only.",
+  "Ex-vivo plasma bactericidal titres in dosed healthy volunteers (Lowther / Merdjan, ECCMID 2007 and ICAAC 2009 posters): a human pharmacodynamic readout rather than a model compared with patients; posters could not be opened.",
+  "In-vitro MIC and time-kill studies (Pankuch 2003, 2011; Eliopoulos 2005; Dupuis 2006): susceptibility testing with no stated clinical prediction that a skin-infection patient result tested.",
+  "Human genetics, patient-derived cells, in-silico dose models: none found for this class."
+ ]
+}

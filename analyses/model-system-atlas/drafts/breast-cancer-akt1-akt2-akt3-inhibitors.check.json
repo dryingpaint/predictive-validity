@@ -1,0 +1,352 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/breast-cancer-akt1-akt2-akt3-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": false,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 4: every DOI resolves to the paper meant",
+   "note": "Quote in abstract; opener status fine. Draft DOI 10.1158/1535-7163.MCT-11-0824 returns 404 at doi.org; the registered DOI is 10.1158/1535-7163.MCT-11-0824-T (PubMed 22294718).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 4 concerns the citation, not the status: the opener stays untested. Confirmed doi.org returns 404 for the draft DOI and resolves with the -T suffix; correct src, no status change."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2014,
+   "rule": "Evidence rule 6 (dating): year is the earliest date the comparison was public, congress abstract included",
+   "note": "Quote in abstract; retro holds (MK-2206 2011, triciribine biopsies 2010). Patient PD was public at ASCO 2014 (Elvin, doi:10.1200/jco.2014.32.15_suppl.2541, cited by FDA review for the pPRAS40/pGSK3β falls); abstract text not read. model_src DOI needs -T.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: xenograft PD (2012) post-dates MK-2206 patient engagement (2011), so retro stands. Rule 6 dates it 2014 if Elvin's ASCO abstract shows the biopsy falls; its title does, its text was not readable."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lin 2013 resolves (PubMed 23287563, epub 2013-01-03); quote in abstract; opener."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "rule": "Evidence rule 6 (dating): year is the earliest date the comparison was public, congress abstract included",
+   "note": "Quote in abstract; retro holds. Yan 2013 (doi:10.1158/1078-0432.CCR-13-0978, epub 2013-10-18) already set ipatasertib patient biopsies beside xenograft pathway inhibition, a stated comparison: year 2013, comparison_stated true.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule keeps retro. Rule 6: Yan 2013 (epub 2013-10-18), abstract re-read, sets patient biopsy biomarker inhibition beside xenograft growth inhibition, a stated comparison, so the year is 2013."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": false,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 4: every DOI resolves to the paper meant",
+   "note": "Quote in abstract; opener status fine. Draft DOI 10.1158/1535-7163.MCT-11-0824 returns 404 at doi.org; the registered DOI is 10.1158/1535-7163.MCT-11-0824-T (PubMed 22294718).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 4 concerns the citation, not the status: the opener stays untested. Confirmed doi.org returns 404 for the draft DOI and resolves with the -T suffix; correct src, no status change."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sentence found verbatim in the bundled FDA multi-discipline review (applicant's dose rationale). Target reached, no margin stated. Banerji 2018 full text not readable here, so an earlier 2017 stated comparison is unchecked."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in abstract; opener. The TGI90 target is named in Saura 2017, not here, as the draft says."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Saura 2017 resolves (epub 2016-11-21); quote in abstract; stated comparison of patient exposure with xenograft TGI90. Full text not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ribas 2015 resolves (epub 2015-06-26); quote in abstract; opener. FDA review confirms ER+ PDX fulvestrant models (ST3932, ST3632, ST1799) were filed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "FAKTION primary PFS met (one-sided alpha 0.20; HR 0.58). ASCO abstract 1005 issued 2019-05-20, so 2019 holds; NCT01992952 has no results posted. Retrodiction status depends on rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": false,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 4: every DOI resolves to the paper meant",
+   "note": "Quote in abstract; opener status fine. Draft DOI 10.1158/1535-7163.MCT-11-0824 returns 404 at doi.org; the registered DOI is 10.1158/1535-7163.MCT-11-0824-T (PubMed 22294718). Abstract does not name the xenograft lines given docetaxel.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 4 concerns the citation, not the status: the opener stays untested. Confirmed doi.org returns 404 for the draft DOI and resolves with the -T suffix; correct src, no status change."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "BEECH missed both primary PFS endpoints; quote in abstract. First public at ESMO 2017 (Ann Oncol, doi:10.1093/annonc/mdx365.004), not ASCO; year 2017 holds; registry results 2019-04-01 confirmed. model_src DOI needs -T. Subtype mismatch: rule question 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in abstract; opener. Abstract shows neither breast xenografts nor a taxane, so sharing model_id 'breast-xenograft-taxane-combination' with capivasertib is unverified (full text not readable)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "LOTUS: co-primary, ITT PFS met (HR 0.60, p=0.037), PTEN-low not (p=0.18); authors call it positive; same + partial follows the co-primary rule. Epub 2017-08-08; registry results 2021-01-11 confirmed. Model side as in entry 5."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "FAIRLANE co-primary pCR not raised (17% vs 13%); quote in abstract; NCT02301988 results posted 2018-09-20, so 2018 holds. IPATunity130 DOIs resolve to the two cohort papers. Model side as in entry 5."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": false,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 4: every DOI resolves to the paper meant",
+   "note": "Quote in abstract; opener status fine. Draft DOI 10.1158/1535-7163.MCT-11-0824 returns 404 at doi.org; the registered DOI is 10.1158/1535-7163.MCT-11-0824-T (PubMed 22294718).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 4 concerns the citation, not the status: the opener stays untested. Confirmed doi.org returns 404 for the draft DOI and resolves with the -T suffix; correct src, no status change."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "BEECH PIK3CA+ co-primary: HR 1.11, quote in abstract; ESMO 2017 dates it. Later CAPItello-291 and the label favour altered tumours; whether that can turn the track is rule question 2. model_src DOI needs -T."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in abstract; opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote in abstract (PubMed prints '.' for the Lancet mid-dot). PTEN-low co-primary not met and no enrichment over ITT (HR 0.59 vs 0.60); phase 3 in altered TNBC failed (CCR-24-0465 resolves)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yang 2004 DOI resolves; quote in abstract; untested/unsettled stands. But 'only pre-AKT-era unselected trial' is wrong: Garrett 2010 (doi:10.1007/s10637-010-9479-2) dosed AKT-activated solid tumours and saw no single-agent activity."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sentence found verbatim in the bundled FDA review; opener with proxy year 2010 (NCT01226316 first posted 2010-10-22, confirmed)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sentence found verbatim in the FDA review, which states the comparison; rash is a harm rats and dogs could show. Review gives cutaneous reactions as 58% of the safety population, not 56%. Registry date 2025-10-27 confirmed."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": false,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 4: every DOI resolves to the paper meant",
+   "note": "Quote in abstract; opener status fine. Draft DOI 10.1158/1535-7163.MCT-11-0824 returns 404 at doi.org; the registered DOI is 10.1158/1535-7163.MCT-11-0824-T (PubMed 22294718).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 4 concerns the citation, not the status: the opener stays untested. Confirmed doi.org returns 404 for the draft DOI and resolves with the -T suffix; correct src, no status change."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in abstract; hyperglycaemia among commonest grade ≥3 events in BEECH. BEECH part A (AACR 2015, CT331) lists rash and diarrhoea DLTs, no hyperglycaemia; ESMO 2017 abstract not readable, so 2019 stands unverified against 2017."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yang 2004 (PubMed 15231645) resolves; quote verbatim in abstract; opener, untested. Cultured-cell readout kept apart from the xenograft growth track; class level fits.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Garrett (PubMed 20644979, epub 2010-07-20) and model_src resolve; quote verbatim. Direction matched; authors conclude TCN-PM inhibits tumour p-AKT. Prospective: no AKT-inhibitor patient PD before 2004. No earlier congress abstract found by search.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Davies 2015 (PubMed 26351323, epub 2015-09-08) resolves; quote verbatim in abstract; opener, untested. Patient level fits a genotype-picking model.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF retrodiction: an efficacy model result first public after a patient result for the same target is a retrodiction, scored retro when it reproduced it, never same",
+   "note": "Quote verbatim. Explants first public in the paper that reports the responses, so never ahead of them. Responders look like the Japanese phase 1 (NCT01353781, ended 2014; ESMO 2014 459P, text unread; Tamura 2016: two PRs, both E17K), not NCT01226316.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: explants and the patient responses first became public in one paper (2015-09-08). Is a model never public ahead of the patient result a retrodiction, though not 'after' it? ESMO 2014 459P text unreadable; also checker question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 32220884 (epub 2020-03-27) resolves; quote verbatim in abstract; opener, untested. First author is Gris-Oliver, not Gris-Oliveira (srcLabel). Full text not readable here.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. PDXs grown from treated patients and run after BEECH, FAKTION and PAKT were public: retro holds, patient level fits. Donors' regimen and responses not in abstract; srcLabel should read Gris-Oliver.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "George 2004 (PubMed 15166380) resolves; quote verbatim in abstract; opener, untested; human_genetic with product_in_model false fits. The hyperglycaemia prediction is the drafter's reading, as its judgement says.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6 (dating): year is the earliest date the comparison was public",
+   "note": "Quote verbatim; same holds and 2004 genetics are prospective. For drug 'class', hyperglycaemia was public earlier: Hyman 2017 (epub 2017-05-10; 20+ ER+ breast in basket) abstract gives grade ≥3 hyperglycaemia 24%. Safety index 4 has the same date question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Same stands. Safety rule: a mixed cohort mostly from another disease is not this disease's data; Hyman 2017's basket was about one-third breast, so rule 6 dates the comparison on BEECH breast patients, 2019 as drafted."
+  }
+ ],
+ "missing": [
+  "Capivasertib in AKT1 E17K-mutant breast explant/PDX models, monotherapy: Davies 2015 (doi:10.1158/1535-7163.MCT-15-0230, epub 2015-09-08) sets explant growth inhibition beside phase I partial responses in AKT1 E17K breast patients; later Hyman 2017 (doi:10.1200/JCO.2017.73.0143) and Smyth 2020 (doi:10.1158/1078-0432.CCR-19-3953; ORR 20% monotherapy in AKT1 E17K ER+ breast). A patient-level track with no entry.",
+  "Ipatasertib engagement, stated comparison earlier than Saura 2017: Yan 2013 (doi:10.1158/1078-0432.CCR-13-0978) compared pathway inhibition in patient biopsies with that linked to growth inhibition in xenografts.",
+  "Triciribine engagement track: Yang 2004 showed AKT phosphorylation inhibition in the model; Garrett 2010 (doi:10.1007/s10637-010-9479-2, epub 2010-07-20) measured tumour p-AKT in paired biopsies of patients with AKT-activated solid tumours (modest falls). The draft has no triciribine engagement entry.",
+  "Capivasertib patient pharmacodynamics at ASCO 2014: Elvin 2014 (doi:10.1200/jco.2014.32.15_suppl.2541), the FDA review's source for the pPRAS40/pGSK3β falls.",
+  "Capivasertib ER+ PDX panel filed with FDA (ST3932, ST3632 AKT1 E17K, ST1799 palbociclib-resistant; NDA 218197 multi-discipline review) against CAPItello-291: the regulator-reviewed model for the approved combination sits only in a confidence_note.",
+  "Not verified by me: ipatasertib plus fulvestrant in patients (FINER/MA.40), which would be a patient result for an ER+ endocrine-combination model of ipatasertib; and no ipatasertib safety track exists (no public toxicology found by the draft either).",
+  "AKT2-knockout mice (insulin resistance and a diabetes-like syndrome; Cho 2001, Science 292:1728, doi:10.1126/science.292.5522.1728; not re-read here): an animal source of the same on-target glucose prediction as the AKT2 family, earlier than the 2012 nude-mouse glucose track, with no track. Found by CHECKER_BRIEF / models."
+ ],
+ "overall": "accept_with_corrections",
+ "could_not_verify": "Europe PMC and PMC full-text fetches failed, so every paper was read at abstract level; Elvin 2014 and the BEECH ESMO 2017 abstract were confirmed by title and date only; which xenograft lines carried the docetaxel (Davies 2012) and chemotherapy (Lin 2013) combinations was not read.",
+ "rule_questions": [
+  "Efficacy retrodiction: does a phase 1 study with no single-agent activity count as the earlier 'patient result for the same target'? Garrett 2010 (triciribine, AKT-activated tumours, epub 2010) and Yap 2011 (MK-2206) precede every efficacy model here (2012-2015); read literally, all efficacy tracks become retrodictions.",
+  "A patient-level (biomarker) track whose first test failed (BEECH PIK3CA+ 2017) and whose later phase 3 and label support the biomarker (CAPItello-291, approval only in PIK3CA/AKT1/PTEN-altered tumours): the reversal rule covers only a patient harm or signal that attenuated. Does the track stay contra?",
+  "Combination model against a trial that differs in partner and subtype: docetaxel in breast xenografts of unstated subtype against paclitaxel in ER+/HER2- patients (BEECH). Is that one taxane prediction scored on the primary endpoint, or a condition the model never tested (untested)? And may a second drug's chemotherapy xenografts, not shown to be breast or taxane, share that model_id?",
+  "A source DOI that does not resolve while the status and quote are right: is that a 'corrected' verdict (as recorded here, with no proposed_status) or 'confirmed' with a note?"
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/alzheimer-disease-chrna7-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "DOI is Biton 2007 (PMID 17019409, epub 4 Oct 2006); quote verbatim in abstract. No human α7 occupancy for any member found; untested/not_measured stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Pichat 2007 (PMID 16936709, epub Aug 2006); quote verbatim. Untested stands. Phase 1 PK was run but never reported, so untested_reason reads better as unsettled than not_measured."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Prickaerts 2012 (PMID 22085888, epub 10 Nov 2011); quote verbatim. Opener, untested, fine."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2015,
+   "rule": "CHECKER_BRIEF 3: for dose and safety the same drug's own earlier patient result makes a model a retrodiction; DRAFTER_BRIEF: a retrodiction that reproduced the human data is retro, never same",
+   "note": "Both abstracts verbatim (Barbier epub 14 Oct 2014; van Goethem Jun 2015). The rat plasma target was first public after encenicline's own human PK, so it is a retrodiction. Against the 2011 free-brain target nothing human exists (untested).",
+   "adjudicated_status": "retro",
+   "adjudication_note": "DRAFTER_BRIEF retrodiction rule (dose: same drug's own earlier human result; post-dating alone decides): the rat plasma level was first public in 2015, after encenicline's 2014 human PK, and matched it. Retro, never same."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gault 2015 full text (PMC5974973); quote verbatim. Registry: NCT00948909 first posted 2009-07-29, start 2009-10, so the proxy year holds. registry_date is null but known."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both sentences verbatim in Gault 2015 full text; the paper sets the preclinical efficacy range beside observed exposure. No numbers given. An earlier public PK statement (AAIC 2013) could not be checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Registry: NCT00602680 terminated, enrolment 1, 'Insufficient expected benefit risk', no results, first posted 2008-01-28. Untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2011,
+   "rule": "CHECKER_BRIEF 3: for engagement and efficacy a model first public after a patient result on the same target (member or not) is a retrodiction; DRAFTER_BRIEF 'What the model is': a retrodiction that reproduced the human data is retro, never same",
+   "note": "Quote verbatim. First public Nov 2011, after MEM3454/RG3487's positive Alzheimer study and encenicline's own 2009 28-day cognition signal (Gault 2015 cites both as procognitive). By the rule a retrodiction that reproduced them.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "DRAFTER_BRIEF retrodiction rule (efficacy: any drug on the target; post-dating alone decides): first public Nov 2011, after MEM 3454's positive phase 2a in Alzheimer patients on its primary endpoint (release, Nov 2007), which it reproduced. Retro."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Release text read at the cited page: quote verbatim, p=0.0189 ADAS-Cog-13, p=0.0253 CDR-SB. Registry primary is ADAS-Cog-13 only; no results posted. Trial mixed patients on and off cholinesterase inhibitors; combination_with is null, say so in note."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Gault 2015 full text; model side is the AAIC 2013 abstract (its ref 12), not opened. Same retrodiction question as entry 2 if dated by first public (2013), see rule_questions."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (abstract and full text); primary ADAS-Cog-11 missed, one-sided P=.095. Both 24-week trial quotes verbatim in their abstracts. Year 2013 not verified: Alzforum refused the fetch. magnitude holds the string \"null\"."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Weed 2017 (PMID 29261656, 19 Dec 2017); quote verbatim. Retrodiction by date; partial is fair: effective at one dose, ABT-126 not run. RG3487, which failed in patients, was also inactive here."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "BioSpace page read; quote verbatim. Trial records NCT01969123/136 give 'suspended due to clinical hold'. No public toxicology found, untested/unpublished stands. Cell opens at 2015 though model_first_use_year is 2010."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Gault 2016 full text. Status stands, but a 2016 paper cannot date a 2011 entry: the encenicline 5-HT3 value should be cited from Prickaerts 2012 (full text not opened by me)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Constipation quote and the 140 nM 5-HT3 Ki both verbatim in Gault 2016 full text. Retro rests on an after-the-fact explanation the authors only raise as a possibility; see rule_questions."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Gault 2016 full text. Toxicology unpublished; untested/unpublished stands."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hudzik 2017 (PMID 28579351, epub 1 Jun 2017); quote verbatim. No trial assessed abuse or dependence; untested/not_measured stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Baakman 2019 full text (PMC6446049); EudraCT sentence verbatim. Opener, untested/unpublished stands. 2012 is a proxy: the EU register page gave no start date; the paper gives none.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read; epub 1 Apr 2019, after the 2012 phase 2b, so a retrodiction; contra, not same. Encenicline alone ran at 0.3-4 mg. Donepezil 5 mg also failed; authors disclaim efficacy conclusions (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hegedűs 2015 (PMID 25586394, epub 13 Jan 2015); quote verbatim in abstract. First public after the 2012 phase 2b result, so retro, partial; year 2015 holds. Full text not opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Stoiljkovic 2016 (PMID 27459936, epub 6 Jun 2016); quote verbatim; abstract names FRM-17874 an encenicline analogue and cites clinical benefit, so retro. Theta rose equally in wild-type mice and deficits stayed: partial is generous.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Plagenhoef 2021 full text (PMC8286428, epub 6 Feb 2021); quote verbatim. Paper cites the phase 2 gain and the stopped phase 3, so retro. Monkeys were dosed intramuscularly, 0.033-0.3 mg/kg; patients oral.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Baboon [18F]ASEM PET, α7 binding blocked dose-dependently by SSR180711 (Horti 2014, J Nucl Med, doi 10.2967/jnumed.113.132647): an engagement system with a human counterpart tracer and no track. Cited from memory, not opened in this check.",
+  "MEM3454/RG3487 (not a member) in Alzheimer patients: positive first study, then a negative larger add-on study (Masterman, CTAD 2012), both cited in Gault 2015 (refs 10, 11). They set the patient results that pre-date the encenicline and nelonicline model papers and are not named in the draft.",
+  "Encenicline 28-day study in Alzheimer patients (presented 2009, named only in the draft's judgement text): not listed in patient_trials and no source given. Not verified here.",
+  "Encenicline healthy-volunteer pharmacodynamics (Digit Symbol Substitution maximal at 20 mg, Barbier 2015, doi 10.1016/j.clinthera.2014.09.013): a human PD result with no engagement entry; no matching animal readout found, so possibly correctly left out.",
+  "No FDA/EMA review exists for any member (manifest: 'no NDA/BLA'); model_filed stays null."
+ ],
+ "overall": "accept_with_corrections",
+ "could_not_verify": [
+  "The 2013 public date of the nelonicline phase 2a result (Alzforum refused the fetch).",
+  "Prickaerts 2012 and Weed 2017 full text; the AAIC 2013 preclinical abstract for ABT-126.",
+  "Whether the encenicline phase 2b was ever published in a journal (none found by DOI lookups; no registry results)."
+ ],
+ "rule_questions": [
+  "Efficacy retrodiction by date: the rodent object-recognition system pre-dates every patient result (2006, SSR180711), but its encenicline result was first public in 2011, after a non-member's positive Alzheimer study and encenicline's own secondary cognition signal. Does the track's own first public date decide, and does a secondary or exploratory patient signal count as 'a patient result'?",
+  "The same question for a model whose first public date is a proxy: the ABT-126 battery was run before 2009 but first public in 2013, after encenicline's 2012 phase 2b. Is its opener untested at the proxy year, or retro at 2013?",
+  "Dose: when a model paper stated a target in one quantity before human PK (free brain concentration, 2011) and the comparable quantity (total plasma) only after it (2015), is the pairing a retrodiction, a prospective match, or untested for want of a human number in the original quantity?",
+  "Safety: can a track be retro when the model made no prediction and the source only offers its in-vitro binding as a possible explanation of a patient harm? The same panel is no_prediction for encenicline and retro for nelonicline.",
+  "Efficacy 8 (human scopolamine challenge, Baakman 2019): a retrodictive challenge study in which the approved comparator (donepezil 5 mg) also failed to reverse the deficit and whose authors say no conclusion on efficacy should be drawn: contra (did not reproduce the phase 2b gain) or untested (assay without sensitivity made no prediction)?"
+ ]
+}

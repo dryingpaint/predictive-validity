@@ -1,0 +1,267 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/acute-coronary-syndrome-f10-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested, unsettled)",
+   "note": "Kawamura 2010 (PMID 20410831) resolves; quote verbatim in abstract. Opener stands. A human PD abstract exists (Stringer, Br J Clin Pharmacol 2010;70:305) but only its citation was found, so no later entry could be scored."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (cell opens untested at first use)",
+   "note": "DOI resolves to Yamashita et al., Thromb Haemost 2012 (Crossref record created 11 Oct 2012); quote verbatim in abstract. srcLabel should read Yamashita 2012."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction: engagement model public after patient results on the target is retro",
+   "note": "Kadokura 2013 resolves (epub 20 Sep 2013); quote verbatim in abstract. Rabbit PD (Oct 2012) post-dates human FXa-inhibitor PD, so retro and year 2012 hold. Subjects are healthy volunteers, though population text says ACS."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dose table row 1 (no exposure, occupancy or regimen target stated)",
+   "note": "Konishi 2010 (PMID 20452654, epub 10 May 2010) resolves; quote verbatim. One 3 mg/kg rat dose, no human target in the abstract; untested/no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dose table row 1 (no exposure, occupancy or regimen target stated)",
+   "note": "Yamashita 2012 quote verbatim in abstract. It proposes plasma FXa inhibition as a guide but names no human level; untested/no_prediction holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (cell opens untested at first use)",
+   "note": "Konishi 2010 quote verbatim. A Konishi J Thromb Haemost 2009 supplement abstract on TAK-442 in venous and arterial models is cited elsewhere; its text was not found, so 2010 is kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Efficacy: pre-specified secondary as poc_gate; rule 6 dating by press release",
+   "note": "Goldstein 2014 (PMID 24671450) quote verbatim. Takeda release of 28 Oct 2010 read: no positive trend, no dose response. NCT00677053 lists the composite as secondary, no posted results. Background antiplatelets not named in combination_with."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (cell opens untested at first use)",
+   "note": "Yamashita 2012 quote verbatim in abstract. Opener stands for this rabbit system; darexaban's earlier rat model (2006 congress abstract) is a separate system with no efficacy track, listed under missing."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction that did not reproduce the track drug's patient result is contra",
+   "note": "Steg 2011 (PMID 21878434, epub 30 Aug 2011) quote verbatim. Rabbit (Oct 2012) post-dates RUBY-1 and shows benefit the trial did not; contra follows. Rests on an underpowered secondary; rabbits had no antiplatelets; combination_with is null."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (cell opens untested at first use)",
+   "note": "Konishi 2010 quote verbatim; the no-added-bleeding-time statement is a safety prediction made on the trial's antiplatelet background."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Safety: the model's stated prediction did not hold in this disease's patients",
+   "note": "Goldstein 2014 quote verbatim; release of 28 Oct 2010 confirms higher bleeding at higher doses. Contra is defensible but close: TIMI major bleeding, the primary endpoint, was not significantly raised (0.9% vs 0.5%, p=0.47)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2006,
+   "rule": "Evidence rule 6: year is the earliest public date, congress abstract included",
+   "note": "Iwatsuki 2011 quote verbatim; untested holds. Same-titled abstract is cited as Blood 2006;108:273A (ASH, Dec 2006), so the system was public in 2006, before RUBY-1. Abstract text not read. Year and model_first_use_year 2006.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed: rats never dosed on antiplatelets, so no prediction (safety regimen rule). Rule 6: the ASH abstract (Blood 2006;108:911, doi:10.1182/blood.v108.11.911.911) exists, so the opener dates 2006; untested_reason no_prediction stays."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (cell opens untested at first use)",
+   "note": "Eriksson 2007 (PMID 17663737) resolves; quote verbatim in abstract. Opener stands. A congress abstract before Aug 2007 was looked for in Crossref and not found; 2007 kept.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "A model never run under the regimen or patient population the trial used made no prediction for it: untested",
+   "note": "Steg 2011 quote verbatim; RUBY-1 text confirms reliance on venous doses. But ONYX-2's margin was major bleeding without antiplatelets; RUBY-1 dosed on dual antiplatelets, reached every planned dose and calls the bleeding expected. No margin stated for that regimen.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: does safety's never-run-under-the-regimen rule also void a dose margin stated without antiplatelets (untested), or does decision 16 score the bleeding contra, or do the reached 10-60 mg doses score same?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (cell opens untested at first use)",
+   "note": "Eriksson 2007 quote verbatim in abstract; dose-related fall in venographic VTE (P=0.006). Opener stands; year 2007 kept as for dose 3.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy: pre-specified secondary as poc_gate; prospective model, not a retrodiction",
+   "note": "Steg 2011 (epub 30 Aug 2011) quote verbatim; ONYX-2 model_src resolves. RUBY-1 text cites venous benefit as rationale. Contra follows the tile's scoring of RUBY-1's underpowered composite as gate; that open rule question decides this entry too.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (cell opens untested at first use)",
+   "note": "Shinozawa 2018 (PMID 30376878, 30 Oct 2018) resolves; quote verbatim in abstract and full text. Opener at first public date, as the tile's other post-trial rabbit track opens.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": "Retrodiction that did not reproduce the track drug's patient result is contra",
+   "note": "Full text (PMC6208035): quote verbatim apart from reference marks; paper also states AXIOM's lack of efficacy. Model public eight years after AXIOM-ACS and shows benefit, so retrodiction scored contra. Rabbits had no antiplatelets.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (cell opens untested at first use)",
+   "note": "Gill 2020 (PMC7676614) resolves; quote verbatim. Opener stands. The paper itself cites Paraboschi's earlier opposite finding on the same variant and urges caution on its null.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction reproducing part of the earlier patient results is retro with source_calls_it partial",
+   "note": "Goldstein 2014 (PMID 24671450) quote verbatim in abstract. Model is 2020, after both member nulls, so retro not same. Partial is right: rivaroxaban's ACS benefit (2011) is not reproduced. General-population first CAD stands in for post-ACS recurrence.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (cell opens untested at first use)",
+   "note": "Gill 2020 quote verbatim in full text. Opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Safety retrodiction: model public after the same drugs' own patient result, reproducing it, is retro",
+   "note": "Gill 2020 quote verbatim; the source states the comparison with FXa inhibitors' bleeding. Published after both member drugs' own ACS bleeding results, so retro. Only subarachnoid haemorrhage matched; intracerebral was null.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Darexaban rat venous and arteriovenous-shunt thrombosis model has no efficacy or engagement track, though it was public before patients: Iwatsuki et al., Blood 2006;108:273A (ASH 2006; cited in reviews, BioWorld 13 Dec 2006), full paper doi:10.1016/j.ejphar.2011.10.009. Paired with RUBY-1 it is a prospective efficacy comparison, not a retrodiction.",
+  "Letaxaban rat venous thrombosis with bleeding time states a tolerability margin (55% thrombus reduction at 10 mg/kg, no bleeding-time change at 100 mg/kg, 'wider therapeutic window'): Konishi et al., Thromb Haemost 2010, doi:10.1160/TH09-12-0817 (epub 20 Jul 2010). No dose or safety track.",
+  "Letaxaban rabbit venous model also made a safety statement (500 micrograms/kg did not affect bleeding time): Kawamura 2010, doi:10.1097/FJC.0b013e3181e2bfcf. The draft gives this system an engagement track only.",
+  "Human PD for letaxaban exists as an abstract the draft says it could not find: Stringer F, Scott G, Kupfer S, et al., Br J Clin Pharmacol 2010;70:305 (healthy males, multiple dosing). Text not retrieved; it would decide the letaxaban engagement track.",
+  "Letaxaban balloon-injured rat artery, platelet-associated prothrombinase (ex vivo): Konishi et al., J Cardiovasc Pharmacol 2011, doi:10.1097/FJC.0b013e31820382a9. No track.",
+  "Possible earlier public date for the letaxaban rat models: a Konishi et al. J Thromb Haemost 2009 supplement abstract (ISTH 2009) on TAK-442 in venous and arterial thrombosis models is cited in later papers; text not found.",
+  "No missed patient failure found: neither NCT00677053 nor NCT00994292 has posted results, and neither drug went to phase 3 in ACS.",
+  "F10 rare-variant case-control study in ischaemic heart disease (Paraboschi et al., Haematologica 2020, doi:10.3324/haematol.2019.237750, epub Nov 2019): same FXa-lowering variant, reports protection from angiographic coronary disease, the opposite of Gill 2020's null; Gill 2020 cites and discusses it. No track; text not read. It would be an efficacy retrodiction that did not reproduce the member drugs' nulls."
+ ],
+ "overall": "accept_with_corrections",
+ "not_verified": [
+  "Full texts of all seven sources (abstracts only, via PubMed and Crossref; Europe PMC refused requests).",
+  "Text of the Blood 2006;108:273A abstract, the Stringer 2010 abstract and the Konishi 2009 abstract (citations only).",
+  "FDA source bundle not applicable: neither member has an NDA."
+ ],
+ "rule_questions": [
+  "AXIOM-ACS and RUBY-1 had bleeding as primary endpoint and an efficacy composite as a secondary the papers call underpowered. Is that composite a poc_gate whose null scores contra, or is efficacy untested/unsettled?",
+  "The letaxaban rat model (2010) post-dates non-member phase 2 ACS results on the target (rivaroxaban ATLAS ACS-TIMI 46, apixaban APPRAISE, 2008-09) whose efficacy endpoints were not significant. Is it a retrodiction, and what is a retrodiction scored against when the earlier result is a non-significant trend?",
+  "Standard-of-care aspirin and clopidogrel under the member drug: is it a combination (model scored, combination_with set) or a regimen the model never ran (untested)? The draft scores the antiplatelet-free rabbit contra for efficacy but leaves the antiplatelet-free rat untested for safety.",
+  "Safety when the trial's primary bleeding endpoint was not significantly raised but a more sensitive scale showed a dose response: which one decides against a model that showed no added bleeding time?",
+  "Does a congress abstract known only from its citation and title set a model's first-public year, or count as a human result, when its text cannot be quoted?"
+ ]
+}

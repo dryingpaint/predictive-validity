@@ -1,0 +1,114 @@
+{
+ "tile": "sickle-cell-disease-hbb-replacement-gene-therapy",
+ "searched": [
+  "FDA Lyfgenia summary basis for regulatory action, section 4 nonclinical (fda.gov/media/175250)",
+  "FDA Lyfgenia clinical review memo: 'trait', 'insertional', 'Hgb-205' (fda.gov/media/179352)",
+  "Kanter 2022 NEJM full text: 'trait', 'mouse', 'preclinical', 'chimerism'",
+  "Kanter 2023 Am J Hematol full text (PMC10092845): 'mouse', 'preclinical', 'trait'",
+  "WebSearch: lovotibeglogene autotemcel HbAT87Q compared with sickle cell trait / mixed chimerism / in vitro CD34+ SCD patient cells",
+  "Demirci 2020 (PMC7210457): 'clinical trial', 'BB305'",
+  "Negre 2015 (PMC4440358): 'sickle', 'tumor', 'toxicity'"
+ ],
+ "added_models": [
+  {
+   "model_id": "sickle-trait-carriers",
+   "model": "People with sickle cell trait (βS/βA carriers) as the benchmark for hemoglobin make-up",
+   "model_kind": "human_genetic",
+   "model_first_use_year": 1987,
+   "prediction_level": "class",
+   "cells": {
+    "engagement": [
+     {
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "route": "ex_vivo_cells",
+      "population_group": "unselected",
+      "combination_with": null,
+      "subjects": "patients",
+      "source_tier": 1,
+      "comparison_stated": true,
+      "year": 2021,
+      "status": "same",
+      "source_calls_it": "partial",
+      "drug": "class",
+      "product_in_model": false,
+      "model_filed": null,
+      "retrodiction": false,
+      "note": "Group C red cells carried HbAT87Q at 15.3 pg per cell, inside the 13 to 18 pg of adult hemoglobin in trait carriers; sickle hemoglobin stayed near 50%, above the carriers' 30 to 40%.",
+      "short": "Per-cell HbAT87Q in the trait range",
+      "src": "https://doi.org/10.1056/NEJMoa2117175",
+      "srcLabel": "Kanter 2022",
+      "quote": "median HbAT87Q was estimated to be 15.3 pg per red cell (range, 11.7 to 22.7), a finding that was similar to the range of 13 to 18 pg per cell of adult hemoglobin reported in persons with sickle cell trait.",
+      "confidence": "medium",
+      "confidence_note": "Full text read from a copy of the NEJM PDF (gwern.net), not the publisher's site. The trait values are cited by the paper to Bunn 1987 (Blood 69:1-6) and Ware 2017; neither was opened, and model_first_use_year 1987 rests on that citation. Online 2021-12-12.",
+      "judgement": "The paper itself sets patient values beside trait carriers, so the comparison is stated. Partial: non-sickling hemoglobin per cell matched the carriers, but about 15% of red cells held none and sickle hemoglobin was higher than in carriers. Not a retrodiction: the carriers' values were public decades before any patient was treated. No separate opener is given because no earlier source using carriers as the benchmark for this class was read; drug is 'class' as the system is tied to no product.",
+      "reason": "Matched carriers per cell, not in every cell",
+      "epub_year": 2021,
+      "print_year": 2022,
+      "registry_date": "2024-10-08",
+      "magnitude": "within_2x",
+      "magnitude_basis": "non-sickling hemoglobin per red cell: 15.3 pg HbAT87Q in patients against 13 to 18 pg adult hemoglobin in trait carriers",
+      "readout_tier": "proximal",
+      "population": "Severe sickle cell disease, HGB-206 Group C"
+     }
+    ]
+   }
+  },
+  {
+   "model_id": "scd-erythroid-cells-t87q-exvivo",
+   "model": "Sickle erythroid cells in culture (sHUDEP-2 line and CD34+-derived cells) transduced with a βT87Q-globin lentiviral vector",
+   "model_kind": "ex_vivo",
+   "model_first_use_year": 2020,
+   "prediction_level": "class",
+   "cells": {
+    "engagement": [
+     {
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "route": "ex_vivo_cells",
+      "population_group": "unselected",
+      "combination_with": null,
+      "subjects": "patients",
+      "source_tier": 1,
+      "comparison_stated": true,
+      "year": 2020,
+      "status": "retro",
+      "retrodiction": true,
+      "source_calls_it": "match",
+      "drug": "lovotibeglogene autotemcel",
+      "product_in_model": false,
+      "model_filed": null,
+      "note": "Cultured sickle erythroid cells given a βT87Q vector made the antisickling globin and lost sickle globin in step; the authors say their trial's patients showed the same reciprocal fall in HbS.",
+      "short": "Cell culture reproduced the HbS fall",
+      "src": "https://doi.org/10.1016/j.omtm.2020.04.013",
+      "srcLabel": "Demirci 2020",
+      "quote": "Interestingly, early data on our clinical trial testing βT87Q lentiviral gene transfer to HSCs of SCD patients yielded similar observations of a reciprocal decrease in HbS.",
+      "confidence": "medium",
+      "confidence_note": "PMC full text (PMC7210457), online 2020-04-18. The paper does not name BB305, so product_in_model is false. FDA's summary basis says the sponsor filed its own in-vitro studies with SCD patients' CD34+ cells; whether this NIH system was filed is unknown.",
+      "judgement": "Retrodiction: the cell work was first public in 2020, after antisickling hemoglobin had been measured in patients (2015 onward), and it reproduced what they showed. The patient data it cites are the authors' own early trial data (reference 28), not re-opened. The sponsor's filed in-vitro studies have no public source and are not scored.",
+      "reason": "Run after patient data, reproduced them",
+      "epub_year": 2020,
+      "print_year": 2020,
+      "registry_date": null,
+      "magnitude": "direction_only",
+      "magnitude_basis": "fall in sickle globin with rising βT87Q-globin, in cultured cells and in patients",
+      "readout_tier": "proximal",
+      "population": "SCD patients in the authors' βT87Q gene-transfer trial"
+     }
+    ]
+   }
+  }
+ ],
+ "considered_not_added": [
+  "BB305-transduced healthy-donor CD34+ cells in immunodeficient mice (FDA summary basis): engraftment and βA-T87Q expression filed, but no public source and no patient comparison found.",
+  "Sponsor's in-vitro studies with SCD patients' CD34+ cells (FDA summary basis): no public source beyond the one-sentence summary; the published counterpart is the Demirci 2020 track.",
+  "Allogeneic transplant mixed chimerism as a benchmark: Kanter 2022 cites transplant studies for durability only; no comparison of a chimerism threshold with gene-therapy patients was found.",
+  "Population pharmacodynamic analysis in the FDA clinical pharmacology review: an analysis of the patients' own data, not a model that predicted them.",
+  "Patient-level prediction (drug product vector copy number or transduced-cell share against a patient's HbAT87Q): Kanter 2023 reports such correlations, but they are product attributes, not a model system.",
+  "β-thalassemia patients given the same vector (betibeglogene autotemcel): another disease; this tile's own patients were measured, so nothing is imported."
+ ]
+}

@@ -1,0 +1,269 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/acquired-polycythemia-vera-mdm2-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 22872685 abstract (epub 2012-08-07) holds the quote. Opener for a sibling drug (nutlin-3), product_in_model false: untested is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating: earliest public date, congress abstract included)",
+   "note": "Key Point confirmed in PMC6688433; readout is plasma MIC-1 (4.8-fold, day 5), not p21. The MIC-1 rise was public at ASH Dec 2017 (abstract 254; Healio 2018-01-29), so year is 2017, not 2019."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "note": "DOI redirects to Blood 134 Suppl 1:4168 (ASH 2019, randomized open-label Phase 2 title); ashpublications returned 403, so the quote was not seen. Registry NCT03669965 (results 2026-11-25) lists no PD measure, so untested/not_measured stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMID 22872685 abstract. Model stated only 'low/subtherapeutic doses' in culture; Phase 1 paper says dose came from escalation. No exposure target or margin: untested/no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "note": "DOI redirects to Blood 134 Suppl 1:4168 (ASH 2019, randomized open-label Phase 2 title); ashpublications returned 403, so the quote was not seen. Registry arms confirmed (120 or 240 mg, 5-7 days per 21/28-day cycle); no model-stated target found, untested/no_prediction stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMID 22872685 abstract; colony figures 55-90% confirmed. Opener, untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2020,
+   "rule": "DRAFTER_BRIEF efficacy: the trial's primary endpoint governs; CHECKER_BRIEF 3: efficacy scored on a secondary endpoint without endpoint_role poc_gate; rule 6 dating",
+   "note": "Quote verbatim, but NCT02407080's primary is dose-limiting toxicity; ORR is secondary yet tagged primary. The efficacy primary is Phase 2's (composite 1 of 13, haematocrit control 56%), first public ASH 2020-11-05. If Phase 1 ORR may score, year is 2017."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 24869939 abstract (epub 2014-05-28) holds the quote. Cells treated before transplant, mice not dosed; RG7112 is not a member. Opener, untested. No earlier PV patient result, so not a retrodiction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2020,
+   "rule": "DRAFTER_BRIEF efficacy: the trial's primary endpoint governs; CHECKER_BRIEF 3: efficacy scored on a secondary endpoint without endpoint_role poc_gate; rule 6 dating",
+   "note": "Same fault as efficacy 2: scored on Phase 1 secondary responses with endpoint_role primary. Allele burden (median -76%) is a Phase 2 secondary. Status same holds on Phase 2's primary, public Nov 2020; 2017 if Phase 1 may score."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "note": "DOI redirects to Blood 134 Suppl 1:4168 (ASH 2019, randomized open-label Phase 2 title); ashpublications returned 403, so the quote was not seen. Opener for navtemadlin, which no source shows was run in the model; untested is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Registry confirms: primary composite 0 of 13 (arms 4/1/3/4/1), phlebotomy independence 2, spleen response 1, 20 treated, results posted 2026-11-25. Part A only, no ruxolitinib arm dosed. No earlier report found. Contra follows the single-arm rule; see rule questions."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMID 22872685 abstract (PV 50% vs normal 30%). Opener, untested."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating: earliest public date, congress abstract included)",
+   "note": "Quote verbatim; Phase 2 nausea 93% confirmed. No DLT, 'well tolerated' and no haematologic adverse events were public at ASH Dec 2017 (Healio 2018-01-29): year 2017. Full text: one grade 1 thrombocytopenia. Whether selectivity is a prediction is a rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "note": "DOI redirects to Blood 134 Suppl 1:4168 (ASH 2019, randomized open-label Phase 2 title); ashpublications returned 403, so the quote was not seen. Registry confirms 0 serious events in 20, neutropenia 1, thrombocytopenia 1, nausea 10. Untested/unsettled is consistent with rule 3 (no quotable sentence)."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMID 34180037 abstract (epub 2021-06-28). ASCO abstract 2535 confirmed by title and date (2014-05-20); its text sat behind a login, so MIC-1 in the 2014 report is unseen. Opener, untested.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMC8864654 full text. Same analyte (serum MIC-1) on both sides. Healio 2018-01-29 confirms the fivefold PV rise at ASH Dec 2017, so 2017 holds. Model trial ran and reported before PV dosing: not a retrodiction.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMID 21785463 abstract (epub 2011-07-25). Nutlin-3, product_in_model false; opener, untested. No PV patient result for an MDM2 antagonist preceded 2011.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Patient quote in PMC8864654; 2017 MIC-1 rise confirmed via Healio. Same under the draft's open question: cells read p53 response to DNA damage, patients MIC-1. Phase 2 paper does not cite Nakatake; pairing is the drafter's, as flagged.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMID 21785463 abstract. Restored cytokine dependence with nutlin-3 is the model's efficacy claim; opener, untested, prospective in 2011.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMC8864654; abstract confirms the week-32 primary (composite 1 of 13 with splenomegaly; haematocrit control 9 of 16). Same/partial follows the single-arm rule as for efficacy 2 and 4. ASH 2020 abstract text not read; 2020 rests on Crossref date.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMID 35030630 abstract (PubMed 2022-01-15). Full text shows no patient tested before treatment; untested/not_measured holds. No earlier congress report of the assay found (one web search).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMC9092407: patient MPN1 expanded TP53 clones on idasanutlin in vivo, then in culture; 7 further samples rose. Patient result public earlier (ASH 2019 abstract 838; Marcellino 2020-11), so retro is right, patient level.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMID 34180037 abstract; QDx5 MTD 500 mg confirmed. ASCO 2014 abstract text unseen (login wall), so the 2014 date of the nausea/vomiting finding rests on that abstract's title and date only. Opener, untested.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating: earliest public date, congress abstract included)",
+   "note": "Quote in PMID 31167802 abstract. Healio 2018-01-29 on ASH Dec 2017 abstract 254 already lists nausea (66.7% and 33.3%), diarrhoea (66.7% and 50%), no DLT and no haematologic events: year 2017, not 2019. Status same/partial unchanged; not a retrodiction.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "ASH 2017 abstract 254 (Mascarenhas, Blood 130 Suppl 1; meeting 9-12 Dec 2017), reported by Healio 2018-01-29 (https://www.healio.com/news/hematology-oncology/20180129/idasanutlin-active-in-refractory-polycythemia-vera): first public report of the Phase 1 (no DLT, 7 of 9 ELN responses, ~5-fold serum MIC-1, JAK2 V617F 45% to 12%). The draft flags it as unverified; it moves the 2019 entries to 2017.",
+  "ASH 2020 Phase 2 abstract (doi:10.1182/blood-2020-135868, 2020-11-05): first public result on an efficacy primary endpoint for idasanutlin in PV. The draft cites it only in a confidence_note; it should be a dated efficacy entry (or set the year of the 'same').",
+  "Nakatake 2012 (doi:10.1038/onc.2011.313, epub 2011): nutlin-3 in JAK2 V617F cells; if it used PV patient CD34+ cells, model_first_use_year for pv-cd34-ex-vivo is 2011, not 2012. Not opened by the checker.",
+  "No further model system found: no Jak2 V617F mouse dosed with an MDM2 inhibitor and no navtemadlin-on-PV-cells study compared with patients (PubMed search of MDM2/nutlin/idasanutlin/RG7112/navtemadlin + polycythemia vera, 28 hits; one web search). Marcellino 2020 (PMC7686898) TP53-mutant subclone expansion is patient-side only, as the draft says."
+ ],
+ "overall": "accept_with_corrections",
+ "could_not_verify": [
+  "Gotlib 2019 abstract text (ashpublications 403): the quote on four navtemadlin entries.",
+  "The ASH 2017 abstract itself (seen only through Healio's report of it) and the ASH 2020 abstract text (Crossref title and date only).",
+  "Lu 2012 and Lu 2014 full texts (abstracts only); Europe PMC and Crossref refused most requests.",
+  "The registry's 44.4% composite figure for NCT03287245 against the paper's 1 of 13: both seen, not reconciled."
+ ],
+ "rule_questions": [
+  "A Phase 1 whose registered primary endpoint is dose-limiting toxicity reports a response rate as a secondary: does the single-arm efficacy rule score it (year 2017 here), or does efficacy stay untested until a trial with an efficacy primary reports (Phase 2, 2020)?",
+  "A dose-finding part stopped early for recruitment (13 evaluable patients over five dose arms, comparator never dosed) shows 0 of 13 on a composite primary that needs a 35% spleen reduction the cell model never addressed, while 2 of 13 reached phlebotomy independence: contra under the single-arm rule, or untested/unsettled as inconclusive? Idasanutlin's 1 of 13 on the same composite is same only through its co-primary.",
+  "Is an ex vivo selectivity figure (normal CD34+ cells inhibited 30% against 50% for PV cells, with peginterferon) a safety prediction of marrow sparing, and if so what patient result contradicts it (Phase 2: anaemia and thrombocytopenia 19% each, none grade 3+)? Or is it no_prediction?",
+  "Engagement: the model read phospho-p53 and p21 in cells; patients were measured on plasma MIC-1, another p53 target. Does 'the PD readout the model used' require the same analyte, or any readout of the same pathway step?",
+  "Registry results with tables but no sentence: the draft scores efficacy contra quoting the endpoint definition and holds safety untested for want of a quotable sentence. Which reading of rule 3 applies to a tier 3 results record?"
+ ]
+}

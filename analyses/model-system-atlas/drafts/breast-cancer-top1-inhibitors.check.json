@@ -1,0 +1,264 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/breast-cancer-top1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Adkins 2015 full text read; quote in abstract. EMA refusal report says no patient data on tumour accumulation exist, so not_measured holds. Model predates 2015 publication (run before BEACON analysis plan); earlier public date not found."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Hoch 2014 full text read; opener untested is right. The rat and dog PK and toxicology are public in the EMA refusal assessment report (2018), so 'unpublished' no longer describes this system."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Hoch 2014 full text states the comparison; Jameson 2013 DOI resolves (PMID 23136196, epub 2012-11-07). Retrodiction rests on no earlier public animal PK; congress abstracts could not be searched."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "rule": "Dose: a target scores on the track of the model system that stated it; a sponsor's trough is not one. CHECKER_BRIEF 3: same on a target the model system never stated.",
+   "note": "Adkins chose the mouse dose to hold plasma SN38 at the known human trough. The model stated no dose prediction; the match is the investigators' design, not a reproduced result.",
+   "proposed_status": "untested",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose rule: a target scores only on the model that stated it. The mouse dose was set to the human trough already measured, so the model stated no exposure target or margin: untested, no_prediction."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Sapra 2008 abstract (PMID 18347192) carries the quote; no human exposure target or margin stated. Kurzrock 2012 DOI resolves (PMID 22674635). no_prediction holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Hoch 2014 full text read. EMA refusal report confirms MCF-7 was in the filed package, so model_filed can be true. 2008 opener is a proxy; no earlier public source found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote is the Hoch 2014 sentence without its last clause. Awada 2013 abstract confirms response rate 29% as primary endpoint; registry date 2018-07-09 confirmed. Retrodiction correct: irinotecan 2004 and the drug's own Phase 2 precede."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Perez 2015 abstract (PMID 26482278, epub 2015-10-22) and registry date 2021-06-01 confirmed. Trial does not blame untested conditions. EMA: predictivity of the models for clinical efficacy 'has not been substantiated'."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Adkins 2015 abstract carries the quote. Opener untested is right. Cortes 2017 DOI resolves (PMID 28612225); its quote was not re-read. Model's first public date before 2015 not found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Tripathy 2022 full text read (PMC9100460): cites the mouse models as rationale, a pairing; blames no untested model condition. Registry 2021-08-27 confirmed. Year may be 2020: a Nektar 10-K of 2020-02-28 names ATTAIN; text not retrievable."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Sapra 2008 abstract carries the quote up to 'more efficacious'. NCT01036113 is terminated ('Program suspended and divested'), no results posted; PubMed holds no report. A congress abstract was not searched."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Retrodiction rule applied as written; Perez 2004 DOI resolves (PMID 15254052), its quote found in the abstract. The quote shows model activity only, and the track's latest status rests on a non-member drug."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Zander 2012 (PMID 23028879, epub 2012-09-17) abstract carries the quote. No trial in BRCA1-mutated or ABCG2-positive patients found for this member; not_measured holds."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Hoch 2014 full text read; opener untested holds. The note is wrong that rat and dog toxicology is not public: the EMA refusal assessment report gives it, with diarrhoea in dogs."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Awada 2013 abstract carries the quote; Hoch 2014 statement read in full text. A retrodiction that failed to reproduce known diarrhoea is contra under the rules. The dog toxicology did show diarrhoea, on a track the draft lacks."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "EMA refusal report (PDF created 2018-01-31) re-read: quote is in the Phase 1 design text; study numbers LS-2005-004 to -038 and Phase 1 start December 2006 support the 2005 proxy. Opener untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Sy 2016 full text (PMC5225190, epub 2016-11-30) carries the quote. Dog data public after Jameson 2012 and BEACON 2015, so retro. The margin was not public before the trials; partial is right. Earlier congress abstracts not searched (web search exhausted).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "EMA report lists study LS-2013-015 in MX-1. Opener untested holds. 'unpublished' is doubtful: a November 2014 congress abstract of the rucaparib combination exists (doi 10.1016/s0959-8049(14)70159-5), text unread.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating: a year later than the earliest public date (congress abstract).",
+   "note": "Quote and '50 mg/kg being curative' confirmed; contra holds as a retrodiction that did not reproduce BEACON. Year unverified: if the November 2014 abstract (doi 10.1016/s0959-8049(14)70159-5) reports MX-1, the comparison was public in 2015, not 2018.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "EMA non-clinical introduction carries the quote; 2005 study numbers confirmed. Opener untested holds; the findings were first public in 2016 (dog neutropenia) and 2018.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "EMA report read: dog diarrhoea 2-3 days after each dose and 'small margins' confirmed. Sy 2016 full text reports no dog diarrhoea, so 2018 stands. Retro is right. The 66% figure's population was not checked.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote confirmed. Opener untested holds. Year may be early: Sy 2018 (PMID 29564497) fits UGT1A1*28 in 83 Phase 1 patients, so genotyping may date from the Phase 1 start (December 2006); not verified.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Table 53 read. Same holds; not a retrodiction. Note is wrong on numbers: 21% vs 14% is the 145 mg/m2 subset (28 homozygous of 298); in all 437, severe diarrhoea 36% vs 21%, odds ratio 2.15 (1.09-4.24).",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "EMA CHMP refusal assessment report for Onzeald (EMA/795015/2017, adopted 2017-11-09, published 2018; tier 2): https://www.ema.europa.eu/en/documents/assessment-report/onzeald-epar-refusal-public-assessment-report_en.pdf . It carries the rat and dog toxicology the draft calls unpublished: diarrhoea in dogs 2-3 days after each dose, target organs bone marrow, lymphoid organs and gastrointestinal tract, a dog SN38 Cmax-neutropenia relation, and 'small margins to human clinical exposure'. This is the safety and dose-margin system the class relied on and it has no track.",
+  "MX-1 breast xenograft dosed with etirinotecan pegol (alone and with rucaparib, study LS-2013-015), listed with MCF-7 and MDA-MB-231Br-Luc in the same EMA report: a model and drug pair with no track. The report also sets model_filed for the three breast models.",
+  "The same EMA report is a regulator's statement on the models: 'the predictivity of the models used for human drug distribution and clinical efficacy has not been substantiated', and 'There are no data about accumulation or retention of etirinotecan pegol in patients'. Usable as a tier 2 source on the MCF-7 and MDA-MB-231Br tracks.",
+  "ATTAIN's first public result is probably earlier than the registry posting of 2021-08-27: EDGAR full-text search returns Nektar's 10-K filed 2020-02-28 (accession 0000906709-20-000004) and 10-Q filed 2020-05-08 for 'ATTAIN' with 'etirinotecan'. sec.gov refused the download, so the wording is unread and the year (2020 or 2021) is unverified.",
+  "Not searched, web search budget exhausted: congress abstracts of the etirinotecan pegol animal data before 2014 (they would turn the dose and safety retrodictions into prospective entries), a congress report of the MDA-MB-231Br model before 2015 (the EMA report says it was run before the BEACON analysis plan was final), a congress abstract of firtecan pegol's breast Phase 2 (NCT01036113), and BEACON's topline release earlier in 2015.",
+  "Congress abstract of the etirinotecan pegol plus rucaparib study, not cited by the draft: Hoch and Charych, 'Combining the long-acting topoisomerase 1-inhibitor etirinotecan pegol with the PARP inhibitor rucaparib to provide anti-tumor synergy without increased toxicity', Eur J Cancer 2014;50(Suppl 6):16-17, abstract 33, doi 10.1016/s0959-8049(14)70159-5 (November 2014). Likely study LS-2013-015 in MX-1; the abstract text could not be opened, so the model is unconfirmed. If it is MX-1, the etirinotecan pegol MX-1 track was public before BEACON and its 2018 entry dates to 2015. Still unverified after this pass, web search budget exhausted: ATTAIN's first public date (2020 or 2021) and congress abstracts of the dog toxicology and of toxicity by UGT1A1 genotype."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A mouse dose chosen so plasma drug levels equal the trough already measured in patients (Adkins 2015): is that a retrodiction that reproduced the human data (retro), or no dose prediction at all (untested)?",
+  "A retrodiction scored against a non-member drug's patient result (irinotecan 2004) on a member's track whose own breast trial is unreported, both dated 2008: does retro or untested (unsettled) set the track's latest status, and which entry comes last?",
+  "A xenograft compared the drug with vehicle and irinotecan; the Phase 3 tested superiority over active chemotherapy. A brain-metastasis model used untreated growing lesions; the Phase 3 enrolled stable, locally treated ones. The trial papers do not blame these differences. Contra, or untested?",
+  "Toxicology first public in a regulator's refusal report after the trials (EMA 2018): is its track dated at that report and scored retro, and does it replace 'unpublished' on the earlier opener?",
+  "Two systems spoke on tolerability for one drug: efficacy-study mice called 'well tolerated' (contra against patient diarrhoea) and dog toxicology that showed diarrhoea. They are separate tracks; which one sets the safety cell?"
+ ]
+}

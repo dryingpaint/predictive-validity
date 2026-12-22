@@ -1,0 +1,184 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/hyperlipidemia-hsd11b1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "DOI resolves to Hermanowski-Vosatka 2005 (PMID 16103409, J Exp Med 15 Aug 2005); quote verbatim in abstract. Non-member tool compound, no human readout then: untested opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF retrodiction: for engagement a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; reproduced = retro. CHECKER_BRIEF 3: 'same target (member or not)'.",
+   "note": "Li 2018 full text read (PMC6295842): quote verbatim; it reports no human PD. But the mouse result was first public Nov 2018, after the non-member human enzyme-inhibition data the draft itself names (not re-opened by me), so it is a retrodiction. If kept untested, the first-fitting reason is not_measured.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "DRAFTER_BRIEF retrodiction rule and CHECKER_BRIEF 3: for engagement any drug's earlier patient result on the target counts. Mouse data public 2018, after Heise 2014; draft set to retro, low confidence. Open: do-not-widen against this rule."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same source and quote as engagement 1, verbatim in abstract. Full text not read, so absence of a human dose or margin for compound 544 rests on the abstract; no_prediction is plausible."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2018,
+   "proposed_untested_reason": "unsettled",
+   "proposed_retrodiction": true,
+   "rule": "DRAFTER_BRIEF dose table row 1 applies only when the model stated no exposure, occupancy or regimen target nor a margin; retrodiction: for dose the same drug's own earlier patient result makes the model one; rule 5 untested_reason.",
+   "evidence": [
+    "Li 2018 full text: 'predicted human plasma concentrations that will lead to 50% and 90% inhibition in adipose (EC50 and EC90) are 16 and 146 nM'",
+    "Li 2018 full text: 'doses of 1 to 21 mg QD may be sufficient to maintain the target exposures at steady state for a 70 kg human subject'",
+    "Li 2018 full text: 'Human dose projections were based on preclinical data from PK studies with 2 in DIO mice.'",
+    "Li 2018 full text: 'Single dose toxicology studies in mice and cynomolgus monkeys at oral doses up to 100 mg/kg were well tolerated'",
+    "Human PK public first: Cheng 2017 (epub 2017-10-04; 10 mg single dose, Cmax 62 ng/mL in CYP2C19 EM, 76 in PM) and Gong 2018 DMD (epub 2018-01-08).",
+    "Follow-up check (CHECKER_BRIEF / models), settling retro versus contra: Target reached, so retro, not contra. The target is a 24 h trough and Gong tabulates none (Fig. 2 only), so the averages bound it from above: 0.5 mg sits just under the EC50 target (average 15.1 nM, trough lower), 2 mg is 4 times over it, 12 mg is 4 times over the EC90 target on average and clears it at trough on any profile consistent with Cmax 276 and AUC 4608; 5 mg probably clears it (average 1.6 times the target). So the projected range 1 to 21 mg and the phase 2 arms 2, 10, 20 mg reached the stated exposures. Partial because the projection's PK was wrong in the over-dosing direction (half-life twice as long, accumulation 1.5 to 10 times higher), overstating the EC90 dose about 2- to 4-fold. Not untested: the model stated a target, and the comparison is a unit conversion and AUC/tau, not a target the drafter invented. Low confidence: no trough table, healthy volunteers, no patient PK public.",
+    "Li 2018: target 16 nM (EC50) to 146 nM (EC90) at 24 h at steady state, 1 to 21 mg QD, projected half-life 32 h, accumulation ~2. At MW 327.8 (C18H18ClN3O) the targets are 5.2 and 47.9 ng/mL.",
+    "Gong 2018 DMD Table 2, day 14, mean Cmax ng/mL and AUC(TAU) ng.h/mL: 0.5 mg 6.81, 119; 2 mg 34.2, 555; 5 mg 114, 1847; 12 mg 276, 4608; 25 mg 405, 5854.",
+    "Recomputed AUC(TAU)/24: 0.5 mg 4.96 ng/mL = 15.1 nM; 2 mg 23.1 = 70.5 nM; 5 mg 77.0 = 234.8 nM; 12 mg 192 = 585.7 nM; 25 mg 243.9 = 744.1 nM. Cmax: 20.8, 104, 348, 842, 1235 nM. The models drafter's 15 and 235 nM are right.",
+    "Gong 2018 DMD: half-life 65-68 h at 2-12 mg on day 14; accumulation index 21.3, 7.3, 4.8, 3.0 at 2, 5, 12, 25 mg; 'the half-life was noted to be longer than predicted'."
+   ],
+   "note": "Quote verbatim, but the premise is wrong: Li 2018's body states a human target (EC50/EC90 16 and 146 nM at 24 h; 1 to 21 mg QD; half-life 32 h) from DIO-mouse PK, and 100 mg/kg single doses tolerated. no_prediction fails. Public after the drug's own human PK, so a retrodiction; retro vs contra needs Gong 2018 DMD troughs (403, not read).",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Dose table, target reached; retrodiction rule. Gong 2018 day-14 AUC/24: 15.1, 70.5, 234.8 nM at 0.5, 2, 5 mg against Li 2018's 16-146 nM for 1-21 mg. Published after own human PK; dose overstated 2-4 fold: retro, partial, low confidence."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "DOI resolves to Gong 2018 BJCP (PMID 29469197, epub 10 Apr 2018); quote verbatim in abstract and full text read (PMC5980543). Opener is fine; comparison_stated true on an opener with no comparison is odd but changes nothing."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read: built and verified on healthy-volunteer PK from three studies, acceptance within 2-fold, predicted/observed CL/F 0.88-1.15; Japanese CYP2C19 abundance was fitted and 2 mg day-1 exposure over-predicted. retro stands; magnitude can be within_2x and confidence raised. DDI and UGT1A4 simulations never compared."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Hermanowski-Vosatka abstract; lipid lowering in DIO and ApoE-knockout mice with a non-member compound, before any patient result. Untested opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ClinicalTrials.gov API read 2026-12-17: NCT01112423 COMPLETED, n=60, phase 2, primary 'Lowering of LDL-C', first posted 2010-04-28, completed 2010-12, hasResults false, no references. PubMed (9 hits on both codes) holds no patient trial report. Non-reporting confirmed; press releases not searchable in this run."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ClinicalTrials.gov API: NCT01058083 COMPLETED, n=81, four BMS-770767 arms vs placebo, primary 'Lowering of LDL-C', first posted 2010-01-28, completed 2011-03, hasResults false, no references. PubMed has only the 2016 radiosynthesis paper for BMS-770767. Non-reporting confirmed; untested/unsettled stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "DOI resolves to Kotelevtsev 1997 (PMID 9405715, PNAS 23 Dec 1997); quote verbatim in abstract. Adrenal hyperplasia and raised corticosterone secretion is a checkable HPA prediction; untested opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gong 2018 DMD (PMID 29311135, epub 8 Jan 2018): quote verbatim in abstract; full text refused (403). Both trials list an HPA axis marker as secondary and posted nothing, so untested/unsettled stands. The judgement's claim that BMS toxicology is unpublished is wrong: see missing."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2018 full text (archived PMC6295842): quote verbatim. A tolerated single dose above the efficacy ED50s is a stated margin; opener untested in 2018 stands. prediction_level class is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gong 2018 DMD read (Wayback PDF): quote verbatim; Table 1 single-dose Cmax 84.7 ng/mL (258 nM) at 12 mg, 990 at 100 mg, above the 146 nM target, tolerated. Retro stands if healthy-volunteer tolerability counts (open rule question 2). Troughs are not tabulated.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2018 full text: quote verbatim; 'well tolerated' is a scored safety prediction of the model. Opener untested in 2018 stands; mouse and monkey as one system is acceptable.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gong 2018 DMD full text: quote verbatim; 'no deaths, severe AEs, or AEs resulting in discontinuation' after single doses to 100 mg. Published after the drug's own human data, so retro not same. Under a patients-only reading of safety it is untested/unsettled (open rule question 2).",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "BMS-823778 animal tolerability track (safety, and the toxic half of dose): Li 2018 full text (https://doi.org/10.1021/acsmedchemlett.8b00307, PMC6295842) states 'Single dose toxicology studies in mice and cynomolgus monkeys at oral doses up to 100 mg/kg were well tolerated' except mild emesis in monkeys, a scored safety prediction under the brief. Human side: healthy volunteers 'safe and well tolerated' (Gong 2018 DMD, https://doi.org/10.1124/dmd.117.078824; Cheng 2017, https://doi.org/10.1111/bcp.13421, vomiting in three subjects attributed to the nasoduodenal tube). The draft says no animal tolerability prediction is public.",
+  "BMS-823778 human dose projection from the DIO mouse (dose): Li 2018 full text gives a trough target of 16 nM (EC50) to 146 nM (EC90) and 1 to 21 mg QD with a projected 32 h half-life; the phase 2 arms were 2, 10 and 20 mg. Steady-state troughs are in Gong 2018 DMD (https://doi.org/10.1124/dmd.117.078824), which I could not open; reading it would settle retro or contra.",
+  "Cynomolgus monkey acute pharmacodynamic model for BMS-823778 (plasma corticosterone after a dehydrocorticosterone challenge, ED50 0.6 mg/kg; Li 2018) is a second system with no track; the draft folds its ED50 into a dio-mouse entry's quote. It would be untested (no human PD public).",
+  "An and Katz 2023 (https://doi.org/10.1002/jcph.2185, abstract only) review target-mediated drug disposition of BMS-823778 in first-in-human studies: a PK-inferred sign of target binding in people, not the model's readout, so it scores nothing, but it is the one human target-binding source for a member and is not cited.",
+  "Not searched: sponsor press releases, SEC filings and pipeline updates for either trial (WebSearch budget exhausted, fc.py barred). Non-reporting rests on the registry records and PubMed only; Europe PMC full-text search was refused."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement, do-not-widen against the target-level retrodiction rule: a member's model result is first public after non-member drugs of the same target and action showed the readout in people, and no member has a human readout. Is the track retro (retrodiction rule, 'a member drug or any other drug') or untested (only member drugs score)?",
+  "Safety: when the tile's own patient trials are unreported, does healthy-volunteer tolerability of the member drug count as the patient result, both for scoring an animal 'well tolerated' statement and for making a later-published animal statement a retrodiction? The brief says healthy volunteers count for engagement and dose PK and is silent for safety.",
+  "Dose: is a PBPK model that states no exposure, occupancy or regimen target but reproduces observed PK scorable in the dose cell as retro, or does it state no dose prediction (untested, no_prediction)?"
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/type-2-diabetes-mellitus-ffar1-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Negoro 2010 read in full on PMC (PMC4007909), online 18 Jun 2010. Quote is in the abstract. Only Wistar fatty rats appear here (0.3-3 mg/kg, MED 1 mg/kg); N-STZ-1.5 and ZDF come from Tsujihata 2011."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Araki abstract verbatim; insulin AUC rise is there. Crossref: online 22 Dec 2011, print Mar 2012. Not checked: whether patient insulin data were at ADA 2010/2011, which could only move the year earlier."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Negoro full text states no human dose or exposure target, only that 9a 'could be a potent insulinotropic drug in patients'. Tsujihata full text is paywalled (HTTP 403), so its half stays abstract-level."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Negoro full text: single oral 0.3-3 mg/kg reduced glucose excursion in Wistar fatty rat OGTT. Opener untested at 2010 stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, including a congress abstract or sponsor press release, even when a later paper is the source of the status.",
+   "note": "Same Phase 2 trial (NCT01007097) was released by Takeda at ADA on 28 Jun 2011: every dose cut HbA1c at week 12 vs placebo. Keep Burant as src, year 2011; cite Negoro 2010 as model side, since Tsujihata postdates it.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 dating: Takeda's 28 June 2011 release gave the Phase 2 HbA1c primary result, so year 2011. Prospective: Negoro 2010 rat data predate it; model_src changed to Negoro. Burant stays src. Release read."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Tsujihata abstract verbatim, online 13 Jul 2011. Opener stays untested. Its judgement is untrue as written: a fasiglifam patient hypoglycaemia result was public on 28 Jun 2011 (Takeda ADA release), not first in Dec 2011.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Opener stays untested at 2011. Its later entries are retro, so untested_reason not_measured set; judgement rewritten to name the 28 June 2011 patient result."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2011,
+   "rule": "Retrodiction: for dose and safety the same drug's own patient result, public earlier, makes the model a retrodiction; post-dating alone makes it one; a retrodiction that reproduced the human data is retro, never same.",
+   "note": "Takeda's 28 Jun 2011 ADA release gave Phase 2 hypoglycaemia of 2.3% on TAK-875, 15 days before the normal-rat data went online (13 Jul 2011). Negoro 2010 full text has no normal-rat data; no earlier congress abstract found.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: post-dating alone decides. The rat data went online 13 July 2011, after the same drug's patient hypoglycaemia result of 28 June 2011 (release read). Reproduced it, so retro, never same. Year 2011."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2012,
+   "rule": "Retrodiction: for dose and safety the same drug's own patient result, public earlier, makes the model a retrodiction; a retrodiction that reproduced the human data is retro, never same.",
+   "note": "Leifke abstract verbatim, online 6 Jun 2012; comparison is stated, though only as 'preclinical data'. Follows entry 2: if the normal-rat track is a retrodiction this is retro with strengthens true. Year stands.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Follows safety 2: the track's rat data were first public after the patient hypoglycaemia result, so a later agreeing comparison is retro with strengthens true. Year 2012 stands."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wolenski full text (PMC5414857): 9-month dog quote verbatim, 'data not shown'. NCT00949091 start Jan 2009 confirmed. The rat and dog studies Wolenski reports in detail are 2-week mechanistic studies, not the filed toxicology.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: are the 2-week mechanistic rat and dog studies and the filed 6- and 9-month toxicology ('data not shown') one model_id, and can the 2009 opener rest on data not shown? Kept as drafted, low confidence."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text: quote verbatim; 40- to 100-fold exposure verified. Takeda release opened: dated 26 Dec 2013. NCT01609582 results posted 2015-08-21 (NCT01647542 was 2015-08-19). Retro/partial is defensible; contra is the alternative. Li 2015 put rat liver data public earlier.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: a retrodiction that reproduced part of the patient result is retro with source_calls_it partial. Dogs showed liver injury, at 40-100 times patient exposure. Drafter's status kept."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yashiro abstract verbatim; online 21 Nov 2011. Opener stays untested, but its note is untrue: Araki's patient insulin result was online about 3 Nov 2011. If entry 4 becomes retro it needs untested_reason not_measured.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Opener stays untested at 2011. Entry 4 is retro, so untested_reason not_measured set; note rewritten, since Araki's patient insulin result was online first."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2011,
+   "rule": "Retrodiction: for engagement and efficacy a model result first public after a patient result for the same target and action is a retrodiction; one that reproduced the human data is retro, never same.",
+   "note": "Araki abstract verbatim. Crossref DOI created 3 Nov 2011 and PubMed entry 5 Nov 2011 (accepted article), before Yashiro went online 21 Nov 2011; Phase 2 result public 28 Jun 2011. Year stands. Earlier congress showing of islets not searched.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: the islet paper (Crossref 22 Nov 2011) was first public after Araki's patient insulin result (DOI created 3 Nov 2011). Post-dating alone decides; reproduced it, so retro. Year 2011."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nagasumi abstract verbatim; in PubMed 30 Apr 2009, print May 2009. Takeda's own mice; opener untested at 2009 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Araki abstract verbatim; insulin AUC rise is there. Mice predate it, so prospective; same in direction as a pairing. Araki was online as an accepted article about 3 Nov 2011; year 2011 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Vettor abstract verbatim; online 26 Jun 2008. Insulinogenic index lower in 11 carriers; opener untested stands. Replication of the variant's effect not checked.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Araki abstract verbatim. Carriers predate it; same in direction as a mirror-image pairing of loss of function with an agonist. Year 2011 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nagasumi abstract verbatim, including the stated prediction that pharmacological activation would help type 2 diabetes. Opener untested at 2009 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Burant abstract verbatim; HbA1c primary endpoint. Takeda release opened: dated 28 Jun 2011, all doses cut HbA1c at week 12 versus placebo, so year 2011 stands. Burant online 27 Feb 2012.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Steneberg abstract verbatim; print Apr 2005. Full text refused (HTTP 403). A later review says the authors proposed antagonists for obesity-associated diabetes; that statement was not read in the paper itself.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Burant abstract verbatim; release of 28 Jun 2011 opened, year stands. Contra rests on the direction the abstract gives (overexpression causes diabetes) and on a secondary report that the authors proposed antagonists. See rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: no agonist was dosed and the abstract states no drug prediction. Is the direction the genetics implied a checkable prediction (contra), or is the track untested with no_prediction? Drafter's contra kept."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yashiro abstract verbatim; the low-hypoglycaemia prediction is in the abstract's last sentence. Online 21 Nov 2011. Untested with not_measured as opener of a retro-only track stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Burant abstract verbatim (2% vs 3% placebo). Takeda release opened: 28 Jun 2011, hypoglycaemia 2.3% on TAK-875, 3.3% placebo, five months before the islet paper. Retro and year 2011 stand.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Li abstract verbatim; online 14 Aug 2015, after the Dec 2013 stop. Opener of a retro-only track; not_measured stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Li abstract verbatim; it names the Phase 3 termination for liver safety. Rat bile acids and bilirubin rose after 100 mg/kg IV. Retro with partial is defensible; exposure multiple not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Otieno abstract verbatim. Crossref: online 16 Feb 2017, print 1 Jun 2018, so year 2017 stands. Opener not_measured stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Otieno abstract verbatim (covalent binding 2.0 mg/day against a 1 mg/day threshold); the abstract names the withdrawal for liver injury. Retro stands. Full text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Longo read in full (PMC6358270); quote verbatim. Crossref: online 5 Oct 2018, print Feb 2019; year 2018 stands. Opener not_measured stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Longo full text: 6.5% simulated against 4.0% at 200 mg (unpublished data), 'mildly overpredicts'; Hy's Law 5.3% predicted against 3 cases in 9139. Retro, over_predicted and within_2x stand.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Urano abstract verbatim; online 20 Sep 2018. Opener not_measured stands. Mouse dose not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Urano abstract verbatim; it names the Phase 3 termination and reports acute liver injury in mice with TAK-875 only. Retro stands; dose and exposure multiple not read, so direction only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kim read in full (PMC6254646); quote verbatim. In PubMed 12 Feb 2018, print Nov 2018; year stands. Opener not_measured stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kim full text: quote verbatim. Authors set toxic HepG2 levels (above 50 to about 100 micromolar) against a patient Cmax of 5-10 micromolar and call the margin small. Retro stands; source_calls_it partial would also fit.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 18,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ackerson abstract verbatim; online 8 May 2019. Opener not_measured stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 19,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ackerson abstract verbatim; moderate cytotoxicity, glutathione and mitochondrial arms negative, set against 'DILI reported for TAK875'. Retro with partial stands. Concentrations against patient exposure not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 20,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mosedale read in full (PMC8936092); quote verbatim. Online 18 Aug 2021. Dose is about 15 times the human-equivalent 200 mg and about 10 times clinical Cmax. Opener not_measured stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 21,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mosedale full text: no overt liver injury, 'as expected' after one dose; pathways and mapped genes set against the trial GWAS (Koido 2020, not read). Retro partial kept; contra is the alternative. See rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: a retrodiction with no liver injury after one dose, as its authors expected, whose gene pathways agree with patient findings. Retro with partial, or contra for not reproducing the injury? Drafter's retro kept."
+  },
+  {
+   "cell": "safety",
+   "index": 22,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "adjudicated_status": "retro",
+   "note": "Appended by the adjudicator from `missing`. Kogame abstract read on PubMed (PMID 30765394, online 14 Feb 2019); quote verbatim. Dog liver toxicity set beside the Phase 3 termination; absent in rats. Retro, strengthens, partial.",
+   "adjudication_note": "Owed entry: a second retrodiction on the repeat-dose toxicology track, published 2019 after the 2013 stop; consecutive retro needs strengthens true."
+  }
+ ],
+ "missing": [
+  "Efficacy/safety dating source the draft did not open: Takeda press release of 28 June 2011 (ADA 71st Scientific Sessions late-breaker) reporting the 12-week Phase 2 trial NCT01007097: HbA1c reduction at every dose vs placebo and hypoglycaemia 2.3% on TAK-875. https://www.takeda.com/en-us/newsroom/news-releases/2011/late-breaking-data-presented-at-the-american-diabetes-association-71st-annual-scientific-sessions-evaluate-the-safety-and-tolerability-of-tak-875-takedas-investigational-compound-for-the-treatment-of-type-2-diabetes/",
+  "Isolated human and rat islets (ex vivo), fasiglifam: glucose-dependent insulin secretion and no effect on glucagon, with a stated low-hypoglycaemia prediction. Yashiro 2012, J Pharmacol Exp Ther, online 21 Nov 2011, doi:10.1124/jpet.111.187708 (abstract read). No track; engagement (and a safety retrodiction, being after June 2011).",
+  "Rat in vivo plus sandwich-cultured rat hepatocytes and transporter assays, fasiglifam liver injury: IV 100 mg/kg raised serum bile acids 3-4x and bilirubin 1.5-2.6x in rats. Li 2015, Drug Metab Dispos, online 14 Aug 2015, doi:10.1124/dmd.115.064121 (abstract read). A liver-injury retrodiction public two years before Wolenski 2017; no track.",
+  "In-vitro liver hazard panel (hepatocyte covalent binding, transporter and mitochondrial inhibition) plus rat 1000 mg/kg/day, fasiglifam: Otieno 2018, Toxicol Sci, doi:10.1093/toxsci/kfx040 (abstract read). Named in a confidence_note only; a separate retrodiction system with no track.",
+  "In-silico quantitative systems toxicology (DILIsym), fasiglifam: 16/245 (6.5%) simulated T2D patients had ALT elevations, 'an incidence similar to that observed with 200 mg daily dosing in clinical trials'. Longo 2019, Toxicol Sci, doi:10.1093/toxsci/kfy253 (abstract read). Retrodiction with a stated comparison; no track.",
+  "Dog repeat-dose toxicology follow-up: Kogame 2019, Drug Metab Dispos, doi:10.1124/dmd.118.084889 (abstract read) says the liver finding came from repeat-dose dog toxicology and was absent in rats. Same system as fasiglifam-rat-dog-repeat-dose-tox; a later strengthening entry, cited only in a confidence_note.",
+  "Later mouse liver-injury models, all retrodictions, not read beyond title: Urano 2018 (doi:10.1016/j.cbi.2018.09.011, acute liver injury in mice), Mosedale 2021 (doi:10.1016/j.tox.2021.152902, Collaborative Cross mice), Ackerson 2019 (doi:10.1002/jbt.22345), Kim 2018 (doi:10.4062/biomolther.2017.225, HepG2).",
+  "Target-level mouse genetics (drug 'class'): beta-cell hGPR40 transgenic mice had better glucose tolerance and insulin secretion, Nagasumi 2009, doi:10.2337/db08-1233 (abstract read; Takeda); GPR40 knockout mice, Steneberg 2005 doi:10.1016/j.cmet.2005.03.007 and Latour 2007 doi:10.2337/db06-1532 (titles only), which disagreed on whether agonism or antagonism would help. No track. ADJUDICATOR: Latour 2007 and Ogawa 2005 abstracts read; neither states a drug prediction or a comparison with patients, and a new track is a drafting call, so no entry appended.",
+  "Human FFAR1 genetics (human_genetic, drug 'class'), titles only, not read: Vettor 2008 doi:10.1210/jc.2007-2680 (loss-of-function variant and insulin secretion); Ogawa 2005 doi:10.1016/j.metabol.2004.09.008 (Arg211His). Whether either was compared with the agonist's patient result is unchecked. ADJUDICATOR: Latour 2007 and Ogawa 2005 abstracts read; neither states a drug prediction or a comparison with patients, and a new track is a drafting call, so no entry appended.",
+  "Patient-side liver source worth citing beside Menon 2018: Marcinak 2018, Drug Saf, doi:10.1007/s40264-018-0642-6, the sponsor's review of liver safety across the global trials (not read). Registry: Kaku 2013 is JapicCTI-090972 (from its PMC full text, PMC3554318); 9 terminated Phase 3 trials posted results 2015-2016, earliest NCT01647542 on 2015-08-19.",
+  "JTT-851: NCT01699737 completed, no results posted; Europe PMC title search returns nothing. Agreed that it has no track.",
+  "Still owed after the models merge: Kogame 2019 (doi:10.1124/dmd.118.084889) as a 2019 retro, strengthens entry on fasiglifam-rat-dog-repeat-dose-tox. No entry for it is in the draft. ADJUDICATOR: appended as safety entry 22 (abstract read).",
+  "Patient-side source for the Collaborative Cross track, not read: Koido 2020, the genome-wide association analysis of fasiglifam trial patients that Mosedale 2021 compares its mapped genes with. Doerfler 2021, cited by Mosedale among mechanistic studies of this liver injury, was not identified or read; it may be a further retrodiction system. ADJUDICATOR: Koido 2020 is doi:10.1038/s41591-020-1023-0 (abstract read: a polygenic risk score predicted liver injury in fasiglifam-treated patients); Doerfler 2021 is PMID 33521051, metabolomics in GPR40 agonist-treated animals (title only). Neither appended.",
+  "Dating source for the islet engagement track: Araki's patient insulin result was online as an accepted article about 3 Nov 2011 (Crossref DOI created 2011-11-03; PubMed entry 2011-11-05), before Yashiro (online 21 Nov 2011). The draft dates Araki only by its 22 Dec 2011 version."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Safety, normal-rat hypoglycaemia track: the rat paper went online 13 Jul 2011, 15 days after Takeda's 28 Jun 2011 release of the Phase 2 hypoglycaemia rate. The rules say post-dating alone makes a retrodiction, so entries 2-3 are proposed retro; the rat experiments plainly predate the trial and an earlier congress abstract of them may exist but was not found. Does a gap of days, with the experiments clearly run first, still make it retro?",
+  "Safety, same track: a healthy-volunteer study (Naik, online 24 May 2011) already reported no excess low glucose. The safety retrodiction rule says 'patient result'; does a healthy-volunteer result of the same drug count?",
+  "Safety, liver track: animals showed liver injury only at 40-100 times patient exposure and the authors leave human relevance open. Is that retro with source_calls_it partial (reproduced part), or contra (did not reproduce injury at clinical exposure)?",
+  "Safety, liver track: Wolenski's detailed data are 2-week mechanistic studies run for the investigation; the filed 6- and 9-month toxicology is 'data not shown'. Are these one model_id, and can the 2009 opener rest on data not shown?",
+  "Efficacy: once dated to June 2011 by the ADA release, the paired model_src (Tsujihata, 13 Jul 2011) postdates the patient result while the track's opener (Negoro 2010) predates it. Is the entry prospective on the strength of the opener, with model_src changed to Negoro?",
+  "Efficacy, Steneberg mice: no agonist was dosed; the prediction is the direction the genetics implied (overexpression gave diabetes, knockout protected), and a later review says the authors proposed antagonists. Is that a checkable prediction scored contra, or untested with no_prediction?",
+  "Safety, Collaborative Cross mice: a retrodiction that showed no liver injury (expected by its authors after one dose) but whose gene pathways and mapped genes agree with patient findings. Retro with partial, or contra for not reproducing the injury?",
+  "Engagement, islets: the islet paper went online 18 days after the patient insulin result (and five months after the Phase 2 release); the experiments were plainly run earlier. Same question as the normal-rat safety track: does a gap of days still make it retro?"
+ ],
+ "lint_after_models": [
+  "type-2-diabetes-mellitus-ffar1-agonists | safety | entry 1: latest entry of its track is untested without untested_reason",
+  "type-2-diabetes-mellitus-ffar1-agonists | engagement | entry 3: latest entry of its track is untested without untested_reason (appears only once the models check proposes retro for engagement 4; the draft itself is unchanged)"
+ ]
+}

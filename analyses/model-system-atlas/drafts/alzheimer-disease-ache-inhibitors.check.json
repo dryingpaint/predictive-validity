@@ -1,0 +1,111 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/alzheimer-disease-ache-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested, unpublished)",
+   "note": "Xiao 2017 full text (OUP, read through a fetch tool) has the sentence; it cites Giacobini 2001, a review, while the 2007 and 2009 theses back a human BuChE:AChE ratio of 0.1. No patient cholinesterase readout. Untested holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested, not_measured); retrodiction rule left open, see rule question 1",
+   "note": "Quote verbatim in the PubMed abstract (PMID 28157092). Both AD-35 registry records list no cholinesterase outcome and no results; no Phase 1 record found. Draft scores the same paper retro in efficacy but not here."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dose table row 1 (no stated target or margin: untested)",
+   "note": "Xiao 2017 gives no rationale for 1, 2, 4 mg TID beyond finding the Phase 3 dose. Healthy-volunteer PK exists (PMID 19395215, 22975501) but no model stated a target to compare it with."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dose table row 1 (no stated target or margin: untested)",
+   "note": "Abstract states no exposure target or margin. Registry confirms 30 and 60 mg arms; no human PK public. Full text (rat doses) refused by the publisher, so no_prediction rests on the abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested, unpublished); rule 3 (no quotable model prediction)",
+   "note": "ADAS-cog quote verbatim in abstract; ADAS-cog is the registered primary. NCT01569516 first posted 2012-04-03, no results; epub 17 April 2017. NCT03283059 status unknown, no results or paper found. No public efficacy model."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested, unsettled)",
+   "note": "NCT03625401 (2018-08-10) and NCT03790982 (2019-01-02): status unknown, no results; none found by web search. NCT03790982 lists ADAS-Cog 11 and ADCS-CGIC as co-primaries, which the note omits."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction rule (efficacy: a model first public after any drug's patient result on the target; reproduced = retro)",
+   "note": "Rogers 1998 (PMID 9443470) resolves and reports ADAS-cog improved on donepezil. Patient source sits only in confidence_note; src and model_src are both the rat paper. Whether donepezil rescued memory in these rats is unread."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested, unpublished)",
+   "note": "Both halves of the stitched quote are in the Xiao 2017 introduction with words elided between them. No animal toxicology is cited. Patient side holds: no clinically relevant laboratory changes; Phase 1 (Liang 2010) no hepatotoxicity."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (untested, unpublished)",
+   "note": "DSMB sentence verbatim in the NCT03625401 record; tier 3 correct. No toxicology, Phase 1 record or safety results found for AD-35. The 2018 opening year is a proxy and could be earlier if a Phase 1 predates it."
+  }
+ ],
+ "missing": [
+  "Octohydroaminoacridine Phase 1 tolerance in healthy volunteers, cited by Xiao 2017 as ref 13 (Liang Y et al., Chin J Clin Pharmacol 2010;26:896-8: no clinically significant adverse events or hepatotoxicity). Not in the draft's safety entry; patient-side only, changes no status.",
+  "Xiao 2017 states a human BuChE:AChE binding ratio of 0.1 at a clinical dose, cited to two Jilin University master's theses (Yang 2007, Han 2009). A human engagement figure that is unpublished; the draft's engagement note says no trial reported cholinesterase inhibition in dosed people without mentioning it.",
+  "Li 2017 ran donepezil as a comparator in the same Abeta25-35 rats (abstract: donepezil cut IL-1beta only). Its memory result is in the full text, which the publisher refused; it bears on whether the rat model reproduces the class's benefit (efficacy entry 3).",
+  "No missed model system with a public comparison was found: PubMed returns two papers for octohydroaminoacridine (the Phase 2 and a plasma assay) and one for AD-35; web searches in English and Chinese found no animal efficacy or toxicology paper for either drug, no AD-35 Phase 1 report, and no results for NCT03283059, NCT03625401 or NCT03790982.",
+  "Not searched: Chinese registry (chinadrugtrials.org.cn) and CDE records, CNKI/Wanfang. Europe PMC refused the queries. A Chinese-registry [14C] mass-balance study of octohydroaminoacridine in healthy men turned up in a web search and was not opened."
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "Engagement retrodiction from an enzyme assay: AD-35's in-vitro AChE inhibition was first public in 2017, after AChE inhibition by other drugs was shown in people. The retrodiction rule would make it a retrodiction scored retro, but no source pairs the assay with a human readout. Is an in-vitro inhibition assay scored retro against another drug's human enzyme inhibition, or left untested as drafted? The draft scores the same paper retro in efficacy and untested in engagement.",
+  "A retro entry against a non-member drug: efficacy entry 3 carries drug AD-35, but the patients compared took donepezil, which is outside the tile's member list. The retrodiction rule allows any drug on the target; the drug field is defined as the member drug whose patient result the entry compares. Which wins, and should src name the patient paper (here it is only in confidence_note)?",
+  "A retrodiction whose authors credit another mechanism: Li 2017 attributes AD-35's rat benefit to metal-Abeta and anti-inflammatory actions, with only moderate AChE inhibition, and reports donepezil as weaker on those readouts. Does the rat memory rescue count as reproducing the AChE class's clinical benefit (retro), or is it not a prediction for this mechanism (untested, no_prediction)?"
+ ]
+}

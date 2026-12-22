@@ -1,0 +1,265 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/anemia-due-to-chronic-disorder-anti-hamp-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "note": "DOI resolves to Schwoebel 2013 (Crossref). Abstract text not opened: PMC browser check, ASH 403, Europe PMC 503. Opener needs no comparison; 2011 proxy from NCT01372137 start (July 2011) checked."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "note": "ASH abstracts of 16 Nov 2012 read: serum iron rose in volunteers and after LPS. Monkey paper 2013, no earlier monkey abstract in Crossref, so retro holds. Quoted 2014 sentence not seen (abstract not retrievable)."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Sentence seen in the ASH 2012 abstract of the same study with 'NOX-H94' for 'lexaptepid'; the 2014 abstract was not retrievable. NCT01522794 dates and serum iron primary endpoint checked."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Press release of 29 May 2015 read. ERA-EDTA abstract FP660 (doi:10.1093/ndt/gfv182.08, online 21 May 2015) is a higher-tier record of the same data and should be the source; unread. EU register date not verified."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hohlbaum 2018 abstract read (Crossref). NCT02340572 start November 2014 checked. The ASH 2011 PRS-080 abstract holds mouse and rat data only, no monkey data."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Renders 2019 abstract read. Monkey data first found public in 2018, after lexaptepid (2012) and PRS-080 (Dec 2015, abstract read) human results, so retro by the target rule."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": null,
+   "note": "Schwoebel 2013 full text is in PMC (PMC3606066) but could not be opened; whether it states an exposure target or tolerated dose is unchecked. Boyce 2016 full text names no monkey-derived dose."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "note": "Opener. ASH 2012 abstract read: one 1.2 mg/kg dose after LPS. The quoted 2014 conclusion sentence was not seen (abstract not retrievable)."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF dose: a target scores on the track of the model system that stated it; CHECKER_BRIEF 3: dose `same` on a target the model system never stated",
+   "note": "Press release gives no mg/kg dose and no PK. The challenge study tested one dose and stated no patient regimen; Boyce 2016 says the volunteer study was run to identify the regimen. No stated target: untested, no_prediction.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "DRAFTER_BRIEF dose: a target scores on the track of the model that stated it. The challenge study tested one dose and stated no patient regimen; the sponsor carrying it forward is not a stated target. Untested, no_prediction."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF dose (Decision 16): a stated tolerability margin that held is scored; retrodiction for dose when the same drug's own patient result was public earlier",
+   "note": "Hohlbaum 2018 full text (PMC5843705, read through WebFetch) states a monkey NOAEL of 120 mg/kg i.v. every 48 h, 'well above' clinic doses. Humans reached 16 and 8 mg/kg without dose-limiting toxicity. Margin stated after 2015 human data: retro, margin_stated true.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Decision 16: Hohlbaum 2018 full text (re-read) states a monkey NOAEL of 120 mg/kg, published after PRS-080's 2015 human data and held: retro, 2018, margin_stated. Open: pharmacology or toxicology track, and whether it repeats the safety retro."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "note": "Opener. Schwoebel abstract text not retrievable; title and DOI confirmed in Crossref."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AACR abstract read: 5 of 12, primary endpoint Hb rise of at least 1 g/dL, no bar. BioCentury 14 Apr 2014 confirms year. Single-arm rule gives same. Meeting abstract coded tier 1; regimen stated differently across sources."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Hohlbaum 2018 abstract read; normal monkeys, iron readouts only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "SEC exhibit read: 12 patients, aim safety, Hb exploratory with separation only at 8 mg/kg. NCT03325621 primary outcome is adverse events. Untested, unsettled is right. EU register date not verified."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Boyce 2016 full text read: quote present, no toxicology or NOAEL given. Schwoebel 2013 full text (PMC3606066) could not be opened, so a 'well tolerated in monkeys' statement there cannot be excluded."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Renders quote present. Opener status stands, but the note is wrong: Hohlbaum 2018 full text publishes the 4-week monkey toxicology (NOAEL 120 mg/kg, hepatocyte haemosiderin without injury). Not unpublished."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF evidence rule 6: a paired comparison's year is the later of the two sides' earliest public dates",
+   "note": "Retro stands by the drug rule (human safety public 3 Dec 2015, abstract read). The monkey toxicology was public in Hohlbaum 2018, so both sides were public in 2018, not 2019; model source should be that paper.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Status agreed: retro by the drug rule. Rule 6 dates a pairing at the later side; the monkey toxicology was public in Hohlbaum 2018 (full text re-read), so the year is 2018 and model_src that paper."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASH 2011 abstract 687 read in full (Crossref, issued 18 Nov 2011): quote verbatim. Opener, untested. No human hepcidin-binder result was public before it, so not a retrodiction. PEG size dosed in mice unstated.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASH 2015 abstract 536 (3 Dec 2015) read in full: quote verbatim; free hepcidin also fell. Mouse result public Nov 2011, before the first human result on the target (lexaptepid, 16 Nov 2012): prospective, same, 2015. Class level right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sasu 2010 abstract read (Crossref; PubMed epub 6 Jan 2010, print 29 Apr 2010): quote verbatim. Opener for a sibling antibody, product_in_model false. Full text not opened (ASH and ScienceDirect 403).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASH 2012 abstract 2342 (16 Nov 2012) read in full: quote verbatim. Mouse public January 2010, before any human hepcidin-binder result: prospective, same, 2012. Mouse serum iron numbers not seen (abstract only); direction only is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASH 2011 abstract read in full: quote verbatim; mouse doses and rat half-lives only, allometric prediction named with no human value. Untested, no_prediction is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sasu 2010 abstract read: quote verbatim. Opener stands, but the note should say the antibody worked with an ESA: Theurl 2011 (PMC3208302) reports of this study that neither alone corrected the anemia.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF 3: `same` from a pairing whose model never tested the trial's conditions is `untested`; DRAFTER_BRIEF: a model never run under the regimen the trial used made no prediction for it (untested_reason not_measured, as the drafter's own judgement note sets out)",
+   "note": "AACR 2014 abstract read in full: quote verbatim, lexaptepid 'as sole treatment'. Theurl 2011 (Blood, PMC3208302, citing Sasu): the antibody ameliorated anemia only combined with an ESA, not alone. The mouse never tested the trial's regimen. Sasu full text not opened.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "DRAFTER_BRIEF regimen rule, CHECKER_BRIEF 3: the mouse antibody helped only with an ESA; patients got lexaptepid alone. Untested, not_measured. Open: is the antibody-alone arm a contra? Sasu full text unread, so no quote supports contra."
+  }
+ ],
+ "missing": [
+  "PRS-080 mouse model (hypoferremia induced by synthetic human hepcidin, prevented dose-dependently), Hohlbaum ASH 2011, doi:10.1182/blood.v118.21.687.687, public 18 Nov 2011: before any human hepcidin-binder result, so a prospective engagement track for palsucibep pegol against Moebius 2015 (doi:10.1182/blood.v126.23.536.536) and Renders 2019. The same abstract says animal PK was used to predict human PK by allometric scaling.",
+  "PRS-080 4-week cynomolgus toxicology with a stated NOAEL (120 mg/kg i.v. every 48 h; haemosiderin in periportal hepatocytes without cell injury) in the full text of Hohlbaum 2018, PMC5843705 (doi:10.1111/bph.14143). The draft calls these data unpublished and gives the dose cell no margin.",
+  "ERA-EDTA 2015 abstract FP660, Macdougall, 'Pharmacokinetics and pharmacodynamics of lexaptepid, a novel anti-hepcidin molecule, in ESA-resistant haemodialysis patients', doi:10.1093/ndt/gfv182.08, online 21 May 2015: a higher-tier record than the press release for the two 2015 entries. Not read by drafter or checker.",
+  "Full texts of Schwoebel 2013 (PMC3606066), van Eijk 2014 (PMC4208279) and Hohlbaum 2018 (PMC5843705) are free in PMC; the draft read abstracts only. The first two could not be opened in this check either.",
+  "No press release, filing or registry record of the hemoglobin responder result of Part 2 of the lexaptepid dialysis trial (NCT02079896) was found in one web search, in line with the draft.",
+  "Models check: people with loss-of-function HAMP mutations (juvenile hemochromatosis type 2B, Roetto 2003, doi:10.1038/ng1053), invoked by the PRS-080 ASH 2011 abstract ('supported by human genetics'), still have no track; a human-genetics engagement track (drug 'class') would pair with the 2012 volunteer serum iron rise. The drafter could not retrieve a quotable text."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Is a congress abstract with a DOI (AACR, ASH, ERA-EDTA supplement) tier 1? The draft codes the AACR abstract tier 1 yet scores the dialysis result from a tier 5 press release although an ERA-EDTA abstract with a DOI reports the same data.",
+  "A human challenge study run with the member drug itself tested one dose and its authors stated no patient regimen. Does the sponsor carrying that dose into patients make it a stated regimen target for the dose cell?",
+  "A NOAEL first published after the drug's own human data: is it a dose-cell retro with margin_stated, on which track (the pharmacology monkey track or the toxicology model_id), and does it also count as the safety retro?",
+  "The monkey model prevented an induced anemia; the patients had established anemia of cancer. Is that pairing admissible for efficacy `same`, or is it a condition the model never tested (untested)?",
+  "Does a model result first disclosed in a source no tier admits (a patent example, a sponsor filing) move the first-public date used to decide retrodiction? A US patent (9610356) carries a cynomolgus serum-iron example for a PEG30 hepcidin lipocalin mutein; its date was not checked.",
+  "Models check, efficacy 6: the antibody mouse corrected anemia only with an ESA added and not alone (Theurl 2011 on Sasu 2010), while 5 of 12 patients on lexaptepid alone raised hemoglobin in a single-arm trial. Is that `untested` (regimen never modelled) or `contra` (the model's antibody-alone arm predicted no response)?"
+ ]
+}

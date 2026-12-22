@@ -16,7 +16,8 @@
   "ClinicalTrials.gov API v2: query.intr=S-707106 (NCT01154348 phase 1, NCT01240759 phase 2; neither has results; no Cushing's record)",
   "Crossref: online/print dates for 10.1038/ng1214, 10.1210/jc.2008-0743, 10.1073/pnas.1014934108, 10.1111/bph.13251, 10.1111/bcp.13565, 10.1055/a-1932-3136, 10.1111/dom.14932, 10.1111/dom.12317, 10.1111/bcp.13421, 10.1210/clinem/dgab450",
   "PubMed efetch PMID 9405715 (Kotelevtsev 1997 abstract, efficacy quote)",
-  "SEC EDGAR: Vitae 8-K EX-99.1 2015-06-29 and 2015-12-17 (BI 187004 phase 2 FPG endpoint unmet; programme terminated)"
+  "SEC EDGAR: Vitae 8-K EX-99.1 2015-06-29 and 2015-12-17 (BI 187004 phase 2 FPG endpoint unmet; programme terminated)",
+  "Gap pass, ro-5027838: PubMed esearch RO5027838 / RO5027383 / RO-5027838 / \"RO-838\" AND 11beta-HSD1 (only PMID 24828020); ClinicalTrials.gov RO5027838 and RO-838 (only NCT00823680, no posted results); fc.py search \"RO5027838 11beta-HSD1 inhibitor Roche preclinical\" (no preclinical paper); Europe PMC search unavailable (503)"
  ],
  "added_models": [
   {
@@ -488,6 +489,11 @@
    "lead": "BMS-823778 cynomolgus acute-PD model (Li 2018)",
    "outcome": "none",
    "detail": "Human BMS-823778 data are CYP2C19 PK only (Cheng 2018, Gong 2018); no human PD readout, so never compared."
+  },
+  {
+   "lead": "ro-5027838 (never-mentioned member drug)",
+   "outcome": "tracked",
+   "detail": "Same drug as RO-838 (RO5027838 on NCT00823680; printed 'RO5027383/RO-838' in Heise 2014), the second arm of the RO5093151 trial the draft already scores: dio-mouse engagement 1 and efficacy 2, crd-human-genetic engagement 4 and safety 4, hsd11b1-ko-mouse safety 1 (quotes 'Both compounds', 'but not with RO-838'). No model of its own: PubMed holds only Heise 2014 under either spelling, ClinicalTrials.gov only NCT00823680, rodent data are Roche data on file."
   }
  ]
 }

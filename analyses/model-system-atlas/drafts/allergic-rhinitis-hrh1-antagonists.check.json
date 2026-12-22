@@ -1,0 +1,165 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/allergic-rhinitis-hrh1-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2007,
+   "rule": "Evidence rule 5 (untested_reason: the one that fits first); rule 3 (no quote, so untested)",
+   "note": "Status stands; reason does not. The human wheal-and-flare result is public (GSK register HH3110161 summary: wheal ratio 0.74 to 0.44 at 10-100 mg), so not `unsettled`. Only the model side (Ford 2009 abstract) is unread; I could not retrieve it either.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: status untested stands (rule 3, no quotable model side). Which rule 5 untested_reason fits when the human readout is public and the model side is a public congress abstract nobody could retrieve? Drafter's reason kept."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMID 34410005 abstract carries the quote verbatim; epub 2021-08-19, print Apr 2022. NCT03712163 (start 2018-10-15) lists safety and PK only, no TNF or H1 readout, no results. Untested, not_measured holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMID 22212854 abstract carries the quote verbatim (epub 2011-12-29). NCT00851344 Hannover, start 2008-09, no results; NCT00972504 results first posted 2017-08-02. No field trial found. Karger full text paywalled."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote is in the NCT03887026 detailed description. Arms are low dose, high dose, placebo with no mg stated; no results posted; San Antonio chamber; start 2019-04-01. Doses not public anywhere I searched."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Registry NCT00972504 primary matches the draft: GSK835726 minus placebo -1.3 (-1.8, -0.8), cetirizine -1.4 (-1.9, -0.8). No natural-exposure trial of GSK835726 found. Rests on the chamber being the model (rule question 4)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Registry quote verbatim; 36 subjects, crossover, primary completion 2019-05-18, primary TNSS change to 6 h. Sponsor release of 2019-08-06 (read on BioSpace) carries the patient_trials quote. No field rhinitis trial; next trial was flu-like illness."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Abstract quote verbatim; registry adverse events 13/53 vs 15/52, no serious events, as drafted. Phase 1 adverse events are public in the GSK register summary (somnolence in 2 dosed subjects, none on placebo); the confidence_note says no results exist."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Opener. Quote verbatim in the PMID 34410005 abstract. Dog studies necessarily preceded Phase 1 (start 2018-10-15); 2018 is a fair proxy. No earlier public dog data found."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Safety: patients of the tile's own disease decide (undecided for healthy volunteers; rule questions 1 and 2)",
+   "note": "Quote near-verbatim in abstract; dogs and people set side by side, year 2021 right. No earlier public Phase 1 result found, so not a retrodiction. `same` holds only if healthy volunteers count for safety; a strict reading gives untested, unsettled."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote is in the redacted study report (register PDF dated 2015), not the 2009 summary, whose tables match (wheal ratio 0.74 to 0.44). Study period 29 Oct 2007 to 03 May 2008. Opener stands; it carries no untested_reason.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2009,
+   "rule": "Retrodiction: for efficacy, a model result first public after a patient result for the same target and action, from a member or any other drug, is a retrodiction; if it reproduced the human data it is retro, never same",
+   "note": "Abstract quote verbatim (epub 2011-12-29). H1 blockade relieving rhinitis was known from cetirizine before the 2007-08 wheal run; the register summary says so. Posting date of the 2009 summary unverified. Also scored against a chamber the draft treats as a model.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: for efficacy any earlier patient result on the same target counts. Cetirizine's rhinitis relief preceded the 2007-08 wheal run, which reproduced it, so retro, never same. The chamber question does not change this."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMID 32030755 abstract carries the quote verbatim; epub 2020-02-06, print Apr 2020. Rats got racemic drug by tail vein. No human sedation result public before it: the 2019-08-06 sponsor release is silent on safety. No untested_reason set.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Safety: patients of the tile's own disease decide (undecided for healthy volunteers; rule questions 1 and 2)",
+   "note": "Both abstracts read; quote verbatim in PMID 34410005 (epub 2021-08-19). Feng 2020 preceded any public human sedation result, so not a retrodiction. Same holds only if healthy volunteers count for safety, as for safety 3; strict reading gives untested, unsettled.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "GSK study register HH3110161 scientific result summary (https://www.gsk-studyregister.com/trials/HH3110161; PDF created 2009-03-04, modified 2010-02-17), the results of NCT00605852 the draft says were not found: histamine wheal area ratio to placebo 0.74 / 0.65 / 0.53 / 0.44 at 10 / 20 / 50 / 100 mg, flare 0.89 to 0.60; PK (10 mg Cmax 0.747 ug/mL, half-life about 15 h); somnolence in 1 of 7 at 10 mg and 1 of 8 on repeat dosing, none on placebo. This is the human side of the engagement entry and a public Phase 1 safety record for GSK835726.",
+  "Model side still unread by drafter and checker: Ford A, Browning C, Russell L et al., 'Preclinical pharmacology of the novel oral dual histamine H1 and H3 receptor antagonist GSK835726', Allergy 2009;64(S90):58 (EAACI). With it, engagement for GSK835726 could be a paired comparison against the wheal result above.",
+  "Rodent sedation and rat brain H1 binding for norketotifen (Feng 2020, doi:10.1111/jphp.13220, epub 2020-02-06) has no track; the draft cites it only in a confidence_note. It was public before the human non-sedation result (Aberg, epub 2021-08-19), so it is a prospective pairing on sedation. Caveat: the paper's lower sedation is for the S-atropisomer of norketotifen.",
+  "EU Clinical Trials Register results pages exist for both GSK chamber studies (2008-004092-22 for NCT00851344, 2009-011459-39 for NCT00972504; not opened). They may give a registry date for NCT00851344, which the draft leaves null, and the single-dose results by dose.",
+  "NCT04610047, norketotifen in influenza-like illness, has posted registry results (not opened): the only patient adverse-event data for norketotifen, since the rhinitis chamber trial's are unreported. Another disease's patients, so relevant only under the import rule.",
+  "BioWorld article 392013 reports the norketotifen chamber primary endpoint (significant fall in TNSS within 6 hours of a single dose), more than the sponsor release the draft quotes; trade press, not an admissible tier."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Safety says patients of the tile's own disease decide, and names healthy volunteers only under engagement and dose. Do healthy volunteers set a safety status when the disease's own patients were dosed but their adverse events were never reported (norketotifen: `same` on volunteers, or `untested`, `unsettled`)?",
+  "An animal study run before the trial but first made public in the same paper as the human result (dog toxicology and Phase 1 sedation, Aberg 2021): is that a prospective `same`, or is there no prediction to score because nothing was public before the human result?",
+  "Which `untested_reason` applies when the human readout is public but the model side is a public congress abstract that nobody could retrieve? `unpublished`, `no_prediction`, `not_measured` and `unsettled` each describe something else.",
+  "When a class's only data in the disease's patients come from allergen challenge chambers, is the chamber the model (cells untested for want of a natural-exposure trial, as drafted) or the patient result against which the animal pharmacology is scored? Likewise, is the healthy-volunteer histamine wheal test a human_challenge model needing its own track, or only the engagement readout?"
+ ]
+}

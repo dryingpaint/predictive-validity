@@ -1,0 +1,249 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/chronic-obstructive-pulmonary-disease-ptgdr2-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 19996299, epub 2009-12-08, print Mar 2010. Quote verbatim in abstract; AM156/AM206 are non-members, so product_in_model false is right. Full text not read."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Evidence rule 3 (no quotable sentence supports the status) and rule 5 untested_reason unsettled (patients measured, result inconclusive)",
+   "note": "NCT00766415 numbers match the record (posted 2014-02-28). Quote is an outcome title, not a result; no between-arm test, per-arm CIs span about ±11 points. Inconclusive rather than contradicted.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 3: the quote is an outcome title, so no sentence supports contra. Rule 5: patients measured, no between-arm test, wide intervals, so untested with untested_reason unsettled."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 23146091 / PMC3605871. Quote verbatim. Accepted 2012-10-25, PMID issued 2012; PMC and Crossref give epub 2013-03-12, so epub_year 2012 rests on the accepted-article posting, which I could not see."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6: year is the earliest public date, registry results posting included, even when a later paper is the status source",
+   "note": "Quote verbatim in PMC6500753; same is supported. NCT02031679 results, posted 2017-07-12, already carry the PGD2 shape-change outcome (AZD1981 1521 to 1436, placebo 1473 to 1457), so the comparison was public in 2017.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status undisputed: same. Evidence rule 6 dates the entry 2017, the registry posting, not the 2019 paper. The retrodiction and other-disease blood rule questions stay open and do not change this call."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 26916831, epub 2016-02-25. Quote verbatim in abstract. Erpenbeck 2016 full text confirms no pharmacodynamic readout in the phase 1 studies; no dosed-human shape-change result for fevipiprant found."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Schmidt abstract and PMC text state potency only, no exposure or occupancy target and no dosed-human data. untested / no_prediction stands. Snell full text not opened."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener; quote verbatim in Sykes abstract. Sykes states Kd and potency, no exposure target."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Dose: a target scores on the track of the model system that stated it; a sponsor's calculation is not one (CHECKER item: same on a target the model system never stated). untested_reason no_prediction",
+   "note": "Quote verbatim. The ≥90% occupancy at 150 mg is Erpenbeck's own calculation from recombinant-receptor Kd 1.1 nM and unbound fraction; Sykes stated no target, and the paper calls its relevance unclear.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose rule: a target scores only on the track of the model system that stated it. The occupancy target is the sponsor's calculation in the clinical paper; Sykes stated none. Untested, untested_reason no_prediction."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC5071756 (rat 4-week NOAEL 200 mg/kg, human equivalent 32.2 mg/kg). Opener and comparison share source and year, as the draft says."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Paper says the starting dose was set from the NOAEL, so the margin preceded dosing, but it is public only in the trial's own paper; see rule question. No SAEs up to 500 mg/day confirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim, last sentence of the Stebbins abstract. Opener with non-member compounds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 23827726, epub 2013-07-01; registry results 2013-12-06; 61 vs 57; FEV1 and CCQ differences as quoted. Quote verbatim. Full text not read, so the authors' attribution of the failure is unseen."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener for the fevipiprant track on the sibling-dosed smoke mouse; quote verbatim. Fevipiprant itself was not found in any smoke model."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT03810183: terminated, 'Company decision', 9 enrolled, results posted 2021-01-25, primary -0.434 (n=3) vs -0.067 (n=2). Quote is the record's summary, verbatim. unsettled stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Snell abstract. Registry: serious events 0/61 (NCT00690482), 1/25 (NCT00766415). No public AZD1981 toxicology found. Year 2008 is a proxy from the trial start date."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC5071756. Opener; the margin is scored in dose."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry adverse events match: serious 0/6 and 0/3, other 4/6 and 2/3. Quote is the record summary. untested / unsettled kept; the rules set no minimum patient count, see rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim in the Gonem abstract; the paper is PMID 27503237 (27503236 in confidence_note is its commentary). Enrolment from 2012-02-10 confirmed; result first public at ERS, September 2014 (doi:10.1183/13993003/erj.44.suppl_58.2908).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the registry description. Protocol v02 section 4.2 takes 450 mg daily and 6 weeks from Gonem 2016, so the track is sourced. Six dosed, four completed; no pharmacokinetics; once daily against twice daily. Low confidence right; see rule questions.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim, abstract interpretation; 3.5 times, p=0.0014 confirmed. Trial ran February 2012 to mid 2013; result public 2014 to 2016, after Snell (epub 2013-07-01). retrodiction false depends on the rule question; untested holds either way.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the registry description. Protocol 1.2: 'reduces the burden of sputum eosinophilia similar to that seen in patients with asthma'. Primary -0.434 (n=3) vs -0.067 (n=2), no test, posted 2021-01-25; 9 enrolled. unsettled stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "NCT02031679 registry results (posted 2017-07-12) report the PGD2-induced eosinophil shape-change outcome two years before Oliver 2019; the draft's confidence_note says this was not checked. https://clinicaltrials.gov/study/NCT02031679",
+  "Dosed-human eosinophil shape change for the target before the AZD1981 in-vitro paper: AM211 in healthy volunteers, Bain 2012, epub 2011-11-22, https://doi.org/10.1177/0091270011421912; OC000459 in asthma patients, Singh 2013, epub 2012-04-10, https://doi.org/10.1183/09031936.00092111. Both non-members; they bear on whether the shape-change track is a retrodiction and on model_first_use_year 2012.",
+  "AZD1981's discovery paper (Luker 2011, PMID 21944852, not opened) probably put its shape-change potency in public in 2011, earlier than Schmidt.",
+  "Later smoke-mouse work with a non-member: CT-133 in cigarette smoke-induced acute lung injury, epub 2018-11-22, https://doi.org/10.1016/j.lfs.2018.11.039. Public after AZD1981's COPD failure, so a retrodiction that did not reproduce it; it models acute lung injury, not COPD, and has no track.",
+  "Safety: Oliver 2019 reports that 'a higher frequency of liver function abnormalities were previously noted in higher doses (400 mg BID)' of AZD1981 in asthma (their ref 58, Kuna 2016, https://doi.org/10.2147/DDDT.S105142). COPD patients took 1000 mg twice daily; the draft does not mention it. Not imported, because COPD patients were measured.",
+  "No press release, SEC filing or regulator document on a COPD failure beyond the three registry records was found; CT.gov lists only NCT00690482, NCT00766415 and NCT03810183 for the two members in COPD. AstraZeneca's own trial-results postings for the two 2008 studies, which could predate 2013-2014, were not checked.",
+  "Models pass: no further model system found. Earlier public date for the cross-indication track's model result: Gonem's ERS late-breaking abstract, September 2014, https://doi.org/10.1183/13993003/erj.44.suppl_58.2908 (title seen through Crossref, text not opened); the draft dates the asthma result 2016."
+ ],
+ "overall": "accept_with_corrections",
+ "could_not_verify": [
+  "Europe PMC search was down (503); PubMed, Crossref, PMC efetch and the ClinicalTrials.gov API were used instead.",
+  "Full texts of Stebbins 2009, Snell 2013 and Sykes 2016 (abstracts only).",
+  "Whether any AZD1981 COPD result was public before the Snell epub of 2013-07-01."
+ ],
+ "rule_questions": [
+  "A registry record posts per-arm changes with confidence intervals and no between-arm test (NCT00766415, 21 vs 22). Can it carry contra on engagement, or is it untested / unsettled?",
+  "Engagement retrodiction: a non-member's dosed-human shape-change result (AM211, 2011) predates the member's in-vitro paper (2012), but the assay was used for the class long before. Is the 2012 AZD1981 entry a retrodiction, and is model_first_use_year the system's first use for the class or for a member?",
+  "Engagement scored on blood from patients of another disease (urticaria, 40 mg three times daily, against 1000 mg twice daily in COPD): does that count the way healthy volunteers do, and is population_group other_disease right for it?",
+  "A tolerability margin (rat NOAEL) set before first dosing but public only in the paper that reports the human result: does margin_stated true with same hold, or does the checker rule 'no model source stated the margin before the trial' make it untested?",
+  "Safety: is there a minimum number of this disease's patients before their result sets the status? Six COPD patients on fevipiprant had no serious event; the draft calls that unsettled, the letter of the rule reads same.",
+  "The smoke-mouse paper appeared after AZD1981's COPD trials had started and dosed only non-members. Is a model the sponsor could not have relied on still the track the class is scored on for efficacy?",
+  "Cross-indication admission: DRAFTER_BRIEF says a class that went to patients on another indication's data has no model (empty cell), yet model_kind lists cross_indication. Here the COPD protocol (NCT03810183, v02, sections 1.1, 1.2, 4.2) states the asthma trial as the basis of the purpose, dose and duration. Is a sponsor document stating that basis what admits the track?",
+  "Cross-indication dose: is giving the other indication's regimen (450 mg a day, once daily in COPD against 225 mg twice daily in asthma) 'target reached' with no patient pharmacokinetics and four completers, or untested / unsettled? And is a protocol that derives the dose from the model, posted with the results, comparison_stated true or a pairing?",
+  "Efficacy retrodiction on the cross-indication track: the asthma trial ran February 2012 to mid 2013, before AZD1981's COPD result was public (Snell, epub 2013-07-01), but its own result was first public later (ERS 2014, paper 2016). 'Built or run after' says prospective; 'first public after' says retrodiction. If a retrodiction, is it scored against Snell's failure in unselected COPD on FEV1 and symptoms (contra), against NCT00766415's untested sputum-eosinophil fall posted 2014-02-28, or left untested because neither tested its prediction?",
+  "The COPD trial's primary endpoint is sputum eosinophil percentage, a pharmacodynamic readout in a proof-of-mechanism study. Is it scored under efficacy (as drafted, on two tracks) or under engagement as a downstream readout?"
+ ],
+ "lint_after_models_merge": {
+  "checked_by": "CHECKER_BRIEF / models",
+  "result": "2 findings",
+  "findings": [
+   "engagement | entry 2: latest entry of its track is untested without untested_reason",
+   "dose | entry 3: latest entry of its track is untested without untested_reason"
+  ],
+  "note": "Neither is on the added track. lint.py applies proposed_status from this file: the first check's corrections of engagement 2 (contra to untested) and dose 3 (same to untested) leave those tracks' latest entry untested, and the draft entries carry no untested_reason. The verdicts' rule fields name them: unsettled for engagement 2, no_prediction for dose 3. The four added entries raise no finding."
+ }
+}

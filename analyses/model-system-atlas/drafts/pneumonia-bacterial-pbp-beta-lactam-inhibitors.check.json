@@ -1,0 +1,162 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/pneumonia-bacterial-pbp-beta-lactam-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 3: a status that cannot be quoted is untested",
+   "note": "PMID 8786623 abstract holds the quote; tier 1 right. Registry NCT00797108: eradication 4/4 and 4/5 (one not applicable). Abstract does not give the guinea-pig readout, so untested stands on that ground, not on patient count."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (unsettled)",
+   "note": "PMID 10587878 abstract holds the quote. The 2026 faropenem pneumonia trial (PMID 42973964) reports no microbiology; 1994 paediatric eradication rate (PMID 8201768, 82.3%) is mixed infections. Untested stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dose table row 1: no stated exposure, regimen target or margin",
+   "note": "Quote verbatim in PMID 8786623 abstract. Abstract states ED50 comparisons only, no human target. no_prediction fits. Full paper (Japanese) not read."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dose table row 1: no stated exposure, regimen target or margin",
+   "note": "Quote verbatim in PMID 10587878 abstract. Mouse mg/kg doses compared across drugs; no human exposure or margin stated. no_prediction fits."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens untested at model_first_use_year",
+   "note": "Quote verbatim in abstract. Opener is fine. Retrodiction false is a rule question: the 1996 result post-dates decades of beta-lactam patient results in pneumonia, including member faropenem's 1994 paediatric studies."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy: primary endpoint, direction of the model's prediction; rule 6 dating",
+   "note": "Registry record re-read: primary is cure at test of cure, 90.0% (n=10), 87.5% (n=8) vs 62.5% (n=8); results first posted 2016-03-10. Quote is the analysis description, not a result sentence. No earlier disclosure found; ICAAC 2009 posters unchecked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2026,
+   "rule": "Efficacy: primary endpoint responded as predicted; evidence rule 2 (tier 1 source) and rule 6 (dating); retrodiction rule, first prospective prediction afterwards is scored as usual",
+   "note": "Missed a published trial: Azad 2026, Cureus, doi 10.7759/cureus.118941 (PMID 42973964, NCT06804096). Open-label RCT, 129 adults; primary clinical cure 98.5% faropenem vs 95.3% co-amoxiclav plus clarithromycin. Add a 2026 entry; 1999 opener stays.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Owed-entries rule: the 1999 opener stays untested (rule 6); Azad 2026 (PMID 42973964) is scored same in a new entry, efficacy index 6. Old-class retrodiction and no-margin design remain open rule questions."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": "Safety: this disease's patients decide; evidence rule 5 (unsettled)",
+   "note": "Quote found in the bundled review text, split by a page footer. I read the registry's whole adverse-event table: no renal term in 21 sulopenem patients. Whether 21 patients can score 'no toxicity of concern' is a rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Safety: a model never run under the trial's patient population made no prediction for it",
+   "note": "DOI resolves to Faqi 2010 (PMID 20708074); quote verbatim. Azad 2026 reports no meaningful renal change in adults, but the model is juvenile dogs, so untested stands. Epub 2010-08-11 matches."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens untested at model_first_use_year, proxy allowed",
+   "note": "Quote verbatim in bundled review, section 16.5.2.2 (studies RR 810-00093, RR-05-01-2006; S. pneumoniae 02J1095, intranasal). 2006 is a study-number proxy. Tier 2 right. The transposed PO/SC values in the second study are as printed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction: a model result first public after a patient result for the same target is retro, never same; rule 6, a paired comparison is dated at the later side",
+   "note": "Registry re-read: primary cure at test of cure 90.0% (n=10), 87.5% (n=8) vs 62.5% (n=8); results posted 2016-03-10. Mouse data public only in the 2024 review, so retro at 2024 stands. No PubMed report before 2016; ICAAC posters unchecked.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dose table row 1: no stated exposure, regimen target or margin",
+   "note": "Quote verbatim in bundled review. The passage gives mouse PD50s in mg/kg by route only; no human exposure, regimen or margin. no_prediction fits; the registry record reports no pharmacokinetics.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Efficacy: primary endpoint responded as predicted; rule 6 dating; owed entries",
+   "note": "Added on adjudication. PMID 42973964 abstract holds the quote: primary clinical cure 98.5% (n=65) vs 95.3% (n=64). Same at 2026, the paper's year; NCT06804096 has no posted results. Abstract only.",
+   "checked_by": "ADJ_TASK"
+  }
+ ],
+ "missing": [
+  "Faropenem efficacy in community-acquired pneumonia has a peer-reviewed primary source: Azad et al. 2026, Cureus 18(11):e118941, https://doi.org/10.7759/cureus.118941 (PMID 42973964; NCT06804096, first posted 2025-01-31, no results posted). Clinical cure at days 10-14 was 98.5% (faropenem 200 mg three times daily, n=65) vs 95.3% (co-amoxiclav plus clarithromycin, n=64), risk difference +3.1% (95% CI -2.8 to +9.1); the authors call it non-inferior. Abstract read only; whether a non-inferiority margin was pre-specified was not checked.",
+  "Faropenem patient results that pre-date the 1999 mouse model: Fujii et al. 1994, Jpn J Antibiot 47:383 (PMID 8201768), 506 children on SY5555 dry syrup, clinical efficacy 92.9%, eradication 82.3%, mixed infections. These make the 1999 opener a retrodiction for the drug itself; a pneumonia-specific breakdown was not readable from the abstract. The adult Japanese pneumonia comparative trials of SY5555 (Chemotherapy (Tokyo) 1994, vol. 42 suppl.) are not indexed in PubMed and were not reached.",
+  "NCT01886053 (Phase 2, completed 2012-07) and NCT01937832 (Phase 3, status unknown), Chia Tai Tianqing: no results posted and no linked publication, as the draft says.",
+  "Not found: a primary record of the Replidyne/Bayer faropenem medoxomil Phase 3 pneumonia trials or the 2006 FDA letter (PubMed title search returned reviews only; Europe PMC refused the queries). No 1990s sulopenem patient study is indexed in PubMed; the earliest sulopenem records there are the two 1996 Jpn J Antibiot papers.",
+  "No further model system compared with pneumonia patients was found for either drug. The bundled FDA review of sulopenem (NDA 213972) covers urinary infection only and has no pneumonia trial or pneumonia model.",
+  "Text correction (models pass, confirmed in the bundled FDA review of NDA 213972, section 14.5 and 16.5.3): the sulopenem mouse-thigh PK/PD dose-fractionation model used 2 strains each of E. coli, K. pneumoniae, S. pneumoniae and S. pyogenes, and the review's Figure 8 is the S. pneumoniae result (AUC/MIC best correlated). The judgement of dose entry 1 says the target was derived for Enterobacterales only; that is wrong. It still is not a track: the applicant's fT>MIC target was never compared with pneumonia patients' exposure (NCT00797108 reports no pharmacokinetics) and the review calls the study deficient. This also corrects the earlier line here that the review has no pneumonia model: section 16.5.2.2 holds the mouse intranasal pneumococcal survival model now tracked.",
+  "Not checked for the added track: Pfizer's ICAAC 2007-2009 posters on sulopenem and PF-03709270, which could make the mouse pneumonia survival data public before the 2016 registry posting (web search budget was exhausted; PubMed has no such report). A poster dated before 2016-03-10 would not change the status: other beta-lactams' pneumonia results long pre-date it, so the efficacy pairing stays retro under the target rule unless rule question 1 is decided the other way."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Old antibiotic classes: every new member's animal infection result post-dates patient results for the same target and action. Is each such opener a retrodiction (status retro, needing a quotable patient source for the older drugs), with the member's own later trial then scored same as a fresh prospective prediction, as this draft and my correction both assume?",
+  "An active-controlled trial with no success bar and no non-inferiority margin (NCT00797108, 18 evaluable sulopenem patients, 80% interval including zero) was scored like a single-arm trial. The brief names only single-arm designs. Does that rule extend to it, and is there a minimum patient count below which a track stays untested? The draft scored efficacy on 18 patients but left engagement (8 patients) and safety (21 patients) untested partly for size.",
+  "Safety retrodiction by public date: the sulopenem toxicology was run in 2004-2006, before the 2008-2009 trial, but became public only in the 2024 FDA review, after the trial's 2016 results. Does 'first public after' make it a retrodiction, or does the date the animals were dosed govern for a model filed with the regulator?",
+  "Arm 1 of NCT00797108 gave one intravenous sulopenem dose and then the oral prodrug, a regimen the 1996 parenteral animal work never tested. Is a prodrug of the member drug the same track as the parent, or its own route and track?"
+ ]
+}

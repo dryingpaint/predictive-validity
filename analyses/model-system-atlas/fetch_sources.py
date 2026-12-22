@@ -143,13 +143,14 @@ def fetch(appl_no: str, url: str) -> dict:
 
 
 def tracked_members() -> list[dict]:
-    """(context, moiety_id) for each entity of a tracked mechanism; context is "<indication> / <mechanism>"."""
+    """(context, moiety_id) for each entity of a tracked or second-tier (two-program) mechanism; context is
+    "<indication> / <mechanism>"."""
     df = frame.query("""SELECT i.label || ' / ' || mc.label AS context, m.entity_id AS moiety_id
                         FROM preclin.atlas_register r
                         JOIN preclin.atlas_member m USING (mondo_id, mechanism_key)
                         JOIN preclin.atlas_indication i USING (mondo_id)
                         JOIN preclin.atlas_mechanism mc USING (mechanism_key)
-                        WHERE r.tracked GROUP BY 1, 2 ORDER BY 1, 2""")
+                        WHERE r.n_entities >= 2 GROUP BY 1, 2 ORDER BY 1, 2""")
     return df.to_dict("records")
 
 

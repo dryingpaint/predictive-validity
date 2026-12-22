@@ -1,0 +1,395 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/overactive-bladder-adrb3-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA PharmR text (bundle) has the sentence under Merck study PD005, 2010. Opener untested is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Di Salvo PubMed abstract (PMID 27965369, epub 2016-12-13) has the sentence verbatim. Retro by date against mirabegron's 2012 Phase 3 results fits the rule. Full text not opened."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yoshida PubMed abstract (PMID 29366513, epub 2018-02-01) has the sentence verbatim; voided volume/micturition is named among the secondary endpoints one sentence earlier. A 2017 congress or sponsor report still unsearched (search budget exhausted)."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Maruyama 2012 abstract (Europe PMC, epub 2012-04-16) has the sentence verbatim. NCT02259920 start 2003-12 confirmed. No ritobegron urodynamic result in OAB found."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EC50 sentence verbatim in FDA PharmR. No human dose or exposure target stated from the monkey; untested/no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sentence verbatim in FDA PharmR. Opener only. Telemetry (single dose) and 9-month toxicology share one model_id; acceptable as one rhesus toxicology system."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2021,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating: year is the earliest date the comparison was public)",
+   "note": "Quote and 2-fold AUC margin verbatim in PharmR; retro stands. The review PDF was posted 2021-01-19 (HTTP Last-Modified), so year 2021 unless the 2018 PMDA report, not checked, carries the data.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6 (dating): the FDA review is the only public source and was posted 2021-01-19 (Last-Modified re-checked). Year set to 2021; retro stands. The 2018 PMDA report was not located."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract gives an ED50 only; no human dose, exposure target or margin. untested/no_prediction holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same PD005 sentence, verbatim in FDA PharmR. Opener untested is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Di Salvo abstract (PMID 27965369) has the sentence verbatim; retro by date is right. Whether ritobegron's 2010 miss makes this vibegron track partial or contra remains a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yoshida abstract (PMID 29366513) has the sentence verbatim; primary endpoint is micturitions/day at week 12; epub 2018-02-01. Year could be 2017 if a congress or Kyorin report exists: still unsearched (search budget exhausted)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sentence verbatim in FDA PharmR under Merck study PD003, 2010."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2021,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating: year is the earliest date the comparison was public)",
+   "note": "Quote verbatim; retro stands. Review posted 2021-01-19, so year 2021. Could not read Di Salvo full text to rule out the rat model being public in 2016.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6 (dating): the rat data are public only in the FDA review, posted 2021-01-19. Year set to 2021; retro stands. Di Salvo 2016 full text still unread, so 2016 is not excluded."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Maruyama abstract verbatim; proxy year 2003 from NCT02259920 start date confirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Scrip page (2010-07-05) carries the sentence. NCT01004315 primary endpoint and no results confirmed. A Kissei release dated 2010-07-02 is cited by doi:10.1517/13543784.2015.1076390; cite it instead of trade press."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sentence verbatim in FDA PharmR; heart rate rose from 0.22-fold clinical Cmax in the telemetry study."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2021,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating: year is the earliest date the comparison was public)",
+   "note": "MedR quote verbatim. Patients at 75 mg: heart rate +1.0 bpm (-0.3 to 2.2); healthy volunteers at 400 mg: +12.4 bpm. Retro (over-predicted) defensible, see rule question. Posted 2021-01-19; PharmR states the comparison.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: is a heart-rate rise not separable from placebo in patients (+1.0 bpm, CI -0.3 to 2.2) a harm that never appeared (contra) or over-predicted (retro)? Year 2021 per rule 6 (posted 2021-01-19)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract sentence verbatim. No ritobegron patient safety results posted (NCT00742833, NCT01004315 have none); untested/unsettled holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA PharmR text has the sentence under Urovant study CDY001, 2017. Opener untested is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sentence verbatim across a page break in FDA PharmR. Study ran 2017, after Phase 2b results (registry 2016-06-17): retro, partial. Year 2021 rests on the review posting date; PMDA 2018 review not located.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Maruyama 2012b abstract (PMID 22552730, epub 2012-05-03) has the sentence verbatim. ED50 only, no human dose, exposure target or margin: untested/no_prediction holds. 2003 is a proxy year.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Igawa 2012 abstract (PMID 22644105, epub 2012-05-29) has the sentence verbatim. Opener at first publication is right. KUC-7322 as ritobegron's active form is not stated in the abstract.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Scrip page (2010-07-05) re-opened: sentence verbatim. Model public May 2012, after the 2010 miss it did not reproduce: contra, year 2012. The abstract hedges ('if proven in vivo'); strips saw the active metabolite.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA PharmR names the study 'Urovant, CDY001, 2017'; sentence verbatim. Opener untested is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sentence verbatim across a page break; isoproterenol and mirabegron relaxed strips from all 4 donors. Retro, partial holds. Year 2021 rests on the review posting date; no earlier publication of CDY001 searched for.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Maruyama 2012b abstract has the sentence verbatim. Proxy year 2003 from NCT02259920 start, as the first check confirmed. In-vivo pressure and isolated bladder share one model_id; the quote is the in-vivo result.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Scrip sentence verbatim (page re-opened); model abstract ends 'shows promise as a potential agent for the treatment of overactive bladder'. Public 2012-05-03, after the 2010 miss: contra, year 2012.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Maruyama 2012c abstract (PMID 23538508) has the sentence verbatim. Issue is dated 2012 but the Crossref record was created 2013-03-28; 2012 stands only as an opener proxy.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating: a paired comparison exists only once both sides are public, so its year is the later of the two)",
+   "note": "Scrip sentence verbatim; contra stands. The model paper's Crossref record was created 2013-03-28 and its PMID is from March 2013, so the pairing was first public in 2013. J-STAGE release date not retrieved (HTTP 500).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6 (dating): a pairing is public only when both sides are. J-STAGE released the model paper 2013-03-29 (issue dated 2012). Year set to 2013; contra stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Maruyama 2020 abstract (PMID 32259514, epub 2020-04-04) has the sentence verbatim; it calls vibegron 'recently approved'. Opener and retro share the year 2020.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Model public April 2020, after Yoshida 2018: retro. The authors frame the rat as overactive bladder with prostatic obstruction, a narrower group than the trial enrolled; the draft says so. Pairing is direction only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Maruyama 2012b sentence verbatim. No ritobegron patient safety results posted or published (first check: NCT00742833, NCT01004315); untested/unsettled holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Maruyama 2012c sentence verbatim; abstract predicts no residual urine or dry mouth. No ritobegron patient safety results; untested/unsettled holds. First online appears to be March 2013, 2012 is the issue date.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sentence verbatim in FDA PharmR summary; reports TT #08-5311 and #08-5314 give 3 to 116-fold clinical Cmax, QT unchanged. Year 2008 inferred from report numbers only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "MedR sentence present (OCR spacing); 400 mg: +12.4 bpm (90% CI 10.7-14.1) in 52 healthy subjects. Retro stands. 'over_predicted' fits poorly: dogs were dosed from 3-fold Cmax up, where people also showed a rise.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Added on adjudication (models check, missing list). Maruyama 2020 abstract (PMID 32259514) has the sentence, as checked for efficacy 16. Opener for the vibegron safety track on this model.",
+   "checked_by": "ADJ_TASK / adjudication"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication (models check, missing list). FDA MedR text has the sentence; pooled PVR change 0.3 mL vibegron vs 1.5 mL placebo. Model public April 2020, after vibegron's patient safety results: retro, partial because the label warns of retention from postmarketing reports. Year 2021 is the review posting date.",
+   "checked_by": "ADJ_TASK / adjudication"
+  }
+ ],
+ "missing": [
+  "Kissei's own release 'Preliminary Results of Phase III clinical study of KUC-7483' (kissei.co.jp, dated 2010-07-02), cited in the reference list of doi:10.1517/13543784.2015.1076390: the tier 5 source for ritobegron's Phase 3 miss in place of the Scrip report (https://insights.citeline.com/SC009404/Kisseis-overactive-bladder-drug-fails-Phase-III-trial/). Seen only as a search hit, not opened.",
+  "Human isolated bladder strips from donors (ex vivo relaxation, EC50 by donor) for vibegron, in the FDA nonclinical review (http://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/213006Orig1s000PharmR.pdf): a model system with no track.",
+  "Ritobegron rat cystometry and rat outlet-obstruction models (doi:10.1007/s00210-012-0755-x; doi:10.1540/jsmr.48.115): the draft names them in a confidence_note but gives them no track; they are a member drug's own models and face the same 2010 Phase 3 miss.",
+  "Vibegron's human heart-rate data: thorough-QT study (400 mg, maximum mean rise 12.4 bpm) and ambulatory blood pressure Study 1001 in OAB patients (75 mg, heart rate +1.0 bpm, 95% CI -0.3 to 2.2), both in the FDA medical review; they bear on the safety status and are not cited.",
+  "Anesthetized vagotomized dog cardiovascular study of vibegron (FDA nonclinical review): a second safety model with no track.",
+  "Not checked (web search budget exhausted, PubMed and Europe PMC refused): a 2017 congress or Kyorin/Kissei report of the Japanese Phase 3 trial, the 2018 PMDA review of vibegron, and whether Edmondson 2016 (doi:10.1021/acs.jmedchem.5b01372) reports the rhesus cystometry.",
+  "Models pass: vibegron safety on the rat outlet-obstruction track has no entry. Maruyama 2020 (doi:10.1016/j.ejphar.2020.173096) states vibegron left micturition pressure, residual volume and voiding efficiency unchanged, a safety prediction (no retention) that vibegron's trials measured; it would be a retrodiction.",
+  "Models pass, still unsearched (web search budget exhausted): a 2017 congress or Kyorin report of the Japanese Phase 3 trial (would move engagement 3 and efficacy 3 to 2017) and the 2018 PMDA review of vibegron (would move the FDA-review-only entries dated 2021 to 2018 if it carries the monkey or dog data)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Safety, vibegron: monkeys showed a heart-rate rise from 0.22-fold clinical exposure; OAB patients at 75 mg showed +1 bpm, not separable from placebo, while healthy volunteers at 400 mg showed +12 bpm. Is that a harm that 'never appeared in patients' (contra, opposite) or a reproduced direction (retro, over_predicted)? Do healthy-volunteer supratherapeutic data count toward a safety status?",
+  "A retrodiction is contra when it did not reproduce 'a failure of another drug', but a contra on one drug's track does not carry to another's. Does ritobegron's 2010 Phase 3 miss make the vibegron rhesus retrodiction contra, partial, or plain retro?",
+  "The vibegron rhesus model became public (Dec 2016) after vibegron's own Phase 2b results (registry 2016-06-17). Is the next vibegron trial (2018) a prospective `same`, when the model's retrodiction already covered the same drug's positive result?",
+  "Is a trade-press report relaying a sponsor's statement admissible as tier 5 when the sponsor's release is not retrieved?",
+  "For an entry whose only public source is an FDA review, is the year the review's signature or approval date (2020) or the date the review was posted (2021-01-19)? Does a Japanese-language PMDA report count as the earliest public date?",
+  "Models pass: a safety or dose model run before the first human dose (dog 2008, rhesus 2010) but first public in the FDA review, after the drug's own patient results. Is it a retrodiction by public date (retro), as scored here, or a prospective prediction dated when the comparison became public (same)?",
+  "Adjudication: the obstructed-rat model predicted no residual urine with vibegron and controlled trials agreed, but uncontrolled postmarketing reports of urinary retention (mostly in outlet obstruction) led to a label warning. Can postmarketing reports contradict a model's safety prediction, or do the controlled trials decide?"
+ ]
+}

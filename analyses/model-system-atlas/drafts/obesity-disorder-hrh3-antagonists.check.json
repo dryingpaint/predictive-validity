@@ -1,0 +1,167 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/obesity-disorder-hrh3-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 16151415 is Malmlöf 2005 (Int J Obes 29:1402); quote verbatim in abstract. No human histamine or occupancy readout for SCH 497079 on the registry record; untested/not_measured holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same source and quote. NCT01540864 is terminated with no results, so nothing on HPP404 engagement in people; untested holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 15033391 is Hancock 2004 (Eur J Pharmacol 487:183); quote verbatim. Abstract gives mouse mg/kg only, no human exposure, occupancy or margin; registry confirms one 100 mg arm. untested/no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same source and quote. Registry confirms HPP404 35 and 50 mg arms and no results; no model-stated target, untested/no_prediction holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hancock 2004 quote verbatim in abstract; opener at the sibling's 2004 publication is allowed under the sibling-drug rule (product_in_model false)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry verified: primary -0.51 vs -0.92 kg, difference 0.41 (CI -0.20 to 1.03), p=0.187, n=267/134, results posted 2016-10-27. Quote is the primary outcome title. A pre-2016 disclosure could not be searched (web search exhausted), so year 2016 is not excluded as late."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Registry verified: NCT01540864 terminated, completion 2013-05, no results, purpose sentence verbatim. untested/unsettled holds. No search for a sponsor statement on HPP404 was possible (web search exhausted, PubMed does not index the name)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 12488429 is Takahashi 2002 (JCI 110:1791); quote verbatim; abstract also says thioperamide's anorexia is lost in the knockout. untested is defensible. route for drug 'class' with no patients would read better as not_applicable."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Malmlöf 2005 quote verbatim in abstract (no change in BSS or pica, no CTA after 7 days, NNC 38-1049 20 mg/kg)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2016,
+   "rule": "DRAFTER_BRIEF safety: a model never run under the regimen, dose schedule or patient population the trial used (a non-obese rat for obese patients) made no prediction for it: untested",
+   "note": "Registry counts verified (nausea 35/267 vs 0/134, dysgeusia 16 vs 0, AE withdrawals 85 vs 4). But the rat tests were 1-7 days of a sibling drug, and the abstract names obese rats only for the 15-day weight study: no prediction for 12 weeks in obese patients.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "DRAFTER_BRIEF safety rule: model never run under the trial's regimen or population. Malmlöf 2005 ran pica/CTA/BSS in normal rats for 1-7 days; trial was 12 weeks in obese patients. No prediction: untested, no_prediction."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 15466448 is Barbier 2004 (Br J Pharmacol 143:649), epub 2004-10-04; quote verbatim. The system's first use is earlier: thioperamide raised wakefulness in rat sleep recordings in 1991 (doi 10.1016/0014-2999(91)90911-9), so model_first_use_year may be 1991."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry verified: insomnia 83/267 vs 1/134, posted 2016-10-27. Direction matches the knockout-controlled wake promotion in rodents. Same caveats as efficacy 2 on year; lean rodents and a sibling drug, see rule questions."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Barbier 2004 quote verbatim; HPP404 trial posted no adverse events, so untested/unsettled holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMID 17328868 is Malmlöf 2007 (Biochem Pharmacol 73:1237, epub 2007-01-30); quote verbatim in abstract. NCT00642993 outcomes are weight, waist and BMI only, so untested/not_measured holds. No earlier H3 patient result: not a retrodiction; class level, year 2007 stand."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Same source and quote. Registry re-read: NCT01540864 terminated, completion 2013-05, no results, no stated reason; purpose sentence verbatim. untested/unsettled holds. No sponsor statement on HPP404 could be searched (web search exhausted, Europe PMC refused)."
+  }
+ ],
+ "missing": [
+  "Obese-rodent sibling data that point the other way are not on the dio-rodent-h3-antagonist track: thioperamide raised appetite and weight in diet-induced obese mice (Yoshimoto 2006, https://doi.org/10.1073/pnas.0506104103, epub 2006-09-05, before P05483 started), and JNJ-5207852 for 4 weeks did not change mouse body weight (Barbier 2004, https://doi.org/10.1038/sj.bjp.0705964). The draft cites Yoshimoto only in the knockout entry's judgement.",
+  "A later, larger-animal system with no track: sibling NNC 38-1202 cut caloric intake in normal pigs and obese rhesus monkeys (Malmlöf 2007, https://doi.org/10.1016/j.bcp.2007.01.034, epub 2007-01-30). Food intake only, no weight endpoint; it would open as untested or pair against P05483.",
+  "Earlier use of the sleep system: thioperamide increased wakefulness in rat sleep recordings (Monti 1991, https://doi.org/10.1016/0014-2999(91)90911-9), ahead of the 2004 model_first_use_year.",
+  "The rat pica / taste-aversion track has an SCH 497079 pair but no HPP404 opener, while every other system carries both members.",
+  "Not searched (web search budget exhausted, Firecrawl barred, Europe PMC refused, PubMed does not index either drug name): any congress, press or SEC disclosure of P05483 before 2016-10-27, and any sponsor statement on why HPP404's Phase 2 was terminated. Both remain open exactly as the drafter left them.",
+  "Checked for the added pig and rhesus track (models pass): no further model system found for this class. Still open, not searched (web search budget used up, Europe PMC refused, Firecrawl barred): any disclosure of P05483 (SCH 497079) before the registry results posting of 2016-10-27, which would move the 2016 pairs earlier; and any outcome or termination statement for HPP404, seen only as 'H3 HPP404 IND 103,863' in an SEC list of transferred INDs (vTv Therapeutics S-1/A exhibit 10.1, 2015-07-23)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Sibling drugs that disagree inside one model system: when no member drug was ever run in the model (product_in_model false) and the siblings split (A-331440 and NNC 38-1049 cut weight, JNJ-5207852 did nothing, thioperamide raised it), which sibling states the system's prediction? The efficacy contra rests on the drafter choosing the positive siblings.",
+  "Does the 'non-obese rat for obese patients' rule cover a central on-target harm that does not depend on body weight? Read literally it also sets the insomnia match (lean rats and mice, sibling given s.c.) to untested; I applied it to the pica/aversion contra and left the insomnia same standing.",
+  "Is a pharmacological effect the model paper reports as the wanted action (wake promotion) a safety prediction when it shows up in patients as an adverse event, with no model source naming it a harm?",
+  "A knockout whose phenotype (obese) is opposite to the blocker's effect in the same paper (thioperamide anorexic through H3): is that no_prediction, or does the knockout alone predict no weight loss and score same against P05483?",
+  "A model whose only readout is short-term calorie intake (pigs, obese rhesus; Malmlöf 2007), against a trial that measured body weight and not intake: is that not_measured, as drafted and confirmed here, or does an intake cut state a weight-loss prediction that P05483's null result contradicts?"
+ ],
+ "lint_after_models": "1 finding (lint.py run 2026-12-17, after the added track was merged): 'safety | entry 2: latest entry of its track is untested without untested_reason'. It is not on the added track. Safety 2 (rat-pica-cta-aversion, SCH 497079, drafted contra) carries the earlier checker's corrected verdict proposing untested, and the draft entry has no untested_reason. It clears when the adjudicator rules on that verdict: adjudicated contra removes it; adjudicated untested needs untested_reason no_prediction on the draft entry, the reason the verdict's rule gives (a model never run under the trial's regimen or population made no prediction for it). The two added efficacy entries (5 and 6) raise no finding."
+}

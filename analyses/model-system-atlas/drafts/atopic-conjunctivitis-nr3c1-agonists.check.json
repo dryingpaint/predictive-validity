@@ -1,0 +1,107 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/atopic-conjunctivitis-nr3c1-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2009,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, a congress abstract included; a track opens at its drug's first use in the model",
+   "note": "Baiula 2011 full text read; quote verbatim; NCT00881673 withdrawn before enrolment. ARVO abstract of 28 Apr 2009 (Bucolo, Baiula, Spampinato) already names the ocular allergy model: opener and model_first_use_year 2009. Abstract seen by title only."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2009,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, a congress abstract included; a track opens at its drug's first use in the model",
+   "note": "Quote verbatim in PubMed abstract; online 25 Mar 2011. ARVO abstract of Apr 2009 reports BOL-303242-X ocular PK in pigmented rabbits (monkeys added Apr 2010): opener 2009. Titles only read. NCT01289431 posts no drug levels; untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2009,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, a congress abstract included; a track opens at its drug's first use in the model",
+   "note": "Quote verbatim; 0.4% drops, five animals per group, online 14 Dec 2011 all confirmed in full text. Opener should be 2009, the ARVO abstract on the same model (title only read)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Dell 1998 quote verbatim in PubMed abstract (PMID 9723669); injection and itching favoured loteprednol, P<.001. Retro follows the any-drug retrodiction rule. Year moves to 2009 only if the ARVO abstract reports the clinical score; not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry record read: results first posted 2020-09-04, no analyses on any outcome, means as the draft gives them (itching 1.34-2.11 vs 2.28; redness 1.56-2.05 vs 2.14), 202 on drug, 34 on vehicle. No earlier report found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2009,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, a congress abstract included; a track opens at its drug's first use in the model; model_first_use_year is identical on every entry sharing a model_id",
+   "note": "NCT01001091 read: completed Apr 2010, first posted Oct 2009, no results; quote verbatim. Entry year follows the model's first use, so 2009 if the opener moves. AL-38583's mechanism not confirmed from any public source."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the abstract (Crossref); maximum efficacy 53% of dexamethasone. Print Jan 2010; the Aug 2009 online date was not confirmed. NCT01289431 adverse events (5% threshold) list no pressure term."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2009,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, a congress abstract included; a track opens at its drug's first use in the model",
+   "note": "Quote verbatim in the abstract; first online 30 Sep 2010 (OpenAlex). ARVO abstract of Apr 2009 already states the result in its title (better IOP profile than dexamethasone in normotensive rabbits): year and model_first_use_year 2009."
+  }
+ ],
+ "missing": [
+  "ARVO 2009 abstracts (28 Apr 2009), earlier public dates for three tracks: 'Effects of BOL-303242-X ... on Human Eosinophils and an Ocular Allergy Model' (Bucolo et al., https://hdl.handle.net/20.500.11769/72281); '... Better in vivo Side Effect Profile Than Dexamethasone on Intraocular Pressure Elevation in Normotensive Rabbits' (https://iovs.arvojournals.org/article.aspx?articleid=2363894); 'Ocular Pharmacokinetics of BOL-303242-X ... in Pigmented Rabbits' (articleid=2365023; rabbits and monkeys in 2010, articleid=2371111). Titles only read: the ARVO site would not serve the text.",
+  "Baiula 2014, same guinea-pig model with mapracorat given 2 h after challenge (late phase): https://doi.org/10.2147/dddt.s62659. Same track, no patient comparison, changes no status.",
+  "Human conjunctival fibroblasts and epithelial cells treated with mapracorat (Baiula 2013, Mol Vis, PMC3716413) and human ocular cells (Cavet, ARVO 2009 and 2010): in-vitro systems used for this class with no track; none was compared with patients.",
+  "28-day rabbit comparison of glucocorticoids and mapracorat (ARVO 2013, https://iovs.arvojournals.org/article.aspx?articleid=2145697): a later safety model, not read.",
+  "Mapracorat cataract-surgery trials posted results on 2020-09-03; NCT00905450 lists 'Intraocular pressure increased' among adverse events (another disease, so not imported under the brief; see rule questions).",
+  "Not searched: press releases, SEC filings and EMA documents (no web search was run; PubMed E-utilities and Europe PMC search refused). No failure report surfaced in ClinicalTrials.gov, OpenAlex or the PubMed records read."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A retrodiction scored against a non-member drug's patient result (efficacy 2: guinea pig vs loteprednol 1998) carries drug 'mapracorat' while the patients compared received loteprednol. Does `drug` name the model's drug or the patients' drug here, and does such an entry colour a tile whose members have no scored patient result?",
+  "A registry record posts arm means with no statistical analysis, every active arm numerically below vehicle on both primaries (NCT01289431). Is that `untested`/`unsettled`, or `same` with `magnitude: direction_only` at low confidence?",
+  "The model's only stated dose prediction is a regimen ('a convenient daily dosing regimen may be efficacious') and patients were dosed once daily with no PK. Is a regimen target 'reached' by being used, or does it need human exposure data?",
+  "This disease's trial posted adverse events but not the readout the model predicted (eye pressure). Does that count as 'this disease's patients were measured', or may the cataract-surgery trials' posted pressure events be imported?",
+  "Does a congress abstract known by title only move `model_first_use_year` and an opener's year, or must its text be read?",
+  "Engagement: the guinea-pig eosinophil readout post-dates patient eosinophil data on classical glucocorticoids if any exist (not found in one PubMed search). Does an opener with no human counterpart for the member drugs need that retrodiction check?"
+ ]
+}

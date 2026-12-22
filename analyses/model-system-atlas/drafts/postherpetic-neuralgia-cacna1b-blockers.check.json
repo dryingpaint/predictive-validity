@@ -1,0 +1,147 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/postherpetic-neuralgia-cacna1b-blockers.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2006,
+   "rule": "Dating (rule 6): a track opens at its own drug's first use in the model, proxy allowed",
+   "note": "DOI is Zamponi 2009 (PMID 19815411), quote verbatim in abstract. Status holds. NMED-160 was in Phase II by 2006 (Merck 10-K, Feb 2007), so the track opened by 2006. Identity sourced: Lee 2013, PMC3849787; filings name only NMED-160.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Untested stands. Year 2006 accepted under dating rule 6 (a track opens at its drug's first use in the model, proxy allowed): Merck's 10-K filed 2007-02-28 has NMED-160 in Phase II. Draft year and model_first_use_year changed."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "HRA summary (IRAS 70844, EudraCT 2010-023960-41, REC opinion 1 Feb 2011) resolves; quote verbatim. No primary paper found in Europe PMC or Crossref. A protocol summary is not a registry results record, so tier 3 is doubtful.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: which source tier is an ethics-committee research summary that describes a protocol and reports no results? Evidence rule 2 lists none; tier 3 kept. No status depends on it."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2006,
+   "rule": "Dating (rule 6): a track opens at its own drug's first use in the model, proxy allowed",
+   "note": "Quote verbatim in abstract; no exposure target stated, so untested stands. Opener year as for engagement 1. Zalicus 2011 releases say the earlier formulation had solubility and bioavailability issues; no model-stated target, so no dose contra.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Untested stands. Year 2006 accepted under dating rule 6 (a track opens at its drug's first use in the model, proxy allowed): Merck's 10-K filed 2007-02-28 has NMED-160 in Phase II. Draft year and model_first_use_year changed."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "HRA quote verbatim; no animal exposure target public. The note's claim that single doses were well absorbed in volunteers has no source in the entry and I found none."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2006,
+   "rule": "Dating (rule 6): a track opens at its own drug's first use in the model, proxy allowed",
+   "note": "Quote verbatim in abstract; untested opener holds. Year as engagement 1. Judgement on ziconotide is shaky: Zalicus's 10-K (Mar 2013) says Prialt was efficacious in herpes zoster neuropathy. See rule question 1.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does ziconotide's patient result in other chronic pain make this model a retrodiction for this disease? Untested opener either way. Year 2006 accepted (dating rule 6, Merck 10-K proxy)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "8-K exhibit of 11 Nov 2013 read in full; both quotes verbatim. NCT01757873: 144 enrolled, week-6 PI-NRS primary, no results posted. Contra holds, but the paired model is i.p. inflammatory pain; a neuropathic-model abstract exists (see missing)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT01848730: 103 enrolled, primary completion Feb 2014, no results posted. Patel 2018 review says unreported; the 2025 JCI review's failure claim cites nothing. EU trials register did not respond, so EudraCT results unchecked."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2006,
+   "rule": "Dating (rule 6): a track opens at its own drug's first use in the model, proxy allowed",
+   "note": "Quote verbatim in abstract; an in-vitro off-target screen is not a tolerability statement, so untested stands. Year as engagement 1. CombinatoRx filings (Aug 2009 on) report NMED-160 well tolerated in about 200 subjects and patients.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Untested stands. Year 2006 accepted under dating rule 6 (a track opens at its drug's first use in the model, proxy allowed): Merck's 10-K filed 2007-02-28 has NMED-160 in Phase II. Draft year and model_first_use_year changed."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "HRA quote verbatim; no toxicology or patient safety data public for CNV2197944. Same tier-3 doubt as engagement 2."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Title verbatim in Crossref and Elsevier metadata; abstract body still unreadable (key needed). Patel 2018 (PMC5980588) reads it as anti-nociceptive across animal models on withdrawal reflexes. 2006 proxy fits dating rule 6. NP118809 identity: Lee 2013 review, confirmed.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: is a congress abstract with a DOI a tier 1 model source? Evidence rule 2 names peer-reviewed papers only; dating rule 6 counts abstracts as public. Tier 1 and untested kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Release quotes verbatim; 2013 right; model public before the result, so not retro. Patel 2018 pairs Lee & Snutch with the Phase II failure, noting reflex readouts versus ongoing pain; the release blames no untested condition, so contra stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Z160 in rodent neuropathic pain models, the system the class relied on for this disease: Lee M, Snutch T. J Pain 2013;14(4 Suppl):S71, doi:10.1016/j.jpain.2013.01.620 (American Pain Society abstract, online 2013-03-30, before the Nov 2013 failure). Title and record confirmed in Crossref; abstract text not read (publisher blocked). It contradicts the draft's statement that the neuropathic data are in no public paper, and would be its own track for z-160.",
+  "Merck-era NMED-160 (MK-6721) patient exposure: in Phase II for pain by the 2006 year-end (Merck 10-K filed 2007-02-28, sec.gov/Archives/edgar/data/64978/000095012307002918/y30486e10vk.htm); 'well tolerated in Phase 1 and Phase 2a clinical trials' in about 200 subjects and patients (CombinatoRx 10-K 2010, Zalicus 10-K 2013); earlier formulation had 'solubility and bioavailability issues' (Zalicus 8-K exhibits 2011-03-09 and 2011-12-05). No indication, efficacy result or registry record found (ClinicalTrials.gov has none under MK-6721 or NMED-160). Bears on the dose and safety tracks.",
+  "Source for Z160 = NP118809 = NMED-160 = MK-6721: Lee S. Curr Neuropharmacol 2013, PMC3849787 (a review). Zalicus filings give only 'Z160 (formerly NMED-160)', never NP118809, so the confidence_note should say reviews, not filings.",
+  "Zalicus 10-K filed 2013-03-07 (sec.gov/Archives/edgar/data/1135906/000119312513096030/d444211d10k.htm): Z160 'has shown efficacy in multiple animal models of neuropathic and inflammatory pain', and Prialt (ziconotide) 'has been shown to be efficacious in ... herpes zoster neuropathy'. The second is a patient result for the same target before 2009.",
+  "Not opened: Snutch TP, NeuroRx 2005, doi:10.1602/neurorx.2.4.662, a review likely to hold the earliest public description of NMED-160's animal data (Europe PMC and PMC returned no full text)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Retrodiction across diseases: ziconotide (same target and action, not a member, intrathecal) had patient results in chronic pain before 2009, and the sponsor says these included herpes zoster neuropathy. Does that make the 2009 rodent result a retrodiction on engagement and efficacy for this tile, or does only a postherpetic neuralgia patient result count?",
+  "Does a failure in neuropathic-pain patients on oral drug score contra on a track whose only peer-reviewed model is inflammatory pain dosed i.p., when the sponsor's 'preclinical profile did not translate' names no model? And is a congress abstract with a DOI (Lee & Snutch 2013) a tier 1 model source for a separate neuropathic track?",
+  "Opener year when a drug was in patients years before its first paper: the draft used a clinical-entry proxy for CNV2197944 (2011) but the first publication for Z160 (2009), though NMED-160 was in Phase II by 2006. Which governs model_first_use_year?",
+  "Which tier is an ethics-committee research summary (HRA) that describes a protocol and reports no results? The draft used 3.",
+  "Dose and safety retrodiction: the same compound's earlier formulation had been given to patients (indication not public) before the 2009 model paper. Does an earlier formulation's patient exposure count as 'the same drug's own earlier patient result'?"
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/influenza-tlr3-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PubMed 17922395 abstract and OUP page: quote verbatim, epub 2007-10-05. Full text adds that intranasal vaccine without Ampligen gave no mucosal IgA, so the readout is adjuvant-dependent."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2014,
+   "rule": "Engagement asks whether the model's readout moved because of the drug in dosed humans; rule 5 untested_reason unsettled (measured but inconclusive); checker item on conditions the model never tested (inactivated vaccine mixed with adjuvant vs live vaccine then adjuvant 3 days later).",
+   "note": "Quote verbatim in abstract; full text 403. Published Stage I had no FluMist-alone arm (registry Group 6 unreported), live vaccine raises nasal IgA itself, and mice needed the adjuvant for any IgA. Result cannot be read as rintatolimod's: untested, unsettled. Year 2014 holds.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: engagement asks only whether the readout moved in dosed humans; the combination rule is efficacy-only. With an active partner and no partner-alone arm, is a rise from baseline same, or untested (rule 5 unsettled)?"
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Europe PMC full text PMC7126195: quote verbatim. NCT03220048 start 2015-09-16, results posted 2019-11-12, viral-load AUC 23781.6 vs 32944.4 in text. Untested follows the house reading that challenge volunteers are the model."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (abstract). OUP full text: mice got 10 (unit garbled, ug) Ampligen per dose and the paper proposes no human dose, exposure or margin. no_prediction holds; Overton full text not readable (403)."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote is the full-text sentence cut at its parenthesis. Regimen chosen from a single-dose rhinovirus challenge study and reused in the influenza challenge; never dosed against natural exposure. Additional File 1 not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. NCT01591473: primary is safety and tolerability, terminated, no results posted, so registry_date null is right. doi 10.1002/jmv.21824 resolves to the 2010 monkey paper (PMID 20827774). No protection trial found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in full-text Discussion. Mouse data cited as unpublished; a PubMed search for PrEP-001 returns only Malcolm 2018. Year 2013 is a proxy, as the draft says. Patents and congress abstracts not searched."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (abstract and text). Registry primary is symptom-score AUC days 1-8; clinical illness 6/25 vs 13/27, p=0.064 one-tailed, confirmed in text. No later PrEP-001 influenza trial in the registry record or PubMed."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 17890128 abstract: quote verbatim, epub 2007-07-01. The JID full text likewise rests safety on the human record ('has an excellent safety record in humans'), not on the mice. no_prediction holds."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in full text. Registry adverse-event module read for serious events. Toxicology is cited only as supporting a safe profile, with no data; no natural-exposure safety data exist."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 20827774: quote verbatim; doi resolves, online 2010-09 (Crossref), year 2010 holds. Overton 2014's reference list cites this paper, still a pairing. Untested/unsettled matches the checker's reading of Stage I (no FluMist-alone arm). Full text paywalled.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Abstract gives the animals' week 0, 3, 5 schedule and no human dose, exposure or margin; no_prediction holds. Dose's retrodiction test is the same drug's patient result, none before 2010. Full text paywalled, adjuvant dose unread.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Overton 2014 (PubMed 25128802) measured antibody and tolerability, not protection; NCT01591473 terminated with no posted results per the earlier verdict. not_measured holds; prospective, class level, 2010.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract, which makes no tolerability statement for the macaques; no_prediction holds on the abstract. Full text paywalled (Europe PMC: not open access), so a tolerability sentence there, which would make this same against Overton 2014, is unchecked.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Cynomolgus macaques given intranasal H5N1 vaccine with polyI/polyC12U, salivary IgA and challenge protection (Ichinohe 2010, https://doi.org/10.1002/jmv.21824, PMID 20827774): a second model system for rintatolimod with no track; the draft names it only in a confidence_note. Overton 2014 measured parotid-saliva IgA, the monkey readout.",
+  "Ichinohe 2007 full text (https://doi.org/10.1086/521304): mice given the vaccine intranasally without Ampligen made no mucosal IgA or serum IgG. The draft read the abstract only and compares with non-inoculated mice; this arm is what makes the human Stage I (no vaccine-alone arm) inconclusive.",
+  "Rat toxicity signal for the adjuvanted vaccine: Hemispherx 10-Q filed 2012-05-07 (https://www.sec.gov/Archives/edgar/data/946644/000114420412026568/v311716_10q.htm) says Biken judged Ampligen might not meet adjuvant safety requirements after 'a single intravenous high dose study in rats that resulted in an apparent toxicity'. Unpublished animal safety model, absent from the safety cell.",
+  "Same mouse system, H5N1 pre-pandemic vaccine NIBRG14 with Ampligen (Ichinohe 2009, https://doi.org/10.1016/j.vaccine.2009.04.074, PMID 19840660): no new track needed, but not cited.",
+  "NCT01591473 lists a FluMist plus placebo arm (Group 6) and a 1,250 ug arm; Hemispherx 10-K filed 2014-03-14 reports twelve subjects and a planned expansion; Stage II results were never posted or published. Hemispherx 10-K/10-Q filings through 2014-05-09 report no antibody result, so no earlier public date than the August 2014 epub was found.",
+  "Not done: press-release, congress and patent search (session web-search budget exhausted, Firecrawl barred); Overton 2014 full text (ScienceDirect 403); Malcolm 2018 Additional File 1; PrEP-001's unpublished mouse and toxicology data."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement in a combination with an active partner: the combination rule is written for efficacy only. When the partner (a live vaccine) moves the readout by itself and the trial reports no partner-alone arm, is a readout that rose from baseline in dosed volunteers `same` with combination_with set, or `untested` (unsettled)?",
+  "A human challenge study of a member drug: is it only a model (untested until a natural-infection trial, as drafted), or do its dosed volunteers also count as humans for engagement and safety ('healthy volunteers count'), which would let PrEP-001's unpublished mouse and toxicology predictions be set against them?",
+  "Vaccine-adjuvant use of a TLR3 agonist: is antibody to the vaccine antigen an engagement readout (downstream) or an immunogenicity surrogate that belongs to efficacy?",
+  "An animal harm known only from a sponsor's SEC filing (tier 5, which the brief makes patient-side only): does it open a safety track as `untested`/`unpublished`, or is it left out?",
+  "Retrodiction for engagement: do 1970s intranasal poly I:C volunteer studies (interferon induction, before TLR3 was identified) count as an earlier patient result 'for the same target and action'?"
+ ]
+}

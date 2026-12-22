@@ -1,0 +1,385 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/staphylococcus-aureus-infection-s-aureus-peptidoglycan-lysin.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Schuch full text (Europe PMC XML): quote verbatim in abstract; Crossref online 2013-11-28, print May 2014. Opener, untested.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Fowler 2020 full text: quote verbatim. 8-K exhibit of 2019-01-07 has no microbiological result, so 2020 stands on what I read; the ECCMID 2019 presentation was not opened and could set 2019.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract-level (Europe PMC): quote verbatim; online 2012-12-28. Opener, untested. The 2021 Phase 2a blood-culture result it used to carry is now engagement 4.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator (append rule). Registry NCT03089697 read via API: secondary outcome title quoted verbatim; 6/12 SAL200 vs 5/13 placebo by day 14; results first posted 2021-08-17; terminated by sponsor. Untested, unsettled, strengthens.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract-level (Europe PMC): quote verbatim; online 2012-12-28. Serum MBC is the in-vitro system; opener, untested.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jun 2017 full text (Europe PMC XML): quote verbatim; the paper itself sets blood activity against the 0.078 µg/mL serum MBC and reports the ~100-fold shortfall. Crossref first deposit 2017-03-28; registry results 2021-11-03. Prospective; same holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator from the checker's missing list. Indiani 2019 full text (PMC page): quote verbatim in the abstract; prepublished 2019-01-22. New track for exebacase, opener, untested, not_measured. RULE QUESTION in the entry's judgement.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Indiani 2019 full text (PMC page): quote verbatim; rat AUC/MIC >=0.87 at 10 mg/kg stated. Rat endocarditis data were public in the S-1 of 2014-04-18 and the 10-K of 2015-03-26, so the 2014 opener holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Fowler 2020 quote verbatim. 10-K filed 2017-03-15 read: 'Estimated effective exposure, based on animal models of Staph aureus infections, was attained at the 0.25mg/kg dose'; absent from the 2016 10-K. ECCMID 2016 abstract not opened. See rule question on the year.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does the paired comparison date from the 2017 10-K (tier 5) statement that the animal-model exposure was attained, or from 2019 when the rat target was first in a tier 1-3 source? Kept same at 2017."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Huang 2021 full text (PMC page): quote verbatim; no AUC or human exposure target in the paper. Untested, no_prediction holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Wire 2022 full text: quote verbatim (MIC50 typeset 'MIC 50'); target AUC/MIC 24 cited as 'Ref. 5; unpublished data', first stated here (online 2022-01-10). Single-dose human PK was public in 2017, so retro holds. NCT03446053 results 2021-10-08 confirmed.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Schuch full text: quote verbatim; 26 independent studies and intraperitoneal dosing confirmed. Opener.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Fowler 2020 full text (PMC7324170): quote verbatim; primary was day-14 clinical response in mITT, P=0.31. 8-K of 2019-01-07 exhibit 99.1 read: 70.4% vs 60.0%, p=0.314. Registry results 2021-10-08 confirmed. Model 2013, prospective; contra on the primary.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: score against the all-patient primary miss (P = 0.31) or the prespecified exploratory MRSA subgroup, which was positive? The brief scores the primary endpoint, so the drafter's contra is kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract-level read (Europe PMC): quote verbatim, 50.0% vs 60.6%, P=.392. 8-K of 2022-07-13 read: DSMB futility stop on day-14 clinical response. Registry results 2023-10-18; Crossref online 2024-01-31.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Indiani 2019 full text: quote verbatim; 10 mg/kg plus daptomycin gave ~6-log vs ~3-log drop. Rat model public in the 2014 S-1 and 2015 10-K; sponsor deck cites ICAAC 2014. Opener at 2014 holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Fowler 2020 full text (PMC7324170): quote verbatim; primary was day-14 clinical response in mITT, P=0.31. 8-K of 2019-01-07 exhibit 99.1 read: 70.4% vs 60.0%, p=0.314. Registry results 2021-10-08 confirmed. Rat model public since 2014, prospective.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: score against the all-patient primary miss (P = 0.31) or the prespecified exploratory MRSA subgroup, which was positive? The brief scores the primary endpoint, so the drafter's contra is kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract-level read (Europe PMC): quote verbatim, 50.0% vs 60.6%, P=.392. 8-K of 2022-07-13 read: DSMB futility stop on day-14 clinical response. Registry results 2023-10-18; Crossref online 2024-01-31.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Indiani 2019 full text: quote verbatim apart from typesetting of 'log10' and 'Fig. 5B'. Sponsor deck cites a CDMRP/MIDRP talk of April 2017; the 10-K filed 2018-03-15 also describes the rabbit model. Opener at 2017 is a proxy.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Fowler 2020 full text (PMC7324170): quote verbatim; primary was day-14 clinical response in mITT, P=0.31. 8-K of 2019-01-07 exhibit 99.1 read: 70.4% vs 60.0%, p=0.314. Registry results 2021-10-08 confirmed. Rabbit model was public in the 10-K of 2018-03-15, before the Phase 2 result, so prospective; paper online 2019-01-22.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: score against the all-patient primary miss (P = 0.31) or the prespecified exploratory MRSA subgroup, which was positive? The brief scores the primary endpoint, so the drafter's contra is kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract-level read (Europe PMC): quote verbatim, 50.0% vs 60.6%, P=.392. 8-K of 2022-07-13 read: DSMB futility stop on day-14 clinical response. Registry results 2023-10-18; Crossref online 2024-01-31.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract-level (Europe PMC): quote verbatim; online 2012-12-28. Opener.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry read via API: quote is the whyStopped text verbatim; primary was safety; treatment failure by day 14 2/12 vs 3/13; results first posted 2021-08-17. Untested, unsettled holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Huang 2021 full text: quote verbatim. Opener of the tonabacase track on this system; Crossref first deposit 2021-06-13 (draft says online 2021-06-07), year 2021 either way.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: may an opener keep untested_reason when a later entry follows on its track? Lint demands it here because the scored entry shares the opener's year. Kept untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Huang 2021 quote verbatim (abstract). Model first public 2021, after the exebacase Phase 2 primary miss (8-K 2019-01-07), so a retrodiction that did not reproduce it: contra by the rule. See rule question on the MRSA subgroup.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: score against the all-patient primary miss (P = 0.31) or the prespecified exploratory MRSA subgroup, which was positive? The brief scores the primary endpoint, so the drafter's contra is kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Asempa full text (PMC page): quote verbatim; mean −1.03 log10 CFU/thigh with daptomycin across 15 to 90 mg/kg; prepublished 2019-12-09. Opener.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: may an opener keep untested_reason when a later entry follows on its track? Lint demands it here because the scored entry shares the opener's year. Kept untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Asempa quote verbatim; prepublished 2019-12-09, eleven months after the Phase 2 8-K (2019-01-07): retrodiction, never same. It showed added killing the patient primary had not: contra by the rule. Same rule question as efficacy 13.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: score against the all-patient primary miss (P = 0.31) or the prespecified exploratory MRSA subgroup, which was positive? The brief scores the primary endpoint, so the drafter's contra is kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Appended by the adjudicator from the checker's missing list. Kebriaei 2021 full text (PMC page): quote verbatim apart from spacing around P; online 2021-08-16. A further system, not the rabbit model. Opener.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Appended by the adjudicator. Model first public 2021-08-16, after the Phase 2 primary miss (8-K 2019-01-07): a retrodiction that did not reproduce it, contra by the rule, as efficacy 13 and 15. Same RULE QUESTION on the MRSA subgroup.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2014,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date; CHECKER_BRIEF 3: a year later than the earliest public date)",
+   "note": "Fowler 2020 quote verbatim. The S-1 filed 2014-04-18 (accession 0001193125-14-149004) already describes the toxicology: rat NOAEL, no hypersensitivity on first exposure, hypersensitivity on a second course. Earlier than the 2015 10-K the draft names.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Year 2015 to 2014 accepted (evidence rule 6): S-1 filed 2014-04-18 re-read, states rat NOAEL, no first-exposure hypersensitivity, hypersensitivity on a second course. Status stays untested, unpublished."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jun 2014 full text (PMC page): quote verbatim; dog signs only after more than one week of daily dosing; Crossref first deposit 2014-01-21. Opener.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jun 2017 full text: quote verbatim; fatigue, rigors, headache, myalgia in more than three participants; no animal comparison in the paper, a pairing. Jun 2014 model side read. Same holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry read via API: quote verbatim in the primary outcome description; serious events 2/12 vs 2/13, any adverse event 10/12 vs 12/13, chills 2 vs 0; results 2021-08-17. Same, strengthens.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract-level (Europe PMC): quote verbatim. Crossref first deposit 2016-06-24, online issue September 2016, print October 2016; year 2016 holds. Opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jun 2017 full text: quote verbatim; it cites the monkey study (ref 27) only as favourable safety. Monkey paper abstract-level; public 2016, before the 2017 Phase 1 paper, so prospective. An earlier congress report of the Phase 1 was not searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Owed entry, engagement, track mouse-mrsa-systemic-infection-sal200 / tonabacase: the 2012 opener's note carries the 2021 Phase 2a blood-culture result (NCT03089697, results first posted 2021-08-17: negative first blood culture 6/12 vs 5/13, secondary endpoint, trial stopped at 25 patients). Under the append rule this is its own 2021 entry (untested, untested_reason unsettled, strengthens true, source_tier 3), as efficacy 11 already is for the same trial.",
+  "Model system with no track: exebacase bactericidal activity in human blood and serum ex vivo (synergy with human serum albumin and lysozyme; MIC in human serum), which Indiani 2019 (https://doi.org/10.1128/AAC.02291-18, read in full) uses beside the rabbit model to support the 0.25 mg/kg dose. First public in a paper 2019-01-22, after the Phase 2 topline; the counterpart of sal200-serum-bactericidal-assay.",
+  "Not opened, listed for the adjudicator: exebacase with daptomycin in a mouse lethal pneumonia model (https://doi.org/10.1128/AAC.02723-20, 2021) and 'Exebacase in Addition to Daptomycin against MRSA' (https://doi.org/10.1128/AAC.00128-21, 2021); found by title in Europe PMC only, so whether either is a further system or the rabbit model again is unverified."
+ ],
+ "lint_after_models": [],
+ "lint_after_models_note": "lint.py on the current 30-entry draft: 0 findings, exit 0.",
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose 2 year: the 2017 10-K (tier 5) says the animal-model effective exposure was attained at 0.25 mg/kg, but the rat model's own target (AUC/MIC >= 0.87) was first in a tier 1-3 source on 2019-01-22 (Indiani). Does the paired comparison date from 2017 or 2019?",
+  "Efficacy 2, 5, 8, 13, 15: the Phase 2 missed its primary in all patients (P = 0.31) while the prespecified exploratory MRSA subgroup was positive and sponsor and authors called it proof of concept. The brief scores the primary, so contra stands; should retrodictions run mostly on MRSA isolates (thigh model, rabbit MW2) be scored against the primary miss or the MRSA subgroup?",
+  "Efficacy 12 and 14 carry untested_reason although each is followed by a later entry on its track; lint accepts it."
+ ],
+ "could_not_read": [
+  "fc.py returned HTTP 429 then 402 (payment required) on every scrape, so nothing was read through it; full texts came from Europe PMC XML and direct PMC pages, registry records from the ClinicalTrials.gov API, filings from SEC EDGAR.",
+  "Abstract only: Jun 2013 (10.1016/j.ijantimicag.2012.10.011), Jun 2016 (10.1111/1440-1681.12613), Fowler 2024 (10.1093/cid/ciae043).",
+  "Not opened: Fowler 2020 supplement (time-to-clearance curves), ECCMID 2016 and 2019 abstracts, ICAAC 2014 and CDMRP 2017 presentations (known only through sponsor filings), Indiani 2019 supplementary tables."
+ ]
+}

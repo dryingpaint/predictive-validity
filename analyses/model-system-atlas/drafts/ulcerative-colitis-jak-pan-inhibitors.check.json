@@ -1,0 +1,414 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/ulcerative-colitis-jak-pan-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Beattie 2017 full text (PMC5718031) read; quote verbatim in abstract; online 6 Dec 2017. Untested opener at the drug's first use in the model."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2022,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included, even when a later paper is the higher-tier source.",
+   "note": "Quote verbatim in the 2025 abstract; retro stands. Same 30-patient cohort's mucosal pSTAT3/STAT3 fall was public at ECCO 2022 (P401, online 21 Jan 2022), so year is 2022; keep src, name P401 in confidence_note.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Evidence rule 6: the cohort's mucosal pSTAT3 fall was public as ECCO 2022 P401 (21 Jan 2022; abstract read through Crossref). Retro stands, year 2022, src stays the 2025 paper, P401 named in confidence_note."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Brand 2021 abstract read (full text not retrieved); quote verbatim; online 23 Dec 2020. Untested opener for the explant system."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2022,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a paired comparison is dated at the later of its two sides.",
+   "note": "Quote verbatim in the 2025 abstract; retro stands. Patient side first public at ECCO 2022 (P401, 21 Jan 2022), after the explant paper (Dec 2020), so year is 2022, not 2025.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Evidence rule 6: paired comparison dated at its later side, the patient pSTAT3 result first public as ECCO 2022 P401 (21 Jan 2022). Retro stands, year 2022, src stays the 2025 paper."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Beattie 2017 discussion (full text). Paper states no human dose, exposure target or margin; untested with no_prediction is supported."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Beattie full text; bell-shaped curve (30 mg/kg TID no significant effect) confirmed. Europe PMC search 2005-2018 found no earlier tofacitinib colitis-model paper."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; paper cites phase 2 and 3 UC efficacy. Registry dates confirmed (NCT00787202 2013-04-16; NCT01465763 2016-06-07). Both NEJM quotes verbatim in abstracts. Retro supported."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gerlach 2021 abstract only; quote verbatim; online 18 Aug 2020. Retro with strengthens supported. Mouse dosing route not read; `route` codes the patients' route."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Beattie conclusions (full text). No peficitinib colitis-model paper found in Europe PMC. Opener for the sibling-dosed track."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6 (registry results posting sets first public date; paired comparison dated at the later side) and the retrodiction rule: a retrodiction that did not reproduce another drug's earlier failure is contra with retrodiction true.",
+   "note": "Sands 2018 abstract only; quotes verbatim; online 15 Jun 2018. EU register posted this trial's results 21 Dec 2016 (2013-000263-88, dose-response not significant), before the mouse paper: contra stands, year 2017, retrodiction true.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Evidence rule 6 and the retrodiction rule: EU register results (21 Dec 2016, page read) precede the mouse paper (Dec 2017), which did not reproduce the missed primary endpoint. Contra, year 2017, retrodiction true; src stays Sands 2018."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "De Vries 2019 abstract only; quote verbatim; online 19 Jan 2019. Untested opener for DSS."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract only; quote verbatim. Acute design failed, rescue design improved at 30 mg/kg only; authors say 'modestly affect'. Retro with partial is supported; contra is arguable (rule question)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Subramanyam 2023 abstract (open access record); quote verbatim; published 7 Mar 2023. Full text and 2025 author correction not retrieved."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Treatment after symptom onset eased colitis; dosing from transfer did not prevent it. Retro with partial supported. Author correction not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jang 2024 author manuscript (PMC11581922) read; quote verbatim. Journal version online 31 Jul 2024; the March 2024 bioRxiv posting was not re-opened (year 2024 either way)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in author manuscript; 48 patients enrolled prospectively, organoids from 23 at week 0. Donor counts sit in supplementary figures, not read. Retro kept under the house rule; see rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the bundled FDA pharmacology review text (NDA 203214, 39-week monkey study); tier 2. Review has no colitis model. Earlier journal reports of the toxicology were not searched."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "NEJM abstract only; quote verbatim. NCT01458951 results posted 2016-06-01 confirmed, so 2016 holds. Abstract names no lymphoma; registry adverse-event tables not read. Retro with partial supported under the house rule."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Mukherjee 2018 full text (PMC5980553; online 23 Mar 2018). Untested supported. Year 2014 rests on DDW Su1082, confirmed only as Crossref title and date (May 2014); its text stayed unreadable. Dated by readable text, 2018.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: an opener sits at the system's first public use; Crossref confirms the DDW abstract's title and May 2014 date, which is enough for existence. Untested at 2014; its dose statement stays unread."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "House rule: a model run or first made public after the patient result was known is retro, never same; CHECKER_BRIEF 3: for dose, the same drug's own earlier patient result makes it a retrodiction.",
+   "note": "NEJM quote verbatim (abstract). Model is a post hoc fit of tofacitinib's own phase 2 patient data, public 2012; its dose statement is readable only in 2018, after the phase 3 result (2016). Retro, not same.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "House rule and CHECKER_BRIEF 3: the model is fitted to the drug's own 2012 patient result and its dose statement is readable only in 2018, after phase 3 (2016). Retro, year 2018, the later side of the pairing."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Mousavi 2022 abstract read (no open full text); quote verbatim; online 4 Nov 2022. Europe PMC search found no earlier tofacitinib run in zebrafish colitis. Fish exposure route not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the abstract. Model first public Nov 2022, after the 2012 phase 2 patient result, so retro stands. The abstract names no patient trial; pairing is the models stage's.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Costa Filho 2025 full text read (PMC12590074); quote verbatim; online 31 Mar 2025. Tofacitinib 15 mg/kg given orally. Europe PMC search found no earlier tofacitinib run in rat TNBS colitis.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract and full text; oral dosing from 30 minutes before TNBS confirmed. Model run after the 2012 patient result, so retro stands; direction only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2021,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; the untested opener sits at the drug's first public use in the system.",
+   "note": "Flood quote verbatim (abstract; online 27 Sep 2022). The system was public earlier: Woznicki 2021 (doi 10.1038/s41419-021-04151-3, online 23 Sep 2021, full text read) rescued patient-derived colonic organoids from IFN-γ/TNF-α death with tofacitinib. First use 2021.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: a track opens at its drug's first use in the system. Woznicki 2021 (full text read) ran the same laboratory's assay with tofacitinib; donor disease is not part of the system. Untested, year 2021, src Woznicki."
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Flood 2022 abstract (New & Noteworthy); organoid donors not read. Retro stands at 2022 for this source. Woznicki 2021 owes an earlier retro entry on this track; this one would then need strengthens: true.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 18,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Texler 2022 full text read (PMC8688178; online 6 Oct 2021): oral gavage 30 mg/kg twice daily from day 4; histology and faecal lipocalin 2 fell, colon length not different. Retro with strengthens on mouse-dss-colitis; pairing is the adjudicator's.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 19,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Woznicki 2021 full text read (PMC8459343; online 23 Sep 2021); quote verbatim in Results. Organoids were from Crohn's disease donors. Retro at 2021 on human-colon-organoid-cytokine-death; Flood 2022 now carries strengthens.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 20,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sayoc-Becerra 2020 abstract read (PMID 31751457; online 21 Nov 2019); quote verbatim. Untested opener for a barrier-function system, kept apart from the organoid death assay.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 21,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sayoc-Becerra 2020 abstract read; quote verbatim (Conclusions). System first public after the 2012 patient result, so retro; the authors' comparison is with IBD patients and is hedged.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 22,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "He et al. 2019 abstract read (PMID 30995068, first author He, not Liu; online 17 Apr 2019); quote verbatim. Untested opener for mouse TNBS colitis in renin-transgenic mice.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 23,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "He et al. 2019 abstract read; quote verbatim. Model run after the 2012 patient result, so retro, direction only; pairing is the adjudicator's.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Verstockt, Volk et al. 2022 abstract read (PMID 35484689; online 28 Apr 2022); quote verbatim. A second patient pSTAT3 source in 2022; retro with strengthens on this track.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Verstockt, Volk et al. 2022 abstract read (PMID 35484689; online 28 Apr 2022); quote verbatim. A second patient pSTAT3 source in 2022; retro with strengthens on this track.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Texler 2022 full text read (PMC8688178; online 6 Oct 2021); quote verbatim. Untested opener for the colonic pSTAT3 readout in DSS mice; patient colonic pSTAT3 was first public in 2022.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Patient side: Verstockt, Volk et al. 2022 abstract (quote verbatim); model side: Texler 2022 full text. Retro at 2022 under the tile's convention for its engagement tracks (see rule question 1).",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Peficitinib phase 2b results were public before the mouse paper: EU Clinical Trials Register results for EudraCT 2013-000263-88 (protocol 54781532UCO2001, NCT01959282), first version published 21 Dec 2016, primary dose-response analysis not significant. https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-000263-88/results . Efficacy entry 5 should date from it (registry_date 2016-12-21) and name it in confidence_note. [ADJ: named in efficacy 5's confidence_note and registry_date (register page read directly); no new entry.]",
+  "Earlier public patient-side engagement data: Verstockt et al., ECCO 2022 abstract P401, 'Tofacitinib tissue exposure correlates with endoscopic outcome', J Crohns Colitis 2022;16(Suppl 1), doi 10.1093/ecco-jcc/jjab232.528, online 21 Jan 2022 (same 30 patients; mucosal pSTAT3/STAT3 fell in responders, p=0.05, not in non-responders). [ADJ: named in the confidence_note of engagement 2 and 4, which move to 2022 (abstract read through Crossref); no new entry.]",
+  "A second patient colonic pSTAT3 source not in the draft: Verstockt, Volk et al., Aliment Pharmacol Ther 2022, doi 10.1111/apt.16955 (PMID 35484689, online 28 Apr 2022): 59 tofacitinib-treated UC patients, gradual decrease of mucosal pSTAT3 in remitters and non-remitters. Abstract read only. It would strengthen both engagement tracks from 2022. [ADJ: added as engagement 5 and 6 (retro, 2022, strengthens) and as the patient side of engagement 8; abstract read.]",
+  "Texler et al., Cell Mol Gastroenterol Hepatol 2022 (PMID 34624526, online 6 Oct 2021): tofacitinib in mouse DSS colitis from another laboratory. Abstract read only; it reports immune-cell effects and pharmacokinetics and does not state a colitis efficacy result, so whether it owes an entry on mouse-dss-colitis needs the full text. [ADJ: see the models-check item below; added.]",
+  "Gerlach 2021 (doi 10.1093/ecco-jcc/jjaa162) also reports a humanized mouse model of colitis (reduced gut homing of UC patients' T cells under tofacitinib). That system has no track; abstract read only. [ADJ: NOT added. Abstract read (PMID 32808031): the humanized-mouse readout is gut homing of patients' T cells, with no colitis outcome and no patient counterpart stated, so the abstract does not decide which cell it belongs to; full text paywalled.]",
+  "Unread candidate for a patient-level system: Brand EC et al. 2025 (PMID 40986406), 'Mucosal kinase activity and inflammatory profiles in inflammatory bowel disease, and in relation to tofacitinib response'. Title only seen. [ADJ: NOT added. The models stage read the full text and judged it a baseline biomarker of response, not a model system; not re-read.]",
+  "Models check, owed entry on mouse-dss-colitis (confirmed from full text, PMC8688178): Texler et al., Cell Mol Gastroenterol Hepatol 2022;13(2), PMID 34624526, online 6 Oct 2021. BALB/c mice, oral gavage 30 mg/kg twice daily from day 4 of DSS (therapeutic). Colon length 'was not statistically different', but 'treatment with tofacitinib resulted in a significant reduction in the histologic severity of colitis which was further corroborated by a strong reduction of the fecal inflammatory biomarker lipocalin 2'. Owes a retro efficacy entry dated 2021 (second laboratory; the authors write 'In contrast to previously published data, tofacitinib significantly ameliorated DSS colitis'). The same passage reports colonic pSTAT3 'almost reduced to baseline levels under tofacitinib therapy' (immunohistochemistry), an engagement readout in DSS mice that has no entry. [ADJ: added as efficacy 18 (retro, 2021, strengthens, mouse-dss-colitis) and engagement 7 (untested opener, 2021) and 8 (retro, 2022); full text read.]",
+  "Models check, owed entries on human-colon-organoid-cytokine-death: Woznicki et al., Cell Death Dis 2021, doi 10.1038/s41419-021-04151-3 (PMID 34556638, PMC8459343, online 23 Sep 2021; full text read). 'upadacitinib, baricitinib and a pan-JAK inhibitor tofacitinib dose-dependently rescued CD-derived colonic organoids from IFN-γ/TNF-α'; the abstract adds that inhibiting this death pathway 'may contribute to the therapeutic efficacy of anti-TNFs and JAKinibs'. It is the earlier first use of this system with tofacitinib (untested opener 2021) and owes a retro entry in 2021. The organoids came from Crohn's disease colonic biopsies, not UC. [ADJ: added. Efficacy 16 (opener) moves to 2021 with Woznicki as its source; efficacy 19 is the 2021 retro; efficacy 17 carries strengthens. Full text read; Crohn's donors recorded on both entries.]",
+  "Models check, system with no track: Sayoc-Becerra et al., Inflamm Bowel Dis 2020;26(3):407, doi 10.1093/ibd/izz266 (PMID 31751457; print 1 Feb 2020, online date not checked, likely Nov 2019). Tofacitinib rescued IFN-γ-induced barrier dysfunction (FITC-dextran permeability) in T84 cells and primary human colonoids; the authors 'indicate a potential contribution of improved epithelial barrier function to the beneficial effects of tofacitinib in IBD patients'. Abstract read only. A barrier readout, not cell death, so not the same system as human-colon-organoid-cytokine-death. [ADJ: added as efficacy 20 (untested opener) and 21 (retro), both 2019 (online 21 Nov 2019), model_id human-colonoid-ifng-barrier-dysfunction; abstract read only, full text not retrievable.]",
+  "Models check, system with no track: Liu et al., Am J Physiol Gastrointest Liver Physiol 2019, doi 10.1152/ajpgi.00053.2019 (PMID 30995068, online 17 Apr 2019). Tofacitinib 'alleviated colitis, and prevented death of RenTg mice in TNBS model' (mouse TNBS colitis in renin-transgenic mice). Abstract read only; a mechanistic use of the drug, after the patient result. [ADJ: added as efficacy 22 (untested opener) and 23 (retro), both 2019, model_id mouse-tnbs-colitis-renin-transgenic; abstract read only. The first author is He (He L, Du J, Chen Y, Liu C, ...), not Liu. Its colonic JAK2/STAT phosphorylation readout has no engagement entry.]"
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement 2 and 4: both models post-date the 2012 patient efficacy result on the target, so they are retrodictions, but the colonic pSTAT3 measurement they are paired with (first public 2022) post-dates both. Is that pairing `retro` (house rule: a model first public after the patient result is never `same`) or the model's first prospective prediction, scored `same`? Checker kept retro.",
+  "Efficacy 5: with the peficitinib result public in Dec 2016, the tofacitinib-dosed mouse (Dec 2017) is a retrodiction that did not reproduce a sibling's failure. Is the entry's year the model's first public date (2017) and should its `src` stay the 2018 paper while the opener and the contra share one year on the track?",
+  "Efficacy 5: the primary endpoint was a dose-response test, not a comparison with placebo, and the authors write that 'evidence of efficacy was suggested'. Does a missed dose-response primary count as the class failing in patients (contra), or is it `untested` with `unsettled`?",
+  "Efficacy 7: DSS failed in the acute design and gave a modest effect at the top dose in the rescue design. Is a retrodiction that reproduces the patient result in one of two designs `retro` with partial, or `contra`?",
+  "Efficacy 11: patients were enrolled prospectively and biopsied before treatment, but sensitivity classes were defined on the same 23 donors and the class result was already known. Is a patient-level prediction of who responds a retrodiction because class efficacy was public, or `same`?",
+  "Safety 2: the toxicology was run before patients were dosed but first public in 2012, after tofacitinib's own patient infection data. Does first public date alone make it `retro`, and is a monkey lymphoma finding with no lymphoma signal in the UC trials `partial` or a wrong prediction (`contra`, opposite)?",
+  "Dose 2 and 3 (models check): the exposure-response model is a post hoc fit of patients' phase 2 data, not a preclinical system, and the phase 3 dose was fixed when OCTAVE began in 2012, before any public version of the analysis. Is a model fitted to the drug's own patient data a model system for the dose cell at all? If it is, does the 2012 phase 2 patient result at 10 mg twice daily make every later pairing a retrodiction (checker proposed retro), and is the retro entry's year 2016 (patient side, model dated by the unread 2014 abstract) or 2018 (the first readable dose statement)?",
+  "Efficacy 16 and 17 (models check): Woznicki 2021 ran the same interferon plus TNF-α death assay with tofacitinib in colonic organoids from Crohn's disease patients. Does a donor disease other than UC make that a different system for this tile, or the same track's first use (checker proposed first use 2021)?",
+  "Adjudication, dose 2 and 3: settled as untested (2014) and retro (2018) on the assumption that the exposure-response model is a model system at all; if a model fitted to the drug's own patient data is not one, both entries drop.",
+  "Adjudication, efficacy 16, 17 and 19: the organoid track was opened at Woznicki 2021 on the reading that the brief restricts the disease of the patients compared, not of a model's donors. If Crohn's-donor organoids are a different system on a UC tile, entry 19 drops and entry 16 returns to Flood 2022.",
+  "Adjudication, efficacy 5: a missed dose-response primary was scored as the class failing on its primary endpoint (contra), since no dose separated from placebo on the primary measure either; the authors' 'evidence of efficacy was suggested' rests on secondary endpoints."
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/ulcerative-colitis-jak-pan-inhibitors.json",
+  "run_by": "CHECKER_BRIEF / models",
+  "output": "unknown keys: {}\n0 findings\nexit 0",
+  "findings": []
+ },
+ "adjudicated_by": "ADJ_TASK",
+ "lint_after_adjudication": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/ulcerative-colitis-jak-pan-inhibitors.json",
+  "run_by": "ADJ_TASK",
+  "output": "unknown keys: {}\n0 findings",
+  "findings": []
+ }
+}

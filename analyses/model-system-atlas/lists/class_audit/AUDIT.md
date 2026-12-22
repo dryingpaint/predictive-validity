@@ -195,6 +195,48 @@ diseases (33 with more than one); 850 diseases have no tracked tile.**
    These feed the ChEMBL-mechanism fallback and the potency frames.
 5. Add belantamab's 2020-08-05 approval.
 
+## 5. Redraw on the current database, with the no-target programs reviewed
+
+Sections 1 to 4 describe the first review (847 moieties, snapshot 2026-11-02). The register now in
+`register.csv`, `class_members.csv` and `lists/named_contexts.csv` is drawn on the current database with
+`reviews.csv` at 1,633 moieties. The 786 added reviews cover every novel program the database gives no
+target, plus well-known members of mechanisms that the database target alone placed below three programs.
+
+**Result: 3,529 register rows; 182 tracked tiles in 91 of 937 diseases; no in-scope moiety unreviewed.**
+Of the 5,197 novel programs, 4,405 are in a mechanism, 549 have no molecular target (cell therapies,
+herbal products, nutrients, microbiome products), 138 have an undisclosed target and 105 are not novel.
+The register holds 258 two-program and 3,089 one-program mechanisms, which get no tile.
+
+Seventeen mechanisms reached three programs and became tiles:
+
+| disease | mechanism | programs | members |
+|---|---|---|---|
+| chronic hepatitis B virus infection | HBV core (CAM) inhibitors | 3 | bersacapavir, morphothiadine, vebicorvir |
+| chronic obstructive pulmonary disease | CXCR2 antagonists | 3 | QBM076, azd-5069, danirixin |
+| colorectal cancer | anti-PDCD1 antibodies | 3 | camrelizumab, nivolumab, retifanlimab |
+| hepatocellular carcinoma | GPC3-directed depleters | 3 | BMS-986183, GPC3-CAR-T cells, codrituzumab |
+| hyperlipidemia | anti-PCSK9 antibodies | 7 | alirocumab, bococizumab, ebronucimab, evolocumab, frovocimab, recaticimab, tafolecimab |
+| influenza | anti-influenza HA stem antibodies | 5 | CT-P27, cr-8020, gedivumab, medi-8852, vis-410 |
+| myasthenia gravis | anti-FCGRT antibodies | 3 | batoclimab, nipocalimab, rozanolixizumab |
+| plasma cell myeloma | CD38-directed depleters | 4 | daratumumab, felzartamab, isatuximab, mezagitamab |
+| psoriatic arthritis | anti-IL23A antibodies | 3 | SUNPG1623, guselkumab, risankizumab |
+| rabies | anti-rabies virus glycoprotein G antibodies | 4 | foravirumab, mazorelvimab, rafivirumab, zamerovimab |
+| respiratory syncytial virus infectious disease | RSV F protein inhibitors | 5 | BTA-C585, presatovir, rilematovir, sisunatovir, ziresovir |
+| respiratory syncytial virus infectious disease | anti-RSV F protein antibodies | 3 | clesrovimab, gontivimab, nirsevimab |
+| rheumatoid arthritis | JAK1 inhibitors | 5 | INCB47986, filgotinib, itacitinib, ivarmacitinib, upadacitinib |
+| rheumatoid arthritis | anti-IL6 antibodies | 3 | clazakizumab, olokizumab, sirukumab |
+| tinea pedis | fungal CYP51 (azole) inhibitors | 3 | bifonazole, luliconazole, oteseconazole |
+| type 2 diabetes mellitus | GIPR/GLP1R agonists | 3 | NNC0090-2746, RO6807952, tirzepatide |
+| urinary tract infection | bacterial beta-lactamase (diazabicyclooctane) inhibitors | 3 | avibactam, durlobactam, relebactam |
+
+One tile left the tracked set. Small cell lung carcinoma anti-PDCD1 antibodies now has two novel
+programs (camrelizumab, toripalimab): nivolumab's program in that disease is no longer a novel Phase 2
+entrant in the window on the current database. Its draft and stored tracks remain, and the summary table no longer lists it.
+
+SUNPG1622 and SUNPG1623 are tildrakizumab (`same_entity_as`). Pathogen and non-protein targets are
+written as free-text labels (`bacterial FabI`, `M. tuberculosis DprE1`, `influenza HA stem`), one label
+per target. A drug with several unrelated targets carries `selectivity = no target` and forms no mechanism.
+
 ## Not verified
 
 - 42 moieties (44 programs) have an undisclosed mechanism (e.g. AL-53817, BLI1100-x, SPARC codes) and are

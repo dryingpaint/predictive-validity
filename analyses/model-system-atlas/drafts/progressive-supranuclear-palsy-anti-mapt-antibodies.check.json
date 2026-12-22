@@ -1,0 +1,337 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/progressive-supranuclear-palsy-anti-mapt-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 24075978 abstract holds the quote; epub 2013-09-26. Chai 2011 (PMID 21841002, epub 2011-08) confirms 2011 passive immunisation in JNPL3 and P301S. rTg4510 in the model description is used by no source cited here."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PubMed abstract; PMC5727571 has the 'Consistent with peripheral administration of HJ8.5 to mice' sentence, four PSP patients, NCT02494024. Mouse plasma-tau rise public Jan 2015 (PMC4369277), so prospective. Readout tier direct versus proximal is open."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC6298197 discussion; monkey data cited as manuscript in preparation. Opener stands at 2018 unless an earlier congress disclosure of the monkey data exists; none searched (web search budget exhausted)."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement, a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction, scored retro, never same; rule 6 dating (earliest public date; a pairing dates at the later side)",
+   "note": "Quote and 'consistent with observations ... in nonhuman primates' verified in PMC6298197 (epub 2018-12-17). Monkey data first public then, after tilavonemab PSP plasma tau (Apr 2017) and gosuranemab PSP CSF at CTAD Dec 2017: a retrodiction.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Brief 'What the model is' and house dating rule: monkey data first public in 2018, after gosuranemab PSP CSF data (CTAD December 2017) and tilavonemab plasma tau (2017). First public date decides, not when it was run: retro."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement, a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction, scored retro, never same; rule 6 dating (earliest public date; a pairing dates at the later side)",
+   "note": "Dam quote verbatim in abstract. PSP phase 1b CSF unbound tau fell 90-96%, first public at CTAD Dec 2017 (Alzforum gosuranemab page), not 2019; pairing dates at the monkey side, 2018. Patient data predate the model: retro.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Same rule as engagement 4. Year 2018 accepted (rule 6): patient side public December 2017 (CTAD, per Alzforum), monkey side 2018, pairing dates at the later. Dam manuscript confirms phase 1b CSF fell about 90%."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (PMID 32991997, epub 2020-09-28). Abstract says 'pathological human brain homogenates', never AD/PSP homogenate: the model description and the 'ad-lysate' id are carried from the Alzheimer tile, unsupported for PSP at abstract level."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote and the 'consistent with the >90% target engagement observed in the CSF of some clinical trial dosing cohorts' sentence both in the abstract; PSP-patient CSF named. Retro by date holds. Full text not read."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in 2013 abstract; Yanamandra 2015 full text states no human target (50 mg/kg i.p. gave about 1 ug/mL CSF). West 2017, the preclinical-and-clinical summary, is paywalled; its dose rationale stays unread by drafter and checker.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5: West 2017 abstract (PMID 29181488), read by the adjudicator, states no preclinical dose rationale or human exposure target; full text closed, no repository copy. Nothing checkable published: untested, no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Qureshi converts monkey 0.5-20 mg/kg to a human-equivalent 10-387 mg, but in the discussion beside the human result, not as a pre-trial target; no margin or NOAEL stated. The draft note should mention it."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PMID 24075978 abstract; P301S mice, ventricular infusion, cognition improved. Opener at this drug's first use is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote and futility stop (2019-07-03) in abstract; registry NCT02985879 primary PSPRS week 52, results posted 2021-02-03. Alzforum dates AbbVie's disclosure 26 Jul 2019 (earnings call), so 2019 holds. Full text not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC6298197, but the mouse line is unnamed, so membership of the P301 system is inference. Alzforum cites a Nov 2012 conference report of the antibody in FTD mouse models: the opener may predate 2018.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opener moved to 2013; iPierian reported IPN007's mouse version in P301L tauopathy mice at SfN (release 13 Nov 2013; BioCentury 25 Nov 2013). Dam manuscript names rTg4510 for IPN002, so the P301 system holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote and primary result (10.4 vs 10.6, P=0.85) in PMID 34385707 abstract; registry NCT03068468 primary PSPRS week 52, posted 2020-12-21. Alzforum dates Biogen's announcement 13 Dec 2019. Contra holds on whichever tau-transgenic line IPN002 used."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC10474108 (epub 2023-09-01). Calibration on tau from AD and PSP brain extracts confirmed in the paper, so the description applies to PSP."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and 'reproduced the observed clinical effects of gosuranemab' verified. The paper gives gosuranemab's PSP doses as 2000 and 4000 mg (tilavonemab's regimen; PASSPORT dosed 50 mg/kg per my recollection, unverified): simulated regimen may differ from the trial's."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opening quote verbatim; tilavonemab simulated at 2000 and 4000 mg Q4W for 52 weeks in PSP, matching NCT02985879."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim but only restates the trial failure; the model result is the 'neither of the two doses was able to reduce the uptake of synaptic cleft oligomeric tau' sentence, also verified. Retro by date holds."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim; no tolerability statement in Yanamandra 2013 abstract, 2015 full text or 2017 full text. West 2017 full text unread, and it may hold toxicology. The note itself says toxicology is unpublished, which rule 5 lists before no_prediction.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: status untested stands; is the reason unpublished (sponsor toxicology not public) or no_prediction (the efficacy mice, whose papers are public, are silent)? Drafter's no_prediction kept. West 2017 abstract gives no toxicology; full text unreadable."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC6298197; no animal safety finding, NOAEL or margin in the paper (it cites FDA starting-dose guidance only). Manifest rows are 'no NDA/BLA'. Boxer 2019 and Dam abstracts report tolerability like placebo."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Bloomingdale 2022 full text (PMC9478891, epub 2022-09-02): quote verbatim. Merck brain PBPK-PD model on the Chang 2019 antibody PBPK model; gosuranemab is its human validation case. Untested opener at 2022, in_silico, class level."
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim; data 'from a phase 1b study in PSP patients was digitized from the literature (Boxer 2019)', affinity from Bright 2015. Published 2022, after those patient data: retro, never same. Partial (150 mg underpredicted) fits. Year 2022 holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in PMID 24075978 abstract and PMC3924573 (epub 2013-09-26); HEK293 RD(dK280)-CFP/YFP FRET cells, P301S lysate, HJ8.5 blocks from 0.25 ug/ml. Untested opener 2013; separate track from the dosed mice is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Hoglinger abstract (PMID 33609476): quote and futility stop 2019-07-03 verbatim. PMC3924573: 'HJ8.5 was the most potent in blocking the uptake and seeding activity'. Assay 2013 predates any patient result: prospective. Contra, 2019, primary PSPRS hold."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Courade full text (PMC6208734): quote verbatim (Fig. 7 legend); antibody B 74% 'only at the highest doses tested'. B's V-region from US 2015/0183855 A1 (Washington University, HJ8.5 named), checked on Google Patents. Epub 2018-09-20, not August; year 2018 holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF: a model never run under the patient population the trial used made no prediction for it (untested); rule 5 no_prediction; standing cross-indication rule (another indication's data without a source tying this disease's program to it: untested, no_prediction)",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Both quotes verified. Antibody B met AD-brain seeds only; Courade ran PSP seeds with antibody D alone and treats PSP tau (4R) as a separate condition. No source ties the AD-seed result to PSP patients: untested, no_prediction.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Brief (safety bullet, stated generally): a model never run under the patient population the trial used made no prediction. Antibodies A and B met AD-brain seeds only; no source ties that to PSP patients. Untested, no_prediction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in PMC6208734 (Fig. 7 legend); 'antibody A was essentially inactive'. A's V-region from WO 2014/028777A2 (iPierian, IPN002 named), checked on Google Patents. Opener 2018 (epub 2018-09-20), before PASSPORT's December 2019 readout: prospective, untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF: a model never run under the patient population the trial used made no prediction for it (untested); rule 5 no_prediction; standing cross-indication rule (another indication's data without a source tying this disease's program to it: untested, no_prediction)",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Dam abstract (PMID 34385707): both quotes verbatim. Antibody A met AD-brain seeds only; PSP seeds were run with antibody D alone. The assay stated nothing about gosuranemab on PSP tau, and no source ties the two: untested, no_prediction.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Brief (safety bullet, stated generally): a model never run under the patient population the trial used made no prediction. Antibodies A and B met AD-brain seeds only; no source ties that to PSP patients. Untested, no_prediction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "Appended by the adjudicator (owed entry, Sopko 2020). Quote verbatim in the PubMed abstract (PMID 32991997, epub 2020-09-28). Untested opener of the efficacy side of the ex-vivo track; full text not readable."
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "Appended by the adjudicator (owed entry). Dam quote verbatim in the PubMed abstract (PMID 34385707); PSP-homogenate depletion stated in Dam's accepted manuscript. Assay public September 2020, after PASSPORT's December 2019 miss, and did not reproduce it: contra, retrodiction."
+  }
+ ],
+ "missing": [
+  "Gosuranemab PSP phase 1b (NCT02460094) CSF unbound N-terminal tau fell 90-96% at day 29, first presented at CTAD December 2017 and published in Boxer 2019 (doi 10.1016/S1474-4422(19)30139-5): an earlier public date than the draft's 2019, and it predates the monkey data's first publication. Source: https://www.alzforum.org/therapeutics/gosuranemab (secondary; Boxer full text not retrieved).",
+  "Tilavonemab phase 2 PSP target engagement: Hoglinger 2021 reportedly showed lower CSF free tau and higher plasma total tau on drug (https://www.alzforum.org/therapeutics/tilavonemab; not in the abstract). No strengthening entry on the tilavonemab plasma-tau track uses it.",
+  "Biosensor-cell seeding assay with P301S brain lysate, used to pick HJ8.5 (Yanamandra 2013 abstract, doi 10.1016/j.neuron.2013.07.046; Kfoury 2012 and Funk 2015 per Alzforum): an in-vitro system for this class with no track.",
+  "Earlier disclosures of IPN002/IPN007 in tau-transgenic mice (iPierian conference report, November 2012, cited by Alzforum; Bright 2015): they would name the mouse line and move the gosuranemab mouse opener before 2018. Not retrieved.",
+  "West 2017 full text (doi 10.14283/jpad.2017.36), 'Preclinical and Clinical Development of ABBV-8E12': the likely place for tilavonemab toxicology and dose rationale; paywalled, unread by drafter and checker. Phase 1 results were also presented at conferences in 2016 per Alzforum.",
+  "Candidate from memory, not opened: Courade 2018 (Acta Neuropathol, Epitope determines efficacy of therapeutic anti-tau antibodies in a functional assay with human Alzheimer tau), a cell seeding assay reporting weak neutralisation by N-terminal antibodies before the 2019 failures; whether it used the member antibodies or PSP tau is unchecked.",
+  "Not verified in this check: Boxer 2019, Dam 2021, Hoglinger 2021, Sopko 2020 and West 2017 full texts (no open copy; Europe PMC and E-utilities refused repeat calls); sponsor press releases (web search budget exhausted, dates taken from Alzforum).",
+  "Sopko 2020 (doi 10.1016/j.nbd.2020.105120), efficacy cell of the existing ad-lysate-immunodepletion-gosuranemab track: gosuranemab immunodepletion of AD, CBD and PSP insoluble tau cut seeding in biosensor cells (full text as read for the sibling Alzheimer tile's check; abstract only here). First public September 2020, after PASSPORT missed PSPRS in December 2019, so a retrodiction that did not reproduce the failure (contra). The draft has no efficacy entry on this track."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A model study plainly run before the first human dose (IND-enabling monkey PK/PD) but first made public in the same paper as the human result, after patient results on the same target were already public: is it a retrodiction by its publication date, or prospective because it was run first?",
+  "Does the target-level retrodiction test for engagement compare any earlier patient engagement result on the target (tilavonemab plasma tau, 2017) with a model that uses a different readout (CSF unbound N-terminal tau), or only an earlier result on the same readout?",
+  "May one model_id cover several tau-transgenic lines (JNPL3, P301S, P301L, rTg4510) when each member drug used a different, or an unnamed, line? The description must be identical across entries, yet no source in this tile uses rTg4510.",
+  "When a source describes a member drug's animal model without naming the line, does the drug get a track on an existing system by inference, or a new model_id for the unnamed system?",
+  "Is a human-equivalent dose that the model's paper derives from the animal doses, printed beside the human result, a model-stated dose target, or does the target have to be stated before the human data?",
+  "For a paired entry whose earliest patient disclosure is a congress report known only through a secondary news source, does that date set the year when the peer-reviewed paper's full text could not be read?",
+  "On an animal track whose published papers are silent on safety while the sponsor's toxicology is not public, is untested_reason unpublished or no_prediction?",
+  "An ex-vivo assay run on another disease's patient material (AD-brain tau seeds), used by no PSP program, whose paper tests PSP material only with a non-member antibody: is its result for the member antibodies a prediction for PSP patients (scored, as the draft does at low confidence), or untested / no_prediction like a cross-indication track with no tying source? The P301S-lysate assay is scored here because it selected the clinical antibody."
+ ],
+ "lint_after_models": "1 finding: engagement entry 3 (cyno-csf-nterminal-tau, gosuranemab, 2018 opener): latest entry of its track is untested without untested_reason. It arises from the first check's pending corrections of engagement entries 4 and 5 to retro, which leave the opener as the track's latest prospective entry; not one of the added entries. It clears if adjudication keeps 4 or 5 as same, or once entry 3 carries an untested_reason. The two corrections proposed in this pass (efficacy 12 and 14 to untested) add two findings of the same kind until those entries carry untested_reason: no_prediction or adjudication keeps them same.",
+ "adjudication": {
+  "by": "adjudicator",
+  "date": "2026-12-22",
+  "not_read": [
+   "Boxer 2019 full text (closed; abstract has no CSF figures)",
+   "Hoglinger 2021 full text (Lancet refused; CSF free tau and plasma total tau known only from Alzforum, and the registry record posts no such outcome), so no tilavonemab phase 2 engagement entry was appended",
+   "West 2017 full text (closed)",
+   "Sopko 2020 full text (ScienceDirect refused)",
+   "Dam 2021 version of record (accepted manuscript read instead)",
+   "iPierian 13 Nov 2013 press release page (search excerpt only; BioCentury 25 Nov 2013 read)",
+   "AAIC 2018 and AD/PD 2019 congress abstracts cited in the Dam manuscript"
+  ],
+  "missing_settled": "Items 3 and 6: tracks exist, nothing further owed. Item 1: applied as the year correction on engagement 5. Item 4: applied as the year correction on efficacy 3 (2013). Item 8: efficacy entries 15 and 16 appended. Items 2, 5 and 7: sources could not be read; no entry appended."
+ }
+}

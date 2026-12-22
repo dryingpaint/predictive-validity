@@ -1,0 +1,255 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/obesity-disorder-gcgr-glp1r-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Henderson 2016 full text read. Quote verbatim in section 3.2. Opener; 2015 is a proxy from the first-in-human start, as the draft says."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Wynne 2005 abstract (PMID 16046306): quote verbatim; energy intake fell 25-35%. Mouse data public 2016, after this human result, so retro is right. Oxyntomodulin as the earlier same-target result is a rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ambery 2018 abstract (PMID 29945727, epub 2018-06-23): quote verbatim; NCT02548585 results posted 2019-04-05. Appetite is an adverse-event count (20% vs 0), not a measured intake. Earlier congress date not searched: web search unavailable."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Di Prospero 2021 abstract (PMID 33475251): quote verbatim; NCT03586830 results posted 2020-01-07. Neither trial abstract reports food intake or a challenge test, so untested/not_measured holds. A 2019 sponsor disclosure was not searched."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Henderson 2016 full text read. Quote verbatim. The paper states no human dose, exposure target, NOAEL or margin; the mouse exposures are observations. untested/no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Alba 2021 abstract (PMID 33475255): quote verbatim. PubMed search for HM12525A / JNJ-64565111 / efinopegdutide returns no animal pharmacology or toxicology paper; unpublished holds. The 2016 opening year is probably late (Hanmi work predates the 2015 Janssen licence); unverified."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Henderson 2016 full text read. Quote verbatim in section 3.4; weight loss 21% and 30% at 10 and 30 nmol/kg against +2.5% on vehicle. Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Wynne 2005 abstract: quote verbatim; 2.3 kg vs 0.5 kg over 4 weeks. Henderson cites this result in its introduction without setting it beside its own data, so paired and retro are right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ambery 2018 abstract: quote verbatim; both primary endpoints met (weight -3.84 vs -1.70 kg; glucose AUC). Registry date confirmed. patient_trials quotes and any 2017 congress date not verified."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Alba 2021 abstract: quote verbatim; primary endpoint (weight at week 26) met, -6.8% to -10.0% vs placebo. NCT03486392 results posted 2020-02-05. Sibling-drug mice are allowed (product_in_model false). A 2019 sponsor disclosure would move the year; not searched."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF safety: 'A model never run under the regimen, dose schedule or patient population the trial used ... made no prediction for it: untested' appears only in the safety question; efficacy has no such exemption, and no_prediction (rule 5) needs a readout with no human counterpart.",
+   "note": "Henderson 2016 full text read. Quote verbatim. The non-obese-animal exemption is written under safety only; the paper itself presents the monkey weight loss as efficacy. Under the efficacy rules as written this track reads retro 2016, then same 2018.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does the population rule (a non-obese animal for obese patients makes no prediction), written under safety, apply to efficacy? If not, the opener stays untested and retro 2016 and same 2018 entries are owed."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Henderson 2016 full text read. Quote verbatim in the closing summary. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ambery 2018 abstract: quote verbatim; glucose fell, so the stated absence of a glucose rise held. The quote is the efficacy conclusion, so support is indirect; low confidence is right. Fasting glucose in the full text not read."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Henderson 2016 full text read. Quote verbatim; one female was killed on Day 36 after weight loss. Lean animals against obese patients is the brief's own safety example, so untested follows. Patient rates from Nahra 2021 not re-read (lookup refused)."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Alba 2021 abstract: quote verbatim. No public efinopegdutide toxicology found on PubMed; no NDA, so no FDA review. unpublished holds. Glucose rise claim matches Di Prospero 2021 abstract."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Tan 2013 abstract (PMID 23248172, epub 2012-12-17): quote verbatim. Opener, untested, 2012 holds. Native hormones by infusion, no member drug; class-level is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Wynne 2005 and Cegla 2014 abstracts: both quotes verbatim (epub 2014-06-17). Intake result post-dates the oxyntomodulin trial, so retro 2014 holds. Not 2012: Wynne 2006 found resting energy expenditure unchanged on oxyntomodulin, so Tan reproduced nothing.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Golubic 2024 abstract: quote verbatim. NCT03596177 record opened: results posted 2021-01-15 and list energy intake and total, activity and resting energy expenditure, so 2021 holds. Same with partial follows the partial-agreement rule. Earlier congress abstract not searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bosch 2021 abstract (PMID 34889083, epub 2021-12-24): quote verbatim. Validated on dulaglutide and semaglutide only, no member drug, so untested/no_prediction and 2021 hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bosch 2024 abstract (PMID 38403793, epub 2024-02-25): quote verbatim. Model calibrated to the NCT02548585 data public since 2018, so retro, not same; class level right. An earlier pharmacometrics congress poster was not searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Added on adjudication (owed entry). Golubic 2024 abstract: quote verbatim. NCT03596177 results posted 2021-01-15 with energy expenditure, so 2021 holds. Same with partial under the partial-agreement rule; contra on expenditure alone is an open rule question.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status rule: partial agreement is same with source_calls_it partial; intake fell as in mice, energy expenditure did not rise. Year 2021 verified on the registry record. Rule question on the receptor-specific readout stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Tan 2013 abstract: quote verbatim; the next sentence says long-term studies are required to show weight loss. Opener, untested, 2012 holds. The challenge measured no weight; see rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ambery 2018 abstract (epub 2018-06-23): quote verbatim; both primary endpoints met, weight -3.84 vs -1.70 kg. Golubic patient_trials quote verbatim. Prospective for a member drug, so same, not retro. 2017 congress abstract not searched: web search exhausted.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Alba 2021 abstract: quote verbatim; primary endpoint met, -6.8% to -10.0% vs placebo at week 26. NCT03486392 results posted 2020-02-05, primary completion 2019-03-08. A 2019 Hanmi or Janssen disclosure would move the year; not searched, web search exhausted.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Ambery 2018, Br J Clin Pharmacol, doi:10.1111/bcp.13688 (PMID 29926478, epub 2018-08-07): single-dose MEDI0382 in healthy volunteers; vomiting and nausea mostly at >=150 ug and a dose-dependent heart-rate rise. The earliest human safety and PK record for cotadutide; the draft has no entry from it. Abstract read.",
+  "Efinopegdutide's own animal model (Hanmi HM12525A in DIO mice): PubMed holds no paper, confirming the draft. Hanmi congress abstracts could not be searched (web search budget used up) and would not be tier 1-3 in any case.",
+  "Not searched, web search unavailable: a 2019 Hanmi/Janssen disclosure of the JNJ-64565111 phase 2 results, which would predate the 2020 registry postings used for engagement 4 and efficacy 4; and a 2017 congress abstract of the MEDI0382 phase 2a results, which would predate 2018 on engagement 3, efficacy 3 and safety 2.",
+  "Models pass: dio-mouse / cotadutide engagement has no entry for the mice's energy-expenditure readout. Henderson 2016 section 3.5 (full text read): 24-hour oxygen consumption 22% above vehicle (p<.05), 15% above pair-fed (p=.077), read as a glucagon-receptor increase in energy expenditure. Golubic 2024 (doi:10.1111/dom.15579; NCT03596177 results posted 2021-01-15) measured it in patients on cotadutide: +1.0% by doubly labelled water (p=0.784), -6.5% by indirect calorimetry. A 2021 entry is owed on that track (same with source_calls_it partial under the partial-agreement rule; contra on this readout alone). Engagement 3 keeps its 2018 status; its confidence_note line that the readout 'has no human counterpart found here' is out of date.",
+  "Models pass, not searched (web search budget exhausted): a July 2019 Hanmi disclosure on Janssen returning HM12525A / JNJ-64565111 is recalled as reporting the phase 2 weight result, unverified. If it does, efficacy 4 and 8 and engagement 4 move from 2020 to 2019. Also not searched: a congress abstract of the Golubic energy-balance study before the 2021-01-15 registry posting."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does the rule that a model never run in the trial's patient population (a non-obese animal for obese patients) made no prediction apply to efficacy, or to safety only? It decides the lean cynomolgus weight-loss track (efficacy 5): untested, or retro 2016 then same 2018.",
+  "Does a patient result from the native hormone (oxyntomodulin, Wynne 2005), which is no member drug and was never developed as one, count as the earlier 'patient result for the same target and action' that makes the first member drug's animal work a retrodiction?",
+  "Cotadutide was tried only in overweight or obese adults with type 2 diabetes (BMI 27-40, so some were overweight, not obese). Do these count as patients of the obesity context when body weight is a co-primary endpoint, or is the population 'other_disease' or 'mixed'?",
+  "Heart rate rose dose-dependently in people on cotadutide (Ambery 2018 BJCP; Nahra 2021 per the draft), and the animal paper reports no cardiovascular measurement. Is the DIO mouse's silence contradicted on a harm the species could have shown (contra), or is an unmeasured readout no prediction?",
+  "The 'no adverse effect on resting glucose' statement is scored as a safety prediction and the glucose-tolerance result as engagement, both against the same patient glucose fall. May one patient readout score two cells?",
+  "A model gave two readouts and patients moved on one only (cotadutide: energy intake fell, energy expenditure did not rise; co-infusion engagement 7, and the dio-mouse track once Golubic is entered). Is that 'same' with partial even when the unmoved readout is the only one specific to the class's second receptor, or contra?",
+  "May a model that measured no efficacy endpoint (the acute co-infusion measured energy expenditure and glucose, not weight) score efficacy on its authors' stated inference that the class would treat obesity (efficacy 7 and 8), or is that no_prediction?"
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/duchenne-muscular-dystrophy-dmd-replacement-gene-therapy.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Potter 2021 (PMID 33397205, epub 18 Feb 2021) full text. Opener fine. Registry start of Study 101 is 2018-01-04, not Nov 2017. First-use year 2002 not verifiable (PubMed refused); Wang 2000 PNAS may predate it."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mendell 2020 abstract and full text; it states the mdx result itself. Year 2020 kept: a June 2018 sponsor disclosure could not be opened, and no source shows the mdx side public by then."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hakim 2017 full text (published 27 Jul 2017); canine microgene confirmed, so product_in_model false is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Boehler 2024 full text supports expression in patients, uneven. Year 2019 rests on sponsor releases I could not open (search exhausted); the verified date is 16 Jan 2024. Boehler gives no dose per group."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2023,
+   "rule": "DRAFTER_BRIEF 'What the model is': engagement and efficacy model results first public after a patient result for the same target are retrodictions, scored retro when they reproduce it",
+   "note": "Birch 2023 (epub 4 Jan 2023) dog expression post-dates patient biopsies (Mendell 2020), so by post-dating it is a retrodiction that reproduced them. The draft applies this rule in efficacy 5 but not here.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Retrodiction rule not met; rule 6 dating: Solid's S-1 of 29 Dec 2017 (0001193125-17-383428) reports this GRMD study's dose-dependent expression before any systemic patient biopsy. Untested, year 2017; draft changed. RULE QUESTION kept: does the 2010 intramuscular trial count?"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Boehler 2024 abstract (quote) and full text: titin fragment measured in mdx and GRMD plasma after the patient urine finding. Retro, downstream tier, year 2024 all hold."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Potter 2021 full text; doses 8e13, 2e14, 6e14 vg/kg confirmed in abstract."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Mendell 2020 full text; quote matches bar reference markers. Target reached. FDA summary gives an mdx NOAEL of 1.33e14 vg/kg (the clinical dose), public only in 2023, so no margin scored is right."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hakim 2017 full text: one dose, no human target or margin stated. no_prediction fits."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Birch 2023; dog groups 1e13, 1e14, 2e14 vg/kg confirmed. Tier 5 releases are admissible patient-side, so 'no admissible report' is not a reason; could be retro if 2019 releases show expression by dose. Not opened.",
+   "proposed_status": "untested",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): the year is the earliest date the comparison was public, a sponsor filing included",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 (dating): S-1 of 29 Dec 2017 reports the GRMD dose-response before any patient was dosed, so no retrodiction arises. Untested, year 2017; draft year, source, quote and judgement changed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Potter 2021 abstract and full text."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA summary verbatim; registry confirms two primaries (expression wk 12, NSAA wk 48), results posted 2023-09-15. Contra supported. Jan 2021 top-line date not opened (sponsor site blocked); verified sources alone give 2023."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hakim 2017 full text. Registry: NCT03368742 completed, no results, primary endpoint adverse events. Unsettled fits."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Birch 2023 full text. Opener for the dog track; untested with unsettled fits for SGT-001's own trial.",
+   "proposed_status": "untested",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): the year is the earliest date the comparison was public, a sponsor filing included",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 (dating): S-1 of 29 Dec 2017 reports improved muscle force at day 90 in GRMD dogs at 1e14 and 2e14 vg/kg. Untested opener, year 2017 not 2023; draft year, source and quote changed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Literal rule supports contra: dog benefit (Jan 2023) post-dates the missed NSAA primary. But dogs never received this drug, were dosed at 3 months and tested at 90 days; abstract says function did not fully normalize. See rule question 1.",
+   "proposed_status": "contra",
+   "proposed_year": 2021,
+   "rule": "DRAFTER_BRIEF 'What the model is': a model result is a retrodiction only when first public after the patient result that counts for its question",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Retrodiction rule not met: dog force gain was public in the S-1 of 29 Dec 2017, before the Jan 2021 missed primary. Prospective contra, year 2021; draft changed. RULE QUESTION: may SGT-001's dogs score against delandistrogene's trial?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA summary: young rats (SR-20-012) gained activity, older rats (SR-20-013) did not despite expression. Retro partial holds. First-use year 2023 may be late: AAV micro-dystrophin in Dmd-mdx rats was published earlier by others."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Potter 2021 abstract (quote) and full text ('minimal toxicity' at highest dose)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mendell 2020 abstract and full text: GGT rose in 3 patients, resolved with steroids; paper itself says mdx showed no toxic effects. Contra follows the well-tolerated rule. Year 2020 kept as in engagement 2."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA summary verbatim. Contra holds. magnitude_basis is off: mdx NOAEL was 1.33e14 vg/kg (hydrocephalus exacerbation at 4.1e14), not clean to 4.1e14. FDA lists both sides but does not compare them."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim, but the file at this URL reads 'Revised: xx/2026', not 11/2025; 2025 first-report date not opened. Non-ambulatory patients may be a population mice made no prediction for; track stays contra regardless."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Birch 2023 abstract. Untested opener fine; untested_reason should not be no_prediction, since a well-tolerated statement is a safety prediction under the brief.",
+   "proposed_status": "untested",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): the year is the earliest date the comparison was public, a sponsor filing included",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 (dating): S-1 of 29 Dec 2017 states all GRMD doses were well tolerated. Untested opener, year 2017 not 2023; draft year, source and quote changed."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Birch 2023 full text; sentence opens with 'While'. Same-drug patient events pre-date the paper by its own account, so retrodiction and contra hold. Dogs had prednisone; complement not assessed.",
+   "proposed_status": "contra",
+   "proposed_year": 2019,
+   "rule": "DRAFTER_BRIEF 'What the model is': a model result is a retrodiction only when first public after the patient result that counts for its question",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Retrodiction rule (safety, same drug) not met: dog tolerability was public in the S-1 of 29 Dec 2017, before SGT-001's patient events. Prospective contra, year 2019 (8-K 18 Dec 2019; 2018 hold not re-opened); draft changed."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "England 1990 (PMID 2404210) abstract: quote verbatim. Opener for the genetic track; 1990 and class level hold. Mendell 2020 cites it (ref 18) as the design basis.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): the year is the earliest date the comparison was public, a sponsor press release included; a paired comparison's year is the later of its two sides",
+   "note": "Mendell 2020 full text: quote verbatim. Model is 1990, so prospective, same holds. Sarepta's 19 Jun 2018 release (8-K 0001564590-18-015793, Ex 99.1) already reported micro-dystrophin 'properly localized to the muscle sarcolemma' in three boys: year 2018.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6 (dating): 8-K Exhibit 99.1 re-opened; micro-dystrophin 'properly localized to the muscle sarcolemma' in three boys on 19 Jun 2018, model public 1990. Same, year 2018; draft year changed."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Mendell 2017 (PMID 29091557, 2 Nov 2017) abstract: quote verbatim, exponents flattened. Public before Study 101 dosing, so not a retrodiction. Opener holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Mendell 2020 full text: the dose sentence cites ref 13, which is Mendell 2017, so a citable tie exists and the track is admitted. No serious events at 2e14. Year 2020 kept: the June 2018 release gives no dose.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "England 1990 abstract: quote verbatim; family 'very mild', one member ambulant at 61. Opener holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA summary verbatim; it states the aim as a 'milder, BMD-like phenotype', so the Becker prediction was scored on NSAA, which was measured: contra, not not_measured. 8-K of 7 Jan 2021 opened (P=0.37): year 2021 holds. See rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Mendell 2017 abstract: quote verbatim. Opener holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): the year is the earliest date the comparison was public, a sponsor press release included; a paired comparison's year is the later of its two sides",
+   "note": "Admitted: Mendell 2020 calls the dose 'shown to be safe and effective for SMA type 1' (ref 13). Its liver-enzyme precedent cites haemophilia trials (refs 39-40), so the pairing is the drafter's. June 2018 release reported steroid-responsive GGT rises: year 2018.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6 (dating): release re-opened; two boys' GGT rises resolved with steroids, SMA data public 2017. Same, year 2018; draft year changed. Cross-indication admission, per track or per cell, stays an open rule question."
+  }
+ ],
+ "missing": [
+  "SGT-001 on the mdx mouse has no safety track, though it has one in the other three cells; Hakim 2017 (10.1016/j.omtm.2017.06.006) makes no tolerability statement, so at least an untested opener.",
+  "Boehler 2024 (10.1186/s13395-023-00334-y) also reports titin in AAV9-CK8-microdystrophin-treated mdx mice: a retro entry on the mdx x SGT-001 engagement track, mentioned only in a note.",
+  "Study 102's own peer-reviewed report (Mendell 2023, Front Cell Dev Biol; from memory, not opened) and EMBARK (10.1038/s41591-024-03304-z; NCT05096221, NSAA week 52 primary, results posted 2024-12-10) are tier 1 records of trials the draft scores from the tier 2 FDA summary.",
+  "Sponsor disclosures not opened in this run (web search exhausted, sponsor and PubMed requests refused): Sarepta June 2018 first biopsies and Jan 2021 Study 102 top-line; Solid 2019 biopsy releases, 2018-19 clinical holds and later IGNITE functional updates.",
+  "Regulator actions after 2025 deaths (FDA 2025 communications, EMA opinion on Elevidys) not shown; from memory, not opened.",
+  "No track for the human-genetic system the class was designed on: mildly affected Becker patients with large in-frame dystrophin deletions (England 1990, Nature; from memory, not opened).",
+  "First intramuscular AAV mini-dystrophin patient trial (cited in Birch 2023 as refs 9-10, about 2010) is absent; it bears on which model results are retrodictions.",
+  "Models check: Sarepta's 19 Jun 2018 release (SEC 8-K accession 0001564590-18-015793, Exhibit 99.1; opened) reports Study 101's first three biopsies (76.2% positive fibres, sarcolemmal), no serious adverse events and GGT rises in two boys resolved with steroids. Mendell 2020's ref 26 is Potter's mdx dose-escalation data presented at the 2018 ASGCT annual meeting. Both sides of the mdx engagement and safety comparisons (engagement 2, safety 2) were therefore public in 2018, not 2020.",
+  "Models check: the SMA cross-indication safety track has no entry for the harms public later in DMD patients (acute liver injury and myocarditis, FDA summary 2023, https://www.fda.gov/media/169746/download; fatal liver failure, 2025 label), which the 2017 SMA data did not show. See rule question."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy 5: when a model's result post-dates another member drug's failed trial, does the retrodiction rule open a contra track under a drug the animals never received, and does a non-significant 41-patient primary count as a result the model 'failed to reproduce' when ages and tests differ?",
+  "If the answer to 1 is yes, the same rule makes the dog's 2023 expression result a retro against patient biopsies already public (engagement 5) and the dog dose-response a retro against SGT-001's 2019 biopsies (dose 4). Should all three be scored alike?",
+  "Birch 2023 cites an earlier intramuscular AAV mini-dystrophin trial in DMD patients. Does a patient result for the same target by another drug and route make every later systemic model result (2017 mdx, 2020-21 mdx) a retrodiction for engagement and efficacy?",
+  "Fatal liver failure occurred in non-ambulatory patients. Is that a population the mouse made no prediction for (untested), or does it strengthen the existing liver contra?",
+  "A patient result first public in a sponsor release (2018) but paired with model data verifiable only in a 2020 paper: is the year the release's or the paper's?",
+  "Becker genetics, efficacy 8: the genetics predicts a mild lifelong course from a shortened dystrophin present from birth; the trials measured NSAA over 48-52 weeks in boys dosed at 4-7, and FDA's summary says micro-dystrophin 'differs in important ways' from Becker dystrophins. Is a missed one-year primary a contra for a human-genetic track, or untested?",
+  "Cross-indication admission: is it decided once per track (Mendell 2020 calls the dose 'shown to be safe and effective for SMA type 1', citing the SMA trial) or per cell? If per cell, the SMA safety entries (safety 7-8) become untested with no_prediction, because the trial paper's precedent for the liver-enzyme rise is haemophilia trials, not SMA.",
+  "Cross-indication safety: when the other indication's patients were silent on a harm that later appeared in this disease (myocarditis, fatal liver failure), is that silence a contra on the track, as it would be for an animal that could have shown the harm?",
+  "SMA dose 6: Mendell 2020 calls the mdx dose 'comparable to' the SMA dose rather than derived from it. Does 'comparable to those shown to be safe and effective' count as citing the other indication's data as the basis?"
+ ]
+}

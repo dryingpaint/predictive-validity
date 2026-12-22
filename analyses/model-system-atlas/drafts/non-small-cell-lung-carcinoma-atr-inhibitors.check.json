@@ -1,0 +1,226 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-atr-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Vendetti 2015 full text (PMC4792557): quote found; opener, untested."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Yap 2021 abstract (PMID 34301752); Jones 2018 abstract confirms AZD6738 raised pRAD50 in ATM-proficient xenografts. Biopsied tumour types unread. Retrodiction dating is a rule question; 2016 berzosertib biopsy data not opened."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC13184085 full text: quote and the model-side sentence both found; NCT02264678 has no posted results. Epub 2026-03-31; first author Lopez."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Roulston full text (PMC9398170): quote found. Post-dates Yap 2021 patient PD, so retrodiction holds; markers differ, partial is fair."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Yap 2023 full text (PMC10287555): quote found. Year 2023 not checked against the 2021–2022 TRESR congress reports; searches were unavailable."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found; mouse doses only, no human target stated. no_prediction fits."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wilson 2022 full text (PMC9359726): quote found. Yap 2021 abstract shows ceralasertib human PK public in 2021, before this target, so retrodiction holds. Refs 39, 40 not opened."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Roulston full text: quote found; opener stating the 10–12 h above IC80 target."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Yap 2023: quote found and the paper itself cites the xenograft target. Congress year (2021–2022) unverified. Anaemia-driven schedule change is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in Vendetti 2015; opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Besse 2024 (PMC10957481): quote found; registry gives 25.8% for the ATM cohort. Single-arm rule supports same. Congress date unverified. Same trial's ATM monotherapy cohort (0 of 15) is unscored: see missing."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hardaker 2024 (PMC10894296): quote found; the paper cites HUDSON's benefit as prior (its refs 12, 13), so the retrodiction holds whatever the congress dates."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry NCT05450692: OS 11.1 vs 10.0 months, HR 0.90 (0.75–1.09), p 0.287; quote is its analysis note. Primary completion 2025-10-06; an earlier sponsor announcement could not be searched. magnitude holds the string \"null\"."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Roulston quote found. NCT04497116 posted results carry no NSCLC arm or NSCLC text; a camonsertib NSCLC-only result was not found, not excluded (searches unavailable)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found. The note omits the next sentence of the same passage, which names bone marrow toxicity with a fall in all blood lineages."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2024,
+   "rule": "Safety: did the model's stated prediction hold. The draft scores a silence that the model source does not have.",
+   "note": "Vendetti 2015, sentence after the draft's own quote: 'bone marrow toxicity correlated with a decrease in all cell lineages in the peripheral blood'. The animals named blood-count toxicity; patients showed it, and nausea too.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Safety rule, stated prediction: Vendetti 2015 full text names bone marrow toxicity with a fall in all blood lineages; patients had thrombocytopenia and anaemia. No silence to contradict. Draft entry changed to same, 2024."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Roulston quote found; patient anaemia is from a mixed cohort mostly of other tumours, so untested, unsettled follows the brief."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Vendetti 2015 full text (PMC4792557, epub 2015-10-27): quote found; no ATR-inhibitor patient result predates it. Opener, untested.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry: 0 of 15 (80% CI 0-14.2) vs 2.6% of 38, posted 2025-10-27. A null matching a null is same, direction_only. `reason` misstates: cells were sensitive to the drug alone; knockdown added nothing. Unmatched cohort dosed days 1-7 only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2022,
+   "rule": "Retrodiction: for efficacy a model result first public after a patient result on the same target and action, from a member drug or any other drug, is a retrodiction; one that reproduced it is retro.",
+   "note": "Wilson 2022 (received 2021-09) cites as ref 47 the BAY 1895344 phase 1 (Yap, epub 2020-09-28), whose responders had ATM loss. The panel reproduces that. Earlier congress showings of the panel not searched.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: Yap trial abstract read, responders had ATM loss or deleterious ATM mutations, online 2020, before the 2022 panel; any drug on the target counts. Draft entry changed. Open rule question: non-member drug, pan-tumour cohort."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry arm text and 0 of 15 confirmed. Single-arm rule: response predicted, none seen, contra. Low confidence stands: cohort admitted any ATM aberration, and the same paper found ATM mutation alone marks no sensitivity. Consistent with efficacy 7.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Ceralasertib alone in ATM-altered NSCLC: HUDSON Module 8, cohort A.8.ATM, objective response 0 of 15 (https://clinicaltrials.gov/study/NCT03334617, results posted 2025-10-27). A later patient-level test of the ATM-deficient xenograft track with no partner drug; the draft scores only the durvalumab cohort.",
+  "Ceralasertib alone in biomarker-unmatched NSCLC: HUDSON Module 11, objective response 2.6% of 38 (same registry record). Wilson 2022 (doi:10.1158/0008-5472.CAN-21-2997) reports monotherapy xenograft activity only in ATM- or DDR-deficient models.",
+  "LATIFY safety (NCT05450692, posted 2026-12-11): platelet count decreased 36 of 297 vs 6 of 274 on docetaxel, anaemia 106 of 297, nausea 152 of 297. The largest NSCLC safety dataset for the class has no safety entry.",
+  "Not searched (web search budget used up; Europe PMC and E-utilities refused): the sponsor's LATIFY announcement, HUDSON and TRESR congress abstracts, congress abstracts of the mouse anti-PD-L1 work, any camonsertib NSCLC cohort report."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Retrodiction when a track's system predates patients but the readout paired does not: the xenograft PD system is from 2015, the pRAD50 result paired with Yap 2021 is from Nov 2018, after berzosertib patient biopsy PD (2016). Dated from the system or from the paired model result?",
+  "A patient-level pairing where the mice got the member drug with cisplatin and the patients got it with durvalumab: does the combination exception cover a different partner from the one the model tested, or is the condition untested?",
+  "Dose, camonsertib: the mice stated reversible red-cell loss on 3-on, 4-off; patients reached the exposure target but 32% had grade 3 anaemia and the schedule later changed. Is that a stated margin that failed (contra, blocked_by toxicity) when the target was still reached?",
+  "When the same trial gives a combination cohort that responded and a monotherapy cohort in the same biomarker group that did not (HUDSON ATM: 25.8% with durvalumab, 0 of 15 alone), which scores a track whose model showed monotherapy and chemotherapy-combination activity?",
+  "Efficacy retrodiction across diseases: Wilson 2022's cell-line panel followed pan-tumour responses in ATM-loss tumours on another ATR inhibitor (Yap 2020, no NSCLC responder). Does a patient result outside the tile's disease make the model a retrodiction? The draft's Roulston efficacy opener was left untested on the same facts.",
+  "One 15-patient cohort scores two tracks in opposite directions (ATM knockdown predicted no gain: same; ATM-function panel predicted sensitivity: contra). The cohort mixed ATM-deficient tumours with any ATM aberration, and the panel paper itself found mutation alone marks nothing. Is a cohort wider than the model's selection scored, or untested (unsettled)?",
+  "Vendetti 2015's own ATM-deficient line (H23) was among the most sensitive to AZD6738 alone, while ATM knockdown in H460 and A549 lowered sensitivity. Is the knockdown a track apart from the native NSCLC lines, or one system whose prediction is mixed (no_prediction)?"
+ ]
+}

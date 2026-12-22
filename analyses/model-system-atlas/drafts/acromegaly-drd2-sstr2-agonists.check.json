@@ -1,0 +1,226 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/acromegaly-drd2-sstr2-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMID 16625841 abstract read (J Endocrinol Invest 2005;28 suppl): quote verbatim, 18 tumours, BIM-23A760 38% vs octreotide 24%. Opener, untested is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Halem 2020 full text (PMC7375803): quote verbatim; sentence continues that GH/IGF-1 suppression waned on repeat dosing. Culler 2011 abstract (online 2011-10-11) reports the acute result. Single dose vs repeat dosing: rule question 2."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Culler 2011 abstract (PMID 21989554): quote verbatim; names no compound. PubMed types it a Review, so tier 1 holds only as an opener. Year 2009 is a proxy; the sentence was first public Oct 2011."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "de Boon 2019 Introduction: quote found, sentence continues (44% to 99%). Its ref 16 is Halem, ENDO 1-4 April 2016, so 2016 holds. After onzigolide's 2010-11 patient results, so retro is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract quote verbatim; AUC 1.46-3.74 vs about 20 ng*h/mL confirmed; online 2018-10-26. The paper cites the rat abstract in its Introduction only and its Discussion does not compare: comparison_stated should be false. Status unchanged."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Cuny 2021 abstract (PMID 33433890, online 2021-01-12): quote verbatim. de Boon ref 15 is Saveanu, ENDO April 2016, same cultures (63% GH inhibition), so 2016 holds. Retro under the target rule."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "de Boon abstract quote verbatim; 63 healthy men; van Esdonk 2020 Emax -64.8% confirmed. Paired, same in direction. The 2019 patient result (NCT03045302, inadequate PD profile) has no later entry on this track: see missing."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kim 2020 full text (PMC7090307): quote verbatim; GH unchanged, data not shown. Published 2020-03-19, after volunteer (2018) and patient (2019-03-08) results. It reproduced the volunteers' IGF-1 fall, not the patients' inadequate PD."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Culler 2011 abstract: quote verbatim. No animal-derived exposure, regimen target or margin found for onzigolide; untested per the dose table's first row."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "de Boon Introduction quote found (sentence continues). Paper gives no starting-dose rationale; doses 0.1-1.5 mg, capped by orthostatic hypotension. No stated target or margin: untested, no_prediction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same Jaquet 2005 abstract and quote as engagement 1. Opener; untested is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry API read: whyStopped quote verbatim; primary 0 of 6, 7, 5, 5 at month 6; results posted 2016-02-10. Ipsen release dated 15 Dec 2010 confirmed by title in search, so 2010 holds. Metabolite attribution: rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Cuny abstract quote verbatim; cultures still showed onzigolide suppressing GH 41%, so its failure was not reproduced. ENDO 2016 date confirmed via de Boon ref 15. BIM23B065's own Phase 2 is mis-described: see missing."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kim 2020 quote verbatim in Discussion. Registry NCT03045302 (posted 2019-03-08) says the sponsor stopped for 'inadequate PD profile and efficacy', 1 of 3 GH responders: the mice reproduced neither. Contra is better supported than the draft states."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Culler quote verbatim. Draft says no glucose outcome found; the NCT00994214 adverse-event table lists hyperglycaemia 1, blood glucose increased 1, impaired fasting glucose 2 of 76. Uncontrolled, and primate data unpublished: untested stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "de Boon abstract quote verbatim; 28% (single dose) and 50% (multiple dose) hypotension confirmed. Kim: 'no change in body weight was observed, indicating that the drug was not toxic' verbatim. Registry: hypotension 1 of 4 patients. Rule question 4."
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gruszka 2007 abstract (PMID 17656461, epub 2007-07-26): quote verbatim; rat pituitary cultures and GH3 cells, BIM 23A760. Before any patient result for the class, so a prospective opener; untested, class level and 2007 hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Halem 2020 full text (PMC7375803): quote verbatim; sentence continues that GH/IGF-1 suppression waned on repeat dosing. Model (2007) predates the patient result, so same not retro. Year 2011 as entry 2; rule question 2 applies.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kim 2020 full text (PMC7090307, epub 2020-03-19): quote verbatim. Published after onzigolide's and BIM23B065's human results, so retro holds. The paper does cite de Boon 2019 (ref 20, Discussion) but not beside the GH3 result; comparison_stated false stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ibanez-Costa 2017 full text (PMC5299479, 2017-02-09): quote verbatim; 3 baboon pituitaries. Paper states onzigolide was already withdrawn and cites the Phase 2 GH result, so retro, class level, 2017 hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gruszka 2007 abstract: quote verbatim; same abstract adds no additive effect at 24 h and less than the mono-agonist combination at 48 h in GH3. Opener before any patient result; untested, 2007 hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT00994214 record re-read: whyStopped quote verbatim; primary 0 of 6, 7, 5, 5 (23) at month 6, results posted 2016-02-10. Model 2007, so prospective contra, as entry 2. Dec 2010 release not re-opened. Rule question 1 (metabolite) applies equally.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "BIM23B065 Phase 2a in acromegaly (NCT03045302, results posted 2019-03-08) has no dated entry. The draft's patient_trials quote is the whyStopped text; the results record adds: 'The sponsor stopped the study early as the preliminary results in 3 subjects dosed with BIM23B065 showed an inadequate PD profile and efficacy.' Primary endpoint: 1 of 3 evaluable a GH responder. The cultures (ENDO 2016) and the rat GHRH test (ENDO 2016) predicted GH suppression by this drug before that result, so a 2019 entry is owed on the BIM23B065 tracks of human-gh-adenoma-primary-culture and normal-rat-ghrh-stimulated-gh in efficacy and engagement, whose latest engagement status is 'same' from volunteers. https://clinicaltrials.gov/study/NCT03045302",
+  "The rat system has no efficacy track although it was run before BIM23B065's patient trial (Halem et al., ENDO April 2016, ref 16 of https://doi.org/10.1210/jc.2018-01364).",
+  "The same ENDO 2016 rat abstract states in its title that BIM23B065 'increases insulin sensitivity in normal rats', a metabolic prediction with no safety or engagement entry. de Boon 2019 reports no glucose or insulin results in volunteers ('no discernible trends' in chemistry), so it would enter as untested, not_measured.",
+  "Kim 2020 (https://doi.org/10.3803/EnM.2020.35.1.177) also ran rat GH3 cells (GH release, ERK and CREB phosphorylation) for BIM23B065; that system has no track.",
+  "Onzigolide's own Phase 2 safety table (NCT00994214, 76 patients in Part A: hypotension 4, orthostatic hypotension 1, syncope 1, presyncope 1, dizziness 5) is this disease's patient evidence of the dopaminergic blood-pressure harm and is not cited in the safety cell."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy, onzigolide on tumour cultures (contra, 2010): every source that explains the Phase 2 failure (Culler 2011, Halem 2020, de Boon 2019, Kim 2020) attributes it to a dopaminergic metabolite accumulating on repeat dosing, which an 8-24 hour culture of the parent compound never tested. CHECKER_BRIEF item 3 sends a result attributed to untested conditions to 'untested'; the dose table sends a failure with no stated exposure target to efficacy 'as the trial showed'. Which governs when the untested condition is the drug's own metabolism in people?",
+  "Engagement, onzigolide (same/partial, 2011): the readout moved after one dose and waned to the level of somatostatin agonists alone on repeat dosing, and the first public human GH datum was the 15 Dec 2010 release reporting the repeat-dose shortfall. Is engagement scored on the first dose (same) or on the regimen the trial used (contra, 2010)?",
+  "A single-arm trial stopped after 3 evaluable patients (NCT03045302: 1 of 3 GH responders, sponsor calls the PD profile and efficacy inadequate) with no success bar: does it score a dated entry (contra by the sponsor's call, or same because one patient responded), or is there a size below which it only sits in patient_trials? The same question applies to engagement.",
+  "Safety, sAIPKO mice (contra, 2020): the 'not toxic' statement rests on body weight alone and blood pressure was never measured in the mice. Is that a scored prediction that failed, or 'never run under the conditions' (untested)? And do healthy volunteers (47 dosed) count as this disease's patient data for safety when only 4 acromegaly patients were dosed (1 with hypotension)?",
+  "Efficacy retrodictions on BIM23B065 tracks (cultures 2016, mice 2020) are contra for not reproducing onzigolide's failure. The cultures already carry that contra on the onzigolide track, and the mice were never dosed with onzigolide. Does 'a failure of another drug it did not reproduce' apply when the model was not run with that drug, and is the culture failure then counted on two tracks?"
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/schizophrenia-grm2-positive-modulators.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in PMC4317228 full text. Ahnaou 2009 DOI resolves (Crossref, online 2008-11-18); Cid 2014 online 2014-07-28, abstract not available. Opener, untested: fine."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PubMed abstract (epub 2015-12-12). Same+partial fits: deep sleep up, REM unchanged. Fix confidence_note: NCT01951053 is the PSG study (primary outcomes REM latency, REM duration, deep sleep; start 2010-01; no results)."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract and PMC3598608 full text, including 'caudaute'. Epub 2010-03-27. BINA, product_in_model false; opener."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "PMC9018886 abstract: quote matches except spacing ('p<0.0001', 'p=0.002'). Full text confirms no challenge, 'no published studies' sentence. NCT00985933 and NCT00986531: no results posted. Untested/unsettled supported."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC4324682. NCT01951053 start 2010-01 confirmed. EC50 1032 ng/mL is in prp2.96 (PMC4317228), not prp2.97; note is otherwise accurate."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC4324682 Discussion. Contra (target never reached) follows the dose table; 'unpublished observations', so low confidence is right. Whether human PK was public before 2015-01 (retrodiction flag) not verifiable; status unaffected."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Hackler full text attributes mouse PCP hyperlocomotion reversal by mGlu2 PAMs to 'Galici et al., 2005, 2006; Johnson et al., 2005': set model_first_use_year 2005 on all four entries of this model_id. Entry year 2006 (BINA) stands.",
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year; the field is identical on every entry sharing the model_id",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: accepted, model_first_use_year 2005 on all four entries of the model_id. Johnson 2005 (epub 2005-02-17) and Galici 2005 abstracts read: mGlu2 PAMs cut PCP hyperlocomotion in mice. Entry year 2006 and untested stand."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PubMed abstract (epub 2016-02-26). NCDEU/ASCP 16-19 June 2014 confirmed in prp2.96 reference list and text (epub 2014-12). Sendt 2012 says no report yet. ACNP Dec 2013 abstracts mention AZD8529; unread. Litman full text unread.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Dating by first public date: year moved 2014 to 2013. ACNP December 2013 panel abstract 18.1 (Cross, doi:10.1038/npp.2013.278) reports the PANSS result. Source stays Litman 2016; contra unchanged."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC4324682 Discussion. Opener at proxy year 2010, untested: fine. ED50 5.4 mg/kg not checked against Table 2."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "note": "Quote verbatim. The mouse result was first public 2015-01, after AZD8529's failure (2014-06, same target) and predicted antipsychotic activity: by the retrodiction rule contra with retrodiction true. Conflicts with the dose-table 'efficacy untested'; see rule_questions. patient_trials quote is from prp2.96.",
+   "proposed_status": "contra",
+   "rule": "DRAFTER_BRIEF retrodiction: a model result first public after a patient result for the same target is scored against it, contra 'including a failure of another drug it did not reproduce'",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Retrodiction rule: mouse data first public 2015, after AZD8529's failure on the same target (2013); it names another drug's failure, so contra with retrodiction true. The dose-table untested covers the drug's own trial. patient_trials attribution fixed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in ClinicalTrials.gov API record (first submitted 2010-04-08, start 2010-02, no results). Registered primary: ketamine-induced positive symptoms on 4 BPRS items."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Salih abstract (epub 2015-03-03). Year 2013 rests on the De Boer SOBP 2013 poster, seen only as a citation (Wolf 2022, prp2.96); content unread. If the year is 2015 the AZD8529 failure precedes it and the retrodiction rule applies.",
+   "rule": "Evidence rule 6 (earliest public date) and retrodiction rule",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: is an exploratory, unpublished tier-5 signal from a safety-primary trial a patient result a retrodiction is scored against? Year 2013 kept: De Boer SOBP May 2013, content confirmed in Lavreysen 2015b full text; poster unopened."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in registry summary (first submitted 2009-09-25, start 2010-02, primary completion 2011-04, no results). Untested/unpublished supported; no publication found in Europe PMC."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC4324682 Discussion. Opener at proxy 2010."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Addex release dated 2012-11-05 (BioSpace copy): 'The data show that ADX71149 met the primary objectives of safety and tolerability.' Rodent data public 2015-01, so retro with retrodiction true is right. Kent 2013 abstract unread."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator from the ACNP 2013 supplement named in missing. Quote verbatim in panel abstract 18.3 (Krystal; PMC6863398, doi:10.1038/npp.2013.278). Congress abstract, preliminary analyses; tier 5, trial_unreported. Retro by the house rule on models made public after the patient result was known; simultaneous first disclosure flagged as a rule question."
+  }
+ ],
+ "missing": [
+  "AZD8529's own animal data: Litman 2016 (doi:10.1016/j.schres.2016.02.001) full text is paywalled and was not read by drafter or checker; if it reports AZD8529 in PCP hyperlocomotion or a dose/exposure rationale, an AZD8529 track with product_in_model true (and possibly a dose track) is owed. Wolf 2022 (PMC9018886) gives Litman's plasma levels (Cmax 73 ng/mL, Cmin 38 ng/mL) but no model target.",
+  "Registry record for the human sleep study: NCT01951053 (JNJ-40411813, primary outcomes REM sleep latency, total REM duration, total deep sleep time; start 2010-01, first submitted 2013-08-27, no results posted). The draft says none was identified.",
+  "Possible earlier disclosure of an AZD8529 schizophrenia result: Europe PMC full-text search returns the ACNP 52nd Annual Meeting abstract supplements (Dec 2013; doi:10.1038/npp.2013.279, 10.1038/npp.2013.280, PMID 24312945) for 'AZD8529 AND schizophrenia'; text not retrievable, so which study is meant is unknown.",
+  "First use of mouse PCP hyperlocomotion with an mGlu2 PAM is 2005 (Galici 2005, LY487379; Johnson 2005), as cited in Hackler 2010 full text (PMC3598608); neither 2005 paper was opened.",
+  "Other JNJ-40411813 model systems in Lavreysen 2015b with no track: rat DOM-induced head twitches and mouse memantine-induced 2DG uptake (PMC4324682); no patient comparison found, so untested openers at most."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy 4 (mouse PCP hyperlocomotion, JNJ-40411813): the retrodiction rule scores a model result first public (2015-01) after another drug's patient failure on the same target (AZD8529, 2014-06) as contra; the dose table says efficacy stays untested when the drug's own model-stated exposure was never reached. Which governs when the failed drug is a different member from the track's drug?",
+  "Efficacy 6 (ketamine challenge, JNJ-40411813): the challenge result (2013, second-hand) followed the drug's own Phase 2a patient read-out (press release 2012-11), whose primary endpoint was safety and whose negative-symptom signal is exploratory and unpublished. Is an exploratory, tier-5 efficacy signal a patient result a retrodiction can be scored against (retro), or does the track stay untested?",
+  "Engagement 2: REM latency and duration were registered primary outcomes of the human study (NCT01951053) and did not move; only deep sleep did, and the rat circadian-time experiment explaining this is in the same 2015 paper. Is same+partial right, or is the REM prediction (the mGlu2-specific readout) a contra?",
+  "A sibling-drug track (BINA mouse data scored under drug azd-8529, product_in_model false): is its opener year the sibling's first use in the model (2006), as drafted?"
+ ]
+}

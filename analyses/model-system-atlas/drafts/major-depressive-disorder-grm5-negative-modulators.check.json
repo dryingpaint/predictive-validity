@@ -1,0 +1,149 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/major-depressive-disorder-grm5-negative-modulators.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5: untested, unpublished",
+   "note": "PMID 23668965 resolves; quote verbatim in abstract; epub 2013-05-11. Human occupancy only, no public AZD2066 animal occupancy. The paper used [11C]-ABP688; NCT00686504 names [11C]AZ12713580, so that registry record may be a different study."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": "Evidence rule 5: untested, unsettled",
+   "note": "NCT01483469 completed, started 2011-12, no results posted. Lindemann 2015 abstract states high in vivo potency. Bennett 2021 abstract does not say whether human basimglurant occupancy is included; full text not reached, so that stays open."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dose table row 1: no stated target is untested",
+   "note": "Same source and quote as engagement 1, verbatim in abstract. No model-stated occupancy or exposure target for AZD2066 is public; the 12-18 mg trial dose is the sponsor's choice."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": "Dose table: toxicity-limited with no stated margin is untested",
+   "note": "Untested holds either way. untested_reason not checkable: Lindemann full text refused (403), so no_prediction may fit first. `subjects` says patients but the source is a healthy-volunteer PET study. Cosson 2018 (PMC6132363) confirms Cmax-related dizziness."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: cell opens untested, proxy year allowed",
+   "note": "PMID 25665805 resolves, epub 2015-02-09; quote verbatim in abstract. NCT00809562 started 2009-03, no results posted. Specific rodent assays not read (full text refused)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Efficacy: combination scored on the primary endpoint with combination_with set",
+   "note": "Quote verbatim. EU CTR 2011-001436-33 posted results 2015-08-08 (P = 0.416 at 1.5 mg), so registry_date should be 2015-08-08, not null. Year 2015 holds; no 2014 disclosure found. Retrodiction flag is a rule question; status is contra either way."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5: untested, unsettled (result inconclusive)",
+   "note": "NCT01145755 terminated; results posted 2012-09-27: MADRS change -13.17 AZD2066, -14.03 duloxetine, -14.16 placebo, no analysis posted. Active control did not separate. Whether a failed-comparator trial is contra is a rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: cell opens untested, proxy year allowed",
+   "note": "Quote verbatim in Lindemann 2015 abstract. The abstract names no toxicology study or species, so 'rat and monkey' in `model` is not confirmed from this source."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Safety: a tolerability statement is a scored prediction of that model",
+   "note": "Patient side confirmed in EU CTR: SAEs 3/112, 1/111, 2/109, none mania or hallucination; dizziness 23.4% vs 5.5%. Model side is one abstract word, 'safe'; full text refused, so no animal study or margin was seen. registry_date should be 2015-08-08."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": "Evidence rule 5: untested, unpublished",
+   "note": "PMID 24876235 resolves, epub 2014-05-29; quote in abstract. Registry adverse events confirmed: headache 10/40 vs 0/44, insomnia 4/40 vs 0/44. The quote is from a drug-discrimination study, a different system from the unpublished toxicology this model_id names."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: cell opens untested, proxy year allowed",
+   "note": "PMID 25665805 resolves, epub 2015-02-09; quote verbatim in abstract. Species, doses and exposures unread (full text 403). The EEG data were first public after the October 2014 ECNP abstract of the Phase 2b trial, so the track's retrodiction flag looks wrong.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2014,
+   "rule": "Retrodiction: for safety the same drug's own earlier patient result makes the model one, and it scores retro, never same; year is the earliest public date (congress abstract)",
+   "note": "EU CTR confirmed: posted 08 Aug 2015; insomnia 7/112, 6/111, 2/109; somnolence 13/112, 7/111, 10/109. But Quiroz ECNP abstract P.2.f.027 (Oct 2014, doi 10.1016/S0924-977X(14)70748-5) predates the EEG paper (epub 2015-02-09). Abstract body and JAMA table unread (403).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is a safety model a retrodiction when the drug's trial was disclosed (ECNP, Oct 2014) before it, but the paired harm, insomnia, is verified public only in Aug 2015? Abstract body unreadable (403); year stays 2015."
+  }
+ ],
+ "missing": [
+  "EU Clinical Trials Register results for the basimglurant Phase 2b trial (EudraCT 2011-001436-33, first posted 2015-08-08, https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-001436-33/results): a tier 3 record of the primary endpoint and adverse events. The draft says the trial has no posted results, which is true only of NCT01437657.",
+  "Rat drug discrimination of AZD2066 (Swedberg 2014, doi 10.1124/jpet.114.215137) is a separate system from toxicology and predicts mGluR5-type psychoactive effects in people; it was public in 2014, after AZD2066's 2012 patient results, so it would be a safety retrodiction track of its own rather than a quote on the toxicology model_id.",
+  "Cross-species exposure-occupancy comparison including basimglurant (Bennett 2021, doi 10.1124/jpet.120.000371, epub 2021-02-04): the abstract says rodent, monkey and human data for clinically tested mGlu5 modulators are compared. If the full text holds human basimglurant occupancy it is a stated engagement comparison (a retrodiction). Not confirmed: full text not reached.",
+  "The class's founding model paper (Tatarczynska 2001, doi 10.1038/sj.bjp.0703923) reports MPEP active in the mouse tail suspension test but inactive in the rat behavioural despair test; the efficacy model description does not record that the system's own data were mixed.",
+  "Not searched to completion: the session's web search budget ran out after one query, so a 2014 congress abstract or Roche disclosure of the Phase 2b result, and the JAMA Psychiatry full adverse-event table, were not found or read. JAMA and JPET full texts refused the fetch; Europe PMC search was unavailable (503).",
+  "A 2014 disclosure of the basimglurant Phase 2b trial exists: Quiroz et al., 'P.2.f.027 The efficacy and safety of basimglurant as adjunctive therapy in major depression; a randomised, double-blind, placebo-controlled study', Eur Neuropsychopharmacol 24 (Suppl 2): S468, October 2014 (ECNP congress), doi 10.1016/S0924-977X(14)70748-5 (Crossref record created 2014-09-25). Only its title and date were read (ScienceDirect refused, 403). It would move the year of the basimglurant patient entries (efficacy 2, safety 2, safety 5) from 2015 to 2014, and it predates the first public basimglurant model data (Lindemann, epub 2015-02-09), which bears on the retrodiction flag of every basimglurant track. Still unread: the JAMA Psychiatry adverse-event table (403) and whether the 2014 abstract reported insomnia."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Retrodiction when the system's class prediction was public with a sibling drug (MPEP, 2001) before any patient result, but the member drug's own model data (basimglurant, February 2015) were first public after another member's patient result (AZD2066 registry results, September 2012): is the basimglurant efficacy track a retrodiction? And does an inconclusive patient result count as 'a patient result for the same target'?",
+  "A three-arm trial in which the member drug and the active comparator both failed to separate from placebo (AZD2066, NCT01145755, terminated): is the efficacy status contra on the primary endpoint, or untested with reason unsettled? The efficacy rules name no failed-comparator case.",
+  "Is a one-word 'safe' in the abstract of a sponsor pharmacology paper, with no toxicology study, species or margin identified, a scored safety prediction? And is dose-related dizziness (23% vs 6%) a harm rodents could have shown through motor-coordination tests, or one their silence cannot miss?",
+  "Safety retrodiction when the drug's own trial was disclosed (congress abstract, October 2014, efficacy and safety) before the model data were public (February 2015), but the specific harm the model is paired with (insomnia) is only confirmed public later (registry, August 2015): is the track retro, or same? And is an adverse-event term (insomnia, 6% vs 2%, no test, somnolence not lower) a patient measurement of a rodent EEG wake-promoting effect, or is the entry untested (not_measured) for want of any sleep recording?"
+ ]
+}

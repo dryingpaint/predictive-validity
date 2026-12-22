@@ -1,0 +1,198 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-anti-pdgfra-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Loizos 2005 abstract (PMID 15767546) carries the quote. Gerber 2017 full text confirms baseline-only PDGF-AA judged a platelet artefact. Untested/not_measured holds. Abstract only."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Becerra 2014 full text (PMC4209236): quote and PDGF-AA rise confirmed; monkey work cited only as Zusmanovich 2009 poster. Laing 2013 abstract gives no PDGF-AA readout. Untested/unpublished holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote in Loizos 2005 abstract. FDA review confirms SKLMS-1 troughs 155-210 µg/mL with antitumour activity."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2012,
+   "rule": "Checker 3: a year later than the earliest public date; Evidence rule 6 (dating)",
+   "note": "Status same holds; quote in Chiorean abstract. But Gerber 2012 (epub 2012-08-28) already states phase 1 PK met the xenograft target (155-258 µg/ml), citing ASCO 2008 abstract 14617, which I could not read.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 dating: Gerber 2012 (epub 2012-08-28, passage read) states phase 1 concentrations met the 155–258 µg/mL xenograft target. Same, 2012; draft year, source and quote moved to Gerber 2012."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "rule": "Dose table row 3: target never reached in humans (PK) is contra; status judged on what the data showed, not the source's reading",
+   "note": "Quote verbatim in Gerber 2017, but the same paper gives Cmin,ss 108 µg/mL (92.5 monotherapy) against a 155 µg/mL xenograft target: the NSCLC regimen ran under target. The authors' wording is not the data.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Dose table row 3, judged on the data not the source's reading: Cmin,ss 108 µg/mL is under the 155 µg/mL xenograft target. Contra (PK), 2017; draft entry changed."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Becerra 2014: 150 µg/mL saturation figure is from patient PK/PD, not a model; monkey data cited as a poster only. Untested/unpublished holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote in Gerber 2012 full text (PMC3495993), epub 2012-08-28; FDA review confirms A549/1E10 study 4749-10, so model_filed could be true. Not a retrodiction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2014,
+   "rule": "Checker 3: a year later than the earliest public date (congress abstract); Evidence rule 6",
+   "note": "Contra on primary PFS confirmed (registry HR 1.29, p=0.2133; paper quote verbatim). Gerber 2017 says it was presented at ASCO 2014; abstract 8050 dated 2014-05-20 in Crossref, text not read. Becomes untested if dose 3 is ruled contra.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: does dose 3's contra (trough under target) turn this to untested when the authors do not blame dose? Held contra. Rule 6: year 2014, ASCO abstract 8050 (2014-05-20, text not read); draft year changed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim in Laing 2013 abstract (epub 2013-04-04); full text not open. No earlier patient efficacy result on the target found, so not a retrodiction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2018,
+   "rule": "Checker 3: a year later than the earliest public date; Evidence rule 2: a higher-tier record of the same trial sets the status",
+   "note": "Contra stands (registry: 4.6 vs 5.5 months, HR 2.205, p=0.027, MEDI-575 arm worse). The trial is published: Wheatley-Price, Clin Lung Cancer, epub 2018-11-29, PMID 30685114, 'did not meet its primary end point'. Use it as tier 1 source and quote.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rules 2 and 6: Wheatley-Price 2018 (PMID 30685114, epub 2018-11-29, abstract read) is the tier 1 record and earliest public date. Contra, 2018; draft year, source and quote changed."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote and the 6- and 9.5-fold exposure multiples are in the BLA 761038 multi-discipline review text."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and neutropenia 52% vs 33% in Gerber 2017 full text. Untested under the regimen rule is defensible; whether added chemotherapy is a 'regimen never run' is a rule question. Earliest public date may be ASCO 2014."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Untested/unpublished holds: no admissible monkey toxicology found. Wheatley-Price 2018 names the harms (GI or respiratory events incl. abscess, perforation, pneumothorax; SAEs 47% vs 40%), which the draft says are unstated."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Opener. DOI resolves to Liang 2020 (PMID 33210183, epub 2020-11-18); quote verbatim in abstract. Untested, year 2020 and class level hold. The model predates 2020 in use, but no earlier admissible public description was found."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "Retrodiction: a model result first public after a patient result on the same target is retro, never same",
+   "note": "Quote verbatim in abstract. Patient PDGF-AA rise confirmed in Becerra 2014 full text (PMC4209236), so retro, 2020, class hold. The quote is the monkey study's result, the cyno-pkpd-tox-medi575 system's readout; abstract shows no model-versus-human overlay."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in abstract, which states no dose, exposure or occupancy target; untested/no_prediction, 2020, class hold. Tovetumab patient PK was public in 2014, so `retrodiction` should be true; status unchanged. Full text not read.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Retrodiction is flagged only on a retro or contra entry, so the flag stays false while this is untested; the draft judgement now says a scored entry would be a retrodiction (patient PK public 2014)."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "ADJ_TASK",
+   "rule": "Retrodiction: a model result first public after a patient result on the same target is retro; Owed entries",
+   "note": "Added on adjudication: Liang 2020 publishes the monkey PK-PD the cyno-pkpd-tox-medi575 opener called unpublished; it reproduces the patient PDGF-AA rise (Becerra 2014). Retro, 2020. Open: the in-silico track quotes the same monkey result."
+  }
+ ],
+ "missing": [
+  "Publication of the tovetumab NSCLC trial NCT01268059: Wheatley-Price et al., Clin Lung Cancer 2019;20(3):e362-e368, doi:10.1016/j.cllc.2018.11.012, PMID 30685114, epub 2018-11-29. The draft says no publication exists; it predates the 2020 registry posting and names the harms behind the early stop.",
+  "Congress report of the olaratumab NSCLC phase 2: Gerber et al., ASCO 2014 abstract 8050, doi:10.1200/jco.2014.32.15_suppl.8050 (2014-05-20), named as the prior presentation in Gerber 2017. Abstract text not read.",
+  "Earlier stated dose comparison for olaratumab: Gerber 2012 (doi:10.1158/1535-7163.MCT-12-0431) says phase 1 PK 'yielded serum concentrations at or above the target trough concentrations' from xenografts (155-258 µg/ml), citing ASCO 2008 abstract 14617 (doi:10.1200/jco.2008.26.15_suppl.14617), text not read.",
+  "No model system without a track was found, but the search for one was not run: WebSearch was exhausted after one query and Europe PMC timed out. Earlier sponsor disclosures of the tovetumab stop (2013-2018) and phase 1 registry dates stay unchecked.",
+  "Models check: no further model system without a track was found (Europe PMC returned 503; no web search run). Liang 2020 (doi:10.1208/s12248-020-00523-3, epub 2020-11-18) publishes the tovetumab monkey PK-PD, which from 2020 makes these draft sentences on the cyno-pkpd-tox-medi575 track false: engagement 2 `untested_reason: unpublished`, note 'Monkey PK/PD set the starting dose but is public only as a 2009 poster', short 'Monkey PD unpublished; PDGF-AA rose in patients', reason 'Monkey PD data not public', judgement 'no admissible source gives the monkey readout to compare it with'; dose 4 short 'Monkey dose basis unpublished' and reason 'Monkey data not public' (the PK-PD is public; its note 'no exposure target or margin from them is public' still holds on the abstract). Safety 3 'Monkey toxicology is not public' is not contradicted: the abstract reports no toxicology."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose: the trial paper says the xenograft target was achieved, but its own steady-state trough (108 µg/mL) is 0.7x the 155 µg/mL target, while other regimens of the same drug reached it in phase 1. Is the NSCLC entry same (within_2x), contra, or no change to the track? And does an under-target regimen in this disease's only trial turn the efficacy entry to untested when the trial authors reject dose as the explanation?",
+  "Safety: efficacy scores a combination with another active drug on its primary endpoint, but the safety rule calls a regimen the model never ran 'no prediction'. Is monotherapy toxicology untested against a chemotherapy-combination trial, or scored on the harms in excess of the control arm?",
+  "Quote for a tier 3 registry entry whose result exists only as numbers: is a caveat or why-stopped sentence an acceptable quote, or must the entry cite the outcome table values? (Moot here once the 2018 paper is used.)",
+  "Models check: Liang 2020 reports both the monkey PK-PD result (dose-dependent PDGF-AA rise) and a mechanistic model fitted to it. The added retro entry sits on the in-silico model_id but quotes the monkey result, while the draft's monkey track (cyno-pkpd-tox-medi575) stays untested/unpublished. Is the retro one entry on the monkey track (2020, replacing 'unpublished'), on the in-silico track, or both? As drafted, one monkey system's readout is carried by two model_ids."
+ ]
+}

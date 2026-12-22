@@ -1,0 +1,385 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-anti-cd274-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Deng 2016 (PMID 26918260, online 2016-02-26) abstract carries the quote. BLA 761034 clinical pharmacology review searched: no patient occupancy readout. Untested/not_measured holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in BLA 761069 pharmacology review (13-week monkey study). Study 1108 start 2012-09-05 confirmed on the registry. Opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in BLA 761069 clinical pharmacology review; registry date 2021-05-13 confirmed. Monkey data public 2017, after Brahmer 2012 (epub 2012-06-02): retro. Patient sPD-L1 was also at ASCO 2014 (abstract 2602); year unchanged."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Deng 2016 abstract; full text not open. Opener stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and the mouse basis of the 6 ug/mL target both verbatim in the BLA 761034 review; phase 1 geometric mean trough also above target. NSCLC-specific troughs not found in the 761041 documents bundled. Earlier public patient PK not checked."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (review section 2.2.1). Target rests on 'non-clinical and clinical data'; no model-only target, so untested/no_prediction holds. Which animal system fed it is not stated."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in BLA 761034 pharmacology review. Study 08-1033 report is dated 11 Feb 2011; 2008 from the study number is a fair proxy. Herbst 2014 still cites these mouse data as 'Genentech, unpublished data'."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "POPLAR abstract carries the quote; epub 2016-03-10, registry 2017-05-23, primary OS confirmed. Mouse data unpublished in 2014 (Herbst), so retro holds unless the 2010 patent counts. Review posting date not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "OAK abstract carries the quote; epub 2016-12-13, registry 2017-07-02, primary OS in ITT and PD-L1 populations. Prospective same rests on the review being posted before OAK's autumn 2016 readout; posting date not verified."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Read the April 2011 AACR abstract LB-158 on Crossref: it reports MEDI4736 inhibiting tumour growth in a xenograft model dependent on human T cells. The drafter's assumption holds; later entries are prospective. Stewart 2015 quote verbatim in abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2016,
+   "rule": "Evidence rule 6: year is the earliest public date incl. congress abstract; efficacy rule for a single-arm trial scored on its primary endpoint",
+   "note": "PACIFIC quote, epub 2017-09-08 and registry date confirmed. ATLANTIC (single-arm, primary ORR, NCT02087423) was presented at WCLC December 2016 (doi:10.1016/j.jtho.2016.11.012; title and date seen, text not read), so the first same is 2016.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 and the single-arm rule: same, dated 2016 (ATLANTIC, primary objective response, WCLC December 2016). Draft entry now cites Garassino 2018; PACIFIC moved to patient_trials. Open: whether Study 1108 at ASCO 2014 dates it earlier."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Rizvi 2020 abstract. AstraZeneca release dated 16 Nov 2018 read: monotherapy OS HR 0.76, not significant. Year 2018 right for this arm; the combination arm's primary PFS miss was announced 27 Jul 2017 (see missing)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in BLA 761034 pharmacology review; mouse sciatic neuropathy also there. Opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Label quote verbatim (761041, Oct 2016). Herbst 2014 patient safety predates the 2016 review: retro, partial is fair. The review itself sets monkey and human immune-related events side by side, so comparison_stated could be true."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in BLA 761069 pharmacology review. Opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Feb 2018 label. Earlier durvalumab patient safety confirmed: Antonia 2016 (NSCLC, epub 2016-02-06), Massard 2016 (epub 2016-06-06). Retro holds; PACIFIC itself postdates the review, so the quoted result is not the one reproduced."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Morrissey 2019 abstract (PMID 31542806, epub 2019-09-21) carries the quote. Simulated 840 mg q2w and 1680 mg q4w; opener untested in 2019 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract: predicted exposures 'consistent with observed PK data from IMpassion130'. Same drug, but breast cancer patients with nab-paclitaxel; simulation and observation public in one paper. Same stands pending two rule questions.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Felip 2021 abstract (PMID 33788415, epub 2021-03-31) carries the quote; it does not name 1875 mg or the simulated trough. A subcutaneous model fitted to part 1 data shares the intravenous simulation's model_id.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Burotto 2023 abstract not retrievable (Europe PMC 503, PubMed blocked), so quote unread. Year 2022 sourced: Roche release 2 Aug 2022, 'non-inferior levels of Tecentriq in the blood'. Registry results 2023-06-13 confirmed. Same supported.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 3: Burotto 2023 abstract re-read on PubMed (PMID 37268157); quote verbatim, trough ratio 1.05. Year 2022 rests on the Roche release the checker read. Same stands; the shared model_id question stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Deng 2014 abstract (PMID 24382348, epub 2014-01-02) carries the quote. Opener untested in 2014 holds. The tumour lines named in `model` are not in either abstract.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PACIFIC abstract (epub 2017-09-08): quote verbatim, PFS HR 0.52. Dovedi 2014 abstract says concomitant, not sequential, dosing was required; PACIFIC dosed sequentially. Same in direction with partial holds; schedule is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating: year is the earliest public date; a 2023 press release needs a source, else 2024 (congress).",
+   "note": "Quote and PFS HR 0.85 verbatim in abstract; contra supported. Year 2023 not sourced: AstraZeneca release not found (four URLs 404, search budget spent). Earliest sourced date is ELCC 20-23 March 2024 (paper's prior-presentation note); registry 2025-01-07.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: year 2023 stands. AstraZeneca's Form 6-K of 14 November 2023 (SEC accession 0001654954-23-014199) reports PACIFIC-2 missed progression-free survival. Draft confidence_note now names it. Schedule rule question stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Stewart 2015 abstract carries the quote. AACR LB-158 (April 2011) read on Crossref: 'A surrogate anti-mouse B7-H1 antibody shows significant anti-tumour activity in a syngeneic model when dosed in combination with chemotherapy'. 2011 opening holds; CT26 and oxaliplatin not named there.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "POSEIDON abstract: quote verbatim, PFS HR 0.74, OS HR 0.86 P=.0758. Year 2019 sourced: AstraZeneca release 28 Oct 2019, PFS primary met. Co-primary scored as the authors call it; registry 2022-04-07 confirmed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "West 2025 abstract (PMID 40229450, epub 2025-04-14) carries the quote. Opener untested, no_prediction holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. IMpower130 (doi:10.1016/S1470-2045(19)30167-6) was online 2019-05-20 per Crossref, six years before the model: retro, not same, is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication. Baverel 2018 abstract (PMID 29243223) carries the quote. Opener only: no source sets observed flat-dose durvalumab exposure in NSCLC beside the simulation, so untested, unsettled.",
+   "checked_by": "ADJ_TASK / added on adjudication"
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Added on adjudication. Opener of the subcutaneous track on the mouse-derived trough target; Deng 2016 abstract carries the quote. Opened at the model's first use (2011 proxy).",
+   "checked_by": "ADJ_TASK / added on adjudication"
+  },
+  {
+   "cell": "dose",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication. Quote verbatim in the bundled FDA review of BLA 761347, citing Deng 2016 for the 6 ug/mL target. Same; year 2025 is the review's posting year from its URL, an earlier public statement not searched.",
+   "checked_by": "ADJ_TASK / added on adjudication"
+  },
+  {
+   "cell": "dose",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication. Same quote covers the intravenous arm (85 ug/mL) in NSCLC patients. Same with strengthens: this disease's own troughs against the mouse target, which the 2016 entry lacked.",
+   "checked_by": "ADJ_TASK / added on adjudication"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication. Wang 2023 abstract (PMID 37291190) carries the quote. Opener of a separate QSP system for durvalumab; untested, no_prediction.",
+   "checked_by": "ADJ_TASK / added on adjudication"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication. Quote is the first clause of a sentence in the Wang 2023 full text (PMC10250344). Model post-dates Study 1108's NSCLC response rates and reproduced them, with a narrower subgroup gap: retro, partial.",
+   "checked_by": "ADJ_TASK / added on adjudication"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication. Wang 2024 abstract (PMID 38399453) carries the quote. Opener of a separate QSP system for atezolizumab plus chemotherapy; untested, no_prediction.",
+   "checked_by": "ADJ_TASK / added on adjudication"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Added on adjudication. Abstract quote verbatim. Calibrated on IMpower131 (registry results 2019-11-12) and reproduced its response rate, a secondary endpoint: retro at low confidence. Rule question on secondary endpoints recorded.",
+   "checked_by": "ADJ_TASK / added on adjudication"
+  }
+ ],
+ "missing": [
+  "MYSTIC combination arm: durvalumab + tremelimumab missed its primary PFS endpoint, announced 27 Jul 2017 (AstraZeneca press release 'AstraZeneca reports initial results from the ongoing MYSTIC trial', tier 5; Rizvi 2020 doi:10.1001/jamaoncol.2020.0237). A combination entry (combination_with tremelimumab) would put the xenograft track's contra at 2017, before the monotherapy OS result.",
+  "Durvalumab NSCLC single-arm results before PACIFIC: Study 1108 NSCLC cohort at ASCO 2014 (doi:10.1200/jco.2014.32.15_suppl.8021) and ATLANTIC at WCLC Dec 2016 (doi:10.1016/j.jtho.2016.11.012; Garassino 2018 doi:10.1016/S1470-2045(18)30144-X). Titles and dates seen, abstracts not read.",
+  "Syngeneic mouse model with a surrogate anti-mouse PD-L1 antibody plus chemotherapy, reported for the durvalumab programme in AACR 2011 LB-158 (doi:10.1158/1538-7445.AM2011-LB-158) and Stewart 2015; no track. It is the model side for durvalumab + chemotherapy trials (POSEIDON), not read here.",
+  "Mouse models of radiotherapy followed by anti-PD-L1 (cited as PACIFIC's rationale; e.g. Dovedi 2014 Cancer Res, Deng 2014 J Clin Invest, recalled from memory, not fetched) have no track; the draft scores PACIFIC on the xenograft model, which never ran a post-radiation setting.",
+  "Later trials are absent from patient_trials: atezolizumab IMpower110, 130, 131, 132, 150, 010 and durvalumab PACIFIC-2, AEGEAN, POSEIDON, PEARL. Not read in this check (web search budget exhausted); IMpower131/132 (PFS met, OS missed) and PACIFIC-2 (negative) need the co-primary and combination rules applied.",
+  "Durvalumab patient sPD-L1 suppression was public at ASCO 2014/2015 (doi:10.1200/jco.2014.32.15_suppl.2602, doi:10.1200/jco.2015.33.15_suppl.e14009), earlier than the 2017 review the engagement entry cites for the patient side; the entry's year (2017, when the monkey side became public) is unaffected.",
+  "Models pass, not read here: durvalumab population-PK simulation of flat dosing (Baverel 2018, doi:10.1002/cpt.982) has no track; no source found sets the simulated 1500 mg q4w exposure beside observed NSCLC exposure. Adjudication: added as dose 8, an untested opener; still no observed comparison.",
+  "Models pass, not read here: QSP models of anti-PD-L1 in NSCLC (Wang 2023, doi:10.1038/s41698-023-00405-9; Wang 2024, doi:10.3390/ph17020238, fitted to IMpower131) have no entry on the QSP track. Adjudication: added as efficacy 14-17 on two new QSP model_ids, both retro.",
+  "Models pass: FDA BLA 761347 review reports IMscin001 part 2 NSCLC troughs (89 subcutaneous, 85 ug/mL intravenous) against the mouse-derived 6 ug/mL target; the tumor-mouse-pkpd-pro304397 dose track has no NSCLC or subcutaneous entry. Adjudication: added as dose 9-11 (subcutaneous track and an NSCLC intravenous entry)."
+ ],
+ "overall": "accept_with_corrections",
+ "not_verified": [
+  "Posting dates of the BLA 761034 and 761069 review packages (only approval years known).",
+  "The 2010 Genentech patent application said to hold the mouse tumour data: not retrieved.",
+  "NSCLC-specific atezolizumab troughs: the BLA 761041 clinical pharmacology review is missing from the bundle (404) and the other 761041 documents do not mention the 6 ug/mL target.",
+  "Deng 2016 full text (abstract only); text of the ATLANTIC and ASCO 2014 congress abstracts; all later IMpower / PACIFIC-2 / AEGEAN / POSEIDON results.",
+  "Models check: AstraZeneca's 2023 announcement of the PACIFIC-2 result (efficacy entry 9's year) was not found; Burotto 2023 abstract not retrieved; full text of PACIFIC, Deng 2014, Dovedi 2014, Stewart 2015, Felip 2021 and West 2025 not read; the 2010 Genentech patent, review posting dates and the IMpower trials other than IMpower130's online date remain unverified."
+ ],
+ "rule_questions": [
+  "Does a patent application count as the first public date of a model? If the 2010 Genentech patent showing the chimeric anti-PD-L1 mouse tumour data dates the model, atezolizumab efficacy entry 2 is a prospective same (model 2010, before the 2012 patient result), not a retro.",
+  "MYSTIC had primary endpoints on two arms: the durvalumab + tremelimumab PFS primary failed in July 2017, the durvalumab-alone OS primary in November 2018. Does the combination arm's failure get its own contra entry (combination_with) on the same track, dating the contra at 2017?",
+  "For dose, which earlier patient result of the same drug makes the model a retrodiction: any public patient PK, or only PK reported against the model's target? Atezolizumab patient data were public from 2013-2014 and the mouse-derived 6 ug/mL target only in 2016; the draft scores a prospective same while scoring the same drug's safety as retro on the same chronology.",
+  "May a dose target reached in another disease's patients on the same drug and regimen (IMvigor 210 urothelial, pooled phase 1) score this disease's dose cell when this disease's own troughs were not read?",
+  "A retro entry is scored against patient results public before the model. May its quote come from a patient result public after the model (PACIFIC in the 2018 label for monkey data public in 2017), or must it quote the earlier result it reproduced?",
+  "Does a single-arm expansion cohort whose trial primary endpoint is safety (Study 1108 NSCLC cohort, response rate at ASCO 2014) date an efficacy comparison, or only a trial with an efficacy primary endpoint (ATLANTIC, December 2016)?",
+  "A combination model first public (radiotherapy plus anti-PD-L1, 2014) after single-agent patient results for the same target (2012): is its first combination trial a prospective same, as drafted for PACIFIC, or does the efficacy rule make the track a retrodiction?",
+  "Dovedi 2014 said sequential anti-PD-L1 after radiotherapy did not improve mouse survival; PACIFIC dosed sequentially and met its primary. Is that same in direction (partial), as drafted, or contra on the schedule the model tested?",
+  "A simulation and the observed patient PK it is checked against first appear in one paper (Morrissey 2019, IMpassion130 data in hand): prospective same or retro?",
+  "May one in-silico model_id hold both the intravenous regimen simulation (phase 1 model) and the subcutaneous dose simulation (a model refitted to IMscin001 part 1), or are they two systems?",
+  "A QSP model calibrated on a trial and reported to reproduce its response rate, a secondary endpoint (Wang 2024 on IMpower131, efficacy 17): is that a retro efficacy entry, as added, or no efficacy comparison because the primary endpoints were not modelled?",
+  "Study 1108's registry record lists NSCLC objective response among its primary outcomes. If its ASCO 2014 cohort report counts as a single-arm efficacy result, efficacy 5 dates to 2014, not ATLANTIC's 2016."
+ ]
+}

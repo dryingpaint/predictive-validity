@@ -22,7 +22,7 @@ class Cursor:
         self.sql.append((sql, params))
 
     def fetchone(self):
-        return (True,)  # a tracked tile of atlas_register
+        return (3,)  # the programs atlas_register counts in the tile
 
 
 def test_store_replaces_the_tile_and_keys_each_verdict_to_its_entry(tmp_path, monkeypatch):

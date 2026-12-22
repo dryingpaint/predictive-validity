@@ -1,15 +1,15 @@
 group,label,n,contradicted,matched,not_compared,share,lo,hi
-outcome,Class approved,43,4,34,5,0.093,0.037,0.216
-outcome,Class never approved,35,17,14,4,0.486,0.33,0.644
-tier,"Direct (occupancy, free target)",21,8,11,2,0.381,0.208,0.591
-tier,Proximal (the target's product),27,5,18,4,0.185,0.082,0.367
-tier,Downstream biomarker,28,6,19,3,0.214,0.102,0.395
-area,Oncology,33,9,22,2,0.273,0.151,0.442
+outcome,Class approved,53,5,43,5,0.094,0.041,0.203
+outcome,Class never approved,41,18,18,5,0.439,0.299,0.59
+tier,"Direct (occupancy, free target)",26,9,14,3,0.346,0.194,0.538
+tier,Proximal (the target's product),34,5,25,4,0.147,0.064,0.301
+tier,Downstream biomarker,32,7,22,3,0.219,0.11,0.388
+area,Oncology,37,10,25,2,0.27,0.154,0.43
+area,Autoimmune,9,2,6,1,0.222,0.063,0.547
+area,Infectious disease,9,1,7,1,0.111,0.02,0.435
 area,Other,7,1,5,1,0.143,0.026,0.513
-area,Autoimmune,6,2,3,1,0.333,0.097,0.7
-area,Endocrine,5,1,4,0,0.2,0.036,0.624
-area,Neurology,5,2,3,0,0.4,0.118,0.769
-area,Infectious disease,4,1,3,0,0.25,0.046,0.699
-area,Respiratory,4,2,1,1,0.5,0.15,0.85
+area,Endocrine,6,1,5,0,0.167,0.03,0.564
+area,Neurology,6,2,4,0,0.333,0.097,0.7
+area,Respiratory,5,3,1,1,0.6,0.231,0.882
+area,Metabolic,4,0,1,3,0.0,0.0,0.49
 area,Allergy,3,2,1,0,0.667,0.208,0.939
-area,Metabolic,3,0,0,3,0.0,0.0,0.561

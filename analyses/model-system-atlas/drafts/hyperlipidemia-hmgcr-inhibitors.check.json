@@ -1,0 +1,188 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/hyperlipidemia-hmgcr-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Faqi 2011 (PMID 22006546, epub 2011-10-17) resolves; quote verbatim in abstract. PubMed holds no other PPD10558 paper, so untested/unpublished stands. Release confirms LDL-C fell against placebo."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Moriarty 2014 (PMID 25499939) quote verbatim in abstract; Feng 2015 abstract gives TC -40%, epub 2015-11-23. Retro and 2015 hold. within_2x lacks a patient TC figure; direction_only is safer."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in Faqi abstract. Registry confirms 40 then 80 mg twice daily. No public exposure target or margin for the regimen; untested/unpublished stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Feng 2015 quote verbatim in abstract; 1200 mg/kg/day in mice confirmed; abstract states no human dose or margin. Patient doses 1200/2400 mg confirmed in Moriarty. Untested/no_prediction stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Raw 8-K exhibit downloaded from sec.gov: both quotes verbatim, dated 8 Dec 2011. NCT01279590 primary is stopping drug for myalgia, 282 enrolled, no results. Untested/unpublished stands; tier 5 correct."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Both Moriarty quotes verbatim in abstract; LDL-C about 27% vs placebo and mouse 46% confirmed. NCT01327014 primary is LDL-C change at week 12, no results. Retro, 2015 hold. outcome_tested from CCSPS is questionable."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in Faqi abstract; rabbit deaths and abortions at 25-50 mg/kg/day, rats clean to 320. No pregnant patients dosed; untested/not_measured stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Moriarty quote verbatim; Gao 2020 (PMID 32278069, epub 2020-04-09) confirms SD rats, 26 weeks, NOAEL 2000 mg/kg. Same drug's patient result public 2014, so retro in 2020 holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Hong 2007 (PMID 17201732, print Jan-Feb 2007, indexed 2007-01-05) resolves; quote verbatim in abstract. Opener with no lipid fraction or size; untested and 2007 hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Moriarty 2014 (PMID 25499939, epub 2014-09-16) quote verbatim; Hong 2007 model_src resolves. Rat result follows lovastatin's patient lipid lowering, so retro, dated 2014 (later side). direction_only fits.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Li 2011 (PMID 21697731, indexed 2011-06-24, print Sep 2011) resolves; quote verbatim. Abstract gives coagulation and tissue factor, no lipids; untested/no_prediction and 2011 hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Moriarty quote verbatim. Zhu 2013 full text (PMC3651163, Table 1): TG 0.67 to 0.29 mmol/L, P<0.05, epub 2013-05-10. Model follows statins' patient results; retro, 2014, direction_only hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Li 2020 (PMID 32896614, epub 2020-09-04): 'reduced CHOL and TRIG values were seen in all XZK groups'. Moriarty quote verbatim. Dog study follows the 2014 trial; retro and 2020 hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Li 2011 quote verbatim in abstract; no LDL-C result there. Opener for the same laboratory's diet rat as Zhu 2013; untested/no_prediction and 2011 hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Moriarty quote verbatim; abstract gives LDL-C about 27% below placebo, the primary. Zhu 2013 Table 1: LDL-C 6.43 to 3.32 mmol/L (48%), lovastatin 3.69. Retro, 2014 and within_2x hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Li 2020 abstract: AST, ALT, ALP raised at 2000 mg/kg, resolved in recovery, NOAEL 2000 mg/kg. Moriarty quote verbatim. Same drug's patient result (2014) precedes the dog study; retro and 2020 hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Beagle dogs, 26-week oral toxicity of xuezhikang (Li 2020, doi:10.1016/j.yrtph.2020.104781, epub 2020-09-04): reversible AST/ALT/ALP rises at 2000 mg/kg and lower cholesterol and triglycerides at every dose; a second safety track (retrodiction; patients showed no marked transaminase rise) and a dog engagement readout.",
+  "High-fat-diet rats given xuezhikang 300 mg/kg (Hong 2007, doi:10.1111/j.1440-1681.2007.04547.x): dyslipidaemia improved. An animal lipid system for xuezhikang eight years before the 2015 mouse paper; still a retrodiction against lovastatin and xuezhikang's own patient results, but it opens earlier than the draft's only track.",
+  "High-cholesterol-diet Wistar rats, xuezhikang against lovastatin (Zhu 2013, doi:10.1371/journal.pone.0062731): arterial pathology improved; another pre-2015 animal use, read at abstract level, serum lipid figures not in the abstract.",
+  "Not searched to completion: WebSearch budget was exhausted and Europe PMC returned 503, so no check for a Ranbaxy or Furiex congress abstract on RBx-10558/PPD-10558 pharmacology or for Li 1998 (Nutr Res, rabbits and quail). PubMed returns only Faqi 2011 for PPD10558."
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "A trial whose primary endpoint is a tolerability event (stopping drug for statin-associated myalgia), called the primary efficacy endpoint by the sponsor: is it scored in efficacy, as drafted, or in safety?",
+  "outcome_tested: may it be set from an outcome trial (CCSPS, 2008) that preceded the model and enrolled coronary heart disease patients rather than the tile's disease, or does it stay null?",
+  "A NOAEL first published after the same drug's patient results (xuezhikang rats and dogs, 2020): safety retro only, as drafted, or also a dose-cell retro with margin_stated on that track?",
+  "Xuezhikang is a multi-component extract and its mouse paper attributes much of the lipid fall to isoflavones and phytosterols acting by non-HMGCR routes: does that model result count as a prediction for the HMGCR-inhibitor class?"
+ ]
+}

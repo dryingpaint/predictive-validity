@@ -1,0 +1,231 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/generalized-pustular-psoriasis-anti-il1rl2-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ganesan 2017 full text (PMC5627585): quote and 77%/71% found. MAB04 = BI 674304 not stated anywhere; FDA review reports the same two mouse results for BI 674304 and 223 pM for spesolimab, so the inference is reasonable."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Baum abstract quote verbatim; epub 2021-10-20, print Apr 2022; NCT02978690 results posted 2023-08-21. Pairing prospective (2017 before 2019). Downstream tier fits. Imsidolimab's ex-vivo IL-8 assay has no track (see missing)."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NOAEL quote verbatim in FDA review. EPAR read: Cmax at NOAEL 'around 500x' the mouse-cell IC90; NOAEL '5x higher than the 10mg/kg dose' protective in mouse colitis; 'no margins to clinical exposure has been calculated'. Mouse-internal, first public 2022: untested/no_prediction holds; note and reason must say so.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Marrakchi 2011 abstract quote verbatim (NEJM 18 Aug 2011). Opener for the human-genetic track."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, sponsor press release included.",
+   "note": "Read both 8-Ks. 13 Oct 2020: 6 of 8 met CGI primary on Day 29 (week 16 not yet). Earlier, 30 Sep 2019 interim: both first two patients met the primary at Day 29 and 113. Warren quote verbatim.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: earliest public date, press release included. GALLOP interim topline of 30 Sep 2019 showed the primary endpoint met; year 2019 applied to the draft. Interim-analysis rule question stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bachelez 2021 abstract quote verbatim (23 Dec 2021); registry primary is pustulation subscore 0 at week 1; results posted 2022-03-09. Morita quote verbatim; GEMINI-1 patient_trials row not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ganesan full text: 63% swelling and 68% IL-17 found. FDA review: 'BI 674304 reduced Imiquimod-induced skin inflammation in mice', so model_filed true holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Trial quote verbatim in abstract. Mouse (2017) precedes first patient result (2019), so prospective; direction_only is right for a non-pustular model. Pairing is the drafter's, as stated."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in FDA review; Table 14 gives carriers 88% vs 17% (8, 6) and non-carriers 43% vs 0% (21, 11). untested/unsettled follows the regulator. First use is probably 2019 (Bachelez letter, not retrievable), not 2022."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in FDA review (study 16R072, CD-1 mice, 10 and 50 mg/kg twice weekly). 2016 is a proxy from the study number, as the draft says; not otherwise checkable."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote, 'no evidence of immunosuppression in mice', 14% vs 6% week-1 infections, one serious UTI and two DRESS reports all in the review. Retrodiction correct (public 2022, patient result 2021). retro/partial is defensible; see rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Mahil 2017 abstract quote verbatim (Sci Transl Med 11 Oct 2017). An explicit, checkable prediction; correctly opened as its own human-genetic track."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6 (dating): a paired comparison is dated when both sides are public; class patient safety results were public in 2019.",
+   "note": "Quote verbatim. Class safety in GPP was public in 2019: Bachelez letter (primary endpoint drug-related AEs, per registry; text not retrieved) and AnaptysBio 30 Sep 2019 (S. aureus bacteremia, possibly drug-related, unmentioned in draft). same/partial stands, weakly.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does a phase 1 whose registered primary endpoint was drug-related adverse events (Bachelez 2019, text not retrieved) date the safety comparison to 2019? Year left at 2021; same/partial versus contra bar also open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Tortola 2012 abstract quote verbatim (JCI, epub 15 Oct 2012). EPAR text read: surrogate's imiquimod result 'consistent with published results demonstrating protection of IL36R KO mice' (Tortola et al, 2012); model_filed true holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, sponsor press release included.",
+   "note": "Warren quote verbatim (Crossref abstract). Knockout (2012) predates first patient result on the target (2019): prospective, same not retro. Year should match efficacy 2: interim topline of 30 Sep 2019, per that verdict; 8-K not re-read. Rests on the open interim rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: prospective (2012 model, 2019 patient result), same not retro. Year moved to 2019 with efficacy 2 (interim topline, 30 Sep 2019) in the draft. Interim-analysis rule question stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bachelez 2021 abstract quote verbatim (23 Dec 2021), primary endpoint. Prospective; class level and direction_only fit a non-pustular psoriasiform model, as on the confirmed surrogate imiquimod track. Pairing is the drafter's.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Blumberg 2010 abstract quote verbatim (J Immunol, epub 10 Sep 2010). AnaptysBio 424B4 read: 'immuno-deficient mice transplanted with human psoriatic skin have been shown to require the IL-36R signaling'. Antibody identity and graft readouts not seen (abstract only).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, sponsor press release included.",
+   "note": "Warren quote verbatim. Model (2010) predates 2019: prospective, same not retro. Year should match efficacy 2 (interim topline 30 Sep 2019, per that verdict; not re-read). Grafts were plaque psoriasis skin; direction_only and low confidence are right.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: prospective (2010 model, 2019 patient result), same not retro. Year moved to 2019 with efficacy 2 (interim topline, 30 Sep 2019) in the draft. Interim-analysis rule question stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bachelez 2021 abstract quote verbatim; primary endpoint, 2021. Prospective. Weak pairing (plaque-psoriasis grafts vs pustular flares; no source sets them side by side), stated in the entry; same with direction_only holds as on the other class-level tracks.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "GALLOP interim topline, 30 Sep 2019: both of the first two imsidolimab patients met the CGI primary endpoint at Day 29 and Day 113; a third left with S. aureus bacteremia on Day 3, a serious event judged possibly drug-related. Earliest public primary-endpoint result for the class and a serious infection the draft does not show. https://www.sec.gov/Archives/edgar/data/1370053/000137005319000035/pressrelease9302019.htm",
+  "GALLOP topline, 13 Oct 2020 (read, confirms 6 of 8 on Day 29; two non-responders were dropouts before Day 29; all 8 wild type for IL36RN, CARD14, AP1S3). https://www.sec.gov/Archives/edgar/data/1370053/000137005320000053/gallopgpppressrelease1.htm",
+  "Imsidolimab engagement, no track: in-vitro IL-36-stimulated IL-8 release from human keratinocytes (IC50 about 0.15 nM) and the same readout ex vivo in dosed healthy volunteers ('completely suppress IL-36 cytokine function for 85 days, as measured by IL-36 cytokine-mediated release of IL-8 using an ex vivo pharmacodynamic assay'), a direct-tier readout. AnaptysBio 10-K for 2019: https://www.sec.gov/Archives/edgar/data/1370053/000137005320000009/anab-12311910k.htm",
+  "Genotype as predictor, imsidolimab: wild-type patients responded (2 of 2 in 2019, 6 of 8 in 2020), which the sponsor reads as 'broadly applicable ... without a requirement for genetic screening'. No patient-level track for imsidolimab. Same two press releases.",
+  "Genotype as predictor, spesolimab: the draft's entry omits the numbers in FDA review Table 14 (pustule clearance 88% vs 17% in IL36RN carriers, 43% vs 0% in non-carriers), and opens the track in 2022 although the 2019 phase 1 letter (doi:10.1056/NEJMc1811317, not retrievable here) is understood to have reported responses with and without the mutation.",
+  "IL-36 receptor knockout mouse under imiquimod: Ganesan 2017 says its surrogate result is 'Consistent with previous reports using IL-36R-/- KO mice' (its reference 44). A target-knockout system for the class with no track; the cited paper was not opened.",
+  "Imsidolimab animal models: the 10-K describes binding to human and cynomolgus IL-36R and cynomolgus pharmacokinetics only; no disease model and no surrogate. Agrees with the drafter's 'none found'."
+ ],
+ "overall": "accept_with_corrections",
+ "not_verified": [
+  "Bachelez 2019 letter text (NEJM returned 403; web search budget exhausted; Europe PMC refused): its adverse events, genotype split and biomarkers.",
+  "Warren 2023 epub date and its week-16 count; GEMINI-1 (NCT05352893) row in patient_trials; Baum, Mahil, Marrakchi, Bachelez 2021, Warren and Morita read as abstracts only.",
+  "Whether Effisayil 1 results were public at a congress before 23 Dec 2021 (would not change the year).",
+  "2016 as the year of the mouse toxicology study."
+ ],
+ "rule_questions": [
+  "Does a sponsor's interim topline on a fraction of a single-arm trial (2 of a planned 10 patients, both meeting the primary endpoint) date the efficacy entry, or only the full-trial topline? Rule 6 lists a press release but not an interim analysis.",
+  "The class's first patient result (spesolimab phase 1, March 2019) showed skin clearance, but its registered primary endpoint was drug-related adverse events. The efficacy rule scores the primary endpoint only, so it scores nothing for efficacy; does it then score safety, where its primary endpoint lies, and date the safety comparison?",
+  "A model stated that blockade 'would not substantially compromise host defenses'. Patients showed a small randomised excess of mostly mild infections (6 of 35 vs 1 of 18), isolated serious infections (one urinary tract infection; one bacteremia on imsidolimab) and a label warning; a later 48-week trial found similar infection rates across arms. The rules set no bar between same with partial and contra for a prediction of degree.",
+  "A retrodiction that reproduced the absence of organ toxicity but not an infection excess or drug reactions: is it retro with partial, or contra, when the unreproduced harms are ones a mouse given a surrogate antibody in clean housing may be unable to show? The 'harm the species could have shown' rule is written for prospective silence.",
+  "Patient-level track where the candidate biomarker did not separate responders: carriers and non-carriers both responded (88% vs 43% on drug) and all-wild-type patients responded to the sibling drug. Is that contra (the model does not pick responders), same (carriers did respond more), or untested because the regulator called the analysis insufficient?",
+  "Is an in-vitro human-cell potency assay, repeated ex vivo in dosed volunteers' blood, a model system that gets an engagement track (model_kind ex_vivo), or the readout itself with no model behind it?",
+  "Dose, models check: the EPAR (public after the drug's own patient results) states a margin for the surrogate antibody inside the mouse only (NOAEL 5x a dose effective in a mouse colitis model, Cmax about 500x the in-vitro IC90) and says no margin to clinical exposure was calculated. Is that a stated tolerability margin under Decision 16 (then a 2022 `retro` entry with margin_stated true), or nothing checkable in people (`untested`, `no_prediction`, as scored here)?"
+ ]
+}

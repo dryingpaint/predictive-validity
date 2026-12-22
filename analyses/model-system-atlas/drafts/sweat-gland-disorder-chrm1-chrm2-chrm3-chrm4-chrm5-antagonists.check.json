@@ -1,0 +1,144 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/sweat-gland-disorder-chrm1-chrm2-chrm3-chrm4-chrm5-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in FDA review 5.3 (bundle). PMDA report (6 Aug 2020) also read: rat footpad, 2% and 20%. 2014 opener is a proxy; no source dates the rat study, so 'predates the first trial' is assumed.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Yokozeki full text (PMC7986147): 77.3% vs 66.4%, P=0.042, a secondary endpoint. Rat data first public in PMDA 2020, after patient sweat results (2014 pilot page opened). Retro, 2020 stands.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA quote found; PMDA Table 5 confirms 2% and 20% arms and no human dose target. Untested, no_prediction fits. 2014 proxy for the study date is unverified.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in FDA review nonclinical summary. Rat sc and minipig dermal repeat-dose studies confirmed. Toxicology first public in PMDA 2020; opener at 2014 by proxy is allowed.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA quote found; table 16.3.1 gives minipig 3x/1x at 15%. PMDA read: minipig 150x/73x, rat 52x/36x at 5%. Margin public 2020, after own patient dosing results (2014, 2016): retro.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA quote found. Only in-vivo efficacy model in FDA and PMDA pharmacology sections. Opener year is a proxy; study date not stated in either review.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Yokozeki abstract and full text: 53.9% vs 36.4%, primary. Kirsch and Pariser quotes match abstracts; three registry dates match. Topline was a 15 Jun 2020 press release (search result only); year 2020 unchanged.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract only (PMID 16259775, J Pharm Pharmacol, Nov 2005). Quote verbatim; compounds are SGM/SGE and 2R isomers, so product_in_model false is right.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Practical Dermatology page opened (16 Oct 2014): quote verbatim, 12 on drug, 6 on vehicle. NCT02058264 has no posted results. Tier 5 with trial_unreported true is right.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA quote found (phase 3 studies 301/302); label table matches 14/9/7/2%. MDedge 1 Apr 2016 opened: 10% systemic anticholinergic events in phase 2b. Dec 2015 release said only 'well-tolerated'. 2016 stands.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA quote found, split across a line break. Minipig erythema/edema occurred in all groups including vehicle. Toxicology first public in PMDA 2020.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Yokozeki quote verbatim; mydriasis 0.7%, thirst 1.4%. FDA: mydriasis after sc dosing in rats, not in dermally dosed minipigs. Retro with partial is supported; 2020 stands.",
+   "checked_by": "CHECKER_BRIEF"
+  }
+ ],
+ "missing": [],
+ "overall": "accept",
+ "lint_after_models": [],
+ "models_check": "<slug>.models.json lists no added models, so no entry needed the models rules beyond the general ones. Its considered-not-added systems (guinea pig ileum, mouse colonic propulsion, telemetered dog) are in the FDA review as described, with no patient comparison.",
+ "rule_questions": [
+  "safety 2 and 3 (rabbit eye track): the rabbit test was a single ocular dose and the patients had daily axillary gel. Is 'low potential to cause systemic side-effects' a prediction for that regimen (scored same 2014, contra 2016), or none (untested)?",
+  "safety 3: about 10% systemic anticholinergic events at 10 to 15% gel, rare at 5% (Yokozeki: risk 'low and controllable'). Does that contradict 'low potential', given the track pools strengths under one drug and route?",
+  "safety 3: the year (2016) comes from an unpublished phase 2 trial reported at a congress, while src and quote are the FDA review of two later phase 3 trials. Is a year set by one trial and a quote from another acceptable?",
+  "Openers for the rat sweat and toxicology tracks sit at 2014 on the assumption that the animal work predates the first patient trial. Neither review dates the rat sweat study; is an undated proxy acceptable?"
+ ],
+ "could_not_open": [
+  "fc.py scrape returned HTTP 429 on first use and was not retried; the same pages were fetched with curl.",
+  "Brickell/Kaken 15 Jun 2020 press release: seen as a search result only.",
+  "PMDA posting date (by 29 Oct 2020) not verified; report dated 6 Aug 2020, deliberation result 3 Sep 2020.",
+  "Ji 2005, Kirsch 2020 and Pariser 2025: abstracts only.",
+  "JapicCTI-183948 registry posting date not looked up."
+ ]
+}

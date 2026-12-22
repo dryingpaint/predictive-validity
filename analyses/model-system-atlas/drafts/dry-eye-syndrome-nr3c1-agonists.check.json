@@ -1,0 +1,100 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/dry-eye-syndrome-nr3c1-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (not_measured)",
+   "note": "PMID 20824100, Mol Vis, epub 2010-09-02: quote verbatim in abstract. NCT01163643 posted only staining and symptom means, no cytokine readout, so untested holds. Entry lacks readout_tier; an earlier human ocular cell paper exists (see missing)."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dose table row 1: no stated exposure, regimen target or margin",
+   "note": "PMID 21441467, DOI resolves, epub 2011-03-25: quote verbatim in abstract. Abstract gives tissue levels and no human target or margin, so untested/no_prediction holds. A congress abstract before 2011 was not searched for."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (cell opens untested at first use)",
+   "note": "PMID 20881303, DOI resolves: quote verbatim in abstract; regimen 0.1-1.0% three times daily for 7-8 days as noted. PubMed entry date 2010-10-01 supports 2010 as first public year."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction: model public after a patient result on the same target and action",
+   "note": "PMID 14516798: quote verbatim; 32 patients, single-masked, as stated. Retro holds. The same trial found no effect on Schirmer values while the rabbits' readout was tear volume, so source_calls_it 'partial' fits better. Steroid not named in the abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": "Efficacy: primary endpoint, direction the model predicted; evidence rule 6 for the year",
+   "note": "Registry values match the quote and note. No posted test, baseline or change score, but every arm is worse than vehicle on both co-primaries. Confidence should be low. Year 2020 not verified against sponsor releases: web search was unavailable."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Safety: this disease's patients decide; evidence rule 5 (unsettled)",
+   "note": "Quote verbatim in the PMID 20881303 abstract. Registry confirms a 5% reporting threshold, 0 serious events in 351 dosed and urinary tract infection as the only listed event; no tonometry posted. Untested/unsettled holds."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (no_prediction: readout with no human counterpart)",
+   "note": "PMID 19696178, DOI resolves, epub 2009-08-20: quote verbatim in abstract; maximum effect 53% of dexamethasone, matching 'about half'. Untested/no_prediction holds."
+  }
+ ],
+ "efficacy_contra_test": {
+  "question": "Do registry means for NCT01163643, with no posted statistics or baseline, support contra?",
+  "answer": "Yes in direction, at low confidence. Randomisation makes week-12 means a fair comparison without baseline. From the posted means, SDs and Ns, every active arm minus vehicle is positive (worse) on both co-primaries: staining +0.2 to +0.7 on a 0-15 scale, worst symptom +0.2 to +0.9 on 0-10. All five arms pooled against vehicle (267 vs 67): staining +0.40, 95% CI -0.49 to +1.30; symptom +0.43, 95% CI -0.17 to +1.03. A benefit larger than about 0.5 staining points or 0.2 symptom points is therefore excluded, so this is absence of benefit rather than an uninformative result. These intervals are the checker's arithmetic, not a posted analysis; the trial was labelled exploratory and posted no success criterion, tear volume or breakup time.",
+  "caveats": "The rabbits were dosed three times daily for 7-8 days in an acute atropine model and read on tear volume and breakup time; patients were dosed once or twice daily for 12 weeks and read on staining and symptoms. The registry attributes the result to nothing, so the 'conditions the model never tested' exception does not apply."
+ },
+ "not_verified": [
+  "An earlier sponsor disclosure of NCT01163643 (press release, SEC filing, congress abstract): WebSearch budget was used up, Europe PMC search returned 503 and Firecrawl was barred. PubMed and PMC hold no report of the trial (0 hits for either NCT id; none of the 17 PubMed mapracorat papers is a dry eye trial), and reviews of 2014 (PMC4181208) and 2020 (PMC7541956) describe mapracorat's trials as unpublished. Year 2020 may still be late.",
+  "AL-38583 data: no paper in PubMed, one PMC mention (below), NCT00893139 has no posted results (765 enrolled, completed 2010-01, last update 2014-07-15). Sponsor disclosures could not be searched.",
+  "All papers were read at abstract level only, as the drafter read them."
+ ],
+ "missing": [
+  "AL-38583 may be outside the class. A peer-reviewed review lists it as a code name of cilomilast, a PDE4 inhibitor ('Cilomilast SB 207499, AL-38583 Oral PDE4 inhibitor NCT00103922', trial table in PMC8539950, Int J Mol Sci 2021). ChEMBL's cilomilast record (CHEMBL511115, PDE4 inhibitor) does not carry the code, and lists/class_audit records the GR target as 'not independently confirmed'. No status depends on it (it appears only in patient_trials), but the tile note and class_programs count do.",
+  "An earlier human ocular cell system for mapracorat: PMID 20011631, Mol Vis, epub 2009-12-08, 'BOL-303242-X, a novel selective glucocorticoid receptor agonist, with full anti-inflammatory properties in human ocular cells'. Not opened; if it used corneal epithelial cells it would open engagement in 2009.",
+  "No press release, SEC filing or regulator document on either trial was found, and none could be searched for (see not_verified)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A registry results record gives group means and SDs with no statistical test, baseline or change from baseline, and every active arm is numerically worse than control on the primary endpoints. Is that `contra`, or `untested` with `unsettled` (inconclusive)? May the checker's own confidence interval from posted means decide it?",
+  "A member drug whose target the class table could not confirm (AL-38583) is named by one review as another drug of a different class (cilomilast, PDE4). What evidence removes a member, and does an unreported trial of such a drug stay in `patient_trials`?",
+  "A retrodiction reproduces the earlier patient benefit in general (steroids help dry eye) but the model's own readout (tear volume) did not move in that patient trial (Schirmer unchanged). Is that `retro`, `retro` with `partial`, or `contra`?",
+  "For engagement, does an earlier patient result on a different readout of the same target (HLA-DR on conjunctival cells fell on steroid in 2003) make a later cell assay with another readout (cytokine release) a retrodiction?"
+ ]
+}

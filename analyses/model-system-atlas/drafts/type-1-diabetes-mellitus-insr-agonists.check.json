@@ -1,0 +1,337 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/type-1-diabetes-mellitus-insr-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review (bundle text) has the quote under study UIR 09-Sep-2005, a sponsor pig clamp. Tier 2, untested opener at the report date is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF evidence rule 6: a paired comparison exists only once both sides are public, so its year is the later of the two",
+   "note": "Heise quote verbatim in abstract; retro right. The EPAR (first published 20/02/2013) names the pig clamps but gives no result; pig findings are first public in the 2015 FDA review. Year 2015, model_src the FDA review.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: a pairing needs both sides public. The 2013 EPAR (read) names the pig clamps without a result, so the pig side dates from the 2015 FDA review. Year 2015, model_src the FDA review; retro stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2012,
+   "rule": "CHECKER_BRIEF 3: drug, route or population_group that does not match the patients compared (route = the route the drug was given by in the patients compared)",
+   "note": "Quote verbatim (Moore abstract; full text read). 2012 holds: Rosenstock (epub 27 Nov 2012) cites the ADA 2012 abstract and states the dog result. Dogs were infused intravenously, so the track's route is iv, not sc.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Route is the route given in the subjects compared; dogs, volunteers and patients were all infused intravenously. Route iv on every entry of the track; untested opener at 2012 stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2014,
+   "rule": "CHECKER_BRIEF 3: drug, route or population_group that does not match the patients compared (route = the route the drug was given by in the patients compared)",
+   "note": "Henry quote verbatim in abstract (epub 19 Jun 2014); no earlier human hepatic readout found. Volunteers got primed continuous infusions, so route is iv. Same versus retro is a rule question; status left.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: the dog result was public in 2012 and the first human hepatic-versus-peripheral measurement came in 2014, yet insulin's action in patients long predates both: same or retro? Drafter's same kept. Route iv accepted."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2016,
+   "rule": "CHECKER_BRIEF 3: drug, route or population_group that does not match the patients compared (route = the route the drug was given by in the patients compared)",
+   "note": "Mudaliar quote verbatim in abstract; type 1 patients, intravenous infusions, so route is iv. NCT01654380 title and size (n=22) fit; results posted 2019-03-08. Status and strengthens stand.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: same or retro, as for entry 4; drafter's same kept, with strengthens. Route iv accepted: Mudaliar's abstract (read) says patients received intravenous infusions."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the FDA review under the Sep 2005 pig clamp. Untested opener is right."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF evidence rule 6: a paired comparison exists only once both sides are public, so its year is the later of the two; CHECKER_BRIEF 3: a dose target the model system never stated (the drafter's arithmetic)",
+   "note": "EPAR quote verbatim (42-hour clamp, type 1 patients). The pig side stating a regimen ('Insulin 454 can be formulated as a once-daily insulin') and the 18 h figure are public only in the 2015 FDA review. Partial/off_by_2-5x is drafter's arithmetic.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: the pig duration and once-daily reading are public only in the 2015 FDA review (the EPAR names the study, no result). Year 2015, model_src the FDA review. Retro stands; the magnitude is the drafter's arithmetic."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2012,
+   "rule": "CHECKER_BRIEF 3: drug, route or population_group that does not match the patients compared (route = the route the drug was given by in the patients compared)",
+   "note": "Quote verbatim; the dog clamp states no human dose, exposure or margin, so untested/no_prediction is right. Route should follow the track: iv, as in engagement.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Route follows the track: iv, as in engagement. The dog clamp stated no human dose, exposure or margin, so untested with no_prediction (rule 5) stands at 2012."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in FDA review (line-wrapped). No diabetic animal appears in the review (healthy pigs, SD and Zucker obese rat clamps). Whether a healthy-animal clamp belongs in efficacy is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF evidence rule 6: a paired comparison exists only once both sides are public, so its year is the later of the two",
+   "note": "Heller quote verbatim in abstract; non-inferiority primary met; NCT00982228 posted 2015-12-29. Retro right. Pig result first public in the 2015 FDA review, not the 2013 EPAR: year 2015. Birkeland is NCT00612040, posted 2015-11-16.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: pig result first public in the 2015 FDA review, not the 2013 EPAR, which only names the study. Year 2015; retro stands. Birkeland's record is NCT00612040, results posted 2015-11-16 (registry read)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Owens quote verbatim in abstract (epub 29 Mar 2016). The 2012 opener rests on Hansen ADA 2012 (A228), which I could not open; Rosenstock cites it for hydrodynamic size only. First verified date of the rat data is 2016.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 3: a status rests on a quotable source. Hansen's 2012 abstract could not be opened and Rosenstock (read) cites it for hydrodynamic size only. Opener and model_first_use_year moved to 2016, the rat data's first verified date."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Rosenstock quote verbatim in abstract; type 1 phase 2, epub 27 Nov 2012, NCT01049412 posted 2018-04-17. Retro at 2016 right. IMAGINE 3 = NCT01454284 and IMAGINE 1 = NCT01481779 confirmed by registry acronym; both quotes match abstracts."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2007,
+   "rule": "DRAFTER_BRIEF evidence rule 6: each cell opens at model_first_use_year",
+   "note": "Quote verbatim in FDA review. The review does give the study date: the pivotal 52-week rat study (206539) started 3 July 2007. Opener and model_first_use_year 2007, not the 2008 review date.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: a cell opens at model_first_use_year. The FDA review (read) gives the pivotal 52-week rat study's start as July 3 2007. Opener and model_first_use_year 2007; untested stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2012,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date",
+   "note": "Heller quote verbatim in abstract; retro right. Rat and dog toxicology (hypoglycaemia only, no carcinogenic potential) was public in Novo's FDA advisory committee briefing for 8 Nov 2012, before the EPAR. Year 2012; model_src the briefing.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Earliest public date governs: Novo's advisory committee briefing for 8 Nov 2012 (read) already reports hypoglycaemia-only toxicology and no carcinogenic potential. Year 2012, model_src the briefing; retro under the drug rule stands."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Byrd quote verbatim in abstract (PubMed epub 1 Jan 2017, print Apr 2017). No earlier public peglispro toxicology found. Full text not opened (HTTP 403)."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bergenstal quote verbatim in abstract; retro at 2017 right on dates. Partial versus contra turns on whether Byrd's full text reports liver, ALT or triglyceride changes; publisher returned 403. Abstract names lipohypertrophy only.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: a retrodicting toxicology package reproduces injection-site lipohypertrophy and is silent on the ALT, triglyceride and liver-fat rise: retro with partial, or contra? Drafter's retro kept. Byrd full text unread (403); Cusi 2016 abstract read."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Knadler full text (PMC5093203): quote verbatim; received 23 May, online 15 Aug 2016. No earlier public rat source found. 'unpublished' and 'paper not out' misdescribe an opener dated at its own publication.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim, full text. Its reference 38 is the human study's ADA 2012 abstract (Diabetes 61 Suppl 1:A296, 1148-P): human side public 2012, not April 2016. Year 2016 and retro stand. Linnebjerg full text: type 1 excluded.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2013,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date; DRAFTER_BRIEF evidence rule 6: each cell opens at model_first_use_year",
+   "note": "FDA quote verbatim (pig study 204342). The Tresiba EPAR (EMA/CHMP/557821/2012, first published 2013) already reports animal iv and sc half-lives in all species. Opener and model_first_use_year 2013; untested, no_prediction stands.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Earliest public date governs: the Tresiba EPAR (read; public 20 Feb 2013) already reports animal intravenous and subcutaneous half-lives. Opener, src and model_first_use_year moved to 2013; untested with no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "note": "Bendtsen quote verbatim in PubMed abstract (PMID 38897553, online 17 Jun 2024); full text not read. The fold error averages six analogues; degludec's own predicted and observed half-life unseen. Half-life is not a stated dose target.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: is an intravenous half-life with no stated dose target a dose prediction, and is Bendtsen's inter-drug regression the filed animal studies' track? Drafter's retro kept. Abstract only; degludec's own predicted and observed half-life unread."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Schiavon full text (PMC7407002): quote verbatim in abstract; text names NCT04075513 and says no type 1 head-to-head CGM trial existed. PMC gives epub 27 Jul 2020, draft says 25 Mar; year 2020 either way.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Battelino full text (PMC10100006): quote verbatim; primary non-inferiority met, 55.09% versus 52.74%; no citation of Schiavon. Registry results posted 2022-11-14; ATTD 2022 listed the trial, so 2022 holds. Same versus retro: see rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Earlier public source for degludec toxicology: Novo Nordisk briefing document, FDA Endocrinologic and Metabolic Drugs Advisory Committee, 8 Nov 2012 (section 4, rat 52-week and dog findings; no pig clamp data). http://web.archive.org/web/20160705074704/http://www.fda.gov:80/downloads/AdvisoryCommittees/CommitteesMeetingMaterials/Drugs/EndocrinologicandMetabolicDrugsAdvisoryCommittee/UCM327017.pdf",
+  "Peglispro patient liver result not cited: Cusi 2016, liver enzymes and MRI liver fat in type 1 and type 2 patients (PMID 27723227, Diabetes Obes Metab 18 Suppl 2); belongs on the peg-rat-dog-tox safety entry as the patient side the animals are checked against.",
+  "Earlier public dates for the IMAGINE 1 and 3 results (change no status): Lilly detailed results at ADA, release of 6 Jun 2015 (investor.lilly.com), and an earlier IMAGINE-1 topline report (BioCentury, 2014); the draft's patient_trials carry only the 2016 papers and 2018 registry postings.",
+  "Model systems with no track: degludec euglycaemic clamps in Sprague-Dawley and insulin-resistant Zucker obese rats (FDA pharmacology review, study CLB3 31-Aug-2005), and in-vitro mitogenicity for both drugs (degludec HMEC and MCF-7 in the FDA review; peglispro IGF-1R-dominant cell model in Owens 2016, doi 10.1124/jpet.115.231035). No patient comparison found for any of them.",
+  "The dog clamp's lipolysis readout (slower NEFA and glycerol suppression, Moore 2014) has a patient counterpart in Mudaliar 2016 (less suppression of lipolysis in type 1 patients) and Johansen 2018 (PMID 28817248); the draft compares only the glucose readout.",
+  "Models check: earlier public source for degludec animal intravenous and subcutaneous pharmacokinetics, and a stated animal-human half-life comparison: Tresiba EPAR, EMA/CHMP/557821/2012 (first published 2013), non-clinical pharmacokinetics: 'in the animal species used in nonclinical studies, the half-life is much shorter than in humans (rat 3.1 h, dog 5.6 h, humans 25 h)'; the same EPAR gives the human intravenous half-life (approximately 5 hours). https://www.ema.europa.eu/en/documents/assessment-report/tresiba-epar-public-assessment-report_en.pdf",
+  "Models check: earlier public date for the peglispro human renal-impairment result on the peg-nephrectomized-rat track: Linnebjerg et al., ADA 2012 abstract, Diabetes 2012;61(Suppl 1):A296 [1148-P], as cited by Knadler 2016 (reference 38); the abstract itself was not opened. Changes no year or status.",
+  "Models check: earlier public date for InRange on the uva-padova-t1d-simulator track: the trial is listed in the ATTD 2022 programme (April 2022; press coverage at ajmc.com, 'CGM suggests next-gen basal insulin analogs lead to similar time in range in T1D'); the congress abstract itself was not opened. Changes no year or status."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement, peglispro dog clamp (entries 4 and 5): the dog result was public in 2012 and the first human measurement of hepatic versus peripheral action of this drug came in 2014, so on the readout it is prospective (same). The target rule read literally (any patient result for the same target and action, member or not) makes every insulin model a retrodiction, and the draft applies that reading to degludec. Moore 2014 also says phase 2 weight and triglyceride findings 'prompted' the dog study. Same or retro?",
+  "Does a regulator sentence that names a model study without its result (EPAR 2013: clamp studies 'were performed in rats and pigs ... to select the appropriate formulation') make the model side public, or does the comparison date from the first document that gives the result (FDA review, 2015)? Degludec engagement 2, dose 2 and efficacy 2 depend on it.",
+  "Efficacy, degludec: the only pharmacology model is a healthy-animal euglycaemic clamp, with no diabetic animal. Is that a track in the efficacy cell, or is glucose lowering under clamp an engagement readout only (the drug's efficacy cell then holding nothing for degludec)?",
+  "Route of a clamp track: dogs, volunteers and type 1 patients all received peglispro intravenously while the clinical route is sc. The route field's definition gives iv; should a mechanistic iv clamp be filed under the clinical route instead?",
+  "Safety, peglispro: when a retrodicting toxicology package reproduces a minor harm (injection-site lipohypertrophy) and is silent on the harm that ended development (ALT, triglycerides, liver fat), is that retro with partial or contra?",
+  "Models check, efficacy 5 and 6 (UVA/Padova simulator): the simulation (2020) post-dates every patient efficacy result for insulin and its degludec absorption model was fitted to a patient clamp, so the target rule read literally makes the system a retrodiction. The brief also says a retrodiction's first prospective prediction afterwards is a fresh entry scored as usual, and the InRange comparison (2022) did not exist in 2020, so same at 2022 holds on either reading; confirmed on that basis. Open: should the 2020 opener be retro rather than untested, and does a non-inferiority trial in which the member drug (degludec) was the comparator arm score the member's efficacy?",
+  "Models check, dose 5 and 7: is an exposure property with no stated dose, exposure or regimen target (clearance independent of kidney function; an intravenous half-life) a dose prediction? Dose 5 was confirmed because the model paper itself states the human match and the human study concludes no dose adjustment; a strict reading of the dose table gives untested (no_prediction) for both.",
+  "Models check, dose 6 and 7 (deg-animal-iv-half-life): Bendtsen 2024 scores rat, dog and pig separately and predicts through an inter-drug regression across six analogues, which may include degludec's own human value. Is that one system with the sponsor's filed single-species intravenous studies, or a separate in-silico track?"
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/type-1-diabetes-mellitus-insr-agonists.json",
+  "findings": [],
+  "output": "unknown keys: {}; 0 findings",
+  "checked_by": "CHECKER_BRIEF / models"
+ },
+ "adjudicated_by": "adjudicator",
+ "missing_adjudication": [
+  {
+   "item": "Novo advisory committee briefing, 8 Nov 2012",
+   "decision": "applied as a correction, no entry appended",
+   "reason": "Read (section 4). It moves safety 2 to 2012 and becomes its model_src; it changes no status, so no new entry is owed."
+  },
+  {
+   "item": "Cusi 2016 (PMID 27723227)",
+   "decision": "not appended",
+   "reason": "Abstract read. It is a further patient-side source for the liver signal already scored on safety 4 in the same comparison year (2017) and changes no status; named in that entry's confidence_note. Whether the signal makes the entry contra is the recorded rule question."
+  },
+  {
+   "item": "Earlier public dates for IMAGINE 1 and 3",
+   "decision": "not appended",
+   "reason": "Not opened by the adjudicator. Both trials are published and are patient_trials that change no status; the entry's year is set by the rat paper (2016). Named in efficacy 4's confidence_note."
+  },
+  {
+   "item": "Degludec Sprague-Dawley and Zucker rat clamps; in-vitro mitogenicity for both drugs",
+   "decision": "not appended",
+   "reason": "No patient comparison was found for any of them, and a track is owed for a system compared with patients or relied on to enter them; the pig clamp is the pharmacology system the sponsor relied on and rat toxicology carries the carcinogenicity question."
+  },
+  {
+   "item": "Dog clamp lipolysis readout (Mudaliar 2016, Johansen 2018)",
+   "decision": "not appended",
+   "reason": "Abstracts read. Mudaliar's lipolysis result is in the paper already scored at engagement 5 and is noted there. Johansen dosed patients subcutaneously for three weeks, a different route from the intravenous clamp track, and would repeat the track's status on a second readout."
+  },
+  {
+   "item": "Tresiba EPAR, animal pharmacokinetics",
+   "decision": "applied as a correction, no entry appended",
+   "reason": "Read. It moves the dose 6 opener to 2013 and is now its src. Its animal-versus-human half-life sentence is a species difference the regulator states for subcutaneous dosing, not a prediction made from the animals, so no scored entry is owed (dose rule: a target scores only where the model system stated it)."
+  },
+  {
+   "item": "ADA 2012 abstract of the peglispro human renal result",
+   "decision": "not appended",
+   "reason": "Not opened. It changes no year or status (the rat data are public only in 2016); named in dose 5's confidence_note."
+  },
+  {
+   "item": "ATTD 2022 programme listing of InRange",
+   "decision": "not appended",
+   "reason": "Not opened. It changes no year or status (2022 either way); named in efficacy 6's confidence_note."
+  }
+ ]
+}

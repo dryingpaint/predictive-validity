@@ -1,0 +1,126 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/small-cell-lung-carcinoma-anti-igf1r-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yeh 2008 (PMID 18006183, epub 2007-11-14) abstract holds the quote as a clause. NCT00791154 first posted 2008-11-14. Glisson 2017 abstract reports no IGF-1R pathway readout; full text not read. Untested, not_measured stands.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in Yeh 2008 abstract. NCT00977561 first posted 2009-09-15; its tumour-biomarker outcome is posted as not analysed. Cao 2015 full text confirms later IGF-1R down-regulation in cells, no patient readout. Untested stands.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Yeh 2008 abstract. The abstract gives in-vitro concentrations of A12 only, no human exposure or regimen target. Glisson abstract confirms ganitumab 18 mg/kg; 'from clinical experience' in the note is not sourced.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Yeh 2008 abstract. Registry record confirms figitumumab Cmax and Cmin were not analysed. No stated target, so untested, no_prediction stands.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Yeh 2008 abstract. Belani 2016 cites Yeh 2008 (its ref 8) for the class rationale. Opener year 2008 matches NCT00791154 first posting.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Glisson 2017 abstract (PMID 28601388, epub 2017-05-10): OS primary, 10.7 vs 10.8 months, HR 0.95. Year 2013 rests on Gelsomino 2014 ref 71 (J Thorac Oncol 2013;8:S220-S221); the congress abstract itself was not opened.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Yeh 2008 abstract. NCT00977561 first posted 2009-09-15, figitumumab with or without cisplatin or carboplatin plus etoposide, PFS primary. Untested opener stands.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry API read: terminated, 9 enrolled, results first posted 2013-02-25, quote is the limitations text, PFS posted as not analysed. Untested, unsettled stands. Date the termination first showed on the registry could not be checked.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Belani quote found in PMC4956531 (HTML); paper states ASCO 2013 presentation; NCT00887159 results posted 2015-07-29. Cao 2015 (PMC4545894, published 2015-08-19) full text has the proliferation sentence. Post-dated model, did not reproduce the failure: contra, retrodiction true. See rule question.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Glisson 2017 abstract. Europe PMC title search found no ganitumab toxicology paper. An earlier SCLC safety and PK abstract exists (ESMO 2010, Ann Oncol mdq518, per Gelsomino 2014 ref 70); it changes no status.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry quote and serious-event counts (4 of 5, 2 of 4) confirmed. Bowman 2010 abstract read: the embryo-fetal study is in cynomolgus monkeys only, not rats and monkeys as confidence_note says. Untested stands.",
+   "checked_by": "CHECKER_BRIEF"
+  }
+ ],
+ "missing": [],
+ "overall": "accept",
+ "rule_questions": [
+  "Efficacy 5: a figitumumab model run (Cao 2015) is scored contra on the figitumumab track against a non-member drug's patient result (cixutumumab, E1508). The retrodiction rule allows 'any other drug', while the unit rule says only member drugs score. A member's failure (ganitumab, public 2013) was also available as the patient side; which should the entry cite?",
+  "Efficacy 5: Cao 2015 tested figitumumab alone and with a MEK inhibitor or metformin, never with platinum-etoposide. Is growth inhibition by the antibody alone a failure to reproduce a null add-on result with chemotherapy (contra), or a condition the trials never tested (untested)?",
+  "Engagement: member-drug pharmacodynamics in patients with other tumours (receptor occupancy or down-regulation on blood cells, serum IGF-1 rise in phase 1) were not searched for by the draft. Healthy volunteers count for engagement; do patients of another cancer count for a readout taken in SCLC cell lines?",
+  "Track opening: ganitumab was never dosed in the SCLC cell-line system and figitumumab only in 2015, yet both tracks open at trial registration (2008, 2009) on a sibling antibody's data. Is a registration-year proxy the intended opener when the member drug was never run in the model?",
+  "Safety openers dated 2008 and 2009 cite patient-side sources first public in 2013 or later (Glisson 2017; registry results 2013). Should the later patient safety result be its own appended untested entry at its own year?"
+ ]
+}

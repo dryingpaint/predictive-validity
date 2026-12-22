@@ -1,0 +1,235 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/plasma-cell-myeloma-crbn-degrader.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 10384139 resolves; quote verbatim in abstract. Abstract names no compound; Schafer 2003 (doi:10.1124/jpet.102.048496) is the first abstract naming CC-4047 raising T-cell IL-2. Opener status unaffected.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6, track opens at its own drug's first use: the 1999 abstract names no compound, so the opener moves to Schafer 2003, the first abstract naming CC-4047. Status unchanged; entry 2's model_src follows."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Schey 2004 (PMID 15249589, epub 12 Jul 2004); quote verbatim. Paired, downstream, direction-only fits. Whether thalidomide's earlier immune stimulation in patients makes this a retrodiction was not checked; see rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gandhi (PMID 24328678), epub 13 Dec 2013; quote verbatim. Opener year 2013 holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sehgal 2015 (epub 13 Apr 2015); quote verbatim; NCT01319422 results posted 2016-08-11. Prospective reading accepted: the lenalidomide volunteer result was public the same day as the pomalidomide cell data, not before. Rule question recorded."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Matyskiela (PMID 28425720), epub 20 Apr 2017; quote verbatim. Opener holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Schafer 2018 (epub 26 Jun 2018); quote verbatim; cells and volunteers in one paper, so stated. Retro by the target rule holds. Earlier congress abstracts of the volunteer data not searched; year may be earlier."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote found in the 2013 pharmacology review (line-wrapped). Review states monkey toxic doses but no human exposure target or pre-trial margin; untested/no_prediction holds. Opening year is a proxy, not verifiable."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both sentences found in the 2026 multidisciplinary review. The 0.95-fold NOAEL comparison is the reviewer's after-the-fact arithmetic, not a pre-trial margin; untested/no_prediction holds. Year 2012 is a proxy (NCT01733875 started 2012-11)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 11049970; quote verbatim. Abstract says IMiDs only; Gupta 2001 from the same lab (doi:10.1038/sj.leu.2402295) names 'IMiD1-CC4047', supporting that CC-4047 was among them. Not confirmed in full text.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6, track opens at its own drug's first use: the 2000 abstract names only IMiDs, so the opener moves to Gupta 2001, which names IMiD1-CC4047 in myeloma cell cultures. Status unchanged."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Schey 2004 quote verbatim; Hideshima 2000 and Lentzsch 2002 abstracts both state thalidomide's prior clinical activity, so retro holds. But the phase 1 primary was MTD; endpoint_role 'primary' on response is doubtful. Rule question recorded."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the 2026 label; Bjorklund (PMID 31719682) epub 12 Nov 2019, no abstract. Quote comes from a document not public in 2019. Congress abstracts of the cell-line work before 2019 not searched; opener may be earlier."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2021,
+   "rule": "Efficacy is scored on the trial's primary endpoint; year is the earliest date that comparison was public (evidence rule 6)",
+   "note": "Retro stands. The quoted primary endpoint (expansion-cohort ORR 26%) has a June 2021 data cutoff, so it was not public in 2019; ASCO 2019 held escalation-cohort responses only. Year should be 2021 (ASH 2021 report, not opened) or 2022.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: the expansion-cohort ORR primary (26.2%, 107 patients) was first public in ASH 2021 abstract 162 (5 Nov 2021); ASCO 2019 held dose-escalation data only. Year set to 2021, src to the abstract. Retro stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Year later than the earliest public date; two systems sharing one model_id",
+   "note": "Quote verbatim (Lonial, epub 25 Sep 2026); dual primaries both met. Year unverified: FDA review gives MRD data cutoff 3 Jul 2025, so a 2025 release is likely; not searched. Humanised NSG-SGM3 mouse shares the SCID-xenograft model_id.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: sponsor announced the MRD result in September 2025 (BMS 10-Q, 30 Oct 2025). Year set to 2025; src stays the paper. Model side now this track's published cell-line data; humanised mouse has its own track."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote found in the 2013 pharmacology review (line-wrapped, review's spelling). Untested/unpublished holds for the GLP toxicology. Lentzsch 2002 mouse 'without any observed toxicity' is a published safety statement with no track; see missing."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Label quote verbatim; NCT00833833 results posted 2013-04-25. Schey 2004 reported neutropenia before the toxicology was public, so retro/partial holds. Schey also reported DVTs on pomalidomide alone, which weakens the stated reason for leaving thrombosis unscored."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NOAEL sentence verbatim in the 2026 review. Untested/unpublished holds; whether iberdomide toxicology was published before 2026 was not searched."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the 2026 review, which itself sets animals beside patients. Lonial 2022 reported grade 3+ neutropenia in 45% before the toxicology was public, so retro holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 21860026, epub 22 Aug 2011; quote verbatim in abstract, which names pomalidomide. Patient-level opener holds. The same paper's lenalidomide patient samples are not earlier than the cells, so not a retrodiction.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2012,
+   "rule": "A year later than the earliest public date (congress abstract); evidence rule 6",
+   "note": "Schuster abstract quote verbatim (epub 5 Sep 2013). Same analysis was ASH 2012 abstract 194 (doi:10.1182/blood.v120.21.194.194, 16 Nov 2012): pomalidomide plus dexamethasone, PFS 3.0 vs 8.9 months. Year 2012; same and patient level hold.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: ASH 2012 abstract 194 (16 Nov 2012) reports the same 53 patients, response by cereblon level and PFS 3.0 vs 8.9 months. Year set to 2012, src to the abstract. Same holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in the 2026 multidisciplinary review (bundle text, line-wrapped). Crossref search found no earlier paper or abstract of the humanised-mouse study; untested/unpublished holds. Year 2021 is a registration proxy, not verifiable.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lonial quote verbatim (PMID 42790445, epub 25 Sep 2026). Sponsor topline on MRD was 23 Sep 2025 (Business Wire, via secondary coverage); mouse data public only in the 2026 review, so retro and 2026 hold. Class level fits.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Safety: Lentzsch 2002 (PMID 11956087) states regressions in myeloma-bearing mice 'without any observed toxicity' for the S-enantiomer of pomalidomide; patients had neutropenia and DVT (Schey 2004, doi:10.1200/JCO.2004.10.052). No safety track on mm-cell-lines-scid-xenograft for pomalidomide; the draft reasons about mouse cereblon only for iberdomide.",
+  "Patient-level prediction: Sehgal 2015 (doi:10.1182/blood-2014-11-611426) reports 'Baseline levels of ikaros and aiolos protein in tumor cells did not correlate with response or survival', a patient-level test of the cell-line degradation model with no track. Cereblon expression or mutation as a predictor of pomalidomide response in patients (Gooding 2021, Blood; not opened) is a second candidate.",
+  "Engagement in myeloma patients for iberdomide: the latest iberdomide entry is in healthy volunteers. Amatangelo 2024 (doi:10.1016/j.xcrm.2024.101571, named in the draft's confidence_note, not opened) reports substrate degradation in patients' tumours in CC-220-MM-001 and should be its own dated entry.",
+  "Combination model for pomalidomide: the 2013 FDA pharmacology review lists sponsor report SALA-151008, lenalidomide and pomalidomide with dexamethasone and bortezomib in the MM.1S xenograft; the phase 3 trial of pomalidomide, bortezomib and dexamethasone (OPTIMISMM; not opened) has no entry or patient_trials row.",
+  "Earlier pomalidomide trials scored on a response primary endpoint (pomalidomide plus low-dose dexamethasone phase 2, Lacy 2009, J Clin Oncol; not opened) would date the first primary-endpoint efficacy comparison if the Schey phase 1 does not count.",
+  "Immune-humanised NSG-SGM3 mouse with lenalidomide-resistant H929 xenografts given iberdomide plus daratumumab (2026 FDA multidisciplinary review) is a distinct system; it needs its own model_id and its first public date (Lonial 2022 already cites preclinical synergy with CD38 antibodies).",
+  "Not done: a search for press releases, SEC filings or EMA documents on failed myeloma trials of either member; WebSearch was exhausted and Europe PMC returned 503."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A phase 1 dose-finding study whose primary endpoint is the MTD but whose stated purpose includes efficacy (Schey 2004): can its response rate score efficacy with endpoint_role 'primary', or does the first trial with a response or PFS primary endpoint date the entry?",
+  "When one paper first publishes both the model result for a member drug and the first human result for the target with another drug (Gandhi, online 13 Dec 2013), is the member drug's model result a retrodiction, given it is not public 'after' the patient result?",
+  "For engagement by T-cell co-stimulation, does immune activation reported in patients given thalidomide for other diseases before 1999 count as an earlier patient result 'for the same target and action', when the target (cereblon) was unknown until 2010?",
+  "Mouse cereblon does not support this class's substrate degradation. Is a 'well tolerated' or 'no observed toxicity' statement from a mouse xenograft study then unscored (species could not show the harm), for both members alike?",
+  "Thrombosis occurred in patients on pomalidomide alone (Schey 2004). Is the toxicology animals' silence on thrombosis a miss the species could have shown, or no prediction because myeloma itself raises the risk?",
+  "An opener is dated by one document (Bjorklund, online 2019) but quotes another that was not public until 2026 (the label). Is that allowed, or must the quote come from the document that sets the year?"
+ ]
+}

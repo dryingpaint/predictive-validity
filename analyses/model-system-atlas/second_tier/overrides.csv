@@ -1,0 +1,131 @@
+slug,model_id,family,note
+acute-lymphoblastic-leukemia-cd22-directed-depleters,all-blast-exposure-time-exvivo-ha22,patient_material_ex_vivo,trial patients' leukaemic blasts tested in culture
+acute-myeloid-leukemia-hdac-pan-inhibitors,ae9a-t821-mouse,gemm_tumour,oncogene-driven (AML1/ETO9a) mouse leukaemia
+alcohol-dependence-tacr1-antagonists,p-rat-tacr1-genotype-l822429,behaviour_cns_model,alcohol self-administration in a selectively bred drinking strain
+alcohol-dependence-tacr1-antagonists,wt-mouse-alcohol-intake-l703606,behaviour_cns_model,voluntary alcohol intake in wild-type mice
+allergic-rhinitis-hrh1-antagonists,gsk835726-preclinical-pharmacology,organ_pharmacology_animal,unread antihistamine pharmacology; the human counterpart is histamine wheal and flare
+allergic-rhinitis-hrh3-antagonists,jnj-39220675-nonclinical-safety,tox_repeat_dose,"nonclinical safety package, not public"
+allergic-rhinitis-hrh3-antagonists,pf-03654764-nonclinical-safety,tox_repeat_dose,nonclinical safety assessment with stated margins
+alpha-1-antitrypsin-deficiency-serpina1-replacement-gene-therapy,mouse-im-raav1-haat-serum,pkpd_occupancy_animal,"serum transgene protein in normal mice: an expression-level readout, no disease"
+alpha-1-antitrypsin-deficiency-serpina1-replacement-gene-therapy,mouse-intrapleural-aavrh10-haat-serum,pkpd_occupancy_animal,"serum transgene protein in normal mice: an expression-level readout, no disease"
+alzheimer-disease-ache-inhibitors,abeta25-35-icv-rat,behaviour_cns_model,peptide-injected rat memory deficit
+alzheimer-disease-hsd11b1-inhibitors,rat-brain-distribution-ue2343,pkpd_occupancy_animal,brain-to-plasma distribution study
+alzheimer-disease-hsd11b1-inhibitors,samp8-mouse-rl118,genetic_disease_model,"spontaneous senescence-accelerated strain, as the NOD and NZB/W strains"
+anemia-due-to-chronic-disorder-egln1-egln2-egln3-inhibitors,adenine-diet-ckd-mouse,metabolic_disease_model,diet-induced kidney disease with anaemia
+anemia-due-to-chronic-disorder-egln1-egln2-egln3-inhibitors,cyclosporine-anemia-mouse,metabolic_disease_model,drug-induced anaemia in mice: a provoked renal-anaemia model
+anemia-due-to-chronic-disorder-egln1-egln2-egln3-inhibitors,normoxic-animal-erythropoiesis,pkpd_occupancy_animal,"EPO and red-cell response in healthy animals: a PD readout, no disease"
+anemia-due-to-chronic-disorder-epor-agonists,rodent-glycoanalog-epo-bioassay,pkpd_occupancy_animal,red-cell response and clearance in normal rodents: a PK-PD bioassay
+anterior-uveitis-anti-tnf-antibodies,rat-eau-tnf-blockade,inflammatory_disease_model,induced autoimmune uveoretinitis
+asthma-anti-il17a-antibodies,mouse-oral-candidiasis-anti-il17a,infected_or_chimeric_liver,animal infected with the pathogen
+asthma-anti-il33-antibodies,anti-il33-mab-chronic-hdm-mouse,inflammatory_disease_model,chronic house-dust-mite allergen mice
+asthma-anti-il33-antibodies,il33-il4ra-dual-blockade-hdm-mouse,inflammatory_disease_model,house-dust-mite allergen mice
+asthma-chrm3-antagonists,umec-asthma-fev1-dose-response-nlme,poppk_exposure_response,dose-response model fitted to the phase 2 trials
+asthma-pde4-inhibitors,glenmark-unpublished-animal-models,inflammatory_disease_model,unpublished asthma animal models; the system is not named
+atrial-fibrillation-cacna1c-kcnh2-scn5a-multichannel-blockers,canine-perfused-atria-ach-af,organ_pharmacology_animal,isolated perfused dog atria with acetylcholine-evoked fibrillation
+atrial-fibrillation-cacna1c-kcnh2-scn5a-multichannel-blockers,canine-pulmonary-vein-sleeve,organ_pharmacology_animal,isolated dog pulmonary-vein sleeve electrophysiology
+atrial-fibrillation-cacna1c-kcnh2-scn5a-multichannel-blockers,canine-ventricular-wedge-purkinje,tox_cv_safety_pharm,"ventricular wedge and Purkinje QT readout, as rabbit-ventricular-wedge"
+atrial-fibrillation-cacna1c-kcnh2-scn5a-multichannel-blockers,mice-ion-channel-profile-hvap,qsp_mechanistic,action-potential simulation built on channel and cardiomyocyte recordings
+atrial-fibrillation-cacna1c-kcnh2-scn5a-multichannel-blockers,rabbit-purkinje-repolarization-instability,tox_cv_safety_pharm,isolated Purkinje fibre repolarisation safety readout
+attention-deficit-hyperactivity-disorder-slc6a2-3-4-triple-inhibitors,neonatal-6ohda-rat-hyperactivity,behaviour_cns_model,neonatal dopamine-lesion hyperactivity
+attention-deficit-hyperactivity-disorder-slc6a2-3-4-triple-inhibitors,rat-physical-dependence,tox_repeat_dose,physical-dependence study: an abuse-liability safety readout
+attention-deficit-hyperactivity-disorder-slc6a2-inhibitors,neonatal-6ohda-rat-hyperactivity,behaviour_cns_model,neonatal dopamine-lesion hyperactivity
+attention-deficit-hyperactivity-disorder-slc6a2-inhibitors,rat-impulsivity-attention-tasks,behaviour_cns_model,impulsivity and attention tasks in normal rats
+attention-deficit-hyperactivity-disorder-slc6a2-inhibitors,rat-pfc-microdialysis,pkpd_occupancy_animal,brain microdialysis of monoamines: a PD readout
+b-cell-non-hodgkin-lymphoma-cd19-directed-depleters,tricar-t-cd19-undisclosed-preclinical,xenograft_cell_line,undisclosed CAR-T package; the system is not named
+basal-cell-carcinoma-smo-antagonists,mouse-taste-bud-smo-inhibition,tox_repeat_dose,taste-bud loss in dosed mice: a mechanistic toxicity model
+benign-prostatic-hyperplasia-esr2-agonists,cd1-mouse-ventral-prostate,metabolic_disease_model,prostate weight in normal mice: an endocrine readout
+breast-cancer-anti-erbb2-antibodies,margetuximab-nonclinical-pd-trough-target,cell_line_assay,in-vitro PD activity range as the trough target
+breast-cancer-anti-igf1-igf2-antibodies,igf-driven-tumours-mouse,xenograft_cell_line,IGF-driven tumour grafts in mice
+breast-cancer-anti-igf1-igf2-antibodies,py230-orthotopic-paclitaxel,syngeneic_tumour,mouse Py230 mammary tumour line implanted orthotopically
+chronic-kidney-disease-nr3c2-antagonists,ly2623091-undisclosed-pharmacology,metabolic_disease_model,undisclosed kidney-disease pharmacology; the system is not named
+colorectal-cancer-anti-kdr-vegfr-antibodies,dc101-mouse-plasma-vegf,pkpd_occupancy_animal,circulating VEGF rise as a PD marker of receptor block
+congenital-adrenal-hyperplasia-crhr1-antagonists,rat-crf-stress-acth,metabolic_disease_model,evoked ACTH rise: a pituitary-adrenal endocrine readout
+constipation-disorder-gucy2c-agonists,rodent-gi-secretion-transit,organ_pharmacology_animal,gut fluid secretion and transit pharmacology
+constipation-disorder-htr4-agonists,guinea-pig-isolated-distal-colon,organ_pharmacology_animal,isolated colon in the organ bath
+constipation-disorder-htr4-agonists,ykp10811-sponsor-nonclinical-motility,organ_pharmacology_animal,"gut motility pharmacology, not public"
+coronary-artery-disorder-p2ry12-antagonists,rat-fecl3-thrombosis-blood-loss,organ_pharmacology_animal,evoked arterial thrombosis with a blood-loss margin
+diffuse-large-b-cell-lymphoma-cd37-directed-depleters,cd37-cd20-spatial-deep-learning-biopsy,expression_classifier,image classifier on biopsy slides
+diffuse-large-b-cell-lymphoma-cd37-directed-depleters,mucd37-surrogate-adc-mouse,tox_repeat_dose,surrogate conjugate dosed in healthy mice to explain neutropenia
+duchenne-muscular-dystrophy-dmd-replacement-gene-therapy,dmd-mdx-rat-aav-microdystrophin,genetic_disease_model,dystrophin-mutant rat: the mutation is the disease
+duchenne-muscular-dystrophy-dmd-replacement-gene-therapy,mdx-mouse-systemic-aav-microdystrophin,genetic_disease_model,mdx dystrophin-null mouse
+gastroesophageal-reflux-disease-htr4-agonists,revexepride-sponsor-animal-gastric-emptying,organ_pharmacology_animal,"gastric emptying pharmacology, not public"
+gastroesophageal-reflux-disease-htr4-agonists,revexepride-sponsor-nonclinical-safety,tox_repeat_dose,"nonclinical safety studies, not public"
+hepatocellular-carcinoma-met-inhibitors,hcc-tumours-hgf-met-mice,xenograft_cell_line,MET-amplified or HGF-autocrine liver tumour grafts in mice
+herpes-zoster-vzv-dna-polymerase-nucleoside-inhibitors,rat-sorivudine-tegafur-coadministration,tox_repeat_dose,lethal drug-interaction toxicity study in rats
+herpes-zoster-vzv-dna-polymerase-nucleoside-inhibitors,rodent-bvu-5fu-catabolism,tox_repeat_dose,drug-interaction toxicity: 5-FU exposure and survival after the metabolite
+huntington-disease-pde10a-inhibitors,q175-r62-corticostriatal-physiology,genetic_disease_model,"Q175 and R6/2 HD mice, as hd-mouse-aso-phenotype"
+huntington-disease-pde10a-inhibitors,qa-rat-striatal-lesion,behaviour_cns_model,excitotoxin striatal lesion: a provoked CNS model
+hyperlipidemia-hmgcr-inhibitors,ppd10558-preclinical-profile,metabolic_disease_model,unpublished lipid pharmacology; the system is not named
+irritable-bowel-syndrome-tph1-inhibitors,mouse-gut-5ht-depletion,pkpd_occupancy_animal,gut and brain 5-HT content in normal mice: a PD readout
+major-depressive-disorder-crhr1-antagonists,adx-rat-acth,metabolic_disease_model,surgical endocrine deficiency in the rat
+major-depressive-disorder-crhr1-antagonists,mouse-chronic-mild-stress,behaviour_cns_model,chronic mild stress
+major-depressive-disorder-crhr1-antagonists,mouse-ucms-fluoxetine-nonresponder,behaviour_cns_model,chronic mild stress in antidepressant non-responders
+major-depressive-disorder-crhr1-antagonists,rat-crf-stress-acth,metabolic_disease_model,evoked ACTH rise: a pituitary-adrenal endocrine readout
+major-depressive-disorder-crhr1-antagonists,rat-forced-swim,behaviour_cns_model,forced swim test
+major-depressive-disorder-faah-inhibitors,rodent-brain-faa-elevation,pkpd_occupancy_animal,brain enzyme activity and substrate levels: a PD readout
+major-depressive-disorder-faah-inhibitors,rodent-despair-stress-faah-inhibitor,behaviour_cns_model,despair and stress tests
+major-depressive-disorder-grin-pan-positive-modulators,rat-rotarod,behaviour_cns_model,rotarod is a behavioural safety readout
+major-depressive-disorder-grin-pan-positive-modulators,rat-slice-ltp,behaviour_cns_model,brain-slice plasticity electrophysiology
+major-depressive-disorder-grin2b-antagonists,crs-mouse-despair,behaviour_cns_model,chronic restraint stress with despair tests
+major-depressive-disorder-grin2b-antagonists,rat-chronic-unpredictable-stress,behaviour_cns_model,chronic unpredictable stress
+major-depressive-disorder-grin2b-antagonists,rat-novelty-suppressed-feeding,behaviour_cns_model,novelty-suppressed feeding test
+major-depressive-disorder-grin2b-antagonists,rodent-forced-swim-test,behaviour_cns_model,forced swim test
+major-depressive-disorder-oprd1-agonists,prenatal-stress-rat,behaviour_cns_model,prenatal stress with despair and anxiety tests
+major-depressive-disorder-oprd1-agonists,rat-bdnf-brain-plasma,pkpd_occupancy_animal,brain and plasma BDNF after dosing: a PD readout
+major-depressive-disorder-oprd1-agonists,rat-learned-helplessness,behaviour_cns_model,learned helplessness and other antidepressant tests
+major-depressive-disorder-oprd1-agonists,rat-pfc-norepinephrine-microdialysis,pkpd_occupancy_animal,brain microdialysis of norepinephrine: a PD readout
+mucopolysaccharidosis-type-3a-sgsh-replacement-gene-therapy,mps3a-mouse-sgsh-spontaneous,genetic_disease_model,spontaneous Sgsh mutation: the mutation is the disease
+narcolepsy-hrh3-inverse-agonists,human-pk-pet-occupancy-simulation,poppk_exposure_response,occupancy simulation built on human PK and PET
+non-small-cell-lung-carcinoma-anti-kdr-vegfr-antibodies,dc101-mouse-plasma-vegf,pkpd_occupancy_animal,circulating VEGF rise as a PD marker of receptor block
+non-small-cell-lung-carcinoma-map2k1-2-inhibitors,mouse-cardiac-function-study,tox_cv_safety_pharm,echocardiography in dosed mice: a cardiac safety study
+non-small-cell-lung-carcinoma-mtor-inhibitors,krasla1-mouse-lung,gemm_tumour,K-ras(LA1) spontaneous lung tumour mouse
+non-small-cell-lung-carcinoma-top1-inhibitors,l1210-mouse-mtd-margin,syngeneic_tumour,mouse L1210 leukaemia in mice
+obesity-disorder-glp1r-agonists,efpeglenatide-preclinical-pharmacology,metabolic_disease_model,obesity pharmacology known from congress abstracts; the system is not named
+obesity-disorder-hrh3-antagonists,rat-pica-cta-aversion,tox_repeat_dose,pica and taste aversion: the rat nausea readout
+open-angle-glaucoma-adora2a-agonists,animal-iop-evodenoson-sponsor,organ_pharmacology_animal,intraocular pressure in unnamed species
+open-angle-glaucoma-adora2a-agonists,mouse-iop-servo-null-a2a-agonist,organ_pharmacology_animal,intraocular pressure in normal mice
+ovarian-cancer-folr1-directed-depleters,fr-positive-tumour-mouse-vintafolide-pld,xenograft_cell_line,folate-receptor-positive tumour grafts in mice
+overactive-bladder-adrb3-agonists,rat-acetic-acid-bladder-hyperactivity,organ_pharmacology_animal,irritant-evoked bladder hyperactivity on cystometry
+overactive-bladder-adrb3-agonists,rat-anesthetized-intravesical-pressure,organ_pharmacology_animal,bladder pressure and isolated bladder relaxation
+overactive-bladder-adrb3-agonists,rat-partial-boo-cystometry,organ_pharmacology_animal,obstruction-evoked bladder contractions on cystometry
+overactive-bladder-ptger1-antagonists,ono-8577-nonclinical-pharmacology,organ_pharmacology_animal,"bladder pharmacology, not public"
+overactive-bladder-ptger1-antagonists,rat-acetic-acid-bladder-afferent,organ_pharmacology_animal,irritant-evoked bladder afferent firing
+overactive-bladder-ptger1-antagonists,rat-boo-pge2-cystometry,organ_pharmacology_animal,obstruction- and PGE2-evoked bladder activity on cystometry
+parkinson-disease-anti-snca-antibodies,asyn-pff-mice-biib054,behaviour_cns_model,"fibril-inoculated mice: a provoked CNS model, not a genetic one"
+parkinson-disease-comt-inhibitors,6ohda-rat-levodopa-rotation,behaviour_cns_model,dopamine-lesioned rat rotation
+parkinson-disease-th-gch1-ddc-gene-therapy,6ohda-rat-striatal-lentivector,behaviour_cns_model,dopamine-lesioned rat rotation
+paroxysmal-nocturnal-hemoglobinuria-cfd-inhibitors,vaccinee-blood-meningococcal-killing,donor_primary_human,blood and serum from vaccinated healthy adults
+phenylketonuria-phenylalanine-enzymatic-degradation,bcat-gut-transit-model,pbpk_translational,compartmental absorption and transit dosing model
+phenylketonuria-phenylalanine-enzymatic-degradation,pah-enu2-mouse,genetic_disease_model,Pah-mutant mouse: the mutation is the disease
+pneumonia-bacterial-pbp-beta-lactam-inhibitors,mouse-intranasal-pneumococcal-lung-infection,infected_or_chimeric_liver,animal infected with the pathogen
+pneumonia-bacterial-pbp-beta-lactam-inhibitors,mouse-intranasal-pneumococcal-pneumonia-survival,infected_or_chimeric_liver,animal infected with the pathogen
+prostate-cancer-akt1-akt2-akt3-inhibitors,afuresertib-mouse-tumour-models,xenograft_cell_line,tumour xenografts of several histologies
+prostate-cancer-gnrhr-antagonists,ozarelix-preclinical-pharmacology,metabolic_disease_model,unread hormone-suppression pharmacology; species not confirmed
+psoriasis-vdr-agonists,col-121-undisclosed-preclinical,inflammatory_disease_model,undisclosed psoriasis package; the system is not named
+psoriasis-vdr-agonists,rodent-systemic-calcemic-assay,tox_repeat_dose,serum calcium after systemic dosing: a safety readout
+renal-cell-carcinoma-top1-inhibitors,tlc388-preclinical-unpublished,xenograft_cell_line,unpublished tumour models; the system is not named
+rheumatoid-arthritis-anti-il17a-antibodies,mouse-oral-candidiasis-anti-il17a,infected_or_chimeric_liver,animal infected with the pathogen
+skin-disease-caused-by-bacterial-infection-bacterial-50s-ribosome-streptogramin-inhibitors,neutropenic-mouse-thigh-lung,infected_or_chimeric_liver,animal infected with the pathogen
+soft-tissue-sarcoma-top2a-inhibitors,doxo-emch-mouse-tumour-panel,xenograft_cell_line,"tumour panel in mice, mostly human xenografts beside the mouse RENCA line"
+soft-tissue-sarcoma-top2a-inhibitors,rat-chronic-anthracycline-cardiomyopathy,tox_cv_safety_pharm,chronic-dosing cardiotoxicity study in rats
+staphylococcus-aureus-infection-s-aureus-peptidoglycan-lysin,mouse-mrsa-systemic-infection-sal200,infected_or_chimeric_liver,animal infected with the pathogen
+renal-cell-carcinoma-epas1-inhibitors,hif2a-inactivation-mouse-ventilatory,target_knockout,inducible inactivation of the target: a genetic proxy for the drug
+renal-cell-carcinoma-epas1-inhibitors,pt2385-preclinical-cardiovascular,tox_cv_safety_pharm,cardiovascular safety assessment; species not given
+rheumatoid-arthritis-anti-tnf-antibodies,tnf-immune-complex-sc-inflammation-mouse,tox_repeat_dose,injection-site reaction model: a local-tolerance safety readout
+rheumatoid-arthritis-ccr1-antagonists,ccr1-leukocyte-infiltration-preclinical,inflammatory_disease_model,provoked inflammatory-cell infiltration read against receptor coverage
+schizophrenia-grm2-positive-modulators,rodent-motor-side-effect-battery,behaviour_cns_model,rotarod and startle are behavioural safety readouts
+short-bowel-syndrome-glp2r-agonists,neonatal-piglet-sbs-resection,nonrodent_disease_model,surgical short-bowel model in piglets
+skin-disease-caused-by-bacterial-infection-bacterial-50s-ribosome-oxazolidinone-inhibitors,mouse-systemic-infection,infected_or_chimeric_liver,animal infected with the pathogen
+skin-disease-caused-by-bacterial-infection-bacterial-50s-ribosome-oxazolidinone-inhibitors,rodent-mao-interaction,tox_repeat_dose,"drug-interaction safety pharmacology (tyramine pressor, head twitch)"
+systemic-lupus-erythematosus-jak1-inhibitors,nzbw-f1-mouse-jak1-inhibitor,genetic_disease_model,spontaneous lupus-prone NZB/W F1 strain
+type-2-diabetes-mellitus-ffar1-agonists,fasiglifam-mouse-acute-liver-injury,tox_repeat_dose,liver injury in dosed mice: a mechanistic toxicity model
+urinary-bladder-cancer-anti-tigit-antibodies,mbt2-orthotopic-bladder-anti-tigit-mono,syngeneic_tumour,mouse MBT-2 bladder tumour line implanted orthotopically
+urinary-tract-infection-bacterial-pbp-beta-lactam-inhibitors,murine-uti-kidney-burden,infected_or_chimeric_liver,animal infected with the pathogen
+urinary-tract-infection-bacterial-pbp-beta-lactam-inhibitors,neutropenic-murine-thigh,infected_or_chimeric_liver,animal infected with the pathogen
+urothelial-carcinoma-anti-pdcd1-antibodies,pd1-blockade-cell-assays,cell_line_assay,PD-1-transfected cell blockade assays
+urothelial-carcinoma-fgfr1-fgfr2-fgfr3-inhibitors,mouse-serum-phosphate,pkpd_occupancy_animal,serum phosphate after one dose: a PD readout
+venous-thromboembolism-f10-inhibitors,mouse-exvivo-plasma-fxa-pt,pkpd_occupancy_animal,ex-vivo plasma FXa activity and clotting time after dosing: a PD readout
+venous-thromboembolism-f10-inhibitors,mouse-tail-transection-blood-loss,tox_cv_safety_pharm,bleeding-margin readout
+venous-thromboembolism-f10-inhibitors,tearx-nonclinical-pharmacology,organ_pharmacology_animal,unpublished antithrombotic pharmacology; the system is not named
+von-hippel-lindau-disease-epas1-inhibitors,pt2385-preclinical-cv-safety,tox_cv_safety_pharm,cardiovascular safety assessment; species not given
+staphylococcus-aureus-infection-s-aureus-peptidoglycan-lysin,sev-pkpd-model-mrsa-cf301,cell_line_assay,"in-vitro simulated endocardial vegetations seeded with MRSA strains: a culture system, no host"

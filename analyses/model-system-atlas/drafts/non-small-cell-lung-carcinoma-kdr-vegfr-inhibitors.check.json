@@ -1,0 +1,259 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-kdr-vegfr-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sun 2014 full text read (PMC4622458); FDA review of NDA 217564 describes the same mouse lung p-VEGFR2 study. No human p-VEGFR2 readout found. Untested, not_measured stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tian 2011 full text read (PMC11158267). CD31 quote is a figure legend. Li 2010 already cites the mouse angiogenesis work, so first use predates 2011; opener year is a proxy either way."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sun 2014 full text: EC85 176 ng/mL verbatim. Paper online 2014-10-29 (Crossref). Opener untested stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AACR 2013 abstract 2413 read in full (Crossref): human PK only, no mouse EC85 or target. Human PK public April 2013, mouse target October 2014, so retro stands, not same."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tian 2011 full text has no plasma level or human exposure target; Li 2010 abstract sets 750 mg from the MTD. Untested, no_prediction stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tian 2011 full text read; A549 and NCI-H460 both in Table 1. Opener untested stands. Tian itself cites the phase 1 responses (see rule question 2)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6 (earliest public date, congress abstract counts); one entry per change of status on the track",
+   "note": "ACTIVE quote verbatim in abstract. ASCO 2012 abstract 7548 (read in full via Crossref) shows apatinib alone met primary PFS, 4.7 vs 1.9 months, HR 0.278: track turns same in 2012. ACTIVE itself was public at ESMO, September 2020.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 and one entry per status change: apatinib alone met primary PFS at ASCO 2012 (abstract read), so same from 2012. Draft entry re-sourced; ACTIVE moved to patient_trials. Open: tier of a congress abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sun 2014 full text: Table 2 gives NCI-H460 inhibition 40.9-79.3% at 0.77-12 mg/kg. FDA review cites only the HT-29 xenograft, as the draft says."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Patient side now read verbatim: ASCO 2012 abstract 7548, apatinib PFS HR 0.278 (May 2012), before Sun 2014 (online 2014-10-29). Retro supported. Fruquintinib's own phase 1 (AACR April 2013) also reported 4 NSCLC partial responses."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2016,
+   "rule": "Evidence rule 6: year is the earliest public date (congress abstract)",
+   "note": "Lu 2018 quote verbatim in abstract; PFS primary, same supported. The trial was presented at WCLC, December 2016 (OA11.03, doi:10.1016/j.jtho.2016.11.290; title seen, abstract text not read), so year 2016.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: congress abstracts date an entry. Same stands, year 2016 on WCLC OA11.03 (December 2016; title only in Crossref). Draft year changed; source stays Lu 2018."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 6: year is the earliest public date (sponsor press release / SEC filing)",
+   "note": "Lu 2020 quote verbatim in abstract; OS primary missed, authors call it a miss. Sponsor release filed with the SEC 2018-11-16 (6-K, EX-99.1, read) reports the miss: year 2018. Contra versus same/outcome_tested negative is rule question 1.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Efficacy surrogate clause: the xenograft predicted growth, FALUCA was the later outcome trial, PFS held (HR 0.34), so same with outcome_tested negative, as other tiles score it. Rule 6: 2018, the sponsor 6-K. Draft fixed."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review text (sources/217564) carries the sentence verbatim. Earlier public record of the toxicology (China's regulator) not searched by me either."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lu 2020 quote verbatim. FDA review opened: dog cardiovascular study single dose, 6 h; 13-week rat and dog studies list urinalysis and ECG unremarkable. Contra rests soundly on proteinuria under daily dosing; hypertension alone would be no prediction."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tian 2011 full text: quote verbatim. Opener stands; no_prediction sits oddly beside a scored tolerability statement but it is not the track's latest entry."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2012,
+   "rule": "Safety: patients of the tile's own disease decide; a mixed cohort mostly from another disease is not this disease's data",
+   "note": "Li 2010 quote verbatim in abstract; contra supported. Phase 1 was mixed tumours and population_group is coded unselected. NSCLC patients' own data (ASCO 2012 abstract 7548: hypertension, proteinuria, hand-foot syndrome most frequent) date the contra 2012.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Safety rule: this disease's own patients decide, and a mixed cohort is not their data. Contra stands, dated 2012 on ASCO abstract 7548; still a retrodiction, since the drug's phase 1 harms predate the mouse."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Li 2017 abstract (PMID 28822888, online 2017-08-17): quote verbatim. Same xenograft work was ASCO 2017 abstract e20086 (May 2017; title seen), so 2017 holds. Opener untested stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Retro rests on apatinib alone lengthening PFS (ASCO 2012 abstract 7548), not on the quoted 16-patient series, which was public with the xenograft (ASCO 2017 e20529 and e20086; titles seen). Uncontrolled series; retro stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zhao 2021 abstract: quote verbatim, PFS primary, met. ESMO 2020 dating not re-read. Prospective by dating (xenograft 2017). Phase 1 of the combination was at WCLC 2018 (P1.01-109; title seen), not an efficacy-primary trial. Model line was TKI-resistant, patients untreated.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zhao 2019 abstract (PMID 30755403, online 2019-02-12): quote verbatim. Crossref search found no earlier congress report of the mouse work. Opener untested, 2019 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Earlier patient results the retro rests on: apatinib alone (ASCO 2012 abstract 7548) and this combination's own phase 1b in NSCLC (ASCO 2018 abstract e21017, May 2018; title seen only). The quoted cohort is the paper's own, not an earlier one.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "a `year` later than the earliest public date (congress abstract)",
+   "note": "Zhou 2021 quote verbatim. Same trial at ASCO 2019 (abstract 9112, read in full): primary endpoint ORR, 29.7% of 91 evaluable, so year 2019. Its phase 1b was public May 2018, before the mouse paper; see rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Retrodiction rule: first prospective result after a retrodiction is a fresh entry. Phase 2 ORR (ASCO, May 2019) postdates the mouse paper (February 2019); phase 1b sits under the retro entry. Same, 2019 by rule 6."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Added on adjudication from the missing list. Gu 2014 abstract read (PMID 24817647): no predicted value or human comparison, so no retro or contra can be quoted. Untested, no_prediction; reason code is an open question.",
+   "checked_by": "ADJ_TASK"
+  }
+ ],
+ "missing": [
+  "Rivoceranib efficacy: the placebo-controlled phase 2 of apatinib alone in third-line nonsquamous NSCLC (NCT01270386; ASCO 2012 abstract 7548, doi:10.1200/jco.2012.30.15_suppl.7548; primary PFS 4.7 vs 1.9 months, HR 0.278) has no status entry; the abstract text is in Crossref.",
+  "Apatinib plus gefitinib NSCLC xenografts, the model for the ACTIVE combination, have no track: ASCO 2017 abstract e20086, doi:10.1200/jco.2017.35.15_suppl.e20086 (title seen only).",
+  "Fruquintinib combined with targeted therapies in xenografts (AACR 2017 abstract 2089, doi:10.1158/1538-7445.am2017-2089; title seen only), the model side for fruquintinib plus gefitinib (NCT02976116), has no track.",
+  "Animal pharmacokinetic scaling for fruquintinib: Gu 2014, 'Preclinical pharmacokinetics and disposition of ... fruquintinib (HMPL-013) and the prediction of its human pharmacokinetics', doi:10.1007/s00280-014-2471-3 (title seen only); a dose prediction comparable with phase 1 PK (Cao 2016), no track.",
+  "Earlier public dates: fruquintinib phase 2 at WCLC December 2016 (doi:10.1016/j.jtho.2016.11.290); FALUCA miss in the sponsor's 6-K of 2018-11-16 (sec.gov/Archives/edgar/data/1648257/000164825718000061/c257-20181116ex9914a077f.htm); ACTIVE at ESMO September 2020 (LBA50, doi:10.1016/j.annonc.2020.08.2283).",
+  "Not found by the checker either: any result for the apatinib-alone phase 3 (NCT02332512; registry status unknown, last updated 2017, no results; no PubMed record). Web search was exhausted, so press releases for it and a 2015 top-line release for the fruquintinib phase 2 were not searched.",
+  "Models pass, fruquintinib dose: Gu 2014 abstract read (PMID 24817647, doi:10.1007/s00280-014-2471-3, online 2014-05-11; Europe PMC). It supports a dose track for cross-species allometric and PK-simulation scaling (mouse, rat, dog, monkey), as a retrodiction (human PK was public at AACR, April 2013): 'It is predicted to have favorable human PK properties and low efficacious dose' and 'enables successful human PK and dose projection'. The abstract gives no predicted value or human comparison, so magnitude and the retro/contra call need the full text (paywalled).",
+  "Models pass, earlier public dates for NCT03083041 (camrelizumab plus apatinib): phase 1b at ASCO 2018 (abstract e21017, doi:10.1200/jco.2018.36.15_suppl.e21017; title seen only) and phase 2 at ASCO 2019 (abstract 9112, doi:10.1200/jco.2019.37.15_suppl.9112; primary endpoint ORR per RECIST 1.1, 29.7% of 91 evaluable; abstract read via Semantic Scholar). The phase 3 (NCT04203485) result was not searched.",
+  "Models pass, apatinib plus gefitinib: phase 1 in untreated EGFR-mutant NSCLC at WCLC 2018 (P1.01-109, doi:10.1016/j.jtho.2018.08.666; title seen only), the first patient report of the combination after the 2017 xenograft; the retrospective rechallenge series was ASCO 2017 abstract e20529 (doi:10.1200/jco.2017.35.15_suppl.e20529; title seen only)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "FALUCA: the xenograft predicts slower tumour growth; the trial's primary endpoint was overall survival and missed while PFS held (HR 0.34). The primary-endpoint rule gives contra; the outcome_tested clause says the status follows the surrogate (same, outcome_tested negative). Which governs when the outcome trial's own primary endpoint is the outcome? The draft sets both contra and outcome_tested negative.",
+  "Does an NSCLC result from a multi-kinase drug that inhibits VEGFR2 (vandetanib, sorafenib, sunitinib, 2009-2010), or the member drug's own phase 1 responses in mixed tumours (Li 2010, cited inside Tian 2011), count as a patient result on the same target that makes Tian 2011 a retrodiction for efficacy?",
+  "Can a congress abstract with a DOI and no full paper (ASCO 2012 abstract 7548) set a status, and at which source_tier?",
+  "A safety retrodiction is scored against patient results public before the model, but those (Li 2010) are a mixed-tumour cohort, which the safety rule says is not this disease's data. Is the contra dated at the model's publication (2011) or at this disease's first patient data (2012)?",
+  "Fruquintinib toxicology reproduced lesser patient harms (oral mucosa ulceration, marrow and platelet falls) but not the leading ones (hypertension, proteinuria, hand-foot syndrome): contra, or retro with partial? And is a single-dose cardiovascular study no prediction for hypertension under daily dosing when the repeat-dose studies did not report blood pressure?",
+  "ACTIVE (apatinib plus gefitinib, EGFR-mutant patients) is scored on the unselected monotherapy xenograft track; when a combination-specific model exists (apatinib plus gefitinib xenografts, 2017), which track carries the combination trial, and does an EGFR-mutant trial count in an Unselected context?",
+  "Models pass: the syngeneic low-dose apatinib plus PD-1 mouse was first public in February 2019, after the same trial's phase 1b report (ASCO, May 2018) and in a paper that carries patients from that trial; the trial's phase 2 primary endpoint (ORR) was first public in May 2019. Is the phase 2 readout the track's first prospective entry (`same`), or is a later cohort of a trial whose first result predates the model still part of the retrodiction (`retro`)?",
+  "Models pass: the EGFR-mutant combination xenograft used a TKI-resistant T790M line (H1975) and ACTIVE enrolled untreated patients with sensitising mutations. Does a combination benefit in a resistant line count as a prediction for first-line patients (`same`, as drafted), or is the first-line trial `untested` on this track?"
+ ]
+}

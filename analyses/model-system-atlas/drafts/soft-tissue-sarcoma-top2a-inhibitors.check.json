@@ -1,0 +1,289 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/soft-tissue-sarcoma-top2a-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Frank 2016 (PMID 27581956, epub 31 Aug 2016) abstract carries the quote. Purified-enzyme assay; no trial measured topoisomerase II in patients. Untested, not_measured, 2016 hold.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kratz 2007 abstract carries the quote; Crossref online date 1 Jan 2007. Opener untested at 2007 holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Unger 2007 abstract quote verbatim. German Cancer Congress DocPO458 (20 Mar 2006, read) already gave 260 mg/m2, before the Jan 2007 toxicology paper, so retro at 2007 follows. See rule question on earlier preclinical tolerability claims.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6: year is the earliest public date (congress abstract, press release, SEC filing) even when a later paper is the source.",
+   "note": "Quote verbatim in Chawla 2014 abstract; status same holds. Phase 1b/2 MTD result was public at ASCO June 2012 (CytRx 424B5, 17 Oct 2012, read; ASCO abstract not opened). Year 2012, not 2014.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 and house dating rule: first public date governs. 424B5 of 17 Oct 2012 (re-read) says phase 1b/2 data at the maximum tolerated dose were presented at ASCO June 2012. Year 2012 applied; src stays Chawla 2014."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Frank 2016 abstract carries the quote; rabbit doses matched on blood counts, no human dose or margin stated. Untested, no_prediction holds. 2007 dating rests on Olson 2007, which does not name the rabbit.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kratz 2002 abstract quote verbatim; online 9 Nov 2002. Opener untested holds. Kratz 2000 (J Med Chem 43:1253, no abstract, not opened) may show the same prodrug in RENCA earlier; could move the opener to 2000.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chawla 2015 abstract quote verbatim; primary PFS 5.6 vs 2.7 months. CytRx release of 11 Dec 2013 read as SEC 8-K exhibit, so 2013 holds. Graeser 2010 model_src resolves (epub Jan 2009). Same holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PR Newswire release of 29 Nov 2016 opened; quote verbatim. Registry NCT02049905 (posted 2024-06-13): median PFS 4.04 vs 2.96 months, no test. Unpublished trial, tier 5 with trial_unreported correct. Comparator question listed under rule questions.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Van Renterghem 2022 full text (PMC9025547) opened; quote verbatim in Methods 2.3.2. Untested opener at 2022 holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text: quote verbatim; doxorubicin tumours regrew by day 85, aldoxorubicin held. Introduction states the phase 3 failure. Model run after both trials, so retro with partial, never same. Year 2022 holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lebrecht 2007 abstract quote verbatim (sentence continues); Crossref online 27 Dec 2006. Opener untested at 2006 holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6: year is the earliest public date; house rule: consecutive same-status entries need strengthens on the later one.",
+   "note": "Quote verbatim in Chawla 2014 abstract; same holds. 'No observed cardiac toxicities' was public from ASCO June 2012 (CytRx 424B5, 17 Oct 2012, read). Year 2012; it then precedes safety 3, so strengthens moves to safety 3.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: 424B5 (re-read) has 'no observed cardiac toxicities' public from ASCO June 2012. Year 2012 applied; strengthens moved to safety 3 (2013) and both judgements reworded."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chawla 2015 abstract quote verbatim. CTOS Oct 2013 cardiac statement read in SEC 8-K exhibit of 11 Dec 2013. Registry: ejection fraction decreased 2/40 doxorubicin, 0/83 aldoxorubicin. Same at 2013 holds; needs strengthens if safety 2 moves to 2012.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Release of 29 Nov 2016 opened; quote verbatim. Registry NCT02049905 lists isolated cardiac serious events in the aldoxorubicin arm (tamponade, AV block, tachycardias), no heart failure or ejection-fraction term. Same, strengthens holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Olson 2007 abstract quote verbatim (epub 14 Feb 2007); PMC copy gave abstract only. It says 'animal models', not rabbit; low confidence is right. Opener untested at 2007 holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Van Tine 2019 full text (PMC6558450): quote verbatim; paper calls the result consistent with the chronic rabbit study and says it was presented at ASCO 2016. Registry results 2018-01-10 confirmed. Four transient LVEF below 50% noted.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text: quote verbatim (Results 3.3.1). Untested opener at 2022 holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2024,
+   "rule": "Evidence rule 2: use every tier to get the trial right, and the highest-tier record of the same trial sets the status; safety: a predicted harm is contra only if it never appeared.",
+   "note": "Quote verbatim, but registry NCT02049905 (posted 2024-06-13) shows neuropathy on aldoxorubicin: peripheral neuropathy 22/213 vs 7/207, sensory 14/213 vs 8/207, serious motor 2 and sensory 2 vs 0. The harm appeared; an entry at 2024 is owed.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 7 and house append rule: the entry keeps 2022 and the status the public record then supported. Registry neuropathy (2024-06-13, re-read) is appended as safety 13, same, prospective. RULE QUESTION on the turn-back is in adjudication."
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Unger 2007 abstract quote verbatim. German Cancer Congress DocPO458 (20 Mar 2006) read: 'No congestive heart failure occurred at any dose level'. Rat study online 27 Dec 2006, after it. Retro at 2006 holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kratz 2007 abstract quote verbatim. Opener untested at 2007 holds. The abstract adds that this neurotoxicity is documented for doxorubicin in the same rats.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2024,
+   "rule": "Evidence rule 2: use every tier to get the trial right, and the highest-tier record of the same trial sets the status; safety: a predicted harm is contra only if it never appeared.",
+   "note": "Quote verbatim; the paper sets the CD1 toxicology (its ref 27) beside patients. But phase 3 registry results (posted 2024-06-13) show more peripheral neuropathy on aldoxorubicin than comparator, including 4 serious cases vs 0. Contra not supported after 2024.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 7 and house append rule: contra stands at 2022 on the record then public. Registry neuropathy (22/213 vs 7/207, re-read) is appended as safety 12, same at 2024. RULE QUESTION on the turn-back is in adjudication."
+  },
+  {
+   "cell": "safety",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator from the registry record NCT02049905, read through the API: results first posted 2024-06-13; neuropathy peripheral 22/213 vs 7/207, serious motor 2 vs 0, serious sensory 2 vs 0. RULE QUESTION: the contra-to-matched rule names only a patient signal attenuating to background; here a harm reported absent was later recorded. Scored same with patient_signal_reversed pending a ruling.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator from the same registry record. Model public 2022, neuropathy record public 2024, so prospective (same), not retro. RULE QUESTION: as safety 12, and whether mouse hind limb paralysis is matched by peripheral neuropathy and muscular weakness (15/213 vs 5/207).",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Safety, aldoxorubicin, track doxo-emch-mouse-rat-dog-toxicology: phase 3 registry results NCT02049905 (https://clinicaltrials.gov/study/NCT02049905, results posted 2024-06-13, tier 3) report peripheral neuropathy 22/213 vs 7/207, peripheral sensory neuropathy 14/213 vs 8/207, and serious peripheral motor neuropathy 2/213 vs 0/207 and serious peripheral sensory neuropathy 2/213 vs 0/207 (aldoxorubicin vs investigator's choice). An entry dated 2024 is owed; it contradicts the 2022 'never appeared' reading and the tile note.",
+  "Safety, aldoxorubicin, track sts-patient-derived-xenografts-uzlx: the same registry record (NCT02049905, 2024-06-13) is owed as a 2024 entry after the 2022 contra, since the mice's motor signs have a patient counterpart there.",
+  "Dating source for dose 3 and safety 2: CytRx prospectus supplement 424B5 of 17 Oct 2012 (https://www.sec.gov/Archives/edgar/data/799698/000119312512426129/d425393d424b5.htm) says phase 1b/2 data were presented at ASCO in June 2012, with response at the maximum tolerated dose and 'no observed cardiac toxicities'; name it in confidence_note.",
+  "No model system without a track was found. Camsirubicin has no efficacy track: Holstein 2015 (PMID 25698442) says only 'Preclinical studies have demonstrated anti-cancer activity' and no camsirubicin tumour-model paper is indexed, so if a track is opened it is untested, unpublished. Marrero 2014 (doi 10.1016/j.neo.2014.08.015) is a glioblastoma xenograft, outside this disease."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Safety 8 and 11: a track scored contra because the predicted harm was reported absent, and a later higher-tier record of the same trial (registry, 2024) shows the harm did occur. The contra-to-matched rule covers only a patient signal attenuating to background. Does the track move to same at 2024, or does the 2022 contra never stand because its patient side was wrong? For the PDX track, is the 2024 entry prospective (the neuropathy record was first public after the 2022 model) or still a retrodiction?",
+  "Safety 8 and 11: phase 2b registry and paper list no neuropathy (first line, up to 6 cycles) while phase 3 (second line, dosed to progression) lists it at about 10-17% vs 3-7% on a comparator arm that includes docetaxel. Is that enough for 'the predicted harm appeared', given prior chemotherapy in both arms?",
+  "Safety 10-11: the toxicology paper (Jan 2007) came out after the drug's own phase 1 toxicity profile was public (Mar 2006: mucositis and myelosuppression, no neuropathy listed). The draft treats this track as a retrodiction for dose (dose 2) but as prospective for safety. Should safety open with a retrodiction entry at 2007 as well?",
+  "Dose 2: higher preclinical tolerability than doxorubicin was already public before the phase 1 result (Kratz 2002 abstract: superior 'with respect to antitumor efficacy and toxicity'; the Mar 2006 congress abstract itself says 'improved toxicity profile'). Does the margin count as first public in 2002 on another model_id, or only in the Jan 2007 toxicology paper, which makes it retro?",
+  "Efficacy 3: the mice compared aldoxorubicin with doxorubicin; the phase 3 comparator was investigator's choice of five regimens in second line. The release does not attribute the miss to the comparator, so contra on the primary endpoint was kept. Is a comparator the model never ran a 'condition the model never tested' (untested)?",
+  "Efficacy 1-2: the mouse panel (2002) was first public decades after doxorubicin's own patient results in sarcoma, a non-member drug on the same target and action. Read literally the retrodiction rule would make the track a retrodiction; the draft scores the claim 'better than doxorubicin' prospectively. Kept as drafted.",
+  "Safety 6: single-arm trial with transient LVEF below 50% in 4 of 22 patients (registry: ejection fraction decreased 5/22, one myocardial infarction), scored same on the authors' reading that none was clinically significant. Is the authors' reading enough without a comparator?"
+ ],
+ "adjudication": {
+  "adjudicated_by": "adjudicator",
+  "settled": [
+   "(a, part) The 2022 contra entries stand at 2022 (rule 7: status from what was known at the entry's date; house rule: a later result is appended). The PDX track's 2024 entry is prospective, not retro: for safety only the drug's own patient result public earlier makes a retrodiction, and the neuropathy record was first public in 2024.",
+   "(b) Taken as 'the harm appeared': the safety rule's test is a harm that never appeared, and the randomised phase 3 shows an excess (22/213 vs 7/207, four serious vs none) over a comparator arm that includes docetaxel. No rule asks for it in every trial. Confidence medium (toxicology track) and low (PDX track); no test is posted.",
+   "(d) Dose 2 stays retro: a target scores on the track of the model system that stated it, and the 2-5x margin was first stated in the Jan 2007 toxicology paper, after the Mar 2006 phase 1 dose. Kratz 2002 is another model_id.",
+   "(e) Efficacy 3 stays contra: an efficacy trial whose design does not fit cleanly is scored on its primary endpoint with the design in the note; the 'never run under the regimen' untested clause is a safety rule. The judgement names the comparator."
+  ],
+  "rule_questions": [
+   "RULE QUESTION (a): safety 12 and 13 turn a contra track back to same on a later tier 3 record showing the harm did occur. The contra rule allows a turn-back only when the early patient signal attenuated to background. Does it also cover a harm reported absent and later recorded? If not, both 2024 entries need another status and the tracks stay contra.",
+   "RULE QUESTION (c): the toxicology paper (Jan 2007) post-dates the drug's phase 1 toxicity profile (Mar 2006), and post-dating alone makes a retrodiction. Is a 2007 retrodiction entry owed in safety on that track, and is it contra when the phase 1 abstract lists no neuropathy without stating its absence? None was added.",
+   "RULE QUESTION (f): read literally, the efficacy retrodiction rule (any drug on the same target and action) makes the 2002 mouse panel a retrodiction of doxorubicin's sarcoma results. Does a follow-on drug's model open as retro on the parent drug's patient data? Kept as drafted; the 2013 and 2016 entries are prospective either way.",
+   "RULE QUESTION (g): safety 6 is a single-arm trial with transient LVEF below 50% in 4 of 22 (registry: 5 of 22 and one myocardial infarction), scored same on the authors' reading. What decides 'the harm appeared' without a comparator arm? Kept as drafted."
+  ]
+ }
+}

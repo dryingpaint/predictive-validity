@@ -1,0 +1,286 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/uterine-corpus-leiomyoma-gnrhr-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chen 2008 abstract (PMID 19006286, online 2008-11-12) has the quote. Retro holds twice over: cetrorelix 1997, and Neurocrine's 2005-02-10 release already reported LH and estradiol suppression by NBI-56418 in women."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2008,
+   "rule": "A model first made public after the patient result was known is retro, never same; year is the earliest public date (press release).",
+   "note": "Quote verbatim in Struthers abstract. But Neurocrine's 8-K release of 2005-02-10 (opened) reported NBI-56418 suppressing LH and estradiol in women, before the macaque result was public (2008-11-12). No prospective prediction: retro, strengthens.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (first public date): the 2005-02-10 Neurocrine release, read, reported elagolix suppressing LH and estradiol in women before the macaque result was public (2008-11-12). Retro, strengthens; year stays 2008, the later side."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Miwa 2011 abstract (epub 2011-06-23) has the quote; study TAK-385-00095 is in the FDA pharmacology review. Human elagolix LH suppression public 2005/2008, so retro holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in MacLean abstract (epub 2015-10-26); PMC text read by summarising fetch: LH fell within 6 h, no monkey mention. No earlier congress abstract found. Registry is EudraCT 2011-002868-24; registry_date left null."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nakata abstract (epub 2013-12-11) has the quote; studies 00103/00105 in the FDA review. Post-dates human GnRH antagonist data, so retro holds. Downstream readout is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in MacLean abstract; Nakata is its reference 7 without a side-by-side comparison, so a pairing. No relugolix human result public before December 2013 was found."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chen abstract quote found. Struthers full text (summarising fetch) gives no animal-based dose rationale; FDA review confirms monkey exposure could not be sustained. Untested, no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the 2018 review (monkey 2-, 6-, 13-week studies; highest day-1 margin 49). Opener year 2008 is a proxy; the margins were first public in 2018."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "A model first made public after the same drug's patient result is retro, never same; margin_stated needs a model source that stated the margin before the trial.",
+   "note": "Quote verbatim in the 2020 review. The NOAEL margins were first public in the 2018 review, after 300 mg BID tolerability in fibroid patients was public (Archer 2017; UF-1 topline 2018-02-21, opened). Retrodiction, not same.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (dose: same drug's patient result public first): NOAEL margins first public 2018, after 300 mg BID tolerability in fibroid patients (Archer 2017). Year set to 2018 by dating rule 6, later of the two sides."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Miwa abstract quote found; FDA review confirms no effect at 0.1 or 0.3 mg/kg. MacLean chose doses from its own human data (summarising fetch). No stated human target: untested."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nakata abstract quote found; FDA review confirms no effect at 30 mg/kg/day in female knock-in mice. No human target derived: untested, no_prediction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nakata and Gonzalez-Barcena 1997 abstracts read; both quotes found. Retro against cetrorelix in fibroid patients holds. Whether a normal-uterus readout is an efficacy model at all is a rule question.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: is a normal-uterus weight and cycling readout in knock-in mice an efficacy model for fibroid bleeding, or should relugolix's efficacy cell be empty before the 2022 cell work? Kept as drafted (also efficacy 2 and 3)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Osuga abstract quote verbatim. Takeda release of 2017-10-03 opened: CCT-002 non-inferior, 82.2% vs 83.1%. Year 2017 stands; registry results 2019-03-22 confirmed. Japanese phase 2 was unpublished until 2021."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Al-Hendy abstract. Myovant release of 2019-05-14 confirmed through a hosted copy (73.4% vs 18.9%). Year 2019 stands. Registry dates confirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Wright abstract (epub 2022-01-15) has the quote. Post-dates Osuga 2019, so retro. Same laboratory used this culture system with cetrorelix in 2012 (Britten, PMID 22901846); first-use year is a rule question.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: does model_first_use_year follow the first member drug (2022) or the system's first use with non-member cetrorelix (Britten 2012; Kwon 2005)? And does less matrix protein reproduce bleeding-endpoint trials? Kept 2022, retro, partial."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same quote found. Elagolix fibroid results predate it (Archer 2017; AbbVie UF-1 release 2018-02-21 opened; Schlaff 2020). FDA sentence that efficacy was not assessed in animals found verbatim."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Miwa abstract quote found. Opener year is a proxy; the 26- and 39-week studies are in the 2021 FDA review, undated."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the pharmacology review; summary review repeats it. Medical review 7.4.11: fibroid trials checked visual acuity only. Contra stands; the toxicology was first public after relugolix patient data, so retrodiction should arguably be true.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: toxicology filed before the trials, first public in the same reviews that reported no phospholipidosis in patients, who were monitored only indirectly. Is this contra a retrodiction (retrodiction: true), or untested/unsettled? Kept contra, prospective."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the FDA review (study 00103); Al-Hendy bone sentence in its abstract. Ovariectomised controls showed no loss either, so no prediction. Nakata full text not read; 2013 is a proxy."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the 2018 review, with 'BMD was not measured in any nonclinical species'. Untested holds for on-target harms; the 'fairly benign' off-target reading against patient ALT rises is a rule question.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: is the review's 'fairly benign' off-target reading a scored safety prediction against ALT above 3x ULN in about 1% of fibroid patients, when rats had liver changes above the NOAEL? Kept untested, no_prediction."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in the 2018 review (bundle, 4.11). Table 4.11-2 is titled model development, in healthy subjects: a fit to known PK, first public 2018, so retro. Chiney 2020 abstract agrees. Whether it is a dose model is a rule question.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: is a PBPK model fitted to the drug's own clinical PK a dose model, and does FDA accepting its digoxin simulation at 300 mg BID without a clinical study make regulatory_reliance true? Kept retro and false."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in the 2020 review (4.6), with 1.10, 1.91, 2.52, 3.04% at 12-48 months. Review says no BMD data existed past 12 months, so prospective and untested in 2020."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Schnell full text read (Europe PMC): quote in abstract; Table 2 gives -1.00% spine, n=64; no model mentioned, so a pairing. Registry results 2025-07-22; no earlier abstract found. Same in direction, forecast about 3x high; completer bias, low confidence.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is the 48-month figure a scored prediction, or only the under-2% forecast to 24 months that FDA accepted? Same in direction either way under the status table; magnitude off_by_2-5x rests on completers. Kept same."
+  }
+ ],
+ "missing": [
+  "Neurocrine press release of 2005-02-10 (8-K exhibit, https://www.sec.gov/Archives/edgar/data/914475/000093639205000017/a05668exv99w1.htm): NBI-56418 (elagolix) suppressed LH and estradiol in healthy women. It predates the macaque paper and should be named on the elagolix engagement track. No new entry owed.",
+  "Leiomyoma cell culture was used for the peptide antagonist cetrorelix before the member drugs: Britten 2012 (PMID 22901846, same laboratory and matrix readout, title read) and Kwon 2005 (doi:10.1016/j.fertnstert.2005.06.022, one-sentence abstract read, apoptosis). Cetrorelix is not a member, so no entry is owed; it bears on model_first_use_year (2022 in the draft).",
+  "Patient trials that change no status and are not listed: relugolix Japanese phase 2 (Hoshiai 2021, doi:10.1186/s12905-021-01475-2, NCT01452659, no registry results posted), relugolix Japanese phase 3 pain trial (Osuga 2019, doi:10.1016/j.fertnstert.2019.07.013), elagolix phase 2b (NCT01817530, registry results 2020-07-21).",
+  "Bariani 2026 (PMID 41359095), fibroid cells on substrates of differing stiffness under hormonal treatments: title only, not read; may be a later cell model run with a member drug.",
+  "MacLean 2015 names its registry record, EudraCT 2011-002868-24; the draft leaves registry_date null on both entries that cite it."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Toxicology filed with the IND but first public in an FDA review after the same drug's patient results (elagolix dose 3, relugolix safety 2): is it a retrodiction by first public date, or prospective because model_filed is true? I applied the first-public-date rule to the 'same' entry only.",
+  "Elagolix dose 3: if retro, is the year 2018 (NOAEL margins public, computed against 200 mg BID) or 2020 (the review that covers the 300 mg BID fibroid dose)? I left 2020.",
+  "Efficacy: is a normal-uterus weight and cycling readout in knock-in mice an efficacy model for fibroid bleeding, or should the relugolix cell be empty before the 2022 cell work?",
+  "Leiomyoma cell culture: does model_first_use_year follow the first member drug (2022) or the system's first use with any GnRH antagonist (cetrorelix, 2012 or 2005)?",
+  "Leiomyoma cell culture: does a fall in matrix protein production 'reproduce' trials whose primary endpoint was bleeding, when fibroid volume did not differ from placebo under add-back?",
+  "Relugolix phospholipidosis: patients were monitored only indirectly (visual acuity in fibroid trials; biomarker and slit lamp in prostate cancer), and the label calls the human significance unknown. Contra or untested/unsettled?",
+  "Elagolix safety: the review calls off-target toxicity 'fairly benign' while about 1% of fibroid patients had ALT above 3x ULN and rats had liver changes above the NOAEL. Scored prediction, or too weak on both sides?",
+  "Models pass, elagolix PBPK (dose 6): is a pharmacokinetic model built and optimised on the drug's own clinical PK and interaction studies a model system for the dose question? Its 2018 comparison is with development data (a fit), and the fibroid dose of 300 mg BID was chosen from clinical trials, not from it. The bone model's fit was not scored for the same reason. Kept as retro; dropping the track is the alternative.",
+  "Models pass, regulatory_reliance (false in the draft): the 2020 FDA review of NDA 213388 (4.3.5) concludes the PBPK analyses 'are adequate to evaluate the effect of elagolix (300 mg twice daily (BID)) on the PK of digoxin', and the label carries the simulated interaction with no clinical study at 300 mg BID. FDA also limited use to 24 months on the exposure-BMD model's forecast with no patient BMD data past 12 months. Does either make regulatory_reliance true?",
+  "Models pass, exposure-BMD model (safety 5, 6): entered in safety rather than dose, and scored same against completers (103 of 277 completed; a loss of 8% or more ended treatment by protocol; 24 of 193 continuing patients stopped for decreased BMD). FDA accepted the forecast only to 24 months and called the 48-month figure uncertain and probably conservative. Is the 48-month figure a scored prediction, or only the under-2% forecast to 24 months?"
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/uterine-corpus-leiomyoma-gnrhr-antagonists.json",
+  "findings": [
+   "uterine-corpus-leiomyoma-gnrhr-antagonists | dose | entry 2: latest entry of its track is untested without untested_reason"
+  ],
+  "cause": "Not caused by the merged model entries. lint.py reasonless() (rule 5) reads this check file and takes each entry's final status as adjudicated_status, else the checker's proposed_status, else the draft status, and skips entries whose final status is retro or drop. The first-check verdict (dose, 3) proposes retro for the elagolix-repeat-dose-tox 2020 entry and has no adjudicated_status yet, so that entry is skipped and the 2008 untested opener (dose, 2) becomes the latest prospective entry of its track, with untested_reason null. Reproduced on copies: the merged draft without this check file gives 0 findings; the draft with the three added entries removed, linted with this check file, gives the same finding. So the draft was clean only before the first check's (dose, 3) correction existed.",
+  "resolution_for_adjudicator": "If (dose, 3) is adjudicated retro, (dose, 2) needs an untested_reason; if adjudicated same, the finding disappears. The three added entries raise no finding."
+ },
+ "adjudication": {
+  "checked_by": "adjudicator",
+  "settled": [
+   "(engagement, 2) same -> retro, year 2008",
+   "(dose, 3) same -> retro, year 2020 -> 2018"
+  ],
+  "draft_changes": [
+   "tile note",
+   "engagement 1 confidence_note names the 2005 release",
+   "engagement 2 status, retrodiction, strengthens, note, short, reason, judgement, confidence_note",
+   "dose 2 untested_reason unpublished",
+   "dose 3 status, retrodiction, year, note, short, reason, judgement, confidence_note"
+  ],
+  "rules_decided": [
+   "Toxicology first public in a review after the same drug's patient result is a retrodiction (house rule: run or first made public after the patient result was known), applied to (dose, 3).",
+   "Year of (dose, 3): 2018, the later of the two sides of the pairing (dating rule 6)."
+  ],
+  "missing_review": "No scored entry owed. The 2005 Neurocrine release was read and is named on both entries of the elagolix engagement track. Cetrorelix cell-culture work (Britten 2012 abstract read; Kwon 2005 not read) is a non-member drug: no entry, model_first_use_year left as a rule question. Bariani 2026 abstract read: it names no member drug, so no entry. The unlisted patient trials (Hoshiai 2021, Osuga 2019 Fertil Steril, NCT01817530) change no status and were not added to patient_trials, since their quotes were not read. MacLean 2015 registry_date left null (EudraCT record not opened).",
+  "lint_final": "0 findings"
+ }
+}

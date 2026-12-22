@@ -1,0 +1,130 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/sickle-cell-disease-hbb-replacement-gene-therapy.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 11743206 abstract: quote verbatim; Science 2001;294:2368. Opener untested at 2001 stands. FDA summary confirms the SCD mice got 'a related vector encoding the same transgene', so product_in_model false and model_filed true hold."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ribeil abstract: quote verbatim. ASH 2015 abstract opened via Crossref (online 2015-12-03): SCD subject 1204 at 48% HbAT87Q at 9 months, and cites an earlier 6-month presentation. Year 2015, same, within_2x hold. Registry 2020-03-10 confirmed."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kanter abstract: quote verbatim. ASH 2018 abstract opened (online 2018-11-29): Group C n=4, median HbAT87Q 39% at 3 months, 62% in the 6-month patient. Year 2018, same + strengthens hold. Group A figure verbatim in Kanter 2023 (PMC10092845)."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Kanter 2022 full text (gwern PDF copy): quote verbatim, reference 25 is Bunn 1987; HbS ~50% vs 30-40% in trait also there. Same/partial, 2021 hold for this readout. An earlier trait comparison (ASH 2019, sickling) is owed: see missing."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMC7210457 full text: quote verbatim; accepted 2020-04-13, no BB305 named. Reference 28 is Bonner ASH 2019 (HGB-206, opened): higher vector copy, lower βS. Model public after patient HbAT87Q (2015): retro, 2020, lovo-cel all hold."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Pawliuk abstract: quote verbatim; no human cell dose, copy number or margin in it. ASH 2018 'below the anticipated target' confirmed, with no model source for that target. FDA minimum 3.0 x 10^6 CD34+ cells/kg confirmed. Untested/no_prediction stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Pawliuk abstract: quote verbatim. FDA summary also reports correction of the sickling phenotype in SCD mice. Opener untested at 2001 stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kanter abstract: quote verbatim; 'unprespecified interim analysis' confirmed in full text. ASH 2019 abstract (online 2019-11-13) carries the cited sentence verbatim. FDA summary: 28 of 32 (88%) VOE-CR. Registry 2024-10-08. Single-arm rule applied and described; 2019 same stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Negre abstract and PMC4440358: quote verbatim; tumours in all groups, not from transduced cells; IVIM result in text. Crossref record created 2014-11-28, issue dated 2014-12-26: year 2014. FDA summary describes the same studies. Opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ribeil abstract: quote verbatim. ASH 2015 abstract (2015-12-03): 'No subject has experienced a drug product-related adverse event', no clonal dominance. Year 2015, same, low confidence stand. One patient, so weak for a late harm."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Goyal abstract: quote verbatim, but it also says the blasts carried a BB305 insertion, against the mice's 'not derived from transduced cells'. Hsieh 2020 and FDA wording confirmed. Same/partial kept; contra arguable: rule question. Press release not opened."
+  }
+ ],
+ "missing": [
+  "Sickle-trait track (sickle-trait-carriers), engagement, 2019: an earlier stated comparison than the draft's 2021 entry. Bonner et al., ASH 2019 (doi 10.1182/blood-2019-129124, online 2019-11-13, opened): 'The % sickled RBCs from LentiGlobin treated patients, while similar to that from trait individuals, was significantly lower compared to that in untreated patients with SCD' (HGB-206, n=7, a downstream readout). Repeated at ASH 2020 (doi 10.1182/blood-2020-134940: 'reduction in sickling propensity comparable to sickle cell trait'). If appended as a 2019 'same' entry, engagement 4 (2021) needs strengthens: true. Kanter 2022 does not report this sickling comparison, so the 2021 entry's own year stands.",
+  "Sickle-trait track has no opener: its only entry is the 2021 'same', with model_first_use_year 1987. Brief rule 6 opens each cell at model_first_use_year as untested. No source using carriers as the benchmark for this class before 2019 was found by me either.",
+  "Cross-indication system with no track: β-thalassemia patients given the βA-T87Q vectors (HPV569, Cavazzana-Calvo 2010, doi 10.1038/nature09328, cited in the Negre 2015 abstract as the basis; BB305 in HGB-205, reported beside the SCD patient in the ASH 2015 abstract, doi 10.1182/blood.v126.23.202.202). They showed HbAT87Q production and no product-related adverse event before any SCD patient result. The draft treats them only as a safety import question. Nature 2010 was not opened.",
+  "Sponsor's filed studies (FDA summary basis, fda.gov/media/175250, opened): BB305-transduced CD34+ cells from SCD patients in vitro, and healthy-donor CD34+ cells in immunodeficient mice. No public source with a patient comparison found; a public relative of the xenograft is Imren 2004 (PMID 15467834, title only, earlier βA-T87Q vector in cord-blood cells). Agree neither can be scored.",
+  "Safety, 2018 and 2020: the first Group A malignancy (myelodysplastic syndrome) was public before the draft's 2021 entry; Hsieh 2020 (doi 10.1182/bloodadvances.2019001330, online 2020-05-12) says 'we show how insertional oncogenesis was excluded as the cause'. The status would not change (same), so no entry is owed unless safety 3 is re-scored."
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "Safety 3 (same, partial, or contra): the BB305 mouse study stated no toxicity and tumours 'not derived from transduced donor cells'. In patients, two Group A acute myeloid leukemias and one Group C myelodysplastic syndrome occurred; FDA's summary says 'All three hematologic malignancies are likely related to this therapy' and the label has a boxed warning; in the second leukemia the blasts carried a BB305 insertion, judged not causal (Goyal 2022). FDA's summary also says the mice had T-cell lymphoma or leukemia at the rate expected of irradiation in every group. Is the model's prediction the narrow one (the vector adds no tumours: held, 'same') or the broad one (the product is not toxic to the marrow: 'contra'), and does the irradiated, non-sickle design make the therapy-level harm 'untested' under the regimen rule?",
+  "Does a human-genetic benchmark track (sickle trait) need an untested opener at model_first_use_year when no source used it for this class before the first comparison, and is a comparison on a different readout (sickling at low oxygen, 2019) the same track as the hemoglobin-per-cell comparison (2021)?",
+  "Is another disease's patients given the same vector (β-thalassemia, 2010 and 2014-15) a cross_indication model track for engagement and safety here, or out of scope because this disease's own patients were measured?",
+  "Engagement 2 and 3 stay 'same' although Group A (public 2015-16) made more than fivefold less HbAT87Q than the mice, put down to cell collection and manufacturing. The direction held; the rules do not say whether a magnitude miss in one cohort should show on the track."
+ ],
+ "lint_after_models": "0 findings (lint.py run on the current draft, which includes the two model-search tracks: 'unknown keys: {}', '0 findings')",
+ "could_not_open": [
+  "Science full text of Pawliuk 2001 and NEJM full text of Ribeil 2017 and Goyal 2022 (abstracts only)",
+  "Bluebird Bio press release of 2021-02-16 (investor page returned no text)",
+  "Bunn 1987 and Ware 2017 (the sources of the trait values)",
+  "fc.py: scrape returned HTTP 402 Payment Required, then 429; ASH abstracts were read through Crossref instead, FDA PDFs by curl and pdftotext"
+ ]
+}

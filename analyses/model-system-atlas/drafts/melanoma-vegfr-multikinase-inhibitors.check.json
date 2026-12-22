@@ -1,0 +1,206 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/melanoma-vegfr-multikinase-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hong 2015 full text (PMC4767496) carries the quote; FDA review lists the A375 study by a truncated title only. No xenograft PD readout public, so untested/unpublished holds. combination_with is null here but temozolomide on the same track elsewhere."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tran 2023 full text read; CD31 sentence found. No patient vessel or macrophage readout found in the LEAP-004/-003 abstracts; supplements not opened."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sun 2023 full text (PMC10610903) carries the CD31 sentence. No patient vessel readout for anlotinib in melanoma found."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yang 2024 DOI resolves (Crossref, online 3 Jul 2024); quote is in the PubMed abstract. Full text not read, so cell line and dose stay unchecked."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "FDA PharmR text lines 605-608 carry the sentence (draft drops the final 'respectively'). Toxicity at or below clinical exposure is a harm, not a stated margin; untested/no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hong 2015 sentence found. The dose came from the single-agent MTD, not from the xenograft; nothing to score."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sun 2023 methods sentence found. No human exposure or regimen target stated."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote found in Hong 2015; NCT00121680 start July 2005 confirmed on ClinicalTrials.gov. The model data are 'on file' and were first public in 2015 (see rule question 1)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "note": "Trial's primary endpoint was MTD (registry and paper); the 18.8% response rate is a secondary, coded endpoint_role 'primary'. Model side is one 'data on file' sentence. Patient side public at ASCO 2012 (10.1200/jco.2012.30.15_suppl.8594).",
+   "proposed_status": "untested",
+   "rule": "Efficacy is scored on the trial's primary endpoint, or a secondary only as a pre-specified poc_gate; the single-arm rule scores 'its primary endpoint' (DRAFTER_BRIEF efficacy; CHECKER_BRIEF 3, second bullet).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "DRAFTER_BRIEF efficacy: a single-arm trial is scored on its primary endpoint; here that was MTD and the response rate was secondary, not a poc_gate. Untested; untested_reason unpublished (xenograft data on file)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Kato 2019 sentence found in PMC6392299. Abstract A92 confirmed at Crossref (10.1158/1535-7163.TARG-15-A92, Dec 2015 supplement): liver BNL 1ME A.7R.1 and lung LL/2 models, no melanoma line."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "LEAP-004 quote in PubMed abstract; primary endpoint ORR confirmed on registry. ESMO 2020 date confirmed: LBA44, Annals of Oncology Sept 2020 (10.1016/j.annonc.2020.08.2274). Taylor JCO was online Jan 2020; its 2016 ESMO abstract text could not be opened."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Arance 2025 abstract carries the quote and both hazard ratios; dual primary PFS and OS confirmed on registry. Press release not opened (Merck URL 404, web search exhausted); I recall 7 April 2023, not 5 April. Year unaffected."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Tran 2023 Crossref record created 23 Feb 2023; its introduction cites LEAP-004 'early efficacy'. Mouse survival best on the combination. Post-dates LEAP-004 (ESMO 2020), so retro holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote and OS hazard ratio found in the Arance 2025 abstract. Model public Feb 2023, failure announced April 2023 (date from memory, see entry 5); contra on either reading."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Smith 2024 sentence found; Stoff 2023 abstract read: 42 patients on lenvatinib + anti-PD-1, response 67% in acral. Mice had lenvatinib alone; patient side is a retrospective series (rule questions 3, 6)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sun 2023 summary sentence and the 90 vs 34 week cohort found in full text. Patient side is the paper's own retrospective cohort; Du 2024 online Sept 2023 confirmed. LEAP-003 failure predates it: rule question 4."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "note": "Yang 2024 post-dates melanoma patient results on this target, including member lenvatinib alone (NCT01136967, primary ORR, results posted 2016-03-16), so it is a retrodiction with retrodiction: true. Draft sets them aside as 'another drug'.",
+   "proposed_status": "retro",
+   "rule": "For efficacy a model first public after a patient result on the same target and action, from a member drug or any other drug, is a retrodiction, scored against the patient results public before it (DRAFTER_BRIEF 'What the model is').",
+   "adjudicated_status": "retro",
+   "adjudication_note": "DRAFTER_BRIEF 'What the model is': efficacy retrodiction counts any member drug's earlier patient result. Lenvatinib alone (NCT01136967, primary ORR 8.6%/9.0%, posted 2016) predates Yang 2024. Registry read; draft entry rewritten to retro, partial."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Opener. FDA PharmR sentence found; study numbers S03016 and S03077 are the 4-week rat and dog studies. Review also records blood-pressure rises in single-dose dog and monkey studies."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hong 2015 sentence found; proteinuria 47%, hypertension 53% in melanoma patients. Animal renal finding matches. Toxicology first public 2015, after lenvatinib's own patient reports (ASCO 2012): rule question 1."
+  }
+ ],
+ "missing": [
+  "Lenvatinib alone, Phase 2 in previously treated melanoma (NCT01136967): single arm, primary endpoint ORR, results posted 2016-03-16, biomarker abstract at ASCO 2013 (doi:10.1200/jco.2013.31.15_suppl.9058). The only primary-endpoint test of a member drug alone; the draft lists it under patient_trials and scores it on no track.",
+  "Hong, ASCO 2012 abstract 8594 (doi:10.1200/jco.2012.30.15_suppl.8594): the lenvatinib + temozolomide responses and toxicities were public in May 2012, three years before the paper the draft dates them from. The paired year stays 2015 because the model side was first public then.",
+  "Taylor, ESMO 2016 (doi:10.1093/annonc/mdw373.04), the Phase 1b of lenvatinib + pembrolizumab in selected solid tumours: if it reported melanoma responses, the 'same' on the Eisai syngeneic track dates before 2020. Abstract text not retrievable here.",
+  "Kato, ESMO 2016 (doi:10.1093/annonc/mdw362.02) and AACR 2017 abstract 4614 (doi:10.1158/1538-7445.AM2017-4614): intermediate public reports of the Eisai syngeneic system between the 2015 abstract and the 2019 paper; not checked for a melanoma line.",
+  "Phase 2 peri-operative pembrolizumab + lenvatinib in mucosal melanoma (PMID 42140948, Nat Commun 2026): a member-drug trial in the subtype the organoid track models, absent from the draft. Title seen only.",
+  "Real-world lenvatinib + anti-PD-1 series besides Stoff 2023: Lenvamel (PMID 38956747), DeCOG (PMID 41747312), PMID 37181342, PMID 39435288; and anlotinib + anti-PD-1 series PMID 39166495, 41663345, 43062685. Titles seen only; relevant if a retrospective series can be a patient side.",
+  "Axitinib + toripalimab in mucosal melanoma (Sheng, J Clin Oncol 2019; from memory, not opened): an earlier patient result on the same target and action in the organoid track's own subtype, a firmer basis for its 'retro' than the paper's retrospective cohort.",
+  "No catequentinib safety track: anlotinib toxicology was not found in a public source by me either, and the model papers read (Sun 2023, Yang 2024 abstract) make no tolerability statement. Melanoma patients were measured (Du 2024), so the gap is on the model side.",
+  "Mao 2026 (Nat Commun, doi:10.1038/s41467-026-73190-1, NCT04622566; full text read on adjudication): paired tumours from six mucosal-melanoma patients on neoadjuvant pembrolizumab plus lenvatinib showed a higher share of CD31+aSMA+ (pericyte-covered) vessels after treatment (p = 0.031). No entry added: the yummer17 track's stated readouts are CD31+ vessel counts and tumour-associated macrophages (Tran 2023), and Mao reports neither; the A375 readout is unpublished. Tran 2023 states no pericyte-coverage prediction for lenvatinib. The engagement entries stay untested, not_measured."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Retrodiction by run date or by first-public date? The A375 xenograft (run about 2005) and the GLP toxicology (2003) preceded the clinic but were first public in 2015, after lenvatinib's own patient results (ASCO 2012). The brief says both 'built or run after' and 'first public after'.",
+  "For efficacy, does a patient result on the same target under a different regimen make a later model a retrodiction? Sorafenib with chemotherapy and lenvatinib alone were public in melanoma before the anti-PD-1 combination mice (2015/2019), whose claim is the add-on to PD-1 blockade.",
+  "Can a retrospective real-world series or an in-paper observational cohort, with no trial and no primary endpoint, be the patient side of an efficacy 'retro' (Smith 2024 against six acral patients in Stoff 2023; Sun 2023 against its own cohort)?",
+  "A retrodiction in a subtype (oral mucosal organoids, anlotinib, Oct 2023) that post-dates another member's Phase 3 failure in a different population (LEAP-003, first-line, mostly cutaneous): 'contra' for a failure it did not reproduce, or is that population one the model never tested?",
+  "A single-arm trial whose primary endpoint is the maximum tolerated dose: may its secondary response rate be scored under the single-arm rule, or is efficacy untested?",
+  "Does the combination exception cover a model that never tested the partner? The acral PDX mice had lenvatinib alone and are immunodeficient; the patients compared had lenvatinib with an anti-PD-1 antibody."
+ ]
+}

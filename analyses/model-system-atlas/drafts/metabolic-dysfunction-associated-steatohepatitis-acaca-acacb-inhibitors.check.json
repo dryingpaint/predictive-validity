@@ -1,0 +1,528 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/metabolic-dysfunction-associated-steatohepatitis-acaca-acacb-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 26976583 resolves (epub 2016-03-14); quote is in the abstract. Opener, no human comparison yet."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Stiede full text (PMC5599970) has the quote. Retro rests on Griffith 2014 human DNL for PF-05175157, not re-opened. A 2016 congress report of this study is possible; not checked. Status unaffected."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ross 2020 full text (PMC7509217, epub 2020-06-09) has the quote. Proxy year 2016 matches NCT02871037 start (2016-08). Opener."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bergman 2020 full text (PMC7317421) has the quote. Rat DNL data public 2019-2020, after human DNL results for the target, so retro. An earlier congress report of the human data was not searched."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is in Stiede 2017 full text. Opener dated to the rat paper (2016) with a 2017 quote; proxy, as the brief allows."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Stiede sets human PK-PD beside the rat model (Supporting Tables S1, S6, not read). The rat model gave a dose range for a dose-response, not one target; accepted as a stated regimen target."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bergman full text has the quote; projection is 'sponsor data on file' from a PBPK model. Tying it to the rat DNL system is the drafter's inference. Opener."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bergman: 10 mg twice daily (20 mg/day) gave 80.0% DNL inhibition against 18 mg/day projected for 70%; magnitude could be within_2x. Half-life 14-18 h against 5 h predicted."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Huard abstract (PMID 32809824, epub 2020-09-18) has the quote. Bergman's reference 16 confirms the Kelly abstract, Hepatology 2019;70(S1):1272A; the abstract itself was not retrieved."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF 3: a dose ceiling (margin_stated) where no model source stated the margin before the trial",
+   "note": "Margin first public Nov 2019 (Kelly abstract); the trial ran 2016-17. Bergman text: platelet volume rose from 20 mg/day twice-daily dosing, count fell at 100 mg once daily, not 40 mg. Phase 2a platelets unchecked.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does 'before the trial' mean before it ran or before its result was public? Monkey margin public Nov 2019 (abstract, unread), human platelets Feb 2020. Facts fit the dose table's margin-held row, so same stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Harriman abstract has the quote. Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date, including a sponsor press release",
+   "note": "Gilead press release of 2017-10-24 reported the MRI-PDFF result (-28.9% vs -8.4%), so year is 2017. Loomba 2018 calls MRI-PDFF exploratory and says no formal sample-size calculation was made; poc_gate is a rule question.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: year 2017, Gilead release of 2017-10-24 read (MRI-PDFF -28.9% vs -8.4%); draft year changed. RULE QUESTION: whether a power statement alone makes MRI-PDFF the proof-of-concept gate stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the first sentence of Stiede 2017's abstract. Bates 2020 abstract names 'ACC inhibitors' only; which compound the rats received could not be confirmed (Europe PMC unavailable)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gilead press release dated 2019-12-16 confirms no regimen met the fibrosis primary; year 2019 holds. Quote is in the Loomba 2021 abstract. Registry lists two safety primaries beside fibrosis. Rats were dosed during induction; see rule questions."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Ross 2020 abstract and full text. Opener; untested_reason sits on an entry that is not the track's latest, harmless.",
+   "proposed_year": 2019,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date, including a congress abstract",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: rat steatosis was first public April 2019 (EASL PS-109, J Hepatol 70:e69; Crossref title read, abstract text not retrievable). Opener moved to 2019; draft year changed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ross full text has the quote; NCT03248882 primary is MRI-PDFF, results posted 2020-03-10. Retro stands on firsocostat's 2017 liver-fat result. Year could be 2019 if the 2019 abstracts carried both sides; not retrieved.",
+   "proposed_year": 2019,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date, including a congress abstract",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: rat side public April 2019 (EASL PS-109 title), patient side firsocostat's 2017 liver-fat result, so year 2019; draft changed. Retro stands for the target. The rats preceded clesacostat's own Phase 2a result."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Ross full text has the sentence (dash characters differ). Bergman's reference 17 confirms the Ross abstract, J Hepatol 2019;70(1):e86; not retrieved."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF efficacy: scored on the trial's primary endpoint or a pre-specified proof-of-concept gate; CHECKER_BRIEF 3: efficacy scored on a secondary endpoint without poc_gate",
+   "note": "The patient side is an exploratory serum marker (TIMP-1) in a trial whose primary was safety; stiffness did not change. Not a primary or gate endpoint, endpoint_role is null. Track stays untested (unsettled) until MIRNA.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy rule: only a primary or pre-specified gate endpoint scores. TIMP-1 was exploratory in a safety-primary trial and stiffness was flat, so the retrodiction has no admissible fibrosis result to meet. Untested until MIRNA."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 40753985 abstract has both quotes; registry results 2025-03-21. Combination rule gives same on the composite primary. Fibrosis alone was not better than placebo; see rule questions. Earlier congress or sponsor report not searched."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Harriman abstract has the quote. PMC record gave abstract only, so plasma lipid numbers were not seen. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date, including a sponsor press release",
+   "note": "Contra supported. The 2017-10-24 Gilead press release already reported triglycerides +11% and +13% vs -4% and Grade 3-4 elevations in 16 patients, so year is 2017.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: year 2017. Gilead release of 2017-10-24, read, gives triglycerides +11% and +13% against -4% and 16 Grade 3-4 elevations. Contra undisputed; draft year changed, paper kept as status source."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kim 2017 abstract (PMID 28768177, Cell Metab 2017-08-01) has the quote. Opener. The knockout was built to explain non-member MK-4074's human rise; see rule questions."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6: earliest date the comparison was public, even when a later paper is the higher-tier source",
+   "note": "Direction matched; Loomba 2018 discusses the knockout beside its patients and says the mechanism differs. Both sides were public by 2017-10-24 (Kim Aug 2017, press release), so year is 2017.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: both sides public by 2017-10-24 (Kim Aug 2017; Gilead release), so year 2017; draft changed. Not a retrodiction as the safety rule is written; that question on a drug='class' track stays open."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Goedeke abstract (PMID 29790582, first public 2018-05-24, received 2017-12-23) has the quote. Full text confirms Compound 1, not firsocostat. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Retro verified: Goedeke's own text cites hypertriglyceridemia and fenofibrate rescue in GS-0976 Phase 2 patients, and the 2017-10-24 press release predates it. Rat 30-130% vs patient 11-13% is not within_2x."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Ross 2020 full text. Opener for the clesacostat lipid track.",
+   "proposed_year": 2019,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date, including a congress abstract; an opener may take a proxy year",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opener, proxy year allowed. Clesacostat's Western-diet rat study was public April 2019 (EASL PS-109 title, Crossref); whether the abstract carried rat lipids is unverified. Draft year changed to 2019."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Quote found. Rats showed no significant rise, only trends, at 70% DNL inhibition or less; volunteers also showed none at 80% or less (Bergman). Partial retro, contra or untested is not decided by the rules.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: retro, partial. Rats at 70% DNL inhibition or less showed no rise, as volunteers at 80% or less (Bergman). Year 2020 stands: EASL PS-109 (April 2019) dates the human side only; rat lipids verified June 2020."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ross 2020 full text (PMC7509217, epub 2020-06-09): quote and the 61 nmol/L IC50 in primary human hepatocytes are there. Opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bergman 2020 full text (PMC7317421, epub 2020-02-17) has the quote. Hepatocyte data public June 2020, after human DNL results for the target, so retro; year 2020 is the later side.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Matsumoto 2020 (PMC6986730, epub 2020-01-28): quote in abstract and full text. Opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text: Sirius Red area cut 40% and 39%; cites the Phase 2 TIMP-1 result; no mention of ATLAS. Public after the 2017 liver-fat result and the Dec 2019 ATLAS topline: retro, partial. Both patient quotes found in abstracts.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lu 2019 abstract (PMID 31879571, epub 2019-12-20): quote, 3 mg/kg and last 8 of 12 weeks confirmed. Opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Loomba 2018 abstract has the quote (epub 2018-07-27). Lu public 2019-12-20, after both patient results; steatosis reproduced, fibrosis benefit not seen in ATLAS: retro, partial. Year 2019 is the later side.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Loomba 2021 abstract has the quote. Nielsen 2024 abstract (epub 2024-10-15): intervention from week 6 for 8 weeks; 'Elafibranor was the only interventional drug therapy to improve fibrosis'. Firsocostat's null is inferred from that sentence; full text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Stroebel 2021 full text (PMC8611054, published 2021-11-23) has the quote. Opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is in the abstract; full text says the lipid fall correlates with MRI-PDFF in the clinical study. Built after the trials: retro. Loomba 2018 patient quote found in its abstract.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kostadinova 2024 (PMC10928082, 2024-03-11): 'strong anti-fibrotic effects' confirmed. Contra the draft's confidence_note, the paper does mention that the firsocostat/selonsertib trial missed its primary. Contra holds as a retrodiction that did not reproduce ATLAS; preventive-dosing rule question applies.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 18,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bates 2020 abstract (PMID 32376414, epub 2020-05-04; received 2019-10-23) has the quote. It says 'small molecule inhibitors of ACC'; keywords name firsocostat. Compound on the cells unconfirmed, so product_in_model null is right. Opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 19,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Loomba 2021 abstract has the quote. Bates public May 2020, after the 2019-12-16 ATLAS topline: retrodiction that did not reproduce the fibrosis null, contra. An earlier congress report (not found; search budget spent) would make it prospective, still contra.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 20,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is in Ross 2020 abstract and full text. Year 2019 rests on an EASL 2019 abstract (J Hepatol 2019;70:e86) whose text was not retrieved. If the stellate data were first public 2020-06-09, the track opens in 2020 as a retrodiction, contra against ATLAS.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opener, proxy year allowed. Crossref confirms the April 2019 abstract (J Hepatol 70:e86), titled 'direct effects on hepatic inflammation and fibrosis'; text not retrievable. Stays untested at 2019, as the sibling rat opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 21,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "MIRNA abstract (PMID 40753985, epub 2025-07-31) has both quotes: composite primary met by both combination doses, fibrosis component not better than placebo. Same under the combination rule, as efficacy 9; the open rule question on that entry governs this one.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 22,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ross 2020 full text has the quote; Figure 2 shows reduced triglyceride accumulation in primary human hepatocytes. Opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 23,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Calle 2021 abstract (epub 2021-10-11) has both quotes; MRI-PDFF is the stated primary. Hepatocyte data public June 2020, after the registry posting (2020-03-10): retro, year 2020.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 24,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kwon 2024 abstract (PMID 38977136, epub 2024-07-06) has the quote. Opener. This is a 3D collagen-sandwich steatotic culture; whether it is one system with Ross's plated hepatocytes is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 25,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Loomba 2018 abstract has the quote. Kwon abstract: firsocostat 'rescued clinically observed fatty liver disease pathologies'; which readouts moved is not in the abstract. Retro by date, year 2024.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Matsumoto 2020 full text has the quote (not in the abstract). Opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text has the clause, followed by a sentence citing the triglyceride rise in patients on GS-0976 and MK-4074. Firsocostat's own patient result was public in 2017, so retro.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Firsocostat with semaglutide, with or without cilofexor, in NASH F2-F3 (NCT03987074; Alkhouri 2022, J Hepatol, doi:10.1016/j.jhep.2022.04.003): a member-drug combination trial with no entry or patient_trials row. DOI recalled, not re-opened.",
+  "Firsocostat/cilofexor with semaglutide in compensated cirrhosis (WAYFIND, NCT04971785), primary on fibrosis histology: the draft does not say whether it has read out. Not looked up (search budget exhausted).",
+  "Firsocostat open-label cohort (Lawitz 2018, doi:10.1016/j.cgh.2018.04.042, epub 2018-04-26): hepatic DNL measured in NASH patients. A patient engagement datum for the rat DNL track, which the draft scores on volunteers only.",
+  "Human cell systems with no track: primary human hepatic stellate cells (Bates 2020, doi:10.1016/j.jhep.2020.04.037) and primary human hepatocytes, T cells and stellate cells (Ross 2020, doi:10.1016/j.jcmgh.2020.06.001), each used to predict an antifibrotic or anti-inflammatory effect later read in patients.",
+  "Zucker diabetic fatty rats in Harriman 2016 (steatosis, HbA1c) are folded into the diet-induced rat model_id; one system or two is not stated in the draft.",
+  "Sponsor press releases that set earlier dates than the draft: Gilead 2017-10-24 (https://www.gilead.com/news/news-details/2017/gilead-announces-phase-2-results-for-gs-0976-in-nonalcoholic-steatohepatitis-nash) and, confirming the draft's 2019, Gilead 2019-12-16 (https://www.gilead.com/news/news-details/2019/gilead-announces-topline-results-from-phase-2-atlas-study-in-patients-with-bridging-fibrosis-f3-and-compensated-cirrhosis-f4-due-to-nonalcoholic-steatohepatitis-nash).",
+  "Firsocostat systems seen by the models pass but not read, so still without a track: a microfluidic liver chip (Chang 2024) and a microvascularised liver model (Bonanini 2024). Neither was opened in this check (web search budget spent).",
+  "Vijayakumar 2022 (PMC9426400): the fenofibrate rescue of the ACC-inhibitor triglyceride rise in rodents, matched by the clinical fenofibrate studies (Lawitz 2022), has no entry on the hfsd-rat-acci-triglycerides track."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Proof-of-concept gate: Loomba 2018 says the primary endpoint was safety, efficacy endpoints were exploratory and no formal sample-size calculation was made, yet it gives a power statement on MRI-PDFF response. Does a power statement alone make an endpoint the pre-specified gate (efficacy 2)?",
+  "Margin stated 'before the trial': the monkey platelet margin became public (Nov 2019 abstract) after the first-in-human study ran (2016-17) but before its results were published (Feb 2020). Does 'before the trial' mean before the trial was run or before its result was public (dose 6)?",
+  "Preventive versus established disease: the fibrosis rats were dosed while fibrosis was induced and ATLAS enrolled established F3-F4 disease (56% cirrhosis). Is that a population the model never tested (untested) or a wrong prediction (contra), given that the model paper itself claims a rationale for advanced fibrosis (efficacy 4)?",
+  "Can an exploratory biomarker result from another member drug (TIMP-1 fall, no stiffness change) be the patient result a retrodiction is scored against in the efficacy cell (efficacy 8)?",
+  "Combination trial on a composite primary: MIRNA met the composite through MASH resolution while the fibrosis component, the readout of the rat fibrosis model, was no better than placebo, and there was no clesacostat-alone arm. Does the combination rule give same on the fibrosis-model track, or does the entry belong on the steatosis track (efficacy 9)?",
+  "A drug='class' safety track: the ACC knockout mouse was built to explain the triglyceride rise seen in people on non-member MK-4074, reported in the same paper. With no 'same drug', does that earlier human result make the model a retrodiction (safety 3-4)?",
+  "A retrodiction that shows a non-significant trend in the patients' direction, which its authors attribute to a lower degree of target inhibition than the patients had: partial retro, contra, or untested (safety 8)?",
+  "When the first public patient result is a tier 5 press release and a tier 1 paper follows, the year moves to the press release; should src stay the paper with the press release named only in confidence_note (efficacy 2, safety 2 and 4)?",
+  "Models check: a model whose only readout is fibrosis (stellate cells) scored same on a combination trial that met a composite primary through MASH resolution while its fibrosis component was flat (efficacy 21); the question on efficacy 9 decides both.",
+  "Models check: are plated primary human hepatocytes (Ross 2020) and steatotic hepatocytes in a 3D collagen sandwich (Kwon 2024) one system under one model_id (efficacy 22-25)?",
+  "Models check: a retrodiction public after both a positive Phase 2 liver-fat result and the ATLAS fibrosis null, which reproduced the first and showed a fibrosis benefit the second did not: retro with partial, as drafted, or contra (efficacy 11, 13)?"
+ ],
+ "could_not_verify": [
+  "Which compound Bates 2020 dosed in rats (abstract says 'ACC inhibitors'; full text not reachable).",
+  "The three 2019 congress abstracts (Kelly, Ross, Amin): citations confirmed in Bergman 2020 and Ross 2020 reference lists, texts not retrieved.",
+  "Phase 2a platelet data (Calle 2021 full text not read).",
+  "Griffith 2014 human DNL data for PF-05175157, on which both engagement retro calls rest, was not re-opened.",
+  "Any congress report earlier than the papers for Stiede 2017, Bergman 2020 and MIRNA.",
+  "Models check: whether the EASL 2019 abstract (Ross et al., J Hepatol 2019;70:e86) carried the stellate-cell data that date efficacy 20 to 2019; web search budget was spent and the text was not retrieved.",
+  "Models check: any congress report of Bates's stellate-cell data before the December 2019 ATLAS topline (efficacy 18-19); the paper was received 2019-10-23.",
+  "Models check: which ACC inhibitor Bates 2020 put on the stellate cells and dosed in rats. Vijayakumar 2022, from the same group, calls its in-vivo compound 'an analogue of firsocostat' and cites Bates for the earlier rat result; if Bates used the analogue, product_in_model is false on efficacy 18-19 and on the rat fibrosis entries (efficacy 3-4), with statuses unchanged.",
+  "Models check: Nielsen 2024 and Kwon 2024 full texts (efficacy 14, 25) and Phase 2a platelet data.",
+  "Adjudication: the text of EASL 2019 abstract PS-109 (Esler et al., J Hepatol 2019;70(1):e69, doi 10.1016/s0618-8278(19)30121-5). Crossref gives its title and April 2019 date only; the publisher page refused, and neither Bergman 2020 nor Ross 2020 cites it. Whether it carried the rat lipid data (safety 7-8) is unverified."
+ ],
+ "lint_after_models": {
+  "findings": 0,
+  "text": "0 findings",
+  "cleared": "Dose 6 adjudicated same (rule question kept in its note); lint rerun after adjudication prints 0 findings."
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-tacstd2-directed-depleters.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 26101915 abstract holds the quote; epub June 2015. Untested stands: no NSCLC trial source read reports tumour SN-38. The 136-fold figure originates in Sharkey 2015 (non-lung xenograft); Goldenberg restates it."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in PMC9398094 full text (Fig. 3F passage, NCI-N87 tumours). No patient tumour DXd or gamma-H2AX found in the trial abstracts read. Untested, not_measured stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in Cardillo 2011 full text (PMC10766325, BioC). Same paper states the mouse-effective human-equivalent dose of 0.03 mg SN-38 equivalents/kg, so a target and a margin were stated."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2014,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a paired comparison dates to the later of its two sides",
+   "note": "Quote in PMID 25944802 abstract; status same holds. But AACR 2014 abstract CT206 (doi:10.1158/1538-7445.AM2014-CT206, text read) already gave dose-limiting neutropenia at 18 mg/kg and the 8-10 mg/kg phase II dose. Year 2014.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 dating: AACR 2014 abstract CT206 (text read) gives dose-limiting neutropenia at 18 mg/kg and the 8-10 mg/kg phase II dose. Status same stands; draft year set to 2014, source and quote moved to CT206."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "HNSTD quote found in PMC9398094. ASCO 2020 abstract text read via Crossref: expansion 'at the MTD of DS-1062, 8 mg/kg', May 2020, before the August 2021 paper. The 2018 abstract's text could not be opened; its title names efficacy only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in Cardillo 2011 full text; Calu-3 is listed there as non-small cell lung carcinoma. Epub March 2011. Opener untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2015,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a paired comparison dates to the later of its two sides",
+   "note": "Quote and ORR 19% in PMID 28548889 abstract; same holds under the single-arm rule. NSCLC activity was public in 2015: ASCO 2015 abstract 2504 (title only read) and Goldenberg 2015 abstract ('promising activity in patients ... non-small-cell'). Year 2015.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 dating: ASCO 2015 abstract 2504 first reported responses in this NSCLC cohort. Single-arm rule keeps same; draft year set to 2015, source stays Heist 2017 with the abstract named in confidence_note."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in PMID 38843511 abstract; primary endpoint OS, HR 0.84, one-sided P=.0534. Results posted 2025-01-14 (ClinicalTrials.gov). Epub May 2024; the January 2024 topline was not retrieved, same year. See rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMC9398094 abstract; retro holds, patient responses public by 2015. Year 2021 stands: ASCO 2018 e24206 (text read) names only a pancreatic CFPAC-1 xenograft; AACR-NCI-EORTC 2019 A027 names no tumour types. No NSCLC xenograft public before 2021."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in PMID 39250535 abstract: dual primary, PFS HR 0.75 met, OS HR 0.94 not. Year 2023 confirmed by ESMO 2023 LBA12 (doi:10.1016/j.annonc.2023.10.061, October 2023). Results posted 2025-07-23. Co-primary rule applied as written."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; a paired comparison dates to the later of its two sides; model_first_use_year is the system's first use",
+   "note": "Quote is in PMC9398094 but states potential, not the low-TROP2 non-response. ASCO 2018 e24206 (text read, 2018-05-20) already reports stronger activity in TROP2-high than TROP2-low or negative xenografts, so the system opens in 2018, before A027 (2019).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 dating: ASCO 2018 e24206 first compared TROP2-high with TROP2-low xenografts. Opener stays untested; draft year and model_first_use_year set to 2018. Rule question 3 (opener after a patient result) stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in PMID 37327461 abstract, epub June 2023. FDA review of BLA 761464 agrees: 'no apparent association between TROP2 H-score with BOR'. Exploratory analysis coded endpoint_role primary; any earlier congress report of it was not searched. See rule question 2."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in Cardillo 2011 full text. Opener untested stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in PMID 28548889 abstract; same stands, FDA review of BLA 761115 states the match too. Year may be 2015: the ASCO 2015 and 2016 NSCLC cohort abstracts exist but their adverse-event text could not be opened."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in PMC9398094. ASCO 2020 abstract text read: potential ILD in 8 of 95 patients, public May 2020, so retro by dating holds. Stomatitis missed by monkeys; FDA review reports it in 63%. Partial is per rule; see rule question 4."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sentence found at line 1873 of the bundled 761464 multidiscipline review, and in 761394. Tier 2, comparison stated. Retro kept because the track's model data post-date patient data."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote found in Cardillo 2011 full text (PMC10766325). The sentence continues that the conjugate-to-free-SN-38 IC50 ratio was lower in higher-TROP2 cells. Epub 2011, before any patient dosing; opener untested, patient-level stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote in PMID 28548889 abstract, epub May 2017. ASCO 2015 and 2016 abstracts (text read) carry no TROP2 analysis, so 2017 holds. Model 2011, prospective: same, not retro. Specimens nearly all high, so low TROP2 untested; see rule question 6."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote found in PMC9398094 full text (efetch); EGFR appears only in its reference list. ASCO 2018 e24206 names no NSCLC xenograft, so 2021 holds. Untested, no_prediction stands. It post-dates 2015 patient responses; opener flag as in rule question 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote and ORR 45% found in bundled 761464 review; approval 2025-06-23, TROPION-Lung05 results posted 2024-04-03. Retro, 2025, patient-level stand. Review credits Okajima 2021, whose 90% and 95% models are HCC827 and NCI-H2170; second EGFR-mutated model unidentified."
+  }
+ ],
+ "missing": [
+  "Earlier public date, sacituzumab phase 1 dose: AACR 2014 abstract CT206, doi:10.1158/1538-7445.AM2014-CT206 (dose-limiting neutropenia, phase II dose 8-10 mg/kg).",
+  "Earlier public reports of the sacituzumab NSCLC cohort: ASCO 2015 abstract 2504 (doi:10.1200/jco.2015.33.15_suppl.2504) and ASCO 2016 abstract 9011 (doi:10.1200/JCO.2016.34.15_suppl.9011); titles confirmed in Crossref, text not opened.",
+  "Datopotamab biomarker model with no track: TROP2 plus SLFN11 as sensitivity markers in 39 cell lines and 25 PDX models, AACR-NCI-EORTC 2019 abstract A027 (doi:10.1158/1535-7163.TARG-19-A027). It also pre-dates the 2021 opener of the TROP2 expression panel.",
+  "Sacituzumab's own TROP2-level model has no track: Cardillo 2011 reports 'no correlation between Trop-2 expression and sensitivity' in vitro; Heist 2017 reads patient TROP2 as not predictive (doi:10.1200/JCO.2016.72.1894).",
+  "Regulator's model for the EGFR-mutated label: FDA review of BLA 761464 reports 90-95% tumour growth inhibition in EGFR-mutated NSCLC xenografts against 0-90% in other models (bundle sources/761464, multidiscipline review); compared with TROPION-Lung05 and Lung01 patients, no track.",
+  "Tier 2 patient side for the TROP2 expression track: FDA Table 11 of the 761464 review, best response by TROP2 H-score across TL05, TL01 and TP01.",
+  "Human genetic system for sacituzumab safety: UGT1A1*28 homozygotes and neutropenia, analysed in the 761115 review and label (breast and mixed cohorts); no NSCLC-specific analysis found.",
+  "Primary source of the 136-fold payload delivery figure is Sharkey 2015 (Clin Cancer Res), which Goldenberg 2015 restates; not opened here.",
+  "Not retrieved (web search budget exhausted, ASCO site refused): text of ASCO 2018 abstract e24206, the July 2023 and January 2024 sponsor topline releases, and trial papers beyond abstract level.",
+  "Resolved, not a missing model: text of ASCO 2018 abstract e24206 read through OpenAlex (published 2018-05-20). It also states 'acceptable safety profiles in cynomolgus monkeys' with no dose, HNSTD or named harm, before any datopotamab patient result; the dose 3 and safety 3 verdicts were not reopened here."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A xenograft regression predicts activity. When the phase 3 primary endpoint is superiority over an active comparator (overall survival against docetaxel, EVOKE-01) and misses, is the track contra or untested?",
+  "A patient-level track (does tumour TROP2 level pick responders) can only be scored on an exploratory biomarker analysis because no trial selected on it. Which endpoint_role applies, and is such an analysis admissible for contra?",
+  "A model first public after a patient result on the target is a retrodiction by dating, but no earlier patient result addressed its specific question (low-TROP2 tumours were absent from the 2017 specimens). Is its opener retrodiction true with untested, or prospective?",
+  "A retrodiction that reproduced one known harm (lung) and missed the most common one (stomatitis): retro with partial, or contra?",
+  "Can a congress abstract known by title only move an entry's year (ASCO 2015 for the NSCLC cohort, ASCO 2018 for the datopotamab xenografts)?",
+  "Heist 2017 is scored as the patient test of the sacituzumab cell-line TROP2-level track (same), yet the datopotamab TROP2 panel opener treats the same analysis as no patient result on low-TROP2 tumours (rule question 3). Can a biomarker analysis of specimens that were over 90% highly positive score a patient-level track, or is that entry untested?"
+ ]
+}

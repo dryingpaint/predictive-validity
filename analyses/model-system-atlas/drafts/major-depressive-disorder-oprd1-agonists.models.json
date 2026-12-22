@@ -1,0 +1,164 @@
+{
+ "tile": "major-depressive-disorder-oprd1-agonists",
+ "searched": [
+  "AstraZeneca CSR synopsis D1151C00005 (AZD7268, NCT01020799): PDF downloaded and read in full; PDF metadata read for dates",
+  "Internet Archive availability and CDX for the synopsis file and the sponsor study page (earliest captures 2024-03-04 and 2023-06-04; second CDX query failed, archive offline)",
+  "McCann 2015 full text (PMC4553101) through PubMed Central",
+  "ClinicalTrials.gov API, NCT01020799 and NCT00759395: results submit and posting dates, primary outcome, adverse events",
+  "Hudzik 2011 (PMID 21444630): publisher and ScienceDirect refused (403); full text read from an archived publisher PDF; searched for seizure, convulsion, EEG, plasma, exposure, safety, blood pressure, BDNF",
+  "Hudzik 2014 (PMID 24857840): PubMed abstract and MeSH; ScienceDirect and Elsevier API refused; Semantic Scholar lists no open copy; archive rate-limited",
+  "Richards 2016 full text (PMC5103283): sentences on seizure, convulsion, hypotension, syncope, BDNF, dosing, and the adverse-event table",
+  "Guo 2015 (PMID 26081137): PubMed abstract; Crossref dates",
+  "Crossref dates for the four papers; Europe PMC search (refused, 503)",
+  "Web search: AZD2327 seizures or convulsions in animals (one search); a second search for AZD7268 preclinical data was not run (session search budget used up)",
+  "Other tiles' models files: how PBPK drug-interaction models were handled (added once as dose retro, declined elsewhere as outside the four questions)",
+  "FDA text bundle: not searched; neither member reached a regulator review (furthest phase 2)"
+ ],
+ "added_models": [
+  {
+   "model_id": "rat-bdnf-brain-plasma",
+   "model": "Rats dosed with AZD2327 (BDNF in hippocampus, prefrontal cortex and plasma)",
+   "model_kind": "animal",
+   "model_first_use_year": 2016,
+   "prediction_level": "class",
+   "cells": {
+    "engagement": [
+     {
+      "subjects": null,
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "registry_date": null,
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": false,
+      "imported_from": null,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "population": "Major depressive disorder",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "drug": "azd-2327",
+      "status": "untested",
+      "year": 2016,
+      "epub_year": 2016,
+      "print_year": 2016,
+      "untested_reason": "no_prediction",
+      "readout_tier": "downstream",
+      "src": "https://doi.org/10.1007/s00213-015-4195-4",
+      "srcLabel": "Richards 2016",
+      "quote": "Both our clinical and preclinical studies found no significant changes in plasma BDNF associated with active drug.",
+      "note": "AZD2327 raised hippocampal BDNF in rats but not plasma BDNF; plasma BDNF was also unchanged in patients. The brain readout has no human counterpart.",
+      "short": "Rat brain BDNF rose; plasma flat",
+      "reason": "Brain readout has no human counterpart",
+      "confidence": "medium",
+      "confidence_note": "Full text read (PMC5103283; online 4 January 2016). The paper: 'BDNF expression was significantly elevated in the hippocampus of animals treated with AZD2327 but not in the frontal cortex' and 'Plasma BDNF levels in animals treated with AZD2327 remained unchanged compared to PNS controls'; in patients 'BDNF levels did not significantly differ between participants receiving AZD2327 and those receiving placebo'. Animal methods are in the Online Resource, not read; the discussion calls it a single dose. Rat and patient BDNF were first public together in this paper, so the year is 2016 and it is not dated as a retrodiction.",
+      "judgement": "Scored untested, as the draft's own engagement note reads it: the rats' positive readout is brain BDNF, which nobody can measure in patients, and two matching nulls in plasma do not show the target was engaged. The source does set the two plasma results side by side, so under the checker's open rule question 4 the other call is same (downstream)."
+     }
+    ]
+   }
+  },
+  {
+   "model_id": "azd2327-safety-pharmacology",
+   "model": "AZD2327 animal safety pharmacology (rat Irwin test published; cardiovascular studies not public)",
+   "model_kind": "animal",
+   "model_first_use_year": 2009,
+   "prediction_level": "class",
+   "cells": {
+    "safety": [
+     {
+      "subjects": null,
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "registry_date": null,
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": false,
+      "imported_from": null,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "population": "Major depressive disorder",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "drug": "azd-2327",
+      "status": "untested",
+      "year": 2009,
+      "epub_year": 2011,
+      "print_year": 2011,
+      "untested_reason": "unpublished",
+      "src": "https://doi.org/10.1124/jpet.111.179432",
+      "srcLabel": "Hudzik 2011",
+      "quote": "The safety pharmacology of AZD2327 will be addressed in a separate report.",
+      "note": "Cardiovascular safety pharmacology is not public; the rat Irwin test showed no changes. Patients had one serious hypotension event on AZD2327, none on placebo.",
+      "short": "Animal blood-pressure data not public",
+      "reason": "Animal cardiovascular data not public",
+      "confidence": "low",
+      "confidence_note": "Hudzik 2011 full text read (archived publisher PDF; online 28 March 2011). Year is a proxy (Phase 2 start January 2009). Its only general safety result is the rat Irwin test, 0.5 to 50 mg/kg orally: 'Irwin's test (data not shown) did not reveal any significant behavioral or physiological changes at any of the doses tested.' No blood pressure, heart rate or cardiovascular study is reported. Hudzik 2014 full text could not be opened (publisher 403); its abstract covers operant behaviour and abuse liability only. Patients (NCT00759395, results posted 2012-11-08): serious hypotension 1/13 on AZD2327 vs 0/9 on placebo; non-serious hypotension 1/13 vs 2/9; dizziness 7/13 vs 3/9. Richards 2016: one AZD2327 patient left the trial after orthostatic hypotension with nausea and vomiting, and a Phase 1 subject had syncope at 15 mg.",
+      "judgement": "One opener, no later status: the animal study that could have predicted low blood pressure is not public, so there is nothing to compare. The Irwin test's 'no changes' is not scored against the hypotension because an observational test does not read blood pressure, and hypotension of any grade was as common on placebo (2/9) as on drug (2/13). Added on the checker's lead though no comparison exists."
+     }
+    ]
+   }
+  }
+ ],
+ "considered_not_added": [
+  "PBPK model of AZD2327 and its N-deethylated metabolite as CYP3A4 inhibitors (Guo 2015, doi 10.1002/bdd.1962; abstract only): predicted midazolam Cmax 1.75x and AUC 2.45x against 1.4x and 1.5x in a clinical interaction trial ('this model simulated DDI with less than a two-fold error'). Not added: it predicts an interaction, states no dose for depression, was built with clinical PK data ('Integrating in silico, in vitro and in vivo PK data ... to simulate the clinical accumulation') and was compared with a healthy-volunteer trial. If rule question 5 admits it, it is a dose track, in_silico, azd-2327, first public 2015, and by the precedent of another tile most likely retro.",
+  "Any animal or in-vitro model of AZD7268: none found public. The synopsis and McCann 2015 describe patients only; the one web search left for it could not be run.",
+  "Rat pentylenetetrazole seizure threshold and convulsions in mice, dogs and squirrel monkeys (Hudzik 2011): the same system as the draft's azd2327-animal-seizure track, so no new track; the species and dates are in gaps.",
+  "Rat locomotor activity and Irwin test (Hudzik 2011 secondary pharmacology): folded into azd2327-safety-pharmacology as its only public part; AZD2327 raised locomotor activity from 5 mg/kg, which no trial measured.",
+  "Frontal EEG gamma power in patients (Richards 2016): a human readout with no animal counterpart in the sources, already in the draft's engagement note.",
+  "Human genetics (OPRD1 variants), patient-derived cells, human challenge models, QSP dose models: none found for either member."
+ ],
+ "gaps": [
+  {
+   "lead": "AstraZeneca Clinical Study Report Synopsis D1151C00005 (AZD7268, NCT01020799)",
+   "outcome": "fix",
+   "detail": "Read in full (8 pages, https://filehosting.pharmacm.com/DownloadService.ashx?client=CTR_MED_6111&studyid=252&filename=CSR-D1151C00005.pdf). Bears on efficacy 5 (rat-learned-helplessness, azd-7268, 2012 contra) and efficacy 2 (oprd1-knockout-mouse, 2012 contra). RESULT: 'No significant treatment effect was observed for the AZD7268 group compared to the placebo group or for the escitalopram group compared to the placebo group.' and 'Overall, across multiple secondary efficacy analyses, neither the AZD7268 group nor the escitalopram group showed marked separation from the placebo group.' Primary endpoint: change in MADRS total from baseline to week 4, MMRM, AZD7268 15 mg twice daily vs placebo; 'Proof of principle was declared if the difference was less than zero and the 2-sided p-value was significant at the 0.20 level.' So the trial missed a deliberately loose bar (the synopsis gives no p value; the registry means are -11.78 vs -11.45, standard errors 1.13 and 1.05). The primary analysis was run on the full analysis set and on the 'pharmacokinetic compliant analysis set', with the same null in both, so the result does not rest on patients who took no drug. Exploratory: in patients with baseline HAM-A of 16 or more, 'numerically greater reductions in the primary efficacy variable were observed for AZD7268 versus placebo'. 17 US centres, 2:2:1 randomisation, first subject 16 November 2009, last visit 15 April 2010; 'Publications: None'. DATE: the document is dated 21 September 2010, but the posted PDF's metadata show it was created 25 October 2010 and last modified 11 January 2012, the day the results were first submitted to ClinicalTrials.gov (resultsFirstSubmitDate 2012-01-11; posted 2012-04-10). The file therefore cannot have been public before 11 January 2012. Its posting date is not established: the Internet Archive's earliest capture of the sponsor's study page is 2023-06-04 and of the file 2024-03-04. Either way the year is 2012, so efficacy 5 and efficacy 2 keep year 2012 and registry_date 2012-04-10. FIX efficacy 5: quote -> the first RESULT sentence above (26 words); keep src and source_tier 3 on the registry record, which outranks a sponsor document for the same trial, or cite the synopsis as the quote's source if rule question 6 admits it; confidence_note 'no paper and no press release found' is wrong: a sponsor synopsis and McCann 2015 exist; note may add that the bar was p < 0.20 and that the PK-compliant set gave the same result. Status: the synopsis confirms both that AZD7268 did not separate and that escitalopram did not either, which is rule question 1 (contra or unsettled); it does not settle it."
+  },
+  {
+   "lead": "McCann 2015 (doi 10.1097/JCP.0000000000000372, PMID 26244381, PMC4553101): PK nonadherence in NCT01020799",
+   "outcome": "fix",
+   "detail": "Full text read (PubMed Central). It reports drug levels only, no efficacy result, so it is a peer-reviewed source for the trial's adherence, not for its outcome. Table 1, MDD, AZD7268, NCT01020799, 91 subjects on active treatment: any PK sample below the limit of quantification 28.6%; more than half below (the paper's definition of nonadherent) 16.5%; all below 12.1%; nonadherence by pill count 2.9%; limit of quantification 0.5 ng/mL. The paper: 'the PK assay for each drug was sufficiently sensitive to capture trough plasma levels during Phase I studies with observed dosing; therefore, it is likely that BLQ samples reflected nonadherence rather than poor absorption or rapid elimination.' So about 5 in 6 AZD7268 patients had drug in most samples, and the synopsis shows the PK-compliant set was null as well. DATE: print October 2015 (J Clin Psychopharmacol 35(5):566-73); Crossref deposit 2015-08-05; PubMed gives no electronic date; year 2015. It changes no status and no year. FIX: efficacy 5 confidence_note (the trial is not unpublished as to PK; cite McCann for the 16.5%), and patient_trials NCT01020799 may carry doi 10.1097/JCP.0000000000000372 with the quote above. Dose: it gives no plasma concentration and no animal exposure target exists for AZD7268, so nothing to score in dose; the draft's 'Nothing on dose is public for AZD7268' should read that only adherence PK is public."
+  },
+  {
+   "lead": "AZD7268 safety in patients (synopsis and registry)",
+   "outcome": "none",
+   "detail": "Synopsis: 'There were no deaths or non-fatal SAEs in the study.' and 'Overall, AZD7268 was generally safe and well tolerated.' Adverse events 54.2% AZD7268, 50.5% placebo, 72.0% escitalopram; withdrawals for adverse events 4.2%, 3.0%, 4.0%; most frequent drug-related events on AZD7268 were dry mouth 13.5%, fatigue 5.2%, dizziness 4.2%; no seizure is mentioned. Registry: serious events 0/96, 0/99, 0/50. No animal safety data are public for AZD7268, so no safety track can be opened for it; the draft's safety 2 confidence note already carries the 96-patient figure and can cite the synopsis."
+  },
+  {
+   "lead": "Safety 2 (azd2327-animal-seizure, 2016 same): same or retro? Hudzik 2011 and 2014 full texts",
+   "outcome": "fix",
+   "detail": "Hudzik 2011 full text read (archived publisher PDF of J Pharmacol Exp Ther 338:195-204; online 28 March 2011, print July 2011). The animal seizure signal for AZD2327 was public in it, before any patient safety result (registry 2012-11-08; the Phase 1 convulsion only in Richards 2016). So safety 2 is NOT a retrodiction: retrodiction false and status same stand on this point (rule question 3, whether Phase 1 events and a held ceiling score in safety or dose, is separate and still open). What the paper shows: (1) rats, pentylenetetrazole threshold after oral AZD2327: 'AZD2327 caused a dose-dependent decrease of the threshold to PTZ-induced seizures', significant at 5.6 and 15.6 mg/kg (the PDF text breaks 'PTZ-induced' across a line); (2) rats, drug alone: 'no signs of convulsions were observed when AZD2327 was administered alone', tested 'up to doses that are >150-fold over its \"therapeutic\" doses'; (3) other species: 'Although direct convulsion has not been noted in rats with AZD2327, it is interesting to note that it can be noted in other species, such as mice, dogs, and squirrel monkeys (T. Hudzik, unpublished observations; C. A. Paronis, personal communication).' (4) 'AZD2327 does have proconvulsant effects (as measured by decreases in PTZ seizure thresholds) after doses that are severalfold over those indicative of anxiolytic or antidepressant activity.' It adds that the seizure safety pharmacology 'will be reviewed in a separate article' (manuscript in preparation). FIX safety 1 and 2: model 'Animals dosed with AZD2327 (seizures; species not stated)' -> rats (lowered pentylenetetrazole threshold, no convulsion from the drug alone) and mice, dogs and squirrel monkeys (convulsions, cited as unpublished observations); safety 1 src -> https://doi.org/10.1124/jpet.111.179432 with one of the quotes above, epub_year 2011, print_year 2011; safety 2 model_src -> https://doi.org/10.1124/jpet.111.179432, model_src_tier 1; both confidence notes drop 'full texts were not read ... unverified' for Hudzik 2011. The direct convulsions rest on unpublished observations, which rule 2 scores at low confidence; the rat threshold data are shown. Hudzik 2014 (Pharmacol Biochem Behav 124:48-57, online 22 May 2014): full text still unread (publisher 403, no open copy, no archive copy reached); its abstract and MeSH terms name no seizure finding. It no longer matters for the retro question, since the 2011 paper already predates the patient results."
+  },
+  {
+   "lead": "Dose 1 (azd2327-nonclinical-dose-basis): unpublished or no_prediction",
+   "outcome": "fix",
+   "detail": "Hudzik 2011 full text gives every dose in mg/kg and no plasma concentration, exposure or human dose (no 'ng/ml', 'exposure' or 'plasma concentration' anywhere in the text), and defers safety pharmacology to a separate report. The 15 ng/ml ceiling in Richards 2016 is therefore in no public animal source. The only margin a public model states is in dose multiples in rats (proconvulsant 'severalfold' above active doses; no convulsion at more than 150-fold). This supports the checker's remark that untested_reason no_prediction fits the public record as well as unpublished; the adjudicator's call."
+  },
+  {
+   "lead": "Guo 2015 PBPK model of AZD2327 and its metabolite (doi 10.1002/bdd.1962, PMID 26081137)",
+   "outcome": "none",
+   "detail": "Not added; see considered_not_added. Abstract only (online 27 July 2015, print November 2015). Rule question 5 is open."
+  },
+  {
+   "lead": "Hypotension in patients on AZD2327 with no animal safety-pharmacology track",
+   "outcome": "added",
+   "detail": "azd2327-safety-pharmacology, safety, one opener (2009 untested, unpublished). Registry NCT00759395: serious hypotension 1/13 vs 0/9; non-serious hypotension 1/13 vs 2/9; dizziness 7/13 vs 3/9. The draft's safety 2 note can mention the event."
+  },
+  {
+   "lead": "Rat BDNF set beside patient plasma BDNF in Richards 2016",
+   "outcome": "added",
+   "detail": "rat-bdnf-brain-plasma, engagement, one entry (2016 untested, no_prediction); the other call under rule question 4 is same (downstream)."
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/asthma-anti-il5-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Mauser 1995 (PMID 7633694) resolves; quote verbatim in abstract. TRFK-5 proxy opener is allowed; mepolizumab's own Ascaris-monkey data (Hart 2001) came after Leckie 2000."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Leckie 2000 (PMID 11191542) resolves; quote verbatim. Blood and sputum eosinophils fell; pairing and downstream tier correct. No earlier congress abstract searched."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zia-Amirhosseini 1999 (PMID 10565825, no DOI) resolves; quote verbatim. Opener for mepolizumab's own monkey pharmacodynamics."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Leckie quote verbatim; 0.25 to 0.04 x10^9/L is a between-group 84%, as the draft says. Monkey figure quoted is s.c., patients were i.v."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Egan 1995 (PMID 7613159) resolves; quote verbatim. Abstract names only 'allergic animal models'; Egan 1999 and FDA PharmR 761033 confirm the Ascaris monkey (0.1-0.3 mg/kg i.v.)."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kips 2003 (PMID 12649124, epub 2003-03-20) resolves; quote verbatim. Model (1995) predates any anti-IL-5 patient result, so not a retrodiction."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Abstract states an IC50 and 'the possibility of an infrequent dosing regimen'; no human exposure target or margin."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle (ClinPharmR, study MEA114092). Same review gives a second human IC50, 226 ng/mL (DREAM), 6x below the monkey's. Record registry_date 2015-12-10 (NCT01366521). Whether an IC50 is a stated target is a rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Egan 1995/1999 state duration, not a human target; untested/no_prediction holds for this track. The 2016 toxicology margin and the failed 110 mg s.c. regimen have no dose entry (see missing)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Mauser quote verbatim; TRFK-5 at 0.3 mg/kg i.v. prevented the rise in airway reactivity to histamine after Ascaris."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Leckie quote verbatim; same readout as the monkey (histamine reactivity after allergen). Abstract names no primary endpoint; Leckie is itself an allergen-challenge study (rule question)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Flood-Page 2007 (PMID 17872493, epub 2007-09-13) resolves; quote verbatim. comparison_stated true rests on a rationale sentence, the same footing the draft calls a pairing in efficacy entry 9."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Egan 1995 quote verbatim. Reslizumab's own hyper-responsiveness result is guinea pig (Egan 1999); in monkeys it was tested on eosinophilia only, so two systems share this model_id."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Castro 2011 (PMID 21852542, epub 2011-08-18) quote verbatim; ACQ primary P=0.054, so contra by rule. Registry posting 2016-04-26 confirmed. Add Corren 2016 (unselected, FEV1 primary missed) to patient_trials."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Foster 1996 (PMID 8551223) resolves; quote verbatim."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Leckie interpretation sentence verbatim. Pairing; abstract does not name the mouse. Corry 1996, same journal issue, is a mouse model that predicted the null and has no track."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Opener for a human_challenge track; the same study is the patient side of the animal tracks (rule question)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim; challenge null, trial null. The abstract's rationale cites the challenge study exactly as it cites the animal models, so comparison_stated should match efficacy entry 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2007,
+   "rule": "CHECKER_BRIEF 3, first bullet: same/contra from a pairing whose trial source attributes the result to conditions the model never tested should be untested, so the entry does not move the track",
+   "note": "Haldar 2009 quote verbatim, but it credits the benefit to refractory eosinophilic patients and exacerbations, neither tested in the mild-asthma challenge; on the challenge's own readout, hyper-responsiveness, Haldar was again null. Track stays same.",
+   "adjudicated_status": "drop",
+   "adjudication_note": "CHECKER_BRIEF 3, first bullet: Haldar credits the benefit to refractory eosinophilic patients and exacerbations, which the challenge never tested, so the pairing is inadmissible. Track already same from 2007; untested after it is no status change. Drop."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim; the 1999 abstract makes no safety statement, so opener only."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF retrodiction (dose and safety: the same drug's own earlier patient result) and rule 6 dating",
+   "note": "Haldar and Hart 2001 quotes verbatim. Not settled: Hart 2001 postdates Leckie 2000, so the entry is retro if Leckie's full text reports tolerability; Flood-Page 2007 (safety study, n=362) may date it 2007. Full texts not reachable."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle (PharmR 761033, mouse paragraph; the monkey paragraph repeats it). Not checked whether the December 2015 advisory committee briefing made the toxicology public a year earlier."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Retrodiction by date holds (Kips 2003 reports adverse events). Label confirms anaphylaxis 0.3% boxed warning; alpha-gal is in the ODMemo and CrossR, not SumR. comparison_stated true is doubtful: the review compares NOAEL with dose, not with patients."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Corry 1996 (PMID 8551213) resolves; quote verbatim. Opener holds. Fix `population`: it reads Ascaris-sensitive cynomolgus monkeys (TRFK-5), copied from the monkey track; the animals are ovalbumin-immunised BALB/c mice given a rodent anti-IL-5 antibody.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Leckie 2000 (PMID 11191542) quote verbatim; sputum eosinophils 12.2% vs 0.9%. Mouse 1996 predates it, so prospective `same` holds. An ATS 1999 abstract of this trial (AJRCCM 159:A624) may date it 1999; not verified.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Egan 1999 (PMID 10514907) quote verbatim; FDA PharmR 761033 confirms the guinea-pig studies were filed. System is older: TRFK-5 in ovalbumin guinea pigs, PMID 1626810 (1992) and 7504892 (1993); model_first_use_year should be 1992 with a proxy opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kips 2003 (PMID 12649124, epub 2003-03-20) quote verbatim. Not a retrodiction: the guinea-pig anti-IL-5 result was public in 1992-93 (TRFK-5) and with reslizumab in September 1999, both before Leckie 2000. Blood against lung eosinophils; downstream tier correct.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Egan 1999 quote verbatim; abstract gives active i.p. doses and no human exposure, regimen or margin. Bernstein 2020 says higher exposures are required, but no model stated a target, so untested/no_prediction holds by the dose table.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle (PharmR 761033, mouse paragraph; monkey paragraph repeats the margin). Opener mirrors safety entry 3. Not checked whether the December 2015 advisory committee briefing made the margin public a year earlier.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in bundle. Retrodiction holds: reslizumab patients were dosed at 3 mg/kg (Castro 2011, epub 2011-08-18) before the margin was public. comparison_stated true is doubtful: the review sets NOAEL against the proposed dose, not against patient results.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Corry 1996 quote verbatim; abstract ends 'No role for IL-5 or eosinophils could be demonstrated.' Opener for a null prediction with a rodent antibody, product_in_model false; holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Leckie quote verbatim; late asthmatic response and histamine hyper-responsiveness unchanged, as the mouse's acetylcholine response was. Pairing; prospective (1996 before 2000). The abstract names no primary endpoint, already a rule question for this trial.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2000,
+   "rule": "CHECKER_BRIEF 3, first bullet: same/contra from a pairing whose trial source attributes the result to conditions the model never tested should be untested, so the entry does not move the track",
+   "note": "Haldar 2009 (PMID 19264686) quote verbatim, but the benefit is exacerbations in refractory eosinophilic asthma, never tested in the mouse; on the mouse's own readout, airway hyperresponsiveness, Haldar found no difference. Track stays same, as ruled for efficacy 10.",
+   "adjudicated_status": "drop",
+   "adjudication_note": "CHECKER_BRIEF 3, first bullet: the mouse never tested exacerbations or refractory eosinophilic patients; on its own readout, hyperresponsiveness, Haldar was null. Inadmissible pairing; track already same from 2000, so no status change. Drop.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Egan 1999 quote verbatim; FDA PharmR 761033 gives dose-dependent inhibition of airway hyper-reactivity, complete at 30 mg/kg. Same system showed it with TRFK-5 in 1993 (PMID 7504892); model_first_use_year should predate 1999. Prospective either way.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Castro 2011 (PMID 21852542, epub 2011-08-18) quote verbatim; ACQ primary P=0.054, so contra, as efficacy 5 for the same trial. The judgement's 'same from 2015' is not open: a failed track stays failed without patient_signal_reversed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Egan 1999 quote verbatim. Opener for the subcutaneous track; guinea pigs were dosed i.p. and `route` codes the patients' route, so sc is correct. model_first_use_year note as efficacy 14.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bernstein 2020 (PMID 32066536, epub 2020-02-14) quotes verbatim. Year 2018 confirmed: Globes 2018-01-22 reports Teva's release that study 1 missed its primary. No model stated an exposure target, so efficacy contra and dose untested per the dose table.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Corren 2016, Chest, doi 10.1016/j.chest.2016.03.018 (NCT01508936, epub 2016-03-25, registry results 2016-06-27): the only reslizumab trial in patients unselected for eosinophils; FEV1 primary not met in the overall population. Absent from the draft although the tile population is Unselected.",
+  "Subcutaneous reslizumab 110 mg: both phase 3 trials missed their primaries (NCT02452190 exacerbations RR 0.79, p=0.19; NCT02501629 steroid sparing). Teva top-line release January 2018 (Globes 2018-01-22, https://en.globes.co.il/en/article-teva-asthma-drug-phase-iii-trial-misses-target-1001220635); Bernstein 2020, doi 10.1016/S2213-2600(19)30372-8; registry results 2019-02-06. A reslizumab x sc track is missing in efficacy, and the authors' 'higher exposures are required' bears on dose.",
+  "Corry 1996, J Exp Med, doi 10.1084/jem.183.1.109: BALB/c ovalbumin mouse in which anti-IL-5 antibody cut eosinophils below 1% with no effect on airway hyperreactivity. A model system whose prediction matched Leckie 2000 and has no track.",
+  "Hart 2001, doi 10.1067/mai.2001.116576, and FDA PharmR BLA 125526: mepolizumab itself in Ascaris-sensitive monkeys cut airway eosinophils and had no effect on the bronchoconstrictor response. Public after Leckie 2000, so a retrodiction with product_in_model true; the draft mentions it only in a judgement.",
+  "Egan 1999, doi 10.1055/s-0031-1300502: allergic guinea pig, the only system in which reslizumab itself inhibited airway hyperresponsiveness. Folded into the monkey model_id rather than given its own track.",
+  "Flood-Page 2003, doi 10.1164/rccm.200208-789OC (epub 2002-10-17): bronchial-biopsy eosinophils fell a median 55% on mepolizumab against 100% in blood, with hyperresponsiveness, FEV1 and peak flow unchanged. No engagement entry records the partial tissue depletion.",
+  "Reslizumab toxicology margin (NOAEL 25 mg/kg, 3-fold AUC, FDA PharmR 761033) has no dose entry, while mepolizumab's margin is scored in dose with margin_stated true.",
+  "Hart 2001 (doi 10.1067/mai.2001.116576, PMID 11496242, first public 2001-08-10), [CHECKER_BRIEF / models] ruling on whether it belongs: it is the draft's own system (cyno-ascaris-asthma) run with the member drug, so it belongs on the existing mepolizumab x iv track under the same model_id, never on a new one, and it is a retrodiction (public after Leckie 2000; the target-level rule governs efficacy and engagement). Scored on its own it would be efficacy `retro` with source_calls_it partial, retrodiction true, product_in_model true, comparison_stated false, year 2001: its null (\"However, mepolizumab did not affect acute bronchoconstrictive responses to inhaled A suum.\") reproduces Leckie's null on airway function, but on acute bronchoconstriction, not the late response or histamine hyper-responsiveness the patients were measured on; in engagement it would be `retro` (blood and airway eosinophils fell). It must not be a dated entry, though. An entry is a change of status on its track, and this track's efficacy status is contra from 2000 on the TRFK-5 prediction of benefit; a failed model stays failed unless a source shows the patient signal attenuated (patient_signal_reversed), which Hart 2001 does not, so a retro entry would wrongly replace the contra. In engagement the track is already a prospective `same` from 2000, which a retro entry would demote. The lint is right to refuse it. It belongs in the judgement of the 2000 efficacy contra entry (and the 2000 engagement entry), where the draft already mentions it; the track stays contra. Not checked: whether a congress abstract made the monkey data public before December 2000, which would make it prospective and reopen how the 2000 entry is scored.",
+  "Guinea-pig system, earlier first use [CHECKER_BRIEF / models]: the ovalbumin-sensitised guinea pig was run with the proxy antibody TRFK-5 before reslizumab. Gulbenkian 1992, doi 10.1164/ajrccm/146.1.263 (PMID 1626810): lung and lavage eosinophilia prevented. Mauser 1993, doi 10.1164/ajrccm/148.6_Pt_1.1623 (PMID 7504892): 30 mg/kg blocked the rise in airway responsiveness as well as eosinophilia, 10 mg/kg blocked eosinophilia only. guinea-pig-ova-allergic carries model_first_use_year 1999 and has no proxy opener; rule 6 opens each cell at the system's first use, proxy allowed (1992 engagement, 1993 efficacy). No status changes."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "The tile gives no population and the draft sets it Unselected, yet Haldar 2009, Castro 2011 and every pivotal trial selected eosinophilic patients. Do biomarker-selected trials score an unselected context, or do only Leckie 2000, Flood-Page 2007 and Corren 2016 count, with the selected trials a separate context?",
+  "Leckie 2000 is used both as the patient result that contradicts the animal tracks and as the opener of a human-challenge model track. Can one study be both, and is an allergen-challenge study with no stated primary an efficacy trial?",
+  "A model that predicted no benefit (allergen challenge) is followed by a positive trial in patients and on an endpoint it never tested (Haldar 2009). Checker rule 3 reads as untested; the draft scored contra. Which holds for a null prediction?",
+  "Is a model-stated IC50 plus 'possibility of an infrequent dosing regimen' a dose target? If so, which human value is compared when the FDA review gives two (1.26 ug/mL and 226 ng/mL)?",
+  "Is a toxicology margin scored in dose, in safety, or in both? The draft scores mepolizumab's in both cells and reslizumab's in safety only.",
+  "When a track opened on a proxy antibody is already contra, and the member drug's own run in the same system becomes public later (Hart 2001), is that a retro entry on the same track or left out?"
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/breast-cancer-anti-pdcd1-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in bundled FDA review text. Opener stands; but the cell assays were public at SITC Nov 2017 (abstract P336), so 'unpublished' holds only until 2017."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2017,
+   "rule": "Dating (evidence rule 6): year is the earliest public date, congress abstract included; a pairing dates to the later side.",
+   "note": "Stays retro (Brahmer 2010 DOI resolves; nivolumab occupancy predates). Year is late: cell assays (SITC 2017 P336) and patient T-cell receptor occupancy (P249) were both public Nov 2017; Lakhani 2024 read, cites both.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Model section: engagement is a claim about the target, and nivolumab occupancy (2010) predates the assays, so retro stands. Rule 6: both sides were public at SITC, Nov 2017, so the year is 2017."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Naing 2020 full text read (PMC7073791): quote verbatim; no receptor occupancy or blood cytokine readout in patients. Registry results date 2021-09-29 confirmed."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in FDA review. The review's 13-week study is T18-02-10; the 2017 poster shows an earlier 10/40/150 mg/kg study (NOAEL 150 mg/kg). Same system, so the 2016 proxy opener stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "Dose retrodiction needs the same drug's own patient result public earlier than the model (model section); dating rule 6. Same reasoning the draft applies to spartalizumab.",
+   "note": "Monkey data (P336: well tolerated at all doses, NOAEL 150 mg/kg) and patient result (P249: no DLTs, 10 mg/kg Q2W reached, no MTD) became public together at SITC, Nov 2017. Not a retrodiction; same, 2017.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Model section: a dose retrodiction needs the same drug's own patient result public earlier. Posters P336 (NOAEL 150 mg/kg) and P249 (no DLT, no MTD) were read; both SITC, Nov 2017. Same, 2017. RULE QUESTION 1 stays open."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Naing 2020 full text: quote verbatim; no mouse PD-1 binding confirmed. Proxy opener at the 2015 trial start stands."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dose retrodiction: the same drug's own earlier patient result makes it one.",
+   "note": "Quote verbatim; 0 DLTs confirmed in paper and registry. Phase 1 was at ASCO 2016 (abstract 3060, doi 10.1200/JCO.2016.34.15_suppl.3060, Naing ref 15); text unreadable. If it reported tolerability, monkey data (first public 2020) post-date it: retro."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Crossref abstract of Mostafa 2018: quote verbatim, EMT6 with anti-PD-1, published 2018-06-15. IRENE start 2020-07-13 confirmed on the registry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "SABCS 2024 abstract read in full: 1 of 14, bar of 2 missed, stopped at stage 1; quote verbatim. Registry: spartalizumab TNBC ORR 0.0 (0-7.2) n=40; NCT03499899 5.0/32.4/17.6 confirmed. Eligibility was PD-L1 positive or negative, so 'biomarker_selected' is doubtful."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review: no mortalities; minimal to mild mononuclear infiltrates in adrenal, thyroid, trachea and uterus confirmed in the general toxicology table."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; abstract names no immune event. Judgement's date premise is wrong (monkey data public 2017, not 2023) but prospectivity holds. No earlier Bria-IMT plus retifanlimab safety sentence could be verified; NCT03328026 has no posted results."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AE table read (NCT02404441, TNBC n=40, posted 2021-09-29): serious 18/40, 4 deaths, autoimmune hepatitis 1, hypothyroidism 3, hyperthyroidism 1, rash 3; all-cause, unattributed, no comparator. No sentence to quote, so untested stands; see rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Segu\u00ed 2025 full text read (PMC12514499): quote verbatim; patients were picked on PD1 mRNA before treatment. 2021 opener stands (trial start; ESMO 2021 design abstract 1025TiP). Par\u00e9 2018 record confirms first use.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text: breast n = 9 of 56; the ten responders are listed by tumour type, none breast, so 0 of 9 is derived but sound. Year may be late: ESMO 2023 abstract 1056P (doi:10.1016/j.annonc.2023.09.2195) reported this cohort; its text was not readable. Adjudication: 1056P was tried again (publisher 403; Crossref, Semantic Scholar and OpenAlex hold no abstract text), so the year stays 2025.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Garrido-Castro 2025 full text read (PMC11865738): quote verbatim in Methods. Opener at the trial start stands. population_group is unselected here and stage_or_line on entry 6 of the same track.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Efficacy is scored on the trial's primary endpoint; a secondary endpoint counts only as a pre-specified proof-of-concept gate (CHECKER_BRIEF 3). An inconclusive patient result is untested, unsettled (evidence rule 5).",
+   "note": "Numbers verbatim (3.12 vs 2.04 months, p=0.88), but primary aim was the tolerated dose and the paper calls its correlative analyses exploratory: 24 patients, two responders. Same analysis as PD-L1 entry 7, which the draft leaves unsettled.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy rule: the primary endpoint governs, a secondary only as a pre-specified gate. This is an exploratory analysis of a dose-finding trial (24 patients, p=0.88): untested, unsettled (rule 5), as entry 7. RULE QUESTION 7 stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (9.95 vs 1.81 months, p=0.22); 11 of 24 PD-L1 positive confirmed; one responder positive, one negative. Exploratory analysis of a dose-finding trial, so untested, unsettled is right. 2015 opener not re-checked.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Trial quote verbatim; Deng 2018 (PMC5809273) read: palbociclib or trilaciclib with anti-PD-1 in MC38 and CT26, and it is in the trial's reference list. Primary aim was dose, so efficacy stays untested. Not a retrodiction: first abemaciclib with pembrolizumab breast data came at SABCS, Dec 2017.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Retifanlimab's cell assays, monkey toxicology and first patient data were public in Nov 2017, not 2023: SITC 2017 abstracts P336 (La Motte-Mohs, preclinical) and P249 (Lakhani, phase 1), J Immunother Cancer 2017;5(Suppl 2):87; posters at https://macrogenics.com/wp-content/wbuploads/wb_publications/SITC-2017-MGA012-PD-1-Preclinical-Characterization.pdf and https://macrogenics.com/wp-content/wbuploads/wb_publications/SITC-2017-MGA012-PD-1-Ph.-1-Study-of-Safety-Tolerability-and-PK.pdf. Both are references 10 and 11 of Lakhani 2024 (doi:10.1016/j.esmoop.2024.102254, PMC11076959, epub 2024-02-21).",
+  "A model with no track: cynomolgus monkey receptor occupancy for retifanlimab (full occupancy at doses of 10 mg/kg and above, poster P336; restated in Lakhani 2024) against full PD-1 occupancy on patients' circulating T cells (poster P249; FDA review; Lakhani 2024). An animal, direct-readout engagement track, public on both sides in 2017, a retrodiction against nivolumab occupancy (Brahmer 2010).",
+  "Spartalizumab phase 1 was first reported at ASCO 2016 (abstract 3060, doi:10.1200/JCO.2016.34.15_suppl.3060, published 2016-05-20; reference 15 of Naing 2020). Abstract text could not be read (no abstract in Crossref; the ASCO page returned no content). It bears on the retrodiction flag of dose entry 4 and of any spartalizumab safety comparison.",
+  "NCT02404441 adverse-event table for the triple-negative cohort on spartalizumab 400 mg every 4 weeks (tier 3, posted 2021-09-29) is unused in safety: serious events 18/40, 4 on-treatment deaths, autoimmune hepatitis 1 (serious), hypothyroidism 3, hyperthyroidism 1, rash 3, AST increased 8, ALT increased 5. NCT03499899 (LAG525 plus spartalizumab, n=19): serious events 6/19.",
+  "Lakhani 2024 (full text read): no dose-limiting toxicity in escalation, maximum tolerated dose not reached; immune-related events in 30% of tumour-specific cohorts (hypothyroidism, hyperthyroidism, colitis, nephritis), which bears on the monkey thyroid infiltrate; one partial response in a breast cancer patient in the 500 mg every-4-weeks cohort. Mixed cohort, so not this disease's data.",
+  "Not verified: Carey 2021 poster (doi:10.1016/j.annonc.2021.08.558 resolves to the right title; Crossref has no abstract; registry figures for NCT03499899 were checked instead). SV-BR-1-GM plus retifanlimab (NCT03328026): completed, no results posted; SABCS 2022 abstract (doi:10.1158/1538-7445.sabcs22-p3-07-12) says the regimen was well tolerated but its text does not name retifanlimab; SABCS 2024 P1-01-17 names retifanlimab and reports no safety. NCT03294694 (spartalizumab with ribociclib) is terminated for 'Safety Implications' with no results posted. Web search ran out before press releases and SEC filings could be searched.",
+  "Models check: SOLTI-1904 ACROPOLI cohort 1 was reported at ESMO 2023 (abstract 1056P, Ann Oncol 2023;34 suppl 2, doi:10.1016/j.annonc.2023.09.2195, registered 2023-10-20), two years before Segu\u00ed 2025, with a companion lymphocyte and gene-expression abstract (2246P, doi:10.1016/j.annonc.2023.09.1274). Neither abstract's text could be read (publisher returned 403; web search, PubMed and Europe PMC were unavailable), so whether the breast patients' responses were public in 2023 is unknown. It bears on the year of efficacy entry 4.",
+  "Models check: an earlier congress report of the ribociclib with spartalizumab trial (NCT03294694) was looked for in Crossref by title and not found; web search was unavailable, so the 2025 year on efficacy entry 6 is not confirmed as the earliest."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose and safety: when a drug's model data and its own first patient result become public at the same congress (two abstracts in one supplement, or one paper), is the pairing `same`, as the draft scores spartalizumab, or `retro`? And does a sponsor-hosted congress poster count as the public date when only the poster, not the abstract text, was read?",
+  "`margin_stated`: must a model source have stated the margin publicly before the trial result, or is a margin from a study run before the trial and first shown alongside the result enough (retifanlimab NOAEL 150 mg/kg, public Nov 2017 with the phase 1 data)?",
+  "Efficacy: a combination model first public (EMT6 with reovirus and anti-PD-1, 2018) after PD-1 antibodies outside the member list had patient results in breast cancer. Is the track a retrodiction on the target, needing a retro or contra entry for its anti-PD-1 arm, or is it prospective because no patient result for the combination existed?",
+  "Safety: monkey toxicology of the member drug alone scored against a trial where it was given with another active drug (pelareorep). Is that a model 'never run under the regimen' (untested), or does the combination rule written for efficacy carry over to safety?",
+  "Safety: can a registry adverse-event table row, all-cause and from a single arm, serve as the `quote` that sets a status, or does the rule that a status needs a quoted sentence leave it untested?",
+  "Models check: efficacy entry 4 scores a basket trial for one disease on a figure the drafter derived (0 of 9 breast patients, from the count by tumour type and the list of responders) rather than one the paper prints, in a trial with no formal test that reached 17.9% overall against 55% expected. Is a derived subset of nine patients an admissible comparison, or is it unsettled?",
+  "Models check: for a patient-level marker (PD1 mRNA, PD-L1, stromal lymphocytes) read in a trial whose primary endpoint is not response by marker, which endpoint governs? Entries 6 and 7 rest on the same exploratory analysis of one phase 1 trial and were drafted contra and untested."
+ ]
+}

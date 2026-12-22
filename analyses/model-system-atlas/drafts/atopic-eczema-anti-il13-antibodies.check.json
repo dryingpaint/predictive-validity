@@ -1,0 +1,272 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/atopic-eczema-anti-il13-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in FDA review 761306 after an OCR-garbled clause. EMA EPAR (first published 2023-11-20) states the same STAT6 result. 2004 is a proxy from study number 04193; not checkable."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "May 2012 abstract (PMID 21895629) carries the quote. Paper first online Sept 2011 (Crossref deposit 2011-09-06, PubMed 2011-09-08), not 2005; 2005 opener is a proxy, as the draft says."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "CHECKER_BRIEF step 3: for engagement and efficacy a model first public after a patient result on the same target (member or not) is a retrodiction; a retrodiction that reproduced the human data is `retro`, never `same`",
+   "note": "Label quote verbatim. Dates verified: Corren NEJM epub 2011-08-03 (FEV1 primary met), May 2012 online 2011-09. Model first public after a patient result on IL-13, so retro by the letter; `same` stands only if run date governs.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (engagement): the cell IgE and chemokine results were first public Sept 2011, after a same-target patient result (Corren, Aug 2011); first-public date governs, and one that reproduced patients is retro, never same."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2023,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest date the comparison was public; a paired comparison's year is the later of its two sides",
+   "note": "Label quote verbatim. EMA EPAR (first published 2023-11-20) gives both STAT6 inhibition and serum CCL13, CCL18, periostin falls in eczema patients (TREBLE); Okragly 2023 (PMID 37310643) publishes the STAT6 assay. Year 2023. Status hinges on rule question 1.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (engagement): lebrikizumab's STAT6 result was first public in 2023 (Okragly; EPAR), after TREBLE (2016) and Corren (2011); it reproduced the patient falls, so retro, never same. Rule 6: year 2023."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and study numbers REP-HND-2019-02 to -04 found in FDA review 761180. The same keratinocyte and fibroblast studies are described in the EMA EPAR, first published 2021-06-22."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2021,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest date the comparison was public; a paired comparison's year is the later of its two sides",
+   "note": "Label quote verbatim; retro is right. The EMA EPAR (first published 2021-06-22) made the skin-cell studies public and reports serum CCL17 and periostin falls, so both sides were public in 2021, not 2022.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Status not in dispute: retro stands. Evidence rule 6: the Adtralza EPAR (2021-06-22) made both the skin-cell studies and the patient falls public, so year 2021."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NOAEL sentence found verbatim in FDA review 761306. EMA EPAR 2023 agrees (25 mg/kg weekly, well tolerated, no adverse findings)."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NOAEL sentence found verbatim in FDA review 761180; 18 times AUC multiple follows it. Year 2005 is a proxy."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_year": 2021,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest date the comparison was public; a paired comparison's year is the later of its two sides",
+   "note": "Quote found; source hyphenates 'safety- related' at a line break. EMA EPAR (first published 2021-06-22) already states the top monkey dose was a no-effect level and well tolerated, so year is 2021. margin_stated hinges on rule question 5.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status not in dispute: same stands. Evidence rule 6: the Adtralza EPAR (2021-06-22) states the monkey no-effect level, so year 2021. Open rule question: is filed toxicology first public after the drug's own patient results a retrodiction?"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2023,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest date the comparison was public; a paired comparison's year is the later of its two sides",
+   "note": "NEJM abstract quote verbatim; epub 2023-03-15. EMA EPAR (first published 2023-11-20) states 25 mg/kg weekly was well tolerated without adverse findings, so the monkey side was public in 2023, not 2024.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status not in dispute: same stands. Evidence rule 6: the Ebglyss EPAR (2023-11-20) states the monkey result, so year 2023. Open rule question: is filed toxicology first public after the drug's own patient results a retrodiction?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zheng abstract (PMID 18830273) carries the quote; epub 2008-10-02, print March 2009. No antibody dosed, so untested is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2016,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest date the comparison was public; a paired comparison's year is the later of its two sides",
+   "note": "Quote, EASI -4.94 P=.01 and registry date 2017-06-07 verified. Earlier class result: lebrikizumab TREBLE, primary EASI-50 met at 125 mg Q4W, presented EADV 2016-10-01 (Simpson 2018). Tralokinumab poster AAD March 2017. Reliance on this mouse unverified.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status not in dispute: same stands. Evidence rule 6: the class's first eczema efficacy result was TREBLE at EADV, 2016-10-01, so year 2016. Open rule question: is an undosed target-overexpression mouse a scoreable efficacy system?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Paternoster abstract (PMID 22197932) carries the clause; epub 2011-12-25. Lead SNP is in KIF3A with no direction for IL-13, so no_prediction holds."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sentence found verbatim in FDA review 761306, directly after the NOAEL sentence."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sentence found verbatim in FDA review 761180."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2021,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest date the comparison was public; a paired comparison's year is the later of its two sides",
+   "note": "Trial quote is the abstract's conclusion. EMA EPAR (first published 2021-06-22) states no tralokinumab-related toxicity in monkeys, so year is 2021. EPAR adds that naive monkeys have very low IL-13. Conjunctivitis call hinges on rule question 4.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status not in dispute: same, partial stands; healthy monkeys predicted nothing for an eczema-population harm. Rule 6: EPAR 2021-06-22, so year 2021. Open rule question: is filed toxicology first public after the drug's own patient results a retrodiction?"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2023,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest date the comparison was public; a paired comparison's year is the later of its two sides",
+   "note": "NEJM quote verbatim. EMA EPAR (first published 2023-11-20) itself sets monkeys beside patients: no ocular effects in healthy monkeys, which lacked the eczema predisposition; conjunctivitis 8.5% in patients. Year 2023; a stated comparison at tier 2.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status not in dispute: same, partial stands; healthy monkeys predicted nothing for an eczema-population harm. Rule 6: EPAR 2023-11-20, so year 2023. Open rule question: is filed toxicology first public after the drug's own patient results a retrodiction?"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in FDA review 761180 text (study CAT354Rp034). Opener with a proxy year; no patient comparison in the review. untested_reason sits on an entry that is not the track's latest; harmless.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both sides read in the Adtralza EPAR (pdftotext): patient IgE lower than placebo at week 12; monkey IgE suppressed only in high-baseline animals, IV. Monkey result public after Corren 2011, so retro; year 2021 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in the Ebglyss EPAR. The 9-month monkey study existed with no reported PD readout until IgE was measured in stored sera; untested opener at the draft's 2004 proxy stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF rule 5: `unsettled` when patients were measured but the result is inconclusive; patients of the tile's own disease decide, and a cohort mostly from another disease is not this disease's data. A retrodiction is `retro` only when it reproduced the patient result.",
+   "note": "Quote verbatim, but it pools asthma phase 3 (KGAN, KGAO). In eczema patients (KGAG) the EPAR says IgE 'decreased similarly in lebrikizumab- and placebo-treated patients' and that translation to AD 'cannot be confirmed'. Propose untested, unsettled; within_2x rests on uncontrolled falls.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5, unsettled: retro needs the patient result reproduced. In eczema patients (KGAG) IgE fell as on placebo, and the quoted fall pools asthma trials, so the eczema result is inconclusive, not a failure to reproduce."
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed abstract of PMID 37310643 (full text not opened). Paper compares antibodies with each other, not with patients; opener at publication year 2023 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Patient quote verbatim in the Ebglyss EPAR (KGAG: periostin down 8.3-10.6% at week 1 against 1.4% on placebo, with TCS in every arm). Model side abstract only. Okragly 2023 post-dates TREBLE, so retro; year 2023 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Lebrikizumab in skin cells: Okragly 2023, Dermatol Ther (PMID 37310643) reports lebrikizumab, tralokinumab and cendakimab in a STAT6 reporter assay and primary dermal fibroblast periostin secretion. A lebrikizumab track on il13-skin-cell-assays (a retrodiction) and a tier 1 model source for its cell-assay track; the draft has neither.",
+  "In-vivo neutralisation of human IL-13, no track: tralokinumab in the mouse air pouch, IL-13 humanised mouse and cynomolgus antigen challenge (May 2012, doi:10.1111/j.1476-5381.2011.01659.x; FDA review 761180 study CAT354Rp037; Blanchard 2005, doi:10.1111/j.1365-2222.2005.02299.x) and lebrikizumab in a C57BL/6 human-IL-13 airway inflammation model (FDA review 761306; EMA EPAR EMA/453942/2023). The context note says neither antibody was tested in an animal eczema model, which holds, but these product-dosed animal systems exist for engagement.",
+  "Monkey serum IgE: the Ebglyss EPAR (EMA/453942/2023) says serum IgE was measured retrospectively in the 9-month cynomolgus study of lebrikizumab. IgE is the readout that fell in patients; the result was not read in this check.",
+  "Lebrikizumab TREBLE (NCT02340234, no registry results): presented at EADV on 2016-10-01 and published as Simpson 2018 (doi:10.1016/j.jaad.2018.01.017). It is the first public patient efficacy result for the class in eczema and, per the Ebglyss EPAR, showed serum CCL13, CCL18 and periostin falls. The draft lists it under patient_trials only.",
+  "EMA EPARs not used by the draft, both retrieved here: Adtralza EMA/266138/2021 (first published 2021-06-22) and Ebglyss EMA/453942/2023 (first published 2023-11-20). They move five entry years a year earlier.",
+  "Not verified: that Corren 2011 itself reports a serum IgE fall. Its abstract gives only FEV1 and periostin subgroups and the full text could not be opened. Scheerens 2014 (PMC4204278; lebrikizumab lowered serum IgE, CCL13 and CCL17 by about 25% in mild asthma) says the effects were similar in Corren's patients."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Retrodiction by run date or by first-public date? DRAFTER_BRIEF says 'built or run after', then 'first public after'; CHECKER_BRIEF says 'first public'. The draft uses run date. By first-public date engagement 3 and 4 become retro (May 2012 online Sept 2011, after Corren NEJM 2011-08-03; lebrikizumab cell data public 2023), and so do dose 3 and 4 and safety 3 and 4, whose monkey data were public only in 2021 and 2023, after each drug's own patient results. Only engagement 3 is proposed as corrected here, because its model source is a dated paper.",
+  "Efficacy rests on a target-overexpression mouse that no member drug was dosed in and whose prediction is implicit (drug 'class'). Is that a scoreable efficacy system, or is this the case of no disease model relied on (empty list), given both antibodies reached eczema patients on asthma-programme data?",
+  "Topical corticosteroids given to every arm as background (tralokinumab phase 2b, TREBLE): is that a combination to name in combination_with, or background therapy?",
+  "A harm specific to the disease population that healthy animals were not predisposed to (conjunctivitis in eczema; the Ebglyss EPAR says so of the monkeys): is the track `same` with source_calls_it partial on the tolerability statement, as drafted, or `untested` for that harm under the 'never run in the patient population' rule?",
+  "Does a NOAEL at the top dose count as a stated margin (margin_stated true) when the model stated no effective exposure and the exposure multiple was computed by the regulator after human pharmacokinetics were known?"
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/marginal-zone-lymphoma-pik3cd-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lannutti abstract (PMID 20959606, epub 2010-10-19) read; quote verbatim. Opener untested is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in ClinPharmR (study 101-02, PBMC pAkt T308). Status holds. Year not settled: ASH 2010 abstract (doi 10.1182/blood.V116.21.55.55) resolves but returned 403; Brown 2014 (PMID 24615777) also states it, 2014."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; PMC12163451 holds abstract only at NCBI and Europe PMC, so tumour pAKT as the readout is inferred. Retro by date is right. Zandelisib has its own human PD (Moreno 2018), see missing."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Lannutti abstract. PharmR shows the potency assay is anti-FcεRI basophil activation in human whole blood (EC50 8.9 nM)."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in ClinPharmR. EC90 (~125 ng/mL) is from PC-312-2009, titled in PharmR as GS-1101 on anti-FcεRI and fMLP-induced basophil activation in human whole blood. Results posting 2014-09-04 confirmed. Name the assay in `model`."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "No_prediction holds for the xenograft. The confidence_note is wrong that the 60 mg basis is not public: Moreno 2018 (PMID 30458930) derived it from basophil activation in healthy volunteers. See missing."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Lannutti abstract. No MZL cells in the system; opener untested is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2013,
+   "rule": "Evidence rule 6 (dating): the earliest public date, congress abstract included, sets the year even when a later paper is the source",
+   "note": "Quote verbatim in NEJM abstract; 7/15 (46.7%, 21.3-73.4) verbatim in StatR Table 15. Status same holds under the single-arm rule. Study 101-09 mature response data: ASH abstract Blood 2013;122(21):85 resolves; body 403, MZL split there unseen.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: earliest public date sets the year. ASH 2013 abstract 85 (published 2013-11-15) read: MZL n=15, response rate 47%. Year 2013; same holds under the single-arm rule. Draft year and source changed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC11829137 read: quote verbatim; Table 2 MZL 1/4 (25.0%, 0.6-80.6); epub 2025-01-08. NCT03768505 results 2024-02-01 confirmed. Unsettled accepted; literal single-arm rule could give same (rule question)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (May 2025). Retro by date is right. SU-DHL-6 is a diffuse large B-cell line; scored against MZL responses on idelalisib only (rule question). Moreno 2019 A20 mouse model predates it."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "What the model is: post-dating alone makes a retrodiction; if it reproduced the human data its status is retro",
+   "note": "Abstract and PMC9614536 read (epub 2022-04-28); quote verbatim. Fig. 1 shows parental VL51 sensitive to idelalisib and resistance on prolonged exposure, after MZL responses were public: a retrodiction that reproduced them. Set retrodiction true, source_calls_it partial.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: post-dating alone makes one; reproducing the human data is retro, partial. Parental VL51 sensitivity (2022) reproduced MZL responses public in 2013. Open rule question: whether the unmeasured resistance prediction needs its own untested entry."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PharmR. Opener with proxy year 2008 (NCT00710528 first posted 2008-07-04) is right."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PharmR, beside the animal findings. MedR confirms two MZL cases: 2514-103601 (grade 3 transaminases, diarrhoea, rash) and 6478-0042 (ALT 82.3x ULN, positive rechallenge). Same stands on those, low confidence; cite MedR. Mixed-cohort reading gives untested (rule question)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Pagel abstract. No zandelisib toxicology found in PubMed. First human dosing was the healthy-volunteer study NCT02521389 (Moreno 2018), so the proxy year should be 2015 or earlier, not 2016."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Moreno 2018 abstract (PMID 30458930, epub 2018-10-26) read; quote verbatim. Untested opener holds. In-vitro basophil potency (O'Farrell, ASH 2012) not read, so first use may be 2012.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_year": 2016,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date (congress abstract)",
+   "note": "Quote in Moreno 2019 full text (PMC6797648), mid-sentence. Same holds: zandelisib's own dosed-volunteer result followed its in-vitro potency. Volunteer PD was public at AACR 2016 (abstract CT157, doi:10.1158/1538-7445.AM2016-CT157; title only read).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: earliest public date. AACR 2016 abstract CT157 read in full (published 2016-07-15): basophil activation inhibited at all doses, EC50 1 nM. Year 2016; same holds. Draft year and source changed."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Moreno 2018 abstract; 60 mg chosen as patient starting dose on the forecast. Untested opener holds; Moreno 2019 gives the EC90 as 5 ng/mL (9 nM).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Goto 2022 (PMC9668928): troughs 25-28 ng/mL at 60 mg, above the 5 ng/mL EC90 stated before patient PK. Same holds; margin_stated false right. Cohort is 8 follicular, 1 MZL, so population_group is loose.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Moreno 2019 abstract (PMID 31506873). A20 distribution study states no human exposure target: untested, no_prediction holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF dose table row 1 (no stated target or margin: untested); whether the reached dose worked is efficacy, never dose",
+   "note": "Quote verbatim, but it is about clinical potency (efficacy). The model stated no exposure, regimen target or margin, as the entry's own note says, so there is no dose result to reproduce. The follicular tile's checker confirmed retro for the same pairing.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose table row 1: the A20 study stated no exposure, regimen target or margin, as the entry's own note says; clinical potency is efficacy, never dose. Untested, no_prediction (rule 5)."
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Moreno 2019 full text; introduction also gives MRSD 140 mg/day from preclinical toxicology. Untested opener holds; the figure was first public in 2019.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2019,
+   "rule": "CHECKER_BRIEF 3: dose ceiling where no model source stated the margin before the trial; DRAFTER_BRIEF retrodiction (same drug's own earlier patient result): retro, never same",
+   "note": "Pagel quote verbatim (abstract). The 140 mg ceiling was first public in 2019, after phase 1b results (ASCO 2018, cited by Moreno 2019, which calls 60 mg the recommended phase 2 dose). A margin stated after the drug's own patient result is a retrodiction.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (dose: the same drug's own earlier patient result) and rule 6: the 140 mg ceiling was first public in 2019, after phase 1b results. Retro, year 2019. Open rule question: toxicology run before the trial, published after."
+  },
+  {
+   "cell": "dose",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Eschweiler 2022 (PMC9132770, epub 2022-05-04). AMG319 and PI-3065, no member drug, solid tumours. Untested opener holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Pagel abstract (44% vs 76%). Zandelisib intermittent data were public (ASH 2018, cited in Moreno 2019) before the mouse, so retro holds. Eschweiler names no zandelisib; pairing is the drafter's. Colitis itself 3% on both schedules.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote in Eschweiler full text (Treg subscript). Untested opener holds; drugs dosed were AMG319 and PI-3065, not idelalisib.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Eschweiler full text; paper cites idelalisib trials (Furman, Gopal 2014; Lampson 2016). Colitis was on idelalisib's 2014 label, so retro holds. Not MZL-specific.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Cohen author manuscript (PMC6387453, epub 2018-10-16). Untested opener holds; four earlier loss-of-function patients are cited there, so the track could open earlier.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote in Cohen full text, mid-sentence (subject is the D910A mouse). Genotype report post-dates idelalisib's 2014 colitis label: retro holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Chellappa abstract (PMID 30692213, epub 2019-01-28). Untested opener holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; assay was prompted by idelalisib's autoimmune adverse effects, so retro holds. Patients are CLL; number not in abstract.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Zandelisib engagement and dose, human whole-blood basophil activation assay: single doses in healthy volunteers inhibited basophil activation, about 90% at 60 mg, and 60 mg once daily was forecast to keep troughs above the 90% inhibition concentration and chosen as the patient starting dose (Moreno 2018, Clin Ther, doi:10.1016/j.clinthera.2018.09.006, PMID 30458930, NCT02521389). Same assay system as idelalisib's EC90. No track in the draft; whether patients on 60 mg reached that trough was not checked.",
+  "Zandelisib A20 syngeneic mouse B-cell lymphoma model with tumour and plasma concentrations, idelalisib as reference (Moreno and Wood 2019, Target Oncol, doi:10.1007/s11523-019-00668-y, PMID 31506873): the first public zandelisib animal model, six years before Kunieda 2025.",
+  "Idelalisib safety after 2014: both phase 3 combination trials in indolent lymphoma including MZL were terminated in 2016; registry results (posted 2017-05-11) show serious adverse events in 103/198 vs 11/95 (NCT01732913) and 229/317 vs 58/155 (NCT01732926). Mixed histology and combination, so probably no status change, but the safety cell does not mention it. Efficacy analyses were not conducted in either, so there is no MZL efficacy result.",
+  "Idelalisib MZL long-term outcomes of study 101-09: median PFS 6.6 months, duration of response 18.4 months (Wagner-Johnston 2020, doi:10.1080/10428194.2020.1855344, PMID 33300385); a patient_trials row for efficacy entry 2.",
+  "B-cell lymphoma patient-derived xenografts including MZL, with idelalisib plus ibrutinib tested in ibrutinib-resistant models (Zhang 2017, doi:10.1158/1078-0432.CCR-16-2703, PMID 28348046); abstract only, not seen whether an MZL model received idelalisib.",
+  "Not verified: the pAkt content of the ASH 2010 abstract and the MZL split in the ASH 2013 abstract (ashpublications.org returned 403; web search budget exhausted); Kunieda 2025 beyond its abstract; any earlier congress report of ME-401-K02 or of TIDAL's MZL arm.",
+  "[models] No further model system found. Dating sources not in the draft: zandelisib healthy-volunteer PK/PD at AACR 2016 (abstract CT157, doi:10.1158/1538-7445.AM2016-CT157) and phase 1b dose-escalation results at ASCO 2018 (abstract 7519) and ASH 2018, both cited by Moreno 2019; abstract texts not read."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Safety, mixed cohort: when the pooled safety population is mostly another disease but the regulator's review narrates the predicted harm in named patients of this disease (two MZL cases, one with positive rechallenge), is the track `same` on those cases or `untested` (unsettled)?",
+  "Efficacy, small subgroups of a single-arm mixed-histology trial: the single-arm rule scores any response as `same`. Is there a minimum subgroup size? Here 7 of 15 is scored `same` and 1 of 4 `untested` (unsettled) on the same rule.",
+  "A model system that held no cells of the tile's disease (B-cell lines and primary cells, none MZL): does its class-level prediction count as the model the class relied on for this disease, or is the cell empty (no disease model, cross-indication)?",
+  "Dose: an in-vitro EC90 that the sponsor cites as the trough target after choosing the dose from clinical exposure-response. Is that a target the model system stated, or a sponsor's trough?",
+  "A retrodiction scored for a tile's disease from a model of another disease (a diffuse large B-cell xenograft on an MZL tile): is it scored against the tile disease's patient results, or against the patient results in the model's own disease, where the class did poorly?",
+  "A post-clinic model whose new prediction (a resistance mechanism) was never measured in patients but whose baseline drug sensitivity reproduces the known responses: `retro` on the reproduced part, or `untested`? The linter refuses `untested` with retrodiction true.",
+  "[models] Engagement, basophil track: zandelisib's in-vitro potency (2012 at earliest) post-dates idelalisib's patient pAkt (ASH 2010), which makes the model a retrodiction for the target, yet its dosed-volunteer comparison is zandelisib's own later result. Is that entry same (first prospective prediction after a retrodiction) or retro? Confirmed as same here.",
+  "[models] Dose, unpublished toxicology: a starting-dose ceiling (MRSD 140 mg) that existed before the trial but was first public after the drug's patient results. Retro (dated by publication, proposed here), same with margin_stated, or untested (unpublished)?"
+ ]
+}

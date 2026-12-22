@@ -50,6 +50,9 @@ REVIEWS = os.path.join(OUT, "reviews.csv")
 CONTEXTS = os.path.join(HERE, "lists", "named_contexts.csv")
 TILES = os.path.join(HERE, "drafts", "tiles.json")
 MIN_PROGRAMS = 3
+SECOND_TIER = 2  # programs of a second-tier tile: drafted and stored, never drawn with the tracked tiles
+TILES_SECOND = os.path.join(HERE, "drafts", "tiles_two.json")
+SECOND_ORDER = 1000  # second-tier order numbers start above this
 
 _spec = importlib.util.spec_from_file_location("atlas_lists", os.path.join(HERE, "lists.py"))
 lists = importlib.util.module_from_spec(_spec)
@@ -228,25 +231,25 @@ def slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
 
-def write_tiles(out: pd.DataFrame, m: pd.DataFrame) -> None:
-    """drafts/tiles.json, the drafters' spec of every tracked tile: its members and modality groups. A tile keeps
-    its order number across draws; a tile without one is numbered after the last."""
-    old = json.load(open(TILES)) if os.path.exists(TILES) else []
+def write_tiles(out: pd.DataFrame, m: pd.DataFrame, path: str, first_order: int) -> None:
+    """The drafters' spec of the tiles in `out`, written to `path`: each tile's members and modality groups. A tile
+    keeps its order number across draws; a tile without one is numbered after the last, from `first_order` up."""
+    old = json.load(open(path)) if os.path.exists(path) else []
     order = {t["slug"]: t["order"] for t in old if t.get("order")}
-    members = m[m.tracked].groupby(["mondo_id_named", "mechanism_key"]).drug.agg(lambda d: sorted(set(d)))
+    members = m[m.mechanism_key.notna()].groupby(["mondo_id_named", "mechanism_key"]).drug.agg(lambda d: sorted(set(d)))
     tiles = [{"slug": slug(f"{r['label']} {r['class']}"), "area": r["area"], "disease": r["label"], "mondo_id": r["mondo_id"],
               "mechanism_key": r["mechanism_key"], "mechanism": r["class"], "class_programs": int(r["class_programs"]),
               "class_share": float(r["class_share"]), "modality_groups": str(r["modality_groups"]).split(";"),
               "members": members[(r["mondo_id"], r["mechanism_key"])],
               "furthest_phase": None if pd.isna(r["furthest_phase"]) else int(r["furthest_phase"])}
-             for r in out[out.tracked].to_dict("records")]
-    nxt = max(order.values(), default=0)
+             for r in out.to_dict("records")]
+    nxt = max(order.values(), default=first_order)
     for t in sorted(tiles, key=lambda t: (t["slug"] not in order, order.get(t["slug"], 0), t["slug"])):
         if t["slug"] not in order:
             nxt += 1
             order[t["slug"]] = nxt
         t["order"] = order[t["slug"]]
-    json.dump(sorted(tiles, key=lambda t: t["order"]), open(TILES, "w"), indent=1, ensure_ascii=False)
+    json.dump(sorted(tiles, key=lambda t: t["order"]), open(path, "w"), indent=1, ensure_ascii=False)
 
 
 def _nul(v):
@@ -330,12 +333,15 @@ def main() -> None:
             "modality_groups", "selectivity_note", "furthest_phase", "share_unresolved", "example_entities", "tracked"]
     out[keep].to_csv(os.path.join(OUT, "register.csv"), index=False)
     out[out.tracked][[k for k in keep if k != "tracked"]].to_csv(CONTEXTS, index=False)
-    write_tiles(out, m)
-    need = m[m.tracked & ~m.reviewed]
+    write_tiles(out[out.tracked], m, TILES, 0)
+    second = out[out.class_programs.eq(SECOND_TIER)]
+    write_tiles(second, m, TILES_SECOND, SECOND_ORDER)
+    in_second = m.set_index(["mondo_id_named", "mechanism_key"]).index.isin(second.set_index(["mondo_id", "mechanism_key"]).index)
+    need = m[(m.tracked | in_second) & ~m.reviewed]
     t = out[out.tracked]
     print(f"{len(m)} member rows, {int(m.reviewed.sum())} reviewed, {int(m.disagrees_with_db.eq(True).sum())} disagree; "
           f"register {len(out)} indication x mechanism rows; tracked {len(t)} tiles in {t.mondo_id.nunique()} of "
-          f"{len(named)} indications; "
+          f"{len(named)} indications; second tier {len(second)} tiles; "
           f"{need.moiety_id.nunique()} in-scope moieties unreviewed")
     if len(need):
         print(need[["indication", "moiety_id", "drug", "db_target", "db_action", "modality", "chembl_mechanism"]].to_string())

@@ -1,0 +1,212 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/asthma-hrh4-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ling 2004 (PMID 15131002) abstract: quote verbatim; JNJ 7777120 is the antagonist used, no member drug. Untested opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Thurmond 2014 (PMID 24549371, epub 2014-02-18) abstract: quote verbatim. JPET full text unread, so the member's in-vitro side is unseen. A 2015 review shows no earlier human shape-change result. Same, 2014 stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Thurmond 2017 opened (21 Jan 2017); no DOI/PMID, labelled 'Review Article': tier 1 unconfirmed (rule question 1). Quote verbatim; retro by dating holds. 'within_2x' rests on 'align quite well' without numbers; direction_only is safer."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Dunford 2006 (PMID 16709868) abstract: quote verbatim; tool antagonists only, no human target in the abstract. Untested stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the abstract. Absence of a mouse-derived human exposure target rests on the abstract alone; JPET full text not read by drafter or checker."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Thurmond 2017 opened (21 Jan 2017); no DOI/PMID, labelled 'Review Article': tier 1 unconfirmed (rule question 1). Quote verbatim. The only human target (15 nM trough) comes from the arthritis mouse, not the asthma model (rule question 3)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Dunford 2006 abstract: quote verbatim. Proxy opener, untested, stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kollmeier 2018 (PMID 29682796) abstract: quote verbatim, n=115, 300 mg. EU CTR 2009-012444-16 first posted 03 Dec 2016; a March 2015 review says no data reported. LS mean 3.2, p=0.230 and SABA-only not seen."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kollmeier 2018b (PMID 30102965) abstract: both quotes verbatim. EU CTR 2012-004920-39 first posted 21 Jul 2016 (difference -0.19). Mouse data public Jan 2017: retrodiction, contra, 2017 hold. Model-side tier: rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Dunford 2006 abstract: quote verbatim; knockout opener, untested, stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Toreforant result first public 21 Jul 2016 (EU CTR), JNJ-39758979's 03 Dec 2016; both missed FEV1. Contra 2016 stands whichever trial decides; rule questions 4 and 5 concern the toreforant trial as decider."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Thurmond 2014 abstract: quote verbatim; phase 1 volunteers only. Untested opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Murata 2015 (PMID 25491792, epub 2014-12-09): quote verbatim. imported_from MONDO:0004980 checked at OLS: 'atopic eczema', id is right. Agranulocytosis public by 2014-02-21 (Savall 2014), same year. See rule question 2."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Thurmond 2017 opened (21 Jan 2017); no DOI/PMID, labelled 'Review Article': tier 1 unconfirmed (rule question 1). Quote verbatim; dog QT at 7 uM and phase 1 QTcF in text. EU CTR: 0/82 serious adverse events per arm. Retro stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Dunford 2007 (PMID 17208599, epub 2006-10-13) abstract: quote verbatim; knockout and JNJ 7777120 only, no member drug. Untested opener, 2006, class level stand.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kollmeier 2014 (PMID 24817035, epub 2014-05-09) abstract: quote verbatim; itch AUC cut at 2 and 6 h, period 1 only. Mouse result (2006) predates every human H4R result: not a retrodiction. Same, 2014 stand.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Thurmond 2017 full text: quote verbatim (100 mg/kg active, 50 mg/kg not). Untested, 2017 stand. The paper credits the trough-above-Ki rule to earlier H4R antagonists (Cowden 2014, epub 2013-10-14), so model_first_use_year may be 2013; tier: rule question 1.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; 15 nM target in the preceding sentence. Target first public 21 Jan 2017, toreforant's RA patient results epub 2016-07-15: retro, not same, holds. Troughs are RA patients' (ref 7), unseen; asthma 30 mg troughs absent. Admission: rule questions 3, 6.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed and Crossref (online 2009-03-10): title verbatim, pages 9-10, no abstract; Springer full text refused. The compound's identity (JNJ 7777120) rests on Somma 2013, not on text seen. Untested, 2009 stand; see rule question 7.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kollmeier 2018 abstract: quote verbatim. Somma 2013 abstract: JNJ i.p. 'reduced respiratory abnormalities' (2013; system 2009), before both 2016 trial postings: not a retrodiction. Contra, 2016 stand, as on the knockout track. EU CTR dates not re-opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Savall 2014, J Med Chem (PMID 24495018, https://doi.org/10.1021/jm401727m, epub 2014-02-21): JNJ 39758979's animal-model profile and the first public statement found that development was halted for drug-induced agranulocytosis in two subjects; earlier than Murata (2014-12-09), same year.",
+  "Neumann 2013, Naunyn-Schmiedebergs Arch Pharmacol (PMID 23820873, https://doi.org/10.1007/s00210-013-0898-4): in the ovalbumin BALB/c mouse, thioperamide only partly reproduced JNJ 7777120, so the proxy opener's effect may not be pure H4R antagonism. A caveat on the ova-mouse track, not a patient comparison.",
+  "Cowden 2010, Respir Res 11:86 (https://doi.org/10.1186/1465-9921-11-86): therapeutic dosing of an H4R antagonist in the ovalbumin mouse with airway hyperreactivity. Cited from memory, not opened in this check; same system as the ova-mouse track, so no new track expected.",
+  "NCT01493882: a second JNJ-39758979 study in uncontrolled asthma, listed as withdrawn (seen in a search result, record not opened); no patient result, so no status change.",
+  "Thurmond 2017's human trough target (15 nM, from the collagen-induced arthritis mouse) has no dose track on this tile; see rule question 3.",
+  "No press release, SEC filing or regulator document reporting a further asthma failure turned up in one web search and two PubMed searches; the FDA source bundle was not searched (neither member reached an NDA)."
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "Source tier: Thurmond 2017 (Ann Pharmacol Pharm 2(1):1013, Remedy Publications) has no DOI or PMID and the journal labels it 'Review Article', yet it is the only public source of toreforant's in-vitro, mouse and toxicology data and reports them as original results. Tier 1 requires a DOI or PMID and reviews are not a source. Is it admissible, and at what tier? If not, engagement 3 and safety 3 fall to untested (unpublished) and the toreforant ova-mouse efficacy track (efficacy 3) loses its model side.",
+  "Safety, import then own-disease data: the 2014 contra is imported from atopic dermatitis, valid when no asthma safety data were public. From 03 Dec 2016 asthma patients on the same 300 mg dose (57 treated per the draft, 12 weeks) are public with no neutropenia. 'Where this disease's patients were measured, their result sets the status' points to same; 'a failed model stays failed' unless the signal attenuated to background points to contra. Which rule governs, and does the track need a 2016 entry?",
+  "Dose, target from another disease's model: the member's own paper derives a human trough target (15 nM) from the arthritis mouse and says 3-100 mg all exceeded it. The draft leaves it off the asthma-model track. Should it open a cross-indication dose track on this tile (it would be a retrodiction, since toreforant's patient PK was public in 2016), or stay unscored?",
+  "Population: the tile context is 'Unselected' but toreforant's only asthma trial enrolled eosinophilic asthma (biomarker_selected). The 80% rule covers an unselected trial in a biomarker context, not the reverse. Does a biomarker-selected trial score in an unselected context, here as the knockout track's deciding entry and the toreforant ova-mouse entry?",
+  "Under-dosing: toreforant 30 mg lies between the 15 mg dose with no ex-vivo H4R blockade and the 50 mg dose with one, and the trial authors conclude only 'at the dose tested'. Does that hedge count as the trial source attributing the result to conditions the model never tested (untested), or is the trial scored as its primary endpoint reads (contra)? It does not change the knockout track's 2016 contra, which JNJ-39758979 at 300 mg also supports, but it decides efficacy 3.",
+  "Dose, added cia-mouse-trough-target track (follows question 3): its human side is rheumatoid arthritis patients (population_group other_disease, imported_from null), and no asthma-patient trough at 30 mg is public. Healthy-volunteer PK counts for dose, so another disease's patient PK plausibly does, but the rules name cross-disease import only for safety. If cross-indication targets are admitted, retro 2017 is the right status; if not, dose 4 and 5 are dropped. The same paper's ex-vivo eosinophil readout (no effect at 15 mg trough, effect from 50 mg) disagrees with the 15 nM target.",
+  "Opener quoted from a title: Masini 2009 (Inflamm Res 58 Suppl 1:9-10) has no abstract and its full text could not be opened, so efficacy 6 quotes the title, which does not name the compound. Does a title satisfy evidence rule 3 for an untested opener? If not, the guinea-pig track opens from Somma 2013 (doi 10.1111/bph.12264) with year and model_first_use_year 2013; the 2016 contra is unchanged."
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "tile": "atopic-conjunctivitis-nr3c1-agonists",
+ "searched": [
+  "Draft, check.json (missing list) and the tile spec in tiles_two.json read; the two manifest.csv rows for the tile say no NDA/BLA, so there is no FDA review text to grep",
+  "Europe PMC search for mapracorat, BOL-303242-X, AL-38583 and ZK 245186: refused, not retried",
+  "PubMed esearch: mapracorat OR BOL-303242-X OR \"ZK 245186\" OR AL-38583: 17 records; abstracts read by efetch for 42349623, 28407625, 27425245, 25373600, 25245083, 24959069, 23878502, 22898817 (the response was cut after the eighth)",
+  "OpenAlex works search: mapracorat (181 hits, first 50 titles read) and BOL-303242-X (61 hits, first 50 titles read), for model systems of any kind (animal, human cells, human challenge, in silico, patient-derived); AL-38583 returned nothing relevant",
+  "ClinicalTrials.gov API: mapracorat OR BOL-303242-X OR AL-38583 OR \"ZK 245186\": 17 studies; the allergic-conjunctivitis ones are NCT01289431 (results posted 2020-09-04, no analysis), NCT01001091 (no results) and NCT00881673 (withdrawn)",
+  "WebSearch: mapracorat allergic conjunctivitis conjunctival allergen challenge phase 2 results itching redness vehicle: registry record and the preclinical papers only, no paper, abstract or press release of the trial",
+  "WebSearch: \"AL-38583\" Alcon glucocorticoid allergic conjunctivitis OR \"dry eye\" results: registry records only, no result and no preclinical model for AL-38583",
+  "Patient-level uses (patient-derived cells, ex-vivo sensitivity), human genetic models and in-silico or QSP dose models for either member: looked for among the PubMed and OpenAlex titles, none found",
+  "Not searched: EMA documents, SEC filings and sponsor press-release archives; ARVO abstract texts were not opened"
+ ],
+ "added_models": [],
+ "considered_not_added": [
+  "Human conjunctival allergen challenge (the design of NCT01289431 and NCT01001091), as a human_challenge model of natural-exposure allergic conjunctivitis: neither member drug was ever tested in an environmental or seasonal trial, so the challenge result has nothing to be compared with; the draft counts these trials as the patient result, and the mapracorat one posted means with no test",
+  "Human peripheral eosinophils in vitro, apoptosis and chemokine release with mapracorat (Baiula 2011, PMID 22194647; ARVO 2009): no patient comparison; the one trial of a tear-eosinophil readout (NCT00881673, AL-38583) was withdrawn before enrolment",
+  "Primary human conjunctival fibroblasts and epithelial cells, IL-4 or IL-13 plus TNF-alpha, eotaxin and RANTES release (Cavet 2013, PMID 23878502; Acta Ophthalmol 2011 abstract): no patient comparison; no trial of either member measured tear chemokines",
+  "Human corneal epithelial cells under hyperosmolar stress, human keratocytes (RelB, PMID 25245083) and Raw 264.7 macrophages (MKP-1, PMID 22898817): mechanism or dry-eye systems, no readout compared with allergic-conjunctivitis patients",
+  "Guinea-pig late-phase protocol, mapracorat 2 h after challenge (Baiula 2014, PMID 24959069): the same system as the draft's guinea-pig-ova-conjunctivitis track, no patient comparison, changes no status",
+  "Rabbit 28-day repeat topical dosing, glucocorticoids versus mapracorat (ARVO 2013): a safety model with no patient comparison in this disease, whose trial posted no intraocular pressure data; abstract text not read",
+  "Rabbit atropine dry-eye and paracentesis models (Shafiee 2011) and rodent laser choroidal neovascularisation (ARVO 2009): models of other diseases, not of allergic conjunctivitis; the rabbit pressure arm of the same paper is already the draft's rabbit-iop-6-week track",
+  "Psoriasis plaque test of mapracorat 0.1% ointment (PMID 28407625, NCT03399526), atopic dermatitis trials and the beagle skin model (PMID 27425245): dermal route and another disease, bearing on no cell of this tile",
+  "Mapracorat cataract-surgery and dry-eye trials with results posted 2020-09-03 (NCT00905450, NCT01230125, NCT01591161, NCT01591655, NCT01298752, NCT01163643): patient data of other diseases, not a model system; whether their pressure events may be imported for the rabbit and trabecular-meshwork safety tracks is the checker's open rule question",
+  "AL-38583: no model of any kind is public (no PubMed or OpenAlex record, registry entries only), so there is no system to add for it"
+ ]
+}

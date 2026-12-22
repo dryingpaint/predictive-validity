@@ -1,0 +1,267 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/diabetic-neuropathy-anti-ngf-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Wild 2007 (PMID 17431136, epub 2007-04-12) quote verbatim in abstract. NCT00993018 lists no NGF or biomarker outcome and has no posted results; Janssen 2012 briefing reports no NGF readout."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cheng 2009 (PMID 19816194) quote verbatim in abstract; Cheng 2012 resolves. NCT00993018 lists no skin biopsy outcome, so not_measured holds for fulranumab."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Status holds: the rat gave no PD readout. But the judgement is wrong on one fact: NCT01087203 posted serum total NGF (about 46 at baseline, 4194 at week 8 on tanezumab; placebo 50)."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Status holds. Registry confirms PGP9.5 IENF density was measured (calf change -0.15 tanezumab vs +0.40 placebo), so untested_reason reads better as unsettled than not_measured; see rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Wild 2007 abstract states no human dose, exposure target or margin. Doses 1, 3, 10 mg SC every 4 weeks confirmed (Wang 2014). Fulranumab's monkey margin is public and missing; see missing."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "As entry 1. Registry confirms tanezumab 20 mg SC on day 1 and week 8. Zorbas 2011 abstract confirms tolerability to 30 mg/kg weekly."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim; abstract names fully human anti-NGF antibodies as the intended drug. Janssen briefing says fulranumab is not active in rodents, so product_in_model false is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6: year is the earliest public date of the comparison, even when a later paper is the higher-tier source",
+   "note": "Status same holds (Wang 2014, PMID 25008392, epub 2014-07-09, quote verbatim). Result was public in Janssen's AAC briefing dated 31 Jan 2012: primary dose-response met, 10 mg vs placebo p=0.040.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status agreed. Evidence rule 6: the trial result was public in Janssen's 31 Jan 2012 briefing, so the comparison's year is 2012, with Wang 2014 as the higher-tier source."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener. Cheng 2009 quote verbatim in abstract; print Nov 2009. No sponsor document names this academic model; see rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6: year is the earliest public date of the comparison, even when a later paper is the higher-tier source",
+   "note": "As efficacy 2: status same holds, but the NPP-2002 result was first public in the Janssen AAC briefing (issued 31 Jan 2012, meeting 12 March 2012), not 2014.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status agreed. Evidence rule 6: the trial result was first public in Janssen's 2012 briefing, so the year is 2012, not 2014."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener, same source as efficacy 1. Pfizer's briefing names no diabetic neuropathy model for tanezumab, so the sibling-antibody rat is the only model side."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bramson 2015 (PMID 25594611, epub 2015-01-16) quote verbatim. Pfizer briefing dated 8 Feb 2012, Figure 31 confirmed (-2.2 vs -0.9, p=0.009; draft's note says -1.1). Registry week 16: -1.22, CI -2.28 to -0.16, p=0.025, posted 2021-02-24."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener, same source as efficacy 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "As efficacy 6; year 2012, registry date and week-16 numbers all confirmed."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zorbas 2011 (PMID 21130822, epub 2010-12-03) quote verbatim. Tanezumab's own OA patient results and the 2010 hold preceded this publication; retrodiction is a rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim, briefing pages 66-67, which name diabetic neuropathy patients. Registry adverse events confirmed. Briefing says 'non-clinical findings' without naming the monkey study. Neuro events all favoured placebo (paraesthesia 2 vs 0), IENF -0.15 vs +0.40."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2012,
+   "rule": "Safety: a statement that the drug showed no toxicity is a prediction and is scored against this disease's patients; untested_reason unpublished applies only when the model's data are not public",
+   "note": "Toxicology is public: Janssen AAC briefing section 4 (2012) reports no adverse effects in 6, 13 and 26-week monkey studies, NOAEL to 150 mg/kg/week, over 2000 times clinical exposure. Patients measured the same year, so not 'unpublished'.",
+   "adjudicated_status": "drop",
+   "adjudication_note": "CHECKER_BRIEF 3: one system under two model_ids. This placeholder is the monkey toxicology that fulranumab-cyno-repeat-dose-tox (safety 4-5) now scores from the 2012 briefing. Whether those patients read same or contra stays rule question 2."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Janssen briefing section 4, full text: quote verbatim, NOAEL 100, 150, 150 mg/kg/week. 2004 is a proxy; study number 20040195 fits, the 18 Jan 2005 start is not in the briefing.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2012,
+   "rule": "CHECKER_BRIEF 3: a dose ceiling (margin_stated) where no model source stated the margin before the trial; DRAFTER_BRIEF dose table row 1",
+   "note": "Quote verbatim (section 5.2.2). The >2000-fold margin is first stated in the 2012 briefing, against measured human exposure, after dosing ended in 2010. Nothing public stated it before the trial. Rule question 3 stays open.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "CHECKER_BRIEF 3 and dose table row 1: the >2000-fold margin was first stated in the 2012 briefing, against measured human exposure, after dosing ended. Reason no_prediction. Whether a toxicology margin scores dose at all stays rule question 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener. Indo 1996 (PMID 8696348, Nat Genet Aug 1996) quote verbatim in abstract; DOI matches. Pfizer briefing section 3 cites the human genetics as the rationale, verbatim as the judgement gives it.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim, Janssen briefing 5.2.2: primary dose-response met in 77 treated. Genetics (1996) predates all anti-NGF patient results, so not a retrodiction. Year 2012 is the briefings; earlier congress abstracts not searched. Drafter's pairing, direction only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim, briefing section 4; rib and femur histology normal; fulranumab inactive in rodents confirmed. Year 2004 is a proxy.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (5.3.2). Counter-facts confirmed: serious events 8/53 vs 0/24, oedema 11% vs 0%, neuropathy events 17% vs 8%, one Charcot-compatible foot. Same rests on the sponsor's reading; rule question 2 is open. Monkey and patient results became public together.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Indo quote verbatim but names no joint harm; that is in Pfizer's briefing (CIPA and HSAN V: fracture and Charcot propensity), confirmed. One Charcot-compatible foot in 53 with a foreign body on X-ray, none on tanezumab: unsettled holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Fulranumab cynomolgus toxicology (6, 13, 26 weeks SC or IV; NOAEL 100, 150, 150 mg/kg/week; over 2000 times human Cmax and AUC at 10 mg every 4 weeks; no adverse effects, bone and cartilage histology normal): Janssen briefing for the 12 March 2012 FDA Arthritis Advisory Committee, section 4, https://wayback.archive-it.org/7993/20170405213211/https://www.fda.gov/downloads/AdvisoryCommittees/CommitteesMeetingMaterials/Drugs/ArthritisAdvisoryCommittee/UCM295204.pdf . It gives fulranumab a safety track and a stated tolerability margin for dose.",
+  "Same briefing, sections 5.2.2 and 5.3.2: the diabetic neuropathy trial (NPP-2002, NCT00993018) efficacy and safety results, public in 2012. Safety facts the draft does not show: serious adverse events in 8 of 53 (15%) on fulranumab vs 0 of 24 on placebo; peripheral oedema 11% vs 0%; peripheral-neuropathy events 17% vs 8%; one report compatible with Charcot foot after 2 doses of 1 mg (Attachment 15); no joint replacement (0/53).",
+  "Serum total NGF was measured in the tanezumab trial and posted on the registry (NCT01087203, results 2021-02-24): about 46 at baseline, 4194 at week 8, 2811 at week 16 on tanezumab; placebo flat near 50. No model track carries NGF capture as a readout; I did not open the Zorbas 2011 full text to see whether the monkey study measured it.",
+  "Not searched: congress abstracts or press releases earlier than the two 2012 briefings, and any tanezumab or muMab911 study in a diabetic neuropathy model. Web search was not run; Europe PMC was unavailable. Wang 2014 and Bramson 2015 were read at abstract level only.",
+  "Models pass: no further model system found. The sponsor's first monkey-study and first-in-human dates behind model_first_use_year 2004 are not in the Janssen briefing; whether fulranumab's own patient safety results in osteoarthritis were public before 31 Jan 2012 (congress abstracts) was not searched, which decides retrodiction for its toxicology track if another disease's results count (rule question 1)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Safety retrodiction: a regulatory toxicology study run before first-in-human (model_filed true) but first public (Zorbas, epub 2010-12-03) after the same drug's own patient safety results in another disease (tanezumab in osteoarthritis; clinical hold June-July 2010). Is it a retrodiction? Does 'the same drug's own patient result' mean any disease or this tile's disease?",
+  "Fulranumab safety: monkeys showed no adverse effects at over 2000 times clinical exposure. In 53 diabetic neuropathy patients, serious events were 15% vs 0%, peripheral oedema 11% vs 0%, neuropathy events 17% vs 8%, one possible Charcot foot, no joint replacement, in a trial stopped at 77 of 200. Is that same (sponsor: well tolerated), contra, or untested with reason unsettled?",
+  "Dose: a toxicology margin stated against clinical exposure (fulranumab NOAEL over 2000 times; tanezumab 30 mg/kg weekly) when no efficacy model stated an effective exposure. Does it score dose same with margin_stated true, or only once in safety as the drafter chose?",
+  "Engagement: a direct patient readout that no model used (serum total NGF rose about 90-fold on tanezumab in NCT01087203). Does it get an entry on any track, or stay unscored because no model stated it?",
+  "Engagement, db/db mouse: the mouse readout was TrkA-positive peptidergic fibre density; patients had total PGP9.5 fibre density measured with no meaningful change. Is that not_measured, unsettled, or a downstream comparison to score?",
+  "Efficacy retrodiction: does an anti-NGF patient result in another disease (tanezumab in osteoarthritis, whose first public date I did not verify against Cheng 2009) make a diabetic neuropathy model a retrodiction, or only a patient result in this tile's disease?",
+  "The db/db mouse is an academic model that neither sponsor's briefing names, and Janssen states fulranumab is inactive in rodents. Does a model the class did not rely on carry an efficacy track by the drafter's pairing alone?"
+ ]
+}

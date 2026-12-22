@@ -1,0 +1,337 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/neuroblastoma-gd2-ganglioside-directed-depleters.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 3091900 abstract: quote verbatim; opener untested is right. An earlier xenograft imaging report (Cheung 1985, PMID 3991743, no abstract) may put first use in 1985; not readable."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 1986,
+   "rule": "Evidence rule 6: year is the earliest date the comparison was public; rule 1 (source puts model and patients side by side)",
+   "note": "Quote verbatim in PMID 3625258. Miraldi 1986 (Radiology Nov 1986, doi:10.1148/radiology.161.2.3763911) states the comparison itself: xenograft imaging first, then six neuroblastoma patients with tumour uptake. Same, dated 1986, comparison_stated true.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: Miraldi 1986 abstract re-read; it sets six patient scans against the earlier xenograft imaging. Same, year 1986, comparison stated. Draft year, source and quote changed to match."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC3382886 full text: quote verbatim. FDA review confirms 29.6% ID/g in LAN-1 tumours. No patient tumour-uptake readout for naxitamab found; untested/not_measured stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract verbatim; the dose dependence is radiation dose from 131I-3F8, no human antibody dose or margin stated. Untested/no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sentence found verbatim in the bundle review text (section 5). 'Reduce dosing' in Cheung 2012 names no target. Untested/no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim but it is the Applicant's position; FDA called the nude rat inadequate. Retro by date holds (Kushner 2018 before the 2020 review). Review gives AUC multiples (25-32x at 50 mg/kg), so off_by_2-5x on nominal mg/kg understates."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract verbatim. Opener untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 9592190 abstract verbatim; DOI resolves. Cold-3F8 dose in the 1986 mice unread, but Cheung 2012 full text repeats the null at 200 ug x 8, so contra holds. Year 1991 rests on a title only (PMID 2068154).",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Evidence rule 6: year stays 1991, the earliest verified neuroblastoma-only result (PMID 2068154, title). The 1987 phase I pooled melanoma and no 1987-1991 abstract gives the split. Status unaffected. Open: whether a pooled cohort dates the comparison."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text: quote verbatim; hu3F8 100 ug active, m3F8 200 ug and 20 ug hu3F8 not. Retrodiction by date; partial is fair."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC11828896: both quotes verbatim, epub 14 Feb 2025. Label 2020 gives ORR 45% (Study 201). CT.gov API: no posted results for NCT03363373 or NCT01757626. GM-CSF partner set. Could not search for a pre-2020 press release or congress abstract.",
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6: year is the earliest date the comparison was public (sponsor press release before the label)",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: Y-mAbs release of 25 Oct 2019 re-read; it reports Study 201 response rates before the Nov 2020 label. Same, year 2019. Draft year changed; Mora 2025 stays the source (rule 2), release named in confidence_note."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 2653466 abstract verbatim. The quoted sentence credits earlier lymphocyte and complement assays, not the granulocyte assay; retro by date (after 1987 responses) still holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 11709561 abstract verbatim; single arm, no preset bar, GM-CSF partner set; response in the predicted direction is same. No arm without GM-CSF, as the draft says."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text: quote verbatim; FDA review Table 5-2 repeats the ADCC ratios (hu3F8 217x m3F8 with PBMC). Retro by date."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Mora 2025. Direction only; hu3F8-over-m3F8 ranking untested in patients. Year 2020 from the label; earlier press release or congress date not searched.",
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6: year is the earliest date the comparison was public (sponsor press release before the label)",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: Y-mAbs release of 25 Oct 2019 re-read; it reports Study 201 response rates before the Nov 2020 label. Same, year 2019. Draft year changed; Mora 2025 stays the source (rule 2), release named in confidence_note."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract verbatim. 'Tolerable toxicities' refers to the 131I conjugate, not the naked antibody; untested/no_prediction stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Safety: silence counts only on a harm the species could have shown; a model never run under the trial's regimen or dose made no prediction (untested)",
+   "note": "Patient quote verbatim (PMID 3625258). The mice were athymic, got tracer-mass antibody, and pain, blood pressure and urticaria were never assayed; FDA found the athymic rat cannot show the pain. No prediction was made: untested, no_prediction.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Safety rule: a model never run under the trial regimen or dose made no prediction. Mice got tracer-mass antibody and pain was not assayed: untested, no_prediction. Open: whether \"species could have shown\" means species or strain."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 9060025 abstract verbatim; sibling antibodies, product_in_model false. Retro: 3F8's own pain public 1987. FDA review cites the same rat literature (Sorkin 2002)."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Xiao 1997 abstract. NCT01419834 start 2011-08-15 confirmed on ClinicalTrials.gov. Opening at first-in-human is a proxy the rules do not name (rule question)."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 30326045 abstract verbatim (epub 2018). FDA's sentence on immunocompetent rodents modelling the allodynia found verbatim in the review. Not a retrodiction for naxitamab. The 2017 PK report of the same trial does not mention pain."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text: quote verbatim; CDC relative to m3F8 0.40 per FDA Table 5-2. Opener untested stands."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Status table: untested when no admissible comparison of the prediction with patient results; evidence rule 5 (not_measured)",
+   "note": "Label quote verbatim (bundle). The prediction was relative to m3F8 and hedged; no trial compared pain between the two, and naxitamab was dosed about 2.5x higher. No admissible comparison: untested, not_measured.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status table: untested without an admissible comparison. The prediction was less pain than m3F8; no trial compared the two and naxitamab was dosed higher: untested, not_measured. Open: scoring of predictions relative to another member drug."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review section 5 quote verbatim; FDA itself calls the nude rat an inadequate toxicology model. Retrodiction that failed to reproduce known pain: contra stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMID 8360709 abstract: quote verbatim, DOI matches. Opener for the 3F8 track at the model's own first use (1993); untested stands. Class-level system."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim; 14 of 17 vs 2 of 20 confirmed. Run after 3F8's patient responses (1987 phase I, 1991 phase II title), so retro, not same. Abstract cites no patient result; readouts differ (limb function vs marrow and bone)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMID 2580625 abstract: quote verbatim. It names no antibody (three IgM, one IgG3) and no complement species; 3F8 as the IgG3 rests on later papers. Opener untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMID 9592190 quote verbatim. Assay (1985) predates every patient result, so prospective; single arm, no bar, responses: same. Year unverified between 1987 (pooled phase I) and 1991 (title only); either leaves the status unchanged.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: year stays 1991, the earliest verified neuroblastoma-only result (PMID 2068154, title). The 1987 phase I pooled melanoma and no 1987-1991 abstract gives the split. Status unaffected. Open: whether a pooled cohort dates the comparison."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMID 22863621 abstract: quote verbatim, epub Aug 2012. Abstract says 'mAb' only; 3F8 as the assay antibody not re-verified (PMC returned no full text). Opener untested stands; patient level fits."
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim (abstract). Model first public 2012, after the target's patient results and the 2009 missing-ligand report, and it reproduces them: retro. Venstrom 2009 quote verbatim, but that abstract is an autologous-transplant cohort and does not name 3F8."
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMID 16682723 abstract: quote verbatim, epub May 2006. The abstract says 'differential affinity' without naming the favoured allele. Opener untested stands; patient level fits."
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "Retrodiction: for efficacy a model first public after a patient result on the same target, from a member drug or any other, is a retrodiction; post-dating alone makes it one; one that reproduced the human data is retro, never same",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim. The genotype model was first public in 2006, after the target's patient results (1987 on), and was tested in the same paper on a cohort already treated; nothing was predicted before the outcomes were known. Retro.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: for efficacy, post-dating any patient result on the target alone makes a model a retrodiction; one that reproduced the data is retro, never same. Draft entry changed to retro. Open: whether patient-level models need a patient-level prior result."
+  }
+ ],
+ "missing": [
+  "Nude rat epidural neuroblastoma xenograft (NMB7): unlabelled IV 3F8 5 mg/kg improved neurological function in 14 of 17 rats vs 2 of 20 controls (Bergman 1993, doi:10.1007/BF01050069; filed in the FDA review, Table 5-9). An efficacy model for m3F8 with no track; a retrodiction (after the 1987 responses) that reproduced them, and it shows naked 3F8 active in a rodent where the nude-mouse track is contra.",
+  "Human complement and lymphocyte ADCC assays with 3F8 before the first patient responses: Cheung 1987 opens by stating 3F8 'activates human complement, is active in ADCC', and Kushner 1989 cites 'previous in vitro studies'. These predate the phase I and would be a prospective ex-vivo track; the draft's ADCC track opens in 1989 as a retrodiction although the tile note says the assays 'anticipated' responses. Primary papers not retrieved (candidate: Cheung 1985, PMID 3991743, no abstract).",
+  "Miraldi 1986 (Radiology 161:413, doi:10.1148/radiology.161.2.3763911): six neuroblastoma patients imaged with 131I-3F8, set against the authors' xenograft imaging in the same abstract; a stated engagement comparison one year earlier than the draft's pairing.",
+  "Not searched: sponsor press releases or congress abstracts (2019-2020) reporting Trial 201 or Study 12-230 response rates before the November 2020 label, and any reported naxitamab trial failure. Web search budget was exhausted and Firecrawl was barred.",
+  "Lead resolved by a direct read (not a model): Y-mAbs press release of 25 Oct 2019 (https://ir.ymabs.com/news-releases/news-release-details/y-mabs-announces-naxitamab-update, tier 5), reporting the SIOP 2019 congress. Verbatim: Study 12-230, 28 primary refractory patients, 'better than expected outcomes, including a 78% overall response rate'; relapsed subset 'a 36% rate of two-year progression-free survival and an overall response rate (ORR) of 37%'; Study 201, 'data from the first 11 patients from Study 201 had been analyzed and showed a more than 70% overall response rate'. Naxitamab response rates were therefore public before the Nov 2020 label, so on evidence rule 6 the two naxitamab efficacy `same` entries (efficacy 4 and 8, year 2020) date to 2019 at the latest. The release also speaks of 'the response rates previously reported from Study 12-230', and Kushner 2018 (doi:10.1001/jamaoncol.2018.4005, already a patient_trial of efficacy 4) reported 'major responses', so 2018 is arguable; no earlier release could be searched for (web search budget used up). The existing verdicts on efficacy 4 and 8 are left as they are, for adjudication.",
+  "Lead not resolved (not a model): the 1991 year on efficacy 2 (nude-mouse contra) and efficacy 12 (complement lysis same). PubMed still returns PMID 2068154 (Prog Clin Biol Res 1991;366:395-400) with a title and no abstract, and the chapter was not retrieved. The 1987 phase I abstract (PMID 3625258) pools 17 patients with neuroblastoma or melanoma: 'Antitumor responses occurred in seven of 17 patients. These ranged from complete clinical remissions to mixed responses', with no split by tumour. Full texts of Cheung 2012 (PMC3382886) and Cheung 2014 (PMC4292931) cite only 'Phase I/II studies' without the split. The year is bounded 1987 to 1991; neither end changes a status (the mouse null is 1986, the complement assay 1985, the epidural rat 1993). To settle it, read the 1987 JCO full text for the neuroblastoma responders or the 1991 chapter.",
+  "No further model system found by this pass: the four added systems were re-read at their sources, and the drafter's considered_not_added list (IL-2 lymphocyte ADCC, M-CSF monocyte ADCC, 3G6 marrow purging) was not re-searched because the web search budget was used up."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A naked-antibody control arm in a radioimmunotherapy xenograft paper, at an antibody mass the abstract does not give: does its null count as the model's efficacy prediction for the antibody, or only a later dedicated experiment (Cheung 2012, m3F8 200 ug x 8, null)?",
+  "A tolerability margin first public after the drug's patient dosing, asserted by the applicant from a toxicology strain the regulator judged inadequate: is it scored retro on dose, or left unscored?",
+  "A model prediction that is relative to another member drug ('less painful than m3F8') with no head-to-head trial and a higher dose given: contra because the harm persisted, or untested?",
+  "Silence of an immunodeficient strain on a harm it was never assayed for and that a regulator later found a similar athymic strain could not show: does 'a harm the species could have shown' mean the species or the strain used?",
+  "Where does a track open for a member drug never dosed in the model (sibling-antibody rat allodynia model for naxitamab)? The draft used the first-in-human start year.",
+  "A patient-level model (FCGR2A genotype) first public after the class's patient responses but before any patient-level result, proposed and tested in one paper on a cohort already treated: retro by post-dating alone (as this pass proposes for efficacy 16), or same because no genotype-level result existed to reproduce?",
+  "Does a response in a phase I that pooled this disease with another (17 patients, neuroblastoma or melanoma, 7 responses, split not in the abstract) date this disease's efficacy comparison (1987), or does the year wait for the first disease-only report (1991, title only)?",
+  "The 1985 complement-lysis screen (3F8, efficacy, complement species not given in the abstract) and the 2012 human-serum complement assay (naxitamab, safety) sit under two model_ids: one system with first use 1985, or two?"
+ ],
+ "lint_after_models": "2 findings, neither on an added entry; both come from an earlier verdict whose proposed status is untested on the latest entry of its track. (1) safety entry 2 (nb-xenograft-nude-mouse, 3F8): latest entry of its track is untested without untested_reason. To clear: if adjudication takes the proposed untested, set untested_reason to no_prediction, as that verdict's note states (athymic mice, pain never assayed); if it keeps the draft's contra, the finding goes away. (2) safety entry 7 (human-serum-cmc-nb-lines, naxitamab): latest entry of its track is untested without untested_reason. To clear: if adjudication takes the proposed untested, set untested_reason to not_measured, as that verdict's note states (no trial compared pain on naxitamab with pain on m3F8); if it keeps contra, the finding goes away."
+}

@@ -1,0 +1,173 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/major-depressive-disorder-avpr1b-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "DOI is Serradeil-Le Gal 2002 (PMID 11861823); quote verbatim in abstract. Opener for a sibling-drug model; 2009 is the Phase 1 start (NCT01050127, December 2009)."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Katz, epub 2015-09-26, print 2016; quote verbatim in abstract. Humans showed lower basal ACTH and cortisol, rats blocked stimulated ACTH: direction-only pairing, downstream tier is right. Rat result (2002) predates any V1B patient result."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Katz 2017 full text (PMC5346517), online 2017-02-09; quote verbatim. CRH-stimulated ACTH and cortisol 30-46% lower in MDD patients. NCT01380704 has no posted results, so 2017 stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Inatani 2021 full text (PMC8252455); quote verbatim. No stimulated ACTH readout in NCT02448212, NCT03093025 or NCT05439603. Inatani cites these rat data to Kamiya 2020, so they were public in 2020, not first in 2021."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Inatani 2021. Opener for the PBPK/occupancy model; 2015 is a proxy from the PET study start (NCT02448212 first posted 2015-05-19)."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF, What the model is: for engagement a model result first public after a patient result for the same target, from any drug, is a retrodiction; post-dating alone makes it one; a retrodiction that reproduced the human data is retro, never same.",
+   "note": "Prediction first public in 2021, after ABT-436 engagement in people (2015, 2017), and in the same paper as the PET result. Set retrodiction true, status retro. Human per-dose occupancy is cited as unpublished data; Naganawa 2021 gives only IC50.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "What the model is: a model result first public after a patient result for the target is a retrodiction; post-dating alone suffices. Public 2021, after ABT-436 2015. Draft fixed. Open: cross-readout and same-paper dating questions."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Katz 2017: the 800 mg dose came from healthy-adult studies, not a model. SfN 2008 abstract 560.18 (van Gaalen) could not be opened; known only from Katz 2017's citation."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Inatani 2021: effective dose 10 mg (Model 1) or 110 mg (Model 2), on the assumption of more than 50% occupancy over 24 h. Opener; 2015 proxy."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF, What the model is: for dose the same drug's own patient result, public earlier, makes a model a retrodiction; post-dating alone makes it one.",
+   "note": "The draft says no earlier human result for this drug was public. The Phase 2 result at 10 and 50 mg was: NCT03093025 results posted 2019-12-09, paper May 2020, before the prediction's first publication in 2021. Occupancy match itself verified.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "What the model is: the same drug's earlier patient result makes a dose model a retrodiction. Phase 2 posted 2019-12-09, prediction public 2021. Draft fixed. Open: whether a result not measuring the dose target counts."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Katz 2017. NCT01741142: terminated at 19 patients, 'strategic determination; not safety', no results. NCT01380704's primary outcomes were pharmacology, drug levels and safety, so its 7-day symptom scales do not score."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Inatani 2021, which cites it to Kamiya 2020. Opener; 2015 proxy."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kamiya 2020 abstract quote verbatim; registry results posted 2019-12-09 with MADRS -9.0, -9.0, -6.4, so 2019 and the numbers hold. Griebel 2002 resolves and predates all V1B patient data. Contra versus unsettled for a sponsor-terminated trial is a rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Katz 2017 (diarrhoea 68% v 5%). Katz 2017 gives no animal toxicology; none found elsewhere, so untested/unpublished holds."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Kamiya 2020 abstract. Registry NCT03093025: no serious events in any arm; lenticular opacities 2/16 on 50 mg, 0/16 on 10 mg, 0/18 on placebo. Inatani 2021 states no toxicology margin."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Koga 2017 (J Nucl Med 58:1652, online April 2017) opened at the journal; quote verbatim, rhesus monkeys, blocker is sibling TASP0390325. Opener; 2015 is the PET-study-start proxy the draft uses elsewhere. THY1773 monkey data unpublished then."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Inatani 2021 full text (PMC8252455, online 2021-04-03); quote verbatim, human EC50 'within twofold' of Ki also there. First public 2021, with the human PET result and after ABT-436 engagement (2015): retro, not same. Monkey and human compared only through the Ki."
+  }
+ ],
+ "missing": [
+  "SSR149415 (nelivaptan), a V1B antagonist outside the member list, had placebo-controlled Phase 2 trials in MDD and GAD published in 2012 (Griebel et al., J Clin Psychiatry, PMID 23146246; found by PubMed search, abstract not re-opened). It is the class's first patient efficacy result and sets the date after which a model result is a retrodiction for engagement and efficacy; the draft does not mention it.",
+  "THY1773's own rat data (pituitary occupancy with a tritiated ligand, CRF/desmopressin ACTH challenge, forced swim, repeated corticosterone) are cited by Inatani 2021 to Kamiya 2020 (https://doi.org/10.1016/j.jpsychires.2020.05.017), so they appear first public in May 2020, not 2021 as the draft's judgement says. Kamiya 2020 full text was refused (HTTP 403); not confirmed.",
+  "Not searched: WebSearch budget ran out after one query, and Europe PMC and E-utilities refused. No search was made for a sponsor press release on ANC-501 (NCT05439603, single-arm, MADRS -17.5 at day 56, results posted 2024-12-31), for SfN 2008 abstract 560.18, or for ABT-436's alcohol-dependence trial. One search found no congress abstract of the TS-121 PET occupancy before Naganawa 2021 (online 2021-08-12)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement retrodiction across readouts: a brezivaptan occupancy prediction first public in 2021 post-dates ABT-436's hormone-level engagement in people (2015), but no one had measured V1B occupancy in people before. Does an earlier patient result on a different readout of the same target make the later model a retrodiction?",
+  "A prediction and its human check first public in the same paper, where the paper says the prediction was made before Phase 1: is the model result dated by the paper (retrodiction) or by the stated preclinical stage (prospective)?",
+  "Dose retrodiction: does the same drug's earlier patient result count when it did not measure the dose target (brezivaptan Phase 2 efficacy and safety posted 2019, occupancy prediction published 2021), or only an earlier result on the stated target itself?",
+  "A randomised trial stopped early by sponsor decision (51 patients) that missed its primary endpoint with a numerical advantage, and whose authors call for an adequately powered study: contra on the missed primary, or untested with untested_reason unsettled (inconclusive)?"
+ ]
+}

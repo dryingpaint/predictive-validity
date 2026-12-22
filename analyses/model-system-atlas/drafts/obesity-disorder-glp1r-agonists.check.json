@@ -1,0 +1,267 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/obesity-disorder-glp1r-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and study number KiRa080803 found in the bundled Ozempic pharmacology review; the review gives no study date, so 2008 is a proxy. Opener untested is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Blundell epub 2017-05-05 confirmed in PubMed; NCT02079870 has no posted results. Retro holds twice over: semaglutide's own result and earlier GLP1R agonist intake data predate the Jan 2018 animal data."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Friedrichsen epub 2021-01-03 and DOI confirmed in PubMed; NCT03842202 has no posted results. Fresh prospective entry after a retro is what the brief allows; an earlier congress abstract was not searched."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Ozempic pharmacology review. No human exposure or regimen target found in the DIO sections; untested with no_prediction fits."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NOAEL sentence verbatim in the Ozempic pharmacology review. Opening year 2018 is the review's posting date, not the study's; the 52-week monkey study date is not in the review. See rule question 3."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ECG sentence verbatim in the Wegovy medical review; '2-fold the MRHD based on AUC' verbatim in the Wegovy pharmacology review. Margin was stated (5-fold at 1 mg) in Jan 2018, before STEP began. See rule question 2."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same quote and proxy as engagement 1; opener untested is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Model-side quote verbatim. Astrup 2009 confirmed in PubMed (liraglutide in obesity, Lancet, epub 2009-10-23); abstract not read. Target-level retrodiction rule applied correctly; year 2018 is the model's public date."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "Retrodiction: a model first public after a patient result on the same target is scored retro, never same; dating (rule 6) counts a sponsor press release",
+   "note": "Novo Nordisk release of 23 June 2017 (news id 813) re-opened: 13.8% vs 2.3% at 52 weeks, before the animal data (Jan 2018). Not prospective. First prospective match is STEP 1, topline 4 June 2020 (6-K).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule, rule 6: release of 23 June 2017 re-read (13.8% vs 2.3%), before the animal data (Jan 2018). Year 2018, the later side. Draft entry set to retro; STEP 1 added as efficacy 8."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Pratley DOI, PMID 31264757, epub 2019-08-13 and primary result confirmed in PubMed; full-text quote not re-read. NCT02075281 started Feb 2014, no results posted. PubMed search found no efpeglenatide animal paper; untested, unpublished stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2017,
+   "rule": "Dating (rule 6): year is the earliest public date, label included; model_first_use_year is the same on every entry of the track",
+   "note": "Quote verbatim in the Wegovy pharmacology review. The rodent C-cell tumour finding was already in the Ozempic label, served from FDA's 2017 label folder (bundle 209637lbl.txt), so 2018 is later than the earliest public date.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: the 2017 Ozempic label (FDA date 7 Dec 2017) reports the rodent C-cell tumours. Draft year, model_first_use_year and source moved to it. Not the track's latest entry, so no untested_reason."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Label sentence verbatim in the Wegovy label; 'No events of MTC occurred in the weight management program' verbatim in the medical review. Untested, unsettled is defensible against the regulator's own wording; see rule question 1."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Vomiting sentence verbatim in the Ozempic pharmacology review, in the monkey embryofetal section. Opening year is the posting date, as for dose 2."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "O'Neil confirmed in PubMed. Semaglutide's own patient data were public before Jan 2018 (Blundell, epub May 2017, in obesity); the 2016 diabetes trials cited in the note were not retrieved. Retro stands."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Source is the STEP 1 paper (doi:10.1056/NEJMoa2032183, PMID 33567185, epub 2021-02-10, registry 2021-08-11); quote verbatim in its PubMed abstract. STEP 1 topline of 4 June 2020 (Form 6-K) names gastrointestinal events as the most common adverse events, so the year is 2020, not 2021.",
+   "proposed_status": "same",
+   "proposed_year": 2020,
+   "rule": "Dating (rule 6): year is the earliest public date, sponsor press release included",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: 6-K of 4 June 2020 read; gastrointestinal events were public then. Status same stands; draft year set to 2020, with the published paper as source and the filing named in confidence_note as what sets the year."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Ozempic pharmacology review; study MmLa050901 (pig, food intake, sc) listed without a date, so 2005 is a proxy. The review calls the pigs normal, not obese. Opener untested is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Blundell quote verbatim in the PubMed abstract, epub 2017-05-05, before the review. Retro holds; year 2018 is the model side. Same patient source as engagement 2.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Friedrichsen quote verbatim in the PubMed abstract, epub 2021-01-03. Model side re-read in the review. Fresh prospective entry after the retro, direction only; scored as engagement 3 is.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Wegovy clinical pharmacology review, which says the modelling was end-of-phase-2 material. Kushner 2020 (22 May 2020) states the same peak-level prediction. Opening year 2018 is a proxy from STEP 1's start.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Prediction public May 2020, before STEP 1 reported, so not a retrodiction. Review checks dose proportionality, not peak level against 0.4 mg daily. Predicted gut tolerability was public only in 2021; see rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed abstract, epub 2018-11-21. Study numbers GURA150803 and BiDR150901 are listed in the Ozempic review without results, so 2015 is a proxy. Opener untested is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the abstract. Target-level retrodiction: the mouse data (Nov 2018) follow the 2016 diabetes outcome trials, which the paper names. Patients are diabetic, coded other_disease; see rule question. Earlier congress abstract not searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "SELECT quote verbatim in the PubMed abstract, epub 2023-11-11; NCT03574597 results posted 2024-08-30. Aug 2023 topline not retrieved, same year. Mice measured plaque, SELECT events; plaque unmeasured in patients. See rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication: the first prospective match owed once efficacy 3 became retro. Source is the STEP 1 paper (doi:10.1056/NEJMoa2032183, PMID 33567185); quote verbatim in its PubMed abstract. Year 2020 from the topline, Novo Nordisk announcement No 37/2020 (Form 6-K, 4 June 2020); STEP 1 met both primary endpoints.",
+   "checked_by": "ADJ_TASK"
+  }
+ ],
+ "missing": [
+  "Gabery et al. 2020, JCI Insight, doi:10.1172/jci.insight.133429 (PMID 32213703, epub 2020-03-26): peer-reviewed semaglutide data in obese rodents (food preference, food intake, weight loss). A tier 1 model source for the DIO track, public before STEP 1 and Friedrichsen 2021; the draft cites only the FDA review.",
+  "Minipig food-intake study of semaglutide (study MmLa050901 in the Ozempic pharmacology review: 'Sustained decrease in food intake ... for up to 7 days after the last dose in minipigs'): a second system with a human counterpart (energy intake) that has no track; the draft folds it into a note.",
+  "Sponsor announcement of the phase 2 obesity result (NCT02453711, primary completion 2017-03-30), recalled as June 2017 but not retrieved in this run (web search budget exhausted, GlobeNewswire returned 403). If confirmed, efficacy 3 is not prospective.",
+  "Sponsor topline announcements for STEP 1 (2020) were not searched; they may set the year of the first prospective efficacy and safety matches to 2020.",
+  "FOUND: STEP 1 topline. Novo Nordisk company announcement No 37/2020, 4 June 2020, furnished to the SEC on Form 6-K (https://www.sec.gov/Archives/edgar/data/353278/000117184320004203/f6k_060420.htm): 'People treated with sc semaglutide 2.4 mg achieved a weight loss of 14.9% ... compared to a 2.4% weight loss with placebo'; 'The most common adverse events among people treated with sc semaglutide 2.4 mg were gastrointestinal events.' The first prospective efficacy match on the rodent track (a new entry after efficacy 3 becomes retro) is dated 2020, and safety 5's year is 2020, not 2021.",
+  "FOUND: phase 2 obesity result, Novo Nordisk release of 23 June 2017 (https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=813), 957 people, up to 13.8% weight loss against 2.3% on placebo at 52 weeks. Efficacy 3 is not prospective (verdict amended).",
+  "RESOLVED on adjudication: the STEP 1 topline entry is efficacy 8 (2020, same); safety 5 is dated 2020; efficacy 3 is retro; the minipig track is engagement 4 to 6. Gabery 2020 is still not cited as a model source (not read)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Thyroid C-cell tumours: rodents predicted a harm, obesity trials of 68 weeks saw no medullary thyroid cancer and no calcitonin rise, and the label says human relevance could not be determined. Is that contra with magnitude opposite (a predicted harm that never appeared) or untested, unsettled (measured but inconclusive)? The brief supports both.",
+  "For dose and safety, does the same drug's own patient result in another disease at a lower dose (semaglutide 1 mg in type 2 diabetes, 2016) make the model a retrodiction for this disease's higher dose? The draft says yes for vomiting (safety 4) and no for the monkey margin (dose 3).",
+  "When a review gives no study date, may a track open at the document's posting year? The draft opens the DIO track at a study-number proxy (2008) and the monkey and carcinogenicity tracks at the posting year (2018), though all three studies were filed in the same application.",
+  "The tile lists only semaglutide and efpeglenatide. Liraglutide, a GLP1R agonist with obesity trials and its own obese-rat data, is outside the member list, so its patient results enter only as the earlier result that makes semaglutide's model a retrodiction. Is the member list right?",
+  "Efficacy, surrogate in the model and outcome in patients: the ApoE/LDLr mice measured plaque area and SELECT measured cardiovascular events; plaque was never measured in this tile's patients. Is efficacy 7 same (direction only, outcome_tested positive) or untested, not_measured because the status follows the surrogate? And does an atherosclerosis model belong on the obesity tile or on a cardiovascular one?",
+  "Efficacy retrodiction from another disease's patients: efficacy 6 is retro because diabetes outcome trials (2016) predate the mouse data, though efficacy takes the context's patients only. Does a target-level patient result in another disease make the model a retrodiction here?",
+  "Dose, margin_stated: the exposure-response model's gut-tolerability forecast was in end-of-phase-2 material (before STEP) but first public in the 2021 review; only the peak-level ceiling was public before the trial (Kushner 2020). Does a margin stated to the regulator but not yet public count as stated before the trial?"
+ ]
+}

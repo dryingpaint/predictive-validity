@@ -1,0 +1,250 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/chronic-kidney-disease-nr3c2-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 1 (source puts model and patients side by side) with rule 2 ('data not shown' scores at low confidence); engagement = did the model's PD readout move in dosed humans",
+   "note": "Quote found in archived PDF. But the same paper says preliminary phase II patients showed 'similar pharmacological effects on aldosterone, SBP, UACR and potassium levels' as the rats: a stated human readout, unreferenced, so low confidence.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rules 1 and 2: Chow 2017 itself states preliminary phase II patients showed similar aldosterone effects to the rats; data not shown scores at low confidence. Open: whether unsourced prior MRA aldosterone knowledge makes it retro."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and the 2.9- to 115-fold sentence found in archived PDF (published 2018-07-03; SOT poster 2018-03-11, same year). Margin is for single ascending doses in healthy volunteers, from 4-week studies."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2021,
+   "rule": "Dose table: stated margin and patients dosed to target is `same` with margin_stated; `contra` with blocked_by toxicity is for a dose never reached because of toxicity",
+   "note": "Quote verbatim in abstract; registry counts verified. Dose was reached and completed: no potassium >=6.0, no hyperkalaemia discontinuation (hpad066). Measured exposure margin is about 15-35x (0.5 mg AUC 690 h.ng/mL, doi 10.1007/s13318-023-00837-5), not 115x.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: Decision 16 scores toxicity at the effective exposure contra even when the dose was reached; does safety's untested-population clause void a healthy-animal margin for CKD patients on RAS blockade?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2016,
+   "rule": "Dating rule 6: the year is the earliest public date, congress abstract included; one model_id per system",
+   "note": "Quote found (line-broken). Paper says results were 'presented in part as a poster abstract' at NKF Spring Clinical Meeting 2016; same-title AJKD abstract registered 2016-04-15. Abstract text unread (403). SHRSP is a second system folded into this model_id.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: can a congress abstract known only by title and the paper's 'presented in part' move the opening year (rule 6)? Text unreadable (403), so the year stays 2017; status undisputed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the abstract's first sentence. Steroidal MRA proteinuria lowering in CKD patients predates the rat, so retro fits. Would also move to 2016 if the abstract carried the rat data."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; registry confirms systolic change -5.3/-11.5/-15.9 and UACR ratios 0.69/0.62/0.73. Full text not readable (PMC holds abstract only), so a 2020 first disclosure and whether the paper cites the rat stay unverified."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the registry's stop reason. Numbers verified (-0.8, CI -3.7 to 2.0, P=0.572; UACR 0.91). Sponsor announcement of 2024-06-26 read. No journal report in PubMed. A second primary (randomised withdrawal, P=0.789) also failed and is not in the note."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in PMC full text; paper asks for 'further studies measuring blood pressure', so pressure was not measured. Earlier congress disclosure of this rat was not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in full text. Online 2021-06-24, after steroidal MRA patient data and after BLOCK-CKD (Crossref 2021-05-10). Paper does not cite BLOCK-CKD."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry values verified. The rat measured UACR, a trial secondary; the contra rests on the paper's own line that the drug 'has the potential for blood pressure reduction', which the failed primary contradicts. See rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry verified: posted 2011-09-02, results 2019-06-03, proteinuria changes -98.9/-19.7/+119.4, no placebo. PubMed has three records for the drug, none preclinical. Patents not checked. Placeholder model is a judgement, see rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote, the 24.5 index and both caveats found in full text."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; BLOCK-CKD public before the rat paper, so retrodiction holds. Registry hyperkalaemia 14/57, 15/51, 28/54 verified. The patient index of '1 or less' is the drafter's arithmetic from an underpowered UACR secondary; low confidence is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry re-read: title verbatim, first posted 2010-11-10, dosing 2010-10 to 2011-01, placebo and eplerenone 50 mg arms, challenge agent unnamed. Untested holds either way; whether a member's phase 1 PD study is a model is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 3 (the quote must support the status, else `untested`) with rule 5 `unsettled`; engagement: 'Healthy volunteers count' puts dosed volunteers on the human side",
+   "note": "All numbers verified in both records. The quote only defines the measure; no patient result public before 2019-06-03 is named. The same-day CKD arm has no placebo, SDs above the means, eplerenone -0.019. Untested, unsettled.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 3: the quote only defines the measure and names no earlier patient result; same-day CKD arm has no placebo, so unsettled (rule 5). Open rule question: is a member's phase 1 volunteer challenge a model at all?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Read in the saved text of the archived PDF (publisher 403 again). SHRSP on high-salt diet, 5, 15, 50 mg/kg/day: pressure 13%, 12%, 20% below model, UACR 66%, 64%, 53% lower; eplerenone no pressure effect. NKF 2016 abstract unread.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract's first sentence, read in the archived PDF text. Steroidal MRA proteinuria lowering in CKD patients predates the rat; SHRSP UACR fell 53-66%, so retro with partial fits, as on the Dahl track.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in the PMC abstract; registry gives -5.3, -11.5, -15.9 mm Hg. SHRSP pressure fell 12-20%, direction agrees. A 2020 congress or sponsor disclosure (primary completion 2020-08-05) could not be checked: web search budget exhausted.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry re-read: stop reason verbatim, difference -0.8 (-3.7 to 2.0), P=0.572, results posted 2026-11-04; second primary P=0.789. Sponsor announcement dated 2024-06-26 read. Year 2024 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sentence read in the archived PDF text. The 21% blood potassium rise is in the Dahl rat (both drugs); SHRSP blood potassium showed no significant change. The confidence_note's open point is settled.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in the PMC abstract. Registry hyperkalaemia 14/57, 15/51, 28/54; CLARION-CKD 25/281 vs 9/273, so an excess is real and contra stands at low confidence. The rats had normal kidney function; see rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Chow 2017 (doi 10.16966/2470-1009.137), discussion: 'Preliminary Phase II results in subjects with mild to moderate impairments revealed that KBP-5074 demonstrated similar pharmacological effects on aldosterone, SBP, UACR and potassium levels as those observed in SHRSP and DSS rat models of hypertension.' A source-stated patient comparison from 2017 for engagement, efficacy and safety that the draft does not use; the draft's confidence_note says no public human record reports aldosterone.",
+  "Safety track for the Dahl rat is absent. Chow 2017 states 'Neither hyperkalemia nor other overt clinical signs of toxicity were observed after oral administration of KBP-5074 to SHRSP and DSS rats' (while reporting blood potassium up 21%): a tolerability statement in an efficacy paper, which the brief scores. Patient side: BLOCK-CKD and CLARION-CKD hyperkalaemia (NCT03574363, NCT04968184).",
+  "SHRSP rat (same paper, 5-50 mg/kg/day) is a separate system and needs its own model_id and tracks rather than a mention inside the Dahl track.",
+  "First public date of the rat pharmacology: NKF Spring Clinical Meeting 2016 poster, Am J Kidney Dis 67(5):A118 (doi 10.1053/j.ajkd.2016.03.404), which Chow 2017 acknowledges. Its text could not be opened, so which results it showed is unconfirmed.",
+  "Human exposure at 0.5 mg: AUC0-inf 690 h.ng/mL, Cmax 9.14 ng/mL, half-life 60 h, single dose in 24 healthy volunteers (doi 10.1007/s13318-023-00837-5, PMC10322960). Against the rat NOAEL AUC the draft cites (10,393-24,047) the exposure margin is about 15-35-fold, not 115-fold.",
+  "Phase 1 healthy-volunteer result: Zhang B, Tan X, Ni S. 'Pharmacokinetics and Safety of KBP5074 in Phase 1 Single and Multiple Ascending Dose Studies', ASN Kidney Week 2016 (reference 22 of Chow 2017). Not opened; it dates the first human dosing data to 2016.",
+  "CLARION-CKD registry record: second primary endpoint (randomised withdrawal, weeks 48-52, difference -0.5, P=0.789), serious hyperkalaemia 3/281 vs 1/273, open-label hyperkalaemia 59/469, and one site excluded for data integrity.",
+  "BLOCK-CKD subgroup paper (doi 10.1093/ajh/hpad066, PMC10570658): 'No cases of hyperkalemia required intervention or resulted in study discontinuation.'",
+  "Not verified: BLOCK-CKD full text (PMC and Europe PMC return only the abstract) and any 2020 congress or sponsor disclosure of it (web search was unavailable; primary completion was 2020-08-05, so one is plausible); the text of the 2016 NKF abstract; a patent or congress source for LY2623091 animal data.",
+  "SHRSP rat, engagement cell: Chow 2017 Figure 13, 'Plasma aldosterone in SHRSP rats was increased after oral administration of KBP-5074 at 50 mg/kg/day'. The added track has no engagement opener (untested, as on the Dahl track); the models pass left it out only because the text was unread.",
+  "SHRSP rat, model description: the rats were on a high-salt diet for 33 days (prevention design) and eplerenone 100 mg/kg/day 'showed no significant attenuation of blood pressure elevation'; the track's `model` should say salt-loaded. Effect sizes now read: pressure 13%, 12%, 20% lower and UACR 66%, 64%, 53% lower at 5, 15, 50 mg/kg/day.",
+  "Not verified in the models check: any 2020 disclosure of BLOCK-CKD (web search budget exhausted), which would move efficacy 11 and safety 4 to 2020; the 2016 NKF abstract text. Chow 2017 was read from the text of the archived PDF saved earlier in this session, not re-fetched (publisher 403, Wayback offline)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose, stated margin: the toxicology's finding (raised potassium) appears in patients at the clinical dose as a mild, non-limiting excess (none >=6.0 mmol/L, no discontinuation) and the dose was reached and completed. Is that `same` with margin_stated (table row 4) or `contra` with blocked_by toxicity (Decision 16 sentence)? And does a healthy-animal margin written for healthy-volunteer single doses predict anything for CKD patients on RAS blockade?",
+  "Is one unreferenced sentence in the model paper ('preliminary Phase II results ... similar pharmacological effects') an admissible stated comparison at low confidence, enough to turn engagement to `same`? For efficacy, can it score when the trial's primary endpoint is unknown?",
+  "A model that measured only a trial secondary (UACR) and inferred the primary (pressure) from natriuresis: is it `contra` on the failed primary, or `untested` on the primary with the UACR miss noted?",
+  "A member drug that reached patients with no public model data: placeholder track (`untested`, unpublished, model_kind animal) or left out of the cell?",
+  "Is a congress abstract known only from its title and the later paper's acknowledgement ('presented in part'), text unread, enough to move a track's opening year?",
+  "Is a member drug's own phase 1 healthy-volunteer PD study with a provocation (LY2623091, potassium-clearance challenge, NCT01237899) a `human_challenge` model system, or the human side of engagement ('Healthy volunteers count')? The kind is allowed (allergen chamber, UVB pain), but those model the disease for efficacy; here the track compares dosed volunteers with dosed patients on the same PD readout, and reading it as a model would make every phase 1 PD study one.",
+  "Can a retrodiction be scored `retro` against a patient result that is general knowledge (steroidal MRAs retain potassium) when no source for it is named or quoted, and the readout differs (serum potassium in patients, post-challenge renal clearance in the model)?",
+  "Safety, population clause: rats with normal kidney function and no RAS blockade stated 'no hyperkalemia'; the patients had stage 3b/4 CKD on RAS blockade, where hyperkalaemia depends on kidney function. Is that a prediction that failed (`contra`, as scored on the SHRSP and aldosterone-salt tracks) or no prediction for that population (`untested`, the non-obese-rat example)?"
+ ]
+}

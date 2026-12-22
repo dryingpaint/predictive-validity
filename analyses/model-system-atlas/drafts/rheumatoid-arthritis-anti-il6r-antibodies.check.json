@@ -1,0 +1,187 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/rheumatoid-arthritis-anti-il6r-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text (PMC4476083) read; quote verbatim. NCT01284569 start 2011-03 confirmed, so 2011 is a fair proxy. Paper received 2014-12-17, published 2015-05-20; no earlier public monkey sIL-6R report found (EULAR 2013 FRI0021 is in vitro only, by title)."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Retro holds twice over: tocilizumab patient data, and vobarilizumab's own phase 1/2 (EULAR June 2013, OP0043, doi 10.1136/annrheumdis-2013-eular.248, the paper's ref 27), predate 2015. Ref 48 still not opened. comparison_stated true is loose, as the drafter says."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, registry results posting included.",
+   "note": "Status same holds; values match the API (26.9-29.2 to 166-519 ng/mL; placebo 28.9 to 52.9, so 'near baseline' is loose). The EU register posted the same sIL-6R table (EudraCT 2014-003033-26) on 10 Aug 2017. Year 2017, not 2019.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: year 2017, EU register first posting (10 Aug 2017, sIL-6R table read). Retrodiction rule: the first trial reported after the model was public is scored as usual, so same; EULAR 2013 abstract unread."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (abstract). Full text searched for a human dose, exposure or occupancy target and a tolerability margin: none stated. untested / no_prediction stands. No tier 1-3 source for the sponsor's phase 2b dose modelling was found by me either."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in full text. Opener at the 2011 proxy year is consistent with the first patient trial start (NCT01284569, 2011-03)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and the model-side sentence in confidence_note both verbatim. Retro with source_calls_it partial is supported. Refs 46 and 47 (tocilizumab trials) still not opened; the quoted sentence is the paper's own statement of them."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2016,
+   "rule": "Evidence rule 6 (dating): earliest public date, sponsor press release included; rule 2: the higher-tier record of the same trial sets the status, so src stays the registry record.",
+   "note": "Contra holds: counts and p = 0.172 match the API. Ablynx's 9 Aug 2016 release gave week-12 ACR20 as 62% placebo vs 72-81%; the EU register posted p = 0.172 on 10 Aug 2017. Year 2016 (or 2017: rule question).",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rules 6 and 7: year 2017. The 9 Aug 2016 release (read) gives percentages, no trend test, no miss; the failed primary analysis (p = 0.172) was first public in the EU register, 10 Aug 2017. Matches efficacy 6."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Full text searched for tolerat-, toxic-, adverse and safe-: the only hits describe tocilizumab's clinical profile, none ALX-0061 in monkeys. untested / unpublished stands. No regulator review exists for vobarilizumab."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text (PMC4476083) read; quote verbatim in Results. Opener at the 2011 proxy matches the tile's other vobarilizumab openers. A separate system from the sIL-6R track: hIL-6 challenge with CRP, fibrinogen and platelet readouts.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (Discussion); it compares with tocilizumab in a monkey model, so comparison_stated false is right. The patient-side CRP sentence is verbatim elsewhere in the paper. Retro holds: tocilizumab patient CRP data predate 2015. Cited trials not opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PDF read by pdftotext; quote verbatim (section 1.5.2.1). API confirms document date 2016-06-01, upload 2021-02-09, trial start 2016-11. Results redacted; untested / unpublished stands. Headings name monkeys for pharmacokinetics, no species for the NOAEL. Tier is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (Ferreira author summary, PMC3617094). Eyre 2012 opened (PMC3605761, online 2012-11-11): IL6R rs2228145 C allele, OR 0.91, p = 1.3e-8, a new rheumatoid arthritis locus. Year 2012 and 'protective' hold; Eyre is the direct source.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a paired comparison is dated when both sides are public.",
+   "note": "Retro holds, quote verbatim. But Eyre 2012 (doi 10.1038/ng.2462, online 2012-11-11) already sets the protective allele beside tocilizumab: 'tocilizumab, which has been shown to be an effective treatment for rheumatoid arthritis'. Year 2012, not 2013.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: year 2012. Eyre 2012 (online 11 Nov 2012, read) gives the protective allele and names tocilizumab's efficacy beside it. Retro stands; sharing the opener's year is allowed, opener reads first."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EU register read as raw text: first version 10 Aug 2017, trend test p = 0.172, quote verbatim. Contra follows 'one drug's contra beats another's same'. The 9 Aug 2016 release gives no primary analysis; year should match efficacy 3.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the verbatim heading of section 1.3.1.2.1; its text is redacted. untested / unpublished stands. The heading names no species; the background cites cynomolgus collagen-induced arthritis for tocilizumab only. Tier and opening year are rule questions.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the verbatim heading of section 1.3.1.2.6; an acute toxicity heading (1.3.1.2.5) is also present; all findings redacted. untested / unpublished stands. Europe PMC levilimab nonclinical search: none among the first 25 of 51 hits.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Levilimab has model systems, with results not public, so its cells are 'untested' tracks rather than absent. The first-in-human protocol of BCD-089 (NCT03103438, Study Protocol and SAP, version 1.0 of 1 June 2016, uploaded to ClinicalTrials.gov 2021-02-09, https://cdn.clinicaltrials.gov/large-docs/38/NCT03103438/Prot_SAP_000.pdf) lists section 1.3.1.2.1 'A study of the potency of BCD-089 in a model of collagen-induced arthritis', 1.3.1.2.2 'BCD-089 pharmacokinetic study following a single-dose administration to monkeys', acute and repeated-dose toxicity, local tolerance and cross-reactivity studies, and a NOAEL-based starting dose (section 1.5.2.1). Every result paragraph is redacted in the posted file. Owed: untested openers for drug levilimab, route sc, on efficacy (collagen-induced arthritis model), dose (monkey PK and NOAEL) and safety (toxicology), each with untested_reason 'unpublished'. The draft's judgement text 'has no public model source, so it has no track' and the tile note 'has no public model data' then need rewording: the models existed and are unpublished.",
+  "No peer-reviewed or regulator report of levilimab's nonclinical results was found (PubMed 'levilimab' with monkey/preclinical/collagen terms: 11 hits, none nonclinical; Europe PMC 'BCD-089'; one English and one Russian web search). eLIBRARY.ru and the Russian Ministry of Health registration file were not searched.",
+  "Vobarilizumab's own phase 1/2 patient result (NCT01284569) was public at EULAR in June 2013: Holz et al., OP0043, Ann Rheum Dis 2013;72 Suppl 3:A64, doi 10.1136/annrheumdis-2013-eular.248 (title read through Crossref and the monkey paper's reference 27; abstract text not retrieved). It predates the 2015 monkey paper and belongs in the confidence_note of both retro entries; no status changes.",
+  "Earlier public records of the phase 2b combination trial that the draft's 2019 entries should name: Ablynx press release of 9 Aug 2016 (https://www.biospace.com/ablynx-reports-compelling-topline-phase-ilb-study-results-with-its-anti-il-6r-nanobody-vobarilizumab-in-ra-patients-confirming-its-best-in-class-po), ACR20 at week 12 of 75%, 81%, 78% and 72% vs 62% on placebo, no sIL-6R data; EU Clinical Trials Register results for EudraCT 2014-003033-26 (protocol ALX0061-C201), first version published 10 Aug 2017, with the Cochran-Armitage p = 0.172 and the sIL-6R table; EULAR June 2017 abstracts OP0098 (doi 10.1136/annrheumdis-2017-eular.3732, combination) and FRI0239 (doi 10.1136/annrheumdis-2017-eular.3746, monotherapy); an ACR 2017 abstract on systemic biomarkers in both phase 2b trials (Arthritis Rheumatol 2017;69 suppl 10). The three congress abstracts were confirmed by title only.",
+  "The paper's second monkey system, the human-IL-6-induced inflammation model in cynomolgus monkeys (CRP, fibrinogen and platelets after daily hIL-6), has no engagement track; the draft folds it into the dose track's model label. Its downstream readouts were measured in the phase 2b patients (ACR 2017 biomarker abstract: CRP, fibrinogen, ESR), which would be a separate downstream engagement track (retro against tocilizumab, then a prospective entry). The patient-side abstract was seen only as a search snippet, so this is a pointer, not a read source."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy entry 3, which earlier year: the 9 Aug 2016 press release made the primary-endpoint percentages public (62% placebo vs 72-81%) but headlined the result as compelling and gave only nominal pairwise p-values, one dose below 0.05; the pre-specified trend test that failed (p = 0.172) was first public in the EU register on 10 Aug 2017. Is the contra dated 2016 (numbers public) or 2017 (the failed primary analysis public)?",
+  "The monotherapy phase 2b (NCT02287922; topline reported 7 July 2016 per search snippets) had a tocilizumab arm, no placebo and no formal comparison, with ACR20 of 73-81% beside 78%. It is not single-arm, so the single-arm rule does not literally cover it. If it scores same, it came a month before the combination trial's contra in the same year: does the track show one 2016 contra, or a same followed by a contra?",
+  "Levilimab's only public trace of its models is a redacted trial protocol hosted on ClinicalTrials.gov. That document is none of tiers 1-5 (tier 3 is a registry results record). Which source_tier does an untested opener cite when the only evidence that a model existed is a registry-hosted protocol, and is its year the protocol date (2016), the trial start (2016-11) or the upload (2021)?",
+  "Engagement entry 3 is scored as a fresh prospective 'same', but the same readout (sIL-6R rising on vobarilizumab in RA patients) may already have been public from the drug's own phase 1/2 in 2013, before the monkey data were published in 2015. Does a later trial's repeat of a patient result known before the model was public count as a prospective prediction, or does the track stay retro?"
+ ],
+ "lint_after_models": "0 findings"
+}

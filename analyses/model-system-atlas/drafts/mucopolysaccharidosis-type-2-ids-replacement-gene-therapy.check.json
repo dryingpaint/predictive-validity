@@ -1,0 +1,184 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/mucopolysaccharidosis-type-2-ids-replacement-gene-therapy.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sonoda 2018 (PMID 29606503, epub 2018-03-06) abstract holds the quote. Opener untested is right. Abstract only."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Okuyama 2019 (PMID 30595526, epub 2018-12-08) abstract holds the quote; NCT03128593 posted 2017-04-25. Retro holds: idursulfase-IT CSF GAG fall (Muenzer, epub 2015-04-02) pre-dates the mouse. See rule question 1."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sonoda 2018 abstract holds the quote. Healthy-monkey brain drug level has no patient counterpart; untested/no_prediction stands. Abstract only."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Laoharawee 2018 (PMID 29580682, epub 2018-03-10) abstract holds the quote. GSRS UNII 2V7PRS3ISP lists SB-913 as a name of tefidsogene civaparvovec (AAV2/6, hIDS donor, albumin intron 1): the member is SB-913."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "year_verified": true,
+   "note": "Harmatz 2022 (PMID 36299240, epub 2022-10-25) abstract holds the quote; contra supported. Year 2018 not verified: no 8-K for 5 Sep 2018; the 8 Nov 2018 8-K recap names GAG falls, not plasma IDS. Fallback Feb 2019.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: year 2018 stands. Sangamo release of 2018-09-05 (Wayback) read on adjudication: plasma IDS below quantification through week 16. Whether that release dates the contra is open rule question 4."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sonoda 2018 abstract states no human exposure, regimen or margin; untested/no_prediction stands. Morimoto 2022 not opened. Abstract only."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Yamamoto 2021 (PMID 33981582, epub 2021-04-18) abstract holds the quote; NOAEL is in its keywords. Public after the drug's own 2018 and 2020 patient results, so retro. model_filed not checked: Japanese review not read."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Laoharawee 2018 abstract holds the quote and gives three vector doses with no human target. Untested/no_prediction stands; full text was not searched for a dose statement."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sonoda 2018 abstract holds the quote. Note says cognition came with Morimoto 2021, but Okuyama 2019's abstract (epub Dec 2018) already cites amelioration of learning deficits in model mice."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Okuyama 2021 (PMID 33038326, epub 2020-09-30): single arm, primary CSF HS, quote verbatim. NCT03568175 posted 2018-06-26, primary completion 2020-02-20, so no topline before 2020. Retro holds; see rule question 2."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Laoharawee 2018 abstract holds the quote. Opener untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "note": "Registry confirms safety-only primary and results posted 2022-09-27; outcome values not re-read. Untested stands. registry_date should be 2017-02-02; urine GAG first public Sep 2018 (8-K recap); reason fits unsettled, not not_measured.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: year 2022 stands; the entry rests on month-36 registry results. The 2018 release gave only 16-week urine GAG in four patients. Rule 5: urine GAG was measured, so untested_reason set to unsettled."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Yamamoto 2021 abstract holds the quote; Okuyama 2021 abstract holds the patient sentence quoted in judgement. Retro with partial stands. Patient iron or anaemia findings not checked."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF safety: a statement that the drug was well tolerated, even in a paper about efficacy, is a safety prediction of that model and is scored; dose and safety retrodiction needs the same drug's own earlier patient result",
+   "note": "Quote is not a safety sentence. Full text (PMC6080131): 'administration of ZFN+donor or donor only to MPS II mice was well tolerated, and there were no test article-related toxicological findings in treated animals.' Pairs with Harmatz 2022.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Safety rule: a well-tolerated statement is scored. Laoharawee full text holds it; Sangamo release of 2018-09-05 reports no SB-913-related serious events. Mouse (March 2018) precedes it: same, year 2018, not retro. Draft entry rewritten."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sharma 2015 (PMID 26297739, epub 2015-08-21) abstract holds the quote. Opener untested, year 2015 and class level stand. Abstract only; full text is PMC4600017, not opened, so no IDS level."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "year_verified": true,
+   "note": "Harmatz 2022 (PMC9734078) holds the quote and sets mouse studies (refs 4, 13, 23; 13 is Sharma 2015) beside the patients. Sangamo release of 5 Sep 2018 (Wayback) reports plasma IDS below quantification to week 16. Contra 2018 stands; rule questions 3-4 apply."
+  }
+ ],
+ "missing": [
+  "Safety prediction on the ZFN mouse track: Laoharawee 2018 full text (PMC6080131, doi 10.1016/j.ymthe.2018.03.002) states the mice tolerated ZFN+donor with no test-article toxicological findings; patients had no treatment-related serious adverse events (Sangamo 8-K exhibit 99.1 of 2018-11-08 recapping the September 2018 16-week results; Harmatz 2022, doi 10.1016/j.ymthe.2022.10.010).",
+  "Idursulfase-IT phase 2/3 (NCT02055118; Muenzer 2022, doi 10.1016/j.ymgme.2022.07.017): primary DAS-II GCA not met (p = 0.5669) while CSF GAG fell 72%. Primary completion 2017-09-28, registry results posted 2018-12-13. Confirms the failure the drafter left unverified; the sponsor's December 2017 topline date was not opened.",
+  "Earlier use of the albumin-locus ZFN platform in mice: Sharma 2015 (doi 10.1182/blood-2014-12-615492), reference 3 of Laoharawee 2018. From memory it reports IDS among the lysosomal enzymes expressed in wild-type mice; not opened, so whether it opens an earlier track is unverified.",
+  "Sangamo's interim SB-913 results at the WORLD Symposium, February 2019 (8-K exhibit 99.1 of 2019-02-28 confirms the presentation): the second public patient readout, and the fallback year for the engagement contra if the September 2018 release did not report plasma IDS.",
+  "Cognition claim of the hTfR-KI/Ids-KO mouse was public by December 2018 (Okuyama 2019 abstract: JR-141 'ameliorate learning deficits in model mice'); its patient test is the STARLIGHT cognition co-primary (NCT04573023, primary completion 2027-10-31), still unreported."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A model first public after a patient result on the same target is a retrodiction. When its own drug's patient result comes after the model (pabinafusp CSF HS, December 2018), is that comparison retro, or the model's 'first prospective prediction afterwards' and so same? The draft reads it as retro on the pabinafusp track but sets retrodiction false on the ZFN track, though idursulfase patient results pre-date both models.",
+  "Does a same-target drug's failure by another route make a retrodicting model contra on efficacy? Idursulfase-IT missed its cognition primary (trial completed September 2017) before the 2018 mouse paper; the mouse read out brain substrate, and the member trial's primary was CSF substrate, which idursulfase-IT also lowered.",
+  "Is infused idursulfase (plasma enzyme, GAG fall) a patient result 'for the same target and action' for a liver-editing track whose readout is enzyme secreted by the patient's own liver? If so the ZFN mouse is a retrodiction and its engagement contra should carry retrodiction true.",
+  "When the earliest sponsor release reports the model's readout as not detected but reads the trial as positive on another readout (September 2018: GAG falls, no treatment-related serious events), is that release the year of the contra, or the later source that calls the miss?"
+ ],
+ "not_verified": [
+  "Sangamo's 5 September 2018 release itself (no 8-K was filed that day; EDGAR full-text search refused)",
+  "model_filed on every entry (no FDA bundle rows for this tile; Japanese review not read)",
+  "NCT03359213 registry date and the NCT03041324 posted outcome values",
+  "Europe PMC, NCBI E-utilities and WebSearch refused; abstracts read through the PubMed connector, Laoharawee full text through PMC"
+ ]
+}

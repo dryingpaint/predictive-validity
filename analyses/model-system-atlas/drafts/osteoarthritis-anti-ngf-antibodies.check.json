@@ -1,0 +1,331 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/osteoarthritis-anti-ngf-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the REGN475 briefing (UCM295206). No free or total NGF readout appears anywhere in that briefing, so untested/no_prediction stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the fulranumab briefing (UCM295204, issued 31 Jan 2012). No NGF or other PD readout from the monkeys in it. Amgen study number 2004145 is there, so the 2004 proxy holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Briefing lists NOAELs (3 to 100 mg/kg) but no exposure multiple, human dose or margin; IND dated 12/30/2008 as the note says."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (>2000 x clinical exposure). Untested follows the count-the-harm-once rule, but 'unsettled' fits the reason poorly; see rule question 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Briefing quote verbatim. Indo 1996 abstract read (PMID 8696348): TRKA mutations in three CIPA patients, as the entry says."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. In 2010 the only member result was fasinumab's, whose primary endpoint was safety (NCT00944892; Tiseo 2014). Set endpoint_role poc_gate (briefing calls walking knee pain 'the key' efficacy measure), or date 2011 on fulranumab's primary (Sanga 2011 poster).",
+   "proposed_status": "same",
+   "rule": "CHECKER_BRIEF 3: efficacy scored on a secondary endpoint without endpoint_role: poc_gate",
+   "adjudicated_status": "same",
+   "adjudication_note": "Same stands; CHECKER_BRIEF 3. In 2010 the only member result was fasinumab's safety-primary study (NCT00944892), so the draft's endpoint_role is now poc_gate, year 2010 kept. Whether the track waits for the 2011 primary is rule question 5, open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; the source sets mouse and patients side by side. First public March 2012, after the 2010 patient results the briefing cites, so a retrodiction that failed: contra."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sponsor release of 2016-05-02 read word for word in BioSpace's copy of the PR Newswire text (investor.regeneron.com returns 403). It reports the primary endpoint (WOMAC pain, week 16) met at all four doses. NCT02447276 has no posted results. Contra stands; year 2016, not 2019.",
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date (sponsor press release), even when a later paper is the higher-tier source of the status",
+   "proposed_status": "contra",
+   "proposed_year": 2016,
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Contra stands, year 2016: evidence rule 6, sponsor release of 2016-05-02. Draft year changed to 2016; src stays Dakin 2019 with its quote, and the release is named in confidence_note."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Xu 2016 (PMID 27208420, epub 2016-05-18) quote verbatim in the abstract, which also names people with osteoarthritis. muMab 911 given SC in rats. Retro is right. Not checked: whether 2016 is the first anti-NGF use of the iodoacetate rat."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "note": "Trial result public 2016-05-02 (release read in BioSpace's copy), 16 days before Xu 2016 went online (2016-05-18), so not prospective: retro, 2016. Stays same only if the track is re-dated to Ishikawa 2015 (rule question 8).",
+   "rule": "Retrodiction rule: a model first public after a patient result on the same target is a retrodiction; one that reproduced the human data is retro, never same; evidence rule 6",
+   "proposed_status": "retro",
+   "proposed_year": 2016,
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retro, 2016: retrodiction rule and evidence rule 6. Trial result public 2016-05-02, Xu online 2016-05-18. Draft entry changed to match. Rule question 8 (does Ishikawa 2015 date the track, making this same) stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Before 2016 fulranumab had one primary met (Sanga 2013) and one not met against placebo (PAI-2006, public in the 2012 briefing), so source_calls_it should be partial. Kelly 2019 abstract read: Phase 3 too small for efficacy claims."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; NOAELs 100, 150, 150 mg/kg/week and rib and femur histology are in the surrounding text."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (15 of 388 vs 0 of 78). Contra rests on reading healthy-jointed monkeys as able to show the harm; see rule question 1. Sanga 2017 abstract read: 15 RPOA cases, all on fulranumab."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. The joint-replacement percentages given in judgement (6.3% vs 1.8%) were not found by search in the briefing text; they change no status."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sponsor release of 2016-05-02 read word for word in BioSpace's copy of the PR Newswire text (investor.regeneron.com returns 403). Subchondral insufficiency fractures: 1 on placebo, 6 on fasinumab; rapidly progressive osteoarthritis: 3 on fasinumab, 0 on placebo. First controlled joint signal; contra stands, year 2016.",
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date (sponsor press release), even when a later paper is the higher-tier source of the status",
+   "proposed_status": "contra",
+   "proposed_year": 2016,
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Contra stands, year 2016: evidence rule 6, sponsor release of 2016-05-02. Draft year changed to 2016; src stays Dakin 2019 with its quote, and the release is named in confidence_note."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. The briefing itself adds that one cannot be certain the model's safety assures safety in patients, which the entry could cite."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sponsor release of 2016-05-02 read word for word in BioSpace's copy of the PR Newswire text (investor.regeneron.com returns 403). Same joint findings as safety 4 (fractures 6 vs 1, rapidly progressive osteoarthritis 3 vs 0). Contra stands; year 2016, not 2019.",
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date (sponsor press release), even when a later paper is the higher-tier source of the status",
+   "proposed_status": "contra",
+   "proposed_year": 2016,
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Contra stands, year 2016: evidence rule 6, sponsor release of 2016-05-02. Draft year changed to 2016; src stays Dakin 2019 with its quote, and the release is named in confidence_note."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Pfizer's briefing (UCM295205, section 2.4), which goes on to say HSAN IV and V carriers have 'significant propensity for fracture, dislocation'. Source is a non-member's sponsor briefing, used for the genetics only."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Same in presence and site of harm only; Pfizer's briefing argues the mechanism differs. Held as drafted, low confidence; see rule question 4."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in briefing section 2.1.4. First public 2012, after anti-NGF antibodies cut osteoarthritis pain in patients: retro. Not an osteoarthritis model; the briefing offers it as general analgesic pharmacology, so admission rests on rule question 6.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in section 2.1.5; mice dosed SC, patients IV. Retro by date. A neuropathic model scored against osteoarthritis pain; its own indication (sciatica) is another tile's. Admission rests on rule question 6.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim (epub 2016-07-05). Sibling in the animals is allowed; fulranumab's joint harm was public in 2012, so retro, partial. The paper compares with tanezumab patients, so comparison_stated should be false. Congress abstracts not checked. On adjudication the draft entry's comparison_stated was set to false, with the paper as model_src.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Fasinumab's joint findings were public 2016-05-02 (release read), two months before this paper went online: retro, partial. comparison_stated should be false. An earlier congress report of the rat study would undo the retrodiction; not checked. On adjudication the draft entry's comparison_stated was set to false, with the paper as model_src.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Xu abstract (epub 2016-05-18). Fulranumab's joint harm was public in 2012, so a retrodiction that did not reproduce it: contra. Whether the iodoacetate knee can show faster progression is the open reading.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Fasinumab joint findings public 2016-05-02 (release read), 16 days before Xu: retrodiction, contra. Contra holds either way: Ishikawa 2015 found the lesion unchanged in the same model before the patient result.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Gropp abstract (epub 2018-05-16), which names the class's trial joint replacements. Retrodiction for fulranumab (harm public 2012); contra as safety 2 is, on rule question 1. Sibling's toxicology: see rule question 9.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Fasinumab's joint harm public 2016, before 2018: retrodiction that did not reproduce it, contra, subject to rule question 1 (healthy joints) and rule question 9.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract and full text (PMC12662015). Patient study is NCT03691974 (results posted 2023-03-01), as the full text says; rats first public 2025-10-24. Same drug's own earlier patient result: retro.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Rocca abstract (epub 2019-03-10). Kelly 2019 abstract lists sympathetic events of interest but states no result; the 2012 fulranumab briefing has no sympathetic finding. Untested, unsettled stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Fulranumab monotherapy Phase 2 in knee osteoarthritis (PAI-2006, NCT01094262): primary efficacy endpoint not different from placebo (responders 71% and 80% vs 77%), stopped by the clinical hold with 196 of 300 randomised. Public in the 2012 fulranumab briefing ('neither fulranumab dose ... demonstrated greater efficacy compared to placebo'); paper Mayorga 2016, https://doi.org/10.1111/ijcp.12807 (PMID 27238963). The draft shows no fulranumab efficacy failure; it bears on the genetics track and on the rat retrodiction for fulranumab.",
+  "Rat medial meniscal tear model dosed with tanezumab (LaBranche 2017, https://doi.org/10.1136/annrheumdis-2015-208913, PMID 27381034, epub 2016-07-05): built to model the rapidly progressive osteoarthritis seen in trials; early treatment gave more severe cartilage damage, and the authors say it 'failed to replicate the hypotrophic bone response'. A safety retrodiction with a sibling antibody; no track.",
+  "Xu 2016 also reports that the antibody 'did not alter cartilage or synovial pathology' in the iodoacetate rat: a safety statement from a diseased joint. The rat model has efficacy tracks only; no safety track.",
+  "REGN475 mouse pain models in the Regeneron briefing (sections 2.1.4 and 2.1.5): post-operative incisional pain and partial sciatic nerve ligation, where REGN475 reduced allodynia and hyperalgesia. These are the efficacy pharmacology fasinumab went into patients on; no track. They are not osteoarthritis models, so whether they belong is rule question 6.",
+  "Registry record of fasinumab study R475-PN-0901 is NCT00944892 (first posted 2009-07-23, completed, no results posted; primary outcome is incidence of adverse events). The draft says it could not identify it; it belongs in patient_trials. NCT00973141 is confirmed as fulranumab's add-on osteoarthritis study (sponsor id CR016471, terminated for the clinical hold, no results).",
+  "Later fasinumab Phase 3 reports not used: DiMartino 2024 (https://doi.org/10.1016/j.ocarto.2024.100533, NCT02683239, higher doses dropped for safety, dose-dependent arthropathy) and DiMartino 2026 (https://doi.org/10.1136/rmdopen-2025-006436, NCT03161093, results posted 2022-11-14).",
+  "Not checked for lack of access (web search budget used up; Regeneron's site and SEC full-text search returned 403; Europe PMC timed out): sponsor press releases of 2010, 2016, 2018 and 2020, and the 2010 and 2011 congress abstracts. The briefing's reference list does confirm Tiseo 2010 (American College of Rheumatology meeting) and Sanga 2011 (American Pain Society poster) as cited.",
+  "Rat iodoacetate model with the Astellas anti-NGF antibody AS2886401-00 (Ishikawa 2015, https://doi.org/10.1016/j.joca.2015.02.002, PMID 25677108, epub 2015-02-09): the same system as mia-rat-anti-ngf, public before Xu 2016 and before fasinumab's 2016 result. It dates the system's first use to 2015; the draft's model_first_use_year is 2016 (see rule question 8). Adjudication: abstract read; it reproduces the known pain relief (a retrodiction for both member drugs) and found the joint lesion unchanged. No entry appended: an entry on mia-rat-anti-ngf dated 2015 would move that track's model_first_use_year and turn efficacy 6 back to a prospective same, which is rule question 8, left open.",
+  "Patient-side source for the 2016 dates: Regeneron topline release of 2016-05-02 for NCT02447276 (https://investor.regeneron.com/news-releases/news-release-details/regeneron-announces-positive-topline-results-phase-23-fasinumab; read in full at https://www.biospace.com/regeneron-s-pain-drug-fasinumab-meets-goals-in-late-stage-study). Tier 5; Dakin 2019 stays the source of the status. Adjudication: applied. Efficacy 4 and 6 and safety 4 and 6 are now dated 2016 with the release named in confidence_note; it is a date source for entries that exist, so no entry is owed.",
+  "Still not opened: Tiseo 2010 and Sanga 2011 congress abstracts (efficacy 2's date), any congress report of the rat meniscal-tear study before July 2016, and the full text of Kelly 2019 for fulranumab's sympathetic events (safety 16). Adjudication: no entry appended. Kelly 2019 was read again at abstract level only (it lists sympathetic events of interest and gives no result for them; the full text is paywalled), so safety 16 stays untested, unsettled. The congress abstracts were not found; efficacy 2 keeps 2010 from the briefing's citation."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "1. Toxicology in animals with healthy joints stated 'no bone or cartilage toxicity'; patients with osteoarthritis got rapidly progressive osteoarthritis. Is that a scored prediction (contra, as drafted), or 'a model never run in the patient population the trial used' (untested), like the non-obese rat for obese patients?",
+  "2. A trial stopped early by a clinical hold missed its primary efficacy endpoint against placebo (fulranumab PAI-2006, 196 of 300 randomised, 77% placebo responders). Is that a contra for the drug's tracks, or unsettled?",
+  "3. Dose: the model stated a tolerability margin (over 2000 times clinical exposure) and patients were harmed at clinical doses by a toxicity the model did not show, which is counted in safety. Is the dose cell untested (and with which untested_reason), or same on the margin for the harms the model did assess?",
+  "4. Human genetics as a safety model: carriers get destroyed joints through lifelong loss of protective sensation, patients got joint destruction with sensation intact, and a sponsor argues the two differ. Does same need the same mechanism, or only the same harm at the same site?",
+  "5. A class-level track (human genetics, drug 'class') whose first member result is a 'key' secondary efficacy endpoint of a safety-primary exploratory trial: does that open the track with poc_gate, or does the track wait for the first member trial with a primary efficacy endpoint?",
+  "6. Pain models outside the tile's disease that the member drug went into patients on (incisional and nerve-ligation mice for fasinumab): do they get efficacy tracks on this osteoarthritis tile, or are they out of scope as another condition's models?",
+  "7. A safety retrodiction run with a sibling antibody (tanezumab in the rat meniscal tear model): the rule says only 'the same drug's own earlier patient result' makes it a retrodiction. Which drug is that when the animals got a non-member sibling?",
+  "8. One system used with two non-member antibodies (rat iodoacetate: Ishikawa 2015, then Xu 2016). Does the earlier paper date the track, making fasinumab's 2016 Phase 2b/3 result a prospective test (efficacy 6 same), or does the entry's own model source (Xu, online 16 days after the result) make it retro?",
+  "9. Cross-drug admission: a sibling antibody's toxicology (tanezumab healthy-joint studies, Gropp 2018) is scored against member drugs that each have their own toxicology track of the same kind, already contra. Is that a separate track, or the same evidence counted twice? The sibling sympathetic studies were left out on that ground."
+ ]
+}

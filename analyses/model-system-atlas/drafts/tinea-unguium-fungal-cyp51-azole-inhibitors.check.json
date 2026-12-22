@@ -1,0 +1,243 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/tinea-unguium-fungal-cyp51-azole-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 26936347 abstract carries the sentence verbatim; J-STAGE page shows released 2016-03-01. Japanese full text not read. Opener at the drug's first use in the rabbit model; 2011 system paper (AAC.00399-11) resolves.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Watanabe abstract (epub 2017-03-23) has the quote verbatim. Sato release of 2016-01-22 read: efficacy confirmed, no numbers. Rabbit data public 2016-03-01, after azoles worked in patients, so retro; year 2016 holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Garvey 2015 (PMC4356789, prepublished 2015-01-20) read in full; sentence is in the abstract. FDA review of NDA 215888 has no guinea pig hit, so model_filed false stands.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Paper gives itraconazole and terbinafine complete cure of about 35 to 50% in patients (ref 10, Epstein 1998) beside the model result. Model public 2015, after itraconazole worked: retro under the target rule.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Elewski abstract has the quote (P < 0.001). Viamet release dated 2017-01-06 read: ITT complete cure 0% vs 32-42%. Registry results posted 2020-11-04; complete cure needs negative KOH and culture. Year 2017 holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jones 2013 full text has the quote. Year 2010 holds, but confidence_note is wrong: the nail-penetration claim was first public in Topica's IND release of 2010-02-01 and again on 2011-06-20, not first on 2012-03-19.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudication_note": "Status and year 2010 stand. Both Topica releases re-read; confidence_note and judgement now date the claim to the IND release of 2010-02-01."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): year is the earliest date the comparison was public, sponsor press release included; house rule keeps the published paper as src and names the earlier source in confidence_note.",
+   "note": "Quote verbatim; same is supported. Topica release of 2011-06-20 already reported the trial and said the solution performed as the in-vitro nail model predicted; nail level against MIC90 came only with the paper. Propose 2011, src unchanged.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: the 2011-06-20 Topica release put both sides public (in-vitro nail crossing, patient PK, stated agreement), so year 2011; src stays Jones 2013. Nail level against MIC90 came in 2013."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Garvey 2015 abstract and full text carry the sentence. Opener for the oral oteseconazole track at the paper's year; superseded by the next entry.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; human side is unpublished phase 1 data cited in the model paper, so low confidence is right. Viamet 2016-03-02 release and FDA Cmin 2.53 µg/mL verified. The quote compares tissue with plasma, not with MIC: see rule question.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: model target is levels at or above MIC; the quoted human finding is tissue at or above plasma, with no human level against MIC. Same in 2015, or wait for a public human plasma level? Drafter's same kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sentence is verbatim in the PubMed abstract of Shimamura 2016; released on J-STAGE 2016-03-01. Japanese full text not read.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Watanabe abstract has the quote; complete cure was the primary endpoint. Sato 2016-01-22 release read; Matsuda 2016 cites 14.9% from the April 2016 package insert. Topica 2015-09-16 release quote verified; NCT01431820 has no results. Retro, 2016.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Garvey 2015 full text (Discussion) has the sentence verbatim. Opener for the oral track; skin model, no nail model for this drug.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; Discussion sets itraconazole's 35-50% complete cure in patients beside the model. First public 2015, after itraconazole's patient results: retro under the target rule.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Elewski abstract has the quote. Viamet 2017-01-06 release read: primary endpoint met, ITT 0% vs 32-42%. Registry counts (17/53, 19/53, 22/52, 18/54, 0/47) agree; results posted 2020-11-04. Prospective same, 2017.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Matsuda 2016 (PMC4956321) read in full: received 2016-02-08, published 2016-07-21; sentence is in the abstract. Opener at the paper's year; the next entry carries the status.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Discussion. Table 4 order is efinaconazole, luliconazole, ciclopirox; 14.9% is cited from the April 2016 Luconac package insert, so the index was fitted to a known result. Retro, class level, 2016.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Masumoto 2022 (PMC9675701) read in full; first online 2022-09-12 per Crossref. Quote verbatim; 90% efficacy rate 83% vs 42% confirmed in Results. Opener, same year as the retro entry that follows.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. The paper sets 14.9% beside its model data but draws its stated conclusion for efinaconazole only, so partial and low confidence are right. Published six years after the patient result: retro.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NDA 204153 pharmacology review (bundle) has the sentence; no hit for onychomycosis or nail solution, so the cream studies made no prediction for the nail solution. Untested, unpublished stands. PMDA review not read.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NDA 215888 integrated review (bundle) has the sentence; NCT02267356 started 2015-02-17, so the 2015 proxy opener holds. Toxicology first public 2022.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Elewski abstract has the quote; FDA review has the dog telemetry and rat liver text and says CL-005 safety matched the phase 3 trials. Toxicology public 2022, after the 2016-17 releases: retro, 2022. Partial versus contra: see rule question.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: retrodiction rule gives retro with partial when part is reproduced; safety rule makes a predicted harm that never appeared contra. Which governs a mixed retrodiction? Drafter's retro kept."
+  }
+ ],
+ "missing": [
+  "Earlier public source for dose entry 2 (in-vitro-human-toenail-penetration, luliconazole): Topica release of 2011-06-20, 'Topica Pharmaceuticals Announces Positive Results From Phase 1/2a Trial of Luliconazole for Treatment of Onychomycosis' (https://www.biospace.com/topica-pharmaceuticals-announces-positive-results-from-phase-1-2a-trial-of-luliconazole-for-treatment-of-onychomycosis): the 10% solution 'performed as we had predicted based on our in vitro pre-clinical work'.",
+  "Earlier public source for the model claim of dose entry 1: Topica IND release of 2010-02-01 (https://www.prnewswire.com/news-releases/fda-accepts-topicas-luliconazole-ind-to-begin-clinical-trials-in-onychomycosis-83236797.html), 'rapid penetration and therapeutically effectively levels in the nail bed'. No new entry owed; the confidence_note and judgement that dated the claim to 2012-03-19 were fixed at adjudication.",
+  "No further model system with a patient comparison was found for either member; no phase III failure or unreported negative trial was found (NCT01431820 and NCT01044381 have no posted results; the 2015-09-16 Topica release gives no data)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose entry 4 (oteseconazole, guinea pig): the model stated plasma and tissue levels at or above MIC with daily or weekly dosing; the quoted human finding is tissue at or above plasma, with no human level against MIC in the source. Is that a stated target reached (same), or does same wait for a public human plasma level (Viamet 2016-03-02 release, or FDA 2022 Cmin 2.53 µg/mL on the RVVC regimen)?",
+  "Dose entry 2: does a sponsor release that reports the trial and says the product performed as the in-vitro model predicted (2011), without the nail concentration, set the year, or does the year wait for the first public nail level against MIC90 (2013)?",
+  "Safety entry 3: a retrodiction that reproduced the dog's cardiac silence but whose rat liver findings (from 0.2 to 1.3 times the RVVC exposure) had no counterpart in patients. The brief allows retro with partial; the safety rule also says a predicted harm that never appeared is contra. Which governs for a mixed retrodiction?"
+ ],
+ "could_not_read": [
+  "Shimamura 2016 full text (Japanese); abstract and J-STAGE dates only.",
+  "Watanabe 2017 and Elewski 2021 full texts (paywalled); abstracts, the sponsor releases and the registry record read instead.",
+  "Luconac package insert and PMDA review (Japanese); the 14.9% figure in 2016 rests on Matsuda 2016's citation of the insert.",
+  "fc.py returned HTTP 402 (no Firecrawl credit); PMC pages, press releases and J-STAGE were fetched with curl and WebSearch instead."
+ ]
+}

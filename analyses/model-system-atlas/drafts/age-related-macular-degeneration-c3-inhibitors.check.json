@@ -1,0 +1,166 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/age-related-macular-degeneration-c3-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in FDA pharmacology review of NDA 217171 (fetched; not in the bundle). No ocular complement readout in dosed AMD eyes found in registry records or abstracts; search not exhaustive. 2014 is a proxy year."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and 3-12-2014 start date found in the review. 'Unpublished until 2023' is not exact: Apellis S-1/A of 2 Nov 2015 already stated the monkey intravitreal result, without doses."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF 'What the model is': for dose only the same drug's own patient result, public earlier, makes a model a retrodiction; CHECKER step 3 'a prospective model marked retrodiction'",
+   "note": "Monkey result was public in the 2 Nov 2015 S-1/A, before any pegcetacoplan patient result, so not a retrodiction; 15 mg tolerated public 2017. But the 2015 text gives no dose, so the margin number dates from 2023.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Evidence rule 2: tier 5 is patient-side only, and the 2015 S-1/A gave no dose. The margin was first public in the 2023 review, after pegcetacoplan's own patient dosing, so the retrodiction rule gives retro, year 2023."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yates 2007 DOI resolves (PMID 17634448, epub 2007-07-18); quote is the abstract's conclusion. FDA review cites C3 variants as rationale, so model_filed holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liao quote verbatim in abstract. Year 2017 holds: Apellis S-1 of 13 Oct 2017 reports the August 2017 primary analysis and the 0.1 threshold ('one-sided' not confirmed). Registry dates verified. DERBY miss is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Bora 2005 abstract: quote matches bar the C3(-/-) notation. NCT00473928 start 2007-05 verified. That the sponsor relied on this mouse is the drafter's inference; I found no sponsor document either."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry: results posted 2013-06-04; -12.1 (SD 87.2) vs 199.9 (139.6), no analysis posted; quote is in the outcome description. Contra in direction; prevention-knockout versus treatment of established lesions is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chi 2010 DOI resolves (PMID 20711711); quote verbatim. No member trial has drusen as primary (registry list checked). Whether the peptide was the AL-78898A analogue stays unverified."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in the review. The review also records anterior vitreous cells in all dosed groups including PEG control. The result was public in the 2015 S-1/A, not first in 2023."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "rule": "DRAFTER_BRIEF 'What the model is': for safety only the same drug's own patient result, public earlier, makes a model a retrodiction; evidence rule 6 (paired comparison dated at the later of its two sides)",
+   "note": "Label quote verbatim (section 5.3). Contra stands, but retrodiction should be false: the monkey 'no APL-2-mediated changes' claim was public 2 Nov 2015. Year is then when patient inflammation was first public, 2023 at latest; earlier date not verified.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Both score contra. Evidence rule 2 bars a tier 5 filing as the model side, so the model was public in 2023 and retrodiction stays true; a retrodiction that fails to reproduce is contra. Year 2023."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Bora quote as efficacy 3. FILLY start 2015-09-24 verified. The 2015 S-1/A says C3 inhibition might avoid progression to wet AMD, which supports the implied direction."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date (press release or SEC filing included), even when a later paper is the higher-tier source; CHECKER step 3 'a year later than the earliest public date'",
+   "note": "Liao quote verbatim; contra/opposite supported. The imbalance was public earlier: Apellis S-1 of 13 Oct 2017 reports a higher incidence of wet AMD, about 18% with exudation, in APL-2 eyes. Year should be 2017.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Both score contra; only the year differs. Evidence rule 6: the earliest public date governs, and the 13 Oct 2017 S-1 reported the exudation imbalance, so year 2017. Filing not re-opened; SEC refused the fetch."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "FDA PharmR NDA 217171 re-fetched: 21CATX-002, NZW rabbit, initiated 4-16-2021, 15 mg/eye on Days 1 and 30; vitreal cells in 9/12 APL-2 eyes, quote verbatim. Opener untested, year 2021 holds; first public 2023."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Label quote verbatim (section 5.3, Feb 2023 label). Rabbit study began Apr 2021, after pegcetacoplan's own patient inflammation was public (FILLY), so retro not same; 2023 is the later side. Review's conclusion says 'generally well tolerated'; one eye inflamed."
+  }
+ ],
+ "missing": [
+  "Pegcetacoplan in neovascular AMD has no efficacy track on the laser-CNV model: NCT03465709 (single-arm Phase 1b/2, 17 patients, primary safety; central subfield thickness +12.9 um at day 30, results posted 2020-09-16) and NCT02461771 (Phase 1 single ascending dose in wet AMD on anti-VEGF, results posted 2020-10-06). https://clinicaltrials.gov/study/NCT03465709",
+  "AL-78898A dose/safety failure not shown: Apellis S-1/A (2 Nov 2015) says Potentia/Alcon trials of APL-1 in GA had 'accumulation of drug in the eyes of patients over time' at therapeutically relevant monthly doses and development stopped; the draft records NCT01603043 only as terminated. No AL-78898A dose or safety track exists (its toxicology is unpublished). https://www.sec.gov/Archives/edgar/data/1492422/000119312515362509/d23325ds1a.htm",
+  "Rabbit intravitreal study 21CATX-002 (FDA pharmacology review NDA 217171, started 4-16-2021): vitreal cells 'considered test item-related' in 9/12 pegcetacoplan eyes and one eye with prominent inflammation 'likely test item-related'. A second model system for intraocular inflammation with no track; it would be a retrodiction. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/217171Orig1s000PharmR.pdf",
+  "Monkey intravitreal PK claim in the 2015 S-1/A ('little accumulation of the drug inside the vitreous humor or the serum over multiple injections') is a dose-side model statement public before patient data; not scored. https://www.sec.gov/Archives/edgar/data/1492422/000119312515362509/d23325ds1a.htm",
+  "Post-approval occlusive retinal vasculitis with pegcetacoplan (ASRS notice mid-2023, later added to the Syfovre label) and the EMA refusal of Syfovre (2024, benefit not clinically meaningful): both recalled from memory, not retrieved in this check; the draft says the vasculitis was not looked up. Neither is shown.",
+  "Sources I could not open: the 24 Aug 2017 Apellis topline release (IR site returned an empty page; the 13 Oct 2017 S-1 was used instead), Europe PMC searches (refused), Liao 2020 and Heier 2023 full text (abstracts only)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dating a toxicology study for the retrodiction test: 14CTX-001 ran in 2014 and the sponsor's SEC filing stated its qualitative result in Nov 2015 (tier 5, no doses), but the NOAEL and margin were first public in the 2023 FDA review. Does a tier 5 statement make the model side public, and can margin_stated be true when the number was public only after the trial?",
+  "Two identical Phase 3 trials reported the same day, one meeting its primary (OAKS) and one missing it (DERBY, p=0.062, same direction): does the track stay same, or does the missed primary add a contra? The co-primary rule covers endpoints within one trial only.",
+  "A knockout-from-birth prevention model (no laser CNV in C3-/- mice) paired with a single-injection treatment trial in established exudative AMD: is that a prediction the trial contradicted, or conditions the model never tested (untested)? The rule for untested regimens is written under safety only.",
+  "Can an efficacy model's benefit (C3 loss prevents CNV) be scored in the safety cell as an implied prediction when patients show the opposite as a harm (new exudation), given that the model source states no safety prediction?",
+  "Engagement for an intravitreal tile: pegcetacoplan's plasma complement readout was measured in subcutaneously dosed healthy volunteers and PNH patients. Does that open a second-route track on this tile, or is it outside the tile because the route and disease differ?"
+ ]
+}

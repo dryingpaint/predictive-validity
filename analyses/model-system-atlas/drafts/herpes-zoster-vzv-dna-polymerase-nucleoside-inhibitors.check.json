@@ -1,0 +1,257 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/herpes-zoster-vzv-dna-polymerase-nucleoside-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shigeta 1983 (PMID 6300257) quote verbatim in abstract; acyclovir was in the assay. Bean 1982 abstract confirms shedding 2 v 5 days, public before the model paper, so retro holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gnann 1998 (PMID 9593141) quote verbatim. Niimura 1990 and Machida 1990 abstracts also report no on-treatment virology; Machida is a susceptibility check. Full texts not read."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "McGuigan 2007 (PMID 17956908, epub 2007-10-22) quote verbatim. Cf1743 culture work was public by 2002-2003 (PMID 11961132, 12647310), so the track probably opens earlier; not verified, status unaffected."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in Tyring 2017 full text (PMC6139434). Swabs used for PCR diagnosis and resistance only; no viral load reported. NCT00900783 has no posted results."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Soike 1992 (PMID 1313071) quote verbatim; the stated target is a peak of 0.05 ug/ml. Human serum levels at 40 mg were not retrieved by me either (Yan 1997 abstract gives none)."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener; McGuigan 2007 quote verbatim in abstract. The abstract states no human exposure target."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "dose: `same` on a target the model system never stated (a sponsor trough, an MTD, the drafter's arithmetic)",
+   "note": "Pentikis 2011 quote verbatim (PMID 21444712, epub 2011-03-28). The stay-above-EC50 floor is the phase 1 paper's framing; McGuigan 2007 states no exposure target. Propose untested, no_prediction.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose rule: a target scores on the track of the model system that stated it. McGuigan 2007 states no human exposure target; the EC50 floor is the phase 1 paper's framing. Untested, no_prediction (rule 5)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Soike 1984 (PMID 6097178) quote verbatim. Model public after Bean 1982, so retro is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 1990,
+   "rule": "Dating (rule 6): year is the earliest public date of the comparison; a pairing is dated by the later side",
+   "note": "Bodsworth 1997 (PMID 9207355) quote verbatim; same holds. But Niimura 1990 (PMID 2288297), a placebo-controlled double-blind zoster trial, was public in 1990: effectiveness 79.6-80.4% v 42.0% on placebo.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: Niimura 1990 (PMID 2288297), placebo-controlled, was public in 1990 and the monkey result in 1984 (Soike 1984). Year 1990 is right; draft entry redated and re-sourced. Status same holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shigeta 1983 quote verbatim; retro against Bean 1982 holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 1990,
+   "rule": "Dating (rule 6): year is the earliest public date of the comparison; a pairing is dated by the later side",
+   "note": "Quote verbatim; over_predicted is supported by Whitley 1996 (PMID 8815706). Same year error as the monkey track: Niimura 1990 showed sorivudine beat placebo in zoster patients in 1990.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: culture side public 1983, Niimura 1990 patient result public 1990, so the pairing dates to 1990. Draft entry redated and re-sourced; over_predicted rests on the 1997 acyclovir comparison. Status same holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "McGuigan 2007 quote verbatim; retro holds. Opening year may be earlier (see engagement 3), not verified."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Efficacy scores whether the primary endpoint responded as predicted; rule 5 `unsettled`: patients were measured but the result is inconclusive",
+   "note": "Quote and superiority design (powered for a 25% cut v valacyclovir) found in full text. A miss against an active same-target drug, with authors claiming proof of concept, is inconclusive: untested, unsettled. The 2010 press release was not retrieved.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Contra needs a wrong prediction; a non-significant, numerically favourable difference against an active same-target drug with no placebo is inconclusive: untested, unsettled (rule 5). Open rule question: how a missed superiority test against an active comparator scores."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Soike 1984 quote verbatim; opener."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 1991,
+   "rule": "Dating (rule 6): year is the earliest public date of the comparison",
+   "note": "Quote verbatim; same holds for sorivudine alone. Earlier public tolerability: Hiraoka 1991 (PMID 1645332), side effects 7.8%, all mild (zoster share of cohort unknown); Niimura 1990's safety result is cut from its abstract.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 and the safety rule (this disease's patients decide): Hiraoka 1991's zoster share is unread and Niimura 1990's safety result is cut from its abstract, so 1991 is not source-backed. Year stays 1997; same holds."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Machida 1992 (PMID 1317147) quote verbatim; BVU, the metabolite, was tested too."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Diasio 1998 (PMID 9690942) quote verbatim; Watabe 1997 abstract dates the deaths to 1993, within 40 days of approval. Month of publicity not verified. Contra rests on an explicit no-interaction statement; see rule question 2."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Okuda 1997 (PMID 9029059, Feb 1997) quote verbatim; run to explain the deaths, so retro. Its abstract counts 15 deaths, Watabe and Okuda 1998 count 18."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote is verbatim but says nothing about toxicology; the model's existence is inferred from the drug entering phase 1. De Clercq 2022 (PMC9028626) full text names no toxicology either. Untested stands by default."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Desgranges 1986 (PMID 3943086) quote verbatim in abstract; opener. Animals got BVU or brivudine i.p., never sorivudine, so product_in_model false is right. Admission rests on open rule question 4."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Diasio 1998 (PMID 9690942) quote verbatim, source's misspelling kept. Model is 1986, before any patient result, so same not retro. 1993 not verified to the month; Nature 1994-06-30 (PMID 8008052) reports the deaths. Holds only if rule question 4 admits BVU.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does a harm shown in rodents given BVU, the member drug's metabolite, and brivudine (Desgranges 1986) open a safety track for sorivudine with product_in_model false? Same stands only if BVU is admitted; otherwise untested, no_prediction."
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Ogura 1998 (PMID 9464498, print 1998-01-09) quote verbatim. Abstract says the study was run to clarify the 18 deaths and ties the result to them, so retro and comparison_stated hold. Erratum not read."
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Kanamitsu 2000 (PMID 10725316) quote verbatim. Built after the deaths, so retro. The 5-fold human figure was checked against no human 5-FU level (only rats, 11-fold); direction_only is right. Stricter reading: untested, not_measured."
+  }
+ ],
+ "missing": [
+  "Desgranges 1986, Cancer Res 46:1094-101 (PMID 3943086): rats and leukemic mice given BVU, sorivudine's own metabolite (and brivudine), before 5-FU showed irreversible inhibition of the 5-FU-degrading enzyme, an 8-fold rise in 5-FU exposure and increased 5-FU toxicity. A prospective animal safety track (product_in_model false) that predicted the 1993 deaths; the draft set it aside as outside the member list, though the brief allows animals dosed with a sibling drug. It changes the tile note's reading that the interaction was unforeseen.",
+  "Niimura 1990, Adv Exp Med Biol 278:267-75 (PMID 2288297, doi:10.1007/978-1-4684-5853-4_27): placebo-controlled double-blind dose-finding trial of sorivudine (YN-72) in 226 zoster patients; effectiveness 79.6%, 80.4% and 61.5% against 42.0% on placebo. The earliest public patient efficacy result, seven years before the entry's 1997; the draft says the Japanese trials were not retrieved.",
+  "Hiraoka 1991 (PMID 1645332) is cited only in a confidence note: a randomized dose comparison in immunocompromised patients with VZV infection, 150 mg/day rated very effective in 56.0% against 15.0% at 30 mg/day, side effects 7.8%, all mild.",
+  "Diasio 1998 abstract: three deaths from the 5-FU interaction occurred during the Japanese clinical trials, before approval. The draft's safety cell dates the first patient signal to the 1993 post-marketing deaths and does not record the trial deaths or when they became public.",
+  "Not retrieved by the checker (web search budget exhausted): the Inhibitex December 2010 top-line release that dates efficacy 6; any report of the terminated phase 3 (NCT02412917: terminated, 237 enrolled, completion 2017-11, no results, no reason given); an FDA advisory or review document on sorivudine (Diasio says the interaction led to disapproval in the US); human sorivudine serum levels against the monkey paper's 0.05 ug/ml target."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A superiority trial against an active drug of the same target misses its primary endpoint, with no placebo arm: is that `contra` for a culture model that ranked the drug above the reference drugs, or `untested`/`unsettled` because the trial cannot show the drug did not work? The efficacy rules cover co-primary, non-inferiority and single-arm designs but not this one.",
+  "A culture assay states explicitly that a combination shows no interaction, but lacks the organs the harm runs through (gut flora, liver enzyme) and read antitumour activity, not host toxicity. Is that a stated prediction that failed (`contra`), or no prediction (`untested`)? The cannot-show exemption is written for silence only.",
+  "Is a culture EC50 that the sponsor's phase 1 paper uses as its exposure floor a dose target stated by the model system, when the model paper itself named no human exposure target?",
+  "Does a harm shown in animals dosed with the member drug's metabolite and a sibling drug (Desgranges 1986: BVU and brivudine with 5-FU) open a safety track for the member drug with product_in_model false, or is it set aside as evidence from a drug outside the member list?",
+  "A retrodiction whose human number was never set against a patient measurement (Kanamitsu 2000: predicted 5-fold rise in 5-FU exposure, patients known only to have died of 5-FU toxicity): is reproducing the direction enough for `retro`, or is it `untested` with `not_measured`?",
+  "Checker step 4 asks for the system the class relied on. Desgranges 1986 was public but run by another group to boost 5-FU, and no sorivudine source found cites it before the deaths. Does a public model the programme did not rely on score `same`?"
+ ]
+}

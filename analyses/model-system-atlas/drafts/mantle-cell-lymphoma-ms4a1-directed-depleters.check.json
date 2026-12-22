@@ -1,0 +1,235 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/mantle-cell-lymphoma-ms4a1-directed-depleters.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in PMC6992935 full text; epub 2020-01-23. ASH 2018 abstract text unreadable (403), so whether the monkey study was public in 2018 stays open."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Model-side quote verbatim. Retro follows the target rule, but the patient side (rituximab B-cell depletion) has no source or quote; drafter says general knowledge.",
+   "rule": "Evidence rule 3: no quote, no status; retrodiction target rule"
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PubMed abstract (PMID 34508654, epub 2021-09-08). ASCO 2020 abstract read: no B-cell depletion reported. ASH 2019/2020 abstracts unreadable, so an earlier year is not excluded."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in full text. Monkey study states no human dose or margin; FDA review gives no starting-dose derivation. A separate PK-model exposure threshold existed by ASCO 2020 (see missing)."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Clause found in FDA review (lines 9124-9126). ASH 2020 abstract (10.1182/blood-2020-139457) confirmed by title and date 2020-11-05 only; Li 2022 paper not read."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in FDA review section 19.4; review says model used clinical PK, biomarker and response data from dose escalation, so own-drug retrodiction holds. 2020 date rests on abstract title."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found (review line 5397). 38 MCL patients got the 48 mg regimen the model named. No exposure or trimer measure in MCL; 'reached' means regimen delivered. See rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PubMed abstract. ASH 2018 title names in-vivo anti-tumour activity; text unreadable. NCT03625037 has no posted results (checked 2026-12-17)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "JeKo-1 table cell found in FDA review; absent from Engelberts 2020 full text, so 2023 dating holds. Foran 2000 abstract now read: MCL response 38% new, 37% pretreated. Cite Foran as the patient source."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PubMed abstract (PMID 33602901). ASH 2019 abstract (2019-11-13) confirmed by title, which names DLBCL, FL and MCL ex vivo."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lysis quote verbatim in 2021 abstract. 2019 date rests on ASH title, which states potent ex-vivo activity in MCL cells. Foran abstract read. No epcoritamab MCL response found on PubMed or registry."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in full text. FDA review confirms cytokine-linked death at 1 mg/kg IV and lower cytokines SC."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Quote and monkey findings confirmed in FDA review. Open: monkey data public 2020-01-23; first patient safety abstract dated 2019-11-13 (ASH, unreadable). If it reported CRS and ASH 2018 lacked monkeys, this is retro, not same.",
+   "rule": "Retrodiction, dose and safety: same drug's own earlier patient result"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Baliga ASH 2019 abstract (Crossref, 2019-11-13). Opener, untested. Monkey text says 'bispecific IgM', not IGM-2323; Oyasu 2023 names surrogate IGM-2324, so product_in_model null stands unresolved.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Model quote verbatim. Patient side now sourced: Maloney 1997 abstract (PMID 9310469) read, B-cell depletion sentence verbatim. Monkey public 2019, after rituximab patients; retro under the target rule.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Budde ASH 2020 abstract (2 mantle cell of 8). Monkey public 2019-11, patient depletion 2020-11, so prospective: same. One evaluable patient; ASH 2021 biopsy sentence also found. Low confidence is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Baliga 2019. Margin stated before any patient result (depletion at 300 ug/kg per ASCO 2020 wording, tolerated to 25 mg/kg); no human target. Opener untested with margin_stated true holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote, 'no DLTs' and 'MTD not reached' verbatim in Budde ASH 2021 (3 MCL of 29). Margin half only, decision 16: same. ASH 2020 already had no DLT to 30 mg, below active doses, so 2021 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Leabman EHA 2022 abstract (OpenAlex, 2022-06). Opener of the fitted binding-model track; in_silico coding reasonable. Li ESMO 2021 title concerns low-CD20 killing, not this model, so 2022 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote and the 600/1000 mg lower-response sentence verbatim in the same abstract, which states the comparison. Model follows the drug's own patient result: retro, not same. NCT04082936 phase 2 unreported.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Baliga 2019; pooled response quote verbatim in Budde 2021. No MCL-specific response exists, so untested/unsettled holds. Note: B-cell elimination (2019) and the Raji xenograft (2023) share one model_id.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Baliga 2019. Patient safety is the mixed cohort only (3 MCL of 29; CRS 5/12 fixed, 1/17 titration, one Gr3 SAE): untested/unsettled under the mixed-cohort rule.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Imvotamab (IGM-2323), cynomolgus monkey, iv: Keyt ASCO 2020 (doi 10.1200/jco.2020.38.15_suppl.e15007, abstract read) reports complete B-cell depletion above 300 ug/kg, no adverse effects to 25 mg/kg and low IL-6, claiming killing dissociated from cytokine release. Engagement and safety tracks. Earlier: Baliga ASH 2019 (10.1182/blood-2019-131650, title only). Later surrogate IGM-2324 tissue depletion: Oyasu AACR 2023 (10.1158/1538-7445.am2023-4120, abstract read).",
+  "Imvotamab patient side: phase 1 in B-cell malignancies, ASH 2020 (10.1182/blood-2020-134983), ASH 2021 (10.1182/blood-2021-153355), PD and biomarkers ASH 2022 (10.1182/blood-2022-163235): titles only, pages returned 403, so the MCL count and any MCL response are unverified. EHA 2022 abstract (below) states 60% response at 100 mg, low CRS, no ICANS up to 1000 mg, in mixed NHL. NCT04082936 lists MCL, terminated for pipeline prioritisation, no results posted.",
+  "Imvotamab dose model: Leabman EHA 2022 P1276 (10.1097/01.hs9.0000847968.95263.25, abstract read): bell-shaped in-vitro response and a mechanistic synapse-binding model, built after lower responses at 600-1000 mg were seen, supporting 100 and 300 mg for Phase 2. A dose track (retrodiction, then untested since Phase 2 stopped).",
+  "Imvotamab efficacy models: Li ESMO 2021 841P (10.1016/j.annonc.2021.08.134), Hart AACR 2022 (10.1158/1538-7445.am2022-4179), Logronio ICML 2023 with loncastuximab (10.1002/hon.3164_413): titles only.",
+  "Epcoritamab PK-model exposure threshold before the PBPK/PD model: Hutchings ASCO 2020 (10.1200/jco.2020.38.15_suppl.8009, abstract read, 2020-05-20): 'Anti-tumor activity was observed at minimal efficacy threshold (based on PK modelling)'. A model-stated exposure target with no dose track; it may also move the in-silico opener to May 2020.",
+  "Not found, searched: any epcoritamab MCL response rate (PubMed 'epcoritamab AND mantle cell' returns three papers, none with it; ClinicalTrials.gov NCT03625037 hasResults false; FDA review has MCL safety only). Web search was unavailable, so congress abstracts after 2023 were not searched.",
+  "Top-level note says no imvotamab model source was retrieved; the items above exist and the note should change.",
+  "Models pass, still unread: imvotamab patient PD (ASH 2022, 10.1182/blood-2022-163235) and Li ESMO 2021 841P (10.1016/j.annonc.2021.08.134) have no abstract text in Crossref, OpenAlex, Semantic Scholar or Europe PMC; the ASH 2022 blood and tumour B-cell depletion data could add a later engagement entry on the monkey track. Whether the 2019 monkeys received imvotamab or surrogate IGM-2324 is not stated in any abstract read."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement target rule across formats: does rituximab's B-cell depletion make every later CD20 model's depletion readout a retrodiction, and may that patient side rest on general knowledge with no source and no quote?",
+  "A retrodiction scored against a non-member's patients (rituximab iv): do drug, route and src hold the track's member drug and route (epcoritamab sc, model source) or the patients compared (rituximab iv, the patient paper)?",
+  "Dose 'target reached' for an in-silico model fitted to the same trial's escalation data: is giving the dose it named enough for same when no exposure or trimer measure exists in this disease, and the sponsor chose that dose from the model?",
+  "Safety retrodiction by public date: a monkey study run before first dosing but first public (2020-01) after the first patient safety abstract (2019-11). Does post-dating by publication alone make it a retrodiction?",
+  "Second member with no disease-specific result: imvotamab's trial enrolled MCL but reported mixed-NHL data only and its monkey work partly used a surrogate (IGM-2324). Do its tracks open as untested/unsettled with product_in_model false, or stay out of this tile?"
+ ]
+}

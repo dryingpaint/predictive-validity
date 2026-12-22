@@ -1,0 +1,251 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/alcohol-dependence-tacr1-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote found in bundled review text (section 13.1.1). Opener, untested. The review also files a dog apomorphine-emesis PD study, so the note 'no animal PD is public' is wrong; see missing."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): the year is the earliest date both sides of a paired comparison were public, even when a later document is the cited source.",
+   "note": "Retro stands. Human PET (93% at 100 mg) was public in Tauscher 2010, epub 2009-12-16; sub-nanomolar LY686017 tissue binding (Kd 0.34 nM) in Gackenheimer 2011, epub 2011-02-04. Both sides public 2011, not 2026.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Status undisputed. Evidence rule 6: a paired comparison dates from the later of its two sides' earliest public versions, whichever source is cited; PET 2009, binding 2011, so year 2011."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote found in review section 13.1.5. Opener, untested; 2006 is the stated proxy (NCT00310427 start 2006-03 confirmed in the registry)."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Dog NOAEL footnote found verbatim. Registry NCT00805441: results posted 2018-02-13, 0 serious events in 92 on drug, confirmed. Own-drug patient tolerability preceded the animal margin, so retro. Review posting year 2026 taken from the URL, not fetched."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "DOI and PMID 18276852 resolve to George 2008 (epub 2008-02-14); quote verbatim in the abstract. Opener, untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in abstract. Registry NCT00310427 lists spontaneous craving (AUQ) as primary; results posted 2010-04-09. NCT00805441 heavy drinking days -68.6% vs -57.4% at week 12, no analysis posted, confirmed; whether it moves the track is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "DOI resolves to Schank 2011 (PMID 21340476, epub 2011-02-22); quote verbatim in abstract. Opener, untested. Full text gives L822429 i.p./s.c., a sibling drug, as the draft records."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim. Published three years after the patient craving result, so a retrodiction; full text sets rat and human results side by side. Stress effect reproduced, self-administration and cue effects not: retro, partial holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "DOI resolves to Schank 2013 (PMID 23419547, epub 2013-02-16); quote verbatim in abstract. No registry record of a member trial stratifies by TACR1; untested, not_measured holds. Absence of any genotype analysis not searchable beyond PubMed."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in abstract. Review's account of Trial H8R-MC-HJAP reports exposure only, no sedation measure, confirmed. Somnolence 7/92 vs 0/91 in NCT00805441 confirmed, with no drinking-linked measure. Untested, unsettled holds."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Both sentences found consecutively in review section 13.1.5. Opener, untested."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Model quote verbatim (dogs, 1500 mg/kg/day); mouse hyperactivity at 43-fold confirmed. Registry counts confirmed: somnolence 7/92 vs 0/91, dizziness 7 vs 3. Retrodiction that did not reproduce the harm: contra follows the rule, on one mild event."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in bundled review text (section 13.1.1; section 6.1 gives the doses as 0.3, 1.0, 3.0 mg/kg). Opener, untested; 2006 is the stated proxy. Label has no dog emesis text.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Trial 3401 quote verbatim in the review (-25.9%, p<0.0001). Dog data first public in the review, after human NK-1 anti-emetic results, so retro, not same. Motion-sickness subjects, coded other_disease. Earlier public date of Trial 3401 not looked up.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMID 20018493 resolves to Tauscher 2010 (epub 2009-12-16); quote verbatim in abstract. Opener, untested; 2004 is a proxy from the social anxiety trial start, taken from the draft and not re-read in the registry.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in abstract. Model was fitted before the trial it dosed and both were first public together in 2009; no earlier patient exposure result for the drug, so same, not retro. Patients had social anxiety disorder; occupancy not measured in them.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "DOI and PMID 20112009 resolve to Thorsell 2010 (epub 2010-01-30); quote verbatim in abstract. Opener, untested. Mice got L-703,606 i.p., a sibling antagonist, product_in_model false as coded.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in abstract. Published 2010-01-30, after George 2008 (epub 2008-02-14) reported lower craving on LY686017, so retro and year 2010 hold. Pairing is the drafter's; mouse drinking against patient craving, direction only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "DOI and PMID 19553914 resolve to Seneviratne 2009 (epub 2009-06-24); quote verbatim in abstract. Opener, untested; 271 cases and 337 controls confirmed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2009,
+   "rule": "Evidence rule 5: a model that gave nothing checkable in people is `untested` (`no_prediction`); `retro` is only for a retrodiction that reproduced the human data.",
+   "note": "Quote verbatim in abstract, where the patient craving result is cited as rationale only. The lead SNP is synonymous and the abstract says its effect on NK1R is unknown, so the association states no direction to reproduce: untested, no_prediction.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status table and rule 5: retro needs the human result reproduced, in direction. An association whose variants' effect on the receptor is unknown states no direction for an antagonist: untested, no_prediction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in George 2008 abstract (PMID 18276852). Untested, unsettled is consistent with the earlier verdict on NCT00805441 (drinking numbers posted without a test); registry figures taken from that verdict, not re-read. Whether direction scores it is the open rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Tauscher 2010 (doi:10.1016/j.euroneuro.2009.10.005, epub 2009-12-16): peer-reviewed report of the LY686017 human PET occupancy (25% at 1 mg to 93% at 100 mg) and the PK/occupancy model behind the 50 mg dose. It is the tier 1 patient side of the engagement comparison and dates it before 2026. It also says LY686017 'showed activity in preclinical anxiety models', which are not named in the abstract.",
+  "Gackenheimer 2011 (doi:10.1016/j.npep.2011.01.003, epub 2011-02-04): [3H]-LY686017 binding in guinea pig brain, Kd 0.34 nM. The draft sets it aside as 'not a track', but it is the same in-vitro binding system as the draft's engagement track and made the model side public in 2011.",
+  "FDA review NDA 220152, section 13.1.1: tradipitant at 0.3 mg/kg and above reduced apomorphine-induced emesis in beagle dogs. This is a filed in-vivo PD model of a member drug with no track; the draft's judgement says no animal PD readout for a member drug is public. Its human counterpart is emesis in another indication, so in this tile it would open as untested.",
+  "Schank 2011 full text (PMC3192232): L822429 'did not affect total locomotor activity' in the rats. If a behavioural control counts as a safety statement, the rat system has a safety track to set against the somnolence in NCT00805441 (see rule questions).",
+  "Registry NCT00310427 adverse events (posted 2010-04-09): fatigue 11/25 on LY686017 vs 5/25 on placebo, 0 serious events. An earlier, same-disease patient record of the sedation-like harm than the 2018 record the safety cell cites; the draft does not mention it.",
+  "Not verified: any published or sponsor statement of the outcome of NCT00805441 or of serlopitant's NCT00835718 (terminated, 162 enrolled, primary completion 2010-03-11, no results posted; registry confirmed). Europe PMC and PMC full-text searches were refused and one web search found nothing. A trial of aprepitant (not a member) in alcohol dependence with PTSD is recalled from memory and was not re-checked."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A randomised trial whose registry record posts the primary endpoint's numbers with no statistical analysis and which was never published (NCT00805441: heavy drinking days -68.6% vs -57.4% at week 12, SD about 40, 91 vs 90): does it leave the track unchanged, score by direction as a single-arm trial would, or count as a failure? My rough two-sample test on the posted means gives p near 0.07.",
+  "The knockout mouse's readout was drinking; the first trial's registered primary was craving, which the authors call a surrogate; a later trial measured drinking itself. Which patient endpoint governs the track once the model's own readout has been measured in patients?",
+  "Dating a paired comparison whose cited source is a late regulator document when each side was public earlier in other papers (PET in 2009, binding in 2011): does the year follow the earliest public version of each side from any admissible source, as I assumed, or the cited document?",
+  "Safety: is a mild self-reported event (somnolence, 7.6% vs 0) a harm 'the species could have shown' in a standard toxicology neurological examination, so that the animals' silence is contra, or is it below what such studies can detect?",
+  "Does a behavioural-specificity control in an efficacy paper (no change in locomotor activity, with a sibling compound) count as a 'well tolerated' statement that opens a safety track for that model?"
+ ]
+}

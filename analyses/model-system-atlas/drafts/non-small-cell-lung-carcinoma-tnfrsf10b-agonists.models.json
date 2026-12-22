@@ -1,0 +1,140 @@
+{
+ "tile": "non-small-cell-lung-carcinoma-tnfrsf10b-agonists",
+ "searched": [
+  "sources/manifest.csv rows for the tile: both members 'no NDA/BLA', no FDA/EMA review to grep",
+  "PubMed esearch: conatumumab[tiab] OR tigatuzumab[tiab] OR CS-1008[tiab] OR \"AMG 655\"[tiab] (58 records, all titles read)",
+  "PubMed efetch abstracts: 23370314 (Paz-Ares 2013), 24148258 (Reck 2013), 21251615 (Wilson 2011), 20623688 (Zoog 2010), 20150762 (Kaplan-Lefko 2010), 22932917 (Kay 2012), 25043603 (Graves 2014), 21571804 (Rossin 2011), 20947515 (Herbst 2010), 21161528 (Doi 2010), 26291055 (Kang 2015)",
+  "PMC full text PMC3487388 (Kay 2012 tumour-regression model) searched for clinical, patient, human, dose, trough",
+  "PubMed elink to PMC for Reck, Paz-Ares, Herbst, Wilson, Kaplan-Lefko, Graves: none in PMC",
+  "ClinicalTrials.gov API: NCT00534027 and NCT00991796 (neither has posted results)",
+  "Crossref: Paz-Ares 2013 and Reck 2013 deposit dates",
+  "WebFetch cell.com Graves 2014 full text: refused (403); ascopubs.org ASCO 2012 abstract 7536: page returned no abstract text",
+  "Europe PMC search (member drugs; key PMIDs): service unavailable (503), not retried",
+  "WebSearch for a pre-2013 conatumumab NSCLC phase 2 congress report: not run, session search budget used up"
+ ],
+ "added_models": [
+  {
+   "model_id": "fcgr-crosslinking-xenograft-mice",
+   "model": "Tumour-bearing mice lacking or expressing Fc-gamma receptors, dosed with the DR5 antibody drozitumab",
+   "model_kind": "animal",
+   "model_first_use_year": 2011,
+   "prediction_level": "patient",
+   "cells": {
+    "efficacy": [
+     {
+      "subjects": "patients",
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": "https://doi.org/10.1016/j.ccr.2010.11.012",
+      "model_src_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": 2011,
+      "print_year": 2011,
+      "registry_date": null,
+      "model_filed": null,
+      "product_in_model": false,
+      "model_kind": "animal",
+      "retrodiction": false,
+      "imported_from": null,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": "unresolved",
+      "confidence": "low",
+      "confidence_note": "Abstracts only (PMID 21251615, 24148258). Reck 2013 epub 2013-10-01; whether the ASCO 2012 abstract 7536 already carried the genotype subset was not read (page refused). NCT00991796 has no posted results. Which genotype defined the subset is not in the abstract.",
+      "judgement": "Paired by me: the mouse work used drozitumab, a DR5 antibody outside the member list (product_in_model false), and I could not read whether either trial paper cites it. Not a retrodiction: no genotype-split patient result for a DR5 agonist was public before January 2011. Left untested (unsettled) rather than same/partial because the genotype result is a non-significant subgroup trend. One entry only: the 2013 patient result changes no status, so it sits in patient_trials.",
+      "prediction_level": "patient",
+      "route": "iv",
+      "population_group": "biomarker_selected",
+      "combination_with": "carboplatin and paclitaxel",
+      "model_id": "fcgr-crosslinking-xenograft-mice",
+      "model": "Tumour-bearing mice lacking or expressing Fc-gamma receptors, dosed with the DR5 antibody drozitumab",
+      "model_first_use_year": 2011,
+      "drug": "tigatuzumab",
+      "year": 2011,
+      "status": "untested",
+      "untested_reason": "unsettled",
+      "population": "Chemotherapy-naive advanced NSCLC, split by Fc-gamma receptor genotype",
+      "note": "Mice: DR5 antibody needs Fc-gamma receptors to kill tumours. NSCLC trial, favourable-genotype subset (n=25): PFS HR 0.47, CI crossing 1, no OS difference.",
+      "short": "Fc receptor genotype subset: trend only",
+      "reason": "Genotype subgroups too small to settle",
+      "src": "https://doi.org/10.1016/j.ccr.2010.11.012",
+      "srcLabel": "Wilson 2011",
+      "quote": "Interaction of the DR5-agonistic antibody drozitumab with leukocyte FcγRs promoted DR5-mediated tumor-cell apoptosis.",
+      "endpoint_role": null,
+      "outcome_tested": null,
+      "patient_trials": [
+       {
+        "nct": "NCT00991796",
+        "registry_date": null,
+        "doi": "10.1016/j.lungcan.2013.09.014",
+        "quote": "In a prospectively-defined Fc gamma receptor genotype subset (n=25), there was a non-significant trend toward increased PFS with tigatuzumab versus placebo (HR=0.47; 95% CI: 0.16, 1.35) but no difference in OS."
+       }
+      ]
+     },
+     {
+      "subjects": "patients",
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": "https://doi.org/10.1016/j.ccr.2010.11.012",
+      "model_src_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": 2011,
+      "print_year": 2011,
+      "registry_date": null,
+      "model_filed": null,
+      "product_in_model": false,
+      "model_kind": "animal",
+      "retrodiction": false,
+      "imported_from": null,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": "unresolved",
+      "confidence": "low",
+      "confidence_note": "Abstracts only (PMID 21251615, 23370314). Paz-Ares 2013 was registered with Crossref 2013-01-30, print March 2013; no earlier phase 2 report found (web search exhausted). NCT00534027 has no posted results. The abstract gives the genotype split for OS, not for the primary endpoint PFS. Conatumumab itself needs a cross-linker in vitro (Kaplan-Lefko 2010, PMID 20150762).",
+      "judgement": "Paired by me: the mouse work used drozitumab, a DR5 antibody outside the member list (product_in_model false), and I could not read whether either trial paper cites it. Not a retrodiction: no genotype-split patient result for a DR5 agonist was public before January 2011. Left untested (unsettled) rather than same/partial because the genotype result is a non-significant subgroup trend. One entry only: the 2013 patient result changes no status, so it sits in patient_trials.",
+      "prediction_level": "patient",
+      "route": "iv",
+      "population_group": "biomarker_selected",
+      "combination_with": "carboplatin and paclitaxel",
+      "model_id": "fcgr-crosslinking-xenograft-mice",
+      "model": "Tumour-bearing mice lacking or expressing Fc-gamma receptors, dosed with the DR5 antibody drozitumab",
+      "model_first_use_year": 2011,
+      "drug": "conatumumab",
+      "year": 2011,
+      "status": "untested",
+      "untested_reason": "unsettled",
+      "population": "Chemotherapy-naive advanced NSCLC, split by Fc-gamma receptor genotype",
+      "note": "Mice: DR5 antibody needs Fc-gamma receptors to kill tumours. NSCLC trial: FCGR3A V-allele carriers OS HR 0.72 (0.43-1.23), F/F HR 1.37; PFS by genotype not reported.",
+      "short": "FCGR3A V carriers: OS trend only",
+      "reason": "Genotype subgroups too small to settle",
+      "src": "https://doi.org/10.1016/j.ccr.2010.11.012",
+      "srcLabel": "Wilson 2011",
+      "quote": "Interaction of the DR5-agonistic antibody drozitumab with leukocyte FcγRs promoted DR5-mediated tumor-cell apoptosis.",
+      "endpoint_role": null,
+      "outcome_tested": null,
+      "patient_trials": [
+       {
+        "nct": "NCT00534027",
+        "registry_date": null,
+        "doi": "10.1097/JTO.0b013e31827ce554",
+        "quote": "conatumumab treatment was associated with a trend toward longer overall survival (HR 0.72 [0.43-1.23]) among V-allele carriers (V/V or F/V; n = 54) but not among F-allele homozygotes"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "considered_not_added": [
+  "Colo205 fine-needle-aspirate caspase-3 assay (Zoog 2010, PMID 20623688): same system as the draft's colo205-xenograft-caspase-pd track; its abstract says patient aspirates were characterised but gives no on-drug patient result.",
+  "DR5 clustering by Apo2L/TRAIL plus AMG 655 in cell lines and xenografts (Graves 2014, PMID 25043603): the abstract says it asks 'why Apo2L/TRAIL and AMG 655 preclinical data were not predictive of clinical response', a stated comparison made after the trials, but does not say whether antibody alone reproduced the clinical failure, nor which lines were used; full text refused. Its forward prediction (the two agents together) was never tested in patients. A lead for a retro/contra entry on conatumumab efficacy once the full text is read.",
+  "Intracellular-signalling tumour-regression model on Colo205 xenografts (Kay 2012, PMID 22932917, full text read): fits mouse tumour volumes only; states no human dose or exposure target and makes no patient comparison. It is not the source of the 20 mg/kg target.",
+  "64Cu-DOTA-conatumumab PET in Colo205 xenograft mice (Rossin 2011, PMID 21571804): proposed for measuring on-target occupancy; no human imaging with it found, so no comparison.",
+  "Caspase-8 expression in Ewing sarcoma lines and a patient-derived xenograft (Kang 2015, PMID 26291055): another disease, no patient comparison.",
+  "Tigatuzumab and conatumumab combination-sensitisation cell-line studies (sorafenib, bortezomib, dovitinib, ganitumab; hepatocellular, pancreatic, colorectal): other diseases, no NSCLC patient comparison.",
+  "In-silico dose models, human challenge, patient-derived NSCLC organoids or ex-vivo sensitivity, co-clinical PDX: none found for either member.",
+  "Still open, unchanged by this pass: where conatumumab's 20 mg/kg target came from (Herbst 2010 full text not in PMC), Reck 2013's liver adverse-event table, any pre-2013 conatumumab phase 2 report, and conatumumab's toxicology."
+ ]
+}

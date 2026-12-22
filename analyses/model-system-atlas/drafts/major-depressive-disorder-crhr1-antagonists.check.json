@@ -1,0 +1,220 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/major-depressive-disorder-crhr1-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2002,
+   "rule": "Retrodiction: for engagement a model result first public after a patient result on the same target, member or not, is a retrodiction; one that did not reproduce it is contra",
+   "note": "Gully 2002 abstract (PMID 11907190) verbatim. Zobel 2000 abstract: R121919 did not impair ACTH/cortisol after CRH challenge in depressed patients. Rat result post-dates it and does not reproduce it: strict reading is retrodiction, contra.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does an uncontrolled patient observation (Zobel 2000, open label) make the 2002 rat result a retrodiction, and if it opens the track contra, can the prospective 2020 same follow it? Rules conflict; drafter's untested kept."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2020,
+   "rule": "Dating (evidence rule 6): year is the earliest public date, congress abstract included",
+   "note": "Auchus abstract verbatim (PMID 34653252, entrez 2021-10-15; NCT03525886 results 2022-05-03). Same trial's ACTH fall (-54%, cohort 1) was public in ENDO 2020 abstract OR25-03, doi:10.1210/jendso/bvaa046.221, epub 2020-05-08. Year 2020; a 2019 press release was not checked.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 dating: ENDO 2020 abstract (online 2020-05-08, Crossref, read) made the ACTH fall public; draft year and source set to 2020. Same stands; the retrodiction question on entry 1 stays open."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Schwandt abstract (PMID 27109623, epub 2016-04-25) verbatim; full text not open, so 'predicted by rat data' unseen. Retro holds: Turcu epub 2016-01-11 confirmed. NCT01187511 results 2016-11-07 confirmed."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gully 2002 abstract verbatim; it states no human exposure, occupancy or margin target. untested/no_prediction supported."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Dunlop 2017 full text (PMC5683912) verbatim: dose from Phase 1 tolerability. Schwandt's 10 mg/kg rat dose not seen (full text closed). untested/no_prediction supported."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (PMID 11907191). NCT01034995 has no posted results, but Spierling & Zorrilla 2017 Table lists SSR125543 'Lacked efficacy', citing Sanofi Report DFI5687, Sept 2011; report not retrievable, so contra (2011) is unconfirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2011,
+   "rule": "Dating (evidence rule 6): year is the earliest date the comparison was public",
+   "note": "Dunlop sentence verbatim. Registry: -4.3150 vs -4.5629, p=0.703, posted 2017-11-17. GSK summary retrieved (report RM2010/00244/00, same numbers); its PDF was created 2011-01-27, so public no earlier than 2011. Contra stands.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6 dating: public date is the posting, not the report number's year; GSK summary PDF created 2011-01-27. Contra stands; draft year set to 2011."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (PMID 11907191). NCT01034995 has no posted results, but Spierling & Zorrilla 2017 Table lists SSR125543 'Lacked efficacy', citing Sanofi Report DFI5687, Sept 2011; report not retrievable, so contra (2011) is unconfirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2011,
+   "rule": "Dating (evidence rule 6): year is the earliest date the comparison was public",
+   "note": "As efficacy 2: quote verbatim, registry p=0.703, class-proxy contra stands; GSK summary PDF created 2011-01-27, so year 2011 not 2010.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6 dating, as efficacy 2: GSK summary public no earlier than 2011-01-27. Class-proxy contra stands; draft year set to 2011. Which tracks a proxy failure scores on stays an open question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (PMID 15321734). NCT01034995 has no posted results, but Spierling & Zorrilla 2017 Table lists SSR125543 'Lacked efficacy', citing Sanofi Report DFI5687, Sept 2011; report not retrievable, so contra (2011) is unconfirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (PMID 16452986; epub 2006-02-01). NCT01034995 has no posted results, but Spierling & Zorrilla 2017 Table lists SSR125543 'Lacked efficacy', citing Sanofi Report DFI5687, Sept 2011; report not retrievable, so contra (2011) is unconfirmed."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Dunlop 2017 full text verbatim. NCT00733980 female-only; SAE 0/74 vs 1/76, nausea 15/74 vs 10/76 confirmed in registry and GSK summary. Testicular harm unmeasured: untested/not_measured supported. Species still unknown."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Label text in bundle (NDA 218808, sec 13.1) has the thyroid sentence and no fertility effects; tier 2, model_filed true correct. Depression-trial safety unposted (NCT01034995); Sanofi report DFI5687 not retrieved. untested/unsettled supported."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "DFI5687 synopsis re-read from the EU register (dated 05-Sep-2011; results first published 2016-05-10): quote verbatim, escitalopram -2.08, p=0.0364. Griebel 2002 abstract: forced swim, 30 mg/kg p.o. No earlier posting found (search unavailable); year 2016 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "DFI5687 synopsis re-read from the EU register (dated 05-Sep-2011; results first published 2016-05-10): quote verbatim, escitalopram -2.08, p=0.0364. Griebel 2002 abstract: chronic mild stress, 10 mg/kg i.p., 30 days. No earlier posting found (search unavailable); year 2016 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "DFI5687 synopsis re-read from the EU register (dated 05-Sep-2011; results first published 2016-05-10): quote verbatim, escitalopram -2.08, p=0.0364. Overstreet 2004 abstract: Flinders rats, 3-30 mg/kg i.p. No earlier posting found (search unavailable); year 2016 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "DFI5687 synopsis re-read from the EU register (dated 05-Sep-2011; results first published 2016-05-10): quote verbatim, escitalopram -2.08, p=0.0364. Louis 2006 abstract: DRL-72 s, 30 mg/kg i.p. No earlier posting found (search unavailable); year 2016 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2012,
+   "rule": "Dating (evidence rule 6): year is the earliest public date, epub included",
+   "note": "Dournes abstract (PMID 23367508) verbatim; benefit partial. Crossref registered the DOI 2012-08-06, so online 2012, not 2013 (online date itself unseen). Retrodiction holds either year (Binneman 2008, verucerfont 2011); contra supported.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6 dating: DOI registered 2012-08-06 (Crossref), draft year set to 2012. Retrodiction rule read strictly gives contra, as drafter and checker agree; the treatment-resistant population question stays open."
+  }
+ ],
+ "missing": [
+  "Sanofi Report DFI5687 (September 2011), the sponsor result of NCT01034995 (SSR125543 20/50/100 mg vs escitalopram and placebo): cited as 'Lacked efficacy' in Spierling & Zorrilla 2017, Psychopharmacology, doi:10.1007/s00213-017-4556-2 (PMC5420464, Table). A tier 5 source that would turn the four crinecerfont efficacy tracks contra in 2011 with trial_unreported true; the report itself was not retrievable, and Zorrilla 2013 (PMC3596012) still called the result unreported.",
+  "GSK Results Summary for CRS106139 (report RM2010/00244/00, PDF created 2011-01-27; gsk-studyregister.com/trials/106139): the tier 5 first disclosure of the verucerfont depression failure, with a quotable conclusion ('There were no statistically significant differences between GSK561679 and placebo at Week 6 for the primary endpoint').",
+  "ENDO 2020 abstract OR25-03, doi:10.1210/jendso/bvaa046.221 (epub 2020-05-08): crinecerfont ACTH reductions in congenital adrenal hyperplasia, public before Auchus 2022.",
+  "Zobel 2000 (doi:10.1016/s0022-3956(00)00016-9, abstract read): R121919 in depressed patients, ACTH and cortisol response to CRH challenge not impaired; the earliest patient engagement result on the target and it predates every model entry in the draft.",
+  "Retrodiction tracks for crinecerfont run after the class's depression failures (Binneman 2008, epub 2008-04-15; verucerfont 2011), none scored: Surget 2011 (doi:10.1038/mp.2011.48, chronic stress mouse), Dournes 2013 (doi:10.1016/j.pnpbp.2012.07.019, treatment-resistant depression mouse), Ibarguen-Vargas 2021 (doi:10.3390/pharmaceutics13122114, UCMS mouse HPA readouts). Titles and one abstract seen only.",
+  "Grillon 2015 (doi:10.1038/npp.2014.316): GSK561679 raised fear-potentiated startle in healthy women, a human test of the rodent startle model for a member drug; and the healthy-volunteer ACTH suppression (Trier test, i.v. CRF) that Dunlop 2017 attributes to the unpublished investigator brochure. Neither has a track.",
+  "Not checked (web search budget exhausted, Europe PMC refused): any Sanofi or Neurocrine press release or SEC filing on the SSR125543 depression result, a 2019 Neurocrine disclosure of crinecerfont ACTH data, Griebel & Holsboer 2012 full text, Schwandt 2016 full text.",
+  "Crinecerfont safety in depressed patients has no entry although the DFI5687 synopsis (EU Clinical Trials Register, EudraCT 2009-010339-42, results first published 2016-05-10; read in full) makes it public: 'The percentage of patients who discontinued due to TEAE was slightly higher in the SSR125543 100 mg group (12.5%) than in the other treatment groups ... mainly due to neutropenia'; neutropenia is listed among events of at least 5% and above placebo; one suicide (100 mg group, after treatment). The existing crinecerfont-nonclinical-tox entry (safety 2) rests on 'depression-trial safety unposted', which no longer holds. The label's nonclinical section names no haematological finding and the repeat-dose toxicology is not public, so the new entry is untested/unpublished unless an FDA review shows the animals were silent on neutropenia (then contra). Checked by CHECKER_BRIEF / models.",
+  "Not established (web search budget used up, Europe PMC and SEC full-text search refused): any 2011-2015 public disclosure of the SSR125543 depression result (Sanofi results or pipeline release, Form 20-F, Griebel & Holsboer 2012 full text). The synopsis PDF was created 2011-09-20 and modified 2016-03-23, which fits a first posting in 2016. A 2011 or 2012 disclosure would move efficacy entries 7-10 to that year and would place crinecerfont's own failure before Dournes (online 2012). Checked by CHECKER_BRIEF / models."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does an uncontrolled patient observation count as the 'patient result' that makes a later model result a retrodiction? Zobel 2000 (R121919, open label, safety and endocrine aim) reported no impairment of ACTH after CRH challenge and falling depression scores. Counted for engagement it makes the 2002 rat ACTH result a contra retrodiction; counted for efficacy it would make the 2002, 2004 and 2006 depression-model results retro rather than untested.",
+  "When a retrodiction opens a track as contra and the model's first prospective comparison afterwards is same (crinecerfont ACTH, 2020), does the fresh entry set the track's latest status, or does 'a failed model stays failed on its track' hold?",
+  "Engagement on a depression tile scored from patients of another disease (congenital adrenal hyperplasia, alcohol dependence): the brief admits healthy volunteers but does not say whether another disease's patients count, or whether population_group other_disease is right without imported_from.",
+  "A class-proxy contra (product_in_model false) was given to verucerfont on two of the four depression models and withheld from the FSL rat and DRL-72 tracks 'to avoid counting one trial four times'. Do the rules let a drafter choose which systems of the class a member drug's failure scores on?",
+  "A sponsor result known only through a review's citation (Sanofi Report DFI5687 in Spierling & Zorrilla 2017) cannot be quoted: does the track stay untested/unsettled, or may the review's table row stand in for the tier 5 document?",
+  "Which date is the public date of a sponsor register summary: the report number's year (2010, as two reviews cite it) or the posted file's creation date (2011-01-27)?",
+  "Efficacy 11 (Dournes, fluoxetine-non-responder stressed mice): a retrodiction whose model stands for treatment-resistant patients, whom no trial of the class enrolled. Is it scored contra against the earlier failures in unselected patients (the retrodiction rule read strictly, as drafted and confirmed here), or untested/not_measured because its predicted population was never tried?"
+ ]
+}

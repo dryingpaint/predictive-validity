@@ -1,0 +1,234 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/coronary-artery-disorder-p2ry12-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Caroff 2015 abstract (PMID 26550844, epub 2015-11-18) holds the quote verbatim. First-in-man paper online 2014-10-21 (Crossref), so the 2014 proxy opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Juif abstract (PMID 30088663) holds the quote verbatim; epub 2018-08-08. Model public 2015, after clopidogrel-era patient data: retro is right. Phase 1 registry record not looked up."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Crescence 2021 full text (PMC8619398) holds the quote; published 2021-11-17, after Sinnaeve (JACC May 2020). NCT03487445 results posted 2021-08-25 confirmed. Retro, comparison stated."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shan 2012 abstract (PMID 22428882, epub 2012-04-02) holds the quote verbatim. Opener, untested."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2018 full text (PMC6019484, online 2018-06-20) holds the quote. Rat data post-date clopidogrel patient results: retro is right. ChiCTR record not opened."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shan 2012 abstract holds the quoted clause verbatim (first part of a longer sentence, as the draft says). Qiu 2013 abstract (epub 2012-11-28) confirms esterase conversion."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2018 full text holds the quote; only 6 poor metabolizers of 60 subjects. `same` not `retro` is a call the rules do not settle (rule question 1); left as drafted."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zhao 2022 abstract (PMID 35438151, online 2022-04-19) holds the quote verbatim; exploratory subgroup, group sizes unseen (paywalled). NCT03599284 has no results posted, confirmed."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Caroff 2015 abstract holds the quote verbatim. Opener, untested."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2019,
+   "rule": "Dose table row 1 and CHECKER step 3 (`same` on a target or margin the model system never stated); evidence rule 5 (`not_measured`); rule 6 (earliest public date)",
+   "note": "Storey full text (PMC7556746) holds the quote; online 2019-11-14 (Crossref, PMC release), so year 2019. Rat margin is relative to ticagrelor/clopidogrel after surgery; trial is one dose vs placebo and authors say bleeding 'need further assessment': untested.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 5 (not_measured) and CHECKER step 3: the rat margin is relative to ticagrelor and clopidogrel, and no trial compared bleeding against them. Year 2019 by rule 6 (Crossref online 2019-11-14). Comparative-margin rule question stays open."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shan 2012 abstract holds the quote verbatim; Qiu 2013 abstract confirms the 4- to 6-fold active-metabolite exposure in rats and dogs."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2018 full text holds the quote and the '6-7 times less' prediction sentence; '~10-fold less dosing' also found. The 6-7x figure is first printed in the trial paper; Shan 2012 says 6-fold and 'much lower' dose."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zhao 2022 abstract holds the quote verbatim; doses 20/5 to 30/7.5 mg vs 300/75 mg confirmed. At 15x vs 6-7x the ratio is just over 2x; within_2x holds only at the 7.5 mg arm."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Caroff 2015 abstract holds the quote verbatim. NCT04957719 is enrolling by invitation, primary completion 2027-07, no results (registry read 2026-12-17)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6: year is the earliest public date (epub before print)",
+   "note": "Storey abstract and full text hold the quote; NCT03384966 results posted 2021-05-17 confirmed. Online 2019-11-14, so year and epub_year are 2019, not 2020. Retro stands; see rule question 2. Sinnaeve quote not opened.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Evidence rule 6: Storey went online 2019-11-14 (Crossref), so year and epub_year are 2019; draft changed. Retro stands under the retrodiction rule. Rule question 2 (pharmacodynamic primary endpoint in efficacy) stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shan 2012 abstract holds the quote verbatim. `unsettled` rests on a June 2026 sponsor release I could not find (search budget spent); registry shows NCT06577519 recruiting, primary completion 2026-12-30, updated 2026-07-27."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zhao 2022 abstract holds the quote verbatim; primary endpoint is day-28 %IPA, both arms on aspirin. Retro is right. The phase 3 press-release quote in patient_trials is unverified and at odds with the registry's recruiting status."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Rey 2017 full text (PMC5625150) holds the quote; it never mentions dyspnoea or respiration. Storey's dyspnoea sentence found verbatim. Untested stands; toxicology unpublished, so `unpublished` may fit before `not_measured`."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2018 full text holds the quote; Zhao bleeding figures match its abstract. Shan 2012's own abstract states 'lower dose-related toxicity due to a much lower effective dose': cite it as the model source. See rule question 3."
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Schilling abstract (PMID 33412611, epub 2021-01-07) holds the quote verbatim. Opener untested; 2018 is a proxy (interaction trial start), in-vitro data first public 2021, as the draft's 2014 opener is dated. Class level fits.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract holds the quote (PubMed prints 'approximately' for the tilde). In-vitro data first public 2021, after cangrelor patient results the abstract cites: retro, not same. Year 2021 right; ticagrelor unaffected confirmed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Liu full text (PMC7793822, online 2020-12-08) holds the quote and 'All the 74 available fold-errors'. Model verified on published Trials 4 and 5: retro. Year 2020, patient level stand. Not scored on phase 3.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Sumecigrel: a physiologically based PK/PD model predicting the effect of CYP2C19 and carboxylesterase genotype on vicagrel, set against clinical data (Front Pharmacol, online 2020-12-08, PMID 33424602; title read only). An in-silico system with no track.",
+  "Sumecigrel: Zhang 2020 (Br J Clin Pharmacol, PMID 32267573, doi:10.1111/bcp.14296), the dedicated CYP2C19 genotype study (16 per phenotype), appears only in a confidence note. It is a later, larger patient-side test of the esterase track and should be its own dated entry between 2018 and 2022.",
+  "Selatogrel: in-vitro receptor-competition data and a PK/PD model used to predict the interaction with oral P2Y12 antagonists and compared with clinical data (Thromb Haemost, online 2021-01-07, PMID 33412611; CPT Pharmacometrics Syst Pharmacol 2021, PMID 33955698; titles read only). No track.",
+  "Selatogrel: mouse intravital thrombosis model of off-target interference with haemostasis (Thromb Res 2021, PMID 33610885), named in a safety note but given no track; it post-dates the patient data.",
+  "Not searched: press releases, SEC filings and congress abstracts for either drug (web search budget was spent; Europe PMC was down). The sponsor's June 2026 sumecigrel phase 3 release, and that sumecigrel is vicagrel, remain unverified by me.",
+  "Models check: no further model system found beyond the two added. Sumecigrel phase 3 (NCT06577519) is public only as the sponsor's 26 June 2026 release ('a trend' on MACCE, no numbers, no primary-endpoint statement): no entry is scored `same` on it; efficacy 3 is untested/unsettled and efficacy 4 is retro on the phase 2 endpoint with outcome_tested null. Release text itself not re-opened by me."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement, patient-level prediction about a drug's own metabolism: the esterase model (2012) post-dates clopidogrel's patient results on the same target, which by the letter makes it a retrodiction, yet no earlier patient result existed for it to reproduce (clopidogrel fails in CYP2C19 poor metabolizers). Is its 2018 match `same` (a first prospective prediction) or `retro`?",
+  "Efficacy when the only trials have a pharmacodynamic primary endpoint: the rat model predicted thrombosis prevention, and the phase 2 trials measured platelet inhibition. Is that scored in efficacy on the primary endpoint as the draft does (repeating the engagement finding), or is efficacy `untested` (`not_measured`) until an outcome trial reports?",
+  "Safety: is a design-stage expectation printed in the model paper ('lower dose-related toxicity due to a much lower effective dose', Shan 2012) a stated safety prediction of that model? If so, does comparable bleeding in a 279-patient phase 2 trial make it `contra`, or `untested` (`unsettled`) for lack of power?",
+  "Dose: does a comparative animal margin (less surgical blood loss than ticagrelor or clopidogrel at equal antithrombotic effect) count as a stated tolerability margin that a placebo-controlled single-dose trial can confirm, or only a head-to-head bleeding comparison?"
+ ],
+ "lint_models": "1 finding after the added systems were merged: dose | entry 2: latest entry of its track is untested without untested_reason. It follows from the earlier dose 2 verdict (proposed_status untested) on rat-fecl3-thrombosis-blood-loss, whose entry has no untested_reason; it is not on either added track."
+}

@@ -1,0 +1,275 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/ulcerative-colitis-anti-il23a-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Bundle text read: quote verbatim across a line-break hyphen ('IL-/23-induced'). IND 125444 pharm/tox review stamped 28 July 2015 confirms the proxy year. Untested/unpublished stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Review section read; quote verbatim. Model side first public 2023 (Steere, JPET epub 2023-09-15, abstract; FDA review), after the phase 2 PD, so retro holds. First public date of the PD result not found."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote verbatim across one line break in the IND review. Margin statement is the reviewer's, in the 2015 IND review; untested/unpublished stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote verbatim across a line break (review section 5.5.1). Monkey margin first public 2023, after mirikizumab's own patient dosing results (DDW 2018), so retro with margin_stated holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract (PMID 17570211, epub 2007-04-13): quote verbatim. Non-member tool antibody, product_in_model false. Opening a mirikizumab track at 2007 rather than at its surrogate's 2015 study is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim; 600 mg P=.142, 200 mg P=.004 as noted. Crossref confirms the DDW abstract 882, Gastroenterology May 2018 (metadata only). Untested/unsettled kept; contra is the strict reading: rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "NEJM abstract: quote verbatim, primary met. 16 March 2021 Lilly release confirmed through search results and a Healio item dated that day; release not opened. Elson 2007 predates any p19 patient result, so same, not retro."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Elson abstract quote verbatim; NCT03616821 first posted 2018-08-06 (API). Brazikumab's own published preclinical work (Kock 2015) has no colitis model, so the proxy opener is the only option."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry API read: results first posted 2026-06-23; week-10 remission 13/65, 16/65, 4/65, no analysis posted; caveat quote verbatim. AstraZeneca stop of 1 June 2023 seen through search results. Unsettled is defensible; rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract (PMID 17068223): quote verbatim; UC replication is stated, direction in UC is not. Receptor gene standing in for the ligand tile is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same source and call as efficacy 2; quote verbatim in the abstract, 2018 from Crossref metadata of the DDW abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "NEJM quote verbatim. UC direction now read: Tremelling 2007 (doi:10.1053/j.gastro.2007.02.051, abstract) gives Arg381Gln odds ratio 0.73 (0.55-0.96) in UC; name it in confidence_note. Same holds."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote verbatim across a line break at the end of the 2015 IND review. Untested/unpublished stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Review quote verbatim; label 5.4 Hepatotoxicity and Hy's Law case confirmed in bundle. Contra follows the retrodiction rule if monkeys count as able to show a roughly 1-in-1,000 idiosyncratic injury: rule question, low confidence right."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Köck 2015 full text read on PMC: abstract quote verbatim; IC50s 28-238 pM in Results. NCT01094093 first posted 2010-03-26 (API). No on-treatment IL-23 pathway readout found in Sands 2017 abstract or EXPEDITION outcomes; not_measured stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bundle text read: quote verbatim in the IND 125444 review (CDER stamp 28 July 2015; splenocyte and intradermal studies both described). Steere 2023 abstract (epub 2023-09-15) confirms first publication. Untested opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Review quote verbatim (phase 2 AMAC, Figure 3). NCT02589665 results first posted 2020-05-29 (API). Mouse assays first public 2023, after patient PD for the target, so retro holds. First public date of the PD result not found.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Köck 2015 Discussion read on PMC: quote verbatim, margin scaled from the 300 mg/kg NOAEL. Proxy year matches NCT01094093 first posting. Untested opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim, part of a longer Discussion sentence. Köck cites the human data as Pan 2013b (UEG Week 2013, not opened), so the drug's own human result was public before the monkey data: retro under the dose rule, not only by co-publication.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF 6 (Dating): the entry's year is the earliest date the comparison was public; CHECKER_BRIEF 3: a year later than the earliest public date. Dose is a claim about the drug and healthy-volunteer PK counts, so the tile's disease is not required.",
+   "note": "Tables verified by API (serious 3/73, 2/73, 0/10 vs 4/71; deaths 0); caveat quote verbatim but does not state the status. Earlier test owed: Crohn's patients got 700 mg IV in 2015 (ECCO OP025, metadata; Sands 2017 abstract). This entry then strengthens.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: may unanalysed adverse-event tables of a terminated trial carry same on dose? Drafter's same kept at 2026, its own first public date (rule 6); now strengthens the appended 2015 Crohn's entry (dose 6)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bundle text read: quote verbatim; CD4+/CD25- transfer into SCID mice, prophylactic and intervention modes, 1, 3 and 10 mg/kg. Different antibody from Elson 2007, so its own track is allowed. Untested opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "NEJM abstract (PMID 37379135): quote verbatim, primary met. NCT03518086 results posted 2022-02-28 (API). FDA text confirms treatment-mode significance at 1 and 3 mg/kg only. Mouse study first public 2023, so retro; EMA report and Lilly release not re-opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Köck 2015 Results read on PMC: quote verbatim (unit printed mg·kg−1); normal KLH antibody response in the next sentence. Untested opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry API: caveat quote verbatim; one non-serious drug-induced liver injury (720/120 mg maintenance, 1/31), ALT rise on placebo, zoster 1+1, no analysis posted on any outcome. Untested, unsettled with strengthens is the supported reading.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sands 2017 abstract (PMID 28390867) holds the quote: 700 mg IV at weeks 0 and 4. ECCO OP025 (Crossref, online 2015-02-02) sets the year, after Köck's 2014-12-15 epub. Registry tables: serious events 5/59 vs 5/60. Other-disease patients on a dose track: rule question.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Brazikumab's own preclinical package is published: Kock et al. 2015, Br J Pharmacol 172:159-72, doi:10.1111/bph.12904 (PMID 25205227, epub 2014-12-15; abstract read). It reports in-vitro IL-23 neutralisation without IL-12 blockade and cynomolgus toxicology to 26 weeks with no adverse finding at 300 mg/kg. The draft has no brazikumab engagement, dose or safety track; each is owed an opener (2014) and, if EXPEDITION's posted adverse-event tables are used, a 2026 safety entry (the registry caveat says cleaning focused on adverse events).",
+  "Lilly's surrogate antibody LSN2479016 in CD4+CD25- transfer colitis in SCID mice (FDA review of BLA 761279, IND review section; all three doses reduced colitis, no clear dose response) was first public in 2023, after LUCENT-1 (2021). The draft folds it into the Elson track; under the first-public rule it may be owed its own 2023 retro entry on the mirikizumab track. The second of the 'two murine models' is not described in the review text (grep for DSS, anti-CD40, IL-10 found nothing).",
+  "Steere 2023 (doi:10.1124/jpet.122.001512, abstract read) also reports in-vivo mouse assays in which mirikizumab blocked human IL-23-induced IL-17 and keratin mRNA; the engagement model name covers only the cell assays.",
+  "Brazikumab dose track (cyno-repeat-dose-tox-brazikumab): the 700 mg IV ceiling stated in Köck 2015 (epub 2014-12-15) was first tested prospectively in patients in the Crohn's disease phase 2a trial, 700 mg IV at weeks 0 and 4 (Sands 2017, doi:10.1053/j.gastro.2017.03.049, epub 2017-04-05, abstract read: 'The most common adverse events were headache and nasopharyngitis'; first public as ECCO 2015 OP025, doi:10.1093/ecco-jcc/jju027.025, February 2015, Crossref metadata only, and DDW 2015 abstract 830, doi:10.1016/s0016-5085(15)30547-3, metadata only). The track has no entry between the 2014 retro and the 2026 UC tables; a 2015 `same` (other-disease patients, margin_stated) may be owed, with the 2026 entry as strengthens.",
+  "Pan et al. 2013b, 'Clinical pharmacology, safety, and effects of anti-IL-23 antibody AMG 139', UEG Week 2013 (cited in Köck 2015; not opened): the first public report of brazikumab's first-in-human and psoriasis results. It predates the monkey data's publication and reports 'an improvement in psoriasis disease markers' (Köck's wording), which may be a dosed-human readout for the brazikumab engagement track."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy 2 and 7: a phase 2 whose single hierarchical primary comparison (600 mg) missed while a lower dose was nominally positive and the authors call the drug effective. Untested/unsettled, or contra followed by same as in the dose table's 'failed, later worked' row?",
+  "Efficacy 5: a terminated randomised trial whose posted primary endpoint points the predicted way (13/65 and 16/65 vs 4/65) with no analysis and a sponsor caveat that outcome data were not cleaned. Untested/unsettled, or same with direction_only at low confidence?",
+  "Safety 2: is a rare idiosyncratic liver injury (one Hy's Law case; label ALT >=5x ULN 0.1% vs 0.3% placebo in induction) 'a harm the species could have shown' when the monkey studies were far too small to show it? If not, retro with source_calls_it partial.",
+  "Efficacy 1: a member drug's track on a system run with a sibling antibody opens at the system's first use (2007) here, but at the trial registration year (2018) for brazikumab. Which year opens a product_in_model false track?",
+  "Efficacy 6-8: IL23R (receptor) genetics scored on an IL23A (ligand) tile.",
+  "Members: guselkumab and risankizumab are p19 antibodies with phase 3 UC results and are not in the tile's member list; they were not scored, as the tile spec requires.",
+  "Dose 5 (brazikumab): does a stated tolerability ceiling score on another disease's patients (Crohn's, 700 mg IV, first public 2015) as it does on healthy volunteers, or only on the tile's disease? And can posted, unanalysed adverse-event tables of a terminated trial carry `same` on dose while safety 4 reads the same tables as unsettled?",
+  "Adjudicator, dose 6: a tolerability ceiling scored on Crohn's patients (same, 2015) under 'dose is a claim about the drug; healthy volunteers count'. If dose, like safety, is decided only by the tile's own disease, dose 6 drops and dose 5 loses strengthens."
+ ],
+ "lint_after_models": [],
+ "missing_adjudication": [
+  "Item 1 (brazikumab engagement, dose, safety tracks from Köck 2015): satisfied by engagement 3, dose 3-5 and safety 3-4. The openers sit at 2010 (registration proxy) with Köck's 2014 epub in confidence_note, not at 2014 as the item worded it; the checker confirmed that dating.",
+  "Item 2 (LSN2479016 transfer colitis, own 2023 retro entry): satisfied by efficacy 9 (2015 untested, unpublished) and efficacy 10 (2023 retro). The second of the 'two murine models' remains undescribed in the review text.",
+  "Item 3 (Steere 2023 in-vivo mouse assays): satisfied by the human-IL-23-challenge mouse track, engagement 4 (2015 untested) and 5 (2023 retro).",
+  "Item 4 (2015 same on the brazikumab dose track): appended as dose 6 (year 2015, same, src Sands 2017 abstract, ECCO 2015 OP025 named in confidence_note as the dating source, population_group other_disease); dose 5 now carries strengthens: true.",
+  "Item 5 (Pan 2013b, UEG Week 2013): not appended. The abstract could not be opened (the UEG link Köck cites returns 404; no indexed copy found). Köck's own sentence, read in full text, reports a PASI reduction and unnamed 'psoriasis disease markers' after 21 mg; that is not a named IL-23 pathway readout, so engagement 3 stays untested (not_measured) and the sentence is recorded in its confidence_note."
+ ],
+ "adjudicated_by": "adjudicator"
+}

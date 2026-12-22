@@ -1,0 +1,134 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/age-related-macular-degeneration-kdr-vegfr-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Adams 2018 DOI resolves (Crossref: online 2018-02-05); quote is in the abstract. Abstract names no target readout; NCT02076919 outcomes are AEs, plasma PK, blood pressure. Untested holds. Full text not seen."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "BioSpace release dated 2015-11-13 carries the sentence. No tier 1-3 model source found in two searches; NCT02022540 has no posted results. Untested/unpublished holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote in Adams abstract; no exposure target or margin there. Registry NCT02076919: plasma Cmax 'too low to allow reliable estimation', which agrees with 'limited systemic exposure' but is not a stated target (see rule question). Untested holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "2015-11-13 release carries the rabbit PK sentence and says an MTD was established for the current formulation. No published model margin found. Untested holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Opener. Quote in Adams abstract; NCT02076919 start 2014-02 confirmed in registry, so 2014 proxy is consistent. No disclosure of the rodent CNV data before 2018 found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Poor 2022 abstract (OpenAlex) has the quote; registry primary 25/33 vs 25/37, results posted 2017-11-14. Model side online 2018-02-05, so year 2018, retrodiction, contra hold. 'opposite' magnitude rests on a non-significant difference; population is treatment-experienced."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "2015-11-13 release carries the sentence. NCT02022540 and NCT03479372 primaries are safety, no results on ClinicalTrials.gov. EU register results page (2020-02-26 figures) refused my fetch: patient_trials quote and numbers not verified."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Poor abstract has the 21/46 haze sentence; registry shows corneal opacity 20/46, oedema 8/46, keratopathy 5/46 vs 0/45, and no corneal events in NCT02076919. No public toxicology found; AJO full text returned 403. Untested holds."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "BioSpace release dated 2016-10-17 carries the sentence, and the suspension non-clinical statement cited in confidence_note. Model side is press release only, so untested holds. 2019 release's 5/51 figure not re-opened."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMC6733502 full text: quote is the abstract's Results sentence; C57BL/6 mice and hTCEpi cells, authors from PanOptica. Crossref dates it 2016-11-01, so 2016. Opener for a class-level system; untested/unsettled holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "BioSpace release dated 2016-10-17 carries the sentence; same drug's patient keratopathy was public before the model paper (2016-11-01), so retrodiction, retro, year 2016 hold. Model read wound closure, not punctate keratopathy: source_calls_it 'partial' would fit.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [],
+ "overall": "accept",
+ "unverified": [
+  "Adams 2018 and Poor 2022 read as abstracts only (ACS paywall; ajo.com 403): whether the full texts state an exposure target, a tolerability margin, animal corneal findings or a side-by-side model/patient comparison is unknown.",
+  "EU Clinical Trials Register results for 2016-004601-14 (PAN-01-102) could not be fetched; the 2020-02-26 posting date, the letter changes and the patient_trials quote are unchecked.",
+  "PubMed E-utilities returned nothing and Europe PMC returned 503; DOIs and dates were confirmed through Crossref and OpenAlex instead.",
+  "No source bundle rows exist for this tile (neither member has an FDA review).",
+  "No ARVO abstract, paper or regulator document for LHA510 or PAN-90806 animal work before 2018 turned up in four web searches; no missed model system or missed failure found."
+ ],
+ "rule_questions": [
+  "Dose: the model source says 'limited systemic exposure after topical ocular administration' with no number, and the first-in-human registry record reports plasma concentrations too low to estimate. Is a qualitative exposure claim that patients bore out a dose prediction (same, direction_only), or no stated target (untested, as drafted)?",
+  "population_group: the Phase 2 enrolled only patients already on intravitreal anti-VEGF for at least 6 months with a demonstrated response. Is that 'stage_or_line' rather than 'unselected'?",
+  "Efficacy magnitude: is 'opposite' right when the member drug's arm was numerically worse but not significantly different from vehicle (75.8% vs 67.6%, P = .85), or does a null result against a positive model take another value?"
+ ]
+}

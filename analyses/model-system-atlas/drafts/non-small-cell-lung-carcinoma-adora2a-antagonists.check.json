@@ -1,0 +1,221 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-adora2a-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "DOI resolves to Willingham 2018 (PMID 30131376); quote verbatim in abstract. Body not opened (paywalled, no PMC copy). Opener; proxy year 2016 matches NCT02655822 start 2016-01.",
+   "proposed_status": "untested",
+   "proposed_year": 2016,
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opener stays 2016, now on AACR 2016 abstract 2337 (read: NECA cAMP, pERK, IL-2, IFNγ; no pCREB), not a trial-start proxy. Draft src, quote and notes changed; 'unpublished' removed. Not the track's latest entry."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "Dating (rule 6): year is the later of the two sides' earliest public dates; engagement model first public after a patient result on the same target is a retrodiction, scored retro never same.",
+   "note": "Fong 2020 full text: quote verbatim. But patient NECA-pCREB blockade was public in 2017 (Corvus release 2017-04-04; ASCO 2017 abstract 3004 slides show pCREB by flow), before the in-vitro paper (2018). Retrodiction, year 2018.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Retrodiction rule not met: the in-vitro NECA result was public at AACR April 2016 (abstract 2337, read), before patient pCREB (2017). Same stands; rule 6 dates it 2017. Draft year and model_src changed to match."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "DOI resolves to AACR 2017 abstract 2641 (Johnstrom); quote verbatim. Lim 2022 full text reports gene-expression pharmacodynamics only, no human occupancy, so untested/not_measured holds. Tier 1 for a congress abstract is a rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Fong 2020 confirms the 100 mg BID dose came from patient pCREB exposure-response. Whether the paper body states a human exposure target or tolerability margin could not be checked: full text not reachable.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5, no_prediction holds: AACR 2016 abstract 2337 (read) gives mouse doses of 1 to 100 mg/kg and no human exposure target or margin; patient biomarkers set the dose. Willingham 2018 body still unread."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract 2641. Opener for the monkey PET track; model used human PK from cohort 1 (125 mg), no public patient result preceded it."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Dating (rule 6): year is the earliest public date (congress abstract) even when a later paper is the higher-tier source.",
+   "note": "Lim 2022 quote verbatim; it also says exposure was 'adequate to cover target' at 75 mg capsule. AACR 2019 abstract CT026 already reported 75 and 100 mg once daily tolerated, so the pairing was public in 2019. Same kept.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status undisputed: same. Rule 6: the 2017 abstract (read) names no dose and CT026 (read) no occupancy link; 'above 75 mg once daily' is first public in Lim 2022, so year 2022 kept. Occupancy-unmeasured rule question open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Tumour lines named in the model label (MC38, CT26) not verifiable from the abstract; Corvus's AACR 2017 poster text names no lung model. Opener, proxy year 2016.",
+   "proposed_status": "untested",
+   "proposed_year": 2016,
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opener stays 2016, now on AACR 2016 abstract 2337 (read: MC38 and CT26, 9 of 10 cleared with anti-PD-L1), not a trial-start proxy. Draft src, quote and notes changed; 'unpublished' removed. Not the track's latest entry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "rule": "Efficacy, single-arm trial with no success bar: a response where the model predicted one is same, none is contra; where a higher-tier or fuller record of the same trial exists it sets the status.",
+   "note": "Abstract quote verbatim, but 'no NSCLC response' is wrong: Corvus's release of 2017-04-04 reports 1 partial response in 24 evaluable NSCLC patients, on the atezolizumab combination. Single-arm rule reads same; contra arrives with MORPHEUS-Lung.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Single-arm rule: ASCO 2017 abstract 3004 (read) reports 1 partial response in 18 evaluable NSCLC patients, so the drafter's zero is wrong on the facts: same, 2017. Open rule question: the rule sets no response floor."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "DOI resolves to AACR 2017 abstract 5580 (Borodovsky); quote verbatim. Same April 2017 meeting as the first CPI-444 patient results; whether that is 'after' is a rule question. Borodovsky 2020 lines are B16F10-OVA, MC38, MCA205, not CT26."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF 3: efficacy scored on a secondary endpoint without endpoint_role poc_gate; DRAFTER_BRIEF efficacy: a single-arm trial is scored on its primary endpoint.",
+   "note": "Lim 2022 quote verbatim; 0 of 30 NSCLC confirmed. But objective response was a secondary objective (primary: safety), entered as endpoint_role primary. NCT03381274 reports only toxicity outcomes for the AZD4635 arms, no response.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy rule: the primary endpoint governs, a secondary only as a pre-specified gate. Primary was safety; objective response (0 of 30) was secondary without poc_gate: untested, unsettled (rule 5). Draft untested_reason set."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract CT119. Release of 2017-04-04: 113 patients, 25% NSCLC, no grade 3-4 events on single agent; mixed cohort, so untested/unsettled holds. MORPHEUS-Lung NSCLC arm is the atezolizumab combination only (registry, 2026-05-12)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "rule": "Retrodiction: for dose and safety the same drug's own earlier patient result makes a later model statement a retrodiction.",
+   "note": "Borodovsky 2020 full text: quote verbatim. AZD4635 patient safety (dose-limiting nausea, abdominal pain at 125 mg twice daily) was public in AACR 2019 abstract CT026, before this 2020 statement: retrodiction should be true. Status untested unchanged (mixed cohort).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Untested, unsettled stands (mixed-cohort rule). CT026 (read) confirms patient toxicity public in 2019, before the 2020 statement, but lint bars retrodiction true on an untested entry, so the flag stays false. Field-only rule question open."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "DOI resolves to AACR 2017 abstract 5580 (Borodovsky); quote verbatim in the Crossref abstract text (CHO cells carrying human A2AR). Opener, 2017; states potency only, no human exposure. Cell line coded ex_vivo; tier 1 for a congress abstract is the open rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "DOI resolves to AACR 2019 abstract CT026 (Bendell); quote verbatim. Source states the comparison itself. Not a retrodiction: potency public April 2017, no earlier AZD4635 patient PK found. Abstract names no adenosine level; whether an IC50 is a stated target is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2018,
+   "rule": "Dating (rule 6): year is the earliest public date (congress abstract) even when a later paper is the higher-tier source; each cell opens at model_first_use_year.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Fong 2020 (PMC6954326) quote verbatim, typo included; no NSCLC analysis in the paper. But the signature was public at SITC 2018 (abstract P54, Hotson; doi:10.1186/s40425-018-0422-y, November 2018): year and model_first_use_year 2018. Untested/not_measured kept.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status undisputed: untested, not_measured. Rule 6: signature public at SITC 2018 (P54, November 2018); draft year and model_first_use_year set to 2018. Open rule question: whether a patient-level opener after class results is a retrodiction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "checked_by": "ADJ_TASK / added on adjudication",
+   "note": "Added on adjudication. Registry read: objective response 6.7% of 15 on atezolizumab + CPI-444 against 13.1% of 61 on docetaxel, primary endpoint: contra. Dated 2020 by ESMO abstract 1315P (date at Crossref; body unread); 3 of 14 not used."
+  }
+ ],
+ "missing": [
+  "Corvus press release 2017-04-04 (AACR 2017 presentation of NCT02655822; tier 5): 24 evaluable NSCLC patients, 1 partial response (atezolizumab combination), disease control 9/24; 'sustained, complete blockade of the adenosine A2A receptor in peripheral blood lymphocytes'. https://www.biospace.com/corvus-pharma-announces-interim-results-from-ongoing-phase-i-ib-study-demonstrating-safety-and-clinical-activity-of-lead-checkpoint-inhibitor-cpi-444",
+  "ASCO 2017 abstract 3004 (Fong), slides on the sponsor site: NSCLC disease-control slide ('Partial responses can be seen in anti-PD-1 progressors') and NECA-pCREB by flow cytometry against CPI-444 concentration in patients. https://www.corvuspharma.com/file.cfm/23/docs/FongASCO17_3004.FINAL_6.05.2017.pdf",
+  "MORPHEUS-Lung (NCT03337698, results posted 2026-05-12, tier 3) should be its own efficacy entry on the ciforadenant mouse track, not a patient_trials row: randomised, primary endpoint objective response 6.7% (1/15) on atezolizumab + CPI-444 against 13.1% (n=61) on docetaxel; combination_with atezolizumab; contra.",
+  "AACR 2019 abstract CT026 (Bendell), https://doi.org/10.1158/1538-7445.AM2019-CT026: first public AZD4635 patient PK and safety (38 patients; dose-limiting toxicities at 125 mg twice daily; 100 mg once daily tolerated; 'mean plasma concentration ... above the in vitro IC50 for A2aR inhibition over the dosing interval'). Moves the dose year and the safety retrodiction flag.",
+  "Model with no track: in-vitro A2AR potency (IC50 shifted by adenosine concentration; Borodovsky 2017 abstract 5580) used as the exposure target for imaradenant; CT026 compares patient plasma levels with it (dose, reached).",
+  "Model with no track: the adenosine gene signature derived from NECA-stimulated human blood cells in vitro, used to pick responders (Fong 2020, renal cell cancer; Lim 2022, prostate cancer). A patient-level system; no NSCLC comparison found, so it would be untested here.",
+  "Not checked (web search budget exhausted; corvuspharma.gcs-web.com returned 403): any congress report of the MORPHEUS-Lung CPI-444 arm before 2026, ASCO 2020 abstract 5518 for AZD4635, Corvus's SITC 2017 NSCLC update, and whether Willingham's in-vitro NECA data were public before April 2017 (which would make engagement entry 2 same at 2017 rather than retro at 2018).",
+  "Citable record of the MORPHEUS-Lung CPI-444 arm before 2026: ESMO Virtual Congress 2020 abstract 1315P, Felip E et al., 'Phase Ib/II open-label, randomised evaluation of atezolizumab (atezo) + CPI-444 vs docetaxel as second/third-line therapy in MORPHEUS-NSCLC', Ann Oncol 2020;31(suppl 4):S850, https://doi.org/10.1016/j.annonc.2020.08.1629 (Crossref: published 2020-09; title, authors and page confirmed there). The abstract body was NOT read at the official source (annalsofoncology.org and sciencedirect.com returned 403; Crossref holds no abstract text), so the figures (14 February 2020 cut; 1 of 15 confirmed responses on atezolizumab + CPI-444, 3 of 14 on docetaxel) still rest on the unofficial copy the models pass saw. If they hold, the randomised contra on the ciforadenant mouse efficacy track (syngeneic-mouse-tumours) is dated 2020, not 2026 (registry posting 2026-05-12), and the quote must come from the abstract itself.",
+  "Earlier public record of the adenosine gene signature: SITC 2018 abstract P54 (Hotson A et al., 'Adenosine signature genes associate with tumor regression in renal cell carcinoma (RCC) patients treated with the adenosine A2A receptor (A2AR) antagonist, CPI-444'), J Immunother Cancer 2018;6(Suppl 1):114, https://doi.org/10.1186/s40425-018-0422-y (abstract book read in PMC6220480): seven genes 'shown to be induced in vitro in normal peripheral blood mononuclear cells by adenosine', scored in 30 pretreatment RCC biopsies. Moves neca-pbmc-adenosine-gene-signature's model_first_use_year and its opener from 2019 to 2018.",
+  "Not checked on the models pass (session web search budget exhausted): whether any report scores NSCLC patients' response to CPI-444 by the adenosine gene signature (including the ESMO 2020 1315P body), and ASCO 2020 abstract 5518 for AZD4635."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Single-arm rule: is one partial response in 24 NSCLC patients (4%) 'a response where the model predicted one' (same), when the mice showed tumour elimination in up to 90%? The rule sets no floor.",
+  "A phase 1 trial whose primary endpoint is safety and whose only efficacy readout is a secondary objective response rate (0 of 30): contra on the secondary endpoint, or untested? The brief names poc_gate as the only route for a secondary.",
+  "Is a congress abstract with a DOI tier 1, and does a sponsor's slide deck or poster on its own site date a comparison (and at which tier)?",
+  "A model result and a patient result for the same target first shown at the same meeting (AACR, April 2017): is the model a retrodiction? Likewise a peer-reviewed model paper that post-dates a patient result when the model's earlier public record is only a poster.",
+  "Dose: a model's occupancy target met by dose and plasma exposure, with occupancy itself never measured in people: same, or untested (not_measured)? And does a dose figure first named in the trial paper (above 75 mg once daily) count as stated by the model system?",
+  "How should a field-only correction be recorded (retrodiction flag on an entry whose status stays untested), given the adjudication queue keys on status?",
+  "Dose, in-vitro potency as the target: the model abstract (Borodovsky 2017) states IC50s at three adenosine levels and no human exposure target; the trial abstract (Bendell 2019) says plasma levels stayed above 'the in vitro IC50' without naming the adenosine level (Lim 2022 names 10 nM at 1 µM; at 10 µM the IC50 is about 14 times higher). Is that the model system's stated target reached (same, as drafted and confirmed here), or a sponsor's target (untested, no_prediction)?",
+  "Patient-level track opened after class-level patient results: the adenosine gene signature (first public November 2018) post-dates CPI-444 patient efficacy results (April 2017) and was fitted to biopsies of a trial already reporting responses. Is its opener a retrodiction under the efficacy rule (same target), or does a who-responds prediction count as a new claim? Status stays untested in NSCLC either way."
+ ],
+ "lint_after_models": {
+  "checked_by": "CHECKER_BRIEF / models",
+  "findings": [],
+  "note": "Not an added-track entry. Efficacy 4 (syngeneic-mouse-tumours, imaradenant, Lim 2022) is drafted contra; the finding comes from the existing verdict's proposed_status untested (objective response was a secondary endpoint), and the draft entry has no untested_reason. It clears when the adjudicator rules: an adjudicated_status of contra clears it; if untested is upheld the entry needs an untested_reason (unsettled fits: patients were measured, 0 of 30 NSCLC responses, on a secondary endpoint). The three added-track entries raise no finding, including efficacy 5 with proposed_status untested (it carries not_measured).",
+  "cleared_by": "ADJ_TASK: efficacy 4 adjudicated untested and the draft entry given untested_reason unsettled; lint prints 0 findings."
+ }
+}

@@ -1,0 +1,336 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/metabolic-dysfunction-associated-steatohepatitis-thrb-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Erion 2007 (PMID 17878314, epub 2007-09-18) resolves; quote is verbatim in the abstract. Opener for the vk-2809 track; MB07811 is the same molecule."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2016,
+   "rule": "Evidence rule 6 (year is the earliest public date of the comparison) with engagement: healthy volunteers count.",
+   "note": "Quote verbatim in the 2018-11-12 release. LDL-C lowering by VK2809 in people was public earlier: Viking 2016-11-15 release cites previously reported Phase 1b LDL-C falls. 2016 at the latest; Metabasis 2008 release not retrieved.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: year 2008, not 2016. Metabasis release of 2008-08-07 reported the Phase 1b LDL-C fall; mouse result (2007) predates it, so prospective. Draft year and source changed."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kelly 2014 (PMID 24712661, epub 2014-04-08) resolves; quote verbatim in abstract. NCT01519531 start 2012-01 confirmed in the registry, so the proxy year holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Kelly 2014 abstract. Taub 2013 (epub 2013-08-21) predates it, so retro is right. Madrigal's FY2016 10-K is later still, so no earlier model disclosure found."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6 (year is the earliest public date: sponsor press release or SEC filing).",
+   "note": "LDL-C fell in biopsy-confirmed NASH patients in the Phase 2 topline of December 2017 (Madrigal FY2017 10-K, filed 2018-03-13), five years before MAESTRO-NASH. NEJM abstract text not retrieved this run (PubMed returned the record truncated); DOI and title resolve.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: year 2017. Phase 2 topline (December 2017, FY2017 10-K) reported significant LDL-C lowering in NASH patients. Draft year changed; source stays NEJM 2024, 10-K named in confidence_note."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract states a mouse dose window only, no human dose, exposure or margin; untested/no_prediction fits. Full text and Fujitaki 2008 not read by drafter or checker."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the FDA integrated review (bundle text, monkey PK study 09878 row). Exposure target not public before the review; opener stands."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "rule": "Retrodiction: retro when it reproduced the patient result, contra when it did not; dose table rows for a target not reached.",
+   "note": "Label Table 5 row is verbatim; retrodiction dating is right. But patients sit at 0.5-0.7x the stated 11 ug.h/mL and the dose worked, and the review's Table 78/85 shows efficacy at 0.3 mg/kg (day-21 AUC 2.9). See rule question 2.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: the review gives 11 ug.h/mL as minimum efficacious (monkey PK summary) yet Table 85 shows efficacy at 2.9; patients sit between at 5.85-7.78. Which figure is the model's target? Retro stands either way."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Erion 2007 quote verbatim; Cable 2009 (PMID 19072834) resolves and its quoted steatosis sentence is in the abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the 2023-05-16 release; MRI-PDFF was the VOYAGE primary. NCT04173065 has no posted results (registry checked). Mouse 2007 predates any patient liver-fat result, so prospective. A peer-reviewed VOYAGE paper was not searched for."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in review Table 78 (study THR-75). Opener stands, but 'unpublished' needs a caveat: Madrigal's FY2016 10-K (filed 2017-03-31) already reported liver triglyceride lowering in animal models."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "Retrodiction applies only to a model result first public after a patient result on the target; rule 6 dates the entry to the earliest public comparison.",
+   "note": "Not a retrodiction: Madrigal's FY2016 10-K (filed 2017-03-31) reported liver triglyceride lowering and NASH marker reductions in animal models before the December 2017 Phase 2 topline (FY2017 10-K). Harrison 2019 quote verbatim in abstract. See rule question 1.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Retrodiction rule: FY2016 10-K (March 2017) disclosed mouse liver triglyceride lowering before the December 2017 topline; year 2017 (rule 6). RULE QUESTION kept: can a tier 5 disclosure date a model result?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kannt 2021 (PMID 33655500) resolves; quote verbatim in abstract, which cites prior patient steatosis and NASH resolution results. PubMed gives epub 2021-04-06, not March; year unchanged."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "not_found",
+   "status_supported": true,
+   "note": "Year 2022 confirmed: Madrigal 8-K dated 2022-12-19 (items 7.01, 8.01) on EDGAR. NEJM abstract text not retrieved this run, so the quote is unseen; DOI and title resolve. NCT03900429 has no posted results.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Quote verbatim in the NEJM abstract (PMID 38324483), read on adjudication; year 2022 per the checker's 8-K of 2022-12-19. Rule 6 and the efficacy primary-endpoint rule."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Erion 2007 quote verbatim in abstract; cardiac sparing in normal rat and thyroid-axis sparing in obese mouse are both stated there."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. The same release also states TSH, fT4 and fT3 were relatively unchanged and blood pressure and heart rate similar to placebo, so the specific predictions are confirmed; the drafter's low confidence can rise."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kelly 2014 quote verbatim in abstract. Proxy year 2012 from NCT01519531 start (registry). Madrigal's FY2016 10-K has no heart or thyroid-axis animal result, so nothing earlier found."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Taub 2013 abstract confirms no ECG, vital-sign, TSH or free T3 change and a reversible ~20% free T4 fall, public before the animal data; retro is right."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the FDA review (ends before a parenthesis); the MACE sentence in confidence_note is also there. Year 2019 holds: the FY2017 10-K gives only 'no adverse effects on vital sign parameters'; May 2018 release text not read."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the review's thyroid section. Toxicology thyroid findings not found in any earlier public source checked."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; the review sets the animal findings beside the Phase 2 free T4 fall in the same passage. Partial is right: T3 and TSH fell only in animals."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Berkenstam (PMID 18160532, epub 2007-12-26) quote in abstract, minus its opening clause. Moran (PMID 33524107, PubMed 2021-02-01) reports higher LDL-C in carriers. Carrier result postdates the human LDL-C fall: retro, 2021.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kelly 2014 quote verbatim in abstract (epub 2014-04-08). Luong (PMID 33306682, epub 2020-12-11) reports total and LDL cholesterol falls in high-fat-fed rats on MGL-3196, six years after the volunteer result: retro, 2020.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ito (PMID 19183199, epub 2009-01-22) follows eprotirome's human LDL-C fall (Dec 2007) and MB07811's own Phase 1b result (Metabasis 8-K, 2008-08-07): retro, 2009. Monotherapy effect size is not in the abstract.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2009,
+   "rule": "Retrodiction (a model result first public after a patient result on the same target is retro, never same) and rule 6 (year is the earliest public date; a pairing dates to the later side).",
+   "note": "Quote verbatim in the 2017-09-11 release. Not a fresh prospective entry: Metabasis reported the Phase 1b cholesterol and triglyceride falls by 2008-08-07 (8-K; ApoB and Lp(a) on 2008-11-13), before Ito's epub of 2009-01-22. Folds into entry 8. trial_unreported is used correctly here.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule and rule 6: Phase 1b lipid result public 2008-08-07, before Ito's 2009-01-22 epub; year 2009. Same track as entry 8, so marked strengthens. Draft entry changed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Harrison 2019 quote verbatim in abstract (epub 2019-11-11). Chaves (PMID 33353459, PubMed 2020-12-23) reports higher CAP in carriers than relatives: retro, 2020. registry_date 2025-12-23 is the NCT02912260 results posting (registry checked).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Balachander (PMID 40391591, PubMed 2025-05-20) quote verbatim in abstract; authors state the comparison. Built after Phase 2 and Phase 3: retro, 2025. Abstract does not name the trial or readout compared; full text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Harrison 2019 quote verbatim; liver fat was the Phase 2 primary. Hellen (PMID 41535580, epub 2026-01-14) abstract reports normalised fat content: retro. Year 2025 holds: bioRxiv record 10.1101/2025.01.08.631261 is dated 2025-01-08 (under an earlier title).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "NEJM quote verbatim in abstract (PMID 38324483, PubMed 2024-02-07). Sugawara (PMID 41266634, 2025-11-20): steatosis score and hydroxyproline improved on resmetirom; fibrosis score fell significantly on semaglutide only. Retro with partial fits.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the 2017-09-11 release, which refers to results 'reported earlier this year'. No tier 1-3 model source found, so untested/unpublished holds. trial_unreported here marks no trial; it only satisfies lint (rule question 4).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: rule 2 admits tier 5 for patient results only, yet lint demands trial_unreported on this model-side release. No tier 1-3 source found (Europe PMC, Crossref). Keep the flag or cite the release without a tier?"
+  }
+ ],
+ "missing": [
+  "VK2809 in a diet-induced NASH mouse (member drug's own model, no track): NAS, fibrosis, liver fat and plasma lipids improved after 8 weeks; histology reported earlier in 2017, gene expression on 2017-09-11, AASLD October 2017, all before any patient liver-fat result for the target. Prospective efficacy track against VOYAGE week 12 (2023) and week-52 histology (2024). https://ir.vikingtherapeutics.com/2017-09-11-Viking-Therapeutics-Announces-Results-of-Gene-Expression-Analysis-from-In-Vivo-Study-of-VK2809-in-Non-Alcoholic-Steatohepatitis-NASH (tier 5; a tier 1-3 model source still has to be found)",
+  "VK2809 Phase 1b in subjects with mild hypercholesterolemia (14 days, LDL-C and triglyceride falls; apo B and Lp(a) at AHA 2016): the earliest human engagement result for the vk-2809 track. https://ir.vikingtherapeutics.com/2016-11-15-Viking-Therapeutics-Presents-New-Clinical-Data-on-VK2809-in-Subjects-with-Elevated-Cholesterol-at-American-Heart-Association-Scientific-Sessions-2016",
+  "Resmetirom Phase 2 topline, December 2017 (primary endpoint met; LDL-C, TG, ApoB, Lp(a) significant), and Madrigal's pre-topline disclosure of animal NASH data: Madrigal 10-K for FY2016 (https://www.sec.gov/Archives/edgar/data/1157601/000104746917002260/a2231593z10-k.htm) and FY2017 (https://www.sec.gov/Archives/edgar/data/1157601/000104746918001557/a2234835z10-k.htm). Both read through a summarising fetch, first 100,000 characters only.",
+  "VK2809 Phase 2a in NAFLD (2018-11-12 release): no thyroid-axis change, no troponin or NT-proBNP change. Not MASH patients, so not scored, but worth a patient_trials line on the vk-2809 safety track.",
+  "VK2809 in the G6pc-knockout GSD Ia mouse (Viking releases 2017-09-07 and 2018-10-08): another disease's model that the sponsor called relevant to NASH; listed for completeness, probably out of scope.",
+  "Not searched: the session's web search budget was exhausted and Europe PMC timed out, so there was no search for other systems (human THRB genetics, human liver cells or slices, later animal models) or for a peer-reviewed VOYAGE paper.",
+  "VK2809 (MB07811) Phase 1b human lipid result was public in 2008, not 2016: Metabasis 8-K of 2008-08-07 ('demonstrated significant reductions in cholesterol and triglycerides', https://www.sec.gov/Archives/edgar/data/1053221/000110465908050882/a08-21128_1ex99d1.htm) and of 2008-11-13 (LDL-C and TG 'reported earlier', ApoB down 9-40%, Lp(a) down 28-56%, https://www.sec.gov/Archives/edgar/data/1053221/000110465908070279/a08-28293_1ex99d1.htm); the 2009-01-13 investor deck gives LDL-C down 15-41%. Tier 5. This dates the vk-2809 engagement entries (engagement 2 and 9) to 2008 at the latest; the initial announcement, earlier in 2008, was not retrieved. [CHECKER_BRIEF / models]"
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A model result was disclosed before the patient result only in a tier 5 source without data (a sponsor 10-K saying animal models showed liver triglyceride lowering), while its first tier 1-3 source came after. Does the tier 5 disclosure make the model prospective, and which source is then model_src?",
+  "Dose retrodiction where patients never reached the model's stated minimum efficacious exposure (0.5-0.7x) yet the dose worked, and the same review shows efficacy at a lower mouse exposure: is that retro with partial, contra (target too high), or untested because the review's figure is not a consistent model target?",
+  "When a drug's readout first moved in healthy volunteers and the draft cites a later patient trial for the same readout, is the engagement entry dated to the volunteer result, or does the patient result get its own later entry as the dose rules allow for PK?",
+  "An untested entry whose only source is a sponsor release about the model (tier 5, model side) must carry trial_unreported: true to pass lint, though no trial is involved and rule 2 admits tier 5 for patient results only. Should such an entry keep the flag, or cite the release in confidence_note with no tier 5 src? [CHECKER_BRIEF / models]"
+ ],
+ "could_not_verify": [
+  "NEJM 2024 abstract text (both MAESTRO-NASH quotes): PubMed returned the record truncated, then nothing.",
+  "The December 2017 and December 2022 Madrigal releases themselves (ir.madrigalpharma.com returns 403); dates rest on the FY2017 10-K text and the EDGAR filing index.",
+  "Metabasis's 2008 Phase 1b release and Viking's September 2018 topline release: not retrieved.",
+  "All papers were read at abstract level, as the drafter did."
+ ]
+}

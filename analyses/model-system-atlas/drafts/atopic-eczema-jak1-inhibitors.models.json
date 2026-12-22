@@ -1,0 +1,131 @@
+{
+ "tile": "atopic-eczema-jak1-inhibitors",
+ "searched": [
+  "Draft, check.json missing list and tiles_two.json spec read; manifest.csv rows for NDA 211675, 218347, 213871 listed",
+  "Europe PMC REST search (8 queries): refused, no results returned; moved to PubMed",
+  "PubMed: upadacitinib atopic dermatitis exposure-response",
+  "PubMed: abrocitinib AND (exposure-response OR pharmacodynamic model OR platelet model)",
+  "PubMed: abrocitinib AND exposure-response AND atopic dermatitis AND dose (no hits)",
+  "PubMed: (abrocitinib OR upadacitinib) AND atopic dermatitis AND (mice OR murine OR explant OR \"ex vivo\")",
+  "PubMed: upadacitinib AND atopic dermatitis AND (oxazolone OR MC903 OR calcipotriol OR dinitrochlorobenzene)",
+  "PubMed: JAK1 gain-of-function germline atopic dermatitis; JAK1 gain-of-function hypereosinophilic syndrome immune dysregulatory",
+  "PubMed: Guttman-Yassky upadacitinib Measure Up 1 Lancet; PMID 32492087 (JADE MONO-2) abstract",
+  "ClinicalTrials.gov API: results posting dates for NCT03569293, NCT03607422, NCT02925117"
+ ],
+ "added_models": [
+  {
+   "model_id": "upadacitinib-ph2b-exposure-response-model",
+   "model": "Exposure-response logistic model of upadacitinib fitted to Phase 2b atopic dermatitis patients, simulated at Phase 3 size",
+   "model_kind": "in_silico",
+   "model_first_use_year": 2018,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "comparison_stated": false,
+      "source_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "model_filed": null,
+      "product_in_model": true,
+      "imported_from": null,
+      "prediction_level": "class",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "drug": "upadacitinib",
+      "endpoint_role": "primary",
+      "outcome_tested": null,
+      "year": 2018,
+      "status": "untested",
+      "untested_reason": "not_measured",
+      "subjects": null,
+      "model_src": null,
+      "model_src_tier": null,
+      "epub_year": 2020,
+      "print_year": 2021,
+      "registry_date": null,
+      "retrodiction": false,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "population": "167 adults with moderate-to-severe atopic dermatitis in the Phase 2b dose-ranging study (NCT02925117)",
+      "confidence": "medium",
+      "confidence_note": "Abstract read (PMID 33156550). The analysis was first public online on 2020-12-05; 2018 is a proxy, the year the Phase 3 trials began at the doses it supported. No earlier congress report was searched for.",
+      "judgement": "A logistic exposure-response model fitted to Phase 2b patients and simulated at Phase 3 size is counted as an in-silico model of the class; it is placed in efficacy because what it stated was response rates on the Phase 3 coprimary endpoints.",
+      "src": "https://doi.org/10.1002/jcph.1782",
+      "srcLabel": "Mohamed 2020",
+      "quote": "These analyses supported the selection of upadacitinib doses that are being evaluated in ongoing global phase 3 studies in atopic dermatitis.",
+      "note": "Model on Phase 2b data predicted EASI-75 in 48% and IGA 0/1 in 29% at 15 mg, about 20 points more at 30 mg.",
+      "short": "Phase 2b model picks Phase 3 doses"
+     },
+     {
+      "comparison_stated": false,
+      "source_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "model_filed": null,
+      "product_in_model": true,
+      "imported_from": null,
+      "prediction_level": "class",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "drug": "upadacitinib",
+      "endpoint_role": "primary",
+      "outcome_tested": null,
+      "year": 2020,
+      "status": "retro",
+      "subjects": "patients",
+      "model_src": "https://doi.org/10.1002/jcph.1782",
+      "model_src_tier": 1,
+      "epub_year": 2021,
+      "print_year": 2021,
+      "registry_date": "2022-02-03",
+      "retrodiction": true,
+      "magnitude": "within_2x",
+      "magnitude_basis": "EASI-75 and IGA 0/1 response rate at week 16 on 15 mg once daily: 48% and 29% predicted, 70% and 48% in Measure Up 1, 60% and 39% in Measure Up 2",
+      "source_calls_it": null,
+      "population": "Adolescents and adults with moderate-to-severe atopic dermatitis (Measure Up 1 and 2)",
+      "confidence": "medium",
+      "confidence_note": "Abstracts read (PMID 33156550, 34023008). Year is the model paper going online (2020-12-05), after the Measure Up 1 top-line release of 18 June 2020, which the first check saw as a search excerpt only. Registry results: NCT03569293 2022-02-03, NCT03607422 2022-03-28.",
+      "judgement": "The model was run before Phase 3 but first public after the Measure Up 1 top-line result, so by the public-date rule it is a retrodiction. It reproduced the direction and the 30 mg over 15 mg ordering and under-predicted the rates by less than 2-fold. The pairing with the trial paper is mine.",
+      "src": "https://doi.org/10.1016/S0140-6736(21)00588-2",
+      "srcLabel": "Guttman-Yassky 2021",
+      "quote": "At week 16, the coprimary endpoints were met in both studies (all p<0·0001).",
+      "note": "Phase 3 met both coprimary endpoints at 15 and 30 mg; observed rates were higher than the model simulated (EASI-75 70% vs 48% at 15 mg).",
+      "short": "Phase 3 responses above model prediction",
+      "reason": "First public after Phase 3 top-line",
+      "patient_trials": [
+       {
+        "nct": "NCT03569293",
+        "registry_date": "2022-02-03",
+        "doi": "10.1016/S0140-6736(21)00588-2",
+        "quote": "At week 16, the coprimary endpoints were met in both studies (all p<0·0001)."
+       },
+       {
+        "nct": "NCT03607422",
+        "registry_date": "2022-03-28",
+        "doi": "10.1016/S0140-6736(21)00588-2",
+        "quote": "At week 16, the coprimary endpoints were met in both studies (all p<0·0001)."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "considered_not_added": [
+  "Human JAK1 gain-of-function genotype with severe atopic dermatitis and eosinophilia (Del Bel 2017, doi:10.1016/j.jaci.2016.12.957, PMID 28111307; online 2017-01-19): a human-genetic system for the class, but the letter has no abstract and is not in PMC, so no verbatim quote could be taken and no entry written.",
+  "Upadacitinib Phase 3 population PK and exposure-response model (Ismail 2023, doi:10.1111/bcp.15803): fitted to the Phase 3 patients themselves, so no separate patient result to compare it with.",
+  "Upadacitinib exposure-response model in the dose cell: the model stated response rates by dose, not an exposure target or tolerability margin, so it is scored in efficacy only.",
+  "Abrocitinib semi-mechanistic platelet PK/PD model (Wojciechowski 2022, doi:10.1111/bcp.15334): fitted to the Phase 2 and Phase 3 platelet counts it describes; no out-of-sample patient comparison found.",
+  "Abrocitinib population PK model (Wojciechowski 2022, doi:10.1007/s40262-021-01104-z): describes exposure and covariates; no dose prediction compared with a later patient result. No abrocitinib exposure-response paper for Phase 3 dose selection was found.",
+  "Acetone-ether-water dry-skin mouse, mechanical alloknesis, oral abrocitinib (Toyosawa 2024, doi:10.1016/j.jdermsci.2024.10.002): itch hypersensitivity only, no lesion readout to set against a trial primary endpoint; the draft already names this work.",
+  "Patient basophil activation markers (Jiang 2026, doi:10.1016/j.jid.2026.02.017): baseline CD63 correlated with response to abrocitinib; a baseline biomarker, not a model dosed with the drug to pick responders.",
+  "Mouse models of toxic epidermal necrolysis given abrocitinib or upadacitinib (Nordmann 2024, doi:10.1038/s41586-024-08061-0): another disease.",
+  "Rat arthritis and anaemia models with healthy-volunteer data for upadacitinib (Voss, ACR abstract in the check): the same rat system the draft tracks under engagement; page not retrieved here either.",
+  "Upadacitinib in a mouse eczema model: no study confirmed. The one search hit, a 2026 PARP14-inhibitor paper (doi:10.1021/acs.jmedchem.6c00004), was not opened, so whether it dosed upadacitinib in mice is unverified.",
+  "Not searched: EMA assessment reports, AdCom documents and the FDA review texts for further model reliance; Firecrawl and WebSearch were not used."
+ ]
+}

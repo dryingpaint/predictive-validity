@@ -1,0 +1,213 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/osteoarthritis-ptgs1-ptgs2-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2013,
+   "rule": "Evidence rule 6 (dating): each cell opens at model_first_use_year, the drug's first use in the model",
+   "note": "Yoshioka 2018 full text: quote found (rat assay method; rabbit PGE2 also measured). No PGE2 in phase 2/3 papers. Opener should be 2013: an earlier 121-patient trial (UMIN000010167) and a Dec 2013 review precede 2014; UMIN date not opened.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opener year 2013, inferred from the earlier dose-finding trial UMIN000010167 and a December 2013 review (registry record not opened); draft year and model_first_use_year set to 2013. Status undisputed. Untested, not_measured."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2013,
+   "rule": "Evidence rule 6 (dating): each cell opens at model_first_use_year, the drug's first use in the model",
+   "note": "Quote found in Yoshioka 2018 discussion. No patient joint or plasma PK in phase 2/3 full texts; PMDA review unread. Status stands; opener year 2013 as for engagement.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opener year 2013, inferred from the earlier dose-finding trial UMIN000010167 and a December 2013 review (registry record not opened); draft year and model_first_use_year set to 2013. Status undisputed. Untested, not_measured; the open rule question on a regimen that held stays."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2013,
+   "rule": "Evidence rule 6 (dating): each cell opens at model_first_use_year, the drug's first use in the model",
+   "note": "Abstract sentence found in Yoshioka 2018. Status stands; opener year 2013 as for engagement (trial UMIN000010167 precedes the December 2014 phase 2).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opener year 2013, inferred from the earlier dose-finding trial UMIN000010167 and a December 2013 review (registry record not opened); draft year and model_first_use_year set to 2013. Status undisputed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "da Costa 2017 (PMID 28699595) resolves; quote is in the abstract, opening words trimmed. Model first public 22 May 2018, after COX-inhibitor patient results: retro, 2018 holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, sponsor press release included, even when a later paper is the higher-tier source",
+   "note": "Nishida 2020 full text: quote, three primary outcomes, P values, ref 9 = Yoshioka verified. Ono/Seikagaku release of 19 Feb 2019 reported the phase 3 WOMAC primary met: year 2019.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: 19 Feb 2019 release read, phase 3 WOMAC primary met; draft year set to 2019. Same holds at 2019. The US phase 2 miss is not held here: stored as efficacy entry 6, contra 2021."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Phase 3 quote found. Arai 2022 (epub 7 Nov 2022) abstract: DF-HA improved von Frey sensitivity, deformity unchanged. Post-dates the drug's own trials: retro 2022 holds.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retro holds. The US phase 2 miss (2021) and four-joint phase 3 (April 2022) also predate the model; they are set against it in efficacy entry 8, retro with partial, added on adjudication."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2013,
+   "rule": "Evidence rule 6 (dating): each cell opens at model_first_use_year, the drug's first use in the model",
+   "note": "Cmax quote found; Yoshioka also states systemic toxicities are unlikely after one IA dose, a scoreable prediction. Status stands; opener year 2013 as for engagement.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opener year 2013, inferred from the earlier dose-finding trial UMIN000010167 and a December 2013 review (registry record not opened); draft year and model_first_use_year set to 2013. Status undisputed."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; 2020 at the latest if a tier 5 safety line is judged too thin",
+   "note": "Quote and 2 anaphylactic reactions verified in phase 3 paper. Year late: 19 Feb 2019 release said no major safety concerns; phase 2 paper (epub 2 Oct 2020) reported no clinically significant adverse events.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: 19 Feb 2019 release read (\"No major safety concerns were identified\"); draft year set to 2019. Same holds; the rule question on anaphylaxis in never-sensitised animals stays open."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nishida 2023 (online 20 Oct 2023, print 2024): quote verbatim in abstract; 13 experienced, 14 non-experienced. The 0 of 14 rests on the EXiLE paper, not opened."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Kubo 2022 abstract: quote verbatim, hip -0.81 (CI -1.48 to -0.13), epub 20 Apr 2022. Terakawa abstract (epub 16 Apr 2025): pain threshold rose in hip rats. Its reference list cites the trial. Retro 2025, class level hold."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Akiyama abstract (PMID 39819258, epub 3 Nov 2024): quote verbatim. Serum test run on patients after their reactions, the same drug's own earlier patient result: retro, partial, patient level, 2024 hold. Full text not opened."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Okayama abstract (PMID 39417258, in PubMed 17 Oct 2024, issue 8 Apr 2025): quote verbatim; wheal 4 of 15 v 0 of 19. Run after anaphylaxis was known: retro, partial, 2024 hold. Registry results date not looked up."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Added on adjudication. NCT03209362 results (posted 2021-09-16): primary WOMAC pain difference -2.9 mm, 95% CI -12.4 to 6.6, P=0.5453, 39 v 41. Efficacy rule: primary did not respond as predicted, contra 2021; the drafter held it as inconclusive. Whether a small trial is held as inconclusive is a rule question.",
+   "checked_by": "ADJ_TASK / added on adjudication"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Added on adjudication. Kubo 2022 abstract (epub 20 Apr 2022): hip met, ankle, shoulder and elbow missed. Silver nitrate knee track already contra after entry 6 and a failed track stays failed: contra, strengthens. The per-joint rule question stays open and cannot change this track.",
+   "checked_by": "ADJ_TASK / added on adjudication"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Added on adjudication. Rat monoiodoacetate knee track, model public November 2022 after the four-joint phase 3 and the US miss: reproduced part of the patient results, retro with partial. The per-joint rule question stays open; a contra ruling would turn this entry.",
+   "checked_by": "ADJ_TASK / added on adjudication"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Added on adjudication. Takada 2025 abstract (epub 2 May 2025): quote verbatim. Run after the anaphylaxis reports and showed no activation: contra under the retrodiction rule. Rule question: a mechanism study in cells without patient IgE may be no model system and no track.",
+   "checked_by": "ADJ_TASK / added on adjudication"
+  }
+ ],
+ "missing": [
+  "Efficacy, patient trial not in the draft: phase 3 in hip, ankle, shoulder and elbow osteoarthritis (JapicCTI-173678; Nishida 2022, https://doi.org/10.1186/s12891-022-05328-3, epub 20 Apr 2022). Primary (pain NRS over 12 weeks, analysed per joint) met only in the hip (-0.81, 95% CI -1.48 to -0.13); ankle -0.07, shoulder +0.15, elbow +0.61 all missed. The tile's disease is osteoarthritis of any joint, so this trial belongs on the efficacy track or in patient_trials with its design in note.",
+  "Efficacy and safety dating: Ono/Seikagaku press release, 19 Feb 2019, https://www.ono-pharma.com/sites/default/files/en/news/press/sm_cn190219.pdf (phase 3 topline, WOMAC primary met, no major safety concerns). The draft found no press release.",
+  "Safety, patient data not in the draft: 52-week open-label phase 3 (JapicCTI-183855; https://doi.org/10.1186/s12891-021-04108-9, epub 1 Mar 2021), 166 patients, no clinically significant adverse events; supports the systemic-safety match under repeated dosing. Post-marketing anaphylaxis reports (case reports https://doi.org/10.1002/ams2.729, https://doi.org/10.1002/ams2.898) and any PMDA safety communication were not opened.",
+  "Safety, later test of the basophil activation test track: Nishida 2025 (https://doi.org/10.1093/mr/roae091): BAT positive in only two patients who had reacted, skin prick test more sensitive; and a BAT-negative anaphylaxis case (https://doi.org/10.1093/mrcr/rxae067). This is the track's first prospective check after the 2023 retro and needs its own entry.",
+  "Safety, model with no track: EXiLE IgE-crosslinking reporter-cell test on patient serum (https://doi.org/10.1080/1547691X.2024.2417758, epub 3 Nov 2024), compared with patients who did and did not have anaphylaxis; cited in the draft only as a count source.",
+  "Dose/engagement, model data not used: rabbit joint residence of labelled SI-613 to 84 days (Yakugaku Zasshi 2020, https://doi.org/10.1248/yakushi.20-00008). Efficacy, later retrodictions without a track: rat hip monoiodoacetate model (https://doi.org/10.1002/jor.26088, 2025) and mouse DMM knee model (https://doi.org/10.1016/j.jos.2026.08.005).",
+  "Earlier patient trial: single-injection dose-finding study UMIN000010167 (121 knee osteoarthritis patients, 15 mg, 30 mg, placebo), cited as unpublished in Nishida 2020; it fixes the first patient use before December 2014.",
+  "Ibuprofen trelamine: confirmed no scoreable result. NCT02067611 posted results on 2018-02-07 with zero analysed participants ('The labels for X0002 and placebo were mixed up'). NCT03691818 (phase 2) and NCT05324163 and NCT03081806 (phase 3) are completed with no results posted; publications were not searched.",
+  "Not verified: web search budget ran out after one query, so a US phase 3 of SI-613, a press release for the Japanese phase 2 or the US phase 2, and the PMDA review (model_filed, toxicology, antigenicity) were not checked. Europe PMC returned 504; PubMed and PMC full text were used instead.",
+  "Efficacy, owed entries on the two existing knee tracks (rat-silver-nitrate-arthritis-pain, rat-mia-knee-oa): the four-joint phase 3 (JapicCTI-173678; https://doi.org/10.1186/s12891-022-05328-3, epub 20 Apr 2022) is a patient result for the same drug and route that neither track scores. Primary (pain NRS over 12 weeks, analysed per joint): hip met (-0.81, 95% CI -1.48 to -0.13); ankle -0.07, shoulder +0.15, elbow +0.61 missed. Each knee track owes a 2022 entry; its status waits on the per-joint rule question already listed. Only the new rat-mia-hip-oa track is scored against this trial.",
+  "Safety, model with no track (owed as a 2025 retrodiction entry): in-vitro non-IgE assays with the drug (human plasma complement, MRGPRX2-expressing CHO-K1 cells, LAD2 mast cells, KU812 basophils; Takada 2025, https://doi.org/10.1080/1547691X.2025.2498644, epub 2 May 2025; abstract read). Run after the drug's own anaphylaxis reports and found no complement, MRGPRX2, mast-cell or basophil activation. Under the retrodiction rule a model that did not reproduce the known patient harm is contra, so this is a class-level safety contra in 2025, model_kind ex_vivo; the models pass left it out because the authors test a mechanism rather than offer a predictor (see rule_questions).",
+  "Safety, patient-level test with no track and not scoreable at abstract level: allergen-specific IgE by ELISA or immunochromatography on patient serum (https://doi.org/10.1093/mr/roae091): positive in 3 of 12 patients with anaphylaxis, no count given for patients without; needs the full text. Adjudication: no entry added. The full text could not be opened (publisher refused; not in PMC), and the abstract gives no count for patients without anaphylaxis, so no status can be quoted; a test run after the reactions cannot be stored untested."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A small trial that missed its primary with a confidence interval that still contains the effect seen in the positive trials (US phase 2 NCT03209362, n=80, difference -2.9 mm, 95% CI -12.4 to 6.6, P=0.55, posted 2021-09-16): is it a contra that ends the track, or inconclusive and held in patient_trials as the draft has it? The brief names 'inconclusive' only under untested_reason.",
+  "A trial whose primary is analysed separately per joint and is met in one of four (hip met; ankle, shoulder, elbow missed), where the animal model was a knee joint: is the track scored contra (primary missed in patients of the tile's disease), untested for the joints the model never tested, or same with partial?",
+  "IgE-mediated anaphylaxis to a hapten-polymer conjugate, with animals dosed once and never sensitised: is that a harm 'the species could have shown', so the model's silence is a miss, or outside what a single-dose pharmacology model can show? The sponsor's antigenicity studies are not public.",
+  "The model stated a duration (diclofenac held in synovium to day 28) that set the every-4-weeks regimen; patients were dosed on that regimen and the trial paper says relief lasted 4 weeks as in the animals. Is a regimen that was used and held a dose 'same', or is duration of pain relief only an efficacy fact, leaving dose untested without patient joint PK?",
+  "A sponsor in-vitro mechanism study run after a known patient harm that shows no activation by the drug (non-IgE assays, Takada 2025), in cells with no patient IgE and so unable to show the IgE-mediated half of cases: is it a retrodiction that failed to reproduce the harm (contra), or not a model system compared with patients and so no track?"
+ ]
+}

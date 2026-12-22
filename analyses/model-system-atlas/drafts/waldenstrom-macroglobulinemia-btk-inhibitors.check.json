@@ -1,0 +1,272 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/waldenstrom-macroglobulinemia-btk-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Barf 2017 abstract holds the quote verbatim. AACR 2015 abstract 2596 read: mouse CD86 ED50 0.34 mg/kg with volunteer and CLL occupancy, so 2015 and retro (ibrutinib occupancy public earlier) hold.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date; a track opens at its drug's first use in the model); CHECKER_BRIEF step 3 (year later than the earliest public date)",
+   "note": "Quote verbatim in the authors' submitted manuscript (figshare); published text not read. ASCO 2018 abstract 7501 already says BTK occupancy was consistent with previous acalabrutinib studies, so year 2018; retro stands.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: accepted, year 2018. A congress abstract dates a comparison; ASCO 2018 says occupancy matched earlier acalabrutinib studies, enough for a direction-only entry. Whether a result without a number sets the year is flagged for a human.",
+   "adjudicated_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AACR 2020 CT132 abstract read (Crossref): quote is part of one sentence, verbatim; preclinical and volunteer occupancy are reported together. Retro holds. Source is a congress abstract, species unnamed.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yang 2013 abstract holds the quote. ASH 2012 abstract 897 read: the inhibitor is PCI-32765 (ibrutinib), a non-member, so 2012 untested opener holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the submitted manuscript; its discussion says MYD88 L265P is not the only mechanism for raised pBTK, so partial fits. pBTK is absent from the ASCO 2018 abstract; 2019 holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Barf abstract quote verbatim. FDA review (bundle, line 3005) says dose selection came from ACE-CL-001 occupancy in CLL patients; the mouse work states no human target. Untested, no_prediction holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "CT132 abstract quote verbatim. It gives no NOAEL, exposure multiple or dose for the rat and dog studies, so nothing checkable; untested, no_prediction holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yang 2013 abstract quote verbatim; ASH 2012 abstract confirms 2012 and that the inhibitor was ibrutinib. Opener untested holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed abstract (hyphens for en dashes). ASCO 2018 abstract read: ORR 93% and 94%, so 2018 holds. Manuscript confirms null ORR 35% and that ibrutinib validated BTK. patient_trials quotes found.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Yang 2013 abstract sentence, verbatim; orelabrutinib is not in the paper. Opener untested holds.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Cao 2022 full text read (PMC): quote verbatim, null MRR 30%. ASH 2021 abstract (doi 10.1182/blood-2021-149350) read: investigator MRR 74.5%, not 74.3% as the note says. 2021 and retro hold.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yang 2013 abstract quote verbatim; ASH 2012 abstract reports stronger BTK phosphorylation with L265P than wild-type transduction. Untested opener at 2012 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the submitted manuscript (36 mutant, 14 wild-type, local genotyping). ASCO 2018 abstract has no genotype data, so 2019 holds. Same with partial is supported in direction only; low confidence is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Yang 2013 abstract sentence, verbatim. Untested opener at 2012 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Cao 2022 full text: quote verbatim. ASH 2021 abstract gives only the MYD88-mutant CXCR4-wild-type rate (79.5%), no wild-type rate, so 2022 holds. Same rests on four wild-type patients.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date; a track opens at its drug's first use in the model); CHECKER_BRIEF step 3 (year later than the earliest public date)",
+   "note": "Cao 2015 abstract quote verbatim. The same system was public at ASH 2013 (abstract 4424, doi 10.1182/blood.V122.21.4424.4424, 15 Nov 2013): S338X-transduced BCWM.1 cells resisted ibrutinib. Year and model_first_use_year 2013.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: accepted. ASH 2013 abstract 4424 (read, Crossref, 15 Nov 2013) shows S338X-transduced BCWM.1 cells resisting ibrutinib; year and model_first_use_year 2013 on the track. Status unchanged.",
+   "adjudicated_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Cao 2022 abstract sentence, genotype markup flattened; 3.6 versus 1.9 months and 75% versus 92.3% found in full text. Untested, unsettled holds. model_first_use_year follows entry 9 (2013).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Owed entry appended by the adjudicator. ASH 2023 abstract (doi 10.1182/blood-2023-181500) read through Crossref: quote verbatim, including its CRCR4 spelling; 30-month PFS 86.2%, 75%, 75%. Untested, unsettled holds. RULE QUESTION: tier of a congress abstract with a DOI.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date; a track opens at its drug's first use in the model); CHECKER_BRIEF step 3 (year later than the earliest public date)",
+   "note": "Quote verbatim in the submitted manuscript; FDA review confirms rat renal and myocardial necrosis, ALT rise, dog red-cell changes, clean single-dose telemetry. ASCO 2018 abstract already reports grade 3/4 anemia and ALT (5% each), bleeding 57%: year 2018.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: accepted, year 2018. ASCO 2018 abstract (read) reports grade 3/4 anemia and increased ALT at 5% each and bleeding in 57%. Owen 2020 stays the source. Status unchanged.",
+   "adjudicated_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Cao 2022 quote verbatim; grade 3 or higher TEAEs 40.4%, no atrial fibrillation, one related death confirmed. ASH 2021 abstract reports favourable tolerability, so 2021 holds. Model side is one sentence of CT132.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date; a track opens at its drug's first use in the model); CHECKER_BRIEF step 3 (year later than the earliest public date)",
+   "note": "FDA review quote verbatim (bundle, lines 1066-1067). Byrd 2016 (NEJM, online 7 Dec 2015; PMC author manuscript read) already used the murine thrombosis model and reported platelets spared with acalabrutinib: year and model_first_use_year 2015.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: accepted. Byrd 2016 (online 7 Dec 2015, read) names the murine thrombosis model and reports platelet aggregation spared; year and model_first_use_year 2015. Supplementary thrombus figure not opened. Status unchanged.",
+   "adjudicated_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date; a track opens at its drug's first use in the model); CHECKER_BRIEF step 3 (year later than the earliest public date)",
+   "note": "Quote verbatim in the submitted manuscript. ASCO 2018 abstract already reports bleeding in 57%, contusion 29%, four grade 3/4 events: year 2018. No ibrutinib arm, so untested, unsettled holds.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: accepted, year 2018. ASCO 2018 abstract (read) reports bleeding 57%, contusion 29%, four grade 3/4 events. No ibrutinib arm, so untested with unsettled stands.",
+   "adjudicated_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Orelabrutinib long-term follow-up of NCT04440059 (ASH 2023, doi 10.1182/blood-2023-181500, abstract read): PFS did not differ by MYD88/CXCR4 genotype (P=0.69; 30-month PFS 86.2%, 75%, 75%). A later patient result for both orelabrutinib patient-level tracks (wm-myd88-l265p-vs-wildtype-transduced-cells and wm-cxcr4-s338x-transduced-cells); owed as an appended entry or a patient_trials row. It does not change the primary-endpoint status of either track.",
+  "No further model system compared with Waldenström patients on acalabrutinib or orelabrutinib was found; the lymphoma xenografts and canine lymphoma in the FDA review are other diseases."
+ ],
+ "lint_after_models": [],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Class-level cell model first public in 2012, after ibrutinib's patient responses: the draft scores the member drugs' later trials (2018, 2021) retro. DRAFTER_BRIEF also says a retrodiction's first prospective prediction afterwards is a fresh entry scored as usual, which would make them same. Confirmed as retro under the house rule; the rules do not say which governs.",
+  "Does a congress abstract that states a result without a number (ASCO 2018: BTK occupancy 'consistent with previous acalabrutinib studies') set the year of an engagement entry, or does the year wait for the paper that gives the value?",
+  "A congress abstract with a DOI (AACR 2020 CT132) is coded source_tier 1; the tier list names only peer-reviewed papers for tier 1.",
+  "Genotype subgroups: four MYD88 wild-type patients are enough for same on the orelabrutinib MYD88 track, while four CXCR4-mutant patients leave the CXCR4 track untested (unsettled). No rule sets a minimum subgroup size."
+ ],
+ "not_read": [
+  "fc.py returned HTTP 402 (Firecrawl credit) on every call; not retried. Sources were read through Europe PMC, PubMed, Crossref, OpenAlex, ClinicalTrials.gov, figshare and the FDA bundle.",
+  "Barf 2017, Yang 2013 and Cao 2015: abstracts only.",
+  "Owen 2020: PubMed abstract plus the authors' submitted manuscript (figshare 11527830); the published Lancet Haematology text and appendix were not read.",
+  "Byrd 2016: PMC author manuscript main text only; supplementary Figure S3 (platelet and thrombus data) not opened.",
+  "ASCO 2018 abstract 7501: text read from the OpenAlex index, not the publisher page.",
+  "Owen 2026 five-year follow-up and BRAWM: abstracts only."
+ ]
+}

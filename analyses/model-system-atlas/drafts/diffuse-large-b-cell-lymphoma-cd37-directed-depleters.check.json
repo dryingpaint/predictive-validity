@@ -1,0 +1,273 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/diffuse-large-b-cell-lymphoma-cd37-directed-depleters.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 24002446, epub 2013-09-03; quote verbatim in the abstract. Untested opener is right: no dosed-patient counts were public in 2013. Full text not read by either side."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASH 2014 abstract 1760 read via Crossref; quote verbatim. Otlertuzumab's 27-94% lymphocyte fall (ASCO 2009) verified, so retro holds. Source is a congress abstract, not a tier 1 paper; ASCO May 2014 abstract has no text."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Heider 2011 (PMC3204733) read in full; quote verbatim. Untested opener correct."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Stilgenbauer 2019 read on nature.com, epub 2019-05-14; quote verbatim; NCT01296932 results posted 2020-08-20. No earlier congress report in Crossref (EHA not indexed). CLL patients only: see rule question 1."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF 'What the model is': a different system gets a new model_id; CHECKER_BRIEF 3: two systems sharing one model_id",
+   "note": "Quote verbatim; untested opener stands. The transgenic mouse (dosed with mAb 37.1) and the cynomolgus monkey (dosed with a surrogate, product_in_model false) are two systems under one model_id; split them.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Statuses agree (untested opener). The only correction is structural: DRAFTER_BRIEF 'What the model is' gives mouse and monkey separate model_ids; split not applied here."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF 'What the model is': a different system gets a new model_id; CHECKER_BRIEF 3: two systems sharing one model_id",
+   "note": "Quote verbatim; retro stands on both halves once split. The monkey half needs product_in_model false. CLL patients only: rule question 1.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Statuses agree: retrodiction rule, reproduced, so retro. Model_id split (mouse, monkey) is structural under 'a different system gets a new model_id'. CLL-only patient readout stays rule question 1."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the abstract; no human exposure, occupancy or regimen target there. Stathis 2018 abstract confirms MTD 1.4 mg/kg. Whether the full text states a target was not checked by either side."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF 'What the model is': a different system gets a new model_id; CHECKER_BRIEF 3: two systems sharing one model_id",
+   "note": "ED50 sentence verbatim in the full text; it is a mouse B-cell-depletion dose, no human target or margin, so untested/no_prediction stands. The ED50 is the mouse's alone: split the model_id from the monkey.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Statuses agree: dose rule, no human exposure, regimen target or margin stated, so untested (no_prediction). Model_id split is structural; the ED50 belongs to the mouse."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. NCT02624492: phase II ORR primary has no data, results posted 2019-06-17; paper says 'strategic decision by the sponsor'. Both patient_trials quotes verbatim. Responses were secondary in phase 1/1b, so untested holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the abstract. Untested opener correct. retrodiction false rests on reading the patient result as DLBCL-only: rule question 2."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASH 2021 abstract read via Crossref; quote verbatim; ORR is a registry primary outcome (NCT02564744, posted 2024-05-17). ICML June 2021 title confirmed, no earlier report found. Same holds under the combination and single-arm rules; see rule questions 2-3."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "note": "Quote verbatim in the abstract, but 'specific depletion' may rest on non-B cells counted in the full text (Blood, 403 for both of us). If neutrophils were counted in 2013, this is a prospective prediction, not no_prediction."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASH 2014 abstract 3119 read via Crossref; quote verbatim; the work was done to explain neutropenia seen in patients, so a failed retrodiction. Source attributes the harm to in-vivo redistribution: rule question 4. Cohort 45% DLBCL: rule question 5."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same abstract; quote verbatim; surrogate antibody and conjugate, product_in_model false is right; non-targeted DM1 control had no effect. Retro supported."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the full text ('not shown'); T cells, monocytes and granulocytes were counted. Opener untested with low confidence is right."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Balzarotti 2021 (PMC8279964) quote verbatim; registry posting 2019-06-17 and CLL paper (May 2019) both give 2019. The assay stated no granulocyte depletion, so contra holds. GemOx given alongside: rule question 6."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF 'What the model is': a different system gets a new model_id; CHECKER_BRIEF 3: two systems sharing one model_id",
+   "note": "Both quotes verbatim (monkey sentence and 'acceptable safety profile'); mice also showed transient granulocyte and platelet falls (not shown). Opener stands; split mouse and monkey into two model_ids.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Statuses agree (untested opener). Correction is the model_id split under 'a different system gets a new model_id'; status unaffected."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "rule": "DRAFTER_BRIEF 'What the model is': a different system gets a new model_id; CHECKER_BRIEF 3: two systems sharing one model_id",
+   "note": "Quote verbatim. Animals named transient neutrophil and platelet falls and patients had them; same with 'partial' is supported for each species. Split the model_id; monkey half is product_in_model false. GemOx: rule question 6.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Statuses agree: safety rule, named transient neutrophil and platelet falls appeared in patients, same/partial. Model_id split is structural. GemOx co-treatment stays rule question 6."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF retrodiction: an efficacy model result first public after a patient result on the same target is a retrodiction; post-dating alone makes it one; retro when it reproduced the result",
+   "note": "ASH 2015 abstract read via Crossref. It cites the drug's own 2014 DLBCL responses, so the xenografts post-date them and reproduce activity: retrodiction true, retro. Added benefit over rituximab stays the prospective claim (rule question).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: post-dating alone makes it one. The Dec 2015 abstract cites the drug's 2014 DLBCL responses and reproduces activity: retro, 2015. Draft entry fixed. Open: whether a combination's added-benefit claim is prospective (question 8)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASH 2021 abstract and Hicks 2017 (PMC5540712) read. ORR co-primary, single arm, no bar: same by direction, as the fresh prospective entry after the 2015 retrodiction. First public ICML June 2021 (doi:10.1002/hon.156_2880); year holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASCO 2022 e19565 read via Crossref (published 2022-06-01). Features were selected by cross-validation on the phase 2's own known responses, 47 of 80 patients: retro, retrodiction true, patient level. No prospective test found.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASH 2016 abstract 4187 read via Crossref (2016-12-02). Untested opener holds: no patient CD37-level result was public to reproduce (ASH 2014 said staining was under way). The panel post-dates class-level responses: rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Stathis 2018 full text (PMC6153548), online 2018-02-17. Inconclusive by its authors, mixed histology: untested, unsettled. strengthens true matches its use on all 92 untested follow-up entries in the drafts (adds evidence, status unchanged); left as is.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hicks 2017 full text; sentence absent from the 2015 abstract, so 2017 holds. Body weight only; IMGN529 does not bind mouse CD37, so patient neutropenia is a harm this mouse could not show. Contra under the stricter reading: rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Patient-level model with no track: deep-learning spatial analysis of CD37/CD20 staining in pre-treatment biopsies, compared with response in 47 DLBCL patients of the phase 2 (ASCO 2022, doi:10.1200/jco.2022.40.16_suppl.e19565; also doi:10.1016/s0959-8049(22)00826-7). Retrospective and cross-validated only.",
+  "The rituximab-combination xenografts the phase 2 cites as its basis (Hicks 2017, doi:10.1016/j.neo.2017.06.001, epub 2017-07-25; AACR 2017 doi:10.1158/1538-7445.am2017-1073) have no entry of their own; the draft folds them into the 2013 single-agent xenograft track in a judgement note.",
+  "Member drug's own model with no track: human-CD37 x Emu-TCL1 transgenic leukaemia mouse dosed with IMGN529 (Beckwith 2014, Leukemia, epub 2014-01-21; found by PubMed title search, not opened). It is a CLL model; no DLBCL patient comparison was found, so at most an untested track.",
+  "The cynomolgus surrogate-antibody study (Heider 2011) should be its own model_id, separate from the human-CD37 transgenic mouse (entries engagement 5-6, dose 2, safety 6-7).",
+  "Not searched: press releases, SEC filings and EHA abstracts. WebSearch was out of budget and fc.py was barred, so a discontinuation notice for naratuximab emtansine or an earlier congress report of the BI 836826 trials or of the naratuximab phase 2 (before June 2021) cannot be ruled out. Crossref title search (Blood, JCO, Hematological Oncology) found none."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement in another disease: the only dosed-patient lymphocyte readout for BI 836826 is in CLL (the NHL trial measured no B cells). The brief admits healthy volunteers for engagement but does not say whether another disease's patients score it or leave it untested (not_measured).",
+  "Efficacy retrodiction scope: does a patient response on the same target in another disease (otlertuzumab in CLL, public 2009-11) make a later DLBCL xenograft result a retrodiction, as the same abstract does for engagement, or does 'patients of the context's disease only' limit the patient result that counts? The draft's 'same' becomes 'retro' under the wider reading.",
+  "One model_id, two generations of data: the single-agent xenografts (2013) pre-date any DLBCL response, but the rituximab-combination xenografts the phase 2 relied on (2015-17) post-date the drug's own DLBCL responses (2014). Which date decides whether the combination trial's entry is prospective?",
+  "A retrodiction in a system that could not show the harm: the whole-blood assay did not reproduce patient neutropenia, and the same source attributes the neutropenia to redistribution in vivo, which a tube cannot show. Retrodiction rule says contra; the 'harm the species could have shown' rule says not a miss.",
+  "Safety in a mixed cohort where the tile's disease is the largest group but under half (DLBCL 14 of 31, later 24 of 49): is that 'mostly from another disease' (untested, unsettled) or this disease's data?",
+  "Safety from a combination with a drug that causes the same harm (BI 836826 + GemOx; neutropenia, thrombocytopenia), where investigators attribute it to the member drug and monotherapy cohorts in other diseases agree: scored, or untested because the model never ran that regimen? The combination exception is written for efficacy only.",
+  "Source tier of a congress abstract with a DOI (ASH, ASCO, ICML): the tier list has no line for it and the draft assigns tier 1. Four scored entries rest on such abstracts.",
+  "Added tracks (models check): a class-level model whose new claim is a combination's added benefit, first public after the same drug's single-agent responses in the disease (combination xenografts 2015, patient responses 2014). The retrodiction rule makes the opener retro; the drafter kept it untested because no patient result on the combination existed. And does a patient-level model (the 2016 cell-line panel) become a retrodiction from class-level responses when no patient-level result was public?",
+  "Added tracks (models check): a 'well tolerated' statement from a xenograft mouse whose drug does not bind the mouse target, made after the drug's own patient neutropenia was public. 'Well tolerated is scored' plus the safety retrodiction rule give contra; 'a harm the species could have shown' gives untested (no_prediction). Same conflict as question 4."
+ ]
+}

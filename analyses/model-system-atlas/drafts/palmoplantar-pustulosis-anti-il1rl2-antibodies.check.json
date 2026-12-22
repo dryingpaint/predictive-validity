@@ -1,0 +1,343 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/palmoplantar-pustulosis-anti-il1rl2-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 28726542 abstract holds the quote; epub 2017-07-20. FDA review confirms surrogate BI 674304 cut imiquimod- and IL-36-induced mouse skin inflammation; MAB04 = BI 674304 is stated in neither."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in Baum abstract (epub 2021-10-20); PPP biopsied at baseline only. Engagement rule sets no disease limit (healthy volunteers count), so GPP patients are admissible: `same` stands, other_disease coding right. Year may be late: Bachelez 2019 and congress posters unread."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in Burden 2023 discussion (PMC10539230). NCT04015518 started 2019-07-31; no post-dose PD reported. Opener year 2019 is a proxy for the subcutaneous route."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Untested holds on what was retrievable. A sponsor phase 1 healthy-volunteer ex vivo IL-36 blockade readout for imsidolimab may exist (congress/press, unverified); if found it would be a direct-tier engagement entry."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bundle text of BLA 761244 review, section 19.3.1, holds the quote; NOAEL 50 mg/kg/dose for surrogate BI 674304. No exposure target or margin stated for spesolimab: untested, no_prediction."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same review passage; pivotal mouse toxicology was intravenous. No model stated a subcutaneous target or margin."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in Mrowietz 2021 introduction (PMC8019016 text). NEJMc1811317 is PMID 30855749, 7 March 2019. Earlier congress report of the GPP phase 1 not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in abstract; paper adds 'Thus, the primary endpoint was not met'. NCT03135548 results posted 2019-11-26 with 31.6/31.6/23.8% and RD 0.078 (-0.190, 0.338). Earlier congress report not checked (search budget exhausted)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Registry NCT04015518 (posted 2022-07-28) gives -14.6 (-31.5, 2.2) and -5.3 (-19.1, 8.6). Burden 2023 states a poster at AAD, 25-29 March 2022, which predates the posting; year 2022 unchanged."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry NCT03633396: -6.1 vs -6.0, p=0.944, posted 2022-05-31. Year 2021 confirmed by AnaptysBio 8-K filed 2021-03-08 (exhibit not openable). The quote is a methods sentence and does not itself carry the result."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in Mrowietz 2021. Bissonnette DOI resolves (PLOS ONE, online 2016-05-06); Johnston DOI did not resolve at Crossref, unread. Whether lesional over-expression is a scorable model system is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Paper reports baseline IL36A/B/G/RN in 23 biopsied patients beside the missed primary endpoint; comparison_stated true is fair. Status follows the primary endpoint."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry numbers as entry 4; 2021 by the 8-K of 2021-03-08. patient_trials entry for NCT04015518 matches the registry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in Ganesan abstract. Opener untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF 3 (a pairing on conditions the model never tested is untested) and 4 (model must be the system the class relied on for that question); DRAFTER_BRIEF rule 5 no_prediction",
+   "note": "Trial numbers verified. Ganesan names GPP and psoriasis, not PPP; Mrowietz grounds the trial on the GPP result and lesional IL-36, citing Ganesan only for the antibody. The mouse made no PPP efficacy prediction.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Population clause and CHECKER 4: the psoriasiform mouse was never run for PPP and the trial papers do not ground PPP on it. Untested, no_prediction (rule 5). Open: can a disease-agnostic pharmacology model predict here?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF 3 (a pairing on conditions the model never tested is untested) and 4 (model must be the system the class relied on for that question); DRAFTER_BRIEF rule 5 no_prediction",
+   "note": "Same ground as entry 9; the surrogate was also never given subcutaneously. Burden 2023 mentions no animal model. Propose untested, no_prediction.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "As entry 9, and the surrogate was never given subcutaneously: population clause and CHECKER 4. Untested, no_prediction (rule 5). The disease-agnostic-model rule question stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF 3 (a pairing on conditions the model never tested is untested) and 4 (model must be the system the class relied on for that question); DRAFTER_BRIEF rule 5 no_prediction",
+   "note": "Same ground as entry 9, and imsidolimab was never run in this model, whose antibody is another company's. Propose untested, no_prediction.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "As entry 9; imsidolimab was never run in this model. Population clause and CHECKER 4: untested, no_prediction (rule 5). The disease-agnostic-model rule question stays open."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Mahil 2017 abstract (PMID 29021166, 11 Oct 2017)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in Mrowietz 2021 discussion, truncated as the draft says. Paper says no serious AEs; registry lists serious events in 1/19, 0/19 and 1/21 (placebo). No infection excess shown."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Burden 2023 sentence found (counts truncated by the reader); imsidolimab registry serious events 0/30 vs 1/29 confirmed. FDA review records a Guillain-Barre report from a palmoplantar trial that the draft does not mention."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in FDA review bundle text (6-month mouse study of BI 674304). Not public before the 2022 review as far as found."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Review PDUFA date 2022-09-01, after the PPP phase 2a safety posting (2019-11-26): a retrodiction by the same drug's own earlier patient result; reproduced, so retro."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in FDA review; mouse study was intravenous."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Phase 2b safety was public at AAD March 2022 and on the registry 2022-07-28, both before the review; retro with partial is supportable. Injection-site reactions 33.9% vs 9.3% confirmed."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ganesan 2017 full text read (PMC5627585, online 2017-07-20): quote verbatim; MAB92 blocked IL-36-induced NFkB and IL-8 in primary keratinocytes and dermal fibroblasts. The paper names neither BI 655130 nor spesolimab, so product_in_model null is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Baum abstract holds the quote (online 2021-10-20). Model is 2017, so not a retrodiction. Bachelez 2019 read (repository copy): it reports only a C-reactive protein fall, no skin transcripts, so 2021 stands. GPP admission follows the first check; rule question open.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Burden 2023 (PMC10539230). No post-dose skin readout in PPP by the subcutaneous route: untested, not_measured. Year 2019 is the phase 2b start, a proxy.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Mrowietz 2021 introduction; Setta-Kaffetzi 2013 is its reference 23 (online 2013-01-10; publisher refused the fetch, unread). The GPP genetics it also cites date from 2011 (Marrakchi, Onoufriadis); 2013 is the PPP finding.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF efficacy (a model never run in the patient population the trial used made no prediction for it: untested) and rule 5 no_prediction; CHECKER_BRIEF 3 (pairing on conditions the model never tested) and 4 (system the class relied on)",
+   "note": "Trial numbers verified. Mrowietz calls the mutations rare in PPP and bases the trial on the GPP result; two of 59 patients were carriers. Carrier genetics made no prediction for unselected PPP: untested, no_prediction.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy rule: an unselected trial counts for a biomarker population only at >=80%; carriers were 2 of 59 and the paper calls the mutations rare in PPP. Untested, no_prediction (rule 5). Minority-genotype rule question stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF efficacy (a model never run in the patient population the trial used made no prediction for it: untested) and rule 5 no_prediction; CHECKER_BRIEF 3 (pairing on conditions the model never tested) and 4 (system the class relied on)",
+   "note": "Registry quote and numbers verified (-6.1 vs -6.0, p=0.944, posted 2022-05-31). Same ground as entry 13; Burden says a minority of PPP patients carry mutations, and no POPLAR source ties it to genetics. 8-K text refused again; 2021 rests on its filing date.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "As entry 13: efficacy >=80% rule; no POPLAR source reports genotype or ties the trial to genetics. Untested, no_prediction (rule 5). Minority-genotype rule question stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Mrowietz 2021 results. One treated carrier cannot test a patient-level prediction: untested, unsettled stands. Year 2013 is the track's opening; the carrier datum became public with the paper in 2021, not on the registry.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Tier 5 source for the 2021 imsidolimab result: AnaptysBio Form 8-K filed 2021-03-08, accession 0001370053-21-000022, exhibit pppphase2data03082021.htm (found in EDGAR full-text search; SEC refused the document fetch, so its text is unread).",
+  "Safety: the FDA review of BLA 761244 (bundle text, major amendment of 2022-04-25) and the Spevigo label record Guillain-Barre syndrome reported in 3 of about 750 exposed subjects in non-GPP trials, one from a palmoplantar trial; the neurology consult counted the ulcerative colitis and hidradenitis cases as probable. The draft's safety cell does not mention it.",
+  "Model with no track: Mahil 2017 (doi:10.1126/scitranslmed.aan2514) reports in vivo and ex vivo IL-36 receptor blockade of psoriatic skin with a neutralizing antibody; it is plaque psoriasis, not PPP, and was compared with no PPP patient result.",
+  "Unverified lead: imsidolimab (ANB019) phase 1 healthy-volunteer ex vivo IL-36 stimulation readout reported by the sponsor at a 2018 congress; not retrieved here. It would bear on engagement entry 4.",
+  "Earlier public date, same year: Burden 2023 states the phase 2b was a poster at the AAD Annual Meeting, 25-29 March 2022, before the registry posting of 2022-07-28.",
+  "Not checked (web search budget exhausted; PubMed/PMC pages refused WebFetch): a congress report of the phase 2a before 2019-11-26; whether Bachelez 2019 already reported a biomarker fall in dosed GPP patients; Johnston 2016.",
+  "Models check: no further model system found. Bachelez 2019 was read from a repository copy (https://eprints.gla.ac.uk/294743/1/294743.pdf): seven GPP patients, three with homozygous IL36RN mutations, response with or without the mutation, C-reactive protein fall, no skin gene expression. Ganesan 2017 was read in full (PMC5627585).",
+  "Models check, still unread: the AnaptysBio 8-K exhibit of 2021-03-08 (SEC and the sponsor site refuse automated fetches), Setta-Kaffetzi 2013 (doi:10.1038/jid.2012.490, publisher refused), Johnston 2016, and any congress report of the phase 2a before 2019-11-26 (a Europe PMC search of 2018-2019 for palmoplantar with spesolimab or BI 655130 found none)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement: do dosed patients of another disease (GPP) count as 'dosed humans' for a PPP tile? The brief limits efficacy and safety to the tile's disease and admits healthy volunteers for engagement but is silent on other-disease patients. Read here as admissible (`same`, other_disease); the stricter reading gives untested, not_measured.",
+  "Efficacy: does a disease-agnostic pharmacology model whose own source names another disease (imiquimod/IL-36 mouse, GPP and psoriasis) make an efficacy prediction for this disease when the trial papers do not ground the trial on it? Read here as no prediction (untested); the draft scored contra.",
+  "Is target-pathway over-expression in patient lesions, with no intervention, a model system that gets a track (ex_vivo, drug 'class') and can be scored contra by a failed trial, or only the rationale for the class?",
+  "Safety: a serious event reported in a trial of this disease (one Guillain-Barre report from a palmoplantar trial) that the regulator's consult did not class as probable: does it leave a human-genetic 'no immune compromise' prediction at `same`?",
+  "Efficacy: does a causal genotype carried by a small minority of the tile's patients (IL36RN mutations, about 3% of PPP) make a class-level efficacy prediction for the unselected disease when the trial papers name it in the rationale? Read here as no prediction for unselected patients (untested, no_prediction); the models draft scored contra at low confidence. Same family as the lesional-expression question above."
+ ],
+ "lint_after_models": {
+  "run": "2026-12-17, .venv/bin/python analyses/model-system-atlas/drafts/lint.py on the merged draft",
+  "before_models_check": [
+   "efficacy | entry 9: latest entry of its track is untested without untested_reason",
+   "efficacy | entry 10: latest entry of its track is untested without untested_reason",
+   "efficacy | entry 11: latest entry of its track is untested without untested_reason"
+  ],
+  "cause": "None comes from the added tracks' own fields. Lint rule 5 reads each track's final status as the adjudicated status, else the checker's proposed one. The first check proposed `untested` for efficacy entries 9, 10 and 11 (mouse-imiquimod-il36-surrogate-mab: spesolimab iv, spesolimab sc, imsidolimab sc), each the latest entry of its track and drafted `contra`, so none has `untested_reason`.",
+  "after_models_check": "The models check proposes `untested` for efficacy entries 13 and 14 (il36rn-lof-pustular-psoriasis-genetics, iv and sc) on the same ground, so lint now prints the same finding for them as well: five in all.",
+  "how_to_clear": "Adjudicate the five corrected verdicts. Where adjudication keeps `contra`, writing `adjudicated_status: contra` into the verdict clears the finding. Where it accepts `untested`, the drafter sets `status: untested` and `untested_reason: no_prediction` on the entry (and drops endpoint_role, magnitude and reason as the brief requires for an untested entry). Neither side applies a correction before adjudication, so the findings stand until then.",
+  "after_adjudication": "All five corrected verdicts (efficacy 9, 10, 11, 13, 14) adjudicated `untested`; each draft entry now carries `untested_reason: no_prediction`. Lint prints 0 findings."
+ }
+}

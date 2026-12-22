@@ -1,0 +1,130 @@
+{
+ "tile": "obesity-disorder-hrh3-antagonists",
+ "searched": [
+  "Draft, check file and tiles_two.json spec read; sources/manifest.csv: both member rows read 'no NDA/BLA', so no FDA or EMA review exists to search",
+  "ClinicalTrials.gov API, query SCH 497079 / SCH-497079: NCT00642993 (obesity, P05483, results posted 2016-10-27, no linked publication) and NCT00673465 (type 2 diabetes, P05338, results posted 2017-02-15)",
+  "ClinicalTrials.gov API, query HPP404: NCT01540864 only (terminated, completion 2013-05, no results, no stated reason)",
+  "ClinicalTrials.gov API, NCT00642993 full record: outcomes are weight, >=5% and >=10% weight loss, waist and BMI; no food-intake, occupancy or histamine outcome; no references",
+  "WebSearch: \"SCH 497079\" histamine H3 obesity phase 2 results weight (registry mirrors and later reviews only; no congress abstract, press release or paper of P05483 before 2016)",
+  "WebSearch: \"HPP404\" High Point Pharmaceuticals histamine H3 obesity phase 2 terminated results (not performed: session search budget used up)",
+  "Europe PMC search: \"SCH 497079\" OR \"SCH-497079\" OR \"SCH497079\"; and \"HPP404\" OR \"HPP-404\" (both refused; not retried)",
+  "SEC EDGAR full-text search: \"HPP404\" (2 hits, vTv Therapeutics S-1/A exhibit 10.1 of 2015-07-23 and 8-K of 2015-08-04; exhibit text read: HPP404 appears only as 'H3 HPP404 IND 103,863' in a list of transferred INDs)",
+  "PubMed esearch: (histamine H3 antagonist OR H3 inverse agonist) AND (obesity OR body weight OR food intake) AND (monkey OR primate OR pig OR dog OR human OR positron OR occupancy) (40 ids returned; titles not read, budget)",
+  "PubMed efetch PMID 17328868 (Malmlöf 2007, Biochem Pharmacol 73:1237, doi 10.1016/j.bcp.2007.01.034, epub 2007-01-30): abstract read in full; DOI and PMID matched through OpenAlex",
+  "PubMed esearch by DOI and by author (empty responses), pubmed.ncbi.nlm.nih.gov through WebFetch (cookie wall), Semantic Scholar API (429): not retried"
+ ],
+ "added_models": [
+  {
+   "model_id": "pig-rhesus-caloric-intake-h3-antagonist",
+   "model": "Pigs and obese rhesus monkeys: calorie intake after an H3 antagonist",
+   "model_kind": "animal",
+   "model_first_use_year": 2007,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "subjects": null,
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": 2007,
+      "print_year": 2007,
+      "registry_date": null,
+      "model_filed": null,
+      "product_in_model": false,
+      "retrodiction": false,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "population": "Unselected (overweight or obese adults)",
+      "population_group": "unselected",
+      "combination_with": null,
+      "route": "oral",
+      "year": 2007,
+      "status": "untested",
+      "confidence": "low",
+      "src": "https://doi.org/10.1016/j.bcp.2007.01.034",
+      "srcLabel": "Malmlöf 2007",
+      "quote": "In rhesus monkeys administration of 0.1 and 1mg/kg decreased (p<0.05) average calorie intakes by 40 and 75%, respectively.",
+      "endpoint_role": null,
+      "outcome_tested": null,
+      "drug": "SCH 497079",
+      "confidence_note": "Abstract-level reading (PMID 17328868, epub 2007-01-30). The animals got sibling NNC 38-1202 (pigs intragastric, monkeys subcutaneous), never a member drug. P05483 (NCT00642993, results posted 2016-10-27) lists weight, waist and BMI outcomes only. No disclosure of P05483 before the registry posting was found: Europe PMC refused the query and the web search budget ran out after one search.",
+      "judgement": "Could be paired against P05483's null weight result as contra; left untested because the abstract reports calorie intake after dosing with no weight endpoint, and the trial measured weight, not intake.",
+      "reason": "Trial measured weight, not calorie intake",
+      "untested_reason": "not_measured",
+      "patient_trials": [
+       {
+        "nct": "NCT00642993",
+        "registry_date": "2016-10-27",
+        "doi": null,
+        "quote": "Mean Change From Baseline in Body Weight at Week 12"
+       }
+      ],
+      "short": "Pigs and obese monkeys ate less",
+      "note": "Sibling NNC 38-1202 cut calorie intake 55% in pigs and 40-75% in obese rhesus monkeys; SCH 497079's Phase 2 measured weight only, never food intake."
+     },
+     {
+      "subjects": null,
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": 2007,
+      "print_year": 2007,
+      "registry_date": null,
+      "model_filed": null,
+      "product_in_model": false,
+      "retrodiction": false,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "population": "Unselected (overweight or obese adults)",
+      "population_group": "unselected",
+      "combination_with": null,
+      "route": "oral",
+      "year": 2007,
+      "status": "untested",
+      "confidence": "low",
+      "src": "https://doi.org/10.1016/j.bcp.2007.01.034",
+      "srcLabel": "Malmlöf 2007",
+      "quote": "In rhesus monkeys administration of 0.1 and 1mg/kg decreased (p<0.05) average calorie intakes by 40 and 75%, respectively.",
+      "endpoint_role": null,
+      "outcome_tested": null,
+      "drug": "HPP404",
+      "confidence_note": "Abstract-level reading (PMID 17328868). HPP404's Phase 2 (NCT01540864) was terminated in May 2013 with no results posted. SEC full-text search finds HPP404 only in an IND list (vTv Therapeutics S-1/A exhibit 10.1, 2015-07-23; 8-K, 2015-08-04), with no outcome statement; Europe PMC refused the query and web search was unavailable.",
+      "judgement": null,
+      "reason": "Phase 2 terminated, unreported",
+      "untested_reason": "unsettled",
+      "patient_trials": [
+       {
+        "nct": "NCT01540864",
+        "registry_date": null,
+        "doi": null,
+        "quote": "The purpose of this study is to compare the safety and effect of HPP404 versus placebo on body weight in overweight or obese subjects."
+       }
+      ],
+      "short": "Trial ended, no results",
+      "note": "Sibling NNC 38-1202 cut calorie intake in pigs and obese rhesus monkeys; HPP404's terminated Phase 2 posted no results."
+     }
+    ]
+   }
+  }
+ ],
+ "considered_not_added": [
+  "Thioperamide in diet-induced obese mice (Yoshimoto 2006, doi 10.1073/pnas.0506104103) and JNJ-5207852 for 4 weeks in mice (Barbier 2004): the same system as the draft's dio-rodent-h3-antagonist track, so not a new model; the conflict between siblings is the checker's open rule question",
+  "Thioperamide rat sleep recordings (Monti 1991): the same system as the draft's rodent-sleep-eeg-h3-antagonist track; it bears on that track's model_first_use_year only",
+  "HPP404 opener on the rat pica / taste-aversion track: an existing system, outside this file's scope",
+  "SCH 497079 in type 2 diabetes (NCT00673465, P05338) as a cross_indication track: no source ties the obesity program to that trial's data, and it started two months before P05483, so the standing rule excludes it",
+  "Human PET H3 occupancy or CSF histamine for SCH 497079 or HPP404: none found in the registry records; no publication names either drug that I could reach",
+  "Betahistine (H1 agonist, H3 antagonist) weight trial in obese adults: a patient trial of a non-member drug, not a model system",
+  "Human genetics (HRH3 variants and body weight), patient-derived cells, ex-vivo, human challenge and in-silico or QSP dose models for this class: not searched (budget and refused sources); none is known to me for either member drug",
+  "Pre-2016 disclosure of P05483: none found in one web search and the registry record (no references); Europe PMC refused, so a congress abstract is not excluded and the draft's 2016 dating stands unverified",
+  "HPP404 outcome report: none found; the only SEC mention is an IND list, and web search was unavailable, so a sponsor statement is not excluded"
+ ]
+}

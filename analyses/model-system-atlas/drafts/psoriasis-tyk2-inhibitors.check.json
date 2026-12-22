@@ -1,0 +1,325 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/psoriasis-tyk2-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 31341059 abstract carries the quote verbatim. Opener proxy 2015 matches NCT02534636 start (2015-10). Cell IC50s became public at ACR 2016 (Gillooly, abstract 11L; seen as a search snippet only), so 'unpublished' holds only to 2016."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included; checker item 'a year later than the earliest public date'",
+   "note": "Quote verbatim in abstract; status same holds. Catlett 2023 (10.1111/cts.13435, full text) says the phase 1 PD figures were 'previously presented at EULAR 2017 (poster SAT0226)'; in-vitro side public at ACR 2016. Comparison public 2017, not 2019.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 (earliest public date): Catlett 2023 full text says the phase 1 PD figures were shown at EULAR 2017 (poster SAT0226; Crossref lists it, June 2017). Year set to 2017; src stays Burke 2019."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 24345760 abstract: quote verbatim, epub 2013-12-17. Knockout system with a tool inhibitor, drug 'class' and product_in_model false are right."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 34767869 abstract: quote verbatim, epub 2021-11-10. FDA review repeats it ('all showed dose-dependent reduction'). NCT02931838 results posted 2020-11-27 confirmed. An earlier congress presentation of the biopsy data was not searched (web search exhausted)."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the bundled FDA review. Opener only; the pivotal studies are DN16020/DN16021. 2016 proxy accepted."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. NOAEL AUC 3.3-3.4 ug.h/mL against the label's human AUC24 of 473 ng.h/mL at 6 mg is about 7 times (my division; the review states no multiple for the parent). Retrodiction and misplaced-margin readings are rule questions."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 24345760 abstract: quote verbatim. Opens 2013 before any selective TYK2 patient result, so not a retrodiction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 30205746 abstract: quote verbatim, primary endpoint PASI 75 at week 12, epub 2018-09-11. Registry dates and both patient_trials DOIs verified. POETYK PSO-2 paper verified and can be added: Strober 2023, 10.1016/j.jaad.2022.08.061."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote is the published abstract's wording. PMC5737835 full text confirms psoriasis: 2,814 psoriasis patients fine-mapped and 'the rs34536443 minor allele is protective across all of the diseases tested'."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Pairing holds now psoriasis is confirmed among the protected diseases. Papp 2018 quote verbatim, primary endpoint. Confidence can rise from medium."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the FDA review; opener only."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2022,
+   "rule": "Safety: 'was its silence contradicted on a harm the species could have shown?'; status table: one contra beats a same on the same track",
+   "note": "Quote verbatim; the skin and mouth match is real. But the review's rat and monkey sections report no CPK or muscle finding (grep), while patients had more CPK elevation, Grade 4 rises and rhabdomyolysis (label warning 5.5).",
+   "adjudicated_status": "retro",
+   "adjudication_note": "House rule: toxicology first public in the 2022 review, after the drug's own patient results (Papp 2018), is retro, never same. Retrodiction rule: reproducing part (skin, mouth; not CPK) is retro with partial, not contra."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim. Full text gives a checkable sentence: homozygotes 'showed no increase in their hospitalization due to mycobacterial, bacterial, viral or fungal infections' (power for risk ratio 6 or above)."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (first clause of the sentence, as the draft says). Boisson-Dupuis 2018 verified: 10.1126/sciimmunol.aau8714, P1104A homozygotes prone to tuberculosis, which fits 'partial'. Phase 3 safety may have been public in 2021 (congress); not checked."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 32787094 abstract carries the quote verbatim. NCT03210961 started 2017-07-14, results posted 2020-03-31 (ClinicalTrials.gov API); its posted outcomes hold no PD measure and Tehlirian 2021's abstract none. Untested stands; full text unread.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EMA report downloaded, section 2.5.1: quote verbatim. Opener only; 2015 proxy matches NCT02534636 start (2015-10). No earlier readable source for the model; ACR 2016 abstract 11L refused (403), its title names lupus and bowel models only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date",
+   "note": "Quote verbatim in the EMA report; retro holds at any candidate year (human PD public 2017). Year 2023 not verified as earliest: Wrobleski 2019 and Burke 2019 full texts (July 2019) stayed unreadable and may carry this result.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: retro at any candidate year (human PD public 2017). Liu F 2022 full text read: skin thickness only, no cytokine result. Burke 2019 and Wrobleski 2019 full texts unreadable, so 2023 stays, unverified as earliest."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Catlett 2023 full text (PMC9841305), Discussion: quote verbatim. No exposure or engagement target is stated there, so untested with reason unpublished holds. NCT02534636 start 2015-10, no posted results (API).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EMA quote verbatim; the report gives cytokine expression but no skin-thickening result (grep 'acanthosis': two hits). Untested opener stands. A published acanthosis outcome may sit in Wrobleski 2019 or Liu 2022 (see missing); neither readable.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Xu 2024 full text (PMC11179549): quote verbatim, 30 mg/kg twice daily confirmed, introduction cites the POETYK phase 3 trials. Retro correct. PubMed lists no earlier deucravacitinib imiquimod study; Chen 2023 dosed only its own compound.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 31341059 abstract: quote verbatim. Opener only. The ACR 2016 title asserting selectivity is confirmed through Catlett 2023's reference 18; the abstract itself was refused (403). The note's blood-count and lipid gloss is not in this abstract.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2021,
+   "rule": "DRAFTER_BRIEF retrodiction: a model built or run after the clinic knew the answer is a retrodiction, post-dating alone makes it one; dose and safety: the same drug's own earlier patient result; retro, never same",
+   "note": "Quote verbatim (PMC8484413). The margins scored are 'Newly derived whole blood IC50 values' laid over phase 2/3 exposures, after the 2018 phase 2 result the quote itself cites. Same would need the unread 2016 abstract as model_src.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "House rule: a model run or first public after the patient result is retro. The scored IC50s were newly derived in 2021 against phase 2/3 exposures; Burke 2019 also post-dates Papp 2018; the ACR 2016 abstract is unread."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Singh 2021 full text (PMC7993274): quote verbatim, reticulocyte fall at 1,200 mg confirmed. NCT03895372 results posted 2021-08-27 (API). Untested opener stands; the registry lists anaemia and neutropenia in dosed patients, so a later entry is owed (see missing).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended at adjudication from check.json missing. Liu F 2022 full text (PMC9661719): quote verbatim; deucravacitinib 20 mg/kg twice daily was the positive-control arm of the IL-23 acanthosis study. Public 2022-10-06, after Papp 2018, so retro. Low confidence: no number for its arm in the text.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "RULE QUESTION: is a cell-assay harm flag first published (2020-08 to 2020-12) after the drug's phase 1 registry results (2020-03-31), but before the phase 2b result it is compared with (2021-08-27), a retrodiction? Scored same as its first prospective test. Appended at adjudication: NCT03895372 results read in full (haemoglobin below 0.8 x LLN by week 16: 0/45 placebo, 2/45 on 200 mg, 3/43 on 400 mg); Tehlirian 2022 abstract quote verbatim, full text refused.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "POETYK PSO-2 for patient_trials: Strober 2023, J Am Acad Dermatol 88:40, doi 10.1016/j.jaad.2022.08.061 (PMID 36115523, epub 2022-09-14); NCT03611751 results posted 2022-12-20.",
+  "Deucravacitinib's own mouse efficacy: Wrobleski 2019 (doi 10.1021/acs.jmedchem.9b00444, epub 2019-07-18) says it 'is efficacious in several murine models of autoimmune disease'; Burke 2019's abstract names lupus nephritis and inflammatory bowel disease only. Neither full text could be opened (paywalled, not in PMC), so whether an IL-23 skin model was run is still unverified. If one was, it is a retrodiction (public July 2019, after Papp 2018-09-11) unless ACR 2016 abstract 11L carried it; the snippet seen names lupus and IBD models only.",
+  "Burke 2019 full text not read: no model-stated exposure target and no blockade sizes were found. Catlett 2023 (doi 10.1111/cts.13435, open access) says first-in-human doses were 'projected from animal PK studies, the in vitro PK/target engagement relationship, and the safety margins established from animal toxicology studies', so a dose prediction from the human whole-blood assay exists and has no dose track; its numeric target is in Burke 2019 or unpublished.",
+  "Ropsacitinib (PF-06826647), engagement: human-cell potency in Gerstenberger 2020 (doi 10.1021/acs.jmedchem.0c00948, epub 2020-08-25; abstract cites 'PK/PD relationships' and names no psoriasis animal model) against the phase 1 trial in psoriasis patients, Tehlirian 2021 (doi 10.1016/S2665-9913(20)30397-0, epub 2020-12-24; NCT03210961 results posted 2020-03-31), whose title lists pharmacodynamics. This supports a ropsacitinib track on human-cell-cytokine-signalling, scored retro (public after deucravacitinib's 2017 human PD), if the full text reports a PD readout; the abstract gives none.",
+  "Ropsacitinib, efficacy, dose and safety: no published psoriasis animal model or toxicology was found at abstract level, so no own track is supported and the phase 2b (PASI 90 at week 16 met at 200 and 400 mg, doi 10.1016/j.jaad.2022.03.059, registry 2021-08-27) belongs in patient_trials as drafted. The phase 1 patient trial (PASI change at day 28 significant at 400 mg, a secondary endpoint) could join it. The phase 2b abstract reports 18 discontinuations for adverse events, 14 from laboratory abnormalities, with no public animal data to compare.",
+  "Human genetics, safety: Boisson-Dupuis 2018 (doi 10.1126/sciimmunol.aau8714) shows P1104A homozygotes are prone to tuberculosis, and Dendrou 2016 notes that in complete TYK2 deficiency 'the effect on immunodeficiency is 100% penetrant'. The FDA review reports active tuberculosis in a subject without latent infection and more herpes simplex. These are dated updates to the tyk2-p1104a-carriers safety track (2018 prediction, 2022 patient result) or a separate TYK2-deficiency track.",
+  "Regulator-named model with no track: the FDA review's cardiovascular section cites 'animal models in another TYK2 program that identified the heart as a target organ' as a reason for the MACE analysis. The program is not named; a predicted cardiac harm with no excess MACE would be a safety comparison.",
+  "Earlier rodent psoriasis work with non-member TYK2 inhibitors, prospective to the 2018 trial: Liang 2017 (doi 10.1016/j.bmcl.2017.08.022, selective TYK2 inhibitors active 'in an in vivo psoriasis model') and an ACR abstract on TYK2 inhibitors in rodent delayed-type hypersensitivity and psoriasis models (acrabstracts.org; page refused). Works 2014 (doi 10.4049/jimmunol.1400205, imiquimod dermatitis) used a TYK2/JAK1 inhibitor, outside the class.",
+  "Not done: web search was exhausted after one query and acrabstracts.org, ard.bmj.com, the PMC website and Europe PMC refused requests, so press releases, SEC filings and EMA documents were not searched for failures. Full texts read: Dendrou 2016 and Catlett 2023 (through E-utilities); all others at abstract level.",
+  "Models check, ropsacitinib safety (track human-cell-cytokine-signalling): NCT03895372 posted results (2021-08-27, ClinicalTrials.gov API, adverse events over the whole 40-week study) list anaemia in 6 dosed participants (3 on 400 mg throughout, 2 on 50 then 400 mg, 1 on 200 mg; none in the two placebo-start groups), neutropenia in 8 across groups, raised creatine phosphokinase in 14 and raised ALT in 6. Anaemia is the direction Singh 2021 flagged (erythropoietin, JAK2). An appended entry after the 2017 opener is owed once Tehlirian 2022's full text (doi 10.1016/j.jaad.2022.03.059) is read for which laboratory abnormalities caused the 14 discontinuations. It would be retro, not same, if the adjudicator dates the cell-assay claim by its first publication (Gerstenberger, epub 2020-08-25; Singh, epub 2020-12-08), because NCT03210961 posted psoriasis-cohort laboratory results on 2020-03-31.",
+  "Models check, il23-acanthosis-mouse with deucravacitinib: Liu F 2022 (ACS Med Chem Lett, doi via PMID 36385928, PMC9661719, published 2022-10-06; abstract only, not open access) uses deucravacitinib as 'the positive control' and reports its own compound 'orally highly effective in both IL-23-driven acanthosis and anti-CD40-induced colitis models'. If deucravacitinib was a comparator arm in that acanthosis study, a skin-thickening result for it was public in 2022 (efficacy 5 would gain a retro entry and engagement 7 could move earlier). Wrobleski 2019 (doi 10.1021/acs.jmedchem.9b00444, 'efficacious in several murine models of autoimmune disease') remains the likeliest first publication; neither full text could be opened.",
+  "Models check, non-member TYK2 inhibitors in the same mouse model: BMS-986202 (Liu C 2021, J Med Chem, PMID 33370104, epub 2020-12-28) inhibited IL-23-induced acanthosis dose-dependently with 30 mg/kg once daily at least equal to ustekinumab, as summarised in Rusinol and Puig 2023 (PMC9959504, full text read); NDI-031407 reduced ear swelling in an intradermal IL-23 model (JCI article 126567, seen as a search result only). Both post-date the 2018 phase 2 result, so they are retrodictions on the il23-acanthosis-mouse efficacy track if non-member drugs are admitted as 'class' entries.",
+  "Models check, not done: acrabstracts.org refused again (HTTP 403), so ACR 2016 abstract 11L was seen only as its title (Catlett 2023 reference 18) and a search summary (human whole-blood IFN-alpha IC50 of 13 nM). Burke 2019, Wrobleski 2019, Gerstenberger 2020, Tehlirian 2021 and Tehlirian 2022 were read at abstract level (no open copy per Unpaywall for the first two). Papp 2018's laboratory sentence was not re-read. fc.py was unavailable (HTTP 402)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Toxicology that was filed before the trials but first public in the 2022 FDA review, after the same drug's patient results (acne in Papp 2018; 6 mg tolerated in phase 3, 2021): is it a retrodiction for dose and safety? The retrodiction rule read by public date says retro; the cystic fibrosis house example scores review-borne toxicology same with retrodiction false. Affects dose 2 and safety 2.",
+  "A toxicology track that matched one harm (skin and mouth lesions) and was silent on another that reached the label's warnings (CPK rise, rhabdomyolysis): is the entry same with source_calls_it partial, or contra because silence was contradicted on a harm the species could have shown? I proposed contra on safety 2.",
+  "A harm the animals predicted at 4 times human exposure or more appeared in patients at clinical exposure, but was mild and did not limit dosing. 'Count the harm once: here when the model predicted it but misplaced the margin' points to dose; the dose contra rows all require the target not to be reached. Does a non-limiting harm inside the stated margin break the margin (dose contra) or stay in safety?",
+  "A class-level system tied to no drug (knockout mouse, variant carriers) with a second member drug's positive trial: the draft keeps ropsacitinib in patient_trials on the 'class' track. Is that right, or does each member drug need its own dated entry on such a track?",
+  "First-use year for a human-genetic model: the paper that framed the variant as a drug-target prediction (Dendrou 2016, as drafted) or the first genome-wide association of the variant with the disease (psoriasis Immunochip data that Dendrou reuses, published earlier)?",
+  "Models check, safety 6: a selectivity claim public before the drug's first patient result (ACR 2016 abstract title) whose scored numbers were re-derived after it (Chimalakonda 2021, 'newly derived' whole-blood IC50s set against phase 2/3 exposure). Is the entry same on the 2016 claim, dated to the first patient laboratory result (2018), or retro on the 2021 analysis it cites? I proposed retro at 2021 because the only pre-trial evidence in hand is a title.",
+  "Adjudication: Safety 8: is a cell-assay harm flag first published after the drug's phase 1 registry results, but before the later patient result it is compared with, a retrodiction (retro) or a fresh prospective prediction (same)? Scored same.",
+  "Adjudication: Dose 2 (confirmed, not in the queue) is scored same on the same review-borne toxicology that safety 2 is now scored retro on; the house rule that a model first public after the patient result is retro would apply to it too.",
+  "Adjudication: Engagement 4 (confirmed, year 2021): congress abstracts from 2019 report the phase 2 skin-biopsy transcript data (Crossref: doi 10.1136/lupus-2019-lsm.225, April 2019; an EADV 2019 poster, doi 10.26226/morressier.5d4980ca8fb7e44098e72b93); titles only seen, so the year was not moved."
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/psoriasis-tyk2-inhibitors.json",
+  "before_verdicts": "0 findings",
+  "after_verdicts": "1 findings",
+  "findings": [
+   "psoriasis-tyk2-inhibitors | safety | entry 5: latest entry of its track is untested without untested_reason"
+  ],
+  "note": "The draft alone lints clean. The one finding appears only because lint reads this file's verdicts: the proposed retro on safety 6 leaves safety 5 as the latest prospective entry of the deucravacitinib human-cell safety track. If the adjudicator accepts retro, safety 5 needs an untested_reason in the draft; if it keeps same, the finding disappears. The draft was not edited.",
+  "checked_by": "CHECKER_BRIEF / models"
+ },
+ "adjudication": {
+  "checked_by": "adjudicator",
+  "settled": [
+   "engagement 2",
+   "engagement 7",
+   "safety 2",
+   "safety 6"
+  ],
+  "appended": [
+   "efficacy 7 (Liu F 2022, retro)",
+   "safety 8 (Tehlirian 2022 with NCT03895372 results, same)"
+  ],
+  "patient_trials_added": "POETYK PSO-2 (Strober 2023) on efficacy 2 and efficacy 4",
+  "left_owed": [
+   "Wrobleski 2019 and Burke 2019 full texts (paywalled, no open copy): earliest public year of the sponsor's own IL-23 acanthosis results (engagement 7, efficacy 5) unverified.",
+   "Non-member TYK2 inhibitors in the IL-23 mouse (BMS-986202, PMID 33370104, abstract names the model and gives no result; NDI-031407; Liang 2017): not appended; whether non-member drugs enter as class entries is a rule question.",
+   "Tehlirian 2022 full text (jaad.org refused): which laboratory abnormalities caused the 14 discontinuations.",
+   "Tehlirian 2021 full text: ropsacitinib phase 1 pharmacodynamics (engagement 5 stays untested).",
+   "Human-genetics safety updates (Boisson-Dupuis 2018 tuberculosis; complete TYK2 deficiency) and the unnamed TYK2 programme with a cardiac finding in animals: no source read at adjudication.",
+   "ACR 2016 abstract 11L (acrabstracts.org refuses requests) and the text of EULAR 2017 abstract SAT0226 (title only)."
+  ],
+  "rule_questions": [
+   "Safety 8: is a cell-assay harm flag first published after the drug's phase 1 registry results, but before the later patient result it is compared with, a retrodiction (retro) or a fresh prospective prediction (same)? Scored same.",
+   "Dose 2 (confirmed, not in the queue) is scored same on the same review-borne toxicology that safety 2 is now scored retro on; the house rule that a model first public after the patient result is retro would apply to it too.",
+   "Engagement 4 (confirmed, year 2021): congress abstracts from 2019 report the phase 2 skin-biopsy transcript data (Crossref: doi 10.1136/lupus-2019-lsm.225, April 2019; an EADV 2019 poster, doi 10.26226/morressier.5d4980ca8fb7e44098e72b93); titles only seen, so the year was not moved."
+  ]
+ }
+}

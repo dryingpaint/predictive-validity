@@ -1,0 +1,154 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/open-angle-glaucoma-adora2a-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (not_measured)",
+   "note": "PMID 15821340 abstract carries the quote verbatim (epub 2005-04-09). NCT01410188 lists safety, PK and IOP only, so outflow facility and aqueous cAMP were not measured. The 2004 opener cites a 2005 paper; Konno 2004 also reports outflow facility."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dose table row 1; evidence rule 5 (no_prediction)",
+   "note": "PMID 14985053 abstract carries the quote verbatim. The abstract states no human exposure, regimen or margin; full text not read. OPA-6566 patient PK is unreported (NCT01410188 has no results)."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (unpublished)",
+   "note": "Clinical Data 10-K filed 2010-06-14 carries the sentence (filing prints 'AR2A'). The 2009 10-K says only 'ophthalmic disease', so 2010 is the first public animal IOP claim in what I read. NCT01279083 has no results."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (cell opens at model_first_use_year, proxy allowed)",
+   "note": "PMID 14985053 abstract carries the quote verbatim; print 2004-02-23. The track opens at the system's first use with sibling compounds, not at OPA-6566's own first use, which is not public: see rule question 2."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2013,
+   "rule": "Evidence rule 1 (stated comparison against a pairing) and rule 2 (a tier 5 entry names its model side at tier 1-3)",
+   "note": "S-1 (filed 2013-12-17) carries the quote and the animal-studies sentence. The stated comparison is with OPA-6566's own unpublished animals, not the Toa Eiyo rabbit papers named here, so on this track it is a pairing: comparison_stated false. Status stands.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Status undisputed. Evidence rule 1: the S-1 compares against Otsuka's own unpublished animals, not the Toa Eiyo rabbits, so on this track it is a pairing; draft comparison_stated set false. Sibling-track admission stays an open rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (unpublished fits before unsettled)",
+   "note": "10-K sentence confirmed. NCT01279083: 147 enrolled, primary change in mean diurnal IOP at 29 days, completed 2012-02, no results posted. I could not search for a Santen statement of the outcome, so the trial result remains unverified."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Safety rule; evidence rule 5 (unsettled)",
+   "note": "PMID 14985053 abstract carries the quote verbatim; PMID 16023100 ties the rise to A2A. The rise was compound-specific and the S-1 gives no IOP time course, so unsettled holds. no_prediction is arguable: see rule question 4."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (unpublished)",
+   "note": "S-1 carries the June 2011 IND sentence and the patient safety lines (adverse events similar to placebo, eye redness 8% to 21%, no serious events). No toxicology prediction is public. model_filed true is inferred from the IND, not read from a filing."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (unpublished)",
+   "note": "Clinical Data 10-Q for the quarter ended 2010-12-31 carries the December 2010 IND sentence; I saw its start, not its tail. The same filing's MD&A misprints the IND date as December 2011. Trial safety unreported."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (cell opens at model_first_use_year, proxy allowed); sibling drug allowed with product_in_model false",
+   "note": "PMC1572961 full text carries the quote (Br J Pharmacol Sept 2001, accepted 2001-06-29). CGS-21680 is a selective A2A agonist given as a topical droplet, so admissible as a sibling. Opening year follows the rabbit track; rule question 2 applies."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2013,
+   "rule": "Status table, same (agreement in direction); evidence rule 3 (the quote must support the status); rule 5 (unsettled)",
+   "note": "S-1 and Avila quotes verified. The mouse predicted an IOP rise (60 µM, n=3, no statistic, records the authors call unstable); the S-1 reports no difference from placebo and no IOP values. A rise is not shown, so no agreement in direction: untested, unsettled.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Status table (same needs agreement in direction) and rule 5: the mouse predicted a rise on three mice; the S-1 shows no difference from placebo and no IOP values. Neither match nor miss shown: untested, unsettled."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Safety rule; evidence rule 5 (unsettled)",
+   "note": "PMC1572961 Results carry the quote. One acute droplet of a sibling compound in anaesthetised mice; the S-1 gives ocular adverse events at the placebo rate with no corneal findings itemised. Untested holds; no_prediction is arguable, as in rule question 4."
+  }
+ ],
+ "missing": [
+  "Konno 2007, Life Sci 80:1115 (doi 10.1016/j.lfs.2006.11.053, epub 2006-12-22): same rabbit system, topical 2-CN-Ado twice daily for 7 days gave persistent ocular hypotension and raised ocular blood flow with retinal vasodilation. It is the repeat-dose basis closest to the 28-day trial regimen and belongs in the rabbit track's efficacy note; the vasodilation is a model-side counterpart to the eye redness the S-1 reports (8% to 21% against 9% on placebo).",
+  "Crosson and Gray 1996 (PMID 8759351), named only in a confidence note: rabbit IOP with A2 agonists predates 2004, so the system's first use with a selective A2A agonist may be earlier than model_first_use_year 2004. Not re-opened here.",
+  "Not searched (web search budget exhausted, ARVO not reachable): OPA-6566 or DE-112 congress abstracts, Otsuka, Acucela or Santen press releases and pipeline notices. An Acucela or Otsuka disclosure of the OPA-6566 result earlier than 2013-12-17, or a Santen notice ending DE-112, would change the year of efficacy entry 2 or the status of efficacy entry 3. PubMed has no record for OPA-6566, DE-112, or ATL313 or evodenoson in the eye.",
+  "Models pass: monkey IOP, the larger-mammal report Avila 2001 says the mouse verifies. Tian 1997, Exp Eye Res 64:979 (doi 10.1006/exer.1997.0296, PMID 9301479): topical adenosine agonists in cynomolgus monkeys gave an early IOP rise blocked by the A2 antagonist DMPX. The agonists dosed were A1-selective (R-PIA, CHA), so no A2A agonist was given and it is not a sibling-compound track as it stands; the models file says no published primate study was found. Abstract read only.",
+  "Models pass: evodenoson's outcome is still unverified. NCT01279083 has no posted results (last update 2012-12-17) and one web search found registry copies only, with no Santen statement, paper or congress abstract; a second search was refused (session search budget used up). ARVO abstracts and Santen pipeline notices remain unsearched."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A tier 5 source states a miss against the member drug's own unpublished animal studies, and the only published model is another company's sibling compounds in the same species and readout. May the stated comparison be carried onto the sibling-compound track (comparison_stated true), does it score there only as a pairing (comparison_stated false, hatched), or is the drug's own unpublished model its own track left untested/unpublished with the miss kept in the note?",
+  "Rule 6 opens a track at its own drug's first use in the model, and also lets a cell open at model_first_use_year by proxy. When the member drug was never publicly run in the model (product_in_model false throughout), does the track open at the system's first use (2004 here) or at the drug's first public date (IND June 2011, registry posting 2011-08-05)?",
+  "IOP was a registry secondary endpoint in a Phase 1/2 trial whose primary endpoint was safety, and nothing public says the sponsor pre-specified it as the proof-of-concept gate. Does the only efficacy measure of a safety-primary trial govern as poc_gate, or is efficacy untested because no primary or declared gate endpoint tested it?",
+  "A harm the model showed for some sibling compounds and not others (transient IOP rise), with the member drug's group unknown: is that a prediction left unsettled, or no_prediction for that drug?",
+  "Models pass: two proxy models predicted opposite directions for the same endpoint (rabbit: IOP falls; mouse: IOP rises) and patients showed no difference from placebo. The rabbit track is contra. Is the mouse track same (it said the class would not lower IOP, and it did not), contra (the predicted rise did not appear) or untested (no IOP values are public to show a rise or exclude one)? The check proposes untested."
+ ]
+}

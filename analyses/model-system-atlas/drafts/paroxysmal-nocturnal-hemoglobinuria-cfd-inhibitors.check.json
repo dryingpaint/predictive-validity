@@ -1,0 +1,318 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/paroxysmal-nocturnal-hemoglobinuria-cfd-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Yuan full text (PMC5394948, epub 3 Nov 2016): quote verbatim, three monkeys, two 200 mg/kg doses. Whether the Dec 2015 ASH abstract (10.1182/blood.v126.23.275.275) showed monkey data was not seen (403)."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating (rule 6): earliest public date; healthy volunteers count for engagement; a model first public after a patient result on the target is a retrodiction",
+   "note": "Quote and <=10% AP activity verbatim in Risitano. Year 2019 doubtful: volunteer AP inhibition looks public by 2016-17 (Huang 2017 abstract, 10.1016/j.molimm.2017.06.226; Achillion 8-Ks from 2016-02-25), texts not opened. If before Nov 2016, track is retro.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does a tier 5 filing date the model side? Monkey data were in Achillion's 10-K (25 Feb 2016), volunteer inhibition public June 2016, the paper Nov 2016. By rule 6 as written: same, year 2016; otherwise retro."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "Dating (rule 6): year is the earliest public date, congress abstract included; a track opens at its drug's first use in the model",
+   "note": "Quote verbatim (Yuan abstract). The same Ham-test work was an ASH abstract on 3 Dec 2015 (Gavriilaki, 10.1182/blood.v126.23.275.275; Crossref record seen, abstract text 403). Opener and model_first_use_year should be 2015 if ACH-4471 is named there.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 (earliest public date): upheld. The ASH abstract of 3 Dec 2015, read at Crossref, names ACH-4471 in the PNH-erythrocyte haemolysis assay. Opener and model_first_use_year set to 2015; src moved to the abstract."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Risitano. 2019 holds either way: Risitano's ASH biomarker abstract (10.1182/blood-2019-124837, 13 Nov 2019) and the add-on ASH abstract are both 2019. Untreated PNH cells carry no C3 anyway; the add-on trial is the closer test."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 40562872, epub 25 Jun 2025: quote verbatim in abstract. Achillion 8-K exhibits from 2017-08-08 mention ACH-5228 with 'preclinical' (texts not opened); tier 5 cannot be a model source, so 2025 stands unless a congress abstract exists."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Kulasekararaj (PMC12865577). Retrodiction is right: danicopan's patient pathway inhibition was public by 2019 and NCT04170023 results posted 2024-08-09, before the model paper (Jun 2025). Model side abstract only."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "Dating (rule 6): year is the earliest public date, congress abstract included",
+   "note": "Quote verbatim; Yuan states no human dose, so untested is right. Year should follow the Dec 2015 ASH abstract of the same Ham-test work (abstract text not opened).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: upheld. The ASH 2015 abstract reports haemolysis reduced from 0.01 micromolar and states no human dose. Year and model_first_use_year set to 2015; src moved to the abstract."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Dose: `same` on a target the model system never stated (a sponsor trough, an MTD, the drafter's arithmetic)",
+   "note": "200 mg tid comes from phase 1 volunteer data cited to two reviews (Risitano 2018, Wiles 2020), not from the Ham-test paper, which states no regimen. Patients started at 100-150 mg; four of ten reached 200 mg. comparison_stated true is not supported.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose rule: a target scores on the track of the model that stated it. The Ham-test abstract and paper state no regimen; 200 mg tid came from volunteer dosing. Untested, no_prediction. The ex-vivo volunteer-serum question stays open."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract (PMID 40562872) states no human exposure target or margin; quote verbatim. Full text not read by drafter or checker, so a stated target there cannot be excluded."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "Dating (rule 6): year is the earliest public date, congress abstract included",
+   "note": "Quote verbatim. FDA review confirms no animal PNH model was suitable for proof of concept. Year should follow the Dec 2015 ASH abstract (Gavriilaki), abstract text not opened.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: upheld. The ASH abstract of 3 Dec 2015 reports the Ham-test result with ACH-4471 among the inhibitors. Year and model_first_use_year set to 2015; src moved to the abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating (rule 6): earliest public date includes a sponsor press release",
+   "note": "Quote verbatim; single-arm, primary LDH day 28, registry dates match. EHA June 2019 confirmed (Browett S864, 10.1097/01.hs9.0000561736.36854.4e). Achillion 8-K exhibits of 2017-05-04, 2017-08-08, 2017-11-01 match ACH-4471 + interim + PNH + LDH: year is probably 2017; texts not opened.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: same holds, year corrected to 2017. Achillion's 8-K exhibit of 8 Aug 2017, read, reports interim LDH and haemoglobin improvement in four untreated PNH patients, after the 2015 Ham-test result, so prospective."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the abstract (epub 25 Jun 2025). The abstract does not name the PNH in-vitro models; a separate model_id from the Ham test is a fair call on abstract-level reading."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (abstract). Primary endpoint, haemoglobin at week 12, was met; registry records termination for uncontrolled haemolysis. Retro with partial follows the primary-endpoint rule. Crossref gives online date 28 Jan 2026; entry year 2025 holds on the model side."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Yuan. FDA review study numbers (ACH-16-038, ACH-16-057 for the 13- and 39-week dog studies) suggest the chronic studies started in 2016, so the proxy year is reasonable."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "A retrodiction scored `same` (should be `retro`): for dose and safety the same drug's own earlier patient result makes it one; post-dating alone makes it one",
+   "note": "Quote verbatim in the FDA review; 5x dog margin confirmed (Table 15). Dog findings were first public in 2024, after danicopan's own liver-enzyme events (Risitano, 2019-2020), so by first-public dating it is retro. The review's phototoxicity prediction is unscored.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: post-dating alone makes one; for safety the drug's own earlier patient result counts. Dog findings first public 2024, patient enzyme rises 2019-2020. Retro, as engagement 8 and efficacy 6 are scored; opener gets unpublished."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Two doses in one day is not the chronic three-times-daily regimen, so untested with no_prediction fits the safety rule."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review text (study ACH-15-091): quote verbatim, IC50 27 nM in C5-depleted serum. Yuan full text (PMC5394948) has no AET or artificial-cell data, so 2024 is the first public date found.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Risitano full text (PMC8634185): quote verbatim. Model first public 2024, after danicopan's patient results (EHA June 2019), so retro is right and 2024 holds whatever the patient year. Paired, model_src set.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review text (study ACH-15-090): quote verbatim, haemolysis IC50 21 nM in 20% acidified serum. Not in Yuan 2017; first public 2024.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Risitano full text: quote verbatim; LDH at day 28 is the stated primary endpoint, single arm, design in note. Retro by first-public dating; year 2024 is the model side and holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 28630122 abstract: quote verbatim, 12 vaccinated adults, ACH-4471 named, epub 19 Jun 2017. 2016 rests on the ASH abstract's Crossref record (text not opened). Not the track's latest entry.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dating (rule 6): year is the earliest public date, congress abstract included; a paired comparison dates from the later of its two sides",
+   "note": "Quote verbatim in Risitano full text (reference marker omitted); refs 28-29 are the killing papers; patients were to be vaccinated. Same at low confidence fits. Year may be 2019: patient safety was at EHA June 2019 (S864, text refused, 403).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: year stays 2020. EHA abstract S864 has no text at Crossref, OpenAlex or Semantic Scholar; the stated comparison is first verifiable in Risitano, online 29 Oct 2020. The same-or-unsettled rule question stays open."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 1989,
+   "rule": "Dating (rule 6): year is the earliest public date; each cell opens at model_first_use_year",
+   "note": "PMID 11457876 abstract: quote verbatim. The system is older: Hiemstra 1989 (PMID 2687330, J Clin Invest) reported complete factor D deficiency in a Dutch family; record found by PubMed search, abstract not opened. Opener and model_first_use_year 1989.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: upheld. Hiemstra 1989 abstract read (PMID 2687330): first complete factor D deficiency, with recurrent Neisseria infections. Opener and model_first_use_year set to 1989; src moved to Hiemstra."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2020,
+   "rule": "Dating (rule 6): year is the earliest date the comparison was public, even when a later document is the higher-tier source",
+   "note": "FDA review 7.7.1: quote verbatim; boxed warning and REMS follow. Untested/unsettled holds: relatives unvaccinated, patients vaccinated. But Risitano (online 29 Oct 2020) already set its ten patients against the deficient family (ref 27, Sprong 2006), also inconclusive: year 2020.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: upheld. Risitano, online 29 Oct 2020, full text read, sets its ten patients against the postulated infection risk, citing the deficient family, and calls the study too short to conclude. Year 2020, src Risitano; unsettled stays."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 40562872 abstract: quote verbatim; no toxicology in it, and no regulator review exists. Kulasekararaj full text (PMC12865577): hepatic-enzyme rise in 2 of 29, one withdrawal, no meningococcal infection. Untested/unpublished fits; 2019 is a proxy.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Safety model with no track: ex-vivo whole-blood meningococcal killing under ACH-4471 versus eculizumab (Konar and Granoff, ASH abstract 2 Dec 2016, doi 10.1182/blood.v128.22.2429.2429), a prediction about infection risk that the label's serious-infection warning and trial infection data can be set against.",
+  "Vemircopan has no safety entry at all. Its toxicology existed for the IND and is not public, which the rules score as `untested` with untested_reason `unpublished`, not an absent track; the vemircopan trial reported hepatic-enzyme rises in 2 of 29 patients and one discontinuation for them (Kulasekararaj, doi 10.1182/bloodadvances.2025017731).",
+  "Earlier public date for the Ham-test model: Gavriilaki et al., ASH abstract, Blood 2015;126(23):275, doi 10.1182/blood.v126.23.275.275 (3 Dec 2015). Abstract text not opened (403); the Crossref record gives title, first author and date.",
+  "Earlier public dates for danicopan's human results, none opened (SEC refused the fetch, web search budget exhausted): Achillion 8-K press-release exhibits matching ACH-4471 + interim + PNH + LDH filed 2017-05-04 (0001193125-17-158880), 2017-08-08 (0001193125-17-251317) and 2017-11-01 (0001193125-17-329450); exhibits matching ACH-4471 + healthy volunteers + alternative pathway filed 2016-02-25, 2016-05-03, 2016-08-04 and 2016-11-03; Huang et al., Mol Immunol Sept 2017 abstract, doi 10.1016/j.molimm.2017.06.226.",
+  "Predicted harm left unscored on the danicopan toxicology track: UV-induced retinopathy in pigmented rats (FDA review 7.7.4). The review reports eye events in 8% of pooled PNH patients, all mild or moderate, with no phototoxicity case, and keeps the risk as plausible for long-term use.",
+  "Filed model detail not in the draft: FDA review reports a 5-day monkey study (75 mg/kg every 12 hours, n=3) in which pathway inhibition receded at trough and returned to predose by 24 hours, the same trough lapse Risitano reports in patients; and an artificial PNH cell model (AET-treated normal erythrocytes) for haemolysis and C3 deposition.",
+  "Human genetics as a system with no track: familial factor D deficiency (Biesma 2001, J Clin Invest 108:233, cited in the FDA review) predicts susceptibility to Neisseria infection; not assessed here whether any source sets it against patients on the class.",
+  "Earlier public source for the hereditary factor D deficiency system: Hiemstra et al., J Clin Invest 1989 (PMID 2687330), complete and partial factor D deficiency in a Dutch family; and a second family with meningococcal infections, Sprong et al., Blood 2006;107:4865 (doi 10.1182/blood-2005-07-282028), which is the one Risitano 2021 cites when setting the postulated infection risk against its patients.",
+  "Models check: no further model system found without a track. Not opened: the EHA 2019 abstract S864 (doi 10.1097/01.hs9.0000561736.36854.4e, 403), which would date danicopan's patient safety and efficacy results to June 2019 or earlier."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Toxicology run for the IND but first public only in the approval review, after the same drug's own patient safety result: is it `same` (run before the clinic) or `retro` (first public after)? The brief says both 'built or run after the clinic already knew' and 'post-dating alone makes it one'.",
+  "Liver injury predicted in dogs with a 5x exposure margin, then transaminase rises in patients at the clinical dose that did not stop dosing to target: is the harm counted in dose (predicted, margin misplaced, `contra` with blocked_by toxicity) or in safety (`same`, harm predicted)?",
+  "Serum from dosed healthy volunteers tested on PNH red cells ex vivo: is that the Ham-test model system stating a regimen target for the dose cell, or human-side phase 1 data that no model stated?",
+  "A predicted harm (rat ocular phototoxicity) not seen in trials but kept by the regulator as a plausible long-term risk: is it `contra` with magnitude opposite on the toxicology track, and would it then override the liver match on that track, or is it left unscored until long-term data exist?",
+  "Does a patient result for the same target in another disease, modality and route (lampalizumab, an intravitreal anti-factor D Fab in geographic atrophy, public before 2015) make this context's engagement and efficacy models retrodictions?",
+  "Does a tier 5 sponsor disclosure of a member's preclinical data (ACH-5228 in 8-K press releases from 2017) open the track and set model_first_use_year, when a model source must be tier 1-3 and the first such source is 2025?",
+  "A model that predicted no added harm (meningococcal killing intact in vaccinated blood) set against ten patients over 84 days with no serious infection, where the trial paper itself says the short duration limits robust conclusions and the regulator later calls the trials too small: is that `same` at low confidence, or `untested` with `unsettled`, as the same patient data are scored on the hereditary-deficiency track?",
+  "A human-genetic system that predicts a harm in unvaccinated carriers, compared with vaccinated trial patients: does `no_prediction` (never run under the trial's population) fit before `unsettled` in the untested_reason order?"
+ ],
+ "lint_after_models": {
+  "findings": 2,
+  "printed": [
+   "dose | entry 2: latest entry of its track is untested without untested_reason",
+   "safety | entry 1: latest entry of its track is untested without untested_reason"
+  ],
+  "cause": "Both come from the first check's pending corrections, not from the added tracks: lint reads the checker's proposed_status until an adjudicated_status exists.",
+  "how_to_clear": [
+   "dose entry 2 (Ham test, danicopan, `same` with proposed `untested`): adjudicate it. If `untested` is upheld, add untested_reason `no_prediction` to the entry (the Ham-test paper stated no regimen target). If `same` is kept, writing adjudicated_status `same` into the verdict clears it.",
+   "safety entry 1 (danicopan toxicology opener, 2016): safety entry 2 on the same track is proposed `retro`, which leaves the opener as the track's latest prospective entry. If `retro` is upheld, add untested_reason `unpublished` to entry 1 (the dog and rat findings were not public until the 2024 review). If `same` is kept, writing adjudicated_status `same` into the verdict for entry 2 clears it."
+  ]
+ }
+}

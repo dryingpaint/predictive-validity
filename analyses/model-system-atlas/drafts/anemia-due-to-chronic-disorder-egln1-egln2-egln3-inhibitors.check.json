@@ -1,0 +1,373 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/anemia-due-to-chronic-disorder-egln1-egln2-egln3-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hsieh 2007 abstract (PubMed 17557894, epub 2007-06-08) carries the quote; sibling-drug opener, untested."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hara 2015 (epub 2015-08-28) and Ariazi 2017 (epub 2017-09-19) abstracts carry the EPO statements; mouse data post-date the volunteer data, so retro in 2017 holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first public use in the model",
+   "note": "Zuk 2022 quote verbatim, but vadadustat mouse and rat EPO data were public in the PMDA review report (2020) and Hanudel 2021 used the drug in mice. Opener year should be 2020, not 2022."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Label quote verbatim in the bundle. Retro stands, but 2024 is only the label's date: the rat EPO data were public in 2020 (PMDA) and the volunteer study is older. I found no dated pre-2024 human EPO source."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hsieh 2007 quote in abstract; opener states no human exposure target."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ariazi 2017 abstract states no exposure or regimen target; Adams 2019 gives only a carcinogenicity exposure multiple. untested / no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first public use in the model",
+   "note": "Status holds, but vadadustat animal pharmacology and toxicology with exposure margins were public in the PMDA report of 2020; opener year should be 2020, not 2022."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the FDA integrated review; human PK preceded it, so retro follows if the reviewer's animal effective AUC counts as a stated target. See rule questions on that and on NOAEL margins of 0.19-0.47x."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hsieh 2007 abstract carries the macaque quote; sibling-drug opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Holdstock quote in abstract (epub 2015-10-22); Ariazi epub 2017-09-19, so retro 2017. NCT01587898 results posted 2017-11-09 as recorded; ASCEND registry dates match ClinicalTrials.gov."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first public use in the model",
+   "note": "Vadadustat erythropoiesis in healthy mice was public in the PMDA report (2020), and Hanudel 2021 (epub 2021-03-31) dosed mice; opener year should be 2020, not 2022."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first public use in the model",
+   "note": "Pergola quote in abstract; retro holds. Model side was public in 2020 (PMDA), trial in 2016 (topline Oct 2014), so the pairing dates to 2020, not 2022. Registry dates match."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zuk 2022 is the first 5/6 nephrectomy result for vadadustat (none in PMDA 2020 or FDA review). model_first_use_year for the system is probably earlier via sibling drugs; not verified."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Retro 2022 holds: Zuk epub 2022-08-04 follows Pergola 2016. FDA review confirms no anemia model was filed (model_filed false)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Percy 2006 quote in abstract (epub 2006-01-09); genetic opener, untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2014,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first public use in the model",
+   "note": "Same holds, but a member drug's hemoglobin result was public earlier: Akebia's phase 2b topline release of 28 Oct 2014 (primary endpoint 54.9% vs 10.3%). Year should be 2014 at the latest."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ariazi 2017 quote in abstract. Whether 'acceptable nonclinical toxicity profile' is a scorable tolerability statement is a rule question. Adams 2019 names the findings and is not cited."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in FDA review. Retro vs same turns on whether animal erosions were public before ASCEND-ND (5 Nov 2021). Adams 2019 published the chronic toxicology; its abstract names thrombosis, not erosions. PMDA 2020 report not opened."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date; a track opens at its own drug's first public use in the model",
+   "note": "Quote verbatim, but vadadustat repeat-dose toxicology (thrombosis, gastric erosion, liver findings) was public in the PMDA report of 2020. Opener year should be 2020, not 2024."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. 'No liver finding in animals' is wrong: PMDA lists raised ALT/AST/bilirubin and hepatocyte changes in a moribund dog and rats. Toxicology was public in 2020, so the retrodiction flag and year are open."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review 14.5.2 carries the quote (bundle). 2015 is the sponsor report's date (2015n248947), not a public date; the first public record I saw is this 2023 review.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Review quote verbatim; model built in 2015 to pick phase 3 doses, run before ASCEND (Nov 2021), so same stands on run date. On first-public date (2023) it would be retro: rule question added.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Vafseo review quote verbatim in the bundle; model fitted to two phase 2 and six phase 3 studies, first public 2024. Opener untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (spans a page break). The described model includes the phase 3 data it is compared with, so retro, never same, holds; class level correct.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hanudel 2021 abstract (PubMed 33811979, epub 2021-03-31) carries the quote; opener untested in 2021 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Pergola 2016 abstract (PubMed 27650732, epub 2016-09-17) carries the quote; mouse paper of 2021 post-dates it and says patients already responded. Retro, year 2021 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Tóth 2022 abstract (PubMed 35222025, 2022-02-07) carries the quote. The diet is adenine plus high phosphate, a variant of Hanudel's adenine diet; one model_id is acceptable.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Holdstock abstract (PubMed 26494831, epub 2015-10-22) carries the quote; mouse result of Feb 2022 post-dates it and ASCEND. Retro, year 2022 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract (PubMed 35643373, epub 2022-05-26) carries the quote; first author is Labes, so srcLabel should read Labes 2022. Opener untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Both abstracts read. Mouse result (2022) post-dates patient data, so retro holds; the mice had prevention of drug-induced anemia, the patients CKD anemia, so low confidence is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Tóth 2022 abstract carries the quote and asks for long clinical follow-up; I found no patient calcification measurement in the FDA review. untested / not_measured holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Adams abstract (PubMed 31640478, epub 2019-10-22) carries the quote; public before ASCEND, so the opener is prospective and 2019 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Label 5.6 quote verbatim (bundle); animals public 2019, before phase 3, so same, not retro. ASCEND papers (epub 2021-11-05) probably carry cancer counts, which would date this 2021; abstracts do not, body not opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6 (dating): year is the earliest date the comparison was public; a track opens at its own drug's first public use in the model",
+   "note": "Kowalski 2023 abstract (PubMed 37158494, epub 2023-05-09) carries the quote, but the PMDA Vafseo review report (June 2020, pmda.go.jp/files/000243933.pdf) already states the mouse and rat carcinogenicity studies found none. Opener year 2020.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6 (dating): year is the earliest date the comparison was public; a track opens at its own drug's first public use in the model",
+   "note": "Label 5.7 quote verbatim. Same holds, but the PMDA 2020 report states both sides: no carcinogenicity in rasH2 mice and rats, and malignant tumors in 1.3% vs 3.9% (J01) and 4.3% vs 5.6% (J03) against darbepoetin. Year 2020.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Adenine-diet CKD mouse dosed with vadadustat: hemoglobin normalised (Hanudel 2021, Kidney Int, https://doi.org/10.1016/j.kint.2021.03.019, epub 2021-03-31). A disease model for a member drug, public before the 5/6 nephrectomy rat; no track.",
+  "PMDA Vafseo review report (deliberation 2020-06-04; https://www.pmda.go.jp/files/000243933.pdf, English PDF created Dec 2021): first public vadadustat mouse/rat EPO and erythropoiesis data and repeat-dose toxicology with safety margins below 1; not cited, and it moves every vadadustat opener to 2020.",
+  "Daprodustat chronic and 2-year toxicology in rats and mice (Adams 2019, Toxicol Pathol, https://doi.org/10.1177/0192623319880445, epub 2019-10-22): aortic thrombosis and worsened cardiomyopathy from raised red cell mass, public before ASCEND (Nov 2021). No safety entry compares these with the patient thrombosis and heart-failure results.",
+  "Cyclosporine-A-induced anemia mouse dosed with daprodustat (Kidney Int 2022, https://doi.org/10.1016/j.kint.2022.04.025): hemoglobin fall prevented; a retrodiction with no track.",
+  "Akebia press release of 28 Oct 2014 (phase 2b topline, primary endpoint met; e.g. https://www.fiercebiotech.com/biotech/akebia-announces-positive-top-line-results-from-its-phase-2b-study-of-akb-6548-non-dialysis): earliest public member-drug hemoglobin result found; not in the draft.",
+  "Not opened: PMDA Duvroq review report (2020, Japanese only), EMA Vafseo EPAR (2023), FDA advisory committee briefing for daprodustat (Oct 2022). Each may carry an earlier date for the erosion and exposure comparisons.",
+  "Nonclinical QT battery (hERG assay, rabbit ventricular wedge, dog telemetry) against the thorough QT study, in both FDA integrated reviews (NDA 216951, NDA 215192): considered by the models pass and left without a track because the human side is healthy volunteers and neither side was dated."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A regulator review published in Japanese in 2020 whose English translation is dated Dec 2021: which year is the model's first public date?",
+  "Safety retrodiction: does any earlier patient safety result of the same drug make a later-published toxicology study a retrodiction, or only an earlier patient result on the same harm? The draft uses the harm-specific reading for daprodustat erosions.",
+  "Dose: is a regulator's after-the-fact comparison of the animals' effective AUC with the clinical AUC a target 'the model stated', or is it the reviewer's arithmetic (untested, no_prediction)?",
+  "Dose margin: the animals died of polycythemia at exposures below the clinical one (NOAEL margins 0.19-0.47x) and patients were still dosed to target. The table has no row for a model that stated the effective exposure was not tolerated.",
+  "Safety: liver changes appeared in animals only at lethal doses, and FDA found no nonclinical issue at clinically relevant exposures. Is patient drug-induced liver injury a contradiction of the model's silence, or a partial match?",
+  "Is 'has demonstrated an acceptable nonclinical toxicity profile' a tolerability statement that must be scored, like 'well tolerated'?",
+  "model_first_use_year describes the system: when a sibling drug probably used the 5/6 nephrectomy rat earlier but no source was checked, may the track's own year stand?",
+  "Dose, in-silico model: a sponsor model run before the trial (internal report dated 2015) whose prediction first became public after the trial result (FDA review 2023). Is it prospective by run date (same) or a retrodiction by first-public date (retro)? And is model_first_use_year the run year (daprodustat model, 2015) or the first public year (vadadustat model, 2024)?"
+ ]
+}

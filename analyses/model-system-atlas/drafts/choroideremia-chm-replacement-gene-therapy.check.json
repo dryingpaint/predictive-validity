@@ -1,0 +1,222 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/choroideremia-chm-replacement-gene-therapy.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Tolmachova 2013 full text (PMC3695676). No trial measured REP1 or prenylation in a treated eye; untested/no_prediction holds. Anand 2003 first use not re-opened."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same source and quote, verbatim. Mouse RPE expression has no patient counterpart; untested holds. Tolmachova 2012 lentiviral first use not re-opened."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Vasireddy 2013 full text (PMC3646845). Aleman 2022 abstract reports function and imaging only; untested holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (source prints 'REP1vector'). Paper takes the 1e10-1e11 human range from earlier AAV2 trials, not from the mouse; no stated target or margin, untested holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; methods give one subretinal dose, 2.7e10 vg, in C57Bl/6 mice. No human dose or margin derived; untested holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Tolmachova 2013; opener, no patient result public in 2013."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Lancet abstract (PMC4171740); mean +3.8 letters (SE 4.1) and 'described elsewhere' pairing confirmed. Same under the single-arm rule, but the mean gain is within one SE of zero: see rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "date_source": "https://www.sec.gov/Archives/edgar/data/875045/000087504521000044/biib-20210630.htm",
+   "note": "Quote verbatim (PMC10579095); registry results 2023-12-07. Year 2021 settled from Biogen 10-Q filed 2021-07-22: 'During the second quarter of 2021 we announced that our Phase 3 STAR study of BIIB111 did not meet its primary or key secondary endpoints.'"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Vasireddy 2013. NCT02341807 primary outcome is adverse events (registry); Aleman 2022 abstract quote verbatim, called interim. Untested/unsettled holds."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Tolmachova 2013; the paper itself names a vector-related inflammatory reaction as the key risk. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Dimopoulos 2018 abstract (epub 2018-06-27); phase 3 rates 33/65, 16/34, 1/65 confirmed in MacLaren 2023. Contra holds. Draft omits a 2014 patient statement of no detrimental effects: see missing."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Vasireddy 2013; text also reports no inflammatory infiltrate on H&E. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, sponsor filing included, even when a later paper is the higher-tier source",
+   "date_source": "https://www.sec.gov/Archives/edgar/data/1609351/000160935117000017/spark-201610xk.htm",
+   "note": "Quote verbatim in Aleman 2022 abstract; status same holds. Spark 10-K filed 2017-02-28 already said SPK-CHM 'well tolerated', no product-related SAEs in the trial; repeated in the 2018-02-27 10-K. Year 2017, not 2022."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote in Tolmachova 2013 full text (PMC3695676; powers of ten superscript). Its refs 12-13 are Cideciyan 2008 and Jacobson 2012, both RPE65 Leber trials, so the source ties the range to them. Opener, untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote in MacLaren 2014 (PMC4171740), epub 2014-01-16; Xue 2018 sentence also found. RPE65 trials predate dosing: not a retrodiction. Same holds, but the 2013 sentence states a toxicity-free range, a margin not a target: rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Same Tolmachova 2013 sentence, preceded by 'safety with regard to avoiding a vector-related inflammatory reaction is of paramount importance'; cites the RPE65 trials. Opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; MacLaren 2014 also says AAV2 'is known to be safe for use in the human retina'. Sentence concerns foveal detachment and treatment at 6 months, 1e10 only; manuscript has no adverse-event sentence. Same at low confidence.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Dimopoulos 2018 abstract (PMID 29940166, epub 2018-06-27), dose 1e11. Xue 2018 'most likely vector-related' inflammation confirmed in full text. Harm inside the range called non-toxic: contra, 2018 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Vasireddy 2013 (PMC3646845), followed by 'Recombinant AAV has an excellent safety profile'. Paper states no human dose. Opener, untested holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2015,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, sponsor filing included, even when a later paper is the higher-tier source",
+   "date_source": "https://www.sec.gov/Archives/edgar/data/1609351/000119312515388870/d47302ds1.htm",
+   "note": "Aleman quote verbatim (PMID 35714735). 2017 10-K opened: 'well tolerated', no product-related SAEs. Same wording in 10-K filed 2016-03-14; S-1 filed 2015-11-25 already says no product candidate-related SAEs. Year 2015 (2016 if 'well tolerated' is required).",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Safety, timrepigene emparvovec, wt-mouse track: MacLaren 2014 (doi:10.1016/S0140-6736(13)62117-0) states 'In our study, there were no obvious detrimental effects from detachment and treatment of the fovea' in six patients at 6 months. The draft says no safety statement was found there; under the rules this is a candidate 'same' entry in 2014 before the 2018 contra.",
+  "Model with no track: human retinal explants ex vivo transduced with AAV2/2-CBA-GFP (same cassette, not the REP1 product) in Tolmachova 2013 (doi:10.1007/s00109-013-1006-4), used to show photoreceptor transduction; never compared with patients.",
+  "Efficacy patient_trials for timrepigene omit REGENERATE (NCT02407678, primary BCVA change, completed 2021, no results posted) and GEMINI (NCT03507686, results posted 2023-09-18; doi:10.1089/hum.2024.017, cited only in a confidence_note).",
+  "Biogen's June 2021 topline release itself could not be opened (investor site 403, Wayback offline, GlobeNewswire 403); the 2021 date rests on the Q2 2021 10-Q, which gives the quarter, not the day.",
+  "Dating, AAV2-hCHM safety (RPE65 track entry 9 and the wild-type mouse track's safety 4, dated 2017): Spark's 10-K filed 2016-03-14 (https://www.sec.gov/Archives/edgar/data/1609351/000160935116000020/spark-201510xk.htm) carries the same 'well tolerated ... not observed any product candidate-related serious adverse events' sentence, and the S-1 filed 2015-11-25 (https://www.sec.gov/Archives/edgar/data/1609351/000119312515388870/d47302ds1.htm) says 'To date, we have not observed any product candidate-related serious adverse events' after the first cohort.",
+  "RPE65 track, dose: Xue 2018 (doi:10.1038/s41591-018-0185-5) states the comparison itself ('Both doses are however within the ranges shown previously to be therapeutic in RPE65-related Leber congenital amaurosis'); the draft keeps it in a confidence_note only, with no comparison_stated entry in 2018. No further model system found beyond those in considered_not_added."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Single-arm rule: is a primary-endpoint mean change within one standard error of zero (+3.8 letters, SE 4.1; two of six patients gaining) 'a response where the model predicted one', or should such an entry stay untested/unsettled?",
+  "STAR's authors say its participants had far more advanced disease than the earlier trials, limiting achievable acuity gain. Does that count as a result attributed to conditions the model never tested (untested) when the mouse model has no disease-stage analogue, or does the missed primary endpoint stand as contra?",
+  "Does a tier 5 sponsor statement on an interim cohort ('well tolerated', no product-related SAEs, 10 of 15 patients enrolled) date a safety 'same' ahead of the paper that reports the full cohort?",
+  "Is a trial paper's 'no obvious detrimental effects' at 6 months in six patients, most at a lower vector dose than the later trials used, a safety 'same' entry, given that the 2018 contra came at 1e11 genome particles?",
+  "Patient fibroblasts (Tolmachova) and patient lymphoblasts/iPSCs (Vasireddy) share model_id chm-patient-cells-prenylation: one system or two?",
+  "Cross-indication admission: DRAFTER_BRIEF lists cross_indication as a model_kind, but also says a class that 'went straight to patients on another indication's data' has an empty cell. Here mouse tracks exist and the developers cite the RPE65 Leber trials for the dose range and AAV2 safety (Tolmachova 2013 refs 12-13; MacLaren 2014; Xue 2018; Vasireddy 2013). Is another disease's patient trial of a different transgene (and, for timrepigene, another group's vector) a model system for dose and safety, or only background?",
+  "Dose on the RPE65 track: the 2013 sentence states a range free of retinal toxicity, not an effective-dose target, and MacLaren 2014 says the RPE65 phase 1 dose may have been too low. Is giving 1e10 genome particles 'target reached' (same, margin_stated false, as drafted), or a stated margin (margin_stated true) whose failure at 1e11 in 2018 belongs in dose as well as safety?",
+  "Does a sponsor filing made after only the first, low-dose cohort (S-1, 2015-11-25: no product candidate-related serious adverse events) date a safety 'same', or must the statement cover the dose later compared?"
+ ]
+}

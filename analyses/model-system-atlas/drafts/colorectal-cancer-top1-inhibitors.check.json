@@ -1,0 +1,277 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/colorectal-cancer-top1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF evidence rule 5 (untested, no_prediction)",
+   "note": "Hoch 2014 full text (PMC4236622) read; quote verbatim. HT-29 work reads tumour SN38 and growth only; EMA report agrees. 2007 opener rests on Persson AACR-NCI-EORTC 2007 abstract C10, seen only as a citation."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (cell opens untested at the drug's first use in the model)",
+   "note": "Sapra 2011 abstract (PMID 21452059, epub 2011-03-31): quote verbatim. An earlier congress report of the EZN-2208 HIF-1α data was not searched (search budget used up), so 2011 may be late."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF retrodiction rule (engagement: any drug on the same target)",
+   "note": "Jeong 2014 abstract (PMID 24242862, epub 2013-11-16): quote verbatim; NCT01251926 has no results. Unverified: whether a topotecan patient HIF-1α result (Kummar) was public before March 2011, which would make this retro. Baseline biopsy followed bevacizumab alone."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF evidence rule 6",
+   "note": "Hoch 2014 full text: quote verbatim. The 2007 abstracts were not retrieved; the one whose title I saw (C10) is mouse xenografts, so rat and dog pharmacokinetics may not have been public until 2008."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "DRAFTER_BRIEF dose table row 1 and CHECKER_BRIEF 3: `same` on a target the model system never stated; year later than the earliest public date",
+   "note": "Animal pharmacokinetics stated a qualitative profile, no exposure, regimen target or margin; the quote says humans cleared notably slower than animals. If kept `same`, year is 2008: Jameson states prior presentation at ASCO 2008 (abstract 13518) and EORTC-NCI-AACR 2008.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose table row 1: animal PK stated a qualitative SN38 profile, no exposure, regimen target or margin, and humans cleared slower than animals. Untested, no_prediction (rule 5). Year correction was conditional on `same`; not applied."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF evidence rule 5 (untested, unpublished)",
+   "note": "Patnaik 2013 full text (PMC3839288, epub 2013-03-30): quote verbatim. NCT00520637 and NCT00520390 started 2007-05 with no posted results, so the 2007 proxy year stands. No public EZN-2208 dog toxicology found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF retrodiction rule (efficacy: patient result on the same target from any drug)",
+   "note": "Cunningham 1998 abstract (PMID 9807987): quote verbatim. Hoch 2014 full text confirms irinotecan failed to delay HT29 growth, so `partial` is fair. 2007 rests on abstract C10, seen as a citation only (title names three mouse xenograft models)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF evidence rule 5 (untested, unsettled: result inconclusive)",
+   "note": "Lenz 2017 full text (PMC6863159, epub 2017-10-17): quote verbatim; primary endpoint was PFS, not ORR as `judgement` says. NCT00856375 results posted 2021-06-14. Stopped at 83 patients; 123 events were required. Earlier congress report not searched."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF retrodiction rule",
+   "note": "Cunningham quote verbatim. Sapra 2008 abstract (PMID 18347192, print 2008-03-15) confirms EZN-2208 beat CPT-11 in HT-29. The abstract does not name the tumour line of the CPT-11-refractory model; the draft's HT-29 attribution needs the full text."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF efficacy: single-arm trial with no success bar, no response where the model predicted one is contra",
+   "note": "Garrett 2013 abstract (PMID 24105075, epub 2013-09-16): both quotes verbatim. NCT00931840 primary is Response Rate, no results posted. Arm A 0 % responses; with cetuximab 10.7 % vs 14.3 %. Earlier congress or sponsor report not searched, so 2013 may be late."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF evidence rule 6",
+   "note": "Sy 2017 full text (PMC5225190): quote verbatim. Lenz 2017 reference 26 is Persson 2008 (AACR), whose title claims reduced gastrointestinal and hematopoietic toxicity vs irinotecan in dogs, supporting the 2008 opener; abstract itself not retrieved."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF status table: partial agreement is `same` + source_calls_it partial",
+   "note": "Lenz 2017 full text: quote verbatim, stated comparison citing Hoch 2014 and Persson 2008. Neutropenia 10 % vs 22 %; grade 3/4 diarrhoea 21 % vs 20 %, so the dogs' gastrointestinal claim did not hold. `magnitude: within_2x` is not well founded."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF evidence rule 5 (untested, unpublished)",
+   "note": "Patnaik 2013 full text: quote verbatim. Garrett 2013 abstract confirms EZN-2208 'was well tolerated in patients with refractory CRC'. No public EZN-2208 dog toxicology found to compare."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF dose table row 1 (no exposure, occupancy or regimen target, nor a margin)",
+   "note": "EMA/795015/2017 read as text: quote verbatim. Rat studies give an MTD and NOAEL 10 mg/kg, no effective exposure. Opening year 2008 is a proxy; the data were public only in 2018. See rule question on the relative MTD.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF dose table row 1; CHECKER_BRIEF 3 (no dose ceiling where no model source stated the margin before the trial)",
+   "note": "EMA report: quote verbatim. 'Higher MTD than irinotecan' is a relative tolerability claim with no effective exposure; first public 2018, after the phase 1. Untested stands unless the relative MTD is ruled a stated margin.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF retrodiction rule (efficacy: patient result on the same target from any drug)",
+   "note": "EMA table confirmed: DLD-1 (LS-2007-046) time to endpoint 21 days control, 83 etirinotecan pegol 69 mg/kg, 28 irinotecan, 0/8 regressions. Cunningham quote verbatim in abstract. Year 2018 may be late (2007 abstracts unread); retro either way.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (cell opens untested at the drug's first use in the model)",
+   "note": "Sapra 2008 abstract (PMID 18347192): quote verbatim. Full text blocked, so whether the panel held colorectal lines is unseen; if it did, the efficacy retrodiction rule makes this retro against 1998, as HT-29 is scored.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "CHECKER_BRIEF 3 (one system split across two model_ids)",
+   "note": "Garrett 2013 abstract: both quotes verbatim; epub 2013-09-16. Its preclinical references (Crossref) are Sapra 2008 and Zhao 2008 (10.1021/bc700333s); Sapra's refractory model is the in-vivo HT-29 variant, so this may duplicate efficacy 4. Full text not obtained.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "drop",
+   "adjudication_note": "CHECKER_BRIEF 3, one system split across two model_ids: Garrett's cited preclinical papers (Sapra 2008, Zhao 2008 abstracts) hold no refractory in-vitro line; the refractory model is the in-vivo HT-29 variant scored at efficacy 4. Duplicate."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF evidence rule 5 (untested, unsettled: patients measured, result inconclusive)",
+   "note": "Lenz 2017 full text (PMC6863159): quote verbatim. EMA Table 53 confirms the judgement's numbers (grade 3+ diarrhoea 15/42 vs 81/395, OR 2.15), a mostly breast population, rightly unscored. 2008 opening year is a proxy.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF evidence rule 5 (untested, unsettled)",
+   "note": "Patnaik 2013 full text (PMC3839288): quote verbatim; two *28/*28 patients, both at 2 mg/m2, neutropenia not noted. First public report was EORTC-NCI-AACR, October 2008; 2007 is the trial-start proxy.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF evidence rule 6",
+   "note": "EMA report: quote verbatim, including the source's 'mesenteriv' typo. Rat tables (LS-2005-005, LS-2005-035) show falls in white cells and neutrophils and no drug-related clinical signs. 2008 is a proxy; public only in 2018.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF retrodiction rule (safety: the same drug's own patient result, public earlier, makes the model a retrodiction; `retro`, never `same`) and CHECKER_BRIEF 3 (a model first public after a patient result)",
+   "note": "Both sides confirmed (Lenz: neutropenia 10 %, grade 3 diarrhoea 21 %; rats: neutrophils fall, no clinical signs). Rat data first public 2018, after this drug's patient safety (2008, 2012, 2017): retro with partial, though the studies ran in 2005.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule dates by first public: rat toxicology public 2018, after the drug's own patient safety (Jameson 2012, Lenz 2017). Retro, partial. RULE QUESTION kept open: studies ran in 2005; date run or date public?"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF evidence rule 5 (untested, no_prediction)",
+   "note": "Hoch 2014 full text (PMC4236622): quote verbatim; HT29 mice had three doses every 4 days, a schedule no trial used. 2007 opening year as on the track's other cells (abstracts not retrieved).",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "EMA CHMP assessment report for Onzeald (etirinotecan pegol), EMA/795015/2017, 9 November 2017 (https://www.ema.europa.eu/en/documents/assessment-report/onzeald-epar-refusal-public-assessment-report_en.pdf): a tier 2 model-side source the draft does not use. It publishes the rat and dog repeat-dose toxicology (NOAEL 6 mg/kg in dogs; deaths from marrow hypocellularity and enteric pathology; diarrhoea in dogs 2-3 days after each dose) and concludes the toxicities are 'serious and with small margins to human clinical exposure'. It also says phase 1 starting doses and regimens were 'based on the results of preclinical studies in rats and dogs', which had 'shown that NKTR-102 exhibits a higher MTD than irinotecan itself'. This is the stated margin and regimen basis the etirinotecan pegol dose track lacks, and dog diarrhoea bears on the safety track's gastrointestinal half.",
+  "Same EMA report: a second colorectal xenograft, DLD-1 (Study LS-2007-046, etirinotecan pegol q7d x7), has no track; the HT29 study it tabulates is LS-2010-004 with topotecan, not irinotecan, as comparator. It restates the HT29 tumour SN38 threshold (about 200 ng/g) that no trial measured.",
+  "Jameson 2013 states its phase 1 data were presented at the 2008 ASCO Annual Meeting (abstract 13518) and the 2008 EORTC-NCI-AACR Symposium (poster 595): the earliest public patient pharmacokinetics and safety for etirinotecan pegol, four years before the draft's 2012. The dog abstract (AACR, April 2008) precedes ASCO 2008 by weeks, so the safety track's prospective status depends on those dates.",
+  "HT-29 mouse tolerability for etirinotecan pegol (Hoch 2014: 'All doses of both drugs were well tolerated, with no treatment-related deaths'; 90 mg/kg q4d x3 with 5 % weight loss) is a scored safety statement under the brief. The draft drops it in a `judgement`; it should be an `untested` safety track (regimen never used in patients), not absent. The same holds for EZN-2208 dosed at the mouse MTD in Sapra 2008.",
+  "Garrett 2013's abstract names the preclinical basis for the colorectal trial as 'superior in vitro efficacy of EZN-2208 when it was tested in irinotecan-refractory human CRC cell lines': an in-vitro system compared with these patients that has no track.",
+  "No ClinicalTrials.gov record was found for the etirinotecan pegol phase 1 (Study 06-IN-IR001) in an intervention search for NKTR-102, so `registry_date: null` on the dose entry stands. NCT00598975 (with cetuximab) posted results 2021-06-14.",
+  "Not searched (web search budget exhausted; E-utilities and OpenAlex refused): sponsor press releases, SEC filings and congress abstracts for the two colorectal trials (NCT00856375, NCT00931840) and for Jeong's bevacizumab study, and the date a topotecan patient HIF-1α result (Kummar) first became public. The years 2013 and 2017 on efficacy and 2013 on engagement may be late.",
+  "Models check: no further model system found. Not obtained (publisher pages refused, Europe PMC refused): full texts of Sapra 2008 and Garrett 2013, which would show whether the in-vitro panel held colorectal lines and which study Garrett's 'irinotecan-refractory human CRC cell lines' refers to. Patient-derived organoids, PDX co-clinical studies and congress abstracts for either member drug remain unsearched."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose: does a qualitative exposure profile from animal pharmacokinetics (sustained SN38, low peak, no number) count as a stated exposure target that can score `same`, or is it row 1 of the dose table (`untested`)? Here the animals also under-predicted the human half-life and the schedule had to change.",
+  "Efficacy: a randomised trial stopped before its required events whose primary endpoint favoured the member drug but missed significance (PFS HR 0.65, P = 0.07). Is that `untested`/`unsettled`, or a missed primary scored `contra`?",
+  "Retrodiction on an efficacy track when the comparator arm of the model contradicts the known patient result: irinotecan failed to delay HT29 growth in the same study in which the member drug worked. Is that `retro` with `partial` (as drafted) or `contra` for failing to reproduce irinotecan's patient benefit?",
+  "Engagement in a combination: patient HIF-1α was measured against a baseline biopsy taken after bevacizumab alone, a drug the model never received and that itself raises HIF-1α. Does the combination exception written for efficacy extend to engagement, or is this a condition the model never tested (`untested`)?",
+  "Retrodiction by date run or date public: the etirinotecan pegol rat toxicology was run in 2005, before any patient was dosed, and set the phase 1 starting dose, but was first public in the 2018 EMA report, after the drug's own patient safety results. The brief dates a retrodiction by 'first public'; the models task says 'run after the patient result was known'. Is safety 7 `retro` (as proposed) or `same`?",
+  "Dose: is 'a higher MTD than irinotecan itself' in rats and dogs, used to justify irinotecan's regimens as the guide, a stated tolerability margin? If so the rat and dog dose tracks score `contra` with blocked_by toxicity (patient MTD 145 mg/m2 against irinotecan's 350 mg/m2 every 21 days), and a margin public only in 2018 raises the same dating question."
+ ]
+}

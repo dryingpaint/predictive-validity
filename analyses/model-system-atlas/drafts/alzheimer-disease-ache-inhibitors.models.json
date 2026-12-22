@@ -1,0 +1,33 @@
+{
+ "tile": "alzheimer-disease-ache-inhibitors",
+ "searched": [
+  "sources/manifest.csv rows for Alzheimer disease / ACHE inhibitors: both members marked 'no NDA/BLA', so no FDA review text exists to grep",
+  "PubMed esearch: octohydroaminoacridine OR octahydroaminoacridine (2 hits: PMID 28419192 Phase 2, PMID 19395215 plasma assay with healthy-volunteer PK)",
+  "PubMed esearch: \"AD-35\" AND (Alzheimer OR acetylcholinesterase) (1 hit: PMID 28157092, the rat paper the draft tracks)",
+  "PubMed esearch: octohydroaminoacridine succinate (0 hits); \"AD-35\" donepezil derivative metal chelat* (0 hits); Hisun AND Alzheimer AND (donepezil derivative OR AD-35) (1 hit: PMID 28157092)",
+  "PubMed efetch abstracts: PMID 19395215, 22975501 (healthy-volunteer PK only, no model), 28157092; and web-search leads PMID 10196108, 2444444, 7710736 (all tacrine or THA-C8, not member drugs)",
+  "PubMed esearch: octahydrogenacridine; octahydroacridine AND (Alzheimer OR cholinesterase) AND (rat OR mouse OR mice); \"9-amino-1,2,3,4,5,6,7,8-octahydroacridine\" (all three refused by rate limit, not retried)",
+  "Europe PMC REST search: member-drug names; AD-35 + Hisun; EXT_ID:28157092 full text; member drugs + (PBPK OR population pharmacokinetic OR occupancy OR scopolamine OR organoid OR iPSC) (all four refused, not retried)",
+  "WebSearch: \"AD-35\" Hisun Alzheimer acetylcholinesterase preclinical mice/rats/scopolamine/APP-PS1/phase 1 pharmacokinetics",
+  "WebSearch: octahydroaminoacridine / octohydroaminoacridine / octahydrogenacridine succinate + rats/mice memory, scopolamine, cholinesterase, toxicity, hepatotoxicity",
+  "WebSearch (Chinese): 八氢氨吖啶 琥珀酸 大鼠/小鼠 学习记忆, 胆碱酯酶, 毒性, 药效学",
+  "WebSearch (Chinese): 海正 AD-35 阿尔茨海默 I期, 临床前, 药代动力学, 胆碱酯酶 结果",
+  "WebSearch: member drugs + population pharmacokinetic / PBPK / red blood cell cholinesterase inhibition / PET occupancy / iPSC / organoid predicts clinical response",
+  "WebFetch: Google Patents US12215085B2 (Cholinesterase inhibitor polymorph and application thereof; priority 2019-01-31), first 100,000 of 176,697 characters read"
+ ],
+ "added_models": [],
+ "considered_not_added": [
+  "Rats given intracerebroventricular Abeta25-35, dosed orally with octahydroaminoacridine succinate 0.7-2.8 mg/kg against donepezil (water maze, step-down): the only source is patent US12215085B2 (priority 2019-01-31), which is not an admissible source tier, post-dates the 2017 Phase 2 result, and states no comparison with patient results; the system is also the one the draft already tracks as abeta25-35-icv-rat for AD-35.",
+  "Rats with bilateral common carotid artery occlusion dosed with octahydroaminoacridine succinate: patent US12215085B2 only (inadmissible tier); a vascular dementia model, not this tile's disease; no patient comparison.",
+  "Octahydroaminoacridine succinate toxicology (mouse and rat LD50, long-term rat study at 7.5-30 mg/kg with 2 rats showing raised ALT, dog cardiorespiratory, mouse behaviour): patent US12215085B2 only (inadmissible tier); it is the public trace of the toxicology the draft tracks as unpublished under oha-preclinical-pharmacology-unpublished, and no source compares it with patient liver tests. The patent's LD50 multiples of the clinical dose (8 mg/day) were computed after the clinical dose was set.",
+  "Human BuChE:AChE binding ratio of 0.1 at a clinical dose (Jilin University theses, Yang 2007 and Han 2009, cited by Xiao 2017): a human measurement, not a model system, and unpublished; already noted by the checker.",
+  "Healthy-volunteer pharmacokinetics of octahydroaminoacridine (PMID 19395215, PMID 22975501): patient-side PK only; no model stated an exposure target to compare it with.",
+  "Thorough-QT and drug-interaction Phase 1 studies of octahydroaminoacridine succinate in healthy volunteers (Chinese registry records seen in web search, not opened): human studies, not model systems; no model prediction found for them.",
+  "AD-35 vendor datasheet (MedChemExpress: AChE IC50 793 nM, rodent cognition): not an admissible source; restates the in-vitro assay and rat model the draft already tracks from Li 2017.",
+  "Donepezil arm in Li 2017's Abeta25-35 rats: same system as the draft's abeta25-35-icv-rat, and donepezil is not a member drug; its memory result is in the full text, which could not be retrieved (Europe PMC refused).",
+  "Tacrine and THA-C8 animal studies (PMID 2444444, 10196108, 7710736): sibling drugs outside the member list, and no source uses them as the model for octahydroaminoacridine.",
+  "Human genetic models, human challenge (e.g. scopolamine challenge in volunteers), patient-derived cells or organoids, PET occupancy, in-silico / PBPK / QSP dose models for either member drug: none found.",
+  "AD-35 Phase 1 and its nonclinical package: no publication, registry results or sponsor release found in English or Chinese searches; NCT03625401 and NCT03790982 still have no results.",
+  "Not searched: CNKI/Wanfang, chinadrugtrials.org.cn and CDE review documents; the last 76,697 characters of the patent text (tables of water maze results)."
+ ]
+}

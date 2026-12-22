@@ -1,0 +1,78 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/skin-disease-caused-by-bacterial-infection-bacterial-50s-ribosome-streptogramin-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (cell opens untested at first use); house rule: opener stays untested, later result is appended",
+   "note": "Full text read (PMC1346813); quote verbatim in abstract. Online Dec 2005 (PubMed 2005-12-27). Opener stands. The draft's confidence_note and judgement said the plasma-bactericidal posters could not be opened; ECCMID 2007 P793 is readable in PMC7162159, and the adjudicator rewrote both to say what it reports.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 3: P793 read; it reports a PK/PD model's breakpoints and accuracy, no sentence that plasma at the trial dose was bactericidal, so no scored entry is appended. Opener stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF dose table and rule 5 (unsettled)",
+   "note": "Quote verbatim in the Discussion of the full text. ECCMID 2006 P1512 read in full: dose-proportional Cmax/AUC and half-lives, no AUC values, so no human exposure to set against AUC/MIC 25. Vidaillac 2011 full text not opened."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF rule 5 (unsettled: patients measured, result unreported); rule 9 (registry lookup mandatory)",
+   "note": "Quote verbatim in abstract. NCT00949130: completed 2010-03, 180 enrolled, no results posted; AstraZeneca page lists no publication; searches found no result. patient_trials[0].registry_date filled as 2009-07-30 by the adjudicator from the ClinicalTrials.gov API (first posted 2009-07-30, first submitted 2009-07-29)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF rule 5 (unpublished: toxicology not public)",
+   "note": "P1512 read in full (PMC7157935); quote verbatim. It is the human side, a congress abstract coded tier 1. Andes full text has no tolerability statement. Species and product_in_model for the toxicology are assumed, not sourced."
+  }
+ ],
+ "missing": [
+  "Engagement, appended entry owed or at least to be ruled on: ex-vivo plasma bactericidal activity in dosed healthy volunteers (a direct readout; healthy volunteers count). Merdjan et al., ECCMID 2007 P793, doi 10.1016/S0924-8579(07)70634-9, text opened in the congress supplement PMC7162159: 10-day dosing incl. 0.5 g bid, plasma incubated with S. aureus and S. pneumoniae, cidality modelled ('A PK/PD model was built that predicts the plasma bactericidal activity against two pathogens of therapeutic interest.'). The abstract gives model accuracy, not the share of volunteers with cidal plasma; those numbers (6 of 8 at 500 mg for S. aureus) are only in the Politano 2010 review, citing Lowther et al., which the review dates to the 45th ICAAC, December 2005 (not opened). If appended: year 2007 (or 2005 if the ICAAC abstract is read), subjects healthy_volunteers, readout_tier direct, comparison_stated false, model_src Andes 2006, low confidence. The draft's confidence_note and judgement ('could not be opened', 'unread congress abstracts') need rewriting either way.",
+  "Dose, candidate not verified: Vidaillac et al. 2011 (doi 10.1016/j.ijantimicag.2011.04.023) simulated NXL103 500 mg every 12 h in an in-vitro PK/PD model, so its methods should state the human exposure simulated; abstract-level read only. If the full text gives human AUC or AUC/MIC at 500 mg twice daily, a dose entry against the mouse AUC/MIC target of 25 is owed. Gualano et al., population PK of six Phase 1 studies (ICAAC 2009), is the primary source and was not opened.",
+  "Model systems with no track, none with a patient comparison in skin infection (agreeing with the models record): murine systemic S. aureus infection and intracellular S. aureus (Pace et al., ECCMID 2009, not opened); in-vitro PK/PD model against MRSA and S. pyogenes (Vidaillac 2011, abstract read).",
+  "No public result found for NCT00949130 in any channel checked: ClinicalTrials.gov (no results posted, last update 2010-03-18), AstraZeneca trial page (no publication), PubMed (12 records for the product, none a skin trial), Europe PMC full-text search, two web searches. Nothing owed on the efficacy or safety track from this trial."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "RULE QUESTION: Is ex-vivo plasma bactericidal activity in dosed healthy volunteers the human counterpart of the mouse thigh-kill readout for engagement? The brief lists 'ex-vivo blockade of a stimulus' as a direct readout and says healthy volunteers count, which points to yes; the draft treats patient microbiological eradication as the counterpart and leaves the track untested. Not decided by the adjudicator: no source read carries a quotable result, so nothing turns on it yet; it decides the entry if the per-dose titres (Lowther et al.) are ever read.",
+  "RULE QUESTION: If that engagement entry is appended, is it `same` or `retro`? Quinupristin/dalfopristin (same target and action, not a member) had patient results in skin infection public in 1999, before the 2005 mouse paper, and the brief makes a model first public after a patient result on the same target from 'a member drug or any other drug' a retrodiction for engagement and efficacy. The same would apply to any later efficacy entry on this track.",
+  "What tier is a congress abstract printed in a journal supplement with a DOI (safety src, ECCMID 2006 P1512)? The draft codes it tier 1 with trial_unreported false; the tier list has no line for congress abstracts.",
+  "Safety: a toxicology package that is presumed to exist but has no public trace is drafted as an untested track (unpublished) with model_kind animal and product_in_model true. Is a presumed, unsourced model a track, or an empty cell?"
+ ],
+ "lint_after_models": [],
+ "could_not_open": [
+  "fc.py scrape returned HTTP 402 (Payment Required) on its first call; not retried, fc.py search not used.",
+  "Publisher pages for both congress abstracts (Elsevier, clinicalmicrobiologyandinfection.com, Wiley) returned 403 or a redirect stub; both were read instead in the PMC copies of the supplements.",
+  "ECCMID 2009 and 2010 poster supplements (PMC7162295, PMC7130089): PMC returned a stub page and Europe PMC a 500 error, so the Pace 2009 murine posters and any 2010 NXL103 abstract were not read.",
+  "Lowther et al. plasma bactericidal titres (ICAAC 2005), Gualano et al. population PK and Rangaraju et al. pneumonia trial (ICAAC 2009): not found online.",
+  "Vidaillac 2011 full text (paywalled); abstract only.",
+  "Europe PMC full-text XML for Andes 2006 returned a 500 error; the paper was read on the PMC HTML page instead.",
+  "Adjudicator: Vidaillac 2011 full text is closed access (OpenAlex: no open copy; Europe PMC: subscription only); abstract read on Europe PMC.",
+  "Adjudicator: ECCMID 2009 and 2010 poster supplements (PMC7162295, PMC7130089) returned a stub page on PMC; Europe PMC full-text XML for PMC7162159 returned 500, so P793 was read on the PMC HTML page."
+ ],
+ "note": "Adjudication (checked_by adjudicator), no status or year changed. Engagement: ECCMID 2007 P793 opened in PMC7162159; it gives the PI/PII plasma concentrations above which a PK/PD model predicts killing and the model's accuracy (83.9-93.5%), and no statement that plasma at 0.5 g bid was bactericidal. Under evidence rule 3 a status that cannot be quoted is untested, so no entry was appended and the opener stands; whether plasma killing is the counterpart of thigh kill, and same versus retro, stay rule questions. Dose: Vidaillac 2011 is closed access (abstract only, which states the regimen simulated and no AUC); no human AUC or AUC/MIC was read in any source, so the track is left. Draft text corrected: engagement confidence_note and judgement. Field filled: efficacy 1 patient_trials[0].registry_date = 2009-07-30 (ClinicalTrials.gov API)."
+}

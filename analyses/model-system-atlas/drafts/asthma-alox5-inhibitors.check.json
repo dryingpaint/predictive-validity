@@ -1,0 +1,212 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/asthma-alox5-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2010,
+   "rule": "DRAFTER_BRIEF retrodiction: for engagement, a model result first public after a patient result on the same target, from any drug, is a retrodiction; it is `retro` when it reproduced that result",
+   "note": "Quote is in the abstract (epub 2010-04-13). Zileuton lowered urinary LTE4 in asthma patients in 1993 (PMID 8239223), before the dog result. Opener stands; add a 2010 retro entry, retrodiction true. Zileuton blood LTB4 not checked.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: an engagement result public after a patient result on the target, from any drug, is a retrodiction. Dog LTB4 block (2010) followed zileuton's LTE4 fall (1993), same direction: retro, 2010. Draft entry fixed; opener replaced."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2010,
+   "rule": "DRAFTER_BRIEF retrodiction: for engagement, a model result first public after a patient result on the same target, from any drug, is a retrodiction; it is `retro` when it reproduced that result",
+   "note": "Quote verbatim in the abstract (epub 2010-04-08). Same case as entry 1: rat 5-LO inhibition post-dates zileuton's human leukotriene fall. NCT00723021 has no leukotriene outcome; NCT01147458 lists urinary LTE4 but reports none. Rat readout not seen.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule, as entry 1: the rule names non-member drugs. Rat 5-LO inhibition (2010) followed zileuton's 1993 LTE4 fall: retro, 2010, low confidence (rat readout unnamed in the abstract). Draft entry fixed."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote found in the PMC text, but it is the sponsor's clinical trough target, used to judge the QTc margin of the earlier compound (R)-12, not a target the dog model stated. Status stands; untested_reason should be no_prediction."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in the abstract. Opener at the trial's start year as a proxy; NCT00723021 first posted 2008-07-28, start 2008-07."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": null,
+   "note": "Registry values match: AUClast 1979, 5547, 29990; Cmax 154, 426, 2146 ng/mL; results posted 2013-02-01. 100 mg Cmax is about 1.1 uM against 0.37 uM. The target is an in-vitro human blood IC80 tied to rat exposures: see rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Opener. PMC text confirms the paper reports no asthma or airway model, only dog ex-vivo LTB4. NCT00404313 first posted 2006-11-28 (start 2008-01), so the 2006 proxy holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF evidence rule 3 and rule 5 (no_prediction): a status needs a quoted model prediction; a readout with no human counterpart for the question is `untested`",
+   "note": "Trial quote verbatim; epub 2011-09-25. The dog model measured blood LTB4 only and stated nothing about airway function, so its track has no efficacy prediction to match. Zileuton's 1993 patient result, not the dog, carried the asthma claim.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rules 3 and 5: the dog model measured blood LTB4 only and states no airway prediction, so no `same`; untested, no_prediction set. Open: should an engagement-only model carry an efficacy track at all, or be dropped?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 1997,
+   "rule": "DRAFTER_BRIEF retrodiction: for efficacy, a model first public after a patient result on the same target, member or not, is a retrodiction and scores `retro` when it reproduced it",
+   "note": "Quote verbatim in the abstract (print 1997-06). Zileuton raised FEV1 in asthma patients in 1993 (PMID 8239223) and 1996 (PMID 8598621); both abstracts read. The knockout reproduced the direction: retro, retrodiction true.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: efficacy is a target claim; the 1997 knockout followed zileuton's FEV1 gains (1993, 1996; abstracts read) and agreed in direction. Retro; draft entry fixed. Open: whether a same-year untested opener is kept beside the retro entry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim; epub 2011-09-25, print 2012-01. First prospective comparison after the retrodiction, so `same` with partial holds. Primary met at 100 mg only; authors judged benefit-risk unfavourable. No earlier disclosure found; EU register page refused."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Registry FEV1 changes match the draft's numbers; two primary time points, 15 patients, no analysis posted. The zileuton CR arm (0.131 L at 12 h, 0.151 L at 24 h) was also not separated from placebo, which supports unsettled."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote found in the PMC text (prints 'Q T c'). The dogs were anaesthetised and dosed by i.v. infusion to 9-49 uM; no setileuton patient ECG result is public. Untested, unsettled holds."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in the abstract. The discovery paper's PMC text says nothing on liver or repeat-dose toxicology, so unpublished holds. Zileuton's liver enzyme rises (1996) were a known class harm before this."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote is the limitations text of NCT01147458 (results posted 2013-05-21). NCT00723021 shows no serious events in 14-15 patients per dose. Not importing the osteoarthritis harm follows the rule, since asthma patients were measured."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in the PubMed abstract (PMID 20378715, epub 2010-04-08). Opener at the 2008 trial-start proxy (NCT00723021 posted 2008-07-28). NCT00723021 lists no leukotriene outcome, so untested, not_measured holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Israel 1993 quote verbatim in the abstract (PMID 8239223). The blood assay (public 2010) post-dates zileuton's urinary LTE4 fall, so retro with retrodiction true and year 2010 is right. The patient result is a non-member's: open rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in the abstract, which ties the IC80 to plasma exposures needed for in-vivo efficacy and to once-daily dosing. Opener at the 2008 proxy; no patient PK was public before 2013.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": null,
+   "note": "Registry matches: AUClast 1979, 5547, 29990; Cmax 154, 426, 2146 ng/mL; posted 2013-02-01; quote prints '\\>10 hours'. Not retro: human PK became public after the 2010 assay. Same PK also scores `same` on the rat track (dose 3); one track should hold it.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Zileuton's asthma trials, the earlier patient results that make every model here a retrodiction for engagement and efficacy: Israel 1993 (PMID 8239223, doi 10.7326/0003-4819-119-11-199312010-00001; FEV1 up, urinary LTE4 down) and Israel 1996 (PMID 8598621; FEV1 up, liver enzyme rises). The draft found them but did not read or cite them.",
+  "The zileuton CR 1200 mg arm of NCT00723021 (FEV1 change 0.131 L at 12 h and 0.151 L at 24 h against 0.064 and 0.122 L on placebo), which the draft's efficacy note omits.",
+  "NCT01147458 lists urinary LTE4 as a secondary outcome for PF-04191834 600 mg twice daily; the record says the assessment was not performed. It is the only registered human leukotriene readout for a member and belongs in the engagement note.",
+  "The human whole-blood LTB4 assay (HWB IC50 52 nM for setileuton, IC80 370 nM for PF-4191834) is the in-vitro system both papers lean on for the clinical exposure target; the draft treats it only as part of the animal tracks.",
+  "Not verified: EU Clinical Trials Register 2008-005061-57 (results page refused the fetch), which may be a member's trial with posted results and an earlier public date. Wasfi 2012 and Masferrer 2010 full texts were not read."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A drug-specific track whose own drug has no public human PD readout: does the model score `retro` against a non-member's earlier patient result (zileuton's leukotriene fall), or stay `untested` because no member was measured? The retrodiction rule says any drug counts; the class rule says only members score.",
+  "Can a model that measured only target engagement (dog ex-vivo blood LTB4, rat 5-LO inhibition) carry an efficacy track at all, on the implied claim that leukotriene inhibition helps asthma, or is its efficacy cell `untested` (no_prediction) or an empty list?",
+  "Is an in-vitro human blood IC80 that the paper says 'correlates well with plasma exposures needed for in vivo efficacy' in rats a dose target the rat model stated, so that a registry Cmax above it scores `same`? The molar conversion and the 24-hour mean are the drafter's arithmetic.",
+  "When a retrodictive model's opener is `untested` at model_first_use_year and its `retro` entry falls in the same year (knockout mouse, 1997), is the opener kept or replaced by the retro entry?",
+  "One exposure target (the in-vitro human blood IC80 of 370 nM) now scores `same` against the same registry PK on two tracks, the rat model (dose 3) and the human whole-blood assay (dose 5). Under 'a target scores on the track of the model system that stated it', does it stay on the blood-assay track only, with the rat track's dose entry returned to `untested`?"
+ ]
+}

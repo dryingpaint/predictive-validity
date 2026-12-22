@@ -1,0 +1,172 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/cystic-fibrosis-scnn1a-scnn1b-scnn1g-blockers.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hirsh 2008 abstract (PMID 18218832) has the quote verbatim. Shei 2018 full text confirms no clearance or NPD measure in NCT02709109. Idrevloride's own data are Thelin 2015 (NACFC abstract, Astrand ref. 29), so product_in_model could be true."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Danahay 2024 abstract (PMID 38851923) has the quote verbatim. NCT02566044 outcomes are safety, PK, ppFEV1 and LCI only; no clearance readout. Full text not read."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Hirsh 2008 abstract. No pre-trial dose or exposure target for idrevloride found in any source read; untested/unpublished stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Danahay 2024 abstract; the abstract itself compares sheep dose predictions with clinical doses. Retro rests on reproducing an efficacy failure, not a patient dose result: see rule question 1. Fold difference unread."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Registry confirms 16 enrolled, termination after cohort 2. Field error only: cohort 2 received 6 mg twice daily, not 3 mg; participant flow says 'strategic issues'."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Hirsh 2008 abstract. Opener on sibling 552-02; idrevloride's own sheep data first public in Thelin 2015 (NACFC abstract), which matches the 2015 year."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Astrand 2022 full text (PMC9602792) has the quote; registry numbers confirmed (0.2, CI -1.4 to 1.8, p=0.82). Vertex 8-K exhibit of 2017-10-25 reported 'did not meet its primary efficacy endpoint': year is 2017, not 2018. Status unchanged.",
+   "proposed_status": "contra",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, including a sponsor press release",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6 (dating): status agreed by both sides; Vertex's 2017-10-25 release is the earliest public result, so the year is 2017. Contra stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Hirsh 2008 abstract; separate culture system correctly kept on its own model_id."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Astrand 2022 quote verbatim, citing refs 26-29 as a group; ref. 29 is Thelin 2015 on P-1037 airway hydration, which fits better as model_src than Hirsh 2008. Same patient result: year is 2017 (Vertex release 2017-10-25). Status unchanged.",
+   "proposed_status": "contra",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, including a sponsor press release",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6 (dating): status agreed by both sides; same patient result as the sheep track, first public 2017-10-25, so the year is 2017. Contra stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Danahay abstract. Registry: safety and PK primaries, 16 patients, ppFEV1 -0.1/-0.1 vs -2.7, LCI 1.53/2.48 vs 0.47, no analysis posted. Untested/unsettled stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shei 2018 full text (PMC6294660) has the quote; registry AE counts confirmed (serious 8/89 vs 4/90, 6/46 vs 3/42; cough 20/89 vs 13/90). No animal safety statement for idrevloride found; Vertex 2017 release says 'generally well tolerated'."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry text and AE counts confirmed (cough 4/6, dyspnoea 2/6 in cohort 2, plus dyspnoea 1/6 in cohort 1; 8/12 vs 0/4 with any non-serious event). PubMed returns no QBW276 paper other than Danahay 2024."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kerem 1999 abstract (PMID 10403853) has the quote verbatim. No member trial measured clearance or sodium transport: untested/not_measured stands. Read literally, 1999 follows amiloride's clearance gain in CF patients (App 1990), which would make it retro: rule question 2.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Kerem 1999 abstract. Untested opener stands. Read literally the system is a retrodiction (long-term amiloride trials in CF predate 1999), so retrodiction would be true: rule question 2. Its 'contra either way' belongs to the next entry.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF 3, first bullet: the comparing source attributes the result to conditions the model never tested; DRAFTER_BRIEF efficacy: the status follows the surrogate the model predicted",
+   "note": "Danahay 2024 full text: quote verbatim, 2017 release confirmed. It blames doses at 20-50% of the sheep minimum and calls the hypothesis not yet appropriately tested; the genotype is complete ENaC loss, readout clearance. Untested (unsettled). population_group should be biomarker_selected.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Dose table row 1: no stated target, efficacy as the trial showed. Under-dosing and the unmeasured clearance readout apply equally to the sheep track, scored contra; same here. Rule question 4 (human_genetic, drug class) stays open."
+  }
+ ],
+ "missing": [
+  "Vertex third-quarter 2017 results release, filed as 8-K exhibit 99.1 on 2017-10-25 (tier 5): 'The study did not meet its primary efficacy endpoint'; VX-371 + hypertonic saline ppFEV1 +0.1 points at day 28; 142 dosed; 'generally well tolerated'. https://www.sec.gov/Archives/edgar/data/875320/000087532017000054/ex-991_q32017.htm . This is the release Shei 2018 cites (ReleaseID=1045401) and dates both efficacy contra entries to 2017.",
+  "Idrevloride's own pre-trial model data: Thelin W, Donn K, Ansede J, Johnson M. 'The ENaC inhibitor P-1037 is a CFTR-independent therapeutic agent that promotes sustained airways hydration and mucociliary transport', Pediatr Pulmonol 2015;50(S41):265-266 (NACFC abstract; Astrand 2022 ref. 29). Identified from the reference list only; the abstract text was not read.",
+  "No model system without a track was found: PubMed returns only Danahay 2024 for QBW276, and no human clearance, nasal potential difference or patient-derived-cell response study of a member drug in CF. CLEAN-PCD (Ringshausen 2023, doi:10.1016/S2213-2600(23)00226-6) tested idrevloride in primary ciliary dyskinesia, another disease, and scores nothing here.",
+  "Not verified: Danahay 2024 full text (abstract only), whether its sheep dose-responses were public earlier as a congress abstract, any animal safety data for either drug, and the unposted results of NCT02343445 (Vertex's 10-K for 2017 says only that VX-371 achieved its primary safety endpoint)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose retrodiction with no patient dose result: Danahay 2024's sheep dose-response postdates idrevloride's trial and says the clinical dose was too low. The only patient result it agrees with is the absent ppFEV1 effect, which the brief assigns to efficacy alone. Is that `retro` on the dose track, or `untested` because no patient dose result existed to reproduce?",
+  "Efficacy retrodiction from a non-member: amiloride (same target and action, not a member) had failed in CF patients before the sheep and CF-culture data for 552-02 (2008) and idrevloride (2015) were public. Read literally, both idrevloride tracks are retrodictions; the draft scores the 2017 trial as a prospective `contra`. Does an older result from a different molecule make the system a retrodiction, with the idrevloride trial as its first prospective prediction afterwards?",
+  "Is a congress abstract (Thelin 2015, NACFC supplement, no PMID) admissible as `model_src` and for `product_in_model: true`, and at which tier, given that tier 1 names a peer-reviewed paper with DOI or PMID?",
+  "Human genetics against a failed member trial (CHECKER_BRIEF / models): the pseudohypoaldosteronism track states no dose and no drug, its readout is airway liquid and clearance in people without CF, and the only source that sets it beside the clinic (Danahay 2024) attributes idrevloride's failure to under-dosing. The dose table's first row (no stated target: efficacy 'as the trial showed') gives `contra`, as on the sheep and culture tracks; the rule on conditions the model never tested and the surrogate rule give `untested`. Which governs for a `human_genetic` track with `drug: class`?"
+ ]
+}

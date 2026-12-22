@@ -545,21 +545,22 @@ def held_rate(g: pd.DataFrame, rng) -> tuple[int, int, float, float]:
     return int(g.held.sum()), len(g), float(np.quantile(share, 0.025)), float(np.quantile(share, 0.975))
 
 
-def efficacy_tracks() -> pd.DataFrame:
-    """Compared atlas efficacy predictions that the drug would work (lessons families.csv), one row per model, with its
-    kind (figures.ATLAS_KIND) and whether it held."""
-    f = pd.read_csv(os.path.join(figures.ATLAS, "families.csv"))
+def efficacy_tracks(families: str = os.path.join(figures.ATLAS, "families.csv")) -> pd.DataFrame:
+    """Compared atlas efficacy predictions that the drug would work (lessons families.csv, or another tier's table of
+    the same columns), one row per model, with its kind (figures.ATLAS_KIND) and whether it held."""
+    f = pd.read_csv(families)
     f = f[f.question.eq("efficacy") & f.final.isin(["same", "contra"]) & f.pred.eq("yes")]
     return f.assign(kind=f.family.map(figures.ATLAS_KIND), held=f.final.eq("same"))
 
 
-def fig3_predictions() -> pd.DataFrame:
+def fig3_predictions(tier_dir: str | None = None) -> pd.DataFrame:
     """The predictions Fig. 3 draws: efficacy_tracks in the kinds of Fig. 2 with at least figures.MIN_KIND_TRACKS of
-    them, with the disease area of the atlas tile (glance.csv area)."""
+    them, with the disease area of the atlas tile (glance.csv area). With tier_dir, the same selection from another
+    tier's families.csv and glance.csv (the atlas's second_tier directory), in the kinds Fig. 3 itself shows."""
     kinds = figures.kind_rates()
     shown = set(kinds[kinds.n.ge(figures.MIN_KIND_TRACKS)].index) & {o for _, origins in ORIGIN_ROWS for o in origins}
-    f = efficacy_tracks()
-    area = pd.read_csv(figures.GLANCE)[["slug", "area"]].drop_duplicates()
+    f = efficacy_tracks(os.path.join(tier_dir, "families.csv")) if tier_dir else efficacy_tracks()
+    area = pd.read_csv(os.path.join(tier_dir, "glance.csv") if tier_dir else figures.GLANCE)[["slug", "area"]].drop_duplicates()
     return f[f.kind.isin(shown)].merge(area, on="slug", how="left")
 
 

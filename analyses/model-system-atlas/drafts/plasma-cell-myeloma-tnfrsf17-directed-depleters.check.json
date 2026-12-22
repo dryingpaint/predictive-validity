@@ -164,11 +164,126 @@
    "status_supported": true,
    "note": "Munshi 2021 quote verbatim (PMID 33626253); NCT03361748 results 2025-05-23 verified. Year 2019 from Dec 2019 BMS/bluebird top-line release (not re-opened). Single-arm design in note; no BCMA eligibility, stage_or_line right.",
    "checked_by": "CHECKER_BRIEF / fields"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "6",
+   "note": "FDA SBRA (BLA 125746, 2022-02-28) fetched; quote verbatim. Member drug, tier 2. 2018 is a proxy; EPAR says mice got Legend-vector CAR-T, so use may predate LEGEND-2 (2016), not provable. Xu 2019 PNAS main text has no mouse data.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "retrodiction dating (efficacy: any drug on the target); 6",
+   "note": "Quote verbatim; ORR 97.9% (92.7-99.7), null 30% in SBRA Table 4. Xenograft first public 2022, after BCMA CAR-T and cilta-cel patient results: retro, year 2022 hold. Single-arm design described; primary endpoint.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "5; dose: target the model never stated",
+   "note": "EPAR EMA/594558/2022 fetched; quote verbatim, as is 'This dose was informed by the Legend-2 clinical study'. No model-stated dose target, so untested/no_prediction holds. Year 2018 is the efficacy opener's proxy.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "5",
+   "note": "SBRA quote verbatim; EPAR agrees (cynomolgus 'not considered relevant', no other in-vivo safety study). Parkinsonism 5 of 97 in SBRA. untested/no_prediction holds; 2018 proxy as for the efficacy opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2019,
+   "rule": "6: a track opens at its drug's first use in the model; a proxy yields to a dated record",
+   "note": "Quote verbatim in EPAR; array 5,647 proteins. EPAR records the PRIME kick-off of 19 June 2019 asking the sponsor to follow up JNJ-68284528/claudin-9 cross-reactivity, so the array existed by 2019. Open at 2019, not the 2021 filing proxy; status unchanged.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "retrodiction dating (safety: same drug's own earlier patient result)",
+   "note": "Quote verbatim; EPAR sets the array result beside the SAE review, so comparison_stated true. Array public 2022, after cilta-cel's own patient safety data (LEGEND-2, CARTITUDE-1): retro, year 2022 hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "6",
+   "note": "SBRA quote verbatim (six MM patients, three healthy donors); EPAR: 'risk of insertional oncogenicity is expected to be very low'. No dated record of the study found, so the 2021 filing proxy stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2023,
+   "rule": "6: year is the earliest public date, including a congress abstract",
+   "note": "Harrison 2025 (PMID 39938094) quote verbatim in abstract; DOI resolves. Unsettled holds. Year should be 2023: Harrison's ASH abstract (Blood 142 Suppl 1:6939, doi 10.1182/blood-2023-178806, 2023-11-02) reported the CARTITUDE-4 CAR+ lymphoma with integration-site analysis (PBX2).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "What the model is: a non-animal system is allowed with model_kind; rule 6 opener",
+   "note": "EPAR EMA/594558/2022 lists 'literature-based assessment of the BCMA expression profile' in the nonclinical programme; quote verbatim. Admitted as human-tissue expression data, product_in_model false. Untested opener and 2021 filing proxy hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "retrodiction dating (safety: same drug's own earlier patient result); retro with source_calls_it partial when part reproduced",
+   "note": "Quote verbatim; EPAR sets it beside MMY2001. Public 2022, after CARTITUDE-1: retro. Parkinsonism 5 of 97 (SBRA) not shown on-target (Van Oekelen 'might be'; Marella disputes; EPAR 'not yet sufficient'), so partial holds, not contra.",
+   "checked_by": "CHECKER_BRIEF / models"
   }
  ],
  "missing": [
   "DREAMM-3 primary PFS miss (HR 1.03) was public 2022-11-07 via GSK press release / SEC 6-K (https://www.sec.gov/Archives/edgar/data/1131399/000165495422014760/a4558f.htm); patient_trials cites only the 2026 final analysis DOI with a title as its quote and should cite the 2022 record, the first public date.",
-  "Ide-cel insertional-oncogenesis prediction: Abecma SBRA states integration-site analysis 'does not preferentially integrate in or near genes of concern for oncogenic transformation' and an IL-2-independent growth assay 'showed no signs of uncontrolled cellular proliferation' (ex_vivo model). FDA required a class boxed warning for T-cell malignancies, including CAR+ cases, on BCMA- and CD19-directed CAR-T incl. Abecma (Jan-Apr 2024; https://www.onclive.com/view/fda-requires-boxed-warning-for-risk-of-t-cell-malignancies-with-approved-car-t-cell-therapies). A candidate cell-therapy safety entry (contra or untested, depending on whether any ide-cel case was CAR+); not verified at product level here."
+  "Ide-cel insertional-oncogenesis prediction: Abecma SBRA states integration-site analysis 'does not preferentially integrate in or near genes of concern for oncogenic transformation' and an IL-2-independent growth assay 'showed no signs of uncontrolled cellular proliferation' (ex_vivo model). FDA required a class boxed warning for T-cell malignancies, including CAR+ cases, on BCMA- and CD19-directed CAR-T incl. Abecma (Jan-Apr 2024; https://www.onclive.com/view/fda-requires-boxed-warning-for-risk-of-t-cell-malignancies-with-approved-car-t-cell-therapies). A candidate cell-therapy safety entry (contra or untested, depending on whether any ide-cel case was CAR+); not verified at product level here.",
+  "Cilta-cel on-target/off-tumour prediction from human BCMA tissue expression: EPAR EMA/594558/2022 says the applicant addressed it 'by literature-based assessment' and 'on-target/off-tumour effects of cilta-cel are expected only on normal B cells'. Patients developed parkinsonism (5 of 97 in CARTITUDE-1, FDA SBRA), and a case report found BCMA expression in a patient's basal ganglia (Van Oekelen 2021 Nat Med, doi 10.1038/s41591-021-01564-7; lead recalled, not re-opened in this check). A candidate ex-vivo human-tissue-expression safety track for the cell-therapy modality; no track covers it."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -178,6 +293,8 @@
   "Class-level post-marketing harms (CAR-T T-cell malignancy boxed warning) shared with CD19 products: score in this context or import?",
   "Efficacy index 4 (ide-cel response by tumour BCMA level): a patient-selection prediction scored on a phase 1 subgroup of a secondary end point (ORR; primary was safety) with endpoint_role null. Should such patient-level selection entries require endpoint_role poc_gate, or are they exempt from the secondary-endpoint rule?",
   "Dating when the patient result (ASH 2017 abstract) is public before the model's first publication (Friedman 2018) but the model data were filed pre-trial: may the opening untested entry be dated earlier than its publication to keep the strip ordered?",
-  "Track openers: model_first_use_year is set per model_id, but a track is model_id x drug x route. When a later member drug enters an existing system (ide-cel in the 2013 CAR-T xenograft), does its track open at the system's first use or at the drug's own first use?"
+  "Track openers: model_first_use_year is set per model_id, but a track is model_id x drug x route. When a later member drug enters an existing system (ide-cel in the 2013 CAR-T xenograft), does its track open at the system's first use or at the drug's own first use?",
+  "Cilta-cel integration-site / IL-2-independent growth track (safety 8): the assays predicted minimal risk of oncogenic transformation from insertion; CAR+ T-cell lymphomas with the transgene in the malignant clone then occurred, and the examining source calls insertion's contribution unclear. Is that 'unsettled' (as drafted and confirmed here) or 'contra' because the harm the model was run to rule out occurred in CAR-bearing cells?",
+  "Safety 9-10 (cilta-cel-bcma-human-tissue-expression-survey): the brief admits non-animal systems but does not say whether a sponsor's literature survey of human tissue expression, with no experiment of its own and the surveyed papers unnamed, is a model system. Admitted here as ex_vivo human-tissue data with product_in_model false; if ruled out, both entries leave the cell. Also undecided: whether 'expected only on normal B cells' turns contra on a harm whose on-target cause is contested."
  ]
 }

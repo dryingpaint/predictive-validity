@@ -1,0 +1,199 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/psoriasis-hrh4-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMID 21614010 abstract carries the quote verbatim; epub 2011-05-26. No dosed-human pDC readout or toreforant phase 1 pharmacodynamic paper found in PubMed or Europe PMC; the eosinophil shape-change readout located is for sibling JNJ-39758979."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": null,
+   "note": "jrheum.org full text: quote present (H4R typeset with subscript). Its references 10-11 are sibling-compound papers, so product_in_model true is not shown; the 6 ng/mL level became public only in 2016."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Full text read: quote verbatim, sentence ends 'based on the mean Cmin values being above 6 ng/ml'; epub 2016-07-15. Mouse-derived target reached in RA patients; psoriasis-patient PK still unread."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in the abstract. Opener stands. That the toreforant trial cites this paper as rationale was not checkable (trial text paywalled). Abstract shows agonists lowering TNF-α and IFN-α: see rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, registry results posting included",
+   "note": "Quote verbatim (PMID 30124726). EU register 2015-000277-12 posted results 2017-02-18 (PASI 75: placebo 16.7%, 30 mg 20.7%, 60 mg 19.2%), before the August 2018 paper. Status contra stands; year becomes 2017.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: EU register 2015-000277-12 results first published 2017-02-18 (read on adjudication), before the 2018 paper. Contra on the primary endpoint stands; year 2017. Rule question 1 on nomination papers stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "'What the model is': no disease model relied on gives an empty list; checker step 4",
+   "note": "Quote verbatim, but nothing shows Ziarco relied on the pDC data; the drafter calls it an inference. If no psoriasis model was relied on for adriforant, this track should not exist (rule question 2).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: may a track open for a member drug on a system its sponsor is only inferred to have relied on? 'What the model is' does not say what evidence of reliance is needed. Opener stays untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, registry results posting included",
+   "note": "Registry values confirmed (−28.0 vs −37.4, p 0.8495). EU register 2015-003812-19 posted the same result 2018-01-06 (sponsor Novartis), three years before ClinicalTrials.gov. Contra stands if the track does; year becomes 2018.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: EU register 2015-003812-19 posted 2018-01-06 (read on adjudication; −28.0 vs −37.4, p 0.8495). Contra, year 2018, source now the EU record. Stands only if the track does (efficacy 3 rule question)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMC9309706 full text: quote verbatim in the abstract; JNJ-39758979 i.p. twice daily, BALB/c, 10 days. Opener stands. The model postdates both members' public patient results (2017, 2018)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote and the 'at least partially' sentence are verbatim in the discussion. Retrodiction is right; contra follows the primary-endpoint rule, and adriforant's 2018 null result was also not reproduced. Source's 'partial' reading: rule question 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2020,
+   "rule": "Retrodiction: for efficacy a model first public after a patient result on the same target is a retrodiction",
+   "note": "Quote verbatim. The judgement's premise is wrong: adriforant's psoriasis result was public 2018-01-06 (EU register), before the 2020 mouse paper, so this track is a retrodiction, not a prospective opener.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Retrodiction rule: patient result public 2018-01-06, before the 2020 mouse paper. Opener stays untested at 2020; its judgement and note no longer call the later entry prospective."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2020,
+   "rule": "Retrodiction rule plus evidence rule 6: a retrodiction that did not reproduce the earlier patient result is contra; pairing year is the later of the two sides",
+   "note": "Patient result predates the model (EU register 2018-01-06 vs 2020 paper). Should be retrodiction true, scored against the earlier result: contra, dated 2020 when both sides were public, not a prospective 2021 entry.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Retrodiction rule and rule 6: patient result (2018) predates the model (2020); mice improved, patients did not, so not reproduced. Contra, retrodiction true, year 2020."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": null,
+   "note": "PMID 28820006 abstract carries the quote verbatim; epub 2017-08-18. Public after toreforant's own patient safety results (RA paper July 2016, psoriasis EU register February 2017), so the track is a retrodiction."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6 (dating); safety: this disease's own patients set the status; dose and safety retrodiction rule",
+   "note": "Quote verbatim. Psoriasis kidney data are public in EU register 2015-000277-12 (2017-02-18): blood creatinine increased in 1 of 30 on 30 mg, no renal serious events. Year 2017; 'not read' no longer holds; status per rule question 4.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: rat kidney injury at top dose only, no stated margin; patients one creatinine rise in 30, no renal serious event: untested, contra or retro partial? Rule 6 decides the year: 2017 (register 2017-02-18, read)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMC9309706 full text: quote verbatim in results; Experiment 5 is wild-type against H4R−/− mice on imiquimod. Epub 2020-12-09, so year 2020 stands. Opener untested, class level, own system apart from the antagonist-dosed mice."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote and the 'at least partially' sentence verbatim in the discussion. Model public 2020-12-09, after toreforant's August 2018 paper: retrodiction, contra, not same. EU register refused again, so 2017-02-18 and 2018-01-06 stay unopened by me."
+  }
+ ],
+ "missing": [
+  "EU Clinical Trials Register results for the toreforant psoriasis trial, EudraCT 2015-000277-12, first version published 2017-02-18 (https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-000277-12/results): primary endpoint and adverse-event tables, including blood creatinine increased 1/30 at 30 mg. It predates the 2018 paper and gives registry_date for the toreforant entries.",
+  "EU Clinical Trials Register results for the adriforant psoriasis trial, EudraCT 2015-003812-19, first version published 2018-01-06, sponsor Novartis (https://www.clinicaltrialsregister.eu/ctr-search/trial/2015-003812-19/results): same primary result as ClinicalTrials.gov, three years earlier. This is the pre-2021 disclosure the drafter left unchecked.",
+  "H4R knockout mice in the imiquimod model (Rossbach 2020, doi:10.2340/00015555-3674, Experiment 5: 'H4R−/− mice had a lower total skin score starting from day 5 compared with wild-type mice'). A system tied to no drug; it has no track or mention in the draft.",
+  "Imiquimod mice given the H4R agonist 4-methylhistamine improved (Kim 2016, doi:10.1111/sji.12420, as the draft cites; not opened by me). The draft sets it aside as an agonist study; it is the only psoriasis animal result public before either trial read out (rule question 5).",
+  "Pointer only, not opened: Th17 cells from psoriasis patients carrying a functional H4R (Mommert et al., Am J Pathol 2012), a second patient-cell system for this target that predates the trials.",
+  "Not found by either side: a toreforant phase 1 pharmacodynamic readout, any adriforant toxicology or dose rationale, and psoriasis-patient PK for toreforant. The trial paper beyond the abstract (J Drugs Dermatol 2018;17:873) was not readable."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A target-nomination paper whose own data point both ways (in patient pDC, H4R agonists lowered TNF-α and IFN-α but drove migration) and that tested no antagonist: is its 'promising therapeutic target' sentence a prediction of benefit that a failed trial contradicts (contra), or no checkable prediction (untested, no_prediction)?",
+  "May a track be opened for a member drug on a model system when reliance by that drug's sponsor is the drafter's inference only (adriforant on the patient pDC system)? The brief separates 'no model relied on' (empty) from 'untested' but does not say what evidence of reliance is needed per drug.",
+  "A retrodiction whose own source calls the agreement partial (mice improved; the trial was numerically above placebo but missed its predefined bar): retro with source_calls_it partial, or contra because the primary endpoint failed? The retrodiction rule and the efficacy primary-endpoint rule give different answers.",
+  "Safety retrodiction with no stated margin: rats showed kidney tubular injury only at the top dose (100 mg/kg/day), the paper became public after the drug's patient safety data, and psoriasis patients showed one creatinine-increased event in 30 and no renal serious events. Is that untested (no margin, so no prediction at human exposure), contra (predicted harm absent) or retro partial (creatinine signal)?",
+  "Does a model run with the opposite pharmacology (an agonist improving imiquimod mice, public before the trials) get a track for an antagonist class, as a prediction that antagonists would not help?",
+  "Does a results posting on the EU Clinical Trials Register count as the 'registry results posting' for year and registry_date when it precedes ClinicalTrials.gov? Assumed yes here; three corrections rest on it."
+ ]
+}

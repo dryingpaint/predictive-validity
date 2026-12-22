@@ -110,6 +110,13 @@ MAP = {
     "MONDO:0005298": ("none", [], "a risk factor in the WHO estimates (low bone mineral density), not a cause"),
     "MONDO:0009179": ("none", [], "only the Skin diseases aggregate"),
     "MONDO:0015924": ("none", [], "inside Other circulatory diseases"),
+    "MONDO:0019173": ("exact", [320], ""),
+    "MONDO:0001577": ("none", [], "inside Lower respiratory infections, which covers every pathogen"),
+    "MONDO:0005812": ("none", [], "inside Lower respiratory infections, which covers every pathogen"),
+    "MONDO:0005984": ("none", [], "only the Skin diseases aggregate"),
+    "MONDO:0009688": ("none", [], "inside Other neurological conditions"),
+    "MONDO:0011849": ("none", [], "inside Other musculoskeletal disorders"),
+    "MONDO:0100338": ("none", [], "inside Other urinary diseases"),
 }
 
 

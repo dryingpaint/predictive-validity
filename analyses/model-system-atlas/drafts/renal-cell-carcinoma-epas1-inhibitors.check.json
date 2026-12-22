@@ -1,0 +1,393 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/renal-cell-carcinoma-epas1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wallace 2016 abstract read (Crossref). AACR 2015 abstract text read: it names only anti-cancer activity in mouse models, no PD readout, so the xenograft PD was first public Sept 2016."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Courtney 2020 full text read (PMC7024660). Stands as the first patient tumour-gene measurement; a 2016 retro entry is missing if Wallace's PD (Sept 2016) post-dates patient EPO (ASCO May 2016). Epub 2019 not verified."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2016,
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement and efficacy a model result first public after a patient result for the same target is a retrodiction, scored retro when it reproduced it",
+   "note": "ASCO 2016 abstract 2506 read: EPO fell in 15/16 patients at >=800 mg, public May 2016, before Chen 2016 (online 2016-09-05). The mouse EPO fall reproduces it, as the drafter's own judgement anticipated.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "House rule: an untested opener stays untested at its own year. The retrodiction the checker found (mouse EPO, Chen Sept 2016, after patient EPO at ASCO May 2016; both read) is appended as engagement 9, retro, 2016."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read. Tumour HIF-2 dissociation had no patient result before 2019, so a fresh prospective entry after the 2016 retrodiction. Epub 2019 not verified (Crossref gives only the issue date 2020-02-14)."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in the bundle text of the FDA review (Study PD008MK6482)."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest date the comparison was public (congress abstract counts)",
+   "note": "Status stands; year is late. ASCO 2018 abstract 2508 (2018-05-20) states PT2977 inhibited HIF-2 target genes in tumor cells and regressed xenografts, and reports dose-dependent EPO falls in patients.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "DRAFTER rule 6: ASCO 2018 abstract 2508 (read) is the earliest public statement of PT2977 target-gene inhibition and xenograft regression. Retro stands; draft year set to 2018. It says 'in tumor cells', not xenograft tumours."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in the bundle. The dog toxicology study is not the system the class relied on for engagement; see entry 8."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2021,
+   "rule": "CHECKER_BRIEF step 4 (model is the system the class relied on for that question); DRAFTER_BRIEF rule 5 untested_reason no_prediction",
+   "note": "FDA reads the dog EPO rise as not drug-related (controls rose too): the assay gave no readable result, so no prediction to contradict. A toxicology by-product, not the engagement model. Patient belzutifan EPO was public 2018, not 2020.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: a readout inside a toxicology study that the regulator calls not drug-related (dog EPO rose in controls too): failed retrodiction (contra) or no prediction (untested)? Drafter's contra kept; 2021 stands, the model side's first public date."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Quote verified on the PMC page. But ASCO 2016 abstract says 'Targeted Cmin of 280 ng/mL was exceeded in 15/16 pts'; its origin is unstated and Wallace 2016 full text was blocked. If xenograft-derived, this is same, 2016.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "DRAFTER dose rule: a target scores only on the track of the model system that stated it; a sponsor trough is not one. ASCO 2016 abstract (read) gives no origin for the 280 ng/mL Cmin; Wallace full text blocked."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bundle read: xenograft PK/PD study PD009MK6482 states no target exposure; RP2D set on human exposure plateau and EPO. Xu 2019 full text not read by me either."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wallace 2016 abstract read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both congress abstracts read, not only titles. AACR 2015 (issued 2015-08-01): 'potent anti-cancer activity in mouse models of ccRCC'. ASCO 2016 (2016-05-20): 1 CR, 1 PR, 24 SD among 26 patients. Prospective, year 2016 holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chen 2016 full text read (PMC5340502)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chen 2016 online 2016-09-05 (Crossref), after ASCO 2016 responses (abstract read). Retrodiction holds; 'PT2384' is the source's typo."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in the bundle. The review also gives a ccRCC patient-derived xenograft (CTG-0824, -89%), a second system folded into this model_id."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest date the comparison was public (congress abstract counts)",
+   "note": "Status stands; year is late. ASCO 2018 abstract 2508 (2018-05-20) already states PT2977 'induced regression in mouse xenograft models', a year before Xu 2019 (online 2019-06-24, not 07-08).",
+   "adjudicated_status": "retro",
+   "adjudication_note": "DRAFTER rule 6: ASCO 2018 abstract 2508 (read, 2018-05-20) states PT2977 'induced regression in mouse xenograft models', after PT2385 patient responses (2016). Retro stands; draft year set to 2018."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest date the comparison was public (congress abstract counts)",
+   "note": "Status stands; year is late. ASCO 2018 abstract: of 6 ccRCC patients at 120-160 mg, one PR and 4 SD. The RCC cohort was at ESMO 2019 (doi:10.1093/annonc/mdz249.010, text not read) before ASCO GU 2020 (ORR 24%, read).",
+   "adjudicated_status": "same",
+   "adjudication_note": "DRAFTER rule 6: the trial's first patient responses were public in ASCO 2018 abstract 2508 (read): one PR and 4 SD of 6 ccRCC patients. Same stands, not a retrodiction against a same-dated result; draft year set to 2018."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PubMed abstract read: dual primary PFS and OS; 18-month PFS 24.0% vs 8.3%, P=0.002; OS not met. ClinicalTrials.gov: NCT04195750 results first posted 2025-04-29. ESMO 2023 title only."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wallace 2016 abstract read; species not checked (full text blocked). The AACR 2015 abstract does not mention cardiovascular data."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "The flagged quote is verbatim on the PMC5946714 page (Discussion). ASCO 2016 abstract lists no hypertension but does not state its absence, so 2017 holds; the 2017-12 online date itself was not verified."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chen 2016 full text read."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Drafter's assumption checked: ASCO 2016 abstract (May 2016) lists anaemia as the most common adverse event (14 of 43; grade >=3 in 3), before Chen 2016 (Sept 2016). Retrodiction holds if PT2399 mice count as PT2385's track."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in the bundle."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bundle read; review sets animal and clinic anaemia side by side. Patient anaemia was public from ASCO 2018. Choueiri 2021 Table 2 gives hypoxia 31% all-grade (17/55), not 29%; grade 3 16% is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Cho 2016 author manuscript read (PMC5499381); online 2016-09-05 (Crossref, PubMed). PT2399 spared UMRC-2 and 769-P tumours. No patient result on who responds existed in 2016 (ASCO 2016 abstract read), so an untested opener, not a retrodiction.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Courtney 2020 read (PMC7024660): quote is a clause; cited ref 17 is Cho 2016; epub 2019-11-14 (PubMed). One patient, authors ask for further studies: untested, unsettled. strengthens only satisfies the consecutive-status rule; nothing was strengthened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hodson 2016 full text read (PMC4771794); quote is in its key points. Epub 2015-10-06. Names no antagonist and no patient harm; basal ventilation in normoxia was unaffected.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF safety: a model never run under the conditions of the trial's patients made no prediction for it (untested); status table: same needs a comparison showing agreement; rule 5 not_measured",
+   "note": "Quote verbatim on the PMC5946714 page; ref 19 is Hodson. Next sentence offers a lung-vessel alternative. Knockouts changed only responses under hypoxia; no trial measured that. ASCO 2016 abstract 2506 read: no hypoxia listed, so 2017 holds.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "DRAFTER safety rule and rule 5 (not_measured): the knockout changed only breathing responses under hypoxia, which no trial measured; Courtney 2018 calls the link possible beside an alternative. No comparison shows agreement. Year 2017 stands."
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2020,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (earliest public date, congress abstract counts); status as for safety 8, with untested_reason not_measured",
+   "note": "FDA quote found in the bundle (review prints 15.5%); it cites no mouse study and says 'may'. ASCO GU 2020 abstract 611 read: grade 3 hypoxia 15% in the 55-patient cohort, so 2020 whatever the status. ESMO 2019 text unavailable.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "As safety 8: FDA names the carotid body, cites no model study, and no trial measured hypoxic ventilatory response (not_measured). Rule 6: ASCO GU 2020 abstract 611 (read) reports grade 3 hypoxia 15%; draft year set to 2020."
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Cheng 2020 full text read (PMC7190921). Online 2020-03-23, Crossref record created 2020-01-30; no preprint in Europe PMC. No trial measured hypoxic ventilatory response, so not_measured fits.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Retrodiction by date: PT2385 patient hypoxia public 2017-12-19. Cheng refs 15 (Courtney 2018, kidney cancer) and 17 (glioblastoma abstract, read: grade 3+ hypoxia in 2) cited; ref 15 alone carries it. Mice unchanged in air, saturation unmeasured: partial is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Appended at adjudication. Chen 2016 full text and ASCO 2016 abstract 2506 read; mouse EPO fall (Sept 2016) follows patient EPO fall (May 2016), so retro. Courtney 2018 quote came through a page fetch.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Appended at adjudication (missing item 1). Wallace 2016, AACR 2015 and ASCO 2016 abstracts read: xenograft pharmacodynamics first public Sept 2016, after patient EPO (May 2016), so retro. Courtney 2018 quote came through a page fetch.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended at adjudication (missing item 5). Lancet abstract read: dual primary, PFS met (HR 0.70, p<0.0001), overall survival not (p=0.061). NCT04586231 has no results posted. The October 2025 announcement was not opened.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended at adjudication (missing item 9). Smith 2006 abstract read (PubMed); Courtney 2018 reference 20 confirmed through a page fetch. No trial measured the readout: untested, not_measured.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "ASCO 2018 abstract 2508 (doi:10.1200/JCO.2018.36.15_suppl.2508): first public belzutifan patient data (EPO falls, anaemia 35%, 1 PR + 4 SD of 6 ccRCC) and first public statement of its xenograft activity; the draft does not cite it.",
+  "ESMO 2019 abstract, PT2977 phase I/II in advanced RCC (doi:10.1093/annonc/mdz249.010, 2019-10-01): the ccRCC cohort before ASCO GU 2020; text not read.",
+  "Hypoxia model with no track: PT2385 in mice blunted hypoxic ventilatory control (J Clin Invest, doi:10.1172/jci133194, 2020-03-23; title seen only), a model for the hypoxia harm the toxicology missed.",
+  "Combination trials of member drugs, none scored: PT2385 + nivolumab expansion cohort (ASCO GU 2019, doi:10.1200/JCO.2019.37.7_suppl.558); belzutifan + cabozantinib phase 2 (NCT03634540); phase 3 LITESPARK-011 (NCT04586231, + lenvatinib vs cabozantinib), LITESPARK-012 (NCT04736706) and LITESPARK-022 (NCT05239728, adjuvant + pembrolizumab). ClinicalTrials.gov shows no results posted for the three phase 3 trials; press releases were not searched (no search tool available to me). [Adjudicator: LITESPARK-011 is now efficacy 11; the other combination trials remain unscored.]",
+  "Cho 2016 (Nature, doi:10.1038/nature19795, companion to Chen 2016; not opened): PT2399 in VHL-null ccRCC cell-line xenografts with sensitive and insensitive lines.",
+  "PT2385 dose: the 'Targeted Cmin of 280 ng/mL' in the ASCO 2016 abstract and the preclinical toxicology behind the 100 mg starting dose (Courtney 2018, 'data not shown') have no entry.",
+  "Models check: ASCO GU 2020 abstract 611 (doi:10.1200/JCO.2020.38.6_suppl.611, 2020-02-19; read) is the earliest source read for hypoxia in the belzutifan kidney cancer cohort (grade 3 in 15%); the draft dates that hypoxia 2021 from the FDA review. ASCO 2018 abstract 2508 (read) lists no hypoxia."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement retrodiction by readout: patient EPO suppression was public (May 2016) before either mouse paper. Does a different readout of the same model with no earlier patient counterpart (tumour HIF-2 dissociation, tumour target-gene mRNA) score same as a fresh prospective entry, or is the whole track retro?",
+  "Does a congress abstract that states a model result in one qualitative sentence ('potent anti-cancer activity in mouse models', 'induced regression in mouse xenograft models') set the model's first public date, or only a source that shows the data?",
+  "When one abstract (ASCO 2018) first makes public both a drug's model result and that drug's own patient result, and the model is already a retrodiction against a sibling drug, can that same-dated patient result be the 'first prospective prediction afterwards'?",
+  "Safety retrodiction on a track whose animals got a non-member tool compound (PT2399): is the track's member drug (PT2385) 'the same drug' whose earlier patient result makes the model a retrodiction?",
+  "A readout taken inside a toxicology study that the regulator judged uninterpretable (dog EPO rose in controls too): a failed retrodiction (contra) or no prediction (untested)?",
+  "A pre-set human exposure target whose derivation the source does not state (PT2385 'Targeted Cmin of 280 ng/mL'): a dose target of the model, or not scorable until a model source states it?",
+  "A retrodiction that reproduced the on-target harm (anaemia) but showed nothing for a second harm (hypoxia) although respiratory function was measured in the species, on day 1 only: retro with partial, or contra?",
+  "Models check, safety 8, 9 and 11: a target-knockout or dosed-mouse study shows a blunted ventilatory response under sustained hypoxia with normal breathing in air; patients show low oxygen on pulse oximetry in unstated circumstances, and the trial paper calls the link possible beside an alternative. Is that same (direction, source_calls_it unresolved) or untested (not_measured) on a prospective track? The checker proposed untested for 8 and 9 but left 11 retro, because a retrodiction can only be retro or contra and its source states the comparison.",
+  "Models check, safety 9: can a class-level knockout track take a second entry from a regulator review that names the organ (carotid body) but cites no model study, as a pairing made by the drafter?",
+  "Models check, efficacy 10: two untested entries in a row must carry strengthens: true, though an inconclusive one-patient observation strengthens nothing. Should consecutive untested entries be exempt?"
+ ],
+ "lint_after_models": []
+}

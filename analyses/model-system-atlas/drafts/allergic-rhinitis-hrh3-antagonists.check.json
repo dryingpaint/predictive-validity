@@ -1,0 +1,226 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/allergic-rhinitis-hrh3-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 20561786 abstract holds the quote; epub 2010-05-16. Logan 2012 full text confirms JNJ-39220675 itself occupied about 90% of H3 in rats. No human occupancy found; untested stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF, What the model is: for engagement a model result first public after a patient result for the same target, from a member drug or any other drug, is a retrodiction; post-dating alone makes it one.",
+   "note": "Quote in PMC3456925 (epub 2012-05-22). The paper post-dates human H3 PET occupancy (Ashworth 2010), which it cites and says it corroborates, so retrodiction should be true. Status left to the rule question.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: an engagement model result public after a human result for the same target, from any drug, is a retrodiction; it reproduced Ashworth 2010's human H3 occupancy, so retro. That rule names non-member drugs outright."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text gives the target outright: 90% occupancy at 1 to 1.3 ng/cc, wake effects only above 80% occupancy. No human plasma level for the 10 mg dose found (registry record has none); untested stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote, 2.3 nM projection, 14 ng/mL and 10 x Ki all in PMC4094756; their source is the 2009 Investigator's Brochure (ref 20), unpublished. Ten times Ki is the sponsor's in-vitro target, so untested is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 10582118 abstract holds the quote and 'THIO administered alone were inactive'. NCT00804687 first posted 2008-12-09. No public cat data for JNJ-39220675 found; opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in PMID 23791513 abstract (epub 2013-06-20). Registry primary is acoustic rhinometry MCA AUC, P = 0.0602, results posted 2013-08-30. Primary missed as the cat's monotherapy result implies. No earlier abstract found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PMID 10582118 abstract. NCT01033396 first posted 2009-12-16. Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2013,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date, congress abstract included; CHECKER_BRIEF step 3, a year later than the earliest public date.",
+   "note": "Quote and Criteria 1/2 results in PMC4094756; authors call it a failure, so contra stands. Results were public at the CSACI meeting, 3-6 October 2013 (doi:10.1186/1710-1492-10-S1-A68): year 2013, not 2014.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Efficacy rule: a combination is scored on its primary, as the authors call it, a failure. Status contra stands; rule 6 dates it 2013, the CSACI abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in PMID 23791513 abstract; trial started 2008-11. No natural-season trial of JNJ-39220675 found. The chamber's double role as model and patient side is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMC4094756 discussion; trial started 2010-01, no registry results. No field trial of PF-03654764 found. Same double-role question as entry 5."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2013,
+   "rule": "DRAFTER_BRIEF safety: did the model's stated prediction hold; evidence rule 6, a pairing is dated at the later of its two sides.",
+   "note": "Opener quote is in the abstract, but the judgement is wrong: Logan 2012 full text says Letavic 2010 found JNJ-39220675 increased wake duration in rats. Patients had insomnia 9/52 vs 0/51 (registry). Track should end same, 2013.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Track rule: one system per model_id. The rat wake result is the rat-sleep-wake-eeg track, scored there (same, 2013). This toxicology track has no public data: untested, unpublished (rule 5)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PMID 21928839 abstract (epub 2011-10-07). Full text not seen, so which margins are meant is unknown. Opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2013,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date, congress abstract included.",
+   "note": "Quote and Table 5 figures (treatment-related events 11/15, severe 6/15, placebo 0) in PMC4094756. Adverse events were reported at CSACI, October 2013: year 2013. Contra kept at low confidence; model side is one abstract sentence.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Safety rule: a statement of tolerability is a scored prediction; patients dosed to target had clinically significant adverse events. Contra stands; rule 6 dates it 2013, the CSACI abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PMID 22196768 abstract (epub 2011-12-22); congestion -0.7, rhinometry unchanged. PubMed and web search found no H3-antagonist patient result public earlier, so not a retrodiction. Opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF step 3: contra where the trial source attributes the result to conditions the model never tested is untested; DRAFTER_BRIEF: a model never run under the trial's regimen made no prediction for it.",
+   "note": "Quote in PMC4094756. North attributes the difference to a distinct molecule, 30 against 10 x Ki, and dosing before a bolus challenge against after 2 h of symptoms. Proposed untested (unsettled). Year 2013 (CSACI A68) holds.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "CHECKER_BRIEF step 3: North attributes the difference to conditions the challenge never tested (dosing after symptoms, lower Ki multiple). The partner drug is not the attributed condition, so the combination exception does not apply. Untested, unsettled."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PMID 20561786 abstract (epub 2010-05-16), which does not name the wake result; that is in Logan 2012 full text (PMC3456925), citing Letavic 2010. No patient result public by 2010; untested stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PMID 23791513 abstract (epub 2013-06-20). Rat wake increase and the 80% occupancy sentence found in PMC3456925. Rat data precede any patient result, so same, not retro. Rests on the open safety-prediction rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PMID 22196768 abstract, which reports no adverse events. North 2014 says Stokes saw more adverse events on PF-03654746. No PF-03654764 patient result public in 2011; opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in PMC4094756 discussion; insomnia 10/48, 5/15, 0/15 in Table 6. CSACI A68 (October 2013) reported raised adverse events, so 2013 holds. Stokes named insomnia, hallucination, jitteriness; the note's nausea and headache match is not stated.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Rat sleep-wake (EEG) model for JNJ-39220675: Letavic 2010 (doi:10.1016/j.bmcl.2010.05.041), as reported in Logan 2012 full text (PMC3456925): 'significantly increasing wake duration following s.c. administration in rats', wake-promoting only above 80% occupancy. Patient side: insomnia 17.3% vs 0 (Barchuk 2013; NCT00804687 results). No safety track scores it.",
+  "Earlier public date for the PF-03654764 trial: North et al., CSACI Annual Scientific Meeting 3-6 October 2013, abstract A68 (doi:10.1186/1710-1492-10-S1-A68, PMC4126061; printed 2014-03-03). It reports the missed superiority test and the raised adverse events.",
+  "Nasal allergen challenge as a human challenge model run with the sibling PF-03654746 plus fexofenadine (Stokes 2012, doi:10.1016/j.jaci.2011.11.026, epub 2011-12-22): congestion score fell. North 2014 sets it beside the PF-03654764 chamber result, which did not reproduce it. The draft set it aside as a non-member; the brief allows a sibling drug in the model (product_in_model false).",
+  "Cat model with a second sibling: McLeod 2003 (doi:10.1124/jpet.103.049254), SCH 79687 plus loratadine cut congestion 47% against 42% for phenylpropanolamine. This is the stated prediction of parity with a sympathomimetic that efficacy entry 4 is scored against; the draft names it only in a confidence note."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement entry 2: a baboon occupancy study of a member drug post-dates human PET occupancy of the same target by a non-member antagonist (GSK189254, Ashworth 2010). The retrodiction rule makes it a retrodiction scored against that human result (retro); the member rule says only member drugs score and no member has human occupancy (untested). Which governs?",
+  "Efficacy entries 2, 4, 5, 6: can an environmental exposure chamber trial be both a human_challenge model track and the patient result that scores the cat track? If chamber results are model results, the two scored cat entries become untested (unsettled).",
+  "Efficacy entry 4: the cat predicted decongestion on a par with a sympathomimetic (47% vs 42%), and the trial's primary was superiority over pseudoephedrine plus fexofenadine by 0.15 points; congestion scores were 1.58 vs 1.51. Does a missed superiority test over an active comparator contradict a model that predicted parity, or is it untested?",
+  "Safety entry 1: is an on-target effect the animal showed and the paper reported as wanted pharmacology (longer wake time in rats) a safety prediction when patients report it as an adverse event (insomnia)? If yes the track is same; if no it stays untested.",
+  "Safety entry 3: a general statement that a compound 'exceeded conservative safety margins', with no harm or study named, is scored as a safety prediction and contradicted by on-target central adverse events. Should an unnamed margin count, or is that no_prediction until the margin's basis is read?"
+ ],
+ "could_not_verify": [
+  "Full texts of Letavic 2010, Wager 2011, Barchuk 2013 and McLeod 1999 (paywalled; abstracts read through PubMed). The rat wake result for JNJ-39220675 is taken from Logan 2012's account of Letavic 2010.",
+  "Whether an earlier congress abstract of the JNJ-39220675 chamber trial exists (one web search found none; Europe PMC and Crossref were unavailable).",
+  "Whether any human occupancy or plasma data for either member drug are public (none found; not searched exhaustively)."
+ ]
+}

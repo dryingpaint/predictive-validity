@@ -1,0 +1,267 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/plasma-cell-myeloma-dna-alkylating-agent.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chauhan 2013 full text (PMC4098702): quote verbatim. FDA review mentions γ-H2AX only in nonclinical pharmacology; no patient DNA-damage readout found. untested/not_measured holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Hu 2010 abstract. Laubach 2019 full text: marrow hypoxia 'not systematically assessed', though the 2013 ASCO abstract listed it as an objective. untested/not_measured holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review PDF fetched (not in bundle): quote verbatim; no starting-dose derivation or margin for the 40 mg dose found by text search. no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (Fig. 5 legend). Paper states no human dose, exposure or regimen target; 'well tolerated' names no exposure. untested/no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "note": "Hu 2010 and Hu 2013 full texts refused (403, three hosts); abstracts state no dose or margin. A mouse dose or margin statement in full text could not be ruled out.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Unverified stands: Hu 2010 and Hu 2013 full texts refused again (publisher 403, not in PMC). Abstracts state no dose or margin, so untested/no_prediction (rule 5) is kept at low confidence."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim in Chauhan 2013 full text; FDA review describes the same MM.1S study (2 mg/kg twice weekly for 3 weeks)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; the paper opens with 'melphalan prolongs survival in multiple myeloma (MM) patients' and runs melphalan in the mice. Retrodiction by dating, reproduced: retro."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2014,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included",
+   "note": "Quote verbatim in abstract; status same holds. O-12-M1 responses with dexamethasone were public at ASH 2014 (doi 10.1182/blood.v124.21.2123.2123: PRs at 40 and 55 mg); phase 2 ORR 48% at ASH 2015 (blood.v126.23.3029.3029).",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status same undisputed. Rule 6 (dating): ASH 2014 abstract read via Crossref (4 of 16 evaluable with PR or better); draft year, source and quote moved to it. Phase 1 versus phase 2 dating rule question stays open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim. FDA review text has no mention of patient-derived or CD138 cells, so model_filed null is fair."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; retro by dating holds. comparison_stated should be false: the paper never sets these patient cells beside a patient result, and melphalan was not run on them."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2014,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included",
+   "note": "Quote verbatim in abstract; status same holds. Same trial, so same dating: responses in patients refractory to IMiDs and PIs were public at ASH 2014; alkylator-refractory ORR 62% at ASH 2015.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status same undisputed. Rule 6 (dating): ASH 2014 abstract reports responses in patients refractory to IMiDs and PIs; draft year, source and quote moved to it. Same open dating rule question as efficacy 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim in Hu 2010 abstract (PMID 20530289, online June 2010)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Retro rests on dating alone; mice were not given melphalan and no patient source is paired. Allowed by the retrodiction rule as written; see rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Laubach quote verbatim (epub 2 Oct 2018). ASCO 2013 abstract 8602 confirmed in Crossref (May 2013): 2 PR of 9 evaluable. same in 2013 holds; final 12.9% sits between the Simon bounds (rule question)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim in FDA review; haematologic toxicity at all rat doses and after each dog dose confirmed in the same passage."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both quotes verbatim in the FDA review; marrow suppression in rats and dogs matches patient cytopenias. Scored same on run date before patients; studies first public 2021 (rule question on retrodiction)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener. 'Well tolerated' sentence verbatim in Chauhan 2013 discussion; no body weights or blood counts reported."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2014,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included",
+   "note": "Quote verbatim in abstract; contra holds under the well-tolerated rule. Severe cytopenias were public at ASH 2014: DLTs of prolonged thrombocytopenia and neutropenia at 55 mg, grade 3-4 events in 73%. Trial cycles were 21 days, not 28.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Contra holds (well-tolerated rule). Rule 6: ASH 2014 abstract reports dose-limiting thrombocytopenia and neutropenia at 55 mg; draft year, source and quote moved to it. Regimen rule question (twice weekly versus once per cycle) stays open."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "note": "Abstracts of Hu 2010 and Hu 2013 name no harm and no tolerability claim; full texts refused. A 'well tolerated' sentence there would make this contra (skin toxicity 71%, mucositis DLT, per Laubach).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Unverified stands: full texts refused again. Abstracts name no harm or tolerability claim, so untested/no_prediction (rule 5) is kept; a 'well tolerated' sentence in full text would make it contra."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener. Quote verbatim in Chesi 2012 abstract (epub 26 Mar 2012); full text withheld by PMC. That the mice got TH-302 is stated by a 2012 review (PMC3484859): the model 'has been used to evaluate the drug response of' TH-302.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; retro by dating holds, the paper scores mice against known clinical activity. An alkylator in the 13-drug set is still unconfirmed: only a 2026 review table (PMC13778744) lists melphalan for this model.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Laubach quote verbatim (PMC6335171); Chesi 2012 is in its reference list. Mouse public 2012, first patient responses ASCO 2013, so prospective; same/partial as the 5T33MM entry, with the same open Simon-bounds rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2024,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, preprint included",
+   "note": "Quote verbatim in Acs 2025 (PMC12729255, 23 Dec 2025). Same work was a medRxiv preprint on 2 Dec 2024 (doi 10.1101/2024.12.02.24318289) with the ex-vivo result; year and model_first_use_year 2024. untested opener holds.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Untested opener holds. Rule 6 (dating): medRxiv preprint of 2 Dec 2024 confirmed through the bioRxiv API with the ex-vivo result; draft year and model_first_use_year set to 2024, source to the preprint."
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2024,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, preprint included",
+   "note": "Quote verbatim; full text gives del(17p) PFS 7.1 vs 2.9 months, HR 0.45. Ex-vivo data follow melflufen's patient results, so retro holds, patient level fits. Preprint of 2 Dec 2024 carries the same comparison: year 2024.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retro holds by dating (OCEAN public 2021-22). Rule 6: the preprint of 2 Dec 2024 carries the same del(17p) comparison; draft year and model_first_use_year 2024, source the preprint."
+  }
+ ],
+ "missing": [
+  "Vk*MYC transgenic mouse (Chesi 2012, Blood 120:376, doi 10.1182/blood-2012-02-412783, epub Mar 2012): validated against clinical activity (PPV 67%, NPV 86%) and predicts hypoxia-activated prodrugs work in relapsed myeloma; the ASCO 2013 evofosfamide abstract and Laubach 2019 (ref 22) cite it as rationale. No track in the draft. Abstract only read; full text (PMC3398763) refused.",
+  "Earlier public patient results the draft did not use: melflufen O-12-M1 at ASH 2014 (doi 10.1182/blood.v124.21.2123.2123) and ASH 2015 (doi 10.1182/blood.v126.23.3029.3029); evofosfamide at ASCO 2013 (doi 10.1200/jco.2013.31.15_suppl.8602, confirms the draft's 2013) and ASH 2013 (doi 10.1182/blood.v122.21.1948.1948).",
+  "5T33MMvv mice given TH-302 with bortezomib (Hu 2013, doi 10.1158/1535-7163.MCT-13-0123: prolonged survival) against Laubach arm B (3 of 28 PR or better): mentioned only in a judgement; it could be its own entry with combination_with bortezomib.",
+  "FDA review caveat on the MM.1S xenograft, not in the draft: activity 'may be confounded by the high esterase activity in rodent plasma'. The review also describes a neuroblastoma xenograft (another disease).",
+  "Evofosfamide's own rat and dog toxicology (Threshold; first-in-human in solid tumours) was not located by the drafter or by me, so evofosfamide has no toxicology track for dose or safety."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Phase 1/2 single-arm trial: is the efficacy year the first congress report of responses from the phase 1 part (melflufen 2014; the draft already dates evofosfamide this way at 2013) or the first report of the phase 2 primary response rate (melflufen 2015)?",
+  "A single-arm trial with a Simon two-stage bar set in advance (pursue at ≥25%, stop at ≤5%) that lands between the bounds (evofosfamide 12.9%, authors: 'modest' efficacy): the rules cover only 'no success bar set in advance'. same/partial or contra?",
+  "Toxicology run before patients were dosed but first public after the drug's own patient result (melflufen rat and dog studies, public with the 2021 FDA review; cytopenias public 2014): prospective by run date, or a retrodiction by first-public date?",
+  "A xenograft 'well tolerated' statement on a twice-weekly, 2 to 3 week schedule against a once-per-cycle clinical regimen: scored safety prediction (contra, as drafted) or untested under the regimen rule?",
+  "A retrodiction by dating where the model never ran the earlier drug (5T33MM with TH-302 only; patient CD138 cells with melflufen only): does 'reproduced the human data' need the known drug in the model, or does activity of the new drug suffice for retro?"
+ ]
+}

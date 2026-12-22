@@ -1,0 +1,156 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/major-depressive-disorder-oprd1-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (no_prediction: a readout with no human counterpart)",
+   "note": "PMID 21444630 abstract has the quote verbatim. Richards 2016 confirms no PET ligand exists and used EEG as surrogate. Rat hippocampal BDNF rose; plasma BDNF null in rats and patients (see rule question)."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dose table row 1; checker rule on a ceiling no model source stated before the trial",
+   "note": "Quote verbatim in PMC5103283. The 15 ng/ml cap is attributed to preclinical plus Phase 1 jointly. Hudzik 2011 full text not readable (403); its effective doses are public in mg/kg only, so no_prediction may fit better than unpublished."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (opener at model_first_use_year)",
+   "note": "PMID 10835636, Nat Genet 2000; quote is the closing clause of the abstract's sentence, verbatim."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy: primary endpoint; evidence rule 6 (earliest registry posting)",
+   "note": "Registry: NCT01020799 results posted 2012-04-10, MADRS -11.78 vs -11.45; NCT00759395 posted 2012-11-08. Richards cites the knockout as rationale only, so paired. The 2012-04 date rests on the AZD7268 trial alone (rule question 1)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (track opens at its own drug's first use; proxy allowed)",
+   "note": "Quote verbatim in the Hudzik 2011 abstract (epub 28 Mar 2011). NCT00759395 start 2009-01 confirmed, so the 2009 proxy holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy: primary endpoint (two primaries, neither met); evidence rule 6",
+   "note": "Quote, 54% vs 33% and the 'Despite these promising preclinical results' sentence all verbatim. Registry 2012 gave means 14.2 vs 16.3 with no test; comparison was a pairing until 2016, so comparison_stated true does not hold at year 2012."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy: primary endpoint; evidence rule 3 (quote must support the status)",
+   "note": "Registry numbers confirmed (n 91/94/49). The quote is the trial's aim, not a result: replace with the sponsor synopsis sentence (see missing). Escitalopram also failed and 16.5% of the AZD7268 arm was PK-nonadherent: rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction by date: a model first public after a patient result on the same target, scored contra when it did not reproduce it",
+   "note": "Quote verbatim; epub 4 Jan 2016, after both 2012 registry postings. Confidence note is partly wrong: methods give 3 mg/kg orally for 7 days for the behavioural tests, a single ip dose only before the plus maze."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (opener, proxy allowed)",
+   "note": "Quote verbatim in Richards 2016. When and where the animal seizure finding was first public is not established: Hudzik 2011 and 2014 full texts are closed (403, no open copy); neither abstract mentions seizures."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "rule": "Dose and safety retrodiction: the same drug's own earlier patient result makes the model a retrodiction",
+   "note": "Quote verbatim. Patient safety (no seizures) was on the registry 2012-11-08. If the animal seizures were first public in Hudzik 2014 or Richards 2016, not Hudzik 2011, this is retro, not same. Could not read either full text."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (not_measured)",
+   "note": "Quote verbatim in PMID 24857840 abstract (epub 22 May 2014). Neither registry record nor Richards 2016 nor the AZD7268 synopsis reports an abuse or dependence measure."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (no_prediction: a readout with no human counterpart); retrodiction by date",
+   "note": "PMC5103283 full text: quote verbatim; hippocampal BDNF up, rat plasma flat, patient BDNF p = 0.42. Epub 2016-01-04. Registry 2012 posted no BDNF, so both sides first public together: not retro. Methods call patient samples serum.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 5 (unpublished); rule 6 (opener at model_first_use_year, proxy allowed)",
+   "note": "Hudzik 2011 PDF: quote and Irwin sentence verbatim; no blood pressure, heart rate or cardiovascular data. Registry: serious hypotension 1/13 vs 0/9, other 1/13 vs 2/9, dizziness 7/13 vs 3/9; trial start 2009-01. Hudzik 2014 full text unread.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "AstraZeneca Clinical Study Report Synopsis D1151C00005 (AZD7268, NCT01020799), dated 21 September 2010, https://filehosting.pharmacm.com/DownloadService.ashx?client=CTR_MED_6111&studyid=252&filename=CSR-D1151C00005.pdf (linked from https://www.astrazenecaclinicaltrials.com/study/D1151C00005/). A sponsor record the draft says does not exist. Gives a quotable result: 'No significant treatment effect was observed for the AZD7268 group compared to the placebo group or for the escitalopram group compared to the placebo group.' Also: proof of principle was to be declared at two-sided p < 0.20; numerically greater MADRS reduction in the comorbid-anxiety subgroup; no SAEs, 'AZD7268 was generally safe and well tolerated'. Its public posting date was not established; if before 2012-04-10 it moves the AZD7268 and knockout entry years.",
+  "McCann et al. 2015, J Clin Psychopharmacol, doi 10.1097/JCP.0000000000000372 (PMID 26244381, PMC4553101): peer-reviewed patient PK data from NCT01020799. Of 91 AZD7268 subjects, 28.6% had a PK sample below quantification, 16.5% had more than half below (nonadherent), 12.1% had all below; pill counts showed 2.9%. Bears on whether the AZD7268 trial tested the drug, and is a tier 1 source for a trial the draft calls unpublished.",
+  "Guo et al. 2015, Biopharm Drug Dispos, doi 10.1002/bdd.1962 (PMID 26081137): a PBPK model (in_silico) for AZD2327 and its metabolite predicted the midazolam interaction (Cmax 1.75x, AUC 2.45x) and the paper sets it against the clinical interaction trial (1.4x, 1.5x). A model system compared with humans for a member drug with no track; abstract only read (see rule question 5).",
+  "Hypotension in patients on AZD2327: the registry record for NCT00759395 lists one serious adverse event of hypotension (1/13 vs 0/9) and dizziness in 7/13 vs 3/9; Richards 2016 reports a withdrawal after orthostatic hypotension with nausea and vomiting attributed to drug, and Phase 1 syncope at 15 mg with Cmax under 15 ng/ml. The safety cell has no track for general or cardiovascular animal safety pharmacology (untested, unpublished) against this harm, and the draft's safety note does not mention the patient event.",
+  "Rat BDNF in Richards 2016 (hippocampal BDNF raised, plasma BDNF unchanged) is set beside patients in the paper's own words: 'Both our clinical and preclinical studies found no significant changes in plasma BDNF associated with active drug.' The draft mentions it only in a confidence note; it has no track (see rule question 4)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A placebo-controlled trial whose active control also failed to separate (NCT01020799: escitalopram -11.70 vs placebo -11.45) and in which 16.5% of the member-drug arm had mostly unquantifiable drug levels: is the primary-endpoint miss a contra, or is the trial inconclusive (untested, unsettled)? The efficacy rule says contra; rule 5's 'inconclusive' says unsettled. The answer also moves the knockout track's contra from 2012-04 to 2012-11.",
+  "A registry posting that gives arm means and standard errors with no statistical test, numerically favouring the drug (NCT00759395: HAM-D 14.2 vs 16.3, HAM-A 13.0 vs 17.7): does it date a contra at the posting (2012), or only once a source reports the test (2016)?",
+  "Safety when the disease's patients were dosed below the model's predicted threshold on purpose: do healthy-volunteer Phase 1 events (sponsor data on file quoted in a paper) set the status, and does a predicted harm with an exposure ceiling that held belong in safety (same) or in dose under Decision 16 (same, margin_stated)? The ceiling here is attributed to animals and Phase 1 together.",
+  "A source that states matching nulls on a peripheral biomarker in animals and patients (plasma BDNF unchanged in both) while the animal's positive readout (hippocampal BDNF) has no human counterpart: is that an engagement comparison (same, downstream) or no prediction?",
+  "Does a PBPK drug-interaction model for a member drug, compared with a healthy-volunteer interaction trial, count as a model system of this disease context (dose or safety track, model_kind in_silico), or is it outside the atlas?",
+  "A sponsor clinical study report synopsis on the sponsor's trial site: is it tier 5 (trial_unreported) or does the registry record of the same trial outrank it, and what date does it carry when only the document date (2010) is known and not the posting date?"
+ ]
+}

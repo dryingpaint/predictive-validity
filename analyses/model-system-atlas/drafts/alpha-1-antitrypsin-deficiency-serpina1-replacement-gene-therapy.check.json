@@ -1,0 +1,295 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/alpha-1-antitrypsin-deficiency-serpina1-replacement-gene-therapy.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year as untested",
+   "note": "DOI 10.1002/jgm.896 is Lu 2006 (PMID 16518879, J Gene Med, June 2006), tier 1. Quote verbatim in the abstract. Opener, no patient comparison yet."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Engagement: the readout the model used moved in dosed humans; status table 'same' with magnitude",
+   "note": "Brantly 2009 (PMID 19706466), epub 2009-08-12; quote verbatim in abstract. NCT00430768 results posted 2016-12-15. Not a retrodiction: the rAAV2 patient result (Brantly 2006, PMID 17115945) printed Dec 2006, after Lu's June 2006."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year as untested",
+   "note": "De 2006 (PMID 16260185), epub 2005-11-02, print Jan 2006; quote verbatim in abstract. Abstract reports intrapleural dosing only, as the draft says."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 3 (quote must support the status); a model never run under the regimen the trial used made no prediction; rule 5 untested_reason",
+   "note": "10-Q quote says expression was not meaningful with no dose response; it does not show M-AAT moved. Published mice were intrapleural, patients IV; the IV preclinical data are unpublished. Draft's own safety entry scores this mismatch untested.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 3: the quote says M-specific A1AT was not meaningful with no dose response, not that it moved; registry figure uninterpretable. Untested, untested_reason unsettled (rule 5). Whether the regimen rule reaches engagement stays open."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: opener",
+   "note": "Lu 2006 resolves; quote verbatim in abstract. Title states a 'therapeutic level' of hAAT from mouse muscle; no human vector dose in the abstract."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dose table: target never reached in humans (PK) is contra; efficacy untested",
+   "note": "Brantly 2009 quote verbatim (0.1% of normal). Flotte 2011 abstract (PMID 21609134) and Mueller 2017 (2.5-3.8% of target) agree. Rests on reading the mouse 'therapeutic level' as a stated exposure target: see rule question 1."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: opener",
+   "note": "De 2006 resolves; quote verbatim in abstract; abstract gives the 570 µg/ml threshold. Dates 2005 epub, 2006 print correct."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2018,
+   "rule": "A target scores on the track of the model system that stated it; rule 2 (tier 5 is patient-side only); regimen rule; untested_reason unpublished",
+   "note": "Threshold was stated for intrapleural dosing in mice; no patient was dosed intrapleurally. The IV model is unpublished. A 10-Q risk factor naming no model cannot make comparison_stated true; it should be false.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: the regimen rule is written under safety. Does it govern dose when the mouse stated its serum threshold by another route (intrapleural) than patients got (IV)? If yes, untested; the dose table alone gives contra."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dose table: target never reached in humans leaves efficacy untested; efficacy is the trial's primary endpoint",
+   "note": "Both rAAV1 trials had safety primaries (registry checked). Mueller 2017 (PMID 28408179) reports partial neutrophil-defect correction at 2.0-2.5% of target: exploratory, changes no status, but belongs in patient_trials."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dose table: target never reached in humans leaves efficacy untested",
+   "note": "NCT02168686 primaries are related adverse events and laboratory shifts; six patients, all IV, results posted 2022-08-08. No efficacy endpoint. Untested stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6: opener",
+   "note": "DOI 10.1089/hum.2006.113 is Flotte 2007 (PMID 17376008, Hum Gene Ther, March 2007): 170 C57BL/6 mice, 26 NZW rabbits. Quote verbatim in abstract."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Safety: the model's stated prediction held in this disease's patients; same with magnitude direction_only",
+   "note": "Brantly 2009 quote verbatim. Mouse infiltrates appeared only at 1e13 VG (4e14 VG/kg), far above patient doses, so direction_only is right. Flotte 2011 biopsies show the infiltrates and retained expression."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Safety: a model never run under the regimen the trial used made no prediction for it: untested",
+   "note": "Chiuchiolo 2013 (PMID 24191907, Dec 2013) is intrapleural only; quote verbatim. Registry confirms all six patients were IV and the intrapleural part enrolled no one. Transaminase rises in 2 of 6 seen in the registry."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year as untested",
+   "note": "Chulay 2011 (PMID 20812844; PubMed ahead-of-print 2010-09-04, epub 2010-12-12), tier 1; PMC3042310 full text read. Quote verbatim. Bridging toxicology for Phase 2; opener, year 2010, class level.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction: a model first public after the patient result is scored against it; reproduced is retro, never same",
+   "note": "Chulay first public Sept-Dec 2010, after Brantly 2009 (epub 2009-08-12) showed vector-derived M-AAT in patients. Mice expressed serum hAAT too: retro, year 2010. Full text cites the Phase 1 result.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Retrodiction: the first prospective prediction afterwards is a fresh entry scored as usual; engagement same on direction",
+   "note": "Flotte 2011 (PMID 21609134, in PubMed 2011-05-26, epub 2011-08-24) quote verbatim. Phase 2 dosed the HSV lot after the mouse paper, so prospective; dose-dependent serum M-AAT in both. Year 2011 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year as untested",
+   "note": "Gruntman 2019 (PMID 30828586, epub 2019-02-02), tier 1; quote verbatim in abstract, PMC6383191 read. Tagged rhesus AAT transgene, so product_in_model false is right. Opener, year 2019.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction: a model first public after the patient result is scored against it; reproduced is retro, never same",
+   "note": "Run after Phase 1 and 2 results (2009, 2011): retro. Full text gives 'a maximum patient serum level of approximately 300 nM' at the same 6e12 vg/kg; macaque 38 ug/ml is about 2x that, both far below target.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dose table: the model stated no exposure, occupancy or regimen target, nor a margin: untested",
+   "note": "Chulay 2011 (PMID 20812844; PubMed ahead-of-print 2010-09-04, epub 2010-12-12), tier 1; PMC3042310 full text read. Quote verbatim. Full text names the 11 uM augmentation threshold only as background and says clinical doses will be lower; no NOAEL, human dose or margin over an effective dose.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Status table: untested when no admissible comparison of the model's prediction with patient results",
+   "note": "Quote verbatim in abstract. The dose claim is for venous limb perfusion; ClinicalTrials.gov lists no limb-perfusion AAT gene therapy trial (checked 2026-12-17), so nothing to compare.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year as untested",
+   "note": "Chulay 2011 (PMID 20812844; PubMed ahead-of-print 2010-09-04, epub 2010-12-12), tier 1; PMC3042310 full text read. Quote verbatim. Opener, year 2010.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction (dose and safety): the same drug's own earlier patient result makes the model a retrodiction; reproduced is retro",
+   "note": "Same vector's Phase 1 safety (Brantly 2009: 'only mild local reactions', no chemistry changes) was public before Chulay. Mice showed injection-site inflammation only: retro, year 2010.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Safety: a stated well-tolerated prediction that held is same; partial agreement is same with source_calls_it partial",
+   "note": "Flotte 2011 quote verbatim. Chulay full text confirms creatine kinase was in the mouse panel (days 21, 60, 90) with no difference, so the patients' transient day-30 CK rise was unflagged: partial is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year as untested",
+   "note": "Gruntman 2019 quote verbatim in full text (PMC6383191, creatine kinase results); abstract: 'All methods were well tolerated clinically'. Opener, year 2019.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction: a model first public after the patient result is scored against it; reproduced is retro, never same",
+   "note": "The drug's patient safety results (2009, 2011) preceded the 2019 macaque study: retro. Mild CK rise in one IM animal at day 21 against transient CK rise in 5 of 6 patients; direction only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Chulay 2011 (doi:10.1089/hum.2010.118, epub 2010-12-12): mouse toxicology and serum hAAT for the HSV-produced rAAV1-CB-hAAT used in Phase 2. It follows the drug's own Phase 1 patient result (2009), so it is a retrodiction on safety and dose with its own model_id; the draft cites it only in a confidence note.",
+  "Mueller 2013 (doi:10.1172/JCI70314, epub 2013-11-15; listed as a RESULT reference of NCT01054339): one-year Phase 2 M-AAT expression and muscle biopsies with fewer inflammatory cells than at 3 months. A dated patient source for the rAAV1 engagement and safety tracks that the draft does not cite.",
+  "Mueller 2017 (doi:10.1016/j.ymthe.2017.03.029): five-year expression at 2.0-2.5% of target and partial correction of neutrophil elastase inhibition in patients, the human counterpart of the Lu 2006 mouse claim that muscle-made hAAT inhibits elastase. The draft names it as not retrieved.",
+  "Nonhuman primate intrapleural AAVrh.10hα1AT (Chiuchiolo 2013, doi:10.1089/humc.2013.168: persistent hα1AT mRNA in chest cavity cells for 1 year in 36 monkeys) has a safety track but no engagement track.",
+  "The IV preclinical package ADVM-043 was actually dosed on (sponsor filings only) has no track; under rule 5 it is an untested track with untested_reason unpublished rather than being folded into the intrapleural mouse.",
+  "Adverum press release of 2018-11-01 (https://adverum.com/press-archive/adverum-biotechnologies-provides-program-updates/) is the earliest public date for the ADVANCE result; the year 2018 is unchanged. The registry record (tier 3, posted 2022-08-08) is a higher-tier record of the same trial, so trial_unreported: true no longer holds for the ADVM-043 entries."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does a mouse paper that reports a 'therapeutic' serum level, with no human dose, count as a stated exposure target for the dose cell (contra when patients fall short), or is it no_prediction? The rAAV1 dose contra rests on this.",
+  "The rule that a model never run under the trial's regimen made no prediction is written under safety. Does it also govern engagement and dose when the published model used another route (intrapleural mice, IV patients)? The draft applies it in safety but not in the other two cells.",
+  "For engagement and efficacy retrodiction, does plasma-derived AAT augmentation (same target and action, raising serum AAT in patients since the 1980s) count as an earlier patient result for the same target? If so every AAV mouse here is a retrodiction.",
+  "When a tier 5 entry's trial later gets a registry results record whose key number is uninterpretable (M-specific A1AT change posted as 88.05 µM), which source sets the status and does trial_unreported stay true?",
+  "Can a sponsor filing (tier 5) that says 'pre-clinical testing showed promise' without naming a model make comparison_stated true, given tiers 4-5 are patient-side only?"
+ ],
+ "could_not_verify": "Europe PMC and E-utilities refused; abstracts read through the PubMed connector, so every paper is abstract only. Full text of Lu 2006 and De 2006 (mouse doses, any IV arm), congress abstracts predating Brantly 2009, and whether the rAAV2 trial result was public before Lu 2006 (its abstract already calls rAAV2 inefficient in clinical trials) were not checked."
+}

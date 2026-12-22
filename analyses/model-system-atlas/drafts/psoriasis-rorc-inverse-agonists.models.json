@@ -12,7 +12,8 @@
   "WebSearch: Delic Krueger RORgamma inhibition plaque psoriasis BI 730357 skin transcriptome",
   "WebSearch: RORgt inhibitor trial candidiasis/infections vs human RORC deficiency (Okada 2015) for BI 730357 or VTP-43742",
   "WebSearch: GSK2981278 ointment lack of efficacy, skin penetration, explant, Kang 2018 plaque test",
-  "Gap pass: Europe PMC '\"VTP-43742\"' (25 hits; no healthy-volunteer PK/PD paper indexed); ClinicalTrials.gov API NCT03835481 status (TERMINATED, whyStopped 'Due to company decision.')"
+  "Gap pass: Europe PMC '\"VTP-43742\"' (25 hits; no healthy-volunteer PK/PD paper indexed); ClinicalTrials.gov API NCT03835481 status (TERMINATED, whyStopped 'Due to company decision.')",
+  "Gap pass (ESR-114): ClinicalTrials.gov API term 'ESR-114 OR ESR114' (only NCT03630939, completed 2019-06-12, no results posted); PubMed esearch '\"ESR-114\" OR ESR114' (1 unrelated hit); fc.py search for ESR-114 identity, synonyms, trial results (Escalier/Forbion press release, Patsnap, AdisInsight, IntechOpen 2022 topical-psoriasis chapter); Europe PMC returned 503, fc.py search for Escalier preclinical data returned 429; neither retried"
  ],
  "added_models": [],
  "considered_not_added": [
@@ -40,6 +41,11 @@
    "lead": "Safety: NCT03339999 whyStopped 'safety reason', signal unnamed",
    "outcome": "tracked",
    "detail": "rorc-tox-undisclosed, safety entry 1 (untested, untested_reason unpublished) already records the safety stop and the 700 mg transaminase rise; no source names the signal or a model prediction to compare."
+  },
+  {
+   "lead": "ESR-114 (member drug never mentioned)",
+   "outcome": "none",
+   "detail": "Escalier Biosciences' topical RORgt inhibitor gel (synonym ESR 114 only; not another name for a drafted drug). Its one trial, NCT03630939 (Phase 1/2a, completed 2019-06), has no posted or published results and no preclinical model data are published, so no model-to-patient comparison exists."
   }
  ]
 }

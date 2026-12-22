@@ -1,0 +1,282 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/ulcerative-colitis-anti-il13-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Heller 2002 abstract (PMID 12433369) has the quote verbatim and no PD readout. Judgement text is now untrue: Kasaian 2008 monkeys showed a serum IL-13 rise on anti-IL-13 antibody; see missing."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Heller 2002 abstract. Danese 2015 abstract reports no IL-13 or binding measure; May 2012 CAT-354 paper read in full, asthma readouts only."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Heller abstract. Hua 2015 full text (PMC4500329) read: UC clearance higher by 72.3%, no preclinical dose basis given. No model-stated target, so untested stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Heller abstract. No model-stated exposure or margin for UC found; EMA NOEL correctly scored in safety only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener at 2002; quote verbatim in Heller abstract (print Nov 2002). Full text refused (cell.com 403)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same opener for tralokinumab; quote verbatim in Heller abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Reinisch abstract; registry primary is faecal calprotectin. Year should be 2013: results presented as ACG abstract, Khurana et al., Am J Gastroenterol Oct 2013;108:S529 (doi:10.14309/00000434-201310001-01751). Abstract body not read.",
+   "proposed_status": "contra",
+   "proposed_year": 2013,
+   "rule": "Evidence rule 6: year is the earliest public date, congress abstract included.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: year 2013, the ACG October 2013 congress abstract (title-level; body unreadable). Contra stands: dose table row 1, no model exposure target, so efficacy is as the trial showed; the trial paper does not blame exposure."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Danese abstract; primary (clinical response) missed, secondary remission is no poc_gate. ECCO OP011 dated Feb 2014 in Crossref (10.1016/s1873-9946(14)60012-x); no earlier report found. Gut full text 403."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Fuss 2004 full text read on PMC (PMC406524); quote verbatim in abstract. No drug applied, product_in_model false is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same as entry 5 for tralokinumab; Fuss full text read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Year should be 2013 (ACG Oct 2013 abstract, as entry 3). Status is a rule question: Fuss 2004 full text states no treatment prediction, only a mechanistic claim.",
+   "proposed_status": "contra",
+   "proposed_year": 2013,
+   "rule": "Evidence rule 6 (earliest public date); rule 5 no_prediction versus contra is undecided.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: year 2013 (ACG October 2013). Contra: Fuss 2004 names inhibitor administration to patients as the test of its claim, so rule 5 no_prediction (nothing checkable in people) does not apply; the test missed its primary endpoint."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "note": "Quote verbatim in Danese abstract and year 2014 holds. Fuss 2004 full text makes no treatment prediction; rules do not say whether a mechanistic claim scores contra or untested (no_prediction).",
+   "rule": "Evidence rule 5 (no_prediction) versus status table contra.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Contra, year 2014. Fuss 2004's Discussion names IL-13 inhibitors given to patients as the test of its claim, so the model gave something checkable (rule 5 no_prediction does not fit); tralokinumab missed its primary endpoint."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Kasaian 2014 full text read (PMC4212955); quote verbatim bar citation numbers 51, 52. Crossref online date 2014-10-02 (record created 2014-05-16); both after patient results. Retro with partial supported by the non-significant trend sentence."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "As entry 9; reference 52 is ECCO OP011 (Danese), public Feb 2014, before Kasaian's acceptance. Retro stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Reinisch abstract. No public anrukinzumab toxicology found. Registry record: serious events 4/21 placebo versus 4/21, 2/21, 4/21. Species and product_in_model remain assumed."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EMA report EMA/266138/2021 read as text; quote verbatim, 26-week IV to 100 mg/kg confirmed. May 2012 CAT-354 paper (full text) gives no toxicology result, so not public earlier that I found."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Danese abstract has the quote verbatim; registry serious events 7/55 versus 6/55. Model first public 2021 (EMA), after the 2014 patient result: retro is right. FDA review not read."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Bree 2007 abstract (PMID 17379289, epub 2007-03-26) has the quote verbatim: IMA-638 dosed in the cynomolgus Ascaris model. No serum IL-13 or human readout there, so an untested opener at 2007 stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Both abstracts verbatim (PMIDs 21622864, epub 2011-05-27; 18337474, epub 2008-03-12). Kasaian 2011 cites Kasaian 2008 and Bree 2007 (Crossref references); full text 403, so paired stands. Ab01 = IMA-638 still inferred. Direction-only same."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2014,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "Evidence rule 6: year is the earliest public date, registry results posting included.",
+   "note": "Quote verbatim (PMID 25567115, epub 2015-01-07). NCT01284062 results posted 2014-11-18 include 'Total Interleukin-13 (IL-13) Level': week 14 means 33.7, 20.0, 8.9 versus 1.05 pg/mL placebo. Year 2014. ACG 2013 and ECCO 2014 bodies unread.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: year 2014, the NCT01284062 results posting of 2014-11-18 reporting total IL-13 (registry values re-read). Src stays Reinisch 2015 per house dating rule; still strengthens the 2011 same. Member drug's own model is in scope."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim (PMID 24338958). PubMed history: accepted 2013-12-10, indexed 2013-12-17, so public after ACG October 2013; retro and 2013 hold. Its 39 references (OpenAlex) include no anti-IL-13 trial. Rests on the ACG 2013 date."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Same Biancheri abstract quote, verbatim. Paper accepted 2013-12-10 and indexed 2013-12-17; tralokinumab's UC result was first public at ECCO February 2014. Untested opener at 2013 stands; no retrodiction flag."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF retrodiction rule: 'first prospective prediction afterwards is a fresh entry scored as usual' versus CHECKER_BRIEF 'model first public after a patient result on the same target (member or not) is a retrodiction'.",
+   "note": "Quote verbatim (PMID 25304132, epub 2014-10-10); primary missed, year 2014 holds. Model public December 2013: after anrukinzumab's result, before tralokinumab's. I read the drafter brief as giving same; the checker brief's wording gives retro. Adjudicator to settle.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Retrodiction rule: Biancheri is retro against anrukinzumab (efficacy 11); tralokinumab's result came after the model was public, so it is the 'first prospective prediction afterwards', scored as usual. Primary endpoint governs (missed): same, low confidence."
+  }
+ ],
+ "missing": [
+  "Earlier public source for anrukinzumab UC efficacy: Khurana S, Panes J, Cataldi F, ... Reinisch W. 'IMA-638 in Active Ulcerative Colitis: Efficacy and Safety from a Phase IIa Multicenter Study'. Am J Gastroenterol Oct 2013;108:S529 (ACG 2013), doi:10.14309/00000434-201310001-01751; companion abstract 1753 on faecal calprotectin. Sets the first public year to 2013 for efficacy entries 3 and 7. Title, authors and date from Crossref; abstract body not read (publisher 402).",
+  "Engagement, anrukinzumab: a member drug's own model has no track. Kasaian 2008 (J Pharmacol Exp Ther, doi:10.1124/jpet.108.136515, epub 2008-03-12), cynomolgus Ascaris model: 'Increased serum levels of IL-13, lacking demonstrable biological activity, were seen postchallenge in animals given either anti-IL-13 antibody'. Human counterpart: Kasaian 2011 (doi:10.4049/jimmunol.1100467, epub 2011-05-27) reports captured circulating IL-13 in healthy subjects and mild asthmatics given IMA-638, and Reinisch 2015 reports a rise in serum total IL-13 in UC patients. Would be a paired, direct-readout comparison (same, about 2011 on volunteers, strengthened in UC patients 2013/2015). Abstract-level reads; that Ab01 is IMA-638 is inferred from the stated mechanism (blocks IL-4Ralpha recruitment), not confirmed.",
+  "Later congress repeats that change nothing: DDW 2014 abstracts 863 (tralokinumab, doi:10.1016/s0016-5085(14)60530-8) and Mo1207 (anrukinzumab biomarkers, doi:10.1016/s0016-5085(14)62123-5); ECCO 2014 P580 (IMA-638 pharmacokinetics, doi:10.1016/s1873-9946(14)60700-5).",
+  "Earlier public source for the UC total IL-13 comparison (engagement 5): ClinicalTrials.gov NCT01284062 results record, first submitted 2014-11-10 and posted 2014-11-18, secondary outcome 'Total Interleukin-13 (IL-13) Level' (pg/mL, mean; e.g. week 2: placebo 0.72 versus 16.6, 17.8, 21.5 on 200, 400, 600 mg). Read through the registry API. Sets the year to 2014 unless the ACG October 2013 abstract (doi:10.14309/00000434-201310001-01751) or ECCO February 2014 P580 (IMA-638 pharmacokinetics, doi:10.1016/s1873-9946(14)60700-5) reported total IL-13; neither body could be read (paywall, HTTP 403)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Ex vivo UC lamina propria cells (Fuss 2004) made a mechanistic claim and no treatment prediction (full text read). Is the failure of IL-13 neutralisation in patients a contra on that track, or is the track untested with no_prediction?",
+  "Kasaian 2014 reran oxazolone colitis with the same reagent (sIL-13Ralpha2-Fc) used by Heller 2002. Is that a new system (own model_id, retro) or a later entry on the Heller track? Heller's strain could not be read; Kasaian used SJL/J females dosed from day -1.",
+  "Anrukinzumab is scored contra on a biomarker primary although Hua 2015 says UC patients' faster clearance 'suggests a higher dose level may be required'. No model stated an exposure target, so the dose table keeps efficacy as the trial showed; confirm that a sponsor's exposure caveat does not make the pairing untested.",
+  "Does a member drug's monkey PD model from another indication (asthma, Kasaian 2008) belong on this tile's engagement cell when the same readout (total IL-13) was measured in UC patients?",
+  "Biancheri 2014 (public December 2013) post-dates anrukinzumab's UC result (ACG, October 2013) and pre-dates tralokinumab's (ECCO, February 2014). Is its tralokinumab comparison (efficacy 13) a prospective same under 'its first prospective prediction afterwards is a fresh entry scored as usual', or retro because the model was first public after a patient result on the same target?",
+  "Biancheri 2014 uses the same kind of system as the Fuss 2004 track (UC lamina propria mononuclear cells, IL-13 production) in another laboratory with added whole-biopsy explants and the opposite result. Own model_id (as drafted, following the Kasaian 2014 precedent) or later entries on the Fuss track?",
+  "Efficacy 11 (retro) and 13 both rest on the pending first-check correction that dates anrukinzumab's result to ACG October 2013, whose abstract body nobody has read. If that date is not accepted, Biancheri (December 2013) precedes every public patient result and both entries would be prospective."
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/ulcerative-colitis-anti-il13-antibodies.json",
+  "findings": [],
+  "output": "unknown keys: {}\n0 findings",
+  "exit_code": 0,
+  "run_by": "CHECKER_BRIEF / models"
+ },
+ "adjudication": {
+  "adjudicated_by": "adjudicator",
+  "rule_question_rulings": [
+   "Ex vivo mechanistic claim (Fuss 2004): contra, not untested. Rule 5 no_prediction needs a model that gave nothing checkable in people; Fuss 2004's Discussion names the administration of IL-13 inhibitors to patients as the test (WebFetch read of PMC406524; only the opening of that sentence was returned verbatim).",
+   "Kasaian 2014 rerun: own model_id. Status table: 'A failed model stays failed on its track; a newer model that did better is its own track.' Heller 2002's strain was not read.",
+   "Anrukinzumab under-exposure caveat: contra stands. Dose table row 1 (no model exposure target: dose untested, efficacy as the trial showed); the checker rule on untested conditions needs the trial source to attribute the result to them, and Reinisch 2015 (abstract) reports the miss 'in spite of binding'. The caveat is in Hua 2015, the PK paper.",
+   "Asthma monkey model on the UC engagement cell: in scope. Engagement asks whether the model's PD readout moved in dosed humans (healthy volunteers count), and CHECKER_BRIEF step 5 lists 'a member drug's own model' among systems owed a track.",
+   "Efficacy 13 same versus retro: same. DRAFTER_BRIEF retrodiction rule scores a retrodiction against the patient results public before it and its 'first prospective prediction afterwards' as a fresh entry scored as usual; the checker brief's sentence defines which models are retrodictions and does not score later comparisons.",
+   "Biancheri as its own system: own model_id, by the same status-table sentence as the Kasaian 2014 rerun.",
+   "Dependence on the ACG October 2013 date: accepted under rule 6 from the Crossref record (issued 2013-10, title 'Efficacy and Safety from a Phase IIa Multicenter Study'); the abstract body remains unread (publisher page: 'Abstract was not provided'). If it fell, efficacy 3 and 7 return to 2014 and efficacy 11 becomes a prospective same; efficacy 13 is same either way."
+  ],
+  "missing_settled": [
+   "ACG 2013 abstracts 1751 and 1753: named in confidence_note of efficacy 3 and 7 as the earlier first-public source; src stays Reinisch 2015.",
+   "Anrukinzumab monkey engagement track: present as engagement 3-5; engagement 1 judgement and note corrected.",
+   "NCT01284062 results record: named in confidence_note of engagement 5; year 2014.",
+   "DDW 2014 abstracts 863 and Mo1207 and ECCO 2014 P580: no entry owed."
+  ]
+ }
+}

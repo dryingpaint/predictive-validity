@@ -1,0 +1,221 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/systemic-lupus-erythematosus-jak1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kahl 2016 full text (Amsterdam UMC open PDF): quote verbatim. Protocol on GSK register confirms the 0/20/40/60/70% inhibition power assumption. NCT01687309 first posted 2012-09-18. Untested opener stands.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kahl full-text quote verbatim; paper states the comparison. Protocol: 70% assumed at 400 mg, 40% futility bar. Galapagos release 2014-02-28 (archived copy read) says stopped for lack of effect at first interim. 4.8% observed not re-read.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: the volunteer challenge ran in 2012 but its result was data on file until the register protocol (posting date unknown) and Kahl 2016. Does first publication after the 2014 patient null make it a retrodiction? Contra either way."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement a model result first public after a patient result for the same target, from a member drug, is a retrodiction; scored contra when it did not reproduce it, including another drug's failure. CHECKER_BRIEF step 3 retrodiction bullet.",
+   "note": "Twomey 2024 quote verbatim (PMC11638135); ACR 2017 abstract 2568 read (archive), first published 2017-09-18. But the mouse IFN result is first public after solcitinib's patient IFN null (2014-16): a retrodiction that did not reproduce it.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Retrodiction rule (What the model is): engagement is a target claim; the mouse IFN result, first public 2017-09-18, follows solcitinib's patient IFN null (2014-16) and did not reproduce it. Contra, a retrodiction; draft status left untested for lint."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2023,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date, congress abstract included); CHECKER_BRIEF step 3 'a year later than the earliest public date'.",
+   "note": "Gaudreau 2026 quote verbatim (PMC13723914). Year is too late: ACR Convergence 2023 abstract 1489 (archive copy read) says earlier analysis showed UPA reduced IFN gene scores at weeks 4 and 24, citing a EULAR 2023 presentation. Status same stands.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 dating: year 2023 accepted (ACR Convergence 2023 abstract 1489, citing EULAR 2023; checker's read, not re-opened). Same stands: the first prospective prediction after a retrodiction is a fresh entry scored as usual."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "GSK protocol JAK115919 PDF downloaded from the register page: quote verbatim; Table 1 gives 16/36/60/77% average JAK1 inhibition at 50-400 mg, IC50 515 nM. Protocol is amendment 05 (2014); original 2012-08-30. Tier 3 coding is a rule question.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: rule 2 names tier 3 a registry results record. Which tier is a redacted sponsor protocol hosted on a study register? Tier 3 kept on dose 1, efficacy 1, safety 1 and 5."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kahl quote verbatim. Sponsor study report read: patient AUC 1816 (100 mg) and 7656 (400 mg) vs protocol 1371 and 8010; its 'generally consistent with healthy volunteer data' sentence found. Same on exposure half only.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "same",
+   "adjudication_note": "Dose table, target reached: the exposures and expected JAK1 inhibition come from volunteer PK, the model system itself, not a sponsor trough or our arithmetic, and healthy-volunteer PK counts. Patients reached them. Same, exposure half only."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Twomey 2024 quote verbatim; doses 10-120 mg/kg confirmed; no human dose or exposure target stated. Untested with no_prediction stands.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Protocol quote verbatim. Kahl abstract confirms SELENA-SLEDAI not analysed. NCT01777256 first posted 2013-01-28, terminated for futility. Untested/unsettled stands.",
+   "checked_by": "CHECKER_BRIEF",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: a cell is empty when no disease model was relied on. Does a rat arthritis model the SLE protocol cites open a solcitinib efficacy track in an SLE tile, or is that track dropped? Untested either way."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Twomey 2024 abstract quote verbatim; ACR 2017 abstract confirms proteinuria prevented and reversed. No JAK1-inhibitor efficacy result in SLE patients was public before Sept 2017, so not a retrodiction.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Merrill 2024 abstract only (Europe PMC): quote verbatim. ClinicalTrials.gov results (posted 2023-07-21) give 54.8/48.5/37.3%. AbbVie release dated 2023-05-31 exists. LTE quote verbatim (PMC12366599); NCT04451772 results 2025-01-14. Phase 3 unreported.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Protocol quote verbatim; protocol also states rat fetal abnormalities and one cynomolgus lymphoma, and no liver or hypersensitivity finding. Untested opener stands.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kahl abstract quote verbatim. Study report calls the transaminase rises 'unexpected'. Letter doi:10.1177/0961203315573347 is online 2015-02-27 (metadata; no abstract, not read). The 2014 Galapagos release carries no safety content.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA pharmacology review (bundle text): quote verbatim; next sentence gives rat liver and kidney toxicity, margins 22 and 2; teratogenicity stated. NCT03978520 first posted 2019-06-07.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Merrill 2024 abstract only: quote verbatim. Merrill 2025 herpes zoster sentence found in full text. Registry: disseminated zoster and pneumocystis among upadacitinib 30 mg serious events. Paired by drafter; same in direction.",
+   "checked_by": "CHECKER_BRIEF"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Protocol quote verbatim; protocol says 104 volunteers took up to 400 and 800 mg b.i.d. for 10 days, no safety concerns. Opener, no model_src needed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kahl full text: fragment verbatim, spans a page break after 'There were also no cases of'. Paper states the comparison. Volunteer record predates the SLE result, so contra not retro. Quote covers psoriasis only; class level right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "2019 RINVOQ label (bundle text), section 5.1: quote verbatim. NCT03978520 first posted 2019-06-07, started 2019-07-25. Untested opener stands; class level right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Merrill 2024 abstract only: quote verbatim and states the comparison. ClinicalTrials.gov results: serious events 13/62 upadacitinib 30 mg vs 13/75 placebo. Label (2019) preceded the SLE result (2023), so same, not retro.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement 3 (NZB/W-F1 opener, 2017): the brief makes a model first public after solcitinib's patient IFN null a retrodiction scored contra, but the track is upadacitinib's and house rules keep an untested opener untested. If it is contra, does the later prospective upadacitinib result (engagement 4) score same as a fresh entry on that track?",
+  "Engagement 2: the volunteer IFN-challenge data were unpublished (data on file) until Kahl 2016 and the register protocol. Does first publication after the 2014 patient result make this track a retrodiction (status stays contra either way)?",
+  "Dose 1, efficacy 1, safety 1 and 5 cite a redacted sponsor protocol hosted on the GSK Study Register, coded tier 3; its posting date is unknown and the copy is amendment 05 of February 2014. Is a register-hosted protocol tier 3?",
+  "Dose 2 scores same on exposures the protocol predicted from volunteer PK and a whole-blood IC50. Is a predicted % JAK1 inhibition table a stated exposure target of the model system?",
+  "Efficacy 1 keeps a rat arthritis model as a track in an SLE tile because the protocol cites it; should a non-lupus model open an SLE efficacy track?"
+ ],
+ "lint_after_models": [],
+ "could_not_verify": [
+  "fc.py returned HTTP 402 (search) and 429 (scrape) on first use and was not retried; sources were read by curl, Europe PMC, the FDA bundle, web.archive.org and WebSearch instead.",
+  "Merrill 2024 (doi:10.1002/art.42926) read at abstract level only.",
+  "van Vollenhoven 2015 letter (doi:10.1177/0961203315573347) has no abstract; only its title and online date were seen.",
+  "EudraCT 2012-001645-41 and 2019-000638-20 results pages not opened (the 4.8% week-2 inhibition and the 2015-07-01 and 2023-07-13 posting dates are unchecked); ClinicalTrials.gov results were used for SLEek.",
+  "EULAR 2023 SLEek biomarker abstract not opened; its existence and content are taken from the citing ACR Convergence 2023 abstract 1489.",
+  "AbbVie press releases of 2023-03-23 and 2023-05-31 seen as dated search hits only."
+ ]
+}

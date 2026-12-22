@@ -1,0 +1,208 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/postpartum-depression-gabr-pan-positive-modulators.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in the bundled FDA multidisciplinary review (abuse-potential summary). Opener; 2015 is a proxy from the NCT02614547 start date (2015-12-15, confirmed on the registry)."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the review's pharmacology section; the source itself sets animal and clinical sedation side by side. Same vs retro turns on run date vs first-public date (rule question 1). Nov 2018 AdCom briefing not checked.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: animal data first public after patient sedation (2016, 2017) is retro under the house rule; confirmed same kept. Year 2018 by rule 6: sponsor AdCom briefing of 2018-11-02 states the comparison."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the review (section 2.1). Opener. Whether a hormone level in healthy pregnant women is a model system that can state a target is rule question 2."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "54 and 79 ng/mL found in a table cell with interleaved words; ~50 ng/mL at parturition (Luisi 2000) and the newer 8.15-22 ng/mL range both in the review. The 2017 open-label paper states the target but gives no plasma level, so 2019 stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "DOI resolves to Maguire & Mody 2008 (PMID 18667149); quote is the abstract's last sentence. The review has no disease model (one hit for 'animal model', none for a postpartum model), so model_filed false holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2016,
+   "rule": "Evidence rule 6 (dating): the year is the earliest public date, a sponsor press release included, even when a later paper is the higher-tier source.",
+   "note": "Sage 8-K filed 2016-07-13 carries the 2016-07-12 release: 'SAGE-547 achieved the primary endpoint of a significant reduction in the HAM-D score compared to placebo at 60 hours (p=0.008)'. Status same; year 2016. Registry date 2021-09-13 confirmed.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 and house dating rule: Sage 8-K of 2016-07-13 read, primary endpoint met (p=0.008), so year 2016; src stays the published trial (Kanes 2017). Status same as drafted."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the full text (PMC6265503); published online 2018-11-23, after the 2016 and 2017 brexanolone results, so retro holds. The Gabrd run in the same paper has no entry on the Gabrd track (rule question 6)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 6 (dating): earliest public date is the sponsor press release; rule 5 `unsettled` (patients measured, result inconclusive).",
+   "note": "Marinus 8-K 2018-12-10: 'None of the dose groups were powered to generate statistical significance'; 140 mcg/kg/h was 4.2 points over placebo at 60 h, lower doses were not. Stays unsettled, dated 2018. Registry values differ from the release.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: first public in the Marinus 8-K of 2018-12-10, so year 2018. Rule 5 unsettled: cohorts unpowered, no test, release and registry disagree on the top dose. Drafter and checker agree on untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF efficacy: a single-arm trial with no success bar set in advance is scored on its primary endpoint against the direction the model predicted (a response is `same`); rule 6 dating.",
+   "note": "Marinus calls Amaryllis an 'open-label dose-optimization study' with no placebo: HAM-D17 fell 13.2 points at day 28 (Dec 2018 interim), 12.2 and 14.5 (Jul 2019). The single-arm rule gives same, low confidence; see rule question 4.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Single-arm rule (efficacy): registry and 8-Ks show all 84 on open-label ganaxolone, no placebo, no bar; HAM-D17 fell 12-14 points. Year 2018 by rule 6. Hinges on rule question 4."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the review's non-clinical summary; sedative anaesthesia at 0.75 and 2 times the MRHD in rats and dogs follows it. Opener, proxy year."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; '6 of 140 women' with loss of consciousness confirmed in the review. The quoted sentence is about pharmacology studies but names toxicology and clinical sedation together. Dog convulsions unscored: rule question 5. 2018 AdCom briefing not checked."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2022,
+   "rule": "Evidence rule 2 (a tier 5 press release is an admissible patient-side source with model_src tier 1-3) and rule 6 (a paired comparison dates from the later side).",
+   "note": "A quotable patient sentence exists: Marinus 8-K 2018-12-10, 'the most common reported adverse events were sedation and dizziness'. Paired with the 2022 FDA review (quote verbatim) it is same, dated 2022; the registry's 6 of 10 vs 0 of 10 agrees.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 2: 8-K sentence of 2018-12-10 is an admissible patient side, so a comparison exists, dated 2022 (rule 6). House rule: model first public (2022) after the drug's patient result (2018) is retro, not same."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Model quote verbatim. The oral-only releases say only 'generally safe and well-tolerated'; the sedation sentence of July 2019 is for the IV-then-oral Part 2 of Magnolia. No oral-only patient sentence found, so untested stands but is not settled.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 3: both Marinus 8-Ks read; no oral-only sentence names sedation and the registry table has no comparator, so no quotable patient side. Untested, unsettled, year 2023 kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "DOI resolves to Guintivano 2023 (PMID 37849304); quote is the abstract's last sentence. Epub 2023-10-18, no preprint found, so 2023 and retro hold. Results name thalamic inhibitory neurons, no receptor gene, no genome-wide hit: rule question 7."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "DOI resolves to García-Baos 2022 (PMID 36029538), epub 2022-08-25; quote verbatim in the abstract. Retro with partial holds; NCT02942004 results posted 2019-06-13. Dosing time (prevention or after onset) and route in mice not read; no opening entry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "Appended from `missing` item 3: Marinus 8-K 2019-07-23 read, quote verbatim; registry day 29 -11.5 vs -13.6. RULE QUESTION 4: unpowered placebo-controlled cohort with no test, unsettled or contra on direction?"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "Appended with `missing` item 3: Marinus 8-K 2019-07-23 read, quote verbatim; model quote verbatim per the checker's read of the 2022 FDA review. Retro for the reason given on safety 3."
+  }
+ ],
+ "missing": [
+  "Sage 8-K filed 2016-07-13 (press release 2016-07-12): Phase 2 brexanolone primary endpoint met, p=0.008; also 'Equal number of patients reported the cluster of dizziness, sedation or somnolence: 3 in each group'. https://www.sec.gov/Archives/edgar/data/1597553/000119312516647341/0001193125-16-647341.txt",
+  "Marinus 8-K filed 2018-12-10 (Magnolia Part 1 IV and Amaryllis interim, exhibit 99.2): https://www.sec.gov/Archives/edgar/data/1267813/000110465918071971/0001104659-18-071971.txt",
+  "Marinus 8-K filed 2019-07-23: Magnolia Part 2 (6-hour IV then 28 days oral, n=33, placebo-controlled), 'HAM-D17 scores at 28 days of treatment were not different from placebo'; the draft has no entry for this mixed-route result. https://www.sec.gov/Archives/edgar/data/1267813/000110465919041464/0001104659-19-041464.txt",
+  "Open-label proof-of-concept study of brexanolone in four women (Kanes 2017, Hum Psychopharmacol, doi 10.1002/hup.2576, first published 2017-03-01; primary outcome safety) is not in patient_trials. It cites Maguire & Mody 2008 and states the third-trimester dose target.",
+  "Gabrd-/- and Gabrd+/- dams treated with SGE-516 in Melón 2018 (doi 10.3389/fendo.2018.00703) are a retrodiction run on the Gabrd system with no entry on that track.",
+  "Possible model with no track, from memory and not re-opened here: the hormone add-back and withdrawal challenge in women with a history of postpartum depression (Bloch 2000, Am J Psychiatry, doi 10.1176/appi.ajp.157.6.924), a human challenge model behind the allopregnanolone-withdrawal rationale.",
+  "Not checked: the November 2018 FDA advisory committee briefing for brexanolone, which could move the engagement and safety comparisons to 2018; Kanes 2017 (Lancet) and Meltzer-Brody 2018 beyond their abstracts."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "1. Sponsor non-clinical studies run before the trials but first public in the FDA review, after the patient result: is retrodiction decided by when the model was run or by when its result was first public? The brief says both ('built or run after' and 'first public after'). Engagement entry 2 and both brexanolone safety entries depend on it.",
+  "2. Is an endogenous level in healthy people (third-trimester plasma allopregnanolone) a model system that can state a dose target, or a sponsor's target, which the dose rule excludes? If it is a model, which reference value sets the magnitude: the 50 ng/mL the sponsor cited or the 8-22 ng/mL of later assays?",
+  "3. A disease model rescued by a drug of another action on the same receptor (THIP, a direct agonist) paired with a positive-modulator class: is that an admissible sibling-drug prediction (`product_in_model: false`) or does the action mismatch leave the track untested?",
+  "4. Dose-finding cohorts with a placebo arm but no power and no hypothesis test, which the sponsor calls positive (ganaxolone IV): unsettled, or scored on direction? And does a trial registered as randomised and masked, but run and reported as open-label without placebo (ganaxolone oral), fall under the single-arm rule?",
+  "5. A harm the model showed (dog convulsions after the infusion stopped) that the regulator ascribed to a regimen patients did not receive and that did not appear in patients: an unscored prediction, or `contra` with `magnitude: opposite`?",
+  "6. A retrodiction run on a system that already has a prospective track (Gabrd mice with SGE-516, 2018): does it get its own entry on that track, or may it be folded into another model_id's note?",
+  "7. A genetic cell-type enrichment that names a neuron class (inhibitory neurons) but no receptor gene, with no genome-wide significant variant, which its authors set beside the approved drug's mechanism: a retrodiction that reproduced the patient result (`retro`), or `untested` with `no_prediction`? Efficacy entry 6 depends on it."
+ ]
+}

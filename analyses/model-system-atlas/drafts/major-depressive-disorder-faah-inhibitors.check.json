@@ -1,0 +1,216 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/major-depressive-disorder-faah-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PubMed 16352709: DOI, epub 2005-12-13 and quote match (abstract read). URB597 proxy opener for the SSR411298 track; untested is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Register page (archived copy) shows first version 29 Apr 2016; Sanofi summary PDF read in full. Endocannabinoids are an objective and a criterion, no result given. Unsettled holds. See rule question 1 for Griebel 2018."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 26713105: quote verbatim in abstract, epub 2015-11-02. Body not obtained (Europe PMC returned no text). Whether this entry should already be retro against PF-04457845 is rule question 1."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Postnov full text (PMC6039207) read: quote verbatim, epub 2018-03-25, no rat data set beside human, so paired. Li 2012 first in PubMed 2011-11-03, so the earlier human FAAH result predates the 2015 rat paper; retrodiction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Griebel 2018 full text read: mg/kg active doses only, no human exposure, occupancy or margin target. FIDELIO day-56 levels (352, 1560, 3440 ng/mL) match the Sanofi summary. no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Keith 2015 abstract; its body could not be read, so a rat-stated human target cannot be excluded. Postnov full text confirms 25 mg came from human occupancy modelling and that 'initial estimates' are unpublished."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gobbi 2005 abstract: quote verbatim. Opener with a non-member proxy, product_in_model false; untested is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Summary PDF read: primary HAM-D day 56 missed at all three doses, escitalopram p = 0.0243; contra on the primary holds. Year 2016 is the register date I confirmed; an earlier Sanofi posting (summary issued 18-Feb-2013) could not be checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT02498392 started 2015-10-07 (registry). Griebel 2018 reliance sentence found verbatim. Keith 2015 abstract names only the spinal nerve ligation model. PubMed lists no depression-model paper for JNJ-42165279."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gobbi 2005 abstract: quote verbatim (PubMed prints 'delta9'). Proxy opener; untested is right."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Summary PDF: TEAE quote verbatim; confusional states, 7 vs 3 discontinuations, two ALT rises confirmed; cognitive tests listed, unreported. Griebel sentence verbatim, epub 2018-02-05, after the drug's own 2016 patient result, so retro. Partial is a call (rule question 3)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Postnov full text: quote verbatim; toxicology margin referred to, not given. Registry serious events 1 of 77 and 1 of 76 confirmed. van Heerden 2021 (PMID 34128434) exists; title matches. unpublished holds."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Postnov 2018 full text (PMC6039207): quote verbatim, PET study 6 March to 15 July 2014. Opener of the occupancy-model track; untested is right. Model first public 2018, before any JNJ-42165279 patient result.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EU register 2015-002007-29 (archived copy): quote verbatim in 'Limitations and caveats', first version 19 Feb 2020. Model public 2018, drug's first patient result 2020, so prospective: same, not retro. Partial fits the 'higher doses' caveat.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2020,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date (registry posting); DRAFTER_BRIEF 6, Dating",
+   "note": "Year correction only. EU register 2015-002007-29, first version 19 Feb 2020, carries the primary result: HDRS17 week 6, eITT, LS mean difference -0.2, p = 0.416. Year 2022 becomes 2020; registry_date 2020-02-19. Contra unchanged. First pass: PubMed 41616640 quote verbatim (abstract). Registry: results first posted 2022-04-07, enriched ITT -0.2 (-1.10, 0.66) p 0.416, full ITT p 0.647. Adjunct design with combination_with set. No pre-2022 disclosure search was possible.",
+   "checked_by": "CHECKER_BRIEF; CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "DRAFTER_BRIEF 6, Dating: year is the earliest public date. EU register results, first version 19 Feb 2020, re-read: primary HDRS17 eITT -0.2, p = 0.416. Draft year set to 2020, source to the register; contra unchanged."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 33335310: DOI and quote match, epub 2020-12-17, 100 mg for 4 days, n = 22 and 21. PMC8105363 returned no body text. Opener, untested is right; the reason depends on entry 6.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF 3: contra from a pairing whose trial source attributes the result to conditions the model never tested; DRAFTER_BRIEF 5, no_prediction",
+   "note": "Quote verbatim, retrodiction flag and year 2020 right. The claim is limited to 'at this dose' (100 mg) and to anxiety processing; patients took 25 mg, scored on HDRS17, and the register says higher doses could have done more. Propose untested, no_prediction.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: does a retrodiction that showed drug activity score contra against earlier failures when run at four times the patient dose on an anxiety readout, or untested/no_prediction? The regimen-mismatch clause is written for safety only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 20571484: DOI and quote match (abstract), epub 2010-06-23. Knockout opener with drug 'class' and product_in_model false; untested is right. A separate system from the inhibitor-dosed rodents.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Register page (archived copy) re-read: first version 29 Apr 2016, summary DFI10560 attached; the PDF quote rests on the earlier check, not re-opened. Knockout public 2010, before any member's MDD result, so prospective; contra on the primary holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Griebel 2018 (doi:10.1038/s41598-018-20895-z) itself sets the rodent tolerability profile beside people: 'twelve single or multiple oral dose tolerability, PK and efficacy studies in man showing that SSR411298 is well tolerated (personal communication)'. The draft's safety entry 2 does not cite it; it is unpublished human data, so it probably changes no status.",
+  "Possible earlier public date for FIDELIO's failure: the Sanofi summary is dated 18-Feb-2013 and the ClinicalTrials.gov record NCT00822744 was last updated 2013-03-15 (no results posted there). Sanofi's own results site and any 2010-2013 pipeline release were not reachable in this check (web search budget exhausted).",
+  "Possible pre-2022 disclosure of the JNJ-42165279 MDD result (primary completion 2019-02-04): not searched for the same reason. PubMed has no 2019-2021 report of the trial; Schmidt 2021 (social anxiety, PMID 33070154) was not opened.",
+  "Candidate human_genetic track, not re-opened here and cited from memory: the FAAH C385A (rs324420) low-activity variant in people and knock-in mice (Dincheva 2015, doi:10.1038/ncomms7395), which concerns fear extinction and anxiety rather than depression. Whether it was compared with MDD patients for this class was not established.",
+  "Models pass: PF-04457845 in healthy volunteers, fear-extinction recall and stress reactivity (Mayo 2020, Biol Psychiatry; cited from memory, not re-opened), a non-member drug in a human experimental-medicine system public before the fMRI study. It could open the healthy-volunteer track earlier, by proxy; no source found compares it with MDD patients."
+ ],
+ "could_not_verify": [
+  "Keith 2015 body text (abstract only).",
+  "Schmidt 2026 body text (paywalled; abstract and registry record read).",
+  "Any Sanofi posting of the DFI10560 summary before 29 Apr 2016.",
+  "Any congress, pipeline or press disclosure of the NCT02498392 result before 2022-04-07.",
+  "The live EU register page was refused to curl; its dates were read from an archived copy and the summary PDF from the register's own attachment link."
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "Engagement retrodiction caused by a non-member drug's human result (PF-04457845, 2011): is the member's model scored `retro` at its own publication against that earlier result (JNJ-42165279 from 2015; SSR411298 from Griebel 2018, which has no human PD of its own), with the member's later human result a fresh prospective `same`? Or, as drafted, does the track stay `untested` until the member's own human data and then score `retro`?",
+  "A registry results record whose content is a sponsor summary carrying an earlier issue date (18-Feb-2013 against a register posting of 29 Apr 2016): when the sponsor's own posting cannot be dated, is the year the register date or the issue date?",
+  "Safety retrodiction where the model is a behavioural cannabinoid battery and the trial measured the matching readout (cognitive tests) but reported only overall adverse-event rates, with two confusional states: `retro` with `partial`, as drafted, or `untested` with `unsettled`?",
+  "Models pass: a healthy-volunteer fMRI study first public after both members failed in MDD, run at four times the patient dose and reading anxiety-related processing against a depression-scale primary endpoint. Is its positive signal a retrodiction that did not reproduce the failures (`contra`, as drafted), or no prediction for the trial's dose and endpoint (`untested`, `no_prediction`, as the checker proposes)?"
+ ]
+}

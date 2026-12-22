@@ -1,0 +1,162 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/anemia-due-to-chronic-disorder-epor-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Im 2011 (PLoS One, epub 2011-09-16) full text read; quote verbatim. Model public 24 years after ESA patient data, so retro is right. Paper shows no human data: paired."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 24623104, epub 2014-03-13; quote verbatim in abstract, which sets preclinical haemoglobin duration beside human reticulocytes. First author is Han H, not Kim: srcLabel should read 'Han 2014'."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Paper states only 'possibility of delayed injection'; no human dose, interval, NOAEL or margin. Phase 3 start dose came from a human dose-conversion analysis (Ko 2026), not animals. no_prediction holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Im 2011 (cisplatin rats, 100 pmol/kg SC). Post-dates patient ESA efficacy, so retro. Chemotherapy-injury model, not a kidney model, as the draft says."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Roger 2025 full text (PMC12079003): quote verbatim, primary endpoint is the non-inferiority response rate, no animal data cited (paired). Interim release opened: Business Wire 11 Apr 2023, 69.6% vs 63.2%; year 2023 holds. NCT04155125 has no results. The judgement's rESP statement is wrong, see missing."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Im 2011; monkeys 1, 3, 10 µg/kg IV, nine doses. Opener is untested. Same paper reports bone marrow hyperplasia at 10 µg/kg with 'no destructive feature'; no blood pressure or thrombosis readout."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2014,
+   "rule": "DRAFTER_BRIEF safety: 'Patients of the tile's own disease decide'; healthy volunteers are admitted only under engagement ('Healthy volunteers count') and dose ('Healthy-volunteer PK counts').",
+   "note": "Quote verbatim in abstract. But subjects were healthy volunteers given one dose; the safety rule lets patients of the tile's disease decide, and names healthy volunteers only for engagement and dose PK. Propose untested until the 2025 patient entry.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Safety rule: patients of the tile's own disease decide; healthy volunteers are admitted only for engagement and dose PK, and single doses are not the monkeys' repeat regimen. Untested until the 2025 patient entry."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Roger 2025 full text: quote verbatim (0 of 800 samples); adverse events comparable to comparator. Interim 2023 release mentions no antibody result, so 2025 holds. Monkeys were IV for 4 weeks, patients SC for 52: see rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 20131103, epub 2010-02-05; quote verbatim in abstract. Public 23 years after patient ESA responses, no human data: paired retro holds. Abstract names no species; 'BALB/c mice and SD rats' not verified.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. It gives half-life and activity relative to rHuEPO only: no human dose, interval, exposure or margin. untested / no_prediction holds; not a retrodiction for dose (no earlier rESP patient result).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2010,
+   "rule": "DRAFTER_BRIEF retrodiction: for engagement and efficacy 'a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction'; one that reproduced the human data is `retro`.",
+   "note": "Quote verbatim in abstract. ESAs raising haemoglobin in renal anaemia was public from 1987-89, so this 2010 efficacy opener is a retrodiction (retrodiction: true), as the draft's own cisplatin-rat opener is scored. Haematocrit rose: retro, not untested.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: efficacy is a target claim; ESA haemoglobin correction in renal anaemia was public from 1987, the rodent result from 2010, and haematocrit rose. Retro; draft entry fixed. Open: whether an inferred product (product_in_model null) carries a status."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "HKEX PDF read as text: quote verbatim; trial 'completed in January 2024', so 2024 holds. NCT05211167 (SYSS-SSS06-HD-III-01) has no results; primary is Hb change, weeks 25-32. Fresh prediction after retro; analogue-is-rESP unproven (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Eastmoney page of 3SBio's release opened: quote verbatim; NMPA approval 2026-03-19, haemodialysis patients already on EPO, two-weekly dosing. Non-inferior to Epiao on haemoglobin; no numbers given. Status unchanged, strengthens only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "rESP patient results exist; the draft says it has none. rESP appears to be 3SBio/Shenyang Sunshine's SSS06 (same sponsor and design as NCT05211167: non-inferiority versus short-acting EPO in maintenance haemodialysis). Phase 3 reported as meeting non-inferiority on haemoglobin change (announced January 2024 per Sina Finance; 3SBio HKEX announcement https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0430/2024043000942.pdf not opened), and NMPA approval in March 2026 (https://flcube.com/?p=60157, opened; https://finance.sina.cn/2026-03-19/detail-inhrpnfr8627719.d.html, not opened). The SSS06 = rESP identity was not confirmed from a primary source. No public rESP animal data were found, so this adds a tier 5 patient result and corrects the context note, and may or may not open a track (rule question 3).",
+  "Efepoetin alfa IV in haemodialysis patients (phase 2, NCT02044653; Ko 2026, doi 10.23876/j.krcp.26.080, epub 2026-07-08): primary endpoint mean haemoglobin change at 12 weeks, 3.19 g/dL versus 2.52 g/dL for darbepoetin. Im 2011 also dosed cisplatin rats IV (n=8), so an IV track of cisplatin-anemic-rat for efepoetin alfa has a model side and a patient primary endpoint. The draft lists the trial under patient_trials only (rule question 4).",
+  "A phase 3 trial of efepoetin alfa in dialysis patients versus darbepoetin (NCT06466785) is recruiting with no results; nothing to score yet.",
+  "No other model system was found compared with patients for this class: no 5/6-nephrectomy or other kidney-disease animal model, no patient-derived system, and no regulator document (no FDA or EMA filing; approvals are Indonesia's BPOM, October 2023, and China's NMPA for rESP).",
+  "Models check (rodent-glycoanalog-epo-bioassay, rESP): no further model system found. No rESP toxicology, kidney-disease animal model or patient-derived system is public (PubMed: Su D + glycosylated EPO analogues returns only PMID 20131103; rESP + haemodialysis + sponsor returns 0); the phase 2 (NCT03950687) and phase 3 (NCT05211167) remain unpublished with no registry results."
+ ],
+ "overall": "accept_with_corrections",
+ "could_not_verify": [
+  "Kim/Han 2014 full text (paywalled): whether it names the rat species or states a dose rationale from animals.",
+  "Europe PMC returned 503 throughout; PubMed, PMC, PLOS and Crossref were used instead.",
+  "Whether any congress abstract reported the phase 1 or phase 2 efepoetin results before 2014 and 2026.",
+  "The 3SBio HKEX announcement and the bioworld SSS06 article (403) were not read; the rESP findings rest on search summaries and one secondary article."
+ ],
+ "rule_questions": [
+  "Safety in healthy volunteers: the brief admits healthy volunteers for engagement and for dose PK but says of safety that 'patients of the tile's own disease decide'. Does a phase 1 healthy-volunteer result (here, no anti-drug antibodies after a single dose) score a safety track, or is it untested until patients are measured?",
+  "Regimen rule against a general claim: the monkeys were dosed IV twice weekly for four weeks and concluded the molecule 'would not be immunogenic'; patients were dosed SC every two or four weeks for up to a year. Does 'a model never run under the regimen ... made no prediction' make this untested, or does a claim the model's authors stated about the molecule in general score across route and schedule?",
+  "A member drug with patient results but no public model of its own (rESP/SSS06): does the sibling drug's model (efepoetin alfa's cisplatin rat, product_in_model false) open a track for it, or does it stay without a track with its trial recorded only in the context note?",
+  "A randomised, active-controlled phase 2 with a primary endpoint but no hypothesis test or success bar (efepoetin alfa IV in haemodialysis): is it scored like the single-arm case, on the direction the model predicted, which would open an IV track, or does it stay under patient_trials?",
+  "For a late member of a long-validated class, the drafter scores the member's own trials as fresh prospective predictions (`same`) after the 2011 `retro` entries, on the strength of the drug-specific claim (longer-lasting than darbepoetin). Is any later trial of the member a fresh prediction, or only one that tests what the model said beyond the known class effect? The phase 3 tested non-inferiority to another ESA, not the longer or larger response the rats showed.",
+  "Models check: the rESP efficacy track scores the phase 3 `same` against Su 2010's three-site analogue, which no source identifies as rESP (product_in_model null; the link is the sponsor's author and the registry's 'adding 3 glycosylation sites'). Does a model whose product is only inferred to be the member drug or a sibling carry a `same`, or must product_in_model be settled true or false first?"
+ ]
+}

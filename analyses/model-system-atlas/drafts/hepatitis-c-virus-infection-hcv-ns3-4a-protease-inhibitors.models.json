@@ -13,7 +13,8 @@
   "ClinicalTrials.gov API: NCT00998985 (grazoprevir protocol 5172-004) results posting date",
   "Europe PMC: (narlaprevir OR SCH 900518 | GS-9256 | vedroprevir OR GS-9451 | voxilaprevir OR GS-9857) AND (chimpanzee OR mice OR rat OR dog OR replicon); paritaprevir/ABT-450 AND chimpanzee/chimeric/humanized (Europe PMC call failed)",
   "PubMed abstracts: Reddy 2012 AAC (PMID 22470110) + PMC3370793 full text Table 2; Tong 2010 narlaprevir (20308381); Yang 2014 GS-9451 (23939899); Yang 2017 GS-9256 (28106531)",
-  "FDA bundle: 209195 (voxilaprevir) and 206619 (paritaprevir) previously grepped for chimpanzee/chimeric/humanized/viral kinetic/exposure-response - no hits"
+  "FDA bundle: 209195 (voxilaprevir) and 206619 (paritaprevir) previously grepped for chimpanzee/chimeric/humanized/viral kinetic/exposure-response - no hits",
+  "furaprevir: draft/check/models grep for furaprevir, TG-2349, TaiGen (no hits); PubMed 'furaprevir OR TG-2349 OR TG2349' (2 hits: phase I healthy-volunteer PK PMID 39832486; unrelated USP21 docking); PubMed TaiGen/DAG181/yimitasvir AND hepatitis C; Crossref TG-2349/furaprevir; ClinicalTrials.gov API (7 trials, NCT02340962 phase 2 results); FDA manifest grep (none); one fc.py search (second rate-limited; Europe PMC call failed)"
  ],
  "added_models": [
   {
@@ -295,6 +296,11 @@
    "lead": "voxilaprevir",
    "outcome": "none",
    "detail": "Clinical-isolate replicon phenotyping (PMID 30728196) is the hcv-gt1b-replicon system (skip rule); 209195 FDA review has no chimp/chimeric/VK model; tox margins sit on rodent-dog-repeat-dose-tox"
+  },
+  {
+   "lead": "furaprevir",
+   "outcome": "none",
+   "detail": "Not tracked under any name (no furaprevir/TG-2349 in draft or models). No published model-to-patient comparison: only a healthy-volunteer phase I PK paper (PMID 39832486), a secondary monograph (Drugs Fut 2022) and synthesis papers; patient results exist only as registry postings (NCT02340962, SVR12 11/13 and 10/12 with PegIFN/RBV); no primary preclinical report, and its replicon potency would be the hcv-gt1b-replicon system (skip rule); not FDA-filed"
   }
  ]
 }
