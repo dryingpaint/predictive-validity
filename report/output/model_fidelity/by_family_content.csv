@@ -1,5 +1,5 @@
 kind,family,disease_content,endpoint_match,held,n,share,models,pairs,wilson_lo,wilson_hi,boot_lo,boot_hi
-animal_model_pharmacology,behaviour_cns_model,healthy_system_symptom,proxy,1,13,0.07692307692307693,11,6,0.013710421242556586,0.333139509210996,0.0,0.2505681818181787
+animal_model_pharmacology,behaviour_cns_model,healthy_system_symptom,proxy,1,14,0.07142857142857142,12,6,0.012722215247890939,0.3146870442415113,0.0,0.23076923076923078
 animal_model_pharmacology,behaviour_cns_model,provoked_disease,proxy,0,4,0.0,3,2,0.0,0.4898908364545974,0.0,0.0
 animal_model_pharmacology,gemm_tumour,engineered_cause,same,3,3,1.0,2,2,0.43850296824495444,1.0,1.0,1.0
 animal_model_pharmacology,genetic_disease_model,engineered_cause,proxy,0,10,0.0,5,5,0.0,0.27753279986288926,0.0,0.0

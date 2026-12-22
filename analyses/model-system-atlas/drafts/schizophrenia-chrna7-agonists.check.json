@@ -198,6 +198,34 @@
    "rule": null,
    "note": "8-K EX-99.1 (2011-01-19) re-opened: TC-5619 'was well tolerated', 'favorable tolerability profile', nausea 5% mild-moderate. Lieberman quote verbatim. Year 2011, same, bradanicline, oral, unselected.",
    "checked_by": "CHECKER_BRIEF / fields"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2014,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date; DRAFTER_BRIEF rule 6 (a track opens at its drug's first public use in the model)",
+   "note": "Feuerbach abstract (PMID 25363835) verbatim; oral dosing confirmed in body. Abstract was public 2014-11: Crossref DOI created 2014-11-03, PubMed entrez 2014-11-04, epub 2015-01-12. Untested opener stands; year and model_first_use_year 2014. ECNP 2013 abstract unread.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Untested agreed (rule 5, not_measured). Rule 6: year is the earliest online date; PubMed entrez 2014-11-04 and Crossref DOI 2014-11-03 precede the 2015-01-12 epub, so year and model_first_use_year are 2014."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2014,
+   "rule": "DRAFTER_BRIEF rule 6: a paired comparison is dated by the later side's earliest public date; retrodiction scored contra when it fails to reproduce prior patient results",
+   "note": "Novartis synopsis read: quote verbatim, CPAL week-4 primary, effect size -0.002, P=0.503, posted 29 Oct 2014. Model abstract public 2014-11-04, after it and after AZD0328 2010: retrodiction, contra stand. Year 2014. Tier 3 for a sponsor database is a judgement.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Contra agreed: retrodiction that failed to reproduce the earlier patient result. Rule 6: paired comparison takes the later side; synopsis posted 2014-10-29, model abstract public 2014-11-04, so year 2014."
   }
  ],
  "missing": [

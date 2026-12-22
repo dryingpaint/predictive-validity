@@ -173,6 +173,62 @@
    "rule": null,
    "checked_by": "CHECKER_BRIEF / fields",
    "note": "Youn 2023 (PMID 36461082, PMC10066830) epub 2022-12-19, print 2023-04; quote verbatim in full text. Opens crisaborole's imiquimod track at its first run with crisaborole, before entry 8 contra; later than the 2020 model_first_use_year correctly."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2022,
+   "rule": "Dating (rule 6): year is the earliest public date; a track opens at its own drug's first use in the model",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in PubMed abstract (36527389). Untested holds. Accepted article was public 2022-12-17 (PubMed entrez date, Crossref DOI created; 2023-01-18 is version of record), so year 2022. Wiley full text 403: stimuli, hence model_id fit, unread.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Untested stands. Rule 6: accepted article public 2022-12-17 (PubMed entrez, Crossref), so year 2022. Rule 9 admits abstract-level reading and the identity rule keeps one slug per system; stimuli unconfirmed, as the confidence note says."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2023,
+   "rule": "Dating (rule 6): earliest public date incl. congress abstract; checker brief: year later than the earliest public date",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in PMC12447663; retro holds (vs placebo not significant, as noted). IASOS skin-biomarker e-poster P2420 (Krueger, Warren) was at EADV Oct 2023 per sponsor release 2023-10-06; poster text itself not read. Year 2023.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: does a within-arm biomarker fall that did not separate from placebo (which fell 20-40%) count as the readout moving in dosed humans, or is it inconclusive (rule 5, unsettled)? Retro and 2025 kept; EADV 2023 poster unread."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2022,
+   "rule": "Dating (rule 6): year is the earliest public date; cell opens at model_first_use_year",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in PubMed abstract (36527389); oral dosing and chronic oxazolone confirmed there. Accepted article public 2022-12-17 (PubMed entrez, Crossref created), so year and model_first_use_year 2022, not 2023. Wiley full text 403.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Untested stands. 'What the model is' and checker step 4: the sponsor's paper offers this mouse for psoriasis, so it is admissible, like the tile's ear-edema mouse. Rule 6: public 2022-12-17, so year and model_first_use_year 2022."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2022,
+   "rule": "Dating (rule 6): a paired comparison's year is the later of its two sides' earliest public dates",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in PubMed abstract (37951245); registry primary matches. Retro holds. Phase 2a primary (PASI week 16, 7.1 vs 13.1, P=0.005) was posted on EU CTR 2015-005279-25 on 2018-10-17; model public 2022-12-17, so year 2022.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retro stands: orismilast's own Phase 2a primary (EU register results, 2018-10-17, re-opened, P=0.005) preceded the model (2022-12-17) and was reproduced. Rule 6: a pairing takes the later side, so year 2022. IASOS post-dates the model."
   }
  ],
  "missing": [
@@ -181,7 +237,8 @@
   "Not missing, checked: ClinPharmR lists '9 studies in subjects with psoriasis' (crisaborole systemic PK); a topical with no model exposure target gives nothing to compare, so no dose entry is owed. LEO 29102 skin-explant cAMP (Pharm Res 2020) and crisaborole AD biomarkers (JACI 2019) are atopic dermatitis and do not import.",
   "[models check] Youn 2023 inducer confirmed from the PMC10066830 full text (NCBI efetch): '70 ul (62.5 mg) of imiquimod (5% Taro Pharmaceuticals) was applied to both sides of the mouse ear daily for four consecutive days', 2% crisaborole ointment 4 h after each application. So Youn 2023 (doi 10.1111/exd.14722, PMID 36461082, online 2022-12-19) is a retrodiction entry owed on the existing pde4-mouse-imiquimod-psoriasiform track, not a new model_id: year 2022, comparison_stated true ('has shown efficacy in patients with psoriasis', its reference 14 = Hashim 2020), result 'crisaborole treatment significantly reduced ear thickness and epidermal thickness compared to vehicle treatment', product_in_model true, retro vs the cited Hashim 2020 result; whether NCT01300052 makes it contra is the adjudicator's call. Resolves the inducer question in the earlier missing item.",
   "[models check] Agree with the model sweep that Dong 2016 JPET (doi 10.1124/jpet.116.232819, PMID 27353073, online 2016-06-27; abstract via Europe PMC, full text 403) adds no model_id: its human monocyte/T-cell TNF-alpha/IL-23/IL-17/IL-22 release belongs on pde4-human-pbmc-cytokine-release (product_in_model true) and its topical compd3 vs PMA-induced mouse-skin cytokine transcription on pde4-mouse-phorbol-ear-edema (product_in_model false), each as a 2016 retrodiction entry with comparison_stated true ('a new topical class that has demonstrated therapeutic benefit for psoriasis and atopic dermatitis in phase 2 or phase 3 studies').",
-  "[models check] Patient trial absent from the draft's crisaborole efficacy track (no 'Hashim', '31279028' or 'intertriginous' anywhere in the draft): Hashim 2020 J Am Acad Dermatol 82:360-365 (doi 10.1016/j.jaad.2019.06.1288, PMID 31279028, online 2019-07-03; abstract read via Europe PMC), crisaborole 2% ointment BID vs vehicle 2:1 in 21 participants with intertriginous, anogenital or facial psoriasis, TLSS improvement 66% vs 9% at 4 weeks, P=.0011, single centre, not registered under crisaborole on ClinicalTrials.gov. Owed as a patient_trials row on pde4-mouse-phorbol-ear-edema (decision 7: a trial fact that changes nothing goes in patient_trials; decision 6: the 2011 contra stands), population noted as site-specific; rule question 10."
+  "[models check] Patient trial absent from the draft's crisaborole efficacy track (no 'Hashim', '31279028' or 'intertriginous' anywhere in the draft): Hashim 2020 J Am Acad Dermatol 82:360-365 (doi 10.1016/j.jaad.2019.06.1288, PMID 31279028, online 2019-07-03; abstract read via Europe PMC), crisaborole 2% ointment BID vs vehicle 2:1 in 21 participants with intertriginous, anogenital or facial psoriasis, TLSS improvement 66% vs 9% at 4 weeks, P=.0011, single centre, not registered under crisaborole on ClinicalTrials.gov. Owed as a patient_trials row on pde4-mouse-phorbol-ear-edema (decision 7: a trial fact that changes nothing goes in patient_trials; decision 6: the 2011 contra stands), population noted as site-specific; rule question 10.",
+  "[models check, orismilast] Patient-side records the draft's orismilast entries do not carry: (a) EU Clinical Trials Register results for the Phase 2a trial of LEO 32731 30 mg vs placebo (EudraCT 2015-005279-25, protocol LP0058-1072 = NCT02888236), first published 2018-10-17, primary endpoint PASI at week 16, least squares mean 7.1 vs 13.1, P=0.005: owed as a patient_trials row with registry_date 2018-10-17 on efficacy 12, and it makes the oxazolone mouse a retrodiction against orismilast's own result; (b) IASOS topline press release 2023-01-09 (all arms met the primary) and AAD 2023 presentation, earlier than the 2023-11-10 paper; (c) EADV 2023 e-poster P2420 'Molecular effects in the skin of psoriasis after oral treatment with orismilast' (Krueger, Warren, Guttman-Yassky), announced in the sponsor release of 2023-10-06 (read on biospace.com; the poster itself was not read), the first public date of the tape-strip data behind engagement 4. Silverberg 2023 full text (doi 10.1111/jdv.18818) stayed unread (Wiley and DTU Orbit 403, not in Europe PMC), so the whole-blood/PBMC stimuli and whether they fit pde4-human-pbmc-cytokine-release are unconfirmed."
  ],
  "overall": "accept",
  "rule_questions": [

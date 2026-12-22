@@ -87,6 +87,7 @@ schizophrenia-chrna7-agonists,dose,,az-trace-dose-cognition,animal,behaviour_cns
 schizophrenia-chrna7-agonists,dose,,rodent-schizophrenia-screens,animal,behaviour_cns_model,rule,untested,yes,"Rodent schizophrenia screens: th(tk-)/th(tk-) mouse PPI and social behaviour, rat apomorphine-PPI, rat novel object recognition"
 schizophrenia-chrna7-agonists,efficacy,,az-trace-dose-cognition,animal,behaviour_cns_model,rule,contra,yes,"AstraZeneca trace-dose cognition models: rat PFC dopamine release and operant learning, mouse NOR, rhesus spatial delayed response"
 schizophrenia-chrna7-agonists,efficacy,,pcp-nest-building-mouse,animal,behaviour_cns_model,rule,contra,yes,Sub-chronic PCP mouse nest-building / social interaction (Lundbeck back-translation)
+schizophrenia-chrna7-agonists,efficacy,,rodent-memory-screens-aqw051,animal,behaviour_cns_model,rule,contra,yes,"Normal-rodent memory screens: mouse object recognition and social recognition, aged-rat water maze"
 schizophrenia-chrna7-agonists,efficacy,,rodent-schizophrenia-screens,animal,behaviour_cns_model,rule,contra,yes,"Rodent schizophrenia screens: th(tk-)/th(tk-) mouse PPI and social behaviour, rat apomorphine-PPI, rat novel object recognition"
 schizophrenia-chrna7-agonists,efficacy,,rodent-schizophrenia-screens,animal,behaviour_cns_model,rule,contra,yes,"Rodent schizophrenia screens: th(tk-)/th(tk-) mouse PPI and social behaviour, rat apomorphine-PPI, rat novel object recognition"
 schizophrenia-chrna7-agonists,engagement,,az-trace-dose-cognition,animal,behaviour_cns_model,rule,untested,yes,"AstraZeneca trace-dose cognition models: rat PFC dopamine release and operant learning, mouse NOR, rhesus spatial delayed response"
@@ -151,6 +152,8 @@ chronic-hepatitis-b-virus-infection-hbv-rna-antisense-sirna,safety,,hbv-hepg2215
 chronic-myeloid-leukemia-abl1-inhibitors,dose,,baf3-bcr-abl-mutagenesis-screen,ex_vivo,cell_line_assay,rule,same,yes,Ba/F3 BCR-ABL cell-based mutagenesis screen
 chronic-myeloid-leukemia-abl1-inhibitors,efficacy,,baf3-bcr-abl-mutagenesis-screen,ex_vivo,cell_line_assay,rule,same,no,Ba/F3 BCR-ABL cell-based mutagenesis screen
 chronic-myeloid-leukemia-abl1-inhibitors,efficacy,,baf3-bcr-abl1-compound-mutant-panel,ex_vivo,cell_line_assay,rule,retro,yes,Ba/F3 cells engineered with clinically reported BCR-ABL1 compound mutants (in vitro IC50 profiling)
+chronic-myeloid-leukemia-abl1-inhibitors,efficacy,,baf3-bcr-abl1-mutant-ic50-panel,ex_vivo,cell_line_assay,rule,retro,yes,Ba/F3 cells expressing native or kinase-domain point-mutant BCR-ABL1 (in vitro IC50 resistance profiling)
+chronic-myeloid-leukemia-abl1-inhibitors,efficacy,,baf3-bcr-abl1-mutant-ic50-panel,ex_vivo,cell_line_assay,rule,retro,yes,Ba/F3 cells expressing native or kinase-domain point-mutant BCR-ABL1 (in vitro IC50 resistance profiling)
 cystic-fibrosis-cftr-correctors,efficacy,,frt-cftr-variant,ex_vivo,cell_line_assay,rule,same,yes,Fischer rat thyroid cells expressing CFTR variants (Ussing chamber)
 cystic-fibrosis-cftr-correctors,efficacy,,frt-cftr-variant,ex_vivo,cell_line_assay,rule,retro,yes,Fischer rat thyroid cells expressing CFTR variants (Ussing chamber)
 cystic-fibrosis-cftr-correctors,engagement,,frt-cftr-variant,ex_vivo,cell_line_assay,rule,same,yes,Fischer rat thyroid cells expressing CFTR variants (Ussing chamber)
@@ -311,6 +314,7 @@ chronic-hepatitis-b-virus-infection-tlr7-agonists,efficacy,,hbv-phh-pbmc-conditi
 chronic-lymphocytic-leukemia-small-lymphocytic-lymphoma-btk-inhibitors,safety,,btk-selectivity-offtarget-assays,ex_vivo,donor_primary_human,rule,same,safety,Kinase selectivity panel and ex-vivo platelet/NK assays vs ibrutinib
 chronic-lymphocytic-leukemia-small-lymphocytic-lymphoma-btk-inhibitors,safety,,btk-selectivity-offtarget-assays,ex_vivo,donor_primary_human,rule,same,safety,Kinase selectivity panel and ex-vivo platelet/NK assays vs ibrutinib
 chronic-myeloid-leukemia-abl1-inhibitors,safety,,hipsc-cardiovascular-cells,ex_vivo,donor_primary_human,rule,retro,safety,"Human iPSC-derived cardiomyocytes, endothelial cells and cardiac fibroblasts (in vitro TKI toxicity screen)"
+chronic-myeloid-leukemia-abl1-inhibitors,safety,,huvec-endothelial-function-assays,ex_vivo,donor_primary_human,rule,retro,safety,"Primary human umbilical vein endothelial cells in 2D culture and engineered microvessels (wound healing, viability, leukocyte adhesion, permeability at clinical Cmax)"
 chronic-obstructive-pulmonary-disease-chrm3-antagonists,dose,,revefenacin-human-bronchus-ex-vivo,ex_vivo,donor_primary_human,rule,retro,yes,"Human isolated bronchial tissue: carbachol-evoked contraction, potency and washout offset (Theravance)"
 chronic-obstructive-pulmonary-disease-chrm3-antagonists,efficacy,,revefenacin-human-bronchus-ex-vivo,ex_vivo,donor_primary_human,rule,retro,yes,"Human isolated bronchial tissue: carbachol-evoked contraction, potency and washout offset (Theravance)"
 chronic-obstructive-pulmonary-disease-chrm3-antagonists,engagement,,revefenacin-human-bronchus-ex-vivo,ex_vivo,donor_primary_human,rule,retro,yes,"Human isolated bronchial tissue: carbachol-evoked contraction, potency and washout offset (Theravance)"
@@ -371,6 +375,7 @@ psoriasis-jak1-inhibitors,engagement,,jak1-human-whole-blood-pstat,ex_vivo,donor
 psoriasis-jak1-inhibitors,safety,,jak1-human-whole-blood-pstat,ex_vivo,donor_primary_human,rule,contra,safety,Human whole-blood cytokine-induced STAT phosphorylation (JAK1 potency and selectivity assay)
 psoriasis-pde4-inhibitors,efficacy,,pde4-human-th17-exvivo-skin-inflammaskin,ex_vivo,donor_primary_human,rule,retro,yes,Human Th17-driven ex vivo skin inflammation model (InflammaSkin; LEO 29102 cream 2.5 mg/g)
 psoriasis-pde4-inhibitors,engagement,,pde4-human-pbmc-cytokine-release,ex_vivo,donor_primary_human,rule,untested,yes,Human PBMC cytokine release (LPS/PHA/ConA-stimulated) and PDE4 enzyme assay
+psoriasis-pde4-inhibitors,engagement,,pde4-human-pbmc-cytokine-release,ex_vivo,donor_primary_human,rule,retro,yes,Human PBMC cytokine release (LPS/PHA/ConA-stimulated) and PDE4 enzyme assay
 psoriasis-pde4-inhibitors,engagement,,pde4-human-th17-exvivo-skin-inflammaskin,ex_vivo,donor_primary_human,rule,untested,yes,Human Th17-driven ex vivo skin inflammation model (InflammaSkin; LEO 29102 cream 2.5 mg/g)
 psoriasis-rorc-inverse-agonists,dose,,human-whole-blood-il17-vtp,ex_vivo,donor_primary_human,rule,same,yes,"Human whole-blood ex vivo IL-17 secretion assay (IC90 target), VTP-43742/AGN-242428"
 psoriasis-rorc-inverse-agonists,engagement,,human-whole-blood-il17-vtp,ex_vivo,donor_primary_human,rule,same,yes,"Human whole-blood ex vivo IL-17 secretion assay (IC90 target), VTP-43742/AGN-242428"
@@ -754,6 +759,7 @@ psoriasis-anti-il23a-antibodies,efficacy,,mouse-surrogate-colitis,animal,inflamm
 psoriasis-pde4-inhibitors,dose,,pde4-mouse-phorbol-ear-edema,animal,inflammatory_disease_model,rule,same,yes,"Mouse phorbol-ester ear edema (topical ointment, 5%)"
 psoriasis-pde4-inhibitors,efficacy,,pde4-mouse-imiquimod-psoriasiform,animal,inflammatory_disease_model,rule,contra,yes,"Imiquimod psoriasis-like mouse (topical DRM02), with phorbol-ester ear and Th2 contact-hypersensitivity models"
 psoriasis-pde4-inhibitors,efficacy,,pde4-mouse-imiquimod-psoriasiform,animal,inflammatory_disease_model,rule,contra,yes,"Imiquimod psoriasis-like mouse (topical DRM02), with phorbol-ester ear and Th2 contact-hypersensitivity models"
+psoriasis-pde4-inhibitors,efficacy,,pde4-mouse-oxazolone-chronic-ear-inflammation,animal,inflammatory_disease_model,rule,retro,yes,"Mouse chronic oxazolone-induced ear skin inflammation (oral orismilast, 10 and 30 mg/kg)"
 psoriasis-pde4-inhibitors,efficacy,,pde4-mouse-phorbol-ear-edema,animal,inflammatory_disease_model,rule,contra,yes,"Mouse phorbol-ester ear edema (topical ointment, 5%)"
 psoriasis-rorc-inverse-agonists,efficacy,,gsk-imq-mouse,animal,inflammatory_disease_model,rule,contra,yes,"Imiquimod mouse, topical GSK2981278"
 psoriasis-rorc-inverse-agonists,efficacy,,il23-minicircle-mouse-bi,animal,inflammatory_disease_model,rule,retro,yes,"IL-23 minicircle mouse, oral BI 730357"
@@ -848,6 +854,7 @@ hyperlipidemia-hcar2-agonists,engagement,,rat-ffa-merck-sp,animal,metabolic_dise
 hyperlipidemia-hcar2-agonists,engagement,,rat-gp-nefa-gsk,animal,metabolic_disease_model,rule,retro,yes,Rat and guinea pig plasma NEFA (GSK)
 hyperlipidemia-hcar2-agonists,safety,,beagle-dog-merck,animal,metabolic_disease_model,rule,same,safety,"Fasted beagle dog, plasma FFA and flushing"
 hypopituitarism-ghr-agonists,dose,,hypox-rat-gh,animal,metabolic_disease_model,override,untested,yes,"Hypophysectomized rat (weight gain, IGF-1)"
+hypopituitarism-ghr-agonists,efficacy,,hypox-rat-gh,animal,metabolic_disease_model,override,untested,yes,"Hypophysectomized rat (weight gain, IGF-1)"
 hypopituitarism-ghr-agonists,efficacy,,hypox-rat-gh,animal,metabolic_disease_model,override,same,yes,"Hypophysectomized rat (weight gain, IGF-1)"
 hypopituitarism-ghr-agonists,efficacy,,hypox-rat-gh,animal,metabolic_disease_model,override,contra,yes,"Hypophysectomized rat (weight gain, IGF-1)"
 hypopituitarism-ghr-agonists,engagement,,hypox-rat-gh,animal,metabolic_disease_model,override,same,yes,"Hypophysectomized rat (weight gain, IGF-1)"
@@ -1930,8 +1937,11 @@ hyperlipidemia-anti-pcsk9-antibodies,efficacy,,rat-ldl-pcsk9-mab,animal,tox_repe
 hyperlipidemia-anti-pcsk9-antibodies,safety,,cyno-repeat-dose-tox-pcsk9-mab,animal,tox_repeat_dose,rule,same,safety,Cynomolgus monkey repeat-dose toxicology (up to 6 months)
 hyperlipidemia-anti-pcsk9-antibodies,safety,,cyno-repeat-dose-tox-pcsk9-mab,animal,tox_repeat_dose,rule,same,safety,Cynomolgus monkey repeat-dose toxicology (up to 6 months)
 hyperlipidemia-anti-pcsk9-antibodies,safety,,hamster-ldl-pcsk9-mab,animal,tox_repeat_dose,rule,same,safety,"Hamster dosed with an anti-PCSK9 antibody (LDL-C, repeat-dose toxicology)"
+hypopituitarism-ghr-agonists,dose,,monkey-albusomatropin,animal,tox_repeat_dose,rule,retro,yes,Monkey PK/PD and repeat-dose toxicology (albusomatropin)
 hypopituitarism-ghr-agonists,dose,,rhesus-monkey-somatrogon,animal,tox_repeat_dose,rule,untested,yes,Rhesus monkey PK/PD and repeat-dose toxicology (somatrogon)
+hypopituitarism-ghr-agonists,engagement,,monkey-albusomatropin,animal,tox_repeat_dose,rule,retro,yes,Monkey PK/PD and repeat-dose toxicology (albusomatropin)
 hypopituitarism-ghr-agonists,engagement,,rhesus-monkey-somatrogon,animal,tox_repeat_dose,rule,retro,yes,Rhesus monkey PK/PD and repeat-dose toxicology (somatrogon)
+hypopituitarism-ghr-agonists,safety,,monkey-albusomatropin,animal,tox_repeat_dose,rule,retro,safety,Monkey PK/PD and repeat-dose toxicology (albusomatropin)
 hypopituitarism-ghr-agonists,safety,,pig-monkey-lipoatrophy,animal,tox_repeat_dose,rule,same,safety,Pig and monkey local tolerability (lipoatrophy)
 hypopituitarism-ghr-agonists,safety,,rhesus-monkey-somatrogon,animal,tox_repeat_dose,rule,retro,safety,Rhesus monkey PK/PD and repeat-dose toxicology (somatrogon)
 influenza-anti-influenza-ha-stem-antibodies,safety,,x31-mouse-monocyte-ade-assessment,animal,tox_repeat_dose,rule,retro,safety,X31 (H3N2) mouse infection and monocytic-cell uptake assays for antibody-dependent enhancement
@@ -2254,7 +2264,9 @@ chronic-lymphocytic-leukemia-small-lymphocytic-lymphoma-ms4a1-directed-depleters
 chronic-lymphocytic-leukemia-small-lymphocytic-lymphoma-ms4a1-directed-depleters,engagement,,veltuzumab-cyno-xenograft,animal,xenograft_cell_line,rule,retro,yes,Cynomolgus monkey B-cell depletion and human lymphoma xenografts dosed with low SC/IP veltuzumab
 chronic-myeloid-leukemia-abl1-inhibitors,efficacy,,bcr-abl-cell-xenograft,animal,xenograft_cell_line,rule,retro,yes,BCR-ABL cell lines and mouse leukemia/xenograft models
 chronic-myeloid-leukemia-abl1-inhibitors,efficacy,,bcr-abl-cell-xenograft,animal,xenograft_cell_line,rule,same,yes,BCR-ABL cell lines and mouse leukemia/xenograft models
+chronic-myeloid-leukemia-abl1-inhibitors,efficacy,,bcr-abl-cell-xenograft,animal,xenograft_cell_line,rule,retro,yes,BCR-ABL cell lines and mouse leukemia/xenograft models
 chronic-myeloid-leukemia-abl1-inhibitors,efficacy,,bcr-abl-cell-xenograft,animal,xenograft_cell_line,rule,untested,yes,BCR-ABL cell lines and mouse leukemia/xenograft models
+chronic-myeloid-leukemia-abl1-inhibitors,efficacy,,bcr-abl-cell-xenograft,animal,xenograft_cell_line,rule,retro,yes,BCR-ABL cell lines and mouse leukemia/xenograft models
 chronic-myeloid-leukemia-abl1-inhibitors,engagement,,bcr-abl-cell-xenograft,animal,xenograft_cell_line,rule,same,yes,BCR-ABL cell lines and mouse leukemia/xenograft models
 colorectal-cancer-anti-egfr-antibodies,dose,,ga201-adcc-orthotopic-xenograft,animal,xenograft_cell_line,rule,untested,yes,Orthotopic KRAS-WT and KRAS-mutant xenografts with NK-cell ADCC assays (GA201)
 colorectal-cancer-anti-egfr-antibodies,dose,,sym004-crc-acquired-cetuximab-resistance-met-xenograft,animal,xenograft_cell_line,rule,untested,yes,"CRC lines with acquired cetuximab resistance and MET activation (GEO-CR, SW48-CR, LIM1215-CR, CACO2-CR) and SW48 xenografts treated at progression on cetuximab (Sym004)"

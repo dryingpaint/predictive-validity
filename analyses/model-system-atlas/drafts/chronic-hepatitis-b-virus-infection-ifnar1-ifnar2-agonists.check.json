@@ -24,7 +24,9 @@
    "proposed_status": "same",
    "proposed_year": 2003,
    "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included",
-   "note": "Bain 2006 Hepatol Res quote verbatim in abstract (epub 2006-05-30). OAS1 mRNA induction in dosed hepatitis C patients was reported at AASLD, Oct 2003 (Balan; natap.org/2003/AASLD/day8_2.htm). Status stands; year 2003."
+   "note": "Bain 2006 Hepatol Res quote verbatim in abstract (epub 2006-05-30). OAS1 mRNA induction in dosed hepatitis C patients was reported at AASLD, Oct 2003 (Balan; natap.org/2003/AASLD/day8_2.htm). Status stands; year 2003.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 dating: status same stands, both sides agree; year is 2003. The AASLD Oct 2003 report (natap.org, re-read) gives OAS1 mRNA about 9-fold at day 7 in dosed hepatitis C patients, after the 2002 monkey paper."
   },
   {
    "cell": "dose",
@@ -46,7 +48,9 @@
    "proposed_status": "same",
    "proposed_year": 2003,
    "rule": "Evidence rule 6 (dating): year is the earliest public date, congress abstract included",
-   "note": "Bain 2006 J Hepatol quote verbatim in abstract (141 h). Human half-life up to 158 h, 'supports dosing every 2-4 wks', was public at AASLD Oct 2003. Year 2003. 'Same' rests on a qualitative regimen statement: see rule question 1."
+   "note": "Bain 2006 J Hepatol quote verbatim in abstract (141 h). Human half-life up to 158 h, 'supports dosing every 2-4 wks', was public at AASLD Oct 2003. Year 2003. 'Same' rests on a qualitative regimen statement: see rule question 1.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does a qualitative regimen statement ('may offer the benefits of less frequent dosing') count as a stated regimen target, or is it no_prediction (untested)? If same stands, rule 6 dates it 2003 (AASLD: dosing every 2-4 weeks)."
   },
   {
    "cell": "efficacy",
@@ -76,7 +80,9 @@
    "quote_found": "abstract_only",
    "status_supported": true,
    "rule": "safety: a tolerability statement in an efficacy or PK paper is a scored prediction",
-   "note": "Abstract carries no tolerability statement, so untested/unpublished fits. Osborn 2002 full text was refused (403, no open copy), so a 'well tolerated' sentence in the body, which would be scored against the patients' lung-function decline, is not excluded."
+   "note": "Abstract carries no tolerability statement, so untested/unpublished fits. Osborn 2002 full text was refused (403, no open copy), so a 'well tolerated' sentence in the body, which would be scored against the patients' lung-function decline, is not excluded.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 3: no quotable tolerability statement, so untested; reason unpublished (rule 5). Abstract has none; Osborn 2002 full text closed (publisher 403, no open copy), so a body statement scorable against Colvin 2015 is not excluded."
   },
   {
    "cell": "engagement",
@@ -110,6 +116,86 @@
    "rule": "Evidence rule 5: no_prediction (no human dose, exposure or margin stated); dose scored only on a target the model stated",
    "note": "Chang 2006 quote verbatim in abstract. 68.2 h subcutaneous half-life and 67.9% bioavailability at 90 microg/kg are there; no human dose, interval or margin stated. Untested / no_prediction, 2006 holds.",
    "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "retrodiction: engagement model public after a patient result on the same target is retro, never same; rule 6 dating (print 2012 precedes site posting 2013)",
+   "note": "Fu 2012 full text read (PDF, www.cmbp.net.cn; issue 2012-12-10); quote verbatim. Monkey serum 2-5OAS rise postdates patient OAS induction (Merritt 1992, PMID 1640114). Retro, 2012, class level hold. No untested opener, as on the draft's other retro-first tracks; lint passes.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: cell opens untested at model_first_use_year; dose target and margin stated by the model source before any human result",
+   "note": "Fu 2012 full text read (PDF, www.cmbp.net.cn; issue 2012-12-10); quote verbatim. Paper states 600 microg per dose from the 10 microg/kg monkey OAS dose, every 14 days, and a 600-1000-fold single-dose margin. No human result public in 2012. Opener holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "dose table: model stated the effective exposure was tolerated and patients were dosed to target without that toxicity: same, margin_stated true; rule 6 dating (epub 2016-12-20)",
+   "note": "Ding 2017 full text read (PMC5401974). Patients took 600, 750, 900 microg every 2 weeks; 31 of 32 completed; 750 chosen for Phase 2, 1.25x the model's 600, so within_2x. No earlier report found; NCT01997944 has no results.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "retrodiction: efficacy model public after a patient result on the same target (peginterferon alfa-2a in hepatitis B, Lau 2005, PMID 15987917)",
+   "note": "Fu 2012 full text read (PDF, www.cmbp.net.cn; issue 2012-12-10); quote verbatim; 69.96% vs 74.08% HBV DNA inhibition, day 9. Retro, 2012 hold. A cell line is in vitro; model_kind has no such value, ex_vivo is nearest: rule question, not corrected.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "efficacy is scored on the trial's primary endpoint; a secondary governs only when the sponsor pre-specified it as the proof-of-concept gate (DRAFTER_BRIEF efficacy; CHECKER_BRIEF 3, efficacy scored on a secondary endpoint)",
+   "note": "NCT01997944 registers adverse events as primary and HBV DNA fall as a secondary, with no gate or success bar; 8 per arm, P=0.35, no dose-response. Untested (unsettled), trial kept in patient_trials as efficacy 2 does.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy rule: primary endpoint governs unless the sponsor pre-specified a secondary as proof-of-concept gate. NCT01997944's primary is adverse events; HBV DNA is a plain secondary, no hypothesis or bar in Ding 2017. Untested, unsettled (rule 5)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": "Evidence rule 6: cell opens untested at model_first_use_year; a model's named harms and tolerability statements are scored safety predictions",
+   "note": "Fu 2012 full text read (PDF, www.cmbp.net.cn; issue 2012-12-10); quote found (spacing differs). White-cell fall in the 13-week monkey study, fever, red-cell, platelet falls and ALT/AST rise after 10 mg/kg all there. No patient result public by 2012. Opener holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "safety: the model's stated prediction held in this disease's own patients; only the same drug's earlier patient result makes a safety model a retrodiction",
+   "note": "Ding 2017 full text read; quote verbatim. Patients' neutrophil, white-cell, platelet and haemoglobin falls, fever (7 of 24) and one ALT above 10x ULN match the monkey findings. Same on direction, 2016. No neutralising antibody in patients.",
+   "checked_by": "CHECKER_BRIEF / models"
   }
  ],
  "missing": [
@@ -117,7 +203,8 @@
   "Monkey model for a sibling albumin-interferon alfa-2b fusion with no track: Huang 2007, Eur J Pharm Biopharm 67:301, doi:10.1016/j.ejpb.2007.02.015 (PMID 17418549, epub 2007-02-25): serum 2',5'-OAS activity raised for 14 days in monkeys. Public after the 2003 human OAS1 data, so an engagement retrodiction (product_in_model false).",
   "Dose in this disease's own patients: Colvin 2015 (doi:10.1111/jgh.12671) is a pharmacokinetic evaluation of albinterferon every 2 or 4 weeks in HBeAg-positive hepatitis B. The brief makes a later patient PK source its own dated dose entry (2014); the PK values are in the paywalled full text, which neither side read.",
   "The duck paper (Bingfa 2009) also reports STAT1, ISGF3 and OAS1 induction in HepG2 2.2.15 cells, an engagement readout of the same system that the draft scores for efficacy only.",
-  "Searched and not found: a hepatitis B animal model run with albinterferon itself; any public animal PK, PD or toxicology for the rHSA/IFN alpha-2a member (PubMed only; Europe PMC was down and Chinese-language journals were not searched); a press release or filing reporting a hepatitis B failure beyond the early stop of NCT00964665, which the draft records."
+  "Searched and not found: a hepatitis B animal model run with albinterferon itself; any public animal PK, PD or toxicology for the rHSA/IFN alpha-2a member (PubMed only; Europe PMC was down and Chinese-language journals were not searched); a press release or filing reporting a hepatitis B failure beyond the early stop of NCT00964665, which the draft records.",
+  "Other animal systems in Fu 2012 (doi:10.3969/cmba.j.issn.1673-713X.2012.06.001) for rHSA/IFN alpha-2a with no track, each a safety statement that can be paired with Ding 2017: mouse central-nervous-system safety pharmacology (no evident effect at 100-600 microg/kg; patients on 900 microg reported dizziness and drowsiness), dog respiratory and cardiovascular safety pharmacology, and rat 13-week subcutaneous toxicology (hair loss; basically safe dose 1000 microg/kg). The same paper also has mouse and rat distribution and pharmacokinetics."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [

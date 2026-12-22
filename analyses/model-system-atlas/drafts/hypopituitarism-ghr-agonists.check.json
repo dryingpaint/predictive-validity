@@ -215,6 +215,91 @@
    "quote_found": "abstract_only",
    "rule": "Evidence rule 6 (dating: earliest date the comparison was public, press release or congress abstract included)",
    "note": "OPKO presented 12-month pediatric phase 2 HV at ENDO 2015 (2015-03-05; release says HV 10.5-12.5 cm, comparable to daily Genotropin). Rat model 2010 precedes. Same, year 2015 confirmed."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "quote_found": "abstract_only",
+   "rule": "Evidence rule 6 (a track opens untested at its own drug's first use in the model)",
+   "note": "DOI resolves to Osborn 2002 (PMID 12450581, PubMed 2002-11-27, print 2002-12-05); quote verbatim in abstract, monkey doses. Full text not opened (403). Opener untested, 2002 holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "status_supported": false,
+   "checked_by": "CHECKER_BRIEF / models",
+   "quote_found": "verbatim",
+   "proposed_status": "retro",
+   "proposed_year": 2002,
+   "rule": "Retrodiction (engagement: model result first public after a patient result) scored retro, never same; evidence rule 6 (year = earliest date both sides were public)",
+   "note": "Quote verbatim (PMC4584421). HGS release 2002-10-08 (web.archive.org/web/20021021020330/http://www.hgsi.com/news/press/02-10-08_albutropin.html): IGF-1 restored in 42 GHD adults, lasting 5-6 days, before Osborn was public (2002-11-27). Retro at 2002; Cohen-Barak 2015 then a fresh same.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule, evidence rule 6: Osborn's monkey IGF-1 first public 2002-11-27, after HGS 2002-10-08 release (IGF-1 restored in GHD adults); reproduced, so retro at 2002, never same. Cohen-Barak 2015 needs a fresh entry."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "quote_found": "abstract_only",
+   "rule": "Evidence rule 6 (opener untested at the drug's first use in the model)",
+   "note": "Quote verbatim in Osborn 2002 abstract; a less-than-daily regimen is stated, no human dose or margin. Full text not opened (403). Opener untested, 2002 holds."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "status_supported": false,
+   "checked_by": "CHECKER_BRIEF / models",
+   "quote_found": "verbatim",
+   "proposed_status": "retro",
+   "proposed_year": 2002,
+   "rule": "Checker rule 3: margin_stated needs a model source stating the margin before the trial; dose retrodiction (same drug's own earlier patient result); evidence rule 6",
+   "note": "Monkey NOAEL is data on file first cited in the trial paper: no prior model source, margin_stated false. Regimen claim (Osborn, 2002-11-27) post-dates HGS 2002-10-08 patient PK/IGF-1 result: retro 2002, model_src Osborn.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Checker rule 3: NOAEL was data on file, no prior model source, margin_stated false. Dose retrodiction rule: Osborn's regimen claim (2002-11-27) post-dates albusomatropin's own patient PK/IGF-1 result (HGS 2002-10-08); reproduced, so retro at 2002."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "quote_found": "abstract_only",
+   "rule": "Evidence rule 5 (untested, unsettled); model_first_use_year identical on every entry sharing a model_id",
+   "note": "Rat quote verbatim (abstract only). EudraCT 2013-004468-69 (2016-11-16) quote verbatim: primary 6-month HV, no analysis, no conclusions. Untested/unsettled holds. model_first_use_year 2010 is wrong for hypox-rat-gh: this use is 2002."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "quote_found": "abstract_only",
+   "rule": "Evidence rule 6 (opener untested; year = first public date of the model's safety claim)",
+   "note": "DOI resolves to Ashkenazi 2016 (PMID 27552669, epub 2016-08-03); quote verbatim in abstract; full text paywalled. Opener untested holds. Cell opens 2016 though model_first_use_year is 2002 (tox unpublished until then)."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "quote_found": "verbatim",
+   "rule": "Retrodiction (safety: the same drug's own earlier patient result); reproduced -> retro, never same",
+   "note": "Quote verbatim (PMC4584421, epub 2015-08-18). Monkey claim (2016-08-03) post-dates volunteer result and GHD-adult results (HGS release 2002-10-08, well tolerated; EudraCT 2012-004975-37, 2016-07-14). Retro 2016 holds; monkey side abstract only."
   }
  ],
  "missing": [
@@ -222,7 +307,8 @@
   "Somatrogon injection-site lipoatrophy in children after approval: case series doi 10.4274/jcrpe.galenos.2025.2025-10-16 (2025, 3 cases, 'documented only once previously') and doi 10.3390/children12010058 (2025). A harm rats/monkeys could show; a possible safety contra on a somatrogon tox track.",
   "Somatrogon regulator nonclinical reviews (FDA BLA 761184 / EMA Ngenla EPAR 2022) are not in the source bundle and were not checked; model_filed for somatrogon entries remains unsourced.",
   "Somatrogon phase 2 pediatric trial (Zelinska 2017, 10.1210/jc.2016-3547) with daily r-hGH arm: an earlier efficacy/engagement datum on the rat track (adequate catch-up growth; 0.66 mg/kg/wk closest to daily) not listed in patient_trials.",
-  "Somatrogon monkey track: whether Hershkovitz 2016 full text (paywalled) or FDA BLA 761184 nonclinical review states a human starting dose/margin or examined injection-site lipoatrophy in monkeys was not checked; could change dose 5 / safety 3."
+  "Somatrogon monkey track: whether Hershkovitz 2016 full text (paywalled) or FDA BLA 761184 nonclinical review states a human starting dose/margin or examined injection-site lipoatrophy in monkeys was not checked; could change dose 5 / safety 3.",
+  "Albusomatropin's first patient result: HGS press release and GRS/IGF Society poster, 2002-10-08 (http://web.archive.org/web/20021021020330/http://www.hgsi.com/news/press/02-10-08_albutropin.html): phase 1 in 42 GHD adults, 'very well tolerated', 'As expected based on preclinical results, Albutropin remains in the blood substantially longer', IGF-1 restored dose-dependently, responses 'lasting from five to six days'. No new model system, but a tier 5 patient-side comparison on the monkey-albusomatropin track that predates Osborn 2002 (public 2002-11-27) and Cohen-Barak 2015; the draft has no 2002 entry for it in engagement, dose or safety."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
