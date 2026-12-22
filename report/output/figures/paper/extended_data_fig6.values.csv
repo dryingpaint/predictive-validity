@@ -1,46 +1,46 @@
 panel,group,label,n,matched,contradicted,not_compared,lo,hi,harm,type,family,tracks,pairs,share
-a,outcome,Class approved,53.0,43.0,5.0,5.0,0.041,0.203,,,,,,
-a,outcome,Class never approved,41.0,18.0,18.0,5.0,0.299,0.59,,,,,,
-a,tier,"Direct (occupancy, free target)",26.0,14.0,9.0,3.0,0.194,0.538,,,,,,
-a,tier,Proximal (the target's product),34.0,25.0,5.0,4.0,0.064,0.301,,,,,,
-a,tier,Downstream biomarker,32.0,22.0,7.0,3.0,0.11,0.388,,,,,,
-a,area,Oncology,37.0,25.0,10.0,2.0,0.154,0.43,,,,,,
-a,area,Autoimmune,9.0,6.0,2.0,1.0,0.063,0.547,,,,,,
-a,area,Infectious disease,9.0,7.0,1.0,1.0,0.02,0.435,,,,,,
+a,outcome,Class approved,43.0,34.0,4.0,5.0,0.037,0.216,,,,,,
+a,outcome,Class never approved,35.0,14.0,17.0,4.0,0.33,0.644,,,,,,
+a,tier,"Direct (occupancy, free target)",21.0,11.0,8.0,2.0,0.208,0.591,,,,,,
+a,tier,Proximal (the target's product),27.0,18.0,5.0,4.0,0.082,0.367,,,,,,
+a,tier,Downstream biomarker,28.0,19.0,6.0,3.0,0.102,0.395,,,,,,
+a,area,Oncology,33.0,22.0,9.0,2.0,0.151,0.442,,,,,,
 a,area,Other,7.0,5.0,1.0,1.0,0.026,0.513,,,,,,
-a,area,Endocrine,6.0,5.0,1.0,0.0,0.03,0.564,,,,,,
-a,area,Neurology,6.0,4.0,2.0,0.0,0.097,0.7,,,,,,
-a,area,Respiratory,5.0,1.0,3.0,1.0,0.231,0.882,,,,,,
-a,area,Metabolic,4.0,1.0,0.0,3.0,0.0,0.49,,,,,,
+a,area,Autoimmune,6.0,3.0,2.0,1.0,0.097,0.7,,,,,,
+a,area,Endocrine,5.0,4.0,1.0,0.0,0.036,0.624,,,,,,
+a,area,Neurology,5.0,3.0,2.0,0.0,0.118,0.769,,,,,,
+a,area,Infectious disease,4.0,3.0,1.0,0.0,0.046,0.699,,,,,,
+a,area,Respiratory,4.0,1.0,2.0,1.0,0.15,0.85,,,,,,
 a,area,Allergy,3.0,1.0,2.0,0.0,0.208,0.939,,,,,,
+a,area,Metabolic,3.0,0.0,0.0,3.0,0.0,0.561,,,,,,
 b,,,9.0,,,,,,cardiovascular,silent,,,,
 b,,,12.0,,,,,,cardiovascular,stated_safe,,,,
 b,,,2.0,,,,,,cardiovascular,false_alarm,,,,
-b,,,4.0,,,,,,metabolic_endocrine_bone,silent,,,,
+b,,,3.0,,,,,,metabolic_endocrine_bone,silent,,,,
 b,,,13.0,,,,,,metabolic_endocrine_bone,stated_safe,,,,
-b,,,5.0,,,,,,metabolic_endocrine_bone,false_alarm,,,,
-b,,,11.0,,,,,,immune,silent,,,,
-b,,,5.0,,,,,,immune,stated_safe,,,,
+b,,,4.0,,,,,,metabolic_endocrine_bone,false_alarm,,,,
+b,,,10.0,,,,,,immune,silent,,,,
+b,,,4.0,,,,,,immune,stated_safe,,,,
 b,,,0.0,,,,,,immune,false_alarm,,,,
-b,,,7.0,,,,,,haematological,silent,,,,
+b,,,6.0,,,,,,haematological,silent,,,,
 b,,,6.0,,,,,,haematological,stated_safe,,,,
 b,,,2.0,,,,,,haematological,false_alarm,,,,
 b,,,7.0,,,,,,cns,silent,,,,
 b,,,5.0,,,,,,cns,stated_safe,,,,
 b,,,1.0,,,,,,cns,false_alarm,,,,
-b,,,5.0,,,,,,gastrointestinal,silent,,,,
+b,,,4.0,,,,,,gastrointestinal,silent,,,,
 b,,,6.0,,,,,,gastrointestinal,stated_safe,,,,
 b,,,2.0,,,,,,gastrointestinal,false_alarm,,,,
-b,,,8.0,,,,,,liver,silent,,,,
+b,,,7.0,,,,,,liver,silent,,,,
 b,,,4.0,,,,,,liver,stated_safe,,,,
 b,,,0.0,,,,,,liver,false_alarm,,,,
-b,,,4.0,,,,,,skin,silent,,,,
+b,,,3.0,,,,,,skin,silent,,,,
 b,,,3.0,,,,,,skin,stated_safe,,,,
 b,,,3.0,,,,,,skin,false_alarm,,,,
-b,,,3.0,,,,,,other,silent,,,,
+b,,,2.0,,,,,,other,silent,,,,
 b,,,3.0,,,,,,other,stated_safe,,,,
 b,,,4.0,,,,,,other,false_alarm,,,,
-b,,,5.0,,,,,,ocular,silent,,,,
+b,,,3.0,,,,,,ocular,silent,,,,
 b,,,1.0,,,,,,ocular,stated_safe,,,,
 b,,,2.0,,,,,,ocular,false_alarm,,,,
 b,,,2.0,,,,,,respiratory,silent,,,,
@@ -52,29 +52,28 @@ b,,,1.0,,,,,,renal,false_alarm,,,,
 b,,,1.0,,,,,,musculoskeletal,silent,,,,
 b,,,0.0,,,,,,musculoskeletal,stated_safe,,,,
 b,,,1.0,,,,,,musculoskeletal,false_alarm,,,,
-c,,,,12.0,,,0.769,1.0,,,organ_pharmacology_animal,13.0,9.0,0.923
+c,,,,8.0,,,0.7,1.0,,,organ_pharmacology_animal,9.0,6.0,0.889
 c,,,,7.0,,,0.625,1.0,,,biochemical_assay,8.0,8.0,0.875
-c,,,,13.0,,,0.583,1.0,,,target_lof_genetics,16.0,12.0,0.812
-c,,,,12.0,,,0.5,1.0,,,donor_primary_human,15.0,11.0,0.8
-c,,,,8.0,,,0.6,1.0,,,nonrodent_disease_model,10.0,9.0,0.8
+c,,,,7.0,,,0.7,1.0,,,nonrodent_disease_model,8.0,7.0,0.875
+c,,,,11.0,,,0.583,1.0,,,target_lof_genetics,13.0,10.0,0.846
 c,,,,4.0,,,0.4,1.0,,,behaviour_cns_model,5.0,5.0,0.8
+c,,,,8.0,,,0.4,1.0,,,donor_primary_human,11.0,8.0,0.727
 c,,,,4.0,,,0.4,1.0,,,cell_line_assay,6.0,4.0,0.667
-c,,,,10.0,,,0.316,0.875,,,target_knockout,17.0,14.0,0.588
+c,,,,11.0,,,0.347,0.882,,,target_knockout,18.0,15.0,0.611
 c,,,,4.0,,,0.222,1.0,,,syngeneic_tumour,7.0,5.0,0.571
-c,,,,80.0,,,0.471,0.654,,,tox_repeat_dose,141.0,98.0,0.567
-c,,,,10.0,,,0.263,0.812,,,tox_cv_safety_pharm,19.0,11.0,0.526
-c,,,,3.0,,,0.2,0.8,,,infected_or_chimeric_liver,6.0,4.0,0.5
-c,,,,11.0,,,0.286,0.696,,,xenograft_cell_line,23.0,21.0,0.478
+c,,,,9.0,,,0.222,0.834,,,tox_cv_safety_pharm,17.0,10.0,0.529
+c,,,,62.0,,,0.422,0.612,,,tox_repeat_dose,119.0,87.0,0.521
 c,,,,10.0,,,0.273,0.722,,,metabolic_disease_model,21.0,13.0,0.476
+c,,,,10.0,,,0.25,0.667,,,xenograft_cell_line,22.0,20.0,0.455
 c,,,,2.0,,,0.0,0.667,,,inflammatory_disease_model,6.0,6.0,0.333
 c,,,,4.0,,,,,,,allergen_challenge_human,4.0,3.0,1.0
 c,,,,3.0,,,,,,,pkpd_occupancy_animal,3.0,3.0,1.0
 c,,,,4.0,,,,,,,genetic_disease_model,6.0,3.0,0.667
 c,,,,2.0,,,,,,,patient_material_ex_vivo,3.0,3.0,0.667
+c,,,,2.0,,,,,,,infected_or_chimeric_liver,5.0,3.0,0.4
 c,,,,1.0,,,,,,,humanised_mouse,4.0,3.0,0.25
 c,,,,1.0,,,,,,,xenograft_pdx,4.0,3.0,0.25
-c,,,,3.0,,,,,,,pharmacological_challenge_human,3.0,2.0,1.0
-c,,,,2.0,,,,,,,qsp_mechanistic,2.0,2.0,1.0
 c,,,,1.0,,,,,,,cross_indication,1.0,1.0,1.0
+c,,,,1.0,,,,,,,qsp_mechanistic,1.0,1.0,1.0
 c,,,,0.0,,,,,,,gemm_tumour,1.0,1.0,0.0
 c,,,,0.0,,,,,,,pharmacogenetic_stratification,1.0,1.0,0.0

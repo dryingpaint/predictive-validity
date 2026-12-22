@@ -1932,7 +1932,10 @@ def evidence_framework():
     journal.save(fig, trend_values("evidence_framework"), values)
 
 ATLAS = os.path.join(frame.REPO, "analyses", "model-system-atlas", "lessons")
-GLANCE = os.path.join(frame.REPO, "analyses", "model-system-atlas", "glance.csv")
+# The atlas tables every report and paper figure reads: the 166 three-program mechanisms the manuscript reports, held
+# fixed (analyses/model-system-atlas/paper_freeze/README.md) while the atlas itself goes on growing
+ATLAS_FROZEN = os.path.join(frame.REPO, "analyses", "model-system-atlas", "paper_freeze")
+GLANCE = os.path.join(ATLAS_FROZEN, "glance.csv")
 # The efficacy headline of an atlas tile, read with the direction its headline model pointed and, for a matched yes,
 # what the class's definitive efficacy evidence then showed (lessons/direction.py): (key, label, colour)
 ATLAS_EFFICACY = [("yes_definitive", "Said it would work; definitive efficacy confirmed", journal.BLUE),
@@ -1970,10 +1973,10 @@ def efficacy_headlines() -> pd.DataFrame:
     direction.py outcome), a definitive trial that failed counting as a failed prediction."""
     g = pd.read_csv(GLANCE, keep_default_na=False)
     g = g[g.question.eq("efficacy")].drop_duplicates("slug")[["slug", "status", "modality", "track_id"]]
-    d = pd.read_csv(os.path.join(ATLAS, "efficacy_direction.csv"), keep_default_na=False)
+    d = pd.read_csv(os.path.join(ATLAS_FROZEN, "efficacy_direction.csv"), keep_default_na=False)
     d = d.drop_duplicates(["slug", "track_id"]).set_index(["slug", "track_id"]).direction
-    later = pd.read_csv(os.path.join(ATLAS, "efficacy_outcome.csv")).set_index("slug").outcome
-    approved = pd.read_csv(os.path.join(ATLAS, "engagement_vs_efficacy.csv")).set_index("slug").approved
+    later = pd.read_csv(os.path.join(ATLAS_FROZEN, "efficacy_outcome.csv")).set_index("slug").outcome
+    approved = pd.read_csv(os.path.join(ATLAS_FROZEN, "engagement_vs_efficacy.csv")).set_index("slug").approved
     yes = {"definitive": "yes_definitive", "surrogate_only": "contra", "stopped_other": "yes_early",
            "pending": "yes_early"}
     kind = ["no_held" if s == "same" and d.get((slug, k)) == "no" else yes[later[slug]] if s == "same" else s
@@ -1984,7 +1987,7 @@ def efficacy_headlines() -> pd.DataFrame:
 def kind_rates(seed: int = ATLAS_SEED) -> pd.DataFrame:
     """Per evidence-list kind (ATLAS_KIND), the compared efficacy tracks whose model said the drug would work
     (lessons families.csv) and how many held, with a 95% interval from resampling disease-mechanism pairs."""
-    f = pd.read_csv(os.path.join(ATLAS, "families.csv"))
+    f = pd.read_csv(os.path.join(ATLAS_FROZEN, "families.csv"))
     f = f[f.question.eq("efficacy") & f.final.isin(["same", "contra"]) & f.pred.eq("yes")]
     f = f.assign(kind=f.family.map(ATLAS_KIND), held=f.final.eq("same"))
     rng = np.random.default_rng(seed)
@@ -2122,7 +2125,7 @@ def main():
         if os.path.exists(os.path.join(OUT, "target_origin", "origin_trend.csv")) and os.path.exists(
                 os.path.join(OUT, "disease_burden", "status.csv")):
             future_directions()
-    if os.path.exists(os.path.join(ATLAS, "engagement_vs_efficacy.csv")):
+    if os.path.exists(os.path.join(ATLAS_FROZEN, "engagement_vs_efficacy.csv")):
         model_efficacy()
     if os.path.exists(os.path.join(OUT, "target_origin", "route_contrasts.csv")) and os.path.exists(
             os.path.join(OUT, "single_target", "universe.csv")):

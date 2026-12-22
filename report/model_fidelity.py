@@ -428,8 +428,8 @@ def mantel_haenszel(f: pd.DataFrame, strata: str, col: str, top: str) -> dict:
 
 def analyse() -> dict:
     os.makedirs(OUT, exist_ok=True)
-    lab = pd.read_csv(LABELS)
     f = labelled()
+    lab = pd.read_csv(LABELS).merge(f[["slug", "model_id"]].drop_duplicates(), on=["slug", "model_id"])  # the models analysed
     rng = np.random.default_rng(figures.ATLAS_SEED)
     num = {"predictions": len(f), "held": int(f.held.sum()), "models": len(lab), "pairs": int(f.slug.nunique()),
            "kappa": {"disease_content": kappa(lab.content_a, lab.content_b),
