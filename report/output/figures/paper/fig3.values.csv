@@ -1,17 +1,16 @@
-level,group,disease_content,family,kind_group,held,predictions,lo,hi
-group,Driven by the disease's cause,patients_disease+engineered_cause,,,98,194,0.40216522731784793,0.6057229437229438
-subgroup,The patients' own disease,patients_disease,,,44,71,0.4657167318982387,0.76
-family,The patients' own disease,,target_lof_genetics,Tests causation in people,9,11,0.5454545454545454,1.0
-family,The patients' own disease,,patient_material_ex_vivo,Perturbs the target outside the patient,13,20,0.4,0.8333333333333334
-family,The patients' own disease,,xenograft_pdx,Tests it in another species,7,15,0.15384615384615385,0.7779761904761894
-subgroup,The cause put into a model,engineered_cause,,,54,123,0.3332720588235294,0.5555817610062892
-family,The cause put into a model,,cell_line_viral,Perturbs the target outside the patient,6,8,0.42857142857142855,1.0
-family,The cause put into a model,,infected_or_chimeric_liver,Tests it in another species,6,10,0.25,0.875
-family,The cause put into a model,,syngeneic_tumour,Tests it in another species,6,11,0.2,0.8891666666666651
-family,The cause put into a model,,xenograft_cell_line,Tests it in another species,21,45,0.2916666666666667,0.6382978723404256
-family,The cause put into a model,,cell_line_cancer,Perturbs the target outside the patient,3,12,0.0,0.5555555555555556
-family,The cause put into a model,,genetic_disease_model,Tests it in another species,0,9,0.0,0.0
-group,Driven by another trigger,provoked_disease+healthy_system_symptom,,,46,120,0.24242424242424243,0.5426858388704315
-family,Driven by another trigger,,metabolic_disease_model,Tests it in another species,12,18,0.4375,0.8666666666666667
-family,Driven by another trigger,,inflammatory_disease_model,Tests it in another species,18,52,0.16071428571428573,0.5714285714285714
-family,Driven by another trigger,,behaviour_cns_model,Tests it in another species,1,14,0.0,0.2727272727272727
+level,group,family,held,predictions,lo,hi,ratio
+group,Driven by the disease's cause,,98.0,194.0,0.40216522731784793,0.6057229437229438,
+group,Driven by another trigger,,46.0,120.0,0.24241202346041058,0.5400135135135135,
+ratio,,,,,0.8880842786684907,2.0981071044856296,1.3177947108919765
+family,Driven by the disease's cause,target_lof_genetics,9.0,11.0,0.5833333333333334,1.0,
+family,Driven by the disease's cause,cell_line_viral,6.0,8.0,0.42857142857142855,1.0,
+family,Driven by another trigger,metabolic_disease_model,12.0,18.0,0.44427083333333334,0.8823529411764706,
+family,Driven by the disease's cause,patient_material_ex_vivo,13.0,20.0,0.4,0.84,
+family,Driven by the disease's cause,infected_or_chimeric_liver,6.0,10.0,0.25,0.875,
+family,Driven by the disease's cause,syngeneic_tumour,6.0,11.0,0.2,0.8888888888888888,
+family,Driven by the disease's cause,xenograft_cell_line,21.0,45.0,0.2857142857142857,0.6458333333333334,
+family,Driven by the disease's cause,xenograft_pdx,7.0,15.0,0.15384615384615385,0.7692307692307693,
+family,Driven by another trigger,inflammatory_disease_model,18.0,52.0,0.163615221987315,0.5714285714285714,
+family,Driven by the disease's cause,cell_line_cancer,3.0,12.0,0.0,0.6,
+family,Driven by another trigger,behaviour_cns_model,1.0,14.0,0.0,0.25,
+family,Driven by the disease's cause,genetic_disease_model,0.0,9.0,0.0,0.6023646356164747,
