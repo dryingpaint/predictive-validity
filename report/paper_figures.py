@@ -549,8 +549,8 @@ def efficacy_tracks(families: str = os.path.join(figures.ATLAS, "families.csv"))
     """Compared atlas efficacy predictions that the drug would work (lessons families.csv, or another tier's table of
     the same columns), one row per model, with its kind (figures.ATLAS_KIND) and whether it held."""
     f = pd.read_csv(families)
-    f = f[f.question.eq("efficacy") & f.final.isin(["same", "contra"]) & f.pred.eq("yes")]
-    return f.assign(kind=f.family.map(figures.ATLAS_KIND), held=f.final.eq("same"))
+    f = f[f.question.eq("efficacy") & f.before_result.isin(["same", "contra"]) & f.pred.eq("yes")]
+    return f.assign(kind=f.family.map(figures.ATLAS_KIND), held=f.before_result.eq("same"))
 
 
 def fig3_predictions(tier_dir: str | None = None) -> pd.DataFrame:

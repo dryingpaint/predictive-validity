@@ -65,7 +65,9 @@ def prediction(question: str, final: str) -> str:
 def tracks(e: pd.DataFrame, tiles: pd.DataFrame, direction: str = DIRECTION) -> pd.DataFrame:
     """One row per (slug, question, modality, track_id): the latest non-drop entry's status and fields (latest in seq order,
     as glance reads a track), the tile's area and
-    outcome, every model text the track used (for the family rules), and the prediction direction."""
+    outcome, every model text the track used (for the family rules), and the prediction direction. before_result is the
+    status of the track's latest entry made public before a patient result for the target (neither retro nor flagged
+    retrodiction), empty when the track has none."""
     e = e[e.final != "drop"].copy()
     e["modality"] = e.modality.fillna("")
     e = e.merge(tiles[["slug", "area", "mondo_id", "mechanism_key", "furthest_phase", "class_programs"]], on=["mondo_id", "mechanism_key"])
@@ -74,6 +76,8 @@ def tracks(e: pd.DataFrame, tiles: pd.DataFrame, direction: str = DIRECTION) -> 
     last = e.groupby(key).tail(1).copy()
     last["texts"] = e.groupby(key).model.agg(lambda s: " | ".join(dict.fromkeys(str(x) for x in s))).reindex(
         pd.MultiIndex.from_frame(last[key])).to_numpy()
+    made_before = e[(e.final != "retro") & ~e.retrodiction.astype(bool)].groupby(key).final.last()
+    last["before_result"] = made_before.reindex(pd.MultiIndex.from_frame(last[key])).to_numpy()
     last["compared"] = last.final.isin(COMPARED)
     last["matched"] = last.final.isin(MATCHED)
     last["approved"] = class_approved(last.slug, last.furthest_phase)
@@ -105,7 +109,8 @@ def load() -> pd.DataFrame:
 
 # ---------------------------------------------------------------- commands
 def cmd_families(t: pd.DataFrame, path: str = OUT["families"]) -> None:
-    cols = ["slug", "question", "modality", "model_id", "model_kind", "family", "family_source", "final", "pred", "texts"]
+    cols = ["slug", "question", "modality", "model_id", "model_kind", "family", "family_source", "final", "before_result",
+            "pred", "texts"]
     out = t[cols].sort_values(["family", "slug", "question"])
     out.to_csv(path, index=False)
     sys_fam = t.groupby(["slug", "model_id"]).family.nunique()

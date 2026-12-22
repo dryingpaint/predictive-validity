@@ -1985,8 +1985,8 @@ def kind_rates(seed: int = ATLAS_SEED) -> pd.DataFrame:
     """Per evidence-list kind (ATLAS_KIND), the compared efficacy tracks whose model said the drug would work
     (lessons families.csv) and how many held, with a 95% interval from resampling disease-mechanism pairs."""
     f = pd.read_csv(os.path.join(ATLAS, "families.csv"))
-    f = f[f.question.eq("efficacy") & f.final.isin(["same", "contra"]) & f.pred.eq("yes")]
-    f = f.assign(kind=f.family.map(ATLAS_KIND), held=f.final.eq("same"))
+    f = f[f.question.eq("efficacy") & f.before_result.isin(["same", "contra"]) & f.pred.eq("yes")]
+    f = f.assign(kind=f.family.map(ATLAS_KIND), held=f.before_result.eq("same"))
     rng = np.random.default_rng(seed)
     rows = []
     for kind, g in f.groupby("kind"):

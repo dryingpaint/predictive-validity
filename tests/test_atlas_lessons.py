@@ -75,6 +75,17 @@ def test_tracks_take_the_latest_entry_in_seq_order_and_never_count_retro_unteste
     assert t[t.model_id == "m5"].iloc[0].pred == "safety"
 
 
+def test_a_result_published_after_the_patient_data_does_not_set_what_the_model_said_before_it():
+    late_failure = entry("a", "efficacy", "m1", 2018, "contra", seq=2, retrodiction=True)
+    e = pd.DataFrame([entry("a", "efficacy", "m1", 2010, "same"), late_failure,
+                      entry("a", "efficacy", "m2", 2018, "contra", retrodiction=True),
+                      entry("a", "efficacy", "m3", 2011, "contra"), entry("a", "efficacy", "m4", 2018, "retro")])
+    t = lessons.tracks(e, tiles_for("a")).set_index("model_id")
+    assert t.final.to_dict() == {"m1": "contra", "m2": "contra", "m3": "contra", "m4": "retro"}
+    assert t.before_result.loc[["m1", "m3"]].tolist() == ["same", "contra"]
+    assert t.before_result.loc[["m2", "m4"]].isna().all()
+
+
 def test_cluster_bootstrap_rate_matches_the_point_estimate_and_is_wider_than_a_track_level_interval():
     # two tiles: one with four matched tracks, one with four contradicted; the point estimate is 0.5 either way,
     # a track-level Wilson interval on 4/8 is 0.22-0.78, the tile-level bootstrap must reach 0 and 1
