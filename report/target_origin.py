@@ -124,6 +124,7 @@ RATIO = ("rr", "lo", "hi", "p")  # a contrast's risk ratio, its 95% interval and
 COMPOSITION_ROUTES = ("genetics", "human_genetics")
 MIN_STRATUM_ENTRIES = 50  # entries below which a stratum's route contrasts are not fitted
 CLASS_SQL = "SELECT mondo_id, class FROM preclin.disease_class"
+UNCLASSED = "unclassed"  # a disease preclin.disease_class does not hold
 # Registered contrasts: name -> (exposed origins, reference origins)
 CONTRASTS = {"o1": (EXPOSED, REFERENCE),
              "observational_biomarker": (("observational_biomarker",), REFERENCE),
@@ -590,6 +591,9 @@ def main() -> None:
     counts, origins = origin_counts(win)
     _, origins_pairs = origin_counts(current[in_window(current)])
     counts.to_csv(os.path.join(OUT, "origin_counts.csv"), index=False)
+    settled_win = win[win.origin.notna() & ~win.origin.isin(UNSETTLED)]
+    shares(settled_win.assign(genetics=settled_win.mondo_id.map(cls).fillna(UNCLASSED)), "genetics", "origin").to_csv(
+        os.path.join(OUT, "origin_by_class.csv"), index=False)
     ev = Evidence(frame.programs())
     tt = trend_targets(grouped[grouped.current], groups, ev, frame.snapshot())
     pair_table(grouped, frame.query(PAIR_TEXT_SQL), ev, frame.snapshot()).to_csv(os.path.join(OUT, "pairs.csv"),

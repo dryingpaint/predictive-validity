@@ -553,7 +553,7 @@ def ratio_axis(ax, label: str) -> None:
     ax.set_xlabel(label)
 
 
-RATIO_LIM_JOURNAL = (0.25, 4)  # evidence_translates, as Fig. 4a
+RATIO_LIM_JOURNAL = (0.25, 4)  # evidence_translates
 # Target-literature rows shown by count alone: published clinical observations, whose precision against the adjudicated
 # set (0.28, on 7 confirmed pairs) is too low and too uncertain for an observed or corrected estimate to mean anything.
 COUNTS_ONLY = {"tl_clinical"}
@@ -563,7 +563,7 @@ COUNTS_ONLY = {"tl_clinical"}
 def evidence_translates():
     """Relative success to approval from any phase for each kind of evidence and the values of its chart fact
     (report.evidence_lines.chart_rows), on US-developed programs with every stop a failure, under one heading per broad
-    category, drawn as Fig. 4a is: blue a 95% range above 1, vermilion below 1, black across it, filled when clear of 1. Only rows with an estimate are
+    category: blue a 95% range above 1, vermilion below 1, black across it, filled when clear of 1. Only rows with an estimate are
     drawn; every line tried is in the appendix table. A range that runs past the axis ends in an arrowhead at its edge.
     A #154 target-literature row (‡) draws its estimate corrected for the search's coverage and precision
     (report.evidence_analysis.corrected), and its label gives the coverage; a row in COUNTS_ONLY shows its count and
@@ -716,9 +716,8 @@ DRILL = [
         ("not_examined", "Not examined", journal.LIGHT, False)]),
     ("engaged", "Engaged the target, no benefit", [
         ("not_causal", "Target never validated in the disease", journal.EFFICACY[0], False),
-        ("wrong_patients", "Causal, wrong patients", journal.EFFICACY[2], False),
+        ("wrong_patients_or_time", "Causal, wrong patients or time", journal.EFFICACY[2], False),
         ("drug_fell_short", "Causal, the drug fell short", journal.EFFICACY[1], False),
-        ("wrong_time", "Causal, wrong time", journal.EFFICACY[2], False),
         ("trial_could_not_answer", "Trial couldn't answer", journal.EFFICACY[3], False),
         ("unresolved", "Unclear", journal.EFFICACY[3], True)]),
 ]
