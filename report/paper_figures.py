@@ -545,8 +545,8 @@ def held_rate(g: pd.DataFrame, rng) -> tuple[int, int, float, float]:
     return int(g.held.sum()), len(g), float(np.quantile(share, 0.025)), float(np.quantile(share, 0.975))
 
 
-def efficacy_tracks(families: str = os.path.join(figures.ATLAS, "families.csv")) -> pd.DataFrame:
-    """Compared atlas efficacy predictions that the drug would work (lessons families.csv, or another tier's table of
+def efficacy_tracks(families: str = os.path.join(figures.ATLAS_FROZEN, "families.csv")) -> pd.DataFrame:
+    """Compared atlas efficacy predictions that the drug would work (the frozen families.csv, or another tier's table of
     the same columns), one row per model, with its kind (figures.ATLAS_KIND) and whether it held."""
     f = pd.read_csv(families)
     f = f[f.question.eq("efficacy") & f.final.isin(["same", "contra"]) & f.pred.eq("yes")]
@@ -1226,13 +1226,13 @@ def extended_data_fig6():
     (b) safety predictions that failed, by class of harm (safety_panel); (c) the share of safety predictions that
     held, by family of model system (forest)."""
     draw, lessons = atlas_module("lessons_figure"), atlas_module("lessons")
-    misses = pd.read_csv(lessons.OUT["safety_misses"])
+    misses = pd.read_csv(os.path.join(figures.ATLAS_FROZEN, "safety_misses.csv"))
     harms = lessons.unique_harm_rows(misses)
-    rates = pd.read_csv(lessons.OUT["family_rates"])
+    rates = pd.read_csv(os.path.join(figures.ATLAS_FROZEN, "family_rates.csv"))
     fig = new(EXTENDED_DEPTH)
     p = panels(fig, [["a", "a"], ["b", "c"]], height_ratios=[19, 27], width_ratios=[1, 1.25])
     a, b, c = (p[k].subplots() for k in "abc")
-    parts = {"a": draw.engagement_panel(a, pd.read_csv(lessons.OUT["engagement_summary"]),
+    parts = {"a": draw.engagement_panel(a, pd.read_csv(os.path.join(figures.ATLAS_FROZEN, "engagement_summary.csv")),
                                         len(figures.efficacy_headlines())),
              "b": draw.safety_panel(b, harms, harms.model_id.nunique(), int(misses.type.ne("no_comparison").sum())),
              "c": draw.forest(c, rates[rates.q.eq("safety")], "Safety predictions that held in patients", gap=0.08)}
