@@ -215,3 +215,4 @@ richter-transformation-btk-inhibitors,oncology,2.0,same,same,same,same,False,dir
 urinary-bladder-cancer-anti-pdcd1-antibodies,oncology,3.0,retro,same,same,untested,False,direct,pkpd_occupancy_animal
 waldenstrom-macroglobulinemia-btk-inhibitors,oncology,3.0,untested,same,retro,untested,False,direct,pkpd_occupancy_animal
 myelofibrosis-smo-antagonists,oncology,2.0,untested,contra,same,retro,False,downstream,target_knockout
+non-small-cell-lung-carcinoma-tubulin-inhibitors,oncology,3.0,contra,same,same,same,False,downstream,pkpd_occupancy_animal

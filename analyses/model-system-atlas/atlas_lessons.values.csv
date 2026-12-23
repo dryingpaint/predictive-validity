@@ -1,10 +1,10 @@
 panel,group,label,n,matched,contradicted,not_compared,lo,hi,harm,type
 a,outcome,Class approved,64,54.0,5.0,5.0,0.034,0.17,,
-a,outcome,Class never approved,52,26.0,21.0,5.0,0.282,0.539,,
+a,outcome,Class never approved,53,27.0,21.0,5.0,0.276,0.531,,
 a,tier,"Direct (occupancy, free target)",32,20.0,9.0,3.0,0.156,0.454,,
 a,tier,Proximal (the target's product),43,32.0,7.0,4.0,0.081,0.3,,
-a,tier,Downstream biomarker,39,28.0,8.0,3.0,0.108,0.355,,
-a,area,Oncology,54,40.0,12.0,2.0,0.132,0.349,,
+a,tier,Downstream biomarker,40,29.0,8.0,3.0,0.105,0.348,,
+a,area,Oncology,55,41.0,12.0,2.0,0.129,0.344,,
 a,area,Autoimmune,10,7.0,2.0,1.0,0.057,0.51,,
 a,area,Infectious disease,9,7.0,1.0,1.0,0.02,0.435,,
 a,area,Neurology,8,6.0,2.0,0.0,0.071,0.591,,

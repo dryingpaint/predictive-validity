@@ -118,11 +118,11 @@ oncology,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,3
 oncology,MONDO:0003864,chronic lymphocytic leukemia/small lymphocytic lymphoma,33,MS4A1|depleter,MS4A1-directed depleters,4,0.121,antibody;protein,selective,3.0,0.03,epcoritamab; mt-3724; ublituximab; veltuzumab
 oncology,MONDO:0011996,chronic myeloid leukemia,11,ABL1|inhibitor,ABL1 inhibitors,6,0.545,small molecule,selective,4.0,0.1,flumbatinib; olverembatinib; ponatinib; radotinib; vamotinib; vodobatinib
 oncology,MONDO:0005005,clear cell renal carcinoma,7,VEGFR multikinase|inhibitor,VEGFR multikinase inhibitors,3,0.429,small molecule,pan,,0.0,catequentinib; lenvatinib; regorafenib
-oncology,MONDO:0005575,colorectal cancer,98,KDR (VEGFR)|inhibitor,KDR (VEGFR) blockers,5,0.051,antibody;protein;small molecule,selective,4.0,0.05,fruquintinib; pegdinetanib; ramucirumab; rivoceranib; tivozanib
-oncology,MONDO:0005575,colorectal cancer,98,MAP2K1/2|inhibitor,MAP2K1/2 inhibitors,3,0.031,small molecule,selective,3.0,0.05,binimetinib; cobimetinib; pimasertib
-oncology,MONDO:0005575,colorectal cancer,98,VEGFR multikinase|inhibitor,VEGFR multikinase inhibitors,3,0.031,small molecule,pan,3.0,0.05,donafenib; famitinib; linifanib
-oncology,MONDO:0005575,colorectal cancer,98,EGFR|binder_neutralizer,anti-EGFR antibodies,3,0.031,antibody,selective,2.0,0.05,futuximab; imgatuzumab; modotuximab; zalutumumab
-oncology,MONDO:0005575,colorectal cancer,98,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,3,0.031,antibody,selective,4.0,0.05,camrelizumab; nivolumab; retifanlimab
+oncology,MONDO:0005575,colorectal cancer,99,KDR (VEGFR)|inhibitor,KDR (VEGFR) blockers,5,0.051,antibody;protein;small molecule,selective,4.0,0.05,fruquintinib; pegdinetanib; ramucirumab; rivoceranib; tivozanib
+oncology,MONDO:0005575,colorectal cancer,99,MAP2K1/2|inhibitor,MAP2K1/2 inhibitors,3,0.03,small molecule,selective,3.0,0.05,binimetinib; cobimetinib; pimasertib
+oncology,MONDO:0005575,colorectal cancer,99,VEGFR multikinase|inhibitor,VEGFR multikinase inhibitors,3,0.03,small molecule,pan,3.0,0.05,donafenib; famitinib; linifanib
+oncology,MONDO:0005575,colorectal cancer,99,EGFR|binder_neutralizer,anti-EGFR antibodies,3,0.03,antibody,selective,2.0,0.05,futuximab; imgatuzumab; modotuximab; zalutumumab
+oncology,MONDO:0005575,colorectal cancer,99,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,3,0.03,antibody,selective,4.0,0.05,camrelizumab; nivolumab; retifanlimab
 oncology,MONDO:0018905,diffuse large B-cell lymphoma,40,CD19|depleter,CD19-directed depleters,6,0.15,ADC;antibody;cell therapy,selective,4.0,0.0,coltuximab ravtansine; denintuzumab mafodotin; inebilizumab; loncastuximab tesirine; tafasitamab; tisagenlecleucel
 oncology,MONDO:0018905,diffuse large B-cell lymphoma,40,MS4A1|depleter,MS4A1-directed depleters,5,0.125,antibody;protein,selective,4.0,0.0,epcoritamab; imvotamab; mosunetuzumab; mt-3724; zuberitamab
 oncology,MONDO:0019472,extranodal nasal NK/T cell lymphoma,6,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,3,0.5,antibody,selective,3.0,0.33,camrelizumab; sintilimab; tislelizumab
@@ -155,16 +155,17 @@ oncology,MONDO:0018881,myelodysplastic syndrome,44,HDAC (pan)|inhibitor,HDAC (pa
 oncology,MONDO:0044903,myelofibrosis,23,JAK2|inhibitor,JAK2 inhibitors,3,0.13,small molecule,selective,4.0,0.0,bms-911543; fedratinib; ilginatinib
 oncology,MONDO:0044903,myelofibrosis,23,SMO|antagonist,SMO antagonists,3,0.13,small molecule,selective,2.0,0.0,glasdegib; patidegib; sonidegib
 oncology,MONDO:0015459,nasopharyngeal carcinoma,10,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,4,0.4,antibody,selective,4.0,0.1,camrelizumab; penpulimab; spartalizumab; toripalimab
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,EGFR|inhibitor,EGFR blockers,20,0.104,antibody;small molecule,dual; selective,4.0,0.06,abivertinib; ask-120067; aumolertinib; befotertinib; firmonertinib; imgatuzumab
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,MET|inhibitor,MET blockers,7,0.036,antibody;small molecule,selective,4.0,0.06,capmatinib; emibetuzumab; gumarontinib; onartuzumab; sar-125844; savolitinib
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,ALK|inhibitor,ALK inhibitors,6,0.031,small molecule,dual; selective,4.0,0.06,alectinib; brigatinib; ceritinib; foritinib; iruplinalkib; lorlatinib
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,KDR (VEGFR)|inhibitor,KDR (VEGFR) blockers,5,0.026,antibody;protein;small molecule,selective,4.0,0.06,cediranib; fruquintinib; pegdinetanib; ramucirumab; rivoceranib
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,IGF1R|binder_neutralizer,anti-IGF1R antibodies,4,0.021,antibody,selective,2.0,0.06,cixutumumab; dalotuzumab; ganitumab; teprotumumab
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,4,0.021,antibody,selective,3.0,0.06,camrelizumab; dostarlimab; spartalizumab; toripalimab
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,pan-HER|inhibitor,pan-HER inhibitors,4,0.021,small molecule,pan,4.0,0.06,dacomitinib; poziotinib; pyrotinib; tarloxotinib
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,HSP90AA1/HSP90AB1|inhibitor,HSP90AA1/HSP90AB1 inhibitors,3,0.016,small molecule,selective,3.0,0.06,ganetespib; luminespib; onalespib
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,VEGFR multikinase|inhibitor,VEGFR multikinase inhibitors,3,0.016,small molecule,pan,3.0,0.06,famitinib; lenvatinib; vorolanib
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,CTLA4|binder_neutralizer,anti-CTLA4 antibodies,3,0.016,antibody,selective,4.0,0.06,ipilimumab; quavonlimab; zalifrelimab
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,EGFR|inhibitor,EGFR blockers,20,0.103,antibody;small molecule,dual; selective,4.0,0.06,abivertinib; ask-120067; aumolertinib; befotertinib; firmonertinib; imgatuzumab
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,MET|inhibitor,MET blockers,7,0.036,antibody;small molecule,selective,4.0,0.06,capmatinib; emibetuzumab; gumarontinib; onartuzumab; sar-125844; savolitinib
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,ALK|inhibitor,ALK inhibitors,6,0.031,small molecule,dual; selective,4.0,0.06,alectinib; brigatinib; ceritinib; foritinib; iruplinalkib; lorlatinib
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,KDR (VEGFR)|inhibitor,KDR (VEGFR) blockers,5,0.026,antibody;protein;small molecule,selective,4.0,0.06,cediranib; fruquintinib; pegdinetanib; ramucirumab; rivoceranib
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,IGF1R|binder_neutralizer,anti-IGF1R antibodies,4,0.021,antibody,selective,2.0,0.06,cixutumumab; dalotuzumab; ganitumab; teprotumumab
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,4,0.021,antibody,selective,3.0,0.06,camrelizumab; dostarlimab; spartalizumab; toripalimab
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,pan-HER|inhibitor,pan-HER inhibitors,4,0.021,small molecule,pan,4.0,0.06,dacomitinib; poziotinib; pyrotinib; tarloxotinib
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,HSP90AA1/HSP90AB1|inhibitor,HSP90AA1/HSP90AB1 inhibitors,3,0.015,small molecule,selective,3.0,0.06,ganetespib; luminespib; onalespib
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,VEGFR multikinase|inhibitor,VEGFR multikinase inhibitors,3,0.015,small molecule,pan,3.0,0.06,famitinib; lenvatinib; vorolanib
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,CTLA4|binder_neutralizer,anti-CTLA4 antibodies,3,0.015,antibody,selective,4.0,0.06,ipilimumab; quavonlimab; zalifrelimab
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,tubulin|inhibitor,tubulin inhibitors,3,0.015,small molecule,selective,3.0,0.06,fosbretabulin; ombrabulin; plinabulin
 oncology,MONDO:0008170,ovarian cancer,62,PARP1/2|inhibitor,PARP1/2 inhibitors,6,0.097,small molecule,selective,4.0,0.02,2x-121; niraparib; pamiparib; rucaparib; senaparib; veliparib
 oncology,MONDO:0008170,ovarian cancer,62,TOP1|inhibitor,TOP1 inhibitors,3,0.048,small molecule,selective,2.0,0.02,belotecan; davamotecan pegadexamer; etirinotecan pegol
 oncology,MONDO:0009693,plasma cell myeloma,79,TNFRSF17|depleter,TNFRSF17-directed depleters,11,0.139,ADC;antibody;cell therapy,selective,4.0,0.01,BCMA CAR-NK 92 cells; BCMA CAR-T cells; P-BCMA-101; belantamab mafodotin; ciltacabtagene autoleucel; etentamig

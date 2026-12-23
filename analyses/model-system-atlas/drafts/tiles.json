@@ -1019,7 +1019,7 @@
   "mechanism_key": "VEGFR multikinase|inhibitor",
   "mechanism": "VEGFR multikinase inhibitors",
   "class_programs": 3,
-  "class_share": 0.031,
+  "class_share": 0.03,
   "modality_groups": [
    "small molecule"
   ],
@@ -1039,7 +1039,7 @@
   "mechanism_key": "EGFR|binder_neutralizer",
   "mechanism": "anti-EGFR antibodies",
   "class_programs": 3,
-  "class_share": 0.031,
+  "class_share": 0.03,
   "modality_groups": [
    "antibody"
   ],
@@ -1331,7 +1331,7 @@
   "mechanism_key": "HSP90AA1/HSP90AB1|inhibitor",
   "mechanism": "HSP90AA1/HSP90AB1 inhibitors",
   "class_programs": 3,
-  "class_share": 0.016,
+  "class_share": 0.015,
   "modality_groups": [
    "small molecule"
   ],
@@ -1376,7 +1376,7 @@
   "mechanism_key": "VEGFR multikinase|inhibitor",
   "mechanism": "VEGFR multikinase inhibitors",
   "class_programs": 3,
-  "class_share": 0.016,
+  "class_share": 0.015,
   "modality_groups": [
    "small molecule"
   ],
@@ -1396,7 +1396,7 @@
   "mechanism_key": "CTLA4|binder_neutralizer",
   "mechanism": "anti-CTLA4 antibodies",
   "class_programs": 3,
-  "class_share": 0.016,
+  "class_share": 0.015,
   "modality_groups": [
    "antibody"
   ],
@@ -2984,7 +2984,7 @@
   "mechanism_key": "EGFR|inhibitor",
   "mechanism": "EGFR blockers",
   "class_programs": 20,
-  "class_share": 0.104,
+  "class_share": 0.103,
   "modality_groups": [
    "antibody",
    "small molecule"
@@ -3599,7 +3599,7 @@
   "mechanism_key": "PDCD1|binder_neutralizer",
   "mechanism": "anti-PDCD1 antibodies",
   "class_programs": 3,
-  "class_share": 0.031,
+  "class_share": 0.03,
   "modality_groups": [
    "antibody"
   ],
@@ -3959,7 +3959,7 @@
   "mechanism_key": "MAP2K1/2|inhibitor",
   "mechanism": "MAP2K1/2 inhibitors",
   "class_programs": 3,
-  "class_share": 0.031,
+  "class_share": 0.03,
   "modality_groups": [
    "small molecule"
   ],
@@ -4668,5 +4668,25 @@
   ],
   "furthest_phase": 2,
   "order": 252
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-tubulin-inhibitors",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "tubulin|inhibitor",
+  "mechanism": "tubulin inhibitors",
+  "class_programs": 3,
+  "class_share": 0.015,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "fosbretabulin",
+   "ombrabulin",
+   "plinabulin"
+  ],
+  "furthest_phase": 3,
+  "order": 253
  }
 ]

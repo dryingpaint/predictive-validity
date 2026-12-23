@@ -2,7 +2,7 @@
 
 ## Engagement held, by class outcome
 
-Engagement headline matched in 64 of 118 approved classes and 52 of 98 never-approved classes (Fisher p = 0.89). Among the 116 tiles with engagement held, efficacy was contradicted in 21 of 52 never-approved and 5 of 64 approved classes.
+Engagement headline matched in 64 of 118 approved classes and 53 of 99 never-approved classes (Fisher p = 1.00). Among the 117 tiles with engagement held, efficacy was contradicted in 21 of 53 never-approved and 5 of 64 approved classes.
 
 ## Efficacy contradicted among tiles with engagement held, by readout tier (Wilson 95 %)
 
@@ -10,20 +10,20 @@ Engagement headline matched in 64 of 118 approved classes and 52 of 98 never-app
 |---|---|---|---|
 | Direct (occupancy, free target) | 9/32 | 0.28 | 0.16-0.45 |
 | Proximal (the target's product) | 7/43 | 0.16 | 0.08-0.30 |
-| Downstream biomarker | 8/39 | 0.20 | 0.11-0.35 |
+| Downstream biomarker | 8/40 | 0.20 | 0.10-0.35 |
 
-Chi-square tier x contradicted p = 0.46; direct vs the rest, Fisher p = 0.46. The tier is the headline engagement track's. With the best tier among a tile's matched engagement tracks instead:
+Chi-square tier x contradicted p = 0.45; direct vs the rest, Fisher p = 0.45. The tier is the headline engagement track's. With the best tier among a tile's matched engagement tracks instead:
 
 - Direct (occupancy, free target): 10/37 = 0.27 (0.15-0.43)
 - Proximal (the target's product): 7/40 = 0.17 (0.09-0.32)
-- Downstream biomarker: 8/37 = 0.22 (0.11-0.37)
-- chi-square p = 0.60
+- Downstream biomarker: 8/38 = 0.21 (0.11-0.36)
+- chi-square p = 0.59
 
-Direct-tier tiles outside neurology and psychiatry: 8 of 30 contradicted; non-direct outside: 15 of 75.
+Direct-tier tiles outside neurology and psychiatry: 8 of 30 contradicted; non-direct outside: 15 of 76.
 
 ## Sensitivity: the drafters' statuses instead of the adjudicated ones
 
-Engagement held in 135 tiles (adjudicated: 116); efficacy contradicted among them in 25 (adjudicated: 26). Compared safety contradictions: 142 (adjudicated: 142), 138 in common.
+Engagement held in 136 tiles (adjudicated: 117); efficacy contradicted among them in 25 (adjudicated: 26). Compared safety contradictions: 142 (adjudicated: 142), 138 in common.
 
 ## Safety packages that serve more than one tile
 

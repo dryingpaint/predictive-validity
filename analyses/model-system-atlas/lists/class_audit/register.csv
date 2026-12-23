@@ -1737,66 +1737,66 @@ oncology,MONDO:0005005,clear cell renal carcinoma,7,CXCR4|antagonist,CXCR4 antag
 oncology,MONDO:0005005,clear cell renal carcinoma,7,ATP2A1;ATP2A2;ATP2A3|inhibitor,ATP2A1;ATP2A2;ATP2A3 inhibitors,1,0.143,peptide,,2.0,0.0,mipsagargin,False
 oncology,MONDO:0005005,clear cell renal carcinoma,7,PIK3CA|inhibitor,PIK3CA inhibitors,1,0.143,small molecule,,2.0,0.0,serabelisib,False
 oncology,MONDO:0002926,clear cell sarcoma,1,MET|inhibitor,MET inhibitors,1,1.0,small molecule,selective,2.0,0.0,amg-337,False
-oncology,MONDO:0005575,colorectal cancer,98,KDR (VEGFR)|inhibitor,KDR (VEGFR) blockers,5,0.051,antibody;protein;small molecule,selective,4.0,0.05,fruquintinib; pegdinetanib; ramucirumab; rivoceranib; tivozanib,True
-oncology,MONDO:0005575,colorectal cancer,98,MAP2K1/2|inhibitor,MAP2K1/2 inhibitors,3,0.031,small molecule,selective,3.0,0.05,binimetinib; cobimetinib; pimasertib,True
-oncology,MONDO:0005575,colorectal cancer,98,VEGFR multikinase|inhibitor,VEGFR multikinase inhibitors,3,0.031,small molecule,pan,3.0,0.05,donafenib; famitinib; linifanib,True
-oncology,MONDO:0005575,colorectal cancer,98,EGFR|binder_neutralizer,anti-EGFR antibodies,3,0.031,antibody,selective,2.0,0.05,futuximab; imgatuzumab; modotuximab; zalutumumab,True
-oncology,MONDO:0005575,colorectal cancer,98,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,3,0.031,antibody,selective,4.0,0.05,camrelizumab; nivolumab; retifanlimab,True
-oncology,MONDO:0005575,colorectal cancer,98,CD38|depleter,CD38-directed depleters,2,0.02,antibody,selective,2.0,0.05,daratumumab; isatuximab,False
-oncology,MONDO:0005575,colorectal cancer,98,PARP1/2|inhibitor,PARP1/2 inhibitors,2,0.02,small molecule,selective,3.0,0.05,olaparib; veliparib,False
-oncology,MONDO:0005575,colorectal cancer,98,TOP1|inhibitor,TOP1 inhibitors,2,0.02,small molecule,selective,2.0,0.05,etirinotecan pegol; firtecan pegol,False
-oncology,MONDO:0005575,colorectal cancer,98,HGF|binder_neutralizer,anti-HGF antibodies,2,0.02,antibody,selective,2.0,0.05,rilotumumab; umikibart,False
-oncology,MONDO:0005575,colorectal cancer,98,ADORA2A;ADORA2B|antagonist,ADORA2A;ADORA2B antagonists,1,0.01,small molecule,,2.0,0.05,etrumadenant,False
-oncology,MONDO:0005575,colorectal cancer,98,AMHR2|depleter,AMHR2-directed depleters,1,0.01,antibody,,2.0,0.05,murlentamab,False
-oncology,MONDO:0005575,colorectal cancer,98,BRAF|inhibitor,BRAF inhibitors,1,0.01,small molecule,selective,4.0,0.05,encorafenib,False
-oncology,MONDO:0005575,colorectal cancer,98,BRAF/RAF1|inhibitor,BRAF/RAF1 inhibitors,1,0.01,small molecule,dual,2.0,0.05,bms-908662,False
-oncology,MONDO:0005575,colorectal cancer,98,CCR5|antagonist,CCR5 antagonists,1,0.01,small molecule,,2.0,0.05,vicriviroc,False
-oncology,MONDO:0005575,colorectal cancer,98,CD3E;GPA33|agonist;other,CD3E;GPA33 agonist;other,1,0.01,antibody,,2.0,0.05,mgd-007,False
-oncology,MONDO:0005575,colorectal cancer,98,CD40|agonist,CD40 agonists,1,0.01,antibody,,2.0,0.05,selicrelumab,False
-oncology,MONDO:0005575,colorectal cancer,98,CD40LG;TNFSF9|gene_expression_increase,CD40LG;TNFSF9 gene therapy,1,0.01,gene therapy,,2.0,0.05,delolimogene mupadenorepvec,False
-oncology,MONDO:0005575,colorectal cancer,98,CEACAM5|other,CEACAM5,1,0.01,ADC,,2.0,0.05,labetuzumab govitecan,False
-oncology,MONDO:0005575,colorectal cancer,98,DNA (nucleoside analogue)|other,DNA (nucleoside analogue),1,0.01,small molecule,selective,2.0,0.05,radgocitabine,False
-oncology,MONDO:0005575,colorectal cancer,98,EPCAM|depleter,EPCAM-directed depleters,1,0.01,antibody,,2.0,0.05,adecatumumab,False
-oncology,MONDO:0005575,colorectal cancer,98,ERBB2|inhibitor,ERBB2 inhibitors,1,0.01,small molecule,selective,4.0,0.05,tucatinib,False
-oncology,MONDO:0005575,colorectal cancer,98,ERBB2|depleter,ERBB2-directed depleters,1,0.01,ADC,selective,4.0,0.05,trastuzumab deruxtecan,False
-oncology,MONDO:0005575,colorectal cancer,98,FGFR/VEGFR multikinase|inhibitor,FGFR/VEGFR multikinase inhibitors,1,0.01,small molecule,pan,2.0,0.05,brivanib,False
-oncology,MONDO:0005575,colorectal cancer,98,FZD5|agonist,FZD5 agonists,1,0.01,peptide,,2.0,0.05,foxy-5,False
-oncology,MONDO:0005575,colorectal cancer,98,GPA33|depleter,GPA33-directed depleters,1,0.01,antibody,,2.0,0.05,krn-330,False
-oncology,MONDO:0005575,colorectal cancer,98,HDAC1;HDAC2;HDAC3|inhibitor,HDAC1;HDAC2;HDAC3 inhibitors,1,0.01,small molecule,,2.0,0.05,zabadinostat,False
-oncology,MONDO:0005575,colorectal cancer,98,IL12A;IL12B|gene_expression_increase,IL12A;IL12B gene therapy,1,0.01,gene therapy,,2.0,0.05,otekinogene vusaplasmid,False
-oncology,MONDO:0005575,colorectal cancer,98,IL2RB;IL2RG|agonist,IL2RB;IL2RG agonists,1,0.01,protein,,2.0,0.05,nogapendekin alfa inbakicept,False
-oncology,MONDO:0005575,colorectal cancer,98,ITGAV|inhibitor,ITGAV inhibitors,1,0.01,antibody,,2.0,0.05,abituzumab,False
-oncology,MONDO:0005575,colorectal cancer,98,LOXL2|inhibitor,LOXL2 inhibitors,1,0.01,antibody,,2.0,0.05,simtuzumab,False
-oncology,MONDO:0005575,colorectal cancer,98,MDM2|inhibitor,MDM2 inhibitors,1,0.01,small molecule,selective,2.0,0.05,idasanutlin,False
-oncology,MONDO:0005575,colorectal cancer,98,MKNK1;MKNK2|inhibitor,MKNK1;MKNK2 inhibitors,1,0.01,small molecule,,2.0,0.05,tomivosertib,False
-oncology,MONDO:0005575,colorectal cancer,98,MTOR;PIK3CA;PIK3CB;PIK3CD;PIK3CG|inhibitor,MTOR;PIK3CA;PIK3CB;PIK3CD;PIK3CG inhibitors,1,0.01,small molecule,,2.0,0.05,gedatolisib,False
-oncology,MONDO:0005575,colorectal cancer,98,NLRP3|inhibitor,NLRP3 inhibitors,1,0.01,small molecule,,2.0,0.05,nibrozetone,False
-oncology,MONDO:0005575,colorectal cancer,98,NQO1 (bioactivated quinone; STAT3 claimed) (off-class)|other,NQO1 (bioactivated quinone; STAT3 claimed) (off-class),1,0.01,small molecule,off-class,3.0,0.05,napabucasin,False
-oncology,MONDO:0005575,colorectal cancer,98,NT5E|inhibitor,NT5E inhibitors,1,0.01,antibody,,2.0,0.05,oleclumab,False
-oncology,MONDO:0005575,colorectal cancer,98,PIK3CA|inhibitor,PIK3CA inhibitors,1,0.01,small molecule,selective,2.0,0.05,alpelisib,False
-oncology,MONDO:0005575,colorectal cancer,98,PLK1|inhibitor,PLK1 inhibitors,1,0.01,small molecule,selective,2.0,0.05,onvansertib,False
-oncology,MONDO:0005575,colorectal cancer,98,PORCN|inhibitor,PORCN inhibitors,1,0.01,small molecule,,2.0,0.05,wnt-974,False
-oncology,MONDO:0005575,colorectal cancer,98,PPARG|agonist,PPARG agonists,1,0.01,small molecule,,2.0,0.05,efatutazone,False
-oncology,MONDO:0005575,colorectal cancer,98,SMO|antagonist,SMO antagonists,1,0.01,small molecule,selective,2.0,0.05,vismodegib,False
-oncology,MONDO:0005575,colorectal cancer,98,TLR5|agonist,TLR5 agonists,1,0.01,protein,,2.0,0.05,entolimod,False
-oncology,MONDO:0005575,colorectal cancer,98,TLR9|agonist,TLR9 agonists,1,0.01,oligo,,3.0,0.05,lefitolimod,False
-oncology,MONDO:0005575,colorectal cancer,98,TNFRSF10B|agonist,TNFRSF10B agonists,1,0.01,antibody,selective,2.0,0.05,tigatuzumab,False
-oncology,MONDO:0005575,colorectal cancer,98,TOP2A|inhibitor,TOP2A inhibitors,1,0.01,small molecule,selective,2.0,0.05,aldoxorubicin,False
-oncology,MONDO:0005575,colorectal cancer,98,TYMS|other,TYMS,1,0.01,small molecule,,3.0,0.05,arfolitixorin,False
-oncology,MONDO:0005575,colorectal cancer,98,ANGPT1;ANGPT2|binder_neutralizer,anti-ANGPT1;ANGPT2 antibodies,1,0.01,protein,,2.0,0.05,trebananib,False
-oncology,MONDO:0005575,colorectal cancer,98,ANGPT2;VEGFA|binder_neutralizer,anti-ANGPT2;VEGFA antibodies,1,0.01,antibody,,2.0,0.05,vanucizumab,False
-oncology,MONDO:0005575,colorectal cancer,98,CD274|binder_neutralizer,anti-CD274 antibodies,1,0.01,antibody,selective,4.0,0.05,atezolizumab,False
-oncology,MONDO:0005575,colorectal cancer,98,DLL1 (PD-1 claimed) (off-class)|binder_neutralizer,anti-DLL1 (PD-1 claimed) (off-class) antibodies,1,0.01,antibody,off-class,2.0,0.05,pidilizumab,False
-oncology,MONDO:0005575,colorectal cancer,98,EGFL7|binder_neutralizer,anti-EGFL7 antibodies,1,0.01,antibody,,2.0,0.05,parsatuzumab,False
-oncology,MONDO:0005575,colorectal cancer,98,EGFR/ERBB3|binder_neutralizer,anti-EGFR/ERBB3 antibodies,1,0.01,antibody,dual,2.0,0.05,duligotuzumab,False
-oncology,MONDO:0005575,colorectal cancer,98,IGF1R|binder_neutralizer,anti-IGF1R antibodies,1,0.01,antibody,selective,2.0,0.05,ganitumab,False
-oncology,MONDO:0005575,colorectal cancer,98,LAG3|binder_neutralizer,anti-LAG3 antibodies,1,0.01,antibody,selective,3.0,0.05,relatlimab,False
-oncology,MONDO:0005575,colorectal cancer,98,MET|binder_neutralizer,anti-MET antibodies,1,0.01,antibody,selective,3.0,0.05,onartuzumab,False
-oncology,MONDO:0005575,colorectal cancer,98,MIF|binder_neutralizer,anti-MIF antibodies,1,0.01,antibody,,2.0,0.05,imalumab,False
-oncology,MONDO:0005575,colorectal cancer,98,ribosome 28S rRNA (ribosome-inactivating protein)|inhibitor,ribosome 28S rRNA (ribosome-inactivating protein) inhibitors,1,0.01,protein,selective,2.0,0.05,aviscumine,False
-oncology,MONDO:0005575,colorectal cancer,98,tubulin|other,tubulin,1,0.01,small molecule,selective,2.0,0.05,utidelone,False
-oncology,MONDO:0005575,colorectal cancer,98,tubulin (MET claimed) (off-class)|inhibitor,tubulin (MET claimed) (off-class) inhibitors,1,0.01,small molecule,off-class,2.0,0.05,tivantinib,False
-oncology,MONDO:0005575,colorectal cancer,98,tubulin|inhibitor,tubulin inhibitors,1,0.01,small molecule,selective,2.0,0.05,plocabulin,False
+oncology,MONDO:0005575,colorectal cancer,99,KDR (VEGFR)|inhibitor,KDR (VEGFR) blockers,5,0.051,antibody;protein;small molecule,selective,4.0,0.05,fruquintinib; pegdinetanib; ramucirumab; rivoceranib; tivozanib,True
+oncology,MONDO:0005575,colorectal cancer,99,MAP2K1/2|inhibitor,MAP2K1/2 inhibitors,3,0.03,small molecule,selective,3.0,0.05,binimetinib; cobimetinib; pimasertib,True
+oncology,MONDO:0005575,colorectal cancer,99,VEGFR multikinase|inhibitor,VEGFR multikinase inhibitors,3,0.03,small molecule,pan,3.0,0.05,donafenib; famitinib; linifanib,True
+oncology,MONDO:0005575,colorectal cancer,99,EGFR|binder_neutralizer,anti-EGFR antibodies,3,0.03,antibody,selective,2.0,0.05,futuximab; imgatuzumab; modotuximab; zalutumumab,True
+oncology,MONDO:0005575,colorectal cancer,99,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,3,0.03,antibody,selective,4.0,0.05,camrelizumab; nivolumab; retifanlimab,True
+oncology,MONDO:0005575,colorectal cancer,99,BRAF|inhibitor,BRAF inhibitors,2,0.02,small molecule,selective,4.0,0.05,dabrafenib; encorafenib,False
+oncology,MONDO:0005575,colorectal cancer,99,CD38|depleter,CD38-directed depleters,2,0.02,antibody,selective,2.0,0.05,daratumumab; isatuximab,False
+oncology,MONDO:0005575,colorectal cancer,99,PARP1/2|inhibitor,PARP1/2 inhibitors,2,0.02,small molecule,selective,3.0,0.05,olaparib; veliparib,False
+oncology,MONDO:0005575,colorectal cancer,99,TOP1|inhibitor,TOP1 inhibitors,2,0.02,small molecule,selective,2.0,0.05,etirinotecan pegol; firtecan pegol,False
+oncology,MONDO:0005575,colorectal cancer,99,HGF|binder_neutralizer,anti-HGF antibodies,2,0.02,antibody,selective,2.0,0.05,rilotumumab; umikibart,False
+oncology,MONDO:0005575,colorectal cancer,99,ADORA2A;ADORA2B|antagonist,ADORA2A;ADORA2B antagonists,1,0.01,small molecule,,2.0,0.05,etrumadenant,False
+oncology,MONDO:0005575,colorectal cancer,99,AMHR2|depleter,AMHR2-directed depleters,1,0.01,antibody,,2.0,0.05,murlentamab,False
+oncology,MONDO:0005575,colorectal cancer,99,BRAF/RAF1|inhibitor,BRAF/RAF1 inhibitors,1,0.01,small molecule,dual,2.0,0.05,bms-908662,False
+oncology,MONDO:0005575,colorectal cancer,99,CCR5|antagonist,CCR5 antagonists,1,0.01,small molecule,,2.0,0.05,vicriviroc,False
+oncology,MONDO:0005575,colorectal cancer,99,CD3E;GPA33|agonist;other,CD3E;GPA33 agonist;other,1,0.01,antibody,,2.0,0.05,mgd-007,False
+oncology,MONDO:0005575,colorectal cancer,99,CD40|agonist,CD40 agonists,1,0.01,antibody,,2.0,0.05,selicrelumab,False
+oncology,MONDO:0005575,colorectal cancer,99,CD40LG;TNFSF9|gene_expression_increase,CD40LG;TNFSF9 gene therapy,1,0.01,gene therapy,,2.0,0.05,delolimogene mupadenorepvec,False
+oncology,MONDO:0005575,colorectal cancer,99,CEACAM5|other,CEACAM5,1,0.01,ADC,,2.0,0.05,labetuzumab govitecan,False
+oncology,MONDO:0005575,colorectal cancer,99,DNA (nucleoside analogue)|other,DNA (nucleoside analogue),1,0.01,small molecule,selective,2.0,0.05,radgocitabine,False
+oncology,MONDO:0005575,colorectal cancer,99,EPCAM|depleter,EPCAM-directed depleters,1,0.01,antibody,,2.0,0.05,adecatumumab,False
+oncology,MONDO:0005575,colorectal cancer,99,ERBB2|inhibitor,ERBB2 inhibitors,1,0.01,small molecule,selective,4.0,0.05,tucatinib,False
+oncology,MONDO:0005575,colorectal cancer,99,ERBB2|depleter,ERBB2-directed depleters,1,0.01,ADC,selective,4.0,0.05,trastuzumab deruxtecan,False
+oncology,MONDO:0005575,colorectal cancer,99,FGFR/VEGFR multikinase|inhibitor,FGFR/VEGFR multikinase inhibitors,1,0.01,small molecule,pan,2.0,0.05,brivanib,False
+oncology,MONDO:0005575,colorectal cancer,99,FZD5|agonist,FZD5 agonists,1,0.01,peptide,,2.0,0.05,foxy-5,False
+oncology,MONDO:0005575,colorectal cancer,99,GPA33|depleter,GPA33-directed depleters,1,0.01,antibody,,2.0,0.05,krn-330,False
+oncology,MONDO:0005575,colorectal cancer,99,HDAC1;HDAC2;HDAC3|inhibitor,HDAC1;HDAC2;HDAC3 inhibitors,1,0.01,small molecule,,2.0,0.05,zabadinostat,False
+oncology,MONDO:0005575,colorectal cancer,99,IL12A;IL12B|gene_expression_increase,IL12A;IL12B gene therapy,1,0.01,gene therapy,,2.0,0.05,otekinogene vusaplasmid,False
+oncology,MONDO:0005575,colorectal cancer,99,IL2RB;IL2RG|agonist,IL2RB;IL2RG agonists,1,0.01,protein,,2.0,0.05,nogapendekin alfa inbakicept,False
+oncology,MONDO:0005575,colorectal cancer,99,ITGAV|inhibitor,ITGAV inhibitors,1,0.01,antibody,,2.0,0.05,abituzumab,False
+oncology,MONDO:0005575,colorectal cancer,99,LOXL2|inhibitor,LOXL2 inhibitors,1,0.01,antibody,,2.0,0.05,simtuzumab,False
+oncology,MONDO:0005575,colorectal cancer,99,MDM2|inhibitor,MDM2 inhibitors,1,0.01,small molecule,selective,2.0,0.05,idasanutlin,False
+oncology,MONDO:0005575,colorectal cancer,99,MKNK1;MKNK2|inhibitor,MKNK1;MKNK2 inhibitors,1,0.01,small molecule,,2.0,0.05,tomivosertib,False
+oncology,MONDO:0005575,colorectal cancer,99,MTOR;PIK3CA;PIK3CB;PIK3CD;PIK3CG|inhibitor,MTOR;PIK3CA;PIK3CB;PIK3CD;PIK3CG inhibitors,1,0.01,small molecule,,2.0,0.05,gedatolisib,False
+oncology,MONDO:0005575,colorectal cancer,99,NLRP3|inhibitor,NLRP3 inhibitors,1,0.01,small molecule,,2.0,0.05,nibrozetone,False
+oncology,MONDO:0005575,colorectal cancer,99,NQO1 (bioactivated quinone; STAT3 claimed) (off-class)|other,NQO1 (bioactivated quinone; STAT3 claimed) (off-class),1,0.01,small molecule,off-class,3.0,0.05,napabucasin,False
+oncology,MONDO:0005575,colorectal cancer,99,NT5E|inhibitor,NT5E inhibitors,1,0.01,antibody,,2.0,0.05,oleclumab,False
+oncology,MONDO:0005575,colorectal cancer,99,PIK3CA|inhibitor,PIK3CA inhibitors,1,0.01,small molecule,selective,2.0,0.05,alpelisib,False
+oncology,MONDO:0005575,colorectal cancer,99,PLK1|inhibitor,PLK1 inhibitors,1,0.01,small molecule,selective,2.0,0.05,onvansertib,False
+oncology,MONDO:0005575,colorectal cancer,99,PORCN|inhibitor,PORCN inhibitors,1,0.01,small molecule,,2.0,0.05,wnt-974,False
+oncology,MONDO:0005575,colorectal cancer,99,PPARG|agonist,PPARG agonists,1,0.01,small molecule,,2.0,0.05,efatutazone,False
+oncology,MONDO:0005575,colorectal cancer,99,SMO|antagonist,SMO antagonists,1,0.01,small molecule,selective,2.0,0.05,vismodegib,False
+oncology,MONDO:0005575,colorectal cancer,99,TLR5|agonist,TLR5 agonists,1,0.01,protein,,2.0,0.05,entolimod,False
+oncology,MONDO:0005575,colorectal cancer,99,TLR9|agonist,TLR9 agonists,1,0.01,oligo,,3.0,0.05,lefitolimod,False
+oncology,MONDO:0005575,colorectal cancer,99,TNFRSF10B|agonist,TNFRSF10B agonists,1,0.01,antibody,selective,2.0,0.05,tigatuzumab,False
+oncology,MONDO:0005575,colorectal cancer,99,TOP2A|inhibitor,TOP2A inhibitors,1,0.01,small molecule,selective,2.0,0.05,aldoxorubicin,False
+oncology,MONDO:0005575,colorectal cancer,99,TYMS|other,TYMS,1,0.01,small molecule,,3.0,0.05,arfolitixorin,False
+oncology,MONDO:0005575,colorectal cancer,99,ANGPT1;ANGPT2|binder_neutralizer,anti-ANGPT1;ANGPT2 antibodies,1,0.01,protein,,2.0,0.05,trebananib,False
+oncology,MONDO:0005575,colorectal cancer,99,ANGPT2;VEGFA|binder_neutralizer,anti-ANGPT2;VEGFA antibodies,1,0.01,antibody,,2.0,0.05,vanucizumab,False
+oncology,MONDO:0005575,colorectal cancer,99,CD274|binder_neutralizer,anti-CD274 antibodies,1,0.01,antibody,selective,4.0,0.05,atezolizumab,False
+oncology,MONDO:0005575,colorectal cancer,99,DLL1 (PD-1 claimed) (off-class)|binder_neutralizer,anti-DLL1 (PD-1 claimed) (off-class) antibodies,1,0.01,antibody,off-class,2.0,0.05,pidilizumab,False
+oncology,MONDO:0005575,colorectal cancer,99,EGFL7|binder_neutralizer,anti-EGFL7 antibodies,1,0.01,antibody,,2.0,0.05,parsatuzumab,False
+oncology,MONDO:0005575,colorectal cancer,99,EGFR/ERBB3|binder_neutralizer,anti-EGFR/ERBB3 antibodies,1,0.01,antibody,dual,2.0,0.05,duligotuzumab,False
+oncology,MONDO:0005575,colorectal cancer,99,IGF1R|binder_neutralizer,anti-IGF1R antibodies,1,0.01,antibody,selective,2.0,0.05,ganitumab,False
+oncology,MONDO:0005575,colorectal cancer,99,LAG3|binder_neutralizer,anti-LAG3 antibodies,1,0.01,antibody,selective,3.0,0.05,relatlimab,False
+oncology,MONDO:0005575,colorectal cancer,99,MET|binder_neutralizer,anti-MET antibodies,1,0.01,antibody,selective,3.0,0.05,onartuzumab,False
+oncology,MONDO:0005575,colorectal cancer,99,MIF|binder_neutralizer,anti-MIF antibodies,1,0.01,antibody,,2.0,0.05,imalumab,False
+oncology,MONDO:0005575,colorectal cancer,99,ribosome 28S rRNA (ribosome-inactivating protein)|inhibitor,ribosome 28S rRNA (ribosome-inactivating protein) inhibitors,1,0.01,protein,selective,2.0,0.05,aviscumine,False
+oncology,MONDO:0005575,colorectal cancer,99,tubulin|other,tubulin,1,0.01,small molecule,selective,2.0,0.05,utidelone,False
+oncology,MONDO:0005575,colorectal cancer,99,tubulin (MET claimed) (off-class)|inhibitor,tubulin (MET claimed) (off-class) inhibitors,1,0.01,small molecule,off-class,2.0,0.05,tivantinib,False
+oncology,MONDO:0005575,colorectal cancer,99,tubulin|inhibitor,tubulin inhibitors,1,0.01,small molecule,selective,2.0,0.05,plocabulin,False
 oncology,MONDO:0024331,colorectal carcinoma,1,HDAC (pan)|inhibitor,HDAC (pan) inhibitors,1,1.0,small molecule,pan,2.0,0.0,resminostat,False
 oncology,MONDO:0019210,cutaneous neuroendocrine carcinoma,7,IL12A/IL12B|gene_expression_increase,IL12A/IL12B gene therapy,1,0.143,gene therapy,selective,2.0,0.14,tavokinogene telseplasmid,False
 oncology,MONDO:0019210,cutaneous neuroendocrine carcinoma,7,IL2RB;IL2RG|agonist,IL2RB;IL2RG agonists,1,0.143,protein,,2.0,0.14,nogapendekin alfa inbakicept,False
@@ -1884,7 +1884,7 @@ oncology,MONDO:0001056,gastric cancer,41,CLDN18|depleter,CLDN18-directed deplete
 oncology,MONDO:0001056,gastric cancer,41,FGFR/VEGFR multikinase|inhibitor,FGFR/VEGFR multikinase inhibitors,1,0.024,small molecule,pan,3.0,0.11,dovitinib,False
 oncology,MONDO:0001056,gastric cancer,41,FGFR1;FGFR2;FGFR3|inhibitor,FGFR1;FGFR2;FGFR3 inhibitors,1,0.024,small molecule,,2.0,0.11,fexagratinib,False
 oncology,MONDO:0001056,gastric cancer,41,HSP90AA1/HSP90AB1|inhibitor,HSP90AA1/HSP90AB1 inhibitors,1,0.024,small molecule,selective,2.0,0.11,luminespib,False
-oncology,MONDO:0001056,gastric cancer,41,IDO1|inhibitor,IDO1 inhibitors,1,0.024,small molecule,,2.0,0.11,linrodostat,False
+oncology,MONDO:0001056,gastric cancer,41,IDO1|inhibitor,IDO1 inhibitors,1,0.024,small molecule,selective,2.0,0.11,linrodostat,False
 oncology,MONDO:0001056,gastric cancer,41,KDR (VEGFR)|inhibitor,KDR (VEGFR) inhibitors,1,0.024,small molecule,selective,3.0,0.11,fruquintinib,False
 oncology,MONDO:0001056,gastric cancer,41,MET/VEGFR multikinase|inhibitor,MET/VEGFR multikinase inhibitors,1,0.024,small molecule,pan,2.0,0.11,golvatinib,False
 oncology,MONDO:0001056,gastric cancer,41,TGFBR1|inhibitor,TGFBR1 inhibitors,1,0.024,small molecule,,2.0,0.11,vactosertib,False
@@ -2156,7 +2156,7 @@ oncology,MONDO:0005105,melanoma,61,HDAC1;HDAC2;HDAC3|inhibitor,HDAC1;HDAC2;HDAC3
 oncology,MONDO:0005105,melanoma,61,HSP90AA1/HSP90AB1|inhibitor,HSP90AA1/HSP90AB1 inhibitors,1,0.016,small molecule,selective,2.0,0.09,retaspimycin,False
 oncology,MONDO:0005105,melanoma,61,ICAM1|other,ICAM1,1,0.016,other,,2.0,0.09,gebasaxturev,False
 oncology,MONDO:0005105,melanoma,61,IDO pathway (indirect; does not bind IDO1) (off-class)|inhibitor,IDO pathway (indirect; does not bind IDO1) (off-class) inhibitors,1,0.016,small molecule,off-class,2.0,0.09,indoximod,False
-oncology,MONDO:0005105,melanoma,61,IDO1|inhibitor,IDO1 inhibitors,1,0.016,small molecule,,3.0,0.09,epacadostat,False
+oncology,MONDO:0005105,melanoma,61,IDO1|inhibitor,IDO1 inhibitors,1,0.016,small molecule,selective,3.0,0.09,epacadostat,False
 oncology,MONDO:0005105,melanoma,61,IFIH1;TLR3|agonist,IFIH1;TLR3 agonists,1,0.016,oligo,,2.0,0.09,hiltonol,False
 oncology,MONDO:0005105,melanoma,61,IL2RA;IL2RB;IL2RG|agonist,IL2RA;IL2RB;IL2RG agonists,1,0.016,protein,,2.0,0.09,selectikine,False
 oncology,MONDO:0005105,melanoma,61,MET|inhibitor,MET inhibitors,1,0.016,small molecule,selective,3.0,0.09,capmatinib,False
@@ -2265,109 +2265,109 @@ oncology,MONDO:0018908,non-Hodgkin lymphoma,6,SAE1;UBA2|inhibitor,SAE1;UBA2 inhi
 oncology,MONDO:0018908,non-Hodgkin lymphoma,6,TNFRSF10B|agonist,TNFRSF10B agonists,1,0.167,antibody,,2.0,0.17,drozitumab,False
 oncology,MONDO:0018908,non-Hodgkin lymphoma,6,VEGFR/AURK multikinase|inhibitor,VEGFR/AURK multikinase inhibitors,1,0.167,small molecule,pan,2.0,0.17,ibcasertib,False
 oncology,MONDO:0019613,non-functioning pituitary adenoma,1,SSTR1;SSTR2;SSTR3;SSTR5|agonist,SSTR1;SSTR2;SSTR3;SSTR5 agonists,1,1.0,peptide,,2.0,0.0,pasireotide,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,EGFR|inhibitor,EGFR blockers,20,0.104,antibody;small molecule,dual; selective,4.0,0.06,abivertinib; ask-120067; aumolertinib; befotertinib; firmonertinib; imgatuzumab,True
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,MET|inhibitor,MET blockers,7,0.036,antibody;small molecule,selective,4.0,0.06,capmatinib; emibetuzumab; gumarontinib; onartuzumab; sar-125844; savolitinib,True
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,ALK|inhibitor,ALK inhibitors,6,0.031,small molecule,dual; selective,4.0,0.06,alectinib; brigatinib; ceritinib; foritinib; iruplinalkib; lorlatinib,True
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,KDR (VEGFR)|inhibitor,KDR (VEGFR) blockers,5,0.026,antibody;protein;small molecule,selective,4.0,0.06,cediranib; fruquintinib; pegdinetanib; ramucirumab; rivoceranib,True
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,IGF1R|binder_neutralizer,anti-IGF1R antibodies,4,0.021,antibody,selective,2.0,0.06,cixutumumab; dalotuzumab; ganitumab; teprotumumab,True
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,4,0.021,antibody,selective,3.0,0.06,camrelizumab; dostarlimab; spartalizumab; toripalimab,True
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,pan-HER|inhibitor,pan-HER inhibitors,4,0.021,small molecule,pan,4.0,0.06,dacomitinib; poziotinib; pyrotinib; tarloxotinib,True
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,HSP90AA1/HSP90AB1|inhibitor,HSP90AA1/HSP90AB1 inhibitors,3,0.016,small molecule,selective,3.0,0.06,ganetespib; luminespib; onalespib,True
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,VEGFR multikinase|inhibitor,VEGFR multikinase inhibitors,3,0.016,small molecule,pan,3.0,0.06,famitinib; lenvatinib; vorolanib,True
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,CTLA4|binder_neutralizer,anti-CTLA4 antibodies,3,0.016,antibody,selective,4.0,0.06,ipilimumab; quavonlimab; zalifrelimab,True
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,ADORA2A|antagonist,ADORA2A antagonists,2,0.01,small molecule,selective,2.0,0.06,ciforadenant; imaradenant,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,ATR|inhibitor,ATR inhibitors,2,0.01,small molecule,selective,3.0,0.06,camonsertib; ceralasertib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,ERBB2|depleter,ERBB2-directed depleters,2,0.01,ADC,selective,4.0,0.06,disitamab vedotin; trastuzumab deruxtecan,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,MAP2K1/2|inhibitor,MAP2K1/2 inhibitors,2,0.01,small molecule,selective,4.0,0.06,binimetinib; trametinib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,MTOR|inhibitor,MTOR inhibitors,2,0.01,small molecule,selective,2.0,0.06,ridaforolimus; vistusertib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,PI3K (pan)|inhibitor,PI3K (pan) inhibitors,2,0.01,small molecule,pan,2.0,0.06,buparlisib; pictilisib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,TACSTD2|depleter,TACSTD2-directed depleters,2,0.01,ADC,selective,4.0,0.06,datopotamab deruxtecan; sacituzumab govitecan,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,TNFRSF10B|agonist,TNFRSF10B agonists,2,0.01,antibody,selective,2.0,0.06,conatumumab; tigatuzumab,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,TOP1|inhibitor,TOP1 inhibitors,2,0.01,small molecule,selective,2.0,0.06,belotecan; davamotecan pegadexamer,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,VEGFR/MET/TAM multikinase|inhibitor,VEGFR/MET/TAM multikinase inhibitors,2,0.01,small molecule,pan,3.0,0.06,sitravatinib; zanzalintinib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,CD274|binder_neutralizer,anti-CD274 antibodies,2,0.01,antibody,selective,4.0,0.06,atezolizumab; durvalumab,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,LAG3|binder_neutralizer,anti-LAG3 antibodies,2,0.01,antibody,selective,3.0,0.06,favezelimab; relatlimab,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,PDGFRA|binder_neutralizer,anti-PDGFRA antibodies,2,0.01,antibody,selective,2.0,0.06,olaratumab; tovetumab,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,TIGIT|binder_neutralizer,anti-TIGIT antibodies,2,0.01,antibody,selective,3.0,0.06,tiragolumab; vibostolimab,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,tubulin|inhibitor,tubulin inhibitors,2,0.01,small molecule,selective,2.0,0.06,fosbretabulin; ombrabulin,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,AKT1/AKT2/AKT3|inhibitor,AKT1/AKT2/AKT3 inhibitors,1,0.005,small molecule,pan,3.0,0.06,ipatasertib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,ALK/ROS1/MET|inhibitor,ALK/ROS1/MET inhibitors,1,0.005,small molecule,pan,3.0,0.06,unecritinib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,ANPEP;TNFRSF1A|other;agonist,ANPEP;TNFRSF1A other;agonist,1,0.005,protein,,2.0,0.06,tengonermin,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,AXL|inhibitor,AXL inhibitors,1,0.005,small molecule,,2.0,0.06,bemcentinib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,BIRC5|gene_expression_reduction,BIRC5 antisense / siRNA,1,0.005,oligo,,2.0,0.06,gataparsen,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,BRAF|inhibitor,BRAF inhibitors,1,0.005,small molecule,selective,4.0,0.06,dabrafenib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,BTK|inhibitor,BTK inhibitors,1,0.005,small molecule,selective,2.0,0.06,acalabrutinib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,CALM1|negative_modulator,CALM1 negative modulators,1,0.005,peptide,,2.0,0.06,cbp-501,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,CD27|agonist,CD27 agonists,1,0.005,antibody,,2.0,0.06,boserolimab,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,CD276|other,CD276,1,0.005,ADC,,2.0,0.06,ifinatamab deruxtecan,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,CD3E;CEACAM5|agonist;binder_neutralizer,CD3E;CEACAM5 agonist;binder_neutralizer,1,0.005,antibody,,2.0,0.06,cibisatamab,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,CDK4/6|inhibitor,CDK4/6 inhibitors,1,0.005,small molecule,selective,2.0,0.06,lerociclib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,CEACAM6|other,CEACAM6,1,0.005,ADC,,2.0,0.06,l-dos47,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,CHEK1|inhibitor,CHEK1 inhibitors,1,0.005,small molecule,,2.0,0.06,rabusertib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,CTAG1B|depleter,CTAG1B-directed depleters,1,0.005,cell therapy,,2.0,0.06,letetresgene autoleucel,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,DNA (alkylating agent)|other,DNA (alkylating agent),1,0.005,small molecule,selective,2.0,0.06,evofosfamide,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,DNA (minor-groove alkylator)|other,DNA (minor-groove alkylator),1,0.005,small molecule,selective,2.0,0.06,lurbinectedin,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,DNA (strand-breaking nucleoside analogue)|other,DNA (strand-breaking nucleoside analogue),1,0.005,small molecule,selective,2.0,0.06,sapacitabine,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,DUT|inhibitor,DUT inhibitors,1,0.005,small molecule,,2.0,0.06,TAS-114,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,EDNRB|agonist,EDNRB agonists,1,0.005,peptide,,2.0,0.06,sovateltide,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,EIF4E|gene_expression_reduction,EIF4E antisense / siRNA,1,0.005,oligo,,2.0,0.06,ISIS 183750,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,ERBB3|depleter,ERBB3-directed depleters,1,0.005,ADC,selective,3.0,0.06,patritumab deruxtecan,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,ESR2|agonist,ESR2 agonists,1,0.005,small molecule,selective,2.0,0.06,genistein,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,FGFR/VEGFR multikinase|inhibitor,FGFR/VEGFR multikinase inhibitors,1,0.005,small molecule,pan,2.0,0.06,lucitanib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,FLT3|inhibitor,FLT3 inhibitors,1,0.005,small molecule,selective,2.0,0.06,gilteritinib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,FNTB;PGGT1B|inhibitor,FNTB;PGGT1B inhibitors,1,0.005,small molecule,,2.0,0.06,antroquinonol,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC4;HDAC5;HDAC6;HDAC7;HDAC8;HDAC9|inhibitor,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC4;HDAC5;HDAC6;HDAC7;HDAC8;HDAC9 inhibitors,1,0.005,small molecule,,2.0,0.06,belinostat,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,HDAC1;HDAC10;HDAC2;HDAC3|inhibitor,HDAC1;HDAC10;HDAC2;HDAC3 inhibitors,1,0.005,small molecule,,2.0,0.06,tucidinostat,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,HDAC1;HDAC2;HDAC3|inhibitor,HDAC1;HDAC2;HDAC3 inhibitors,1,0.005,small molecule,,2.0,0.06,entinostat,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,ICOS|agonist,ICOS agonists,1,0.005,antibody,,2.0,0.06,feladilimab,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,IDO1|inhibitor,IDO1 inhibitors,1,0.005,small molecule,,2.0,0.06,linrodostat,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,IGF1R;INSR|inhibitor,IGF1R;INSR inhibitors,1,0.005,small molecule,,2.0,0.06,linsitinib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,IL10RA;IL10RB|agonist,IL10RA;IL10RB agonists,1,0.005,protein,,2.0,0.06,pegilodecakin,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,IL2RB|agonist,IL2RB agonists,1,0.005,protein,,2.0,0.06,bempegaldesleukin,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,ITGAM|agonist,ITGAM agonists,1,0.005,other,,2.0,0.06,odetiglucan,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,ITGAV;ITGB3;ITGB5|antagonist,ITGAV;ITGB3;ITGB5 antagonists,1,0.005,peptide,,2.0,0.06,cilengitide,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,JAK1|inhibitor,JAK1 inhibitors,1,0.005,small molecule,,2.0,0.06,golidocitinib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,LILRB2|antagonist,LILRB2 antagonists,1,0.005,antibody,,2.0,0.06,MK-4830,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,MARCKS|inhibitor,MARCKS inhibitors,1,0.005,peptide,,2.0,0.06,bio-11006,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,MET|other,MET,1,0.005,ADC,,4.0,0.06,telisotuzumab vedotin,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,MET/AXL multikinase|inhibitor,MET/AXL multikinase inhibitors,1,0.005,small molecule,pan,2.0,0.06,glesatinib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,MET/AXL/VEGFR multikinase|inhibitor,MET/AXL/VEGFR multikinase inhibitors,1,0.005,small molecule,pan,2.0,0.06,ningetinib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,MET/VEGFR multikinase|inhibitor,MET/VEGFR multikinase inhibitors,1,0.005,small molecule,pan,3.0,0.06,cabozantinib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,MTOR;PIK3CA;PIK3CB;PIK3CD;PIK3CG|inhibitor,MTOR;PIK3CA;PIK3CB;PIK3CD;PIK3CG inhibitors,1,0.005,small molecule,,2.0,0.06,samotolisib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,NCL|other,NCL,1,0.005,protein,,2.0,0.06,"endostar, monopeg-20000",False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,PARP1/2|inhibitor,PARP1/2 inhibitors,1,0.005,small molecule,selective,3.0,0.06,veliparib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,PIK3CA|inhibitor,PIK3CA inhibitors,1,0.005,small molecule,selective,2.0,0.06,alpelisib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,PLK1|inhibitor,PLK1 inhibitors,1,0.005,small molecule,selective,2.0,0.06,volasertib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,PPARG|agonist,PPARG agonists,1,0.005,small molecule,,2.0,0.06,efatutazone,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,PSEN1;PSEN2|inhibitor,PSEN1;PSEN2 inhibitors,1,0.005,small molecule,,2.0,0.06,rg-4733,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,PTGS2|inhibitor,PTGS2 inhibitors,1,0.005,small molecule,,2.0,0.06,apricoxib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,RARA|agonist,RARA agonists,1,0.005,small molecule,,2.0,0.06,tamibarotene,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,RET|inhibitor,RET inhibitors,1,0.005,small molecule,,4.0,0.06,selpercatinib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,RXRA;RXRB;RXRG|agonist,RXRA;RXRB;RXRG agonists,1,0.005,small molecule,,2.0,0.06,vtp-194204,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,STAT3|gene_expression_reduction,STAT3 antisense / siRNA,1,0.005,oligo,,2.0,0.06,danvatirsen,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,TGFBR1|inhibitor,TGFBR1 inhibitors,1,0.005,small molecule,,2.0,0.06,vactosertib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,TLR2;TLR9|agonist,TLR2;TLR9 agonists,1,0.005,peptide,,2.0,0.06,thymalfasin,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,TNC|other,TNC,1,0.005,protein,,2.0,0.06,F16IL2,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,TP53|replacement,TP53 replacement / gene therapy,1,0.005,gene therapy,,2.0,0.06,gendicine,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8|other,TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,1,0.005,small molecule,,2.0,0.06,kos-1584,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,WEE1|inhibitor,WEE1 inhibitors,1,0.005,small molecule,,2.0,0.06,adavosertib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,ANGPT1;ANGPT2|binder_neutralizer,anti-ANGPT1;ANGPT2 antibodies,1,0.005,protein,,2.0,0.06,trebananib,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,CD274;CTLA4|binder_neutralizer,anti-CD274;CTLA4 antibodies,1,0.005,antibody,,3.0,0.06,erfonrilimab,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,CD96|binder_neutralizer,anti-CD96 antibodies,1,0.005,antibody,,2.0,0.06,nelistotug,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,DLL4|binder_neutralizer,anti-DLL4 antibodies,1,0.005,antibody,,2.0,0.06,demcizumab,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,EGFL7|binder_neutralizer,anti-EGFL7 antibodies,1,0.005,antibody,,2.0,0.06,parsatuzumab,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,ERBB3|binder_neutralizer,anti-ERBB3 antibodies,1,0.005,antibody,selective,3.0,0.06,patritumab,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,HGF|binder_neutralizer,anti-HGF antibodies,1,0.005,antibody,,2.0,0.06,ficlatuzumab,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,KLRC1|binder_neutralizer,anti-KLRC1 antibodies,1,0.005,antibody,,3.0,0.06,monalizumab,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,LILRB4|binder_neutralizer,anti-LILRB4 antibodies,1,0.005,antibody,,2.0,0.06,MK-0482,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,SEMA4D|binder_neutralizer,anti-SEMA4D antibodies,1,0.005,antibody,,2.0,0.06,pepinemab,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,phosphatidylserine (via beta-2-glycoprotein I)|binder_neutralizer,anti-phosphatidylserine (via beta-2-glycoprotein I) antibodies,1,0.005,antibody,selective,3.0,0.06,bavituximab,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,extracellular DNA (DNase)|other,extracellular DNA (DNase),1,0.005,protein,selective,2.0,0.06,Oshadi D,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,extracellular RNA (RNase)|other,extracellular RNA (RNase),1,0.005,protein,selective,2.0,0.06,Oshadi R,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,pan-HER/VEGFR multikinase|inhibitor,pan-HER/VEGFR multikinase inhibitors,1,0.005,small molecule,pan,2.0,0.06,bms-690514,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,tubulin|other,tubulin,1,0.005,small molecule,selective,3.0,0.06,utidelone,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,tubulin (IGF1R claimed) (off-class)|inhibitor,tubulin (IGF1R claimed) (off-class) inhibitors,1,0.005,small molecule,off-class,2.0,0.06,picropodophyllin,False
-oncology,MONDO:0005233,non-small cell lung carcinoma,192,tubulin (MET claimed) (off-class)|inhibitor,tubulin (MET claimed) (off-class) inhibitors,1,0.005,small molecule,off-class,3.0,0.06,tivantinib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,EGFR|inhibitor,EGFR blockers,20,0.103,antibody;small molecule,dual; selective,4.0,0.06,abivertinib; ask-120067; aumolertinib; befotertinib; firmonertinib; imgatuzumab,True
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,MET|inhibitor,MET blockers,7,0.036,antibody;small molecule,selective,4.0,0.06,capmatinib; emibetuzumab; gumarontinib; onartuzumab; sar-125844; savolitinib,True
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,ALK|inhibitor,ALK inhibitors,6,0.031,small molecule,dual; selective,4.0,0.06,alectinib; brigatinib; ceritinib; foritinib; iruplinalkib; lorlatinib,True
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,KDR (VEGFR)|inhibitor,KDR (VEGFR) blockers,5,0.026,antibody;protein;small molecule,selective,4.0,0.06,cediranib; fruquintinib; pegdinetanib; ramucirumab; rivoceranib,True
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,IGF1R|binder_neutralizer,anti-IGF1R antibodies,4,0.021,antibody,selective,2.0,0.06,cixutumumab; dalotuzumab; ganitumab; teprotumumab,True
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,4,0.021,antibody,selective,3.0,0.06,camrelizumab; dostarlimab; spartalizumab; toripalimab,True
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,pan-HER|inhibitor,pan-HER inhibitors,4,0.021,small molecule,pan,4.0,0.06,dacomitinib; poziotinib; pyrotinib; tarloxotinib,True
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,HSP90AA1/HSP90AB1|inhibitor,HSP90AA1/HSP90AB1 inhibitors,3,0.015,small molecule,selective,3.0,0.06,ganetespib; luminespib; onalespib,True
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,VEGFR multikinase|inhibitor,VEGFR multikinase inhibitors,3,0.015,small molecule,pan,3.0,0.06,famitinib; lenvatinib; vorolanib,True
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,CTLA4|binder_neutralizer,anti-CTLA4 antibodies,3,0.015,antibody,selective,4.0,0.06,ipilimumab; quavonlimab; zalifrelimab,True
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,tubulin|inhibitor,tubulin inhibitors,3,0.015,small molecule,selective,3.0,0.06,fosbretabulin; ombrabulin; plinabulin,True
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,ADORA2A|antagonist,ADORA2A antagonists,2,0.01,small molecule,selective,2.0,0.06,ciforadenant; imaradenant,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,ALK/ROS1/MET|inhibitor,ALK/ROS1/MET inhibitors,2,0.01,small molecule,pan,4.0,0.06,crizotinib; unecritinib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,ATR|inhibitor,ATR inhibitors,2,0.01,small molecule,selective,3.0,0.06,camonsertib; ceralasertib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,ERBB2|depleter,ERBB2-directed depleters,2,0.01,ADC,selective,4.0,0.06,disitamab vedotin; trastuzumab deruxtecan,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,IDO1|inhibitor,IDO1 inhibitors,2,0.01,small molecule,selective,3.0,0.06,epacadostat; linrodostat,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,MAP2K1/2|inhibitor,MAP2K1/2 inhibitors,2,0.01,small molecule,selective,4.0,0.06,binimetinib; trametinib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,MTOR|inhibitor,MTOR inhibitors,2,0.01,small molecule,selective,2.0,0.06,ridaforolimus; vistusertib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,PI3K (pan)|inhibitor,PI3K (pan) inhibitors,2,0.01,small molecule,pan,2.0,0.06,buparlisib; pictilisib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,TACSTD2|depleter,TACSTD2-directed depleters,2,0.01,ADC,selective,4.0,0.06,datopotamab deruxtecan; sacituzumab govitecan,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,TNFRSF10B|agonist,TNFRSF10B agonists,2,0.01,antibody,selective,2.0,0.06,conatumumab; tigatuzumab,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,TOP1|inhibitor,TOP1 inhibitors,2,0.01,small molecule,selective,2.0,0.06,belotecan; davamotecan pegadexamer,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,VEGFR/MET/TAM multikinase|inhibitor,VEGFR/MET/TAM multikinase inhibitors,2,0.01,small molecule,pan,3.0,0.06,sitravatinib; zanzalintinib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,CD274|binder_neutralizer,anti-CD274 antibodies,2,0.01,antibody,selective,4.0,0.06,atezolizumab; durvalumab,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,LAG3|binder_neutralizer,anti-LAG3 antibodies,2,0.01,antibody,selective,3.0,0.06,favezelimab; relatlimab,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,PDGFRA|binder_neutralizer,anti-PDGFRA antibodies,2,0.01,antibody,selective,2.0,0.06,olaratumab; tovetumab,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,TIGIT|binder_neutralizer,anti-TIGIT antibodies,2,0.01,antibody,selective,3.0,0.06,tiragolumab; vibostolimab,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,AKT1/AKT2/AKT3|inhibitor,AKT1/AKT2/AKT3 inhibitors,1,0.005,small molecule,pan,3.0,0.06,ipatasertib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,ANPEP;TNFRSF1A|other;agonist,ANPEP;TNFRSF1A other;agonist,1,0.005,protein,,2.0,0.06,tengonermin,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,AXL|inhibitor,AXL inhibitors,1,0.005,small molecule,,2.0,0.06,bemcentinib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,BIRC5|gene_expression_reduction,BIRC5 antisense / siRNA,1,0.005,oligo,,2.0,0.06,gataparsen,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,BRAF|inhibitor,BRAF inhibitors,1,0.005,small molecule,selective,4.0,0.06,dabrafenib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,BTK|inhibitor,BTK inhibitors,1,0.005,small molecule,selective,2.0,0.06,acalabrutinib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,CALM1|negative_modulator,CALM1 negative modulators,1,0.005,peptide,,2.0,0.06,cbp-501,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,CD27|agonist,CD27 agonists,1,0.005,antibody,,2.0,0.06,boserolimab,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,CD276|other,CD276,1,0.005,ADC,,2.0,0.06,ifinatamab deruxtecan,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,CD3E;CEACAM5|agonist;binder_neutralizer,CD3E;CEACAM5 agonist;binder_neutralizer,1,0.005,antibody,,2.0,0.06,cibisatamab,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,CDK4/6|inhibitor,CDK4/6 inhibitors,1,0.005,small molecule,selective,2.0,0.06,lerociclib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,CEACAM6|other,CEACAM6,1,0.005,ADC,,2.0,0.06,l-dos47,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,CHEK1|inhibitor,CHEK1 inhibitors,1,0.005,small molecule,,2.0,0.06,rabusertib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,CTAG1B|depleter,CTAG1B-directed depleters,1,0.005,cell therapy,,2.0,0.06,letetresgene autoleucel,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,DNA (alkylating agent)|other,DNA (alkylating agent),1,0.005,small molecule,selective,2.0,0.06,evofosfamide,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,DNA (minor-groove alkylator)|other,DNA (minor-groove alkylator),1,0.005,small molecule,selective,2.0,0.06,lurbinectedin,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,DNA (strand-breaking nucleoside analogue)|other,DNA (strand-breaking nucleoside analogue),1,0.005,small molecule,selective,2.0,0.06,sapacitabine,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,DUT|inhibitor,DUT inhibitors,1,0.005,small molecule,,2.0,0.06,TAS-114,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,EDNRB|agonist,EDNRB agonists,1,0.005,peptide,,2.0,0.06,sovateltide,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,EIF4E|gene_expression_reduction,EIF4E antisense / siRNA,1,0.005,oligo,,2.0,0.06,ISIS 183750,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,ERBB3|depleter,ERBB3-directed depleters,1,0.005,ADC,selective,3.0,0.06,patritumab deruxtecan,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,ESR2|agonist,ESR2 agonists,1,0.005,small molecule,selective,2.0,0.06,genistein,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,FGFR/VEGFR multikinase|inhibitor,FGFR/VEGFR multikinase inhibitors,1,0.005,small molecule,pan,2.0,0.06,lucitanib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,FLT3|inhibitor,FLT3 inhibitors,1,0.005,small molecule,selective,2.0,0.06,gilteritinib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,FNTB;PGGT1B|inhibitor,FNTB;PGGT1B inhibitors,1,0.005,small molecule,,2.0,0.06,antroquinonol,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC4;HDAC5;HDAC6;HDAC7;HDAC8;HDAC9|inhibitor,HDAC1;HDAC10;HDAC11;HDAC2;HDAC3;HDAC4;HDAC5;HDAC6;HDAC7;HDAC8;HDAC9 inhibitors,1,0.005,small molecule,,2.0,0.06,belinostat,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,HDAC1;HDAC10;HDAC2;HDAC3|inhibitor,HDAC1;HDAC10;HDAC2;HDAC3 inhibitors,1,0.005,small molecule,,2.0,0.06,tucidinostat,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,HDAC1;HDAC2;HDAC3|inhibitor,HDAC1;HDAC2;HDAC3 inhibitors,1,0.005,small molecule,,2.0,0.06,entinostat,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,ICOS|agonist,ICOS agonists,1,0.005,antibody,,2.0,0.06,feladilimab,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,IGF1R;INSR|inhibitor,IGF1R;INSR inhibitors,1,0.005,small molecule,,2.0,0.06,linsitinib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,IL10RA;IL10RB|agonist,IL10RA;IL10RB agonists,1,0.005,protein,,2.0,0.06,pegilodecakin,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,IL2RB|agonist,IL2RB agonists,1,0.005,protein,,2.0,0.06,bempegaldesleukin,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,ITGAM|agonist,ITGAM agonists,1,0.005,other,,2.0,0.06,odetiglucan,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,ITGAV;ITGB3;ITGB5|antagonist,ITGAV;ITGB3;ITGB5 antagonists,1,0.005,peptide,,2.0,0.06,cilengitide,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,JAK1|inhibitor,JAK1 inhibitors,1,0.005,small molecule,,2.0,0.06,golidocitinib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,LILRB2|antagonist,LILRB2 antagonists,1,0.005,antibody,,2.0,0.06,MK-4830,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,MARCKS|inhibitor,MARCKS inhibitors,1,0.005,peptide,,2.0,0.06,bio-11006,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,MET|other,MET,1,0.005,ADC,,4.0,0.06,telisotuzumab vedotin,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,MET/AXL multikinase|inhibitor,MET/AXL multikinase inhibitors,1,0.005,small molecule,pan,2.0,0.06,glesatinib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,MET/AXL/VEGFR multikinase|inhibitor,MET/AXL/VEGFR multikinase inhibitors,1,0.005,small molecule,pan,2.0,0.06,ningetinib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,MET/VEGFR multikinase|inhibitor,MET/VEGFR multikinase inhibitors,1,0.005,small molecule,pan,3.0,0.06,cabozantinib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,MTOR;PIK3CA;PIK3CB;PIK3CD;PIK3CG|inhibitor,MTOR;PIK3CA;PIK3CB;PIK3CD;PIK3CG inhibitors,1,0.005,small molecule,,2.0,0.06,samotolisib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,NCL|other,NCL,1,0.005,protein,,2.0,0.06,"endostar, monopeg-20000",False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,PARP1/2|inhibitor,PARP1/2 inhibitors,1,0.005,small molecule,selective,3.0,0.06,veliparib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,PIK3CA|inhibitor,PIK3CA inhibitors,1,0.005,small molecule,selective,2.0,0.06,alpelisib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,PLK1|inhibitor,PLK1 inhibitors,1,0.005,small molecule,selective,2.0,0.06,volasertib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,PPARG|agonist,PPARG agonists,1,0.005,small molecule,,2.0,0.06,efatutazone,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,PSEN1;PSEN2|inhibitor,PSEN1;PSEN2 inhibitors,1,0.005,small molecule,,2.0,0.06,rg-4733,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,PTGS2|inhibitor,PTGS2 inhibitors,1,0.005,small molecule,,2.0,0.06,apricoxib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,RARA|agonist,RARA agonists,1,0.005,small molecule,,2.0,0.06,tamibarotene,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,RET|inhibitor,RET inhibitors,1,0.005,small molecule,,4.0,0.06,selpercatinib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,RXRA;RXRB;RXRG|agonist,RXRA;RXRB;RXRG agonists,1,0.005,small molecule,,2.0,0.06,vtp-194204,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,STAT3|gene_expression_reduction,STAT3 antisense / siRNA,1,0.005,oligo,,2.0,0.06,danvatirsen,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,TGFBR1|inhibitor,TGFBR1 inhibitors,1,0.005,small molecule,,2.0,0.06,vactosertib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,TLR2;TLR9|agonist,TLR2;TLR9 agonists,1,0.005,peptide,,2.0,0.06,thymalfasin,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,TNC|other,TNC,1,0.005,protein,,2.0,0.06,F16IL2,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,TP53|replacement,TP53 replacement / gene therapy,1,0.005,gene therapy,,2.0,0.06,gendicine,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8|other,TUBB;TUBB1;TUBB2A;TUBB2B;TUBB3;TUBB4A;TUBB4B;TUBB6;TUBB8,1,0.005,small molecule,,2.0,0.06,kos-1584,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,WEE1|inhibitor,WEE1 inhibitors,1,0.005,small molecule,,2.0,0.06,adavosertib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,ANGPT1;ANGPT2|binder_neutralizer,anti-ANGPT1;ANGPT2 antibodies,1,0.005,protein,,2.0,0.06,trebananib,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,CD274;CTLA4|binder_neutralizer,anti-CD274;CTLA4 antibodies,1,0.005,antibody,,3.0,0.06,erfonrilimab,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,CD96|binder_neutralizer,anti-CD96 antibodies,1,0.005,antibody,,2.0,0.06,nelistotug,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,DLL4|binder_neutralizer,anti-DLL4 antibodies,1,0.005,antibody,,2.0,0.06,demcizumab,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,EGFL7|binder_neutralizer,anti-EGFL7 antibodies,1,0.005,antibody,,2.0,0.06,parsatuzumab,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,ERBB3|binder_neutralizer,anti-ERBB3 antibodies,1,0.005,antibody,selective,3.0,0.06,patritumab,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,HGF|binder_neutralizer,anti-HGF antibodies,1,0.005,antibody,,2.0,0.06,ficlatuzumab,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,KLRC1|binder_neutralizer,anti-KLRC1 antibodies,1,0.005,antibody,,3.0,0.06,monalizumab,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,LILRB4|binder_neutralizer,anti-LILRB4 antibodies,1,0.005,antibody,,2.0,0.06,MK-0482,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,SEMA4D|binder_neutralizer,anti-SEMA4D antibodies,1,0.005,antibody,,2.0,0.06,pepinemab,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,phosphatidylserine (via beta-2-glycoprotein I)|binder_neutralizer,anti-phosphatidylserine (via beta-2-glycoprotein I) antibodies,1,0.005,antibody,selective,3.0,0.06,bavituximab,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,extracellular DNA (DNase)|other,extracellular DNA (DNase),1,0.005,protein,selective,2.0,0.06,Oshadi D,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,extracellular RNA (RNase)|other,extracellular RNA (RNase),1,0.005,protein,selective,2.0,0.06,Oshadi R,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,pan-HER/VEGFR multikinase|inhibitor,pan-HER/VEGFR multikinase inhibitors,1,0.005,small molecule,pan,2.0,0.06,bms-690514,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,tubulin|other,tubulin,1,0.005,small molecule,selective,3.0,0.06,utidelone,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,tubulin (IGF1R claimed) (off-class)|inhibitor,tubulin (IGF1R claimed) (off-class) inhibitors,1,0.005,small molecule,off-class,2.0,0.06,picropodophyllin,False
+oncology,MONDO:0005233,non-small cell lung carcinoma,195,tubulin (MET claimed) (off-class)|inhibitor,tubulin (MET claimed) (off-class) inhibitors,1,0.005,small molecule,off-class,3.0,0.06,tivantinib,False
 oncology,MONDO:0056806,non-small cell squamous lung carcinoma,1,ERBB3|binder_neutralizer,anti-ERBB3 antibodies,1,1.0,antibody,,2.0,0.0,lumretuzumab,False
 oncology,MONDO:0008170,ovarian cancer,62,PARP1/2|inhibitor,PARP1/2 inhibitors,6,0.097,small molecule,selective,4.0,0.02,2x-121; niraparib; pamiparib; rucaparib; senaparib; veliparib,True
 oncology,MONDO:0008170,ovarian cancer,62,TOP1|inhibitor,TOP1 inhibitors,3,0.048,small molecule,selective,2.0,0.02,belotecan; davamotecan pegadexamer; etirinotecan pegol,True
@@ -2387,7 +2387,7 @@ oncology,MONDO:0008170,ovarian cancer,62,F3|other,F3,1,0.016,ADC,,2.0,0.02,tisot
 oncology,MONDO:0008170,ovarian cancer,62,GNRHR|other,GNRHR,1,0.016,peptide,,2.0,0.02,ucalolictide,False
 oncology,MONDO:0008170,ovarian cancer,62,HDAC (pan)|inhibitor,HDAC (pan) inhibitors,1,0.016,small molecule,pan,2.0,0.02,quisinostat,False
 oncology,MONDO:0008170,ovarian cancer,62,HDAC1;HDAC2;HDAC3|inhibitor,HDAC1;HDAC2;HDAC3 inhibitors,1,0.016,small molecule,,2.0,0.02,entinostat,False
-oncology,MONDO:0008170,ovarian cancer,62,IDO1|inhibitor,IDO1 inhibitors,1,0.016,small molecule,,2.0,0.02,epacadostat,False
+oncology,MONDO:0008170,ovarian cancer,62,IDO1|inhibitor,IDO1 inhibitors,1,0.016,small molecule,selective,2.0,0.02,epacadostat,False
 oncology,MONDO:0008170,ovarian cancer,62,IGF1R;INSR|inhibitor,IGF1R;INSR inhibitors,1,0.016,small molecule,,2.0,0.02,linsitinib,False
 oncology,MONDO:0008170,ovarian cancer,62,IL12A;IL12B|gene_expression_increase,IL12A;IL12B gene therapy,1,0.016,gene therapy,,3.0,0.02,otekinogene vusaplasmid,False
 oncology,MONDO:0008170,ovarian cancer,62,Lewis Y antigen|depleter,Lewis Y antigen-directed depleters,1,0.016,antibody,selective,2.0,0.02,hu3S193,False
@@ -2565,7 +2565,7 @@ oncology,MONDO:0005086,renal cell carcinoma,32,CCR2/CCR5|antagonist,CCR2/CCR5 an
 oncology,MONDO:0005086,renal cell carcinoma,32,ENPP3|depleter,ENPP3-directed depleters,1,0.031,ADC,selective,2.0,0.03,ags-16c3f,False
 oncology,MONDO:0005086,renal cell carcinoma,32,FGFR/VEGFR/PDGFR multikinase|inhibitor,FGFR/VEGFR/PDGFR multikinase inhibitors,1,0.031,small molecule,pan,2.0,0.03,nintedanib,False
 oncology,MONDO:0005086,renal cell carcinoma,32,GLS|inhibitor,GLS inhibitors,1,0.031,small molecule,,2.0,0.03,telaglenastat,False
-oncology,MONDO:0005086,renal cell carcinoma,32,IDO1|inhibitor,IDO1 inhibitors,1,0.031,small molecule,,2.0,0.03,linrodostat,False
+oncology,MONDO:0005086,renal cell carcinoma,32,IDO1|inhibitor,IDO1 inhibitors,1,0.031,small molecule,selective,2.0,0.03,linrodostat,False
 oncology,MONDO:0005086,renal cell carcinoma,32,MET|inhibitor,MET inhibitors,1,0.031,small molecule,selective,3.0,0.03,savolitinib,False
 oncology,MONDO:0005086,renal cell carcinoma,32,MET/AXL/VEGFR multikinase|inhibitor,MET/AXL/VEGFR multikinase inhibitors,1,0.031,small molecule,pan,2.0,0.03,ningetinib,False
 oncology,MONDO:0005086,renal cell carcinoma,32,NCL|other,NCL,1,0.031,oligo,,2.0,0.03,as-1411,False
@@ -2664,7 +2664,7 @@ oncology,MONDO:0001187,urinary bladder cancer,24,DHFR|inhibitor,DHFR inhibitors,
 oncology,MONDO:0001187,urinary bladder cancer,24,EEF2|inhibitor,EEF2 inhibitors,1,0.042,gene therapy,,2.0,0.1,inodiftagene vixteplasmid,False
 oncology,MONDO:0001187,urinary bladder cancer,24,FGFR/VEGFR multikinase|inhibitor,FGFR/VEGFR multikinase inhibitors,1,0.042,small molecule,pan,3.0,0.1,dovitinib,False
 oncology,MONDO:0001187,urinary bladder cancer,24,HSPB1|gene_expression_reduction,HSPB1 antisense / siRNA,1,0.042,oligo,,2.0,0.1,apatorsen,False
-oncology,MONDO:0001187,urinary bladder cancer,24,IDO1|inhibitor,IDO1 inhibitors,1,0.042,small molecule,,2.0,0.1,linrodostat,False
+oncology,MONDO:0001187,urinary bladder cancer,24,IDO1|inhibitor,IDO1 inhibitors,1,0.042,small molecule,selective,2.0,0.1,linrodostat,False
 oncology,MONDO:0001187,urinary bladder cancer,24,IFNA2|replacement,IFNA2 replacement / gene therapy,1,0.042,gene therapy,,4.0,0.1,nadofaragene firadenovec,False
 oncology,MONDO:0001187,urinary bladder cancer,24,IL2RB;IL2RG|agonist,IL2RB;IL2RG agonists,1,0.042,protein,,4.0,0.1,nogapendekin alfa inbakicept,False
 oncology,MONDO:0001187,urinary bladder cancer,24,KIF11|inhibitor,KIF11 inhibitors,1,0.042,small molecule,,2.0,0.1,azd-4877,False

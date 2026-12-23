@@ -1,0 +1,291 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-ido1-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Koblish 2010 (PMID 20124451, epub 2010-02-02): quote verbatim in abstract. Opener, untested; full text not read."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Beatty 2017 full text (PMC5496788) and abstract carry the quote. Newton ASCO 2012 abstract (Crossref) reports dose-dependent plasma Kyn falls in 23 patients: year 2012 holds. Model predates patients."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tokito 2024 full text: quote verbatim. NCT03322540 registry results (2020-02-05) list six outcomes, none kynurenine, so 2024 stands. Boyer 2024 says no fall in KEYNOTE-715; partial 'same' is a rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Balog 2021 abstract (PMID 33298590, epub 2020-12-09): quote verbatim. NCT02658890 start 2016-04-14 confirmed, so 2016 proxy opener holds. Full text refused (HTTP 403)."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Balog abstract quote verbatim. AACR 2017 abstracts 4964 (mouse PD) and CT116 (serum kyn down >60%, tumour kyn up to 90%) read via Crossref. Mouse data first public after epacadostat's 2012 patient result: 'retro' per the target rule."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Koblish 2010 abstract: quote verbatim ('well tolerated in efficacy and preclinical toxicology studies'). Opener, untested."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Beatty 2017 full text: quote verbatim; doses 'predicted based on preclinical studies' to give trough IC50/IC75/IC90, and 'projection from preclinical animal modeling data' cites Koblish 2010 (ref 30). Stated comparison; ASCO 2012 abstract supports 2012."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Balog 2021 abstract: quote verbatim. Opener at 2016 proxy (trial start 2016-04-14 confirmed in registry)."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "note": "Luke 2025 abstract: quote verbatim; PubMed date 2024-12-13 confirms epub 2024. CT116 compares troughs with a HUMAN whole-blood IC50/IC90; I could not confirm the xenograft system stated the target (Balog full text 403, Luke paywalled).",
+   "rule": "CHECKER_BRIEF 3: dose `same` on a target the model system never stated (a sponsor trough, an MTD, the drafter's arithmetic)",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: CT116 (read) says preclinical data projected 150 mg QD and troughs passed a human whole-blood IC90. Is that a target stated by the xenograft system? Balog full text unread (403). Drafter's `same` kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liu 2010 (PMID 20197554, epub 2010-03-02): quote verbatim in abstract. No single-agent NSCLC efficacy trial found (NCT01195311 primary is safety, no results posted); untested/not_measured holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Spranger 2014 full text (PMC4019906, epub 2014-02-18): quote verbatim; compound is INCB23843, so product_in_model false is right. Opener. An earlier congress showing was not searched."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mitchell 2018 full text: quote verbatim; phase 1 primary is safety, 5 PR among 12 NSCLC. Gangadhar ASCO 2017 abstract confirms ORR 35% (14/40), all NSCLC. Registry phase 2 ORR is not broken out by tumour. Low confidence; rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tokito 2024 full text: quote verbatim; confirmed ORR 32.5% vs 39.0%, difference -6.5 (95% CI -21.5 to 8.7). Registry: primary ORR, n=154, results 2020-02-05; KEYNOTE-715 posted 2020-01-29. Both patient_trials quotes verbatim; Hellmann's trial is NCT02298153."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2018 full text (PMC6027590, epub 2018-05-08): quote verbatim; INCB023843 given alone, synthesised by Incyte. Opener untested. He 2026 does not cite it: BMS did not rely on this model (pairing is the drafter's)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "He 2026 full text: quote verbatim; 'not statistically powered' caveat present. Registry NCT02750514 (2021-03-22): Track 5 nivolumab + BMS986205 ORR 2.3% (0.1-12.3), n=43, ORR primary. Contra is the drafter's reading of 1/43; rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Koblish 2010 abstract: quote verbatim. Opener, untested; toxicology studies themselves not public."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tokito 2024 full text: quote verbatim. Boyer 2024 abstract: safety 'consistent with' placebo arm. Registry dates 2020-01-29 / 2020-02-05 confirmed. An earlier all-NSCLC safety report (ASCO 2017) exists: see missing."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Balog 2021 abstract: quote verbatim; it states no toxicology finding. Crossref confirms the ADME title names rats, dogs and humans. No public linrodostat toxicology found; untested/unpublished holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Holmgaard 2013 full text (PMC3698523, epub 2013-06-10): quote verbatim, Fig. 3A. Knockout host, so drug 'class' fits. Opener, untested. Epacadostat's monotherapy phase 1 (ASCO May 2013, no responses, other tumours) is not an NSCLC combination result.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mitchell 2018 full text (PMC6225502): quote verbatim. Gangadhar ASCO 2017 abstract read (Crossref, 2017-05-20): ORR 35% (14/40), so 2017 holds. Registry NCT02178722: phase 2 primary ORR, posted 2019-12-19. Single-arm rule gives 'same'; low confidence, rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF 3: `same`/`contra` from a pairing whose trial source attributes the result to conditions the model never tested (should be `untested`)",
+   "note": "Tokito 2024 full text: quote, ORR 32.5% vs 39.0% and Boyer quote verbatim; registry 2020-02-05 and 2020-01-29 confirmed. Tokito attributes the result to kynurenine not normalised at 100 mg BID; a knockout never tested partial inhibition. Propose untested (unsettled). Rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Dose table: target reached, efficacy as the trial showed; a too-low dose stays `contra` until a higher dose works. Tokito only says higher doses 'may be needed'. Matches the B16.SIY track's `contra` on this trial."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liu 2010 (PMID 20197554, epub 2010-03-02): quote verbatim in abstract. Opener, untested. Full text refused (HTTP 403), so whether the paper states a whole-blood potency or an exposure target was not seen.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2012,
+   "rule": "CHECKER_BRIEF 3: a `year` later than the earliest public date (registry posting, congress abstract, press release, epub, label, print)",
+   "note": "Beatty 2017 full text: quote verbatim, ref 12 is Liu 2010. Year only: the whole-blood >90% inhibition was public at ASCO 2012 (Newton, read), where the draft dates dose entry 2; ASCO 2013 compares exposure with a 'projected IC90'. Dose-or-engagement is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: a paired comparison dates from when both sides are public. Liu 2010 plus the ASCO 2012 abstract (>90% whole-blood inhibition, read) give 2012; year applied to the draft. Status unchanged."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Owed entry appended. Mitchell 2018 full text (PMC6225502): quote verbatim, phase 1 mixed tumours. Gangadhar ASCO 2017 abstract (read): 43 NSCLC patients, 'generally well tolerated', 16% grade >=3 TRAEs; sets 2017. The 2020 entry now carries strengthens."
+  }
+ ],
+ "missing": [
+  "Efficacy, linrodostat: NCT02658890 registry results (posted 2023-08-28; ORR co-primary for parts 2-3) give NSCLC cohorts on linrodostat 100 mg + nivolumab 480 mg: I-O-naive ORR 17.5% (95% CI 9.9-27.6; 2 CR + 12 PR of 80) and anti-PD-(L)1-pretreated ORR 9.8% (2.7-23.1; 4 PR of 41). Published as Luke 2025 (doi 10.1158/1078-0432.CCR-24-0439; abstract read, NSCLC numbers seen only in the registry). The pretreated cohort (4/41 responses) bears on the 344SQ track's contra from FRACTION-Lung (1/43); the I-O-naive cohort has no linrodostat track for a PD-1 combination model.",
+  "Safety, epacadostat: the ECHO-202/KEYNOTE-037 NSCLC cohort (43 NSCLC patients, epacadostat + pembrolizumab) was reported 'generally well tolerated' at ASCO 2017 (Gangadhar, doi 10.1200/jco.2017.35.15_suppl.9014; 16% grade >=3 TRAEs), three years before the 2020 entry; Mitchell 2018 (doi 10.1200/JCO.2018.78.9602) is the published phase 1 (safety primary, mixed tumours). An earlier same-status entry at 2017 may be owed on the incyte-syngeneic-mouse-hydroxyamidine safety track.",
+  "patient_trials on efficacy entry 4: the epacadostat + atezolizumab trial (Hellmann 2020) is NCT02298153 (registry: terminated, 29 enrolled, no results posted); the draft has nct null.",
+  "No model with a patient comparison beyond the draft's tracks was found (one Europe PMC search, one web search); no press release or SEC filing for KEYNOTE-654/715 or linrodostat NSCLC results was found, and that search was shallow.",
+  "Dose, epacadostat (earlier public comparisons, not a new model system): the ASCO 2013 abstract of the phase 1 (doi 10.1200/jco.2013.31.15_suppl.3025, read via Crossref) says 700 mg BID 'provided an average plasma concentration ~5-fold the projected IC90', a comparison of patient exposure with a projected inhibitory concentration four years before Beatty 2017; Shi 2017 (doi 10.1002/jcph.855, epub 2016-12-19, abstract read) estimates an in-vivo IC50 of about 70 nM 'consistent with the ex vivo value independently determined'. Either may date or support the human-ido1-cell-potency-assay dose track. Models check: no search for further model systems was run beyond re-opening the entries' sources."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement, epacadostat 2024: two NSCLC trials of the same dose disagree (KEYNOTE-654 kynurenine fell 2.3 to 1.8 uM, P<0.01, not normalised; KEYNOTE-715 no fall). Is that `same` + partial, or `contra`? The rules give no tie-break for conflicting patient results in one year.",
+  "Engagement, linrodostat 2017: the mouse PD data and linrodostat's own patient data became public at the same meeting (AACR 2017), but after epacadostat's 2012 patient result. The target rule makes it `retro`; confirm that a sibling member's earlier result governs when the drug's own model and patient data are simultaneous.",
+  "Efficacy, linrodostat 2021: single-arm track with ORR 1/43. The single-arm rule says 'a response where the model predicted one is same; none is contra'; one response in 43 is neither cleanly. The authors call the trial unpowered, and a sister cohort (NCT02658890, posted 2023) had 4/41. `contra` or `untested` (unsettled)?",
+  "Efficacy, epacadostat 2017: `same` rests on a phase 2 NSCLC cohort whose ORR (the phase 2 primary) is public only in a congress abstract, while `src` is the phase 1 paper where efficacy was not primary. Is that an admissible primary-endpoint result, or should it wait for the registry (pooled) or stay untested?",
+  "Efficacy, 344SQ track: the model (Li 2018) went public a month after ECHO-301 (melanoma, PD-1-naive) failed. Does a failure in another disease and setting make this opener a retrodiction scored `contra`, or does 'patients of the context's disease only' keep it untested as drafted?",
+  "Efficacy, 344SQ track: an academic model dosed with an Incyte sibling compound is paired with BMS's linrodostat trial, which did not cite or rely on it. Is a drafter-made pairing across sponsors a valid track for the member drug?",
+  "Dose, linrodostat: is a human whole-blood IC90 used as the trough target a target 'stated by the model system' when the animal PK/PD work fed the projection, or a sponsor target that leaves the dose track untested?",
+  "Models check, efficacy, ido-knockout-mouse-checkpoint-b16 2020: a knockout is complete loss of IDO1; the trial source (Tokito 2024) says epacadostat 100 mg BID with pembrolizumab did not normalise kynurenine and asks for higher doses. Is the randomised failure `contra` on the knockout track (as on the drug-dosed mouse track, and as the dose table's 'target reached: efficacy as the trial showed' implies), or `untested` (unsettled) because the source attributes the result to a condition the knockout never tested? If `untested`, does the 2017 single-arm `same` at the same dose also fall?",
+  "Models check, efficacy, ido-knockout-mouse-checkpoint-b16 2017: single-arm responses to epacadostat + pembrolizumab scored `same` on a class-level knockout track, though pembrolizumab alone gives responses in this population. Same question the first check raised for the B16.SIY track.",
+  "Models check, dose, human-ido1-cell-potency-assay: the source compares a patient whole-blood IC90 (>500 nM) with in-vitro potency. Is a cell assay's potency a dose target 'stated by the model system' (dose cell), or is this an engagement comparison (direct readout)? It rests on the same Beatty 2017 results as the mouse track's dose entry 2; may one patient observation score two dose tracks?",
+  "Models check, dose, human-ido1-cell-potency-assay year: the patient whole-blood data were public in 2012 (ASCO), a comparison with a 'projected IC90' in 2013 (ASCO), and the stated agreement with in-vitro potency only in 2017 (Beatty; Shi 2017 epub 2016-12 is close). Which date governs when the patient data precede the first stated comparison?",
+  "Adjudicator, efficacy, 344SQ track 2023: the sister cohort of NCT02658890 (posted 2023-08-28; Luke 2025) gave 4 PR of 41 in anti-PD-(L)1-pretreated NSCLC. The single-arm rule reads responses as `same`, but a failed track turns back only on a reversed signal, and the NSCLC numbers cannot be quoted from the paper's abstract. Recorded in patient_trials of efficacy entry 6, no status change. Should it be an entry (`untested`, unsettled), and does it undo the 2021 `contra`?",
+  "Adjudicator, efficacy 9 (knockout track): settled `contra` from the dose table (target reached, efficacy as the trial showed). If a human rules that Tokito's remark on un-normalised kynurenine is an attribution to an untested condition, the B16.SIY track's 2020 `contra` and both 2017 `same` entries at the same dose fall with it.",
+  "Adjudicator, safety 2017: the NSCLC-only safety data of ECHO-202 are public only in a congress abstract, with the phase 1 mixed-tumour paper as src. Same admissibility question as the 2017 efficacy entries."
+ ],
+ "not_read": [
+  "Balog 2021 full text (aacrjournals.org HTTP 403; abstract only)",
+  "Luke 2025 full text (paywalled; abstract and registry only)",
+  "Koblish 2010 and Liu 2010 full texts (abstracts only)",
+  "SITC 2017 abstract O41 (Luke) not opened",
+  "Sponsor press releases and SEC filings (one web search, nothing found)",
+  "Models check: Liu 2010 full text (ashpublications.org HTTP 403, not in Europe PMC; abstract only)",
+  "Models check: Shi 2017 full text (abstract only); Koblish 2010, Balog 2021 and Luke 2025 not re-opened (not sources of the added entries)",
+  "Models check: Beatty 2017 full text read through PMC efetch (Europe PMC fullTextXML returned HTTP 500 once)",
+  "Adjudicator: Balog 2021 full text (aacrjournals.org HTTP 403 twice, article page and PDF; abstract only)",
+  "Adjudicator: Luke 2025 full text (not in Europe PMC; abstract and registry record only), so the NSCLC cohort numbers were seen only in the registry",
+  "Adjudicator: Koblish 2010, Liu 2010, Spranger 2014, Holmgaard 2013, Li 2018, He 2026, Boyer 2024, Beatty 2017 not re-opened (not in dispute)",
+  "Adjudicator: no search for an earlier congress report of the linrodostat NSCLC cohorts beyond one Crossref query (nothing found)"
+ ],
+ "lint_after_models": [
+  "efficacy | entry 9: latest entry of its track is untested without untested_reason"
+ ],
+ "lint_after_models_note": "lint.py printed 0 findings on the merged draft before the models verdicts. The one finding comes from the models check's proposed_status 'untested' on (efficacy, 9): lint reads the proposed status, and the draft entry has no untested_reason. If the adjudicator accepts 'untested', the entry needs untested_reason 'unsettled'; if it keeps 'contra', the finding goes.",
+ "missing_settled": [
+  "a. Linrodostat NSCLC cohorts (NCT02658890): registry read; recorded in patient_trials of efficacy entry 6 with the Luke 2025 abstract quote, no scored entry (rule question).",
+  "b. Epacadostat safety 2017: appended as safety entry 4 (`same`), verdict confirmed by adjudicator; safety entry 2 now strengthens.",
+  "c. ECHO-110 is NCT02298153 (registry read: terminated, 29 enrolled, no results): set on efficacy entry 4's patient_trials.",
+  "d. ASCO 2013 abstract and Shi 2017 abstract read; named in the confidence_note of dose entry 6, whose year is now 2012."
+ ],
+ "lint_after_adjudication": [],
+ "overall_after_adjudication": "accept_with_corrections"
+}

@@ -4314,25 +4314,6 @@
   "order": 1258
  },
  {
-  "slug": "non-small-cell-lung-carcinoma-tubulin-inhibitors",
-  "area": "oncology",
-  "disease": "non-small cell lung carcinoma",
-  "mondo_id": "MONDO:0005233",
-  "mechanism_key": "tubulin|inhibitor",
-  "mechanism": "tubulin inhibitors",
-  "class_programs": 2,
-  "class_share": 0.01,
-  "modality_groups": [
-   "small molecule"
-  ],
-  "members": [
-   "fosbretabulin",
-   "ombrabulin"
-  ],
-  "furthest_phase": 2,
-  "order": 1259
- },
- {
   "slug": "non-small-cell-lung-carcinoma-vegfr-met-tam-multikinase-inhibitors",
   "area": "oncology",
   "disease": "non-small cell lung carcinoma",
@@ -4622,5 +4603,62 @@
   ],
   "furthest_phase": 4,
   "order": 1275
+ },
+ {
+  "slug": "colorectal-cancer-braf-inhibitors",
+  "area": "oncology",
+  "disease": "colorectal cancer",
+  "mondo_id": "MONDO:0005575",
+  "mechanism_key": "BRAF|inhibitor",
+  "mechanism": "BRAF inhibitors",
+  "class_programs": 2,
+  "class_share": 0.02,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "dabrafenib",
+   "encorafenib"
+  ],
+  "furthest_phase": 4,
+  "order": 1276
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-alk-ros1-met-inhibitors",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "ALK/ROS1/MET|inhibitor",
+  "mechanism": "ALK/ROS1/MET inhibitors",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "crizotinib",
+   "unecritinib"
+  ],
+  "furthest_phase": 4,
+  "order": 1277
+ },
+ {
+  "slug": "non-small-cell-lung-carcinoma-ido1-inhibitors",
+  "area": "oncology",
+  "disease": "non-small cell lung carcinoma",
+  "mondo_id": "MONDO:0005233",
+  "mechanism_key": "IDO1|inhibitor",
+  "mechanism": "IDO1 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.01,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "epacadostat",
+   "linrodostat"
+  ],
+  "furthest_phase": 3,
+  "order": 1278
  }
 ]

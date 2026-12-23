@@ -1,0 +1,413 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/colorectal-cancer-braf-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yang 2012 (PMID 22180495, epub 2011-12-16): quote verbatim in abstract. Vemurafenib proxy opener, untested. Abstract itself notes vemurafenib's limited single-agent clinical activity in colorectal cancer."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "rule": "Evidence rule 6: year is the earliest public date (congress abstract)",
+   "note": "Quote verbatim (PMC page, full text); 47% vs 75% confirmed. ASCO 2013 abstract 3507 (doi 10.1200/jco.2013.31.15_suppl.3507, Crossref abstract read) already reported pERK reduced in all post-dose biopsies, so year is 2013; the 2014 abstract was not needed.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6, earliest public date: ASCO 2013 abstract 3507 (read via Crossref) reports pERK reduced in all post-dose biopsies. Year 2014 to 2013 applied to the draft."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC5882509 full text: quote verbatim; pERK fall 23% (D+P), 60% (triplet); 'Despite preclinical studies supporting EGFR' confirmed. Epub 2018-02-05. ASCO 2015 abstract 103 and ESMO 2016 bodies not read; titles name efficacy and ctDNA only."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yang quote verbatim. van Geel 2017 (PMC5546207) full text: biopsies before and during treatment in 21 patients, only genomic results reported, no pERK. Untested, unsettled stands. BEACON/BREAKWATER biomarker papers not searched."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "model_first_use_year is the system's first use for the class (What 'the model' is; rule 6)",
+   "note": "King 2013 (PMC3701070, epub 2013-07-03): quote verbatim (Figure 5 legend). Untested/no_prediction stands. Field only: system first use is 2008, not 2011: Tsai 2008 PNAS (PMC2268581, full text) ran PLX4720 in COLO205 xenografts.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Field only: Tsai 2008 PNAS (full text read) dosed COLO205 xenografts with PLX4720, so model_first_use_year 2011 to 2008 on the system's three entries. Year 2013 and untested, no_prediction stand."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6: a track opens at its own drug's first public use in the model",
+   "note": "Review quote verbatim (bundle text). The A375 PK/PD result (6 mg/kg, 75% sustained phospho-MEK fall) was public at AACR 2012, abstract 3790 (doi 10.1158/1538-7445.AM2012-3790, Crossref abstract read): opener and model_first_use_year are 2012. Untested stands.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6, a track opens at its drug's first public use in the model: AACR 2012 abstract 3790 (read). Year and model_first_use_year 2018 to 2012 applied; FDA review kept as src."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "King 2013 quote verbatim (full text). Opener at dabrafenib's own first use. model_first_use_year should be 2008 (see dose 1). Note text 'no trial of dabrafenib alone followed' sits oddly beside entry 2's Falchook monotherapy patients."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "Efficacy: single-arm trial with no success bar (a response where the model predicted one is same); retrodiction that reproduced is retro",
+   "note": "Falchook quote verbatim (PMC4109288); retrodiction is right (King public 2013-07-03). Single-arm rule: a response where the model predicted one is agreement; 1 PR of 9 here, as 2 of 20 scored same in entry 5. Propose retro, partial.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Single-arm rule: a response where the model predicted one is agreement (1 PR of 9), as on efficacy 4; a retrodiction that reproduced is retro, partial. Draft status changed. Non-member low response rate as failure: rule question, reported."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yang 2012 abstract: quote verbatim. Proxy opener. ASCO 2014 abstract 3513 (Liu et al., dabrafenib, trametinib and panitumumab in BRAF-mutant colorectal models) exists per Crossref; body not readable (ascopubs 403)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (PMC5882509); registry primary outcomes include ORR; results posted 2021-10-29. Status same/partial follows the single-arm rule. Year 2014 unverified: abstract 3515 title names efficacy (Crossref, 2014-05-20) but body unreadable (ascopubs 403, ace.asco.org unresolved). Otherwise 2018.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Year 2014 verified: ASCO 2014 abstract 3515 (read via OpenAlex) reports partial responses in 4 of 6 on the triplet, none of 8 on the doublet. Single-arm rule: same, partial."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yang 2012 abstract: quote verbatim. Proxy opener for encorafenib."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "NEJM abstract (PMID 31566309, epub 2019-09-30): quote verbatim; HR 0.60 doublet, ORR 26% vs 2% confirmed; registry results 2020-07-14. Paired. Topline press release not read; 2019 either way."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "2020 label (S-006, approved 2020-04-08 per openFDA) fetched: quote verbatim in 12.1. 2018 FDA review text has no cetuximab mention, so no earlier public record found there. Retro by first-public date."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2024,
+   "rule": "Evidence rule 6 and house dating rule: earliest public date (label) sets the year, published paper stays src",
+   "note": "Quote verbatim (PMC11922750, epub 2025-01-25); registry 2026-06-11. FDA accelerated approval S-017 on 2024-12-20 (openFDA); the 2024 label gives BREAKWATER ORR 61% vs 40%, P=0.0008. Year is 2024; keep the paper as src, name the label in confidence_note.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 and house dating rule: FDA accelerated approval and label of 2024-12-20 (label text read, ORR 61% against 40%) set the year. 2025 to 2024 applied; paper kept as src."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Corcoran 2015 quote verbatim (abstract; methods confirm PDX from pharmacodynamic-cohort biopsies, PMC page). Opener for the patient-level system."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; authors call it 'prospective PDX testing' but PDX results first public with or after the patients' responses (ASCO 2012/2013 abstracts). Retro stands. Lesion-level response is not the trial's primary endpoint. ASCO 2014 abstract 3517 body unread."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "King 2013 quote verbatim (full text). Corcoran 2015 and 2018 full texts report no squamous-lesion or keratoacanthoma rate; Falchook 2012 gives 11% across all tumours, not colorectal alone. Untested, unsettled stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review (bundle text): quote verbatim, cut before the exposure multiple; no QTc prolongation in monkeys confirmed. First public 2018-06. AACR 2012 abstract 3790 already stated 'good tolerability' in mice, a non-GLP statement."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2018,
+   "rule": "Retrodiction is scored against patient results public before it; rule 6: year is the later of the two sides",
+   "note": "2020 label quote verbatim; review's 'did not clearly predict' QTc confirmed; label QTc data are melanoma only. Encorafenib's colorectal skin events were public in van Geel 2017, so the retrodiction existed once the 2018 review appeared: year 2018.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction is dated when both sides are public: van Geel 2017 skin events, toxicology in the 2018 review. Year 2020 to 2018 applied. BEACON as a fresh prospective entry: rule question, none appended."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2022,
+   "rule": "Evidence rule 6: year is the earliest public date (congress abstract); model_first_use_year is the system's first public use for the class",
+   "note": "Tian 2023 (PMC9941044, full text, epub 2023-01-26): quote verbatim. Untested opener stands. Organoid data were public at AACR 2022, abstract LB003 (doi 10.1158/1538-7445.AM2022-LB003, abstract read via Crossref): year and model_first_use_year 2022.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: AACR 2022 abstract LB003 (read) first reported the organoids. Year 2023 to 2022 applied; model_first_use_year 2022 on all four organoid entries."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2022,
+   "rule": "Evidence rule 6: year is the earliest public date (congress abstract); model_first_use_year is the system's first public use for the class",
+   "note": "Quote verbatim (full text; cut before 'from the same groups'). Retro stands: organoids grouped by donors' known PFS. AACR 2022 LB003 already said organoid changes 'mirrored' the patients' scRNA-seq: year 2022. Group comparison, qPCR of MAPK targets.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: AACR 2022 abstract LB003 (read) already said organoid changes mirrored the donors' tumour cells. Year 2023 to 2022 applied; retro stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kotarac 2026 (PMC13063721, full text, epub 2026-03-25): quote verbatim; 'Cetuximab (EGFRi) was ineffective in our cultures (data not shown)'. No preprint found (Europe PMC). Field only: model_first_use_year 2022 per AACR 2022 LB003.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim, one passage. One donor (ICP_CRC_01), PFS 3.1 months, progressive disease on encorafenib plus cetuximab; organoid resistant to erlotinib plus encorafenib. Retro at low confidence stands; partner mismatch is a rule question. model_first_use_year 2022.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Napolitano 2023 (PMC10261917, full text, epub 2023-04-11): quote verbatim. Untested opener at 2023 stands; Crossref search found no earlier congress abstract of the mouse work (AACR site not searched).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; C5003 sentence ('FOLFIRI had greater efficacy than E+C') confirmed. Retro, partial stands. Paired by drafter: BEACON's control was cetuximab with irinotecan or FOLFIRI in later lines, the mice got FOLFIRI alone first-line.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kopetz 2025 (PMC11922750, epub 2025-01-25): quote verbatim; paper cites Napolitano as rationale (ref 25). sNDA S-017 dated 2024-12-20 on openFDA; label text not re-read. FOLFOX arms were HT29 xenografts, not PDX. Same vs retro: rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 42219860 abstract: quote near-verbatim (no braces there). Year 2026 holds: ASCO GI abstract 13 (Crossref deposit 2026-01-12, ORR 64.4 vs 39.2 read) and Pfizer release 2026-01-08; no 2025 topline found. Full paper not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Napolitano quote verbatim (full text, Fig. 2B: body weight, 21 days, three PDX). Tolerability statement opens a safety track under the brief. Untested at 2023 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Patient quote verbatim in PubMed abstract. ASCO GI 2022 abstract 134 read via Crossref: one DLT in 30 on EC+FOLFIRI, public 2022-01, before the mouse paper; retro at 2023 follows the house dating rule. Quote's 2026 figures postdate the year: rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended by the adjudicator. ASCO 2014 abstract 3513 (Liu et al.) read via OpenAlex: quote verbatim. Dabrafenib's own first use in the feedback-xenograft system; untested opener at 2014."
+  },
+  {
+   "cell": "efficacy",
+   "index": 18,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator. Napolitano 2023 (PMC10261917 text): quote verbatim; its reference 38 is ASCO GI 2022 abstract 134 (read). Lead-in responses public before the mouse paper: retro, strengthens. ESMO 2022 LBA26 body not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 19,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator. Tian 2023 (PMC9941044 text): quote verbatim. Opener for the syngeneic ABPS mouse system, untested at 2023."
+  },
+  {
+   "cell": "efficacy",
+   "index": 20,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator. Tian 2023 (PMC9941044 text): quote verbatim; trial met its response-rate endpoint (24.3%), responses public by AACR 2022. Model published with the known result: retro."
+  }
+ ],
+ "missing": [
+  "ASCO 2013 abstract 3507 (doi 10.1200/jco.2013.31.15_suppl.3507, read via Crossref): dabrafenib plus trametinib in BRAF V600 colorectal cancer, pERK reduced in all post-dose biopsies; dates the engagement comparison to 2013. ASCO 2012 abstract 3528 (doi 10.1200/jco.2012.30.15_suppl.3528, read) gave the first response data for the combination (1 PR of 20).",
+  "Tsai 2008 PNAS (PMC2268581, read in full): PLX4720 alone in COLO205 colorectal xenografts, tumour regressions in 4 of 9 mice and 'well tolerated'; the BRAF-inhibitor-alone colorectal xenograft system dates from 2008, not 2011.",
+  "AACR 2012 abstract 3790 (doi 10.1158/1538-7445.AM2012-3790, read via Crossref): encorafenib (LGX818) A375 PK/PD (75% sustained phospho-MEK fall at 6 mg/kg), regressions in BRAF-mutant xenografts, 'good tolerability' up to 300 mg/kg; first public record of the encorafenib dose model, 2012 not 2018.",
+  "FDA accelerated approval of encorafenib with cetuximab and mFOLFOX6, sNDA 210496 S-017, 2024-12-20 (openFDA; label https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/210496s017lbl.pdf read): BREAKWATER response rate first public in 2024.",
+  "ASCO 2014 abstract 3513 (doi 10.1200/jco.2014.32.15_suppl.3513, Liu et al.; title only, body not read): dabrafenib, trametinib and panitumumab alone and combined in BRAF-mutant colorectal models. Dabrafenib's own combination model, which would give the feedback-xenograft track a product_in_model entry at 2014.",
+  "ESMO 2014 abstract (doi 10.1093/annonc/mdu333.38, Gomez-Roca et al.; title only, body not read): encorafenib alone in BRAF V600E metastatic colorectal cancer, phase 1 dose expansion. A member drug's monotherapy patient result with no track; could be paired with the BRAF-inhibitor-alone xenograft system for encorafenib.",
+  "Not searched (budget): patient-derived organoids or other patient-level systems for encorafenib; BEACON and BREAKWATER biomarker papers for on-treatment pERK.",
+  "AACR 2022 abstract LB003 (doi 10.1158/1538-7445.AM2022-LB003, Tian et al.; abstract read via Crossref, meeting 2022-04-08 to 13): patient-derived organoids from baseline biopsies treated with dabrafenib and trametinib 'mirrored the changes observed in scRNA-seq of tumor cells in the same patients'. First public record of the organoid system and its comparison: 2022, not 2023. ESMO GI 2022 SO-38 (doi 10.1016/j.annonc.2022.04.436) title only.",
+  "ESMO 2022 LBA26 (doi 10.1016/j.annonc.2022.08.022, title only, body not read) and ASCO GI 2023 abstract 119 (placeholder on Crossref): BREAKWATER safety lead-in antitumor activity for encorafenib, cetuximab and mFOLFOX6 or FOLFIRI, public before the Napolitano mouse paper (epub 2023-04-11), which itself cites the lead-in: 'Recent data reported in abstract form from the safety lead of the BREAKWATER demonstrate high levels of response and disease control with both cytotoxic backbones'. No entry on the PDX chemotherapy track records this single-arm patient result.",
+  "Tian 2023 (PMC9941044): the same paper has on-treatment patient biopsies (single-cell MAPK activity, day 15) for dabrafenib plus trametinib plus spartalizumab, and a syngeneic BRAF V600E colorectal mouse tumour model (ABPS cells) dosed with dabrafenib, trametinib and anti-PD-1. Neither has a track; the mouse results were not read in this check.",
+  "Not read: SWOG S1406 (vemurafenib, cetuximab and irinotecan against cetuximab and irinotecan; non-member BRAF inhibitor with chemotherapy, randomised, reported before 2023; cited from memory, not re-opened), which bears on whether the chemotherapy-addition claim was already answered in patients. Martini 2023 ESMO Open (PMID 37119788, title only): colorectal patient-derived organoids to inform treatment, not checked for BRAF V600E donors on member drugs."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Engagement, dabrafenib 2013/2014: the colorectal model work (2011-12) followed melanoma patient pERK data (2010) for the same target and action, but no colorectal patient pERK existed. Does a patient result in another disease make the model a retrodiction for engagement? Drafter scored prospective (same).",
+  "Toxicology or a sponsor xenograft run before the clinic but first public afterwards (encorafenib GLP toxicology 2018; encorafenib plus cetuximab xenograft in the 2020 label) is scored retro by publication date. Confirm that the publication-date rule overrides the known order of the experiments.",
+  "Encorafenib safety: once the 2018 review made the toxicology public, are BEACON's skin findings (2019-20) a fresh prospective entry (same) or still part of the retrodiction against the 2017 phase 1b skin events? Checker dated the retro entry 2018 and left BEACON's status open.",
+  "Dabrafenib alone (King 2013 against Falchook 2012, 1 confirmed PR of 9): the single-arm rule reads any response as agreement (retro), while the drafter read 4 of 8 mouse regressions against an 11% response rate and vemurafenib's class failure as contra. The same draft scores 2 of 20 on dabrafenib plus panitumumab as same. Which reading governs, and may a non-member drug's failure decide a retrodiction?",
+  "Phase 1 trials whose primary endpoint was safety: Falchook 2012 response data are scored with endpoint_role primary, while the encorafenib plus cetuximab phase 1b (van Geel 2017, ORR 19%, primary endpoint dose-limiting toxicity) is kept in patient_trials and changes no status. If the phase 1b counts, encorafenib's first same is 2017 (or 2014, ASCO abstract 3514, body unread) and BEACON needs strengthens: true.",
+  "untested_reason on an opener whose only later entry is a retrodiction (PDX track; dabrafenib-alone xenograft track): keep or drop, given it is not the track's latest entry?",
+  "Encorafenib dose track rests on a melanoma (A375) xenograft in a colorectal tile: keep as a cross-indication dose model or treat the dose cell as having no colorectal model for encorafenib?",
+  "Models check, safety 5 (PDX chemotherapy track): retro dated 2023 with src the 2026 cohort 3 paper, whose quoted serious-adverse-event rates were not public until 2026; the 2022 lead-in abstract (one DLT in 30) is the patient result that precedes the mouse paper and is named only in confidence_note. Is a later cohort of the same registered trial an acceptable published src for the lead-in's date, or should the entry quote only what was public by 2023?",
+  "Models check, efficacy 15 and 16: the mouse paper (2023) postdates BEACON (2019) and the single-arm BREAKWATER lead-in response data (ESMO 2022 LBA26; cited in the mouse paper itself), and probably the vemurafenib S1406 trial. The drafter scored the 2023 retro against BEACON and then BREAKWATER's randomised result as the system's first prospective prediction (same). Does a single-arm response on the same regimen, public before the model, make the later randomised result a retrodiction too?",
+  "Models check, efficacy 12: the organoid received erlotinib with encorafenib because cetuximab was inactive in culture, the patient cetuximab with encorafenib; one donor, routine care. The source words it as concordance 'observed in only one model', which may mean only one donor had matched outcome data or that other treated donors did not match. Does a substitute partner drug and a single routine-care patient support a retro entry, or should the track stay untested (unsettled)?",
+  "Models check: untested_reason sits on same-year openers that are not the track's latest entry (engagement 5, efficacy 11, safety 4); lint accepts it. Keep or drop?"
+ ],
+ "lint_after_models": {
+  "findings": 0,
+  "note": "lint.py printed 0 findings on the merged 29-entry draft after the models merge (reported by the runner and re-run read-only in the models check: 0 findings)."
+ },
+ "models_check": {
+  "checked_by": "CHECKER_BRIEF / models",
+  "entries_checked": 10,
+  "confirmed": 8,
+  "corrected": 2,
+  "unverified": 0,
+  "not_read": [
+   "Kopetz 2026 Ann Oncol full text (abstract only, PubMed 42219860)",
+   "Mo 2026 (doi 10.1016/j.drup.2026.101414) not opened",
+   "ASCO GI 2023 abstract 119 body (Crossref placeholder)",
+   "ESMO 2022 LBA26 and ESMO GI 2022 SO-38 bodies (titles only)",
+   "FDA label S-017 text (date only, openFDA)",
+   "Kotarac 2026 supplementary tables",
+   "ascopubs.org pages (not attempted; Crossref used)"
+  ]
+ },
+ "adjudication": {
+  "adjudicated_by": "adjudicator",
+  "settled": 9,
+  "appended": [
+   "efficacy 17",
+   "efficacy 18",
+   "efficacy 19",
+   "efficacy 20"
+  ],
+  "not_read": [
+   "ESMO 2014 abstract doi 10.1093/annonc/mdu333.38 (Crossref and OpenAlex carry no body; publisher pages refused twice)",
+   "ESMO 2022 LBA26 doi 10.1016/j.annonc.2022.08.022 (same)",
+   "ASCO GI 2023 abstract 119 (Crossref placeholder without results)"
+  ]
+ }
+}

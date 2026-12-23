@@ -124,3 +124,6 @@ non-small-cell-lung-carcinoma-kdr-vegfr-inhibitors,dc101-mouse-plasma-vegf,pkpd_
 psoriasis-rorc-inverse-agonists,jte451-nonclinical-undisclosed,inflammatory_disease_model,undisclosed nonclinical package; the system is not named
 ulcerative-colitis-s1pr1-agonists,rat-blood-lymphocytes-cbp307,pkpd_occupancy_animal,blood lymphocyte count as a PD marker of receptor engagement
 urothelial-carcinoma-fgfr1-fgfr2-fgfr3-inhibitors,mouse-serum-phosphate,pkpd_occupancy_animal,serum phosphate after one dose: a PD readout
+non-small-cell-lung-carcinoma-tubulin-inhibitors,c3h-mammary-carcinoma-mouse-ca4dp,syngeneic_tumour,C3H mammary carcinoma in its own strain
+non-small-cell-lung-carcinoma-tubulin-inhibitors,mouse-tumour-vascular-shutdown,syngeneic_tumour,mouse breast tumours read for vascular shutdown
+non-small-cell-lung-carcinoma-tubulin-inhibitors,c3h-kht-mouse-dce-mri-plinabulin,syngeneic_tumour,"C3H mammary carcinoma and KHT sarcoma in their own strain, as c3h-mammary-carcinoma-mouse-ca4dp"

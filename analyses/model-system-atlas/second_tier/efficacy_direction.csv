@@ -195,6 +195,9 @@ clear-cell-renal-carcinoma-cxcr4-antagonists,,rcc-xenograft-monotherapy-tgi / ly
 clear-cell-renal-carcinoma-cxcr4-antagonists,,renca-syngeneic-axitinib / mavorixafor / oral,yes
 colorectal-cancer-anti-hgf-antibodies,,crc-cells-hgf-rescue-egfr-blockade / rilotumumab / iv,yes
 colorectal-cancer-anti-hgf-antibodies,,hct116-fibroblast-xenograft-cpt11 / umikibart / iv,no
+colorectal-cancer-braf-inhibitors,,braf-v600e-crc-egfr-feedback-xenograft / dabrafenib / oral,yes
+colorectal-cancer-braf-inhibitors,,braf-v600e-crc-egfr-feedback-xenograft / encorafenib / oral,yes
+colorectal-cancer-braf-inhibitors,small molecule,braf-v600e-crc-pdx-chemo-combination / encorafenib / oral,yes
 colorectal-cancer-cd38-directed-depleters,,kp-llc-lung-syngeneic-anti-cd38-pdl1 / daratumumab / iv,yes
 colorectal-cancer-cd38-directed-depleters,,kp-llc-lung-syngeneic-anti-cd38-pdl1 / isatuximab / iv,yes
 colorectal-cancer-parp1-2-inhibitors,,crc-atm-deficient-cells / olaparib / oral,yes
@@ -377,6 +380,13 @@ neuroblastoma-gd2-ganglioside-directed-depleters,,nb-line-complement-lysis-hybri
 neuroblastoma-gd2-ganglioside-directed-depleters,,nb-xenograft-nude-mouse / anti-gd2 monoclonal antibody 3f8 / iv,no
 neuroblastoma-gd2-ganglioside-directed-depleters,,nb-xenograft-nude-mouse / naxitamab / iv,yes
 non-small-cell-lung-carcinoma-adora2a-antagonists,,syngeneic-mouse-tumours / ciforadenant / oral,yes
+non-small-cell-lung-carcinoma-alk-ros1-met-inhibitors,,eml4-alk-transgenic-mouse / crizotinib / oral,yes
+non-small-cell-lung-carcinoma-alk-ros1-met-inhibitors,,eml4alk-baf3-mutagenesis-screen / crizotinib / oral,no
+non-small-cell-lung-carcinoma-alk-ros1-met-inhibitors,,eml4alk-variant-baf3 / crizotinib / oral,no
+non-small-cell-lung-carcinoma-alk-ros1-met-inhibitors,,h3122-eml4alk-xenograft / crizotinib / oral,yes
+non-small-cell-lung-carcinoma-alk-ros1-met-inhibitors,,met-activated-xenografts / crizotinib / oral,yes
+non-small-cell-lung-carcinoma-alk-ros1-met-inhibitors,,met-exon14-cell-models / crizotinib / oral,yes
+non-small-cell-lung-carcinoma-alk-ros1-met-inhibitors,,ros1-fusion-cell-lines / crizotinib / oral,yes
 non-small-cell-lung-carcinoma-anti-cd274-antibodies,,nod-scid-xenograft-human-t-cells / durvalumab / iv,yes
 non-small-cell-lung-carcinoma-anti-cd274-antibodies,,syngeneic-ct26-anti-pdl1-oxaliplatin / durvalumab / iv,yes
 non-small-cell-lung-carcinoma-anti-cd274-antibodies,,syngeneic-mouse-pro314483 / atezolizumab / iv,yes
@@ -396,6 +406,9 @@ non-small-cell-lung-carcinoma-atr-inhibitors,,syngeneic-mouse-anti-pdl1 / cerala
 non-small-cell-lung-carcinoma-erbb2-directed-depleters,,erbb2-altered-lung-pdx / trastuzumab deruxtecan / iv,yes
 non-small-cell-lung-carcinoma-erbb2-directed-depleters,,erbb2-mutant-isogenic-cells-adc-internalization / trastuzumab deruxtecan / iv,yes
 non-small-cell-lung-carcinoma-erbb2-directed-depleters,,her2-xenografts-ds8201 / trastuzumab deruxtecan / iv,yes
+non-small-cell-lung-carcinoma-ido1-inhibitors,,344sq-antipd1-resistant-lung-mouse / linrodostat / oral,yes
+non-small-cell-lung-carcinoma-ido1-inhibitors,,b16-siy-ido-checkpoint-combo-mouse / epacadostat / oral,yes
+non-small-cell-lung-carcinoma-ido1-inhibitors,,ido-knockout-mouse-checkpoint-b16 / class / oral,yes
 non-small-cell-lung-carcinoma-map2k1-2-inhibitors,,binimetinib-xenograft-mice / binimetinib / oral,yes
 non-small-cell-lung-carcinoma-map2k1-2-inhibitors,,braf-v600e-lung-gemm / binimetinib / oral,yes
 non-small-cell-lung-carcinoma-map2k1-2-inhibitors,,braf-v600e-lung-gemm / trametinib / oral,yes
@@ -421,9 +434,6 @@ non-small-cell-lung-carcinoma-tacstd2-directed-depleters,,trop2-nsclc-xenograft-
 non-small-cell-lung-carcinoma-tnfrsf10b-agonists,,h2122-nsclc-xenograft / conatumumab / iv,yes
 non-small-cell-lung-carcinoma-tnfrsf10b-agonists,,h2122-nsclc-xenograft / tigatuzumab / iv,yes
 non-small-cell-lung-carcinoma-top1-inhibitors,,h1299-nsclc-xenograft / davamotecan pegadexamer / iv,yes
-non-small-cell-lung-carcinoma-tubulin-inhibitors,,lewis-lung-3ll-mouse / ombrabulin / iv,no
-non-small-cell-lung-carcinoma-tubulin-inhibitors,,lx1-m109-mouse-ac7700-cisplatin / ombrabulin / iv,yes
-non-small-cell-lung-carcinoma-tubulin-inhibitors,,nsclc-xenograft-mouse-ca4p / fosbretabulin / iv,yes
 non-small-cell-lung-carcinoma-vegfr-met-tam-multikinase-inhibitors,,rtk-altered-xenografts / sitravatinib / oral,yes
 non-small-cell-lung-carcinoma-vegfr-met-tam-multikinase-inhibitors,,syngeneic-mouse-antipd1-tme / sitravatinib / oral,yes
 obesity-disorder-gcgr-glp1r-agonists,,dio-mouse / cotadutide / sc,yes

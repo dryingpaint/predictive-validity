@@ -350,6 +350,82 @@
    "status_supported": true,
    "note": "Dowlati 2002 abstract read; quote verbatim. First patient perfusion result paired with Dark 1997; prospective, same, direction only, low confidence.",
    "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nicholson 2006 (PMID 16317287) abstract re-read; quote verbatim; print Jan 2006 (Crossref), no earlier congress report found. Untested opener holds. If entry 18 stays retro, this entry is the track's latest prospective one and owes untested_reason.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 18,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2008,
+   "rule": "Evidence rule 6 (dating): a congress abstract sets the year. Retrodiction rule (DRAFTER_BRIEF, What the model is): a retrodiction is scored against the patient results public before it; its first prospective prediction afterwards is a fresh entry scored as usual.",
+   "note": "Mita 2010 abstract re-read, quote verbatim. Year: AACR 2008 abstract LB-202 (doi:10.1158/1538-7445.am2008-lb-202, text read via Crossref) already gave the Ktrans fall from 13.5 mg/m2 and 16-82% at 30 mg/m2; keep Mita 2010 as src. RULE QUESTION reading: the plinabulin patient result (2008) came after the 2006 assay, so this comparison is prospective: same. What post-dated CA4P's 2002 patient result is the 2006 assay itself; by the letter that would make the 2006 entry the retrodiction, not this one. Retro here also leaves an untested opener as the track's latest prospective entry (the lint finding).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Retrodiction rule: a retrodiction is scored against patient results public before it; a later prospective prediction is scored as usual. Assay 2006, plinabulin imaging 2008: same. Rule 6: year 2008 (AACR LB-202, read); src stays Mita 2010."
+  },
+  {
+   "cell": "engagement",
+   "index": 19,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bertelsen 2011 full text re-read (PMC3509771); quote verbatim, followed by '7.5 mg/kg is equivalent to 21.5 mg/m2 in the mouse'; online 2011-08-04. Published after the phase 1 imaging (public 2008): retro. Mice dosed i.p. Its 'no published in vivo preclinical data' overlooks Nereus congress posters of 2008.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "Evidence rule 6 (dating): the year is the earliest public date, including a congress abstract; a track opens at its own drug's first use in the model.",
+   "note": "Millward quote verbatim (abstract; online 2011-02-16). The combination data were public in 2008: EORTC-NCI-AACR poster 450, Neuteboom et al., 'NPI-2358 ... potentiates the anti-tumor activity of docetaxel in the non small cell lung cancer model MV522' (doi:10.1016/s1359-6349(08)72384-x, Oct 2008, title only read); AACR 2008 LB-202 (text read) says it 'potentiates other oncology agents in preclinical tumor models'; Heist 2009 (doi:10.1158/1535-7163.targ-09-c30, text read) says synergy with docetaxel in murine NSCLC models led to the trial. Year and model_first_use_year 2008 on entries 7-9; the model relied on was MV522, which Cimino 2019 does not report, so the Cimino inference is not confirmed.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 (dating): docetaxel combination in the MV522 lung xenograft was public in 2008 (EORTC-NCI-AACR poster, title; AACR LB-202 and Heist 2009 read). Year and model_first_use_year 2008; untested opener; src stays Millward 2012."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "20-F of 2017-04-28 re-read from EDGAR; quote verbatim; OS is the registered primary (NCT00630110, no results posted); no journal paper in PubMed, so tier 5 with trial_unreported stands. Year not settled: Heist 2014 (ASCO abstract 8054) exists in Crossref (2014-05-20) but its text could not be read (403, sign-in redirect). The F-1 of 2016-11-15 was read and carries the same sentence, so 2016 is the earliest year confirmed by a read; 2014 rests on the abstract's title alone. A better model_src is Heist 2009 (targ-09-c30).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6 (dating): ASCO 2014 abstract 8054 read (OpenAlex index): survival 8.7 vs 7.5 months, primary endpoint. First public 2014, year stands. Contra per the 20-F quote; tier 5, trial_unreported. model_src now Heist 2009."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "rule": "Status table, contra: a later entry turns the track back only when a tier 1-4 source shows the early patient signal attenuated to background (patient_signal_reversed). CHECKER_BRIEF 3: a contra to matched move whose source does not show that attenuation.",
+   "note": "Han 2024 abstract re-read, quote verbatim; online 2024-09-09; topline release of 2021-08-04 (6-K exhibit) read, primary OS met, n=559: year 2021 holds; registry results 2026-05-19 confirmed. RULE QUESTION reading: by the letter the flag is not met. The phase 2 gave a null, not a signal that later faded to background, and Han's abstract does not discuss the phase 2. So the track stays contra and DUBLIN-3 belongs in efficacy 8's patient_trials. Against that: the dose table has an efficacy track going 'contra, then same' without the flag, and the larger trial shows the model was right, which is the flag's stated purpose. The rules do not decide; if the flag is meant to cover a later, larger trial overturning a null, same stands. Model side: Cimino 2019 full text read, docetaxel combination only in a supplementary figure, not opened.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Status table, contra: a track turns back only when the early patient signal attenuated to background. A null phase 2 overturned by a larger phase 3 is not that; track stays contra. Draft status left for lint."
   }
  ],
  "missing": [
@@ -375,7 +451,9 @@
   "Veterinary studies (engagement 13, safety 7): are pet or healthy dogs dosed for veterinary purposes after the human trials a model system of this class, scored as retrodictions, or out of scope?"
  ],
  "lint_after_models": [
-  "non-small-cell-lung-carcinoma-tubulin-inhibitors | safety | entry 5: latest entry of its track is untested without untested_reason"
+  "non-small-cell-lung-carcinoma-tubulin-inhibitors | safety | entry 5: latest entry of its track is untested without untested_reason",
+  "models check, plinabulin entries (engagement 17-19, efficacy 7-9), before these verdicts: non-small-cell-lung-carcinoma-tubulin-inhibitors | engagement | entry 17: latest entry of its track is untested without untested_reason",
+  "models check, plinabulin entries, after these verdicts: non-small-cell-lung-carcinoma-tubulin-inhibitors | engagement | entry 17: latest entry of its track is untested without untested_reason (1 finding, unchanged: lint skips engagement 18 while the draft entry carries retrodiction true, whatever status is proposed; it clears when entry 18 becomes same with retrodiction false, or when entry 17 gets untested_reason)"
  ],
  "adjudicated_by": "adjudicator (ADJ_TASK, house rules)",
  "adjudication": {
@@ -401,13 +479,28 @@
   ],
   "for_a_human": [
    "healthy-rat-bp-troponin (safety 3, retro 2009) showed no troponin rise; FALCON's ischaemia in NSCLC patients became public in 2011. Whether that earns a prospective contra entry on that track was not raised by the checker and is not added.",
-   "Engagement 9 keeps year 2007 on the PubMed record of a letter nobody could open; the drafter's fallback was 2009."
+   "Engagement 9 keeps year 2007 on the PubMed record of a letter nobody could open; the drafter's fallback was 2009.",
+   "Efficacy 9 (plinabulin): by the wording a null phase 2 followed by a positive phase 3 (DUBLIN-3) leaves the track contra. If patient_signal_reversed is meant to cover a larger trial overturning a null, the rule needs widening and this entry becomes same.",
+   "Engagement 17 (plinabulin HUVEC assay, 2006): it post-dates CA4P's 2002 patient perfusion result. Whether a second member's first model owes a retro entry against the first member's patient result at its opening year, in place of an untested opener, was not settled; the opener is left untested.",
+   "Efficacy 8 model_src is a congress abstract in a journal supplement (Heist 2009), entered as model_src_tier 1; the peer-reviewed alternative is Millward 2012.",
+   "Tile text predates plinabulin: population says first line and the note names only fosbretabulin and ombrabulin; plinabulin's trials were second or third line and DUBLIN-3 met overall survival. Not edited by the adjudicator.",
+   "ADVANCE interim (ASCO 2010 abstract 7592, read): partial response 22% vs 5%, p=0.04, in 64 evaluable patients. Not scored, like the FALCON interim."
   ],
   "could_not_read": [
    "Farace 2007 letter (annalsofoncology.org, academic.oup.com, sciencedirect: 403)",
    "Taylor 2012 full text (aacrjournals.org: 403)",
    "ASCO 2010 and ESMO 2012 congress abstracts",
-   "von Pawel 2014 adverse-event tables"
+   "von Pawel 2014 adverse-event tables",
+   "Neuteboom 2008 poster 450 text (title only; no abstract in Crossref or OpenAlex)",
+   "Heist 2014 publisher page (ascopubs 403; text read from the OpenAlex index)",
+   "Mita 2010, Millward 2012, Han 2024, Nicholson 2006 full texts (abstracts only)",
+   "Cimino 2019 supplementary figure"
+  ],
+  "plinabulin": [
+   "engagement 18: same, 2008 (drafter retro, 2010).",
+   "efficacy 7: untested, 2008 (drafter 2011); model_first_use_year 2008 and model text on efficacy 7-9.",
+   "efficacy 8: contra, 2014 confirmed by a read of the abstract; model_src Heist 2009.",
+   "efficacy 9: contra (drafter same with patient_signal_reversed); draft status left for lint."
   ]
  },
  "lint_after_adjudication": "0 findings"

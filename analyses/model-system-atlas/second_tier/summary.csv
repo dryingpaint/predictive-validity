@@ -225,7 +225,6 @@ glioblastoma-met-blockers,oncology,glioblastoma,MET blockers,2,3,12,29,same,cont
 head-and-neck-squamous-cell-carcinoma-anti-egfr-antibodies,oncology,head and neck squamous cell carcinoma,anti-EGFR antibodies,2,2,11,31,untested,contra,same,same
 lupus-nephritis-cd40-blockers,autoimmune,lupus nephritis,CD40 blockers,2,2,9,25,untested,same,retro,same
 non-small-cell-lung-carcinoma-erbb2-directed-depleters,oncology,non-small cell lung carcinoma,ERBB2-directed depleters,2,4,8,19,same,same,untested,same
-non-small-cell-lung-carcinoma-tubulin-inhibitors,oncology,non-small cell lung carcinoma,tubulin inhibitors,2,2,14,34,contra,same,same,same
 non-small-cell-lung-carcinoma-vegfr-met-tam-multikinase-inhibitors,oncology,non-small cell lung carcinoma,VEGFR/MET/TAM multikinase inhibitors,2,3,7,20,untested,contra,same,untested
 parkinson-disease-adora2a-blockers,neurology,Parkinson disease,ADORA2A blockers,2,3,8,20,untested,untested,same,untested
 peptic-esophagitis-atp4a-blockers,gastroenterology,peptic esophagitis,ATP4A blockers,2,2,9,18,same,untested,untested,same
@@ -241,3 +240,6 @@ ulcerative-colitis-itga4-itgb7-blockers,autoimmune,ulcerative colitis,ITGA4;ITGB
 age-related-macular-degeneration-anti-c5-antibodies,ophthalmology,age-related macular degeneration,anti-C5 antibodies,2,2,11,17,retro,same,untested,retro
 autoimmune-thrombocytopenic-purpura-fcgrt-blockers,hematology,autoimmune thrombocytopenic purpura,FCGRT blockers,2,3,10,31,same,same,same,same
 esophageal-cancer-anti-pdcd1-antibodies,oncology,esophageal cancer,anti-PDCD1 antibodies,2,4,10,37,untested,retro,untested,untested
+colorectal-cancer-braf-inhibitors,oncology,colorectal cancer,BRAF inhibitors,2,4,11,33,untested,same,contra,retro
+non-small-cell-lung-carcinoma-alk-ros1-met-inhibitors,oncology,non-small cell lung carcinoma,ALK/ROS1/MET inhibitors,2,4,12,39,same,same,untested,same
+non-small-cell-lung-carcinoma-ido1-inhibitors,oncology,non-small cell lung carcinoma,IDO1 inhibitors,2,3,7,24,same,contra,same,same
