@@ -1,0 +1,470 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/primary-biliary-cholangitis-slc10a2-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 23678871 abstract carries the quote; it names glucose lowering, not fecal bile acids. Mouse, dog fecal bile-acid data confirmed in the 2026 FDA review. Epub 2013-06-06. Opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF, What 'the model' is: for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; it scores retro, never same.",
+   "note": "Quote verbatim in abstract (epub 2016-04-21). Linerixibat's animal result was first public in 2013, after A3309 (elobixibat) raised C4 threefold in constipated patients (Simren 2011, doi 10.1111/j.1365-2036.2011.04675.x, abstract read): a target-level retrodiction.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (target-level): linerixibat's animal result (2013) followed elobixibat's patient C4 rise (Simrén 2011, abstract read). The house examples score this case retro (BACE1 engagement 2, CFTR engagement 4). Opener gets untested_reason unsettled."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF, What 'the model' is: for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; it scores retro, never same.",
+   "note": "Quote verbatim in abstract (epub 2017-02-08); NCT01899703 has no posted results; an EASL 2016 abstract was searched for and not found. Same retrodiction ground as entry 2: animal result 2013, non-member patient C4 result 2011.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Same ground as engagement 2: retrodiction rule, animal result 2013 after a non-member's 2011 patient result on the target, as the house examples score it. Second retro on the track; strengthens already set."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Livmarli review. The 2005 year is unverified: Tremont and Huang 2005 abstracts name no compound or fecal bile acids; SD-5613 animal data confirmed public only in the 2021 review (2014 congress abstracts unread).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Untested stands. 2005 is a proxy (series papers, Mayo 2019 references 14-15); rule 6 allows a proxy opener. SD-5613 animal data verified public only in the 2021 review, so untested_reason unpublished, as the BACE1 example's opener."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF, What 'the model' is: for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; it scores retro, never same. House rule: a model first made public after the patient result was known is retro, never same.",
+   "note": "Quote verbatim in Mayo 2019 full text; results posted 2016-07-06. The only verified public model source is 2021, and any 2014 abstract postdates the 2011 A3309 patient result. Same holds only if Huang 2005 carries SD-5613 data.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Two grounds: maralixibat's animal data verified public only in 2021, after CLARITY (house rule), and any earlier abstract postdates elobixibat's 2011 patient result (retrodiction rule, BACE1 engagement 2 precedent). Partial stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Livmarli review. Mayo 2019 reference 17 gives the LUM001 rat cholestasis abstract (Hepatology 2014;60:275A), title only. Lumena's AASLD 2013 SC-435 release found at search-snippet level. Opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF, What 'the model' is: for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; it scores retro, never same.",
+   "note": "Quote verbatim in Mayo 2019. The rat result was first public in 2013-2014, after patient bile-acid synthesis data for the target (A3309, 2011), so the comparison is a retrodiction; partial stands, the serum bile-acid change was only numerical.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: the rat result was first public in 2014 (AASLD abstract, title only), after elobixibat's 2011 patient C4 result; house examples score this retro. Partial stands. Opener gets untested_reason unsettled."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PubMed 36737039 abstract (epub 2023-02-03). Retro by date is right. Pool size in mice against serum bile acids in patients is a loose match, as the draft says."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. FDA review gives a mouse ED50 of about 0.015 mg/kg; I did not find the 0.0035 figure. No human dose target stated; untested, no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Livmarli review. Year 2005 is a proxy not confirmed for this compound (see engagement 4); the untested status does not depend on it."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract (epub 2023-12-03). The model was fitted to GLIMMER, the same drug's earlier patient data, so opening it untested rather than retro is a rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Year 2024 supported by GSK 6-K filed 2024-11-19, titled GLISTEN TRIAL OF LINERIXIBAT MEETS ENDPOINT (EDGAR index; document not opened). Discontinuation figures were public only in 2025. Abstract states a trade-off, not a margin."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PubMed 34625435 abstract (epub 2021-10-08). Opener stands."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract; clearance within 1.5-fold and mechanism mispredicted are both the authors' words. Prediction and human result were first public together. Whether a clearance prediction is a dose target is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Livmarli review, written about Alagille syndrome and other cholestatic diseases, not PBC. The 2014 date rests on the abstract title in Mayo 2019's reference list."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Mayo 2019; primary endpoint, results posted 2016-07-06; no 2015 Shire outcome announcement found. Contra follows the BACE1 house example of an implicit prediction. UDCA was background, given when tolerated, not a tested partner."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. The Lynavoy review confirms no animal model of PBC is established and the applicant relied on bile-acid lowering in healthy animals. Untested opener versus retro for a GLIMMER-fitted model is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote and primary result (difference -0.72, p=0.0013) verbatim in abstract; epub 2025-10-28, registry 2025-07-22, GSK 6-K 2024-11-19. GLIMMER quote and 2021-05-04 posting verified. Prospective for GLISTEN."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. The mice read liver injury; no linerixibat trial took it as primary. Untested, not_measured stands, though it sits oddly beside the contra given to the rats on the same ground."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Lynavoy integrated review (FDA PDF last modified 2026-05-13). Dogs had abnormal feces from 1 mg/kg/day. Year 2013 is a proxy, as the draft says."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Review posted 2026, a decade after patient diarrhoea was public (2016), so retro is right. Label section 5.1 warns of liver test elevations; partial stands."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Livmarli review (PDF last modified 2021-10-25). Rats: large-bowel mucosal changes at all doses; dogs: emesis. No animal diarrhoea found by keyword search."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "rule": "DRAFTER_BRIEF, retrodiction: retro when it reproduced the patient results, contra when it did not; safety: silence contradicted on a harm the species could have shown.",
+   "note": "Quote and 61.9% vs 25.0% diarrhoea verbatim in Mayo 2019. The review records no diarrhoea or abnormal feces in rats or dogs, a sign dogs can show (linerixibat's did). A retrodiction that did not reproduce the harm.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Retrodiction rule: contra when the patient result is not reproduced. Livmarli toxicology re-read: no diarrhoea or abnormal feces in rats or dogs, no target organ named; patients had diarrhoea 61.9% vs 25.0%, a sign dogs can show."
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed 9109432 abstract (J Clin Invest, 1997-04-15). No patient result with an inhibitor of the transporter predates it. Opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Mayo 2019 full text (PMC6396374); NCT01904058 results posted 2016-07-06 with serum bile acids and C4 as secondary outcomes. Genetics predate every inhibitor. Keller 2014 healthy-volunteer abstract (unread) could date the class comparison 2014.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed 28187915 abstract (epub 2017-02-08); C4 3.1-fold confirmed. NCT01899703 has no posted results; no 2016 report found in Europe PMC. Second same carries strengthens.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote and the 80% pool reduction verbatim in the PubMed 12819193 abstract; epub 2003-06-20. Opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mayo quote verbatim (PMC6396374). PubMed search 1990-2011 found no human result with 264W94 (Root 2002 abstract: rats and mice), S-8921 (phase 1 begun by 2000, no result found), SC-435 or 2164U90 before 2003. Prospective stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Hegade 2017 abstract (epub 2017-02-08). Direction only: knockout readouts were fecal excretion, pool size and synthesis; patients gave serum bile acids and C4.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed 26172874 abstract; epub 2015-08-21. No 2013 congress report found (Europe PMC, one web search). untested_reason 'unsettled' does not belong on an opener that a later entry follows; drop it.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "untested_reason kept: the track's only later entry is a retrodiction, so this opener is its latest prospective entry and rule 5 (and lint) require a reason. Unsettled fits: the deciding patient result belongs to a drug outside the class."
+  },
+  {
+   "cell": "engagement",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mayo quote verbatim. Simren 2011 abstract read (PubMed 21545606, epub 2011-05-05): A3309 raised C4 up to threefold in patients, before the 2015 mouse result. Retro follows the first check's reading; stands or falls with its rule question 1.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed 38780109 abstract; epub 2024-05-23. Fitted to phase 1/2 patient bile-acid data, public since 2016-2017, so retro. FDA review calls it one of three interconnected models: see rule question on one system, several ids.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "rule": "DRAFTER_BRIEF rule 5: not_measured means no trial measured the model's readout; efficacy scores a secondary endpoint only as poc_gate.",
+   "note": "Quote verbatim in abstract. Reason not_measured is wrong on the facts: CLARITY had ALP as a secondary outcome, difference from placebo -2.4 U/L (95% CI -42.6 to 37.8). Untested versus contra from 2016 turns on first-check rule question 3.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does a liver-injury model with no itch readout carry an implicit itch prediction (rats, BACE1 precedent: contra from 2016) or none (Cyp2c70 mice: untested)? not_measured dropped; CLARITY's alkaline phosphatase result appended as efficacy 8."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in FDA Lynavoy review section 8 (URL resolves, last modified 2026-05-13). Section 14.6: 20 genotyped, three reduced-function carriers, two on linerixibat, one responder. Untested, unsettled stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim, the first sentence of the PubMed 9109432 abstract. Opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Mayo 2019; diarrhoea 61.9% vs 25.0% is in the text and Table 4 and would be the closer quote. Livmarli review states the mutation-to-drug diarrhoea comparison, citing Oelkers 1997. Posted 2016-07-06.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Hegade 2017 abstract (epub 2017-02-08). Genetics predate the drug, so prospective; strengthens set.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract and full text (PMC11919258); epub 2025-02-13. Fitted to GLIMMER diarrhoea scores, public 2021, so retro. Its diarrhoea odds model is the tolerability half of Carreno 2023 (its reference 33): possibly one system under two ids.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in FDA Lynavoy review section 14.6; odds ratios 1.32 (P290S) and 1.10 (V98I) in UK Biobank confirmed in Table 127. Two carriers on drug; untested, unsettled stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Owed entry (missing item 6). Quote verbatim in Mayo 2019 full text (PMC6396374); ALP a secondary outcome, LS mean difference -2.4 U/L (95% CI -42.6 to 37.8); results posted 2016-07-06. Untested, unsettled.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: same as efficacy 6. If the bile-duct-ligated rats' reading governs (implicit itch prediction, BACE1 precedent), this entry is contra at 2016 on the missed itch primary; a secondary liver test cannot score efficacy either way."
+  }
+ ],
+ "missing": [
+  "Maralixibat engagement in healthy volunteers, public October 2014: Keller B et al., effect of ASBT inhibition on serum and fecal bile acids in healthy volunteers, Falk Symposium 194 (Mayo 2019 reference 13; abstract not read). It would be the first human comparison on the maralixibat healthy-animal track, two years before CLARITY.",
+  "Human genetics, no track: SLC10A2 loss-of-function mutations cause primary bile acid malabsorption with congenital diarrhoea and interrupted enterohepatic circulation (Oelkers 1997, doi 10.1172/JCI119355, abstract read). A class-level human_genetic system for engagement and safety (diarrhoea), as the A673T track is in the BACE1 house example. The Slc10a2 knockout mouse (Dawson 2003, title only) is the matching target knockout.",
+  "Non-member IBAT inhibitors in cholestatic mice (SC-435 in Mdr2 knockout mice, PMC4713368, search-snippet level): a sibling-drug model, product_in_model false, with liver-injury readouts and no itch readout.",
+  "Linerixibat patient-data models the drafter saw and left out: serum bile acid change versus itch (Karatza 2024, doi 10.1111/liv.15982, title only) and the C4-based diarrhoea model (Carreno 2025, not read). They stand or fall with the rule question on the k-PD model.",
+  "GLIMMER (NCT02966834, results posted 2021-05-04; primary comparison not significant, abstract read) and the itch secondary of Hegade 2017 are linerixibat patient efficacy results that score on no track.",
+  "MODELS CHECK: Mdr2 efficacy track has no entry for CLARITY, which measured the mice's readout: ALP was a secondary outcome with no difference from placebo (Mayo 2019, doi 10.1002/hep4.1305, full text read: LS mean difference -2.4 U/L, 95% CI -42.6 to 37.8). If rule question 3 is settled as for the bile-duct-ligated rats, a 2016 contra entry is owed; if as for the Cyp2c70 mice, the opener's untested_reason still cannot be not_measured.",
+  "MODELS CHECK: the class-level genetics and knockout engagement tracks open their patient comparison at CLARITY (2016). The maralixibat healthy-volunteer result already listed above (Keller 2014, Falk Symposium 194, Mayo 2019 reference 13; abstract not read) would be an earlier member-drug comparison on both tracks, since healthy volunteers count for engagement."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Retrodiction by a non-member drug: the healthy-animal fecal bile-acid system was public for the class by 2003-2005, but linerixibat's own animal result (2013) followed elobixibat's patient C4 result (2011). I read 'model result first public' as the track's own result and proposed retro; if the system's first use governs, engagement 2, 3 and 7 stay same.",
+  "A dose-response model fitted to a drug's own phase 2b patient data: is it a model system at all, and should its track open untested (as drafted) or retro (it reproduces GLIMMER by construction) before the prospective GLISTEN entry? For efficacy, GLIMMER's primary comparison was not significant while the model describes a dose-dependent effect.",
+  "Maralixibat efficacy contra on rats that gave bile-acid and liver-enzyme readouts, not itch: kept on the BACE1 precedent of an implicit prediction, but the draft scores linerixibat's Cyp2c70 mice untested (not_measured) on the same ground. One rule should cover both.",
+  "Linerixibat has no animal efficacy track, so GLIMMER's missed primary endpoint and the 2017 itch signal score nowhere. Should bile-acid lowering in healthy animals, the system the drug went into patients on, carry an efficacy track?",
+  "Is an in-vitro clearance prediction, first public in the same paper as the human measurement, a dose prediction (scored same, partial) or untested with no_prediction? The absorbed fraction is 0.05% of an oral dose.",
+  "Ursodeoxycholic acid as combination_with on CLARITY: it was background therapy in both arms, given when tolerated. GLIMMER and GLISTEN patients were also largely on it and carry null.",
+  "The tile spec gives furthest phase 2; linerixibat reached phase 3 (GLISTEN) and a 2026 US approval. The draft scores what was public, which rule 7 supports; the spec is stale.",
+  "Dose entry on GLISTEN dated 2024: the topline release established that the regimen was given, but the discontinuation figures quoted were public only in 2025. Does the tolerability half move the year?",
+  "MODELS CHECK: the FDA Lynavoy review describes three distinct but interconnected population K-PD models (serum bile acids, itch, diarrhoea). The draft now holds them under three model_ids (linerixibat-kpd-itch-diarrhea-model, linerixibat-tsba-kpd-model, linerixibat-c4-diarrhea-kpd-model), and Carreno 2025 reuses the GLIMMER diarrhoea odds model of Carreno 2023. One system or three? The same diarrhoea model is prospective `same` on the dose track and `retro` on the safety track.",
+  "MODELS CHECK: Mdr2 engagement retro at 2016 is scored against CLARITY, a patient result public after the 2015 mouse result; the patient result that makes it a retrodiction is elobixibat's (non-member, 2011). The brief scores a retrodiction against results public before it and its next prospective prediction as usual, which would read CLARITY as `same`. Same question as first-check rule question 1."
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/primary-biliary-cholangitis-slc10a2-inhibitors.json",
+  "run_by": "CHECKER_BRIEF / models",
+  "findings": [
+   "engagement | entry 4: latest entry of its track is untested without untested_reason",
+   "engagement | entry 1: latest entry of its track is untested without untested_reason",
+   "engagement | entry 6: latest entry of its track is untested without untested_reason"
+  ],
+  "count": 3,
+  "note": "Re-run after the merge; same three findings. All three are openers of first-draft tracks (healthy-animal linerixibat, healthy-animal maralixibat, bile-duct-ligated rats), none on a merged track. Their later entries (engagement 2, 3, 5, 7) are drafted `same`, so the findings appear to come from the pending first-check same-to-retro corrections; left for the adjudicator. Not applied here."
+ },
+ "adjudication": {
+  "by": "adjudicator",
+  "retrodiction_ground": "Non-member patient result before a member drug's model result: decided retro by the brief's target-level retrodiction rule as the two house examples apply it (BACE1 engagement 2, LY2811376 before the member's animal data; CFTR engagement 4, ivacaftor before deutivacaftor's HBE data). Rule questions 1 and 10 are answered by that precedent; draft status fields left as drafted, the verdicts carry the stored status.",
+  "missing": {
+   "1_keller_2014_healthy_volunteers": "Not appended: the Falk Symposium 194 abstract could not be found or read (Europe PMC, one web search); only its title is known from Mayo 2019 reference 13.",
+   "2_genetics_knockout_tracks": "Present (engagement 9-14, safety 5-7); nothing further owed.",
+   "3_sc435_mdr2_mice": "Present (engagement 15-16, efficacy 6 and 8).",
+   "4_kpd_models": "Present (engagement 17, safety 8).",
+   "5_glimmer_primary_and_hegade_itch": "Not appended: they need an efficacy track for the healthy-animal system, which rule question 4 leaves open. GLIMMER abstract read: differences from placebo not significant in the primary analysis.",
+   "6_mdr2_clarity_alp": "Appended as efficacy 8 (untested, unsettled); contra at 2016 if the rats' reading governs.",
+   "7_keller_2014_class_tracks": "Not appended: source unread (see item 1)."
+  },
+  "flags": {
+   "engagement_15_untested_reason": "Kept; see its adjudication_note.",
+   "safety_4_and_6_quote": "Replaced by the diarrhoea sentence of Mayo 2019 (61.9%; 25.0%).",
+   "dose_1_ed50": "0.0035-0.015 mg/kg confirmed in the Lynavoy integrated review (pharmacology summary and study table); the note stands.",
+   "furthest_phase": "tiles_two.json gives furthest_phase 2; linerixibat's phase 3 (GLISTEN) and 2026 approval are scored as public facts. Spec not edited here.",
+   "combination_with_udca": "Left: the registry title of NCT01904058 names the combination with ursodeoxycholic acid, though it was background therapy in both arms (79-100% of patients). Rule question 6 stays open.",
+   "kpd_model_ids": "Left as three: the Lynavoy review calls them three distinct models. The dose entry is a prospective prediction for GLISTEN, the safety entry a refit reproducing GLIMMER, so same and retro do not conflict.",
+   "patient_fitted_model_as_system": "Left: in_silico systems are in scope and the CFTR house example carries a PBPK track; rule question 2 stays open.",
+   "ivive_clearance_as_dose": "Left: the CFTR house example scores a human-hepatic-ivive dose track the same way; rule question 5 stays open for a drug with 0.05% absorption.",
+   "glisten_dose_year_2024": "Left at 2024, not verified: the saved GSK release copy yielded no tolerability wording and the SEC copy was a block page."
+  }
+ }
+}

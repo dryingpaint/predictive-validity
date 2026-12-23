@@ -1,0 +1,257 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/nevoid-basal-cell-carcinoma-syndrome-smo-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA PharmR quote found (study 01671). Opener stands, but Skvara full text reports patient BCC Gli1/Gli2/PTCH2 falls: not_measured and the note are untrue once the owed 2011 entry (see missing) is appended. Adjudicator: 2011 entry appended as engagement 4; opener now unpublished, note rewritten."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2016,
+   "rule": "DRAFTER_BRIEF retrodiction: engagement model first public after a patient result for the same target and action, any drug, is a retrodiction; reproduced = retro",
+   "note": "Quote found in PMC4804317. Model first public 2016, after Gorlin patients' BCC Gli1 fell on a topical SMO antagonist (Skvara 2011 full text); it reproduces that, so retro, not an untested opener.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: the model was first public in 2016, after Gli1 fell in Gorlin patients' BCCs on topical sonidegib (Skvara 2011 full text) and in skin on vismodegib (LoRusso 2011). It reproduces them: retro."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim; registry GLI1 53.8/20.7/28.5%, p=0.50, n=4 each. Crossref epub 2024-11-15. BridgeBio S-1 (2019-05-24) predates the registry, same year. strengthens:true no longer fits if entry 2 becomes retro. Adjudicator: strengthens removed."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Skvara 2011 archived full text: quote verbatim (cut before 'and correlated'); mouse Gli1 section read. LoRusso 2011 abstract (epub 2011-02-07) reports GLI1 down-modulation in patients' skin on vismodegib, so the model post-dates a patient result: retro."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Skvara full text read (archived nature.com copy): organ culture IC50 150 nM, no human strength or exposure target stated. Pig-skin penetration data are a separate system (see missing)."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in PMC4804317 full text; paper states no human strength, exposure target or margin."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract and full-text quote found; opener at trial start (NCT00961896 started 2009-07) is a proxy, as the draft says."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2011,
+   "rule": "DRAFTER_BRIEF retrodiction: efficacy model first public after a patient result for the same target, member or not, is retro, never same",
+   "note": "Quote verbatim; registry 92% vs 7%. Goldberg 2011 (epub 2011-03-21) reported all BCCs resolved in a Gorlin patient on oral GDC-0449, three days before Skvara's epub; Skvara cites it. Model post-dates it.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: organ culture first public 2011-03-24. Skvara cites Goldberg 2010 (January 2010, a Gorlin patient's BCC burden reduced on oral GDC-0449) and Von Hoff 2009, so post-dating is by over a year. Opener takes unpublished."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found; NCT01350115 started 2011-04. Opener untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF efficacy: scored on the primary endpoint; direction alone decides only for a single-arm trial with no success bar set in advance",
+   "note": "Quote found in PMC7008063 (40-word cut, mid-sentence). Registry 3 of 7 complete vs 0 of 2, posted 2015-10-19. A pre-set bar was missed and the authors say the primary endpoint was not met.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Efficacy rule: the primary endpoint governs; direction alone decides only a single-arm trial with no bar set in advance. This randomised trial missed its pre-set Bayesian bar and the authors say the primary endpoint was not met."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Skvara quote verbatim; Jimeno abstract (epub 2013-04-10) shows 8 of 28 BCC responses. Retro in 2013 stands. Sponsor's own Gorlin-mouse gel data exist (S-1 2019), see missing."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2019,
+   "rule": "DRAFTER_BRIEF efficacy: co-primary endpoints are scored as the authors call the trial, a failure when they call it one",
+   "note": "Registry: 2% gel 51% vs 22%, p=0.030; 4% p=0.756; GLI1 null. BridgeBio S-1 (2019-05-24): the trial 'did not meet its primary efficacy endpoints in the intent-to-treat population'; benefit claimed post hoc.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Co-primary rule: scored as the trial is called. The registry p=0.030 is a per-tumour per-protocol analysis, so it does not contradict the S-1's intent-to-treat miss; GLI1 co-primary null; the paper claims benefit only post hoc."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sol-Gel 20-F filed 2026-03-19 read in a saved copy: quote verbatim. Registry NCT03703310 (posted 2024-07-03): 2.84 vs 4.03 new BCCs per participant, 87 per arm, no test. Sol-Gel's 2025 filings could not be opened, so 2026 may be late.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Efficacy rule: primary endpoint not met, as the sponsor's successor states. The draft status is a placeholder, because contra would trip lint's contra-to-matched check against efficacy 8 while that rule question is open."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the BioSpace copy (dated 2026-11-30); NCT06050122 has no posted results. strengthens:true and 'two trials' reason are untrue: the phase 2 and the first phase 3 missed their primary endpoints. Adjudicator: strengthens removed and reason rewritten in the draft.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: after two missed primaries, can a tier-5 phase 3 success in a narrower PTCH1-confirmed population turn the track back to same without patient_signal_reversed, as the dose table's 'contra, then same' does? Drafter's same kept."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Study title found in FDA PharmR list; findings not reviewed. Skvara full text has pig PK only. Registry NCT00961896 lists skin irritation in 4 of 8 Part I patients, against the note's 'without irritation'. Adjudicator: note rewritten to give both."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in FDA PharmR; opener untested stands."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lear 2020 quote found; registry counts match (spasms 3/8 vs 1/2, alopecia 2/8, CK 2/8). FDA review cites clinical muscle events and says animals had no muscle degeneration: retro, partial stands."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jimeno abstract quote verbatim. Phase 2 registry: muscle spasm 1/6, 1/6 vs 2/5 vehicle; application-site alopecia 1/6 on 4%. 2026 release: alopecia 4, spasms 3, gel only. Untested/no_prediction is defensible."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Archived nature.com full text re-fetched: quote verbatim; 24 h pig values are 'data not shown'. NCT00961896 started 2009-07, so 2009 is a proxy. Untested opener stands; pig section states no human exposure target or margin."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "checked_by": "CHECKER_BRIEF / models",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2011,
+   "rule": "DRAFTER_BRIEF dose: a model that stated no exposure, occupancy or regimen target, nor a margin, is untested; your own arithmetic is not a target. CHECKER_BRIEF: same on a target the model system never stated",
+   "note": "Quote and plasma values verbatim; epub 2011-03-24, registry 2015-09-21. Paper only reports pig levels: no target, no pig-patient comparison, Discussion never cites them. The within-2x match is the drafter's pairing: untested, no_prediction. Not a retrodiction.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose table: a model that stated no exposure, occupancy or regimen target, nor a margin, is untested. Skvara reports pig levels and good penetration without a target; the within-2-fold match is the drafter's pairing. no_prediction."
+  }
+ ],
+ "missing": [
+  "Patidegib gel's own animal model has no track: BridgeBio S-1 (filed 2019-05-24, sec.gov/Archives/edgar/data/1743881/000119312519157100/d613995ds1.htm) states 'In preclinical Gorlin mouse models, a 4% patidegib gel showed comparable effects to oral vismodegib on reduction in BCC size and GLI1 levels' and that 2% gel 'delivered skin concentrations of drug above IC 50 for SMO' (a stated dose target). Only a tier-5 source was found for the model side. Adjudicator: not added. Tier 5 is patient-side only, and no tier 1-3 source for this model was found."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does a single case report (Goldberg 2011, one Gorlin patient on vismodegib, epub three days before the model paper) make the organ-culture model a retrodiction? And does a patient result in sporadic advanced BCC (Von Hoff 2009) count for this disease's tile, or only results in Gorlin patients?",
+  "A randomised trial with one primary endpoint and a pre-set Bayesian bar that was missed, while every treated tumour regressed and placebo did not (oral sonidegib, NCT01350115): contra on the bar, or same/partial on direction?",
+  "Patidegib gel efficacy track would read retro 2013, contra 2019, contra (first phase 3), then a tier-5 phase 3 success in 2026 in a narrower population (PTCH1 mutation, at least 10 facial BCCs). Does the 2026 result turn the track back to same without patient_signal_reversed, as in 'reached, failed, a higher dose later worked', or does the track stay failed?",
+  "The patidegib phase 2 registry record (tier 3) shows the clinical co-primary significant for 2% gel (p=0.030) while the sponsor's S-1 (tier 5) says the primary efficacy endpoints were not met in the intent-to-treat population. Which sets the status?",
+  "Models check, dose 4 (pig-skin-penetration-lde225-cream): the pig study measured dermal and blood levels of the same 0.75% cream and patients later showed similar levels, but the paper states no exposure target or margin and does not compare the two. Does a model's measured exposure with the clinical product count as a stated dose prediction (same), or is it untested/no_prediction as the dose table reads?"
+ ],
+ "lint_after_models": [
+  "nevoid-basal-cell-carcinoma-syndrome-smo-antagonists | efficacy | entry 1: latest entry of its track is untested without untested_reason"
+ ],
+ "missing_settled": [
+  {
+   "item": "Sonidegib 0.75% cream, engagement 2011, track c57bl6-depilated-mouse-hair-cycle: Skvara 2011 full text (doi 10.1038/jid.2011.48, epub 2011-03-24) reports topical LDE225 cutting mouse skin Gli1/Gli2 transcripts and, in patients, 'The expression levels of Gli1, Gli2, and PTCH2 in biopsies from LDE225-treated BCCs were downregulated 2- to 16-fold in 6 / 8 patients'. Owed entry: same (comparison_stated true, tier 1, readout_tier proximal/downstream), or retro if an earlier patient GLI1 result on a SMO antagonist counts (not verified).",
+   "settled": "Appended as engagement 4, retro: LoRusso 2011 (epub 2011-02-07) had reported GLI1 down-modulation in patients on vismodegib."
+  },
+  {
+   "item": "Patidegib 2% gel, first phase 3 (NCT03703310, PellePharm, 174 patients): a failure the draft leaves unscored. Sol-Gel Form 20-F filed 2026-03-19 (sec.gov/Archives/edgar/data/1684693/000117891326001552/zk2634571.htm): 'although the study did not meet its primary endpoint'. Registry results posted 2024-07-03 (2.84 vs 4.03 new BCCs, no test); no publication found. Owed contra entry on oral-patidegib-sporadic-bcc-patients, efficacy, before the 2026 entry; Sol-Gel's 2023 and 2024 20-Fs do not state the miss, so the first explicit statement I read is 2026 (a 2025-04-17 6-K was not opened).",
+   "settled": "Appended as efficacy 7 (adjudicated contra, 2026 on the Sol-Gel 20-F); an earlier statement of the miss was not found."
+  },
+  {
+   "item": "LDE225 cream pig-skin penetration system (Skvara 2011 full text): 0.75% cream gave pig dermal 1-1.5 ug/g and blood 0.15 ng/ml; patients had skin 737 ng/g (BCC) and plasma at most 0.11 ng/ml. A candidate dose track (exposure reached, low systemic exposure) stated in one paper; the draft has none.",
+   "settled": "Added by the models stage as dose 3 and 4; dose 4 adjudicated untested, no_prediction."
+  }
+ ],
+ "lint_after_models_settled": "Efficacy 2 is a retrodiction, which lint leaves out of a track's prospective entries, so the 2009 opener is that track's latest prospective entry; it now carries untested_reason unpublished. Dose 4 carries no_prediction.",
+ "adjudicated_by": "ADJ_TASK",
+ "rule_questions_settled": [
+  "1: decided. The earlier Gorlin patient result is Goldberg 2010 (Arch Dermatol, January 2010), cited by Skvara, over a year before the model paper; the three-day question does not arise.",
+  "2: decided contra by the efficacy rule (primary endpoint; the direction exception is limited to single-arm trials with no bar).",
+  "3: open. RULE QUESTION on efficacy 8; drafter's same kept.",
+  "4: decided contra. The registry p=0.030 is per-protocol per tumour, the S-1 statement is intent-to-treat; they do not conflict.",
+  "5: decided untested/no_prediction by the dose table: measured exposure is not a stated target."
+ ]
+}

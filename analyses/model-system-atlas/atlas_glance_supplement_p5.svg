@@ -1685,7 +1685,7 @@ Q 324 604.98 324 603.684
 L 324 599.436 
 Q 324 598.14 325.296 598.14 
 z
-" clip-path="url(#pcbfbfd2d13)" style="fill: #e07fc0"/>
+" clip-path="url(#pcbfbfd2d13)" style="fill: #3dbb7a"/>
    </g>
    <g id="patch_135">
     <path d="M 423.216 598.14 
@@ -1698,7 +1698,7 @@ Q 421.92 604.98 421.92 603.684
 L 421.92 599.436 
 Q 421.92 598.14 423.216 598.14 
 z
-" clip-path="url(#pcbfbfd2d13)" style="fill: #3dbb7a"/>
+" clip-path="url(#pcbfbfd2d13)" style="fill: #c9362b"/>
    </g>
    <g id="patch_136">
     <path d="M 129.456 617.58 
@@ -1714,14 +1714,6 @@ z
 " clip-path="url(#pcbfbfd2d13)" style="fill: #3dbb7a"/>
    </g>
    <g id="patch_137">
-    <path d="M 138.6 632.88 
-L 142.2 632.88 
-L 140.4 629.28 
-L 138.6 632.88 
-z
-" clip-path="url(#pcbfbfd2d13)" style="fill: none; stroke: #c9362b; stroke-width: 0.6; stroke-linejoin: miter"/>
-   </g>
-   <g id="patch_138">
     <path d="M 227.376 617.58 
 L 231.624 617.58 
 Q 232.92 617.58 232.92 618.876 
@@ -1734,7 +1726,7 @@ Q 226.08 617.58 227.376 617.58
 z
 " clip-path="url(#pcbfbfd2d13)" style="fill: #3dbb7a"/>
    </g>
-   <g id="patch_139">
+   <g id="patch_138">
     <path d="M 325.296 617.58 
 L 329.544 617.58 
 Q 330.84 617.58 330.84 618.876 
@@ -1745,17 +1737,9 @@ Q 324 624.42 324 623.124
 L 324 618.876 
 Q 324 617.58 325.296 617.58 
 z
-" clip-path="url(#pcbfbfd2d13)" style="fill: #3dbb7a"/>
+" clip-path="url(#pcbfbfd2d13)" style="fill: #e07fc0"/>
    </g>
-   <g id="patch_140">
-    <path d="M 334.44 632.88 
-L 338.04 632.88 
-L 336.24 629.28 
-L 334.44 632.88 
-z
-" clip-path="url(#pcbfbfd2d13)" style="fill: none; stroke: #c9362b; stroke-width: 0.6; stroke-linejoin: miter"/>
-   </g>
-   <g id="patch_141">
+   <g id="patch_139">
     <path d="M 423.216 617.58 
 L 427.464 617.58 
 Q 428.76 617.58 428.76 618.876 
@@ -1768,7 +1752,7 @@ Q 421.92 617.58 423.216 617.58
 z
 " clip-path="url(#pcbfbfd2d13)" style="fill: #3dbb7a"/>
    </g>
-   <g id="patch_142">
+   <g id="patch_140">
     <path d="M 129.456 637.02 
 L 133.704 637.02 
 Q 135 637.02 135 638.316 
@@ -1781,7 +1765,7 @@ Q 128.16 637.02 129.456 637.02
 z
 " clip-path="url(#pcbfbfd2d13)" style="fill: #3dbb7a"/>
    </g>
-   <g id="patch_143">
+   <g id="patch_141">
     <path d="M 138.6 652.32 
 L 142.2 652.32 
 L 140.4 648.72 
@@ -1789,7 +1773,7 @@ L 138.6 652.32
 z
 " clip-path="url(#pcbfbfd2d13)" style="fill: none; stroke: #c9362b; stroke-width: 0.6; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_144">
+   <g id="patch_142">
     <path d="M 227.376 637.02 
 L 231.624 637.02 
 Q 232.92 637.02 232.92 638.316 
@@ -1802,7 +1786,7 @@ Q 226.08 637.02 227.376 637.02
 z
 " clip-path="url(#pcbfbfd2d13)" style="fill: #3dbb7a"/>
    </g>
-   <g id="patch_145">
+   <g id="patch_143">
     <path d="M 325.296 637.02 
 L 329.544 637.02 
 Q 330.84 637.02 330.84 638.316 
@@ -1815,7 +1799,7 @@ Q 324 637.02 325.296 637.02
 z
 " clip-path="url(#pcbfbfd2d13)" style="fill: #3dbb7a"/>
    </g>
-   <g id="patch_146">
+   <g id="patch_144">
     <path d="M 334.44 652.32 
 L 338.04 652.32 
 L 336.24 648.72 
@@ -1823,7 +1807,7 @@ L 334.44 652.32
 z
 " clip-path="url(#pcbfbfd2d13)" style="fill: none; stroke: #c9362b; stroke-width: 0.6; stroke-linejoin: miter"/>
    </g>
-   <g id="patch_147">
+   <g id="patch_145">
     <path d="M 423.216 637.02 
 L 427.464 637.02 
 Q 428.76 637.02 428.76 638.316 
@@ -1836,7 +1820,7 @@ Q 421.92 637.02 423.216 637.02
 z
 " clip-path="url(#pcbfbfd2d13)" style="fill: #3dbb7a"/>
    </g>
-   <g id="patch_148">
+   <g id="patch_146">
     <path d="M 129.456 656.46 
 L 133.704 656.46 
 Q 135 656.46 135 657.756 
@@ -1847,9 +1831,17 @@ Q 128.16 663.3 128.16 662.004
 L 128.16 657.756 
 Q 128.16 656.46 129.456 656.46 
 z
-" clip-path="url(#pcbfbfd2d13)" style="fill: #e07fc0"/>
+" clip-path="url(#pcbfbfd2d13)" style="fill: #3dbb7a"/>
    </g>
-   <g id="patch_149">
+   <g id="patch_147">
+    <path d="M 138.6 671.76 
+L 142.2 671.76 
+L 140.4 668.16 
+L 138.6 671.76 
+z
+" clip-path="url(#pcbfbfd2d13)" style="fill: none; stroke: #c9362b; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_148">
     <path d="M 227.376 656.46 
 L 231.624 656.46 
 Q 232.92 656.46 232.92 657.756 
@@ -1862,7 +1854,7 @@ Q 226.08 656.46 227.376 656.46
 z
 " clip-path="url(#pcbfbfd2d13)" style="fill: #3dbb7a"/>
    </g>
-   <g id="patch_150">
+   <g id="patch_149">
     <path d="M 325.296 656.46 
 L 329.544 656.46 
 Q 330.84 656.46 330.84 657.756 
@@ -1873,7 +1865,15 @@ Q 324 663.3 324 662.004
 L 324 657.756 
 Q 324 656.46 325.296 656.46 
 z
-" clip-path="url(#pcbfbfd2d13)" style="fill: #e2e5e5"/>
+" clip-path="url(#pcbfbfd2d13)" style="fill: #3dbb7a"/>
+   </g>
+   <g id="patch_150">
+    <path d="M 334.44 671.76 
+L 338.04 671.76 
+L 336.24 668.16 
+L 334.44 671.76 
+z
+" clip-path="url(#pcbfbfd2d13)" style="fill: none; stroke: #c9362b; stroke-width: 0.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_151">
     <path d="M 423.216 656.46 
@@ -2069,19 +2069,19 @@ L 514.08 596.88
 " clip-path="url(#pcbfbfd2d13)" style="fill: none; stroke: #dcdfdf; stroke-width: 0.25; stroke-linecap: square"/>
    </g>
    <g id="line2d_37">
-    <path d="M 10.8 540.72 
-L 10.8 614.16 
-" clip-path="url(#pcbfbfd2d13)" style="fill: none; stroke: #9aa1a1; stroke-width: 0.5; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_38">
     <path d="M 24.48 616.32 
 L 514.08 616.32 
+" clip-path="url(#pcbfbfd2d13)" style="fill: none; stroke: #dcdfdf; stroke-width: 0.25; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_38">
+    <path d="M 10.8 540.72 
+L 10.8 633.6 
 " clip-path="url(#pcbfbfd2d13)" style="fill: none; stroke: #9aa1a1; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_39">
     <path d="M 24.48 635.76 
 L 514.08 635.76 
-" clip-path="url(#pcbfbfd2d13)" style="fill: none; stroke: #dcdfdf; stroke-width: 0.25; stroke-linecap: square"/>
+" clip-path="url(#pcbfbfd2d13)" style="fill: none; stroke: #9aa1a1; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_40">
     <path d="M 24.48 655.2 
@@ -2089,7 +2089,7 @@ L 514.08 655.2
 " clip-path="url(#pcbfbfd2d13)" style="fill: none; stroke: #dcdfdf; stroke-width: 0.25; stroke-linecap: square"/>
    </g>
    <g id="line2d_41">
-    <path d="M 10.8 618.48 
+    <path d="M 10.8 637.92 
 L 10.8 672.48 
 " clip-path="url(#pcbfbfd2d13)" style="fill: none; stroke: #9aa1a1; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
@@ -3578,217 +3578,211 @@ L 514.08 674.64
     <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="437.76" y="593.553906" transform="rotate(-0 437.76 593.553906)">No such harm in patients</text>
    </g>
    <g id="text_494">
-    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="24.48" y="603.300234" transform="rotate(-0 24.48 603.300234)">PNH</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="24.48" y="603.181406" transform="rotate(-0 24.48 603.181406)">hemophilia B</text>
    </g>
    <g id="text_495">
-    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="24.48" y="608.461328" transform="rotate(-0 24.48 608.461328)">C5 blockers (5)</text>
+    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="24.48" y="608.461328" transform="rotate(-0 24.48 608.461328)">anti-TFPI antibodies (3)</text>
    </g>
    <g id="text_496">
-    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="138.6" y="603.155215" transform="rotate(-0 138.6 603.155215)">2018</text>
+    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="138.6" y="603.155215" transform="rotate(-0 138.6 603.155215)">2019</text>
    </g>
    <g id="text_497">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="153.693359" y="602.899062" transform="rotate(-0 153.693359 602.899062)">Hemolysis assay with C5</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="153.714844" y="602.881875" transform="rotate(-0 153.714844 602.881875)">Normal cynomolgus monkey</text>
    </g>
    <g id="text_498">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="138.6" y="608.050195" transform="rotate(-0 138.6 608.050195)">R885H variant</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="138.6" y="607.921875" transform="rotate(-0 138.6 607.921875)">(PK/PD and toxicology)</text>
    </g>
    <g id="text_499">
-    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="236.52" y="603.155215" transform="rotate(-0 236.52 603.155215)">2018</text>
+    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="236.52" y="603.155215" transform="rotate(-0 236.52 603.155215)">2019</text>
    </g>
    <g id="text_500">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="251.613359" y="602.913906" transform="rotate(-0 251.613359 602.913906)">Population PK/PD (free C5,</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="251.634844" y="603.010195" transform="rotate(-0 251.634844 603.010195)">Concizumab PK/PD</text>
    </g>
    <g id="text_501">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="236.52" y="607.964844" transform="rotate(-0 236.52 607.964844)">LDH) model-based simulation of</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="236.52" y="607.953906" transform="rotate(-0 236.52 607.953906)">exposure-response model fitted to</text>
    </g>
    <g id="text_502">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="236.52" y="613.004844" transform="rotate(-0 236.52 613.004844)">Phase 1/2 data (ravulizumab)</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="236.52" y="612.993906" transform="rotate(-0 236.52 612.993906)">phase 1/1b data (free TFPI, peak…</text>
    </g>
    <g id="text_503">
     <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="334.44" y="603.155215" transform="rotate(-0 334.44 603.155215)">2023</text>
    </g>
    <g id="text_504">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="349.522187" y="602.899062" transform="rotate(-0 349.522187 602.899062)">Ex-vivo lysis of PNH patient…</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="349.522187" y="603.010195" transform="rotate(-0 349.522187 603.010195)">FVIII- or FIX-deficient mouse</text>
    </g>
    <g id="text_505">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="334.44" y="607.939062" transform="rotate(-0 334.44 607.939062)">Rerun assay: partial protection, C3b</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="334.44" y="607.921875" transform="rotate(-0 334.44 607.921875)">(acute tail clip bleeding)</text>
    </g>
    <g id="text_506">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="334.44" y="613.090195" transform="rotate(-0 334.44 613.090195)">on cells</text>
-   </g>
-   <g id="text_507">
     <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="432.36" y="603.155215" transform="rotate(-0 432.36 603.155215)">2020</text>
    </g>
+   <g id="text_507">
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="447.461094" y="602.881875" transform="rotate(-0 447.461094 602.881875)">Normal cynomolgus monkey</text>
+   </g>
    <g id="text_508">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="447.461094" y="602.881875" transform="rotate(-0 447.461094 602.881875)">Drug–target–drug complex</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="432.36" y="607.921875" transform="rotate(-0 432.36 607.921875)">(PK/PD and toxicology)</text>
    </g>
    <g id="text_509">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="432.36" y="607.939062" transform="rotate(-0 432.36 607.939062)">assay, human C5</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="432.36" y="612.993906" transform="rotate(-0 432.36 612.993906)">Thrombotic events paused phase 3</text>
    </g>
    <g id="text_510">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #6b7372" transform="translate(7.081875 590.779062) rotate(-90)">Hematology</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="24.48" y="622.740234" transform="rotate(-0 24.48 622.740234)">PNH</text>
    </g>
    <g id="text_511">
-    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="24.48" y="622.740234" transform="rotate(-0 24.48 622.740234)">influenza</text>
+    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="24.48" y="627.901328" transform="rotate(-0 24.48 627.901328)">C5 blockers (5)</text>
    </g>
    <g id="text_512">
-    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="24.48" y="627.901328" transform="rotate(-0 24.48 627.901328)">influenza HA stem blockers (6)</text>
-   </g>
-   <g id="text_513">
     <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="138.6" y="622.595215" transform="rotate(-0 138.6 622.595215)">2018</text>
    </g>
+   <g id="text_513">
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="153.693359" y="622.339062" transform="rotate(-0 153.693359 622.339062)">Hemolysis assay with C5</text>
+   </g>
    <g id="text_514">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="153.693359" y="622.450195" transform="rotate(-0 153.693359 622.450195)">Neutralization of influenza A</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="138.6" y="627.490195" transform="rotate(-0 138.6 627.490195)">R885H variant</text>
    </g>
    <g id="text_515">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="138.6" y="627.404844" transform="rotate(-0 138.6 627.404844)">isolates in cell culture (in-vitro…</text>
+    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="236.52" y="622.595215" transform="rotate(-0 236.52 622.595215)">2018</text>
    </g>
    <g id="text_516">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="144" y="632.433906" transform="rotate(-0 144 632.433906)">No viral-load fall in patients</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="251.613359" y="622.353906" transform="rotate(-0 251.613359 622.353906)">Population PK/PD (free C5,</text>
    </g>
    <g id="text_517">
-    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="236.52" y="622.595215" transform="rotate(-0 236.52 622.595215)">2020</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="236.52" y="627.404844" transform="rotate(-0 236.52 627.404844)">LDH) model-based simulation of</text>
    </g>
    <g id="text_518">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="251.621094" y="622.339062" transform="rotate(-0 251.621094 622.339062)">Healthy volunteers inoculated</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="236.52" y="632.444844" transform="rotate(-0 236.52 632.444844)">Phase 1/2 data (ravulizumab)</text>
    </g>
    <g id="text_519">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="236.52" y="627.361875" transform="rotate(-0 236.52 627.361875)">with influenza A (human challenge</text>
+    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="334.44" y="622.595215" transform="rotate(-0 334.44 622.595215)">2023</text>
    </g>
    <g id="text_520">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="236.52" y="632.444844" transform="rotate(-0 236.52 632.444844)">model)</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="349.522187" y="622.339062" transform="rotate(-0 349.522187 622.339062)">Ex-vivo lysis of PNH patient…</text>
    </g>
    <g id="text_521">
-    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="334.44" y="622.595215" transform="rotate(-0 334.44 622.595215)">2019</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="334.44" y="627.379062" transform="rotate(-0 334.44 627.379062)">Rerun assay: partial protection, C3b</text>
    </g>
    <g id="text_522">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="349.554844" y="622.321875" transform="rotate(-0 349.554844 622.321875)">Mice and ferrets given a lethal</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="334.44" y="632.530195" transform="rotate(-0 334.44 632.530195)">on cells</text>
    </g>
    <g id="text_523">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="334.44" y="627.361875" transform="rotate(-0 334.44 627.361875)">influenza A challenge</text>
+    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="432.36" y="622.595215" transform="rotate(-0 432.36 622.595215)">2020</text>
    </g>
    <g id="text_524">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="339.84" y="632.401875" transform="rotate(-0 339.84 632.401875)">Challenge benefit absent in…</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="447.461094" y="622.321875" transform="rotate(-0 447.461094 622.321875)">Drug–target–drug complex</text>
    </g>
    <g id="text_525">
-    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="432.36" y="622.595215" transform="rotate(-0 432.36 622.595215)">2019</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="432.36" y="627.379062" transform="rotate(-0 432.36 627.379062)">assay, human C5</text>
    </g>
    <g id="text_526">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="447.474844" y="622.339062" transform="rotate(-0 447.474844 622.339062)">Structural analysis and</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #6b7372" transform="translate(7.081875 600.499062) rotate(-90)">Hematology</text>
    </g>
    <g id="text_527">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="432.36" y="627.361875" transform="rotate(-0 432.36 627.361875)">target-cell-limited viral kinetic model</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="24.48" y="642.180234" transform="rotate(-0 24.48 642.180234)">influenza</text>
    </g>
    <g id="text_528">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="432.36" y="632.419062" transform="rotate(-0 432.36 632.419062)">of antibody-dependent enhanceme…</text>
+    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="24.48" y="647.341328" transform="rotate(-0 24.48 647.341328)">influenza HA stem blockers (6)</text>
    </g>
    <g id="text_529">
-    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="24.48" y="642.044062" transform="rotate(-0 24.48 642.044062)">respiratory syncytial virus…</text>
+    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="138.6" y="642.035215" transform="rotate(-0 138.6 642.035215)">2018</text>
    </g>
    <g id="text_530">
-    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="24.48" y="647.329297" transform="rotate(-0 24.48 647.329297)">RSV F protein blockers (8)</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="153.693359" y="641.890195" transform="rotate(-0 153.693359 641.890195)">Neutralization of influenza A</text>
    </g>
    <g id="text_531">
-    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="138.6" y="642.035215" transform="rotate(-0 138.6 642.035215)">2020</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="138.6" y="646.844844" transform="rotate(-0 138.6 646.844844)">isolates in cell culture (in-vitro…</text>
    </g>
    <g id="text_532">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="153.701094" y="641.890195" transform="rotate(-0 153.701094 641.890195)">RSV-infected human cell</text>
-   </g>
-   <g id="text_533">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="138.6" y="646.819062" transform="rotate(-0 138.6 646.819062)">culture (clinical-isolate potency pa…</text>
-   </g>
-   <g id="text_534">
     <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="144" y="651.873906" transform="rotate(-0 144 651.873906)">No viral-load fall in patients</text>
    </g>
+   <g id="text_533">
+    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="236.52" y="642.035215" transform="rotate(-0 236.52 642.035215)">2020</text>
+   </g>
+   <g id="text_534">
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="251.621094" y="641.779062" transform="rotate(-0 251.621094 641.779062)">Healthy volunteers inoculated</text>
+   </g>
    <g id="text_535">
-    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="236.52" y="642.035215" transform="rotate(-0 236.52 642.035215)">2025</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="236.52" y="646.801875" transform="rotate(-0 236.52 646.801875)">with influenza A (human challenge</text>
    </g>
    <g id="text_536">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="251.602188" y="641.793906" transform="rotate(-0 251.602188 641.793906)">Infant population-PK and</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="236.52" y="651.884844" transform="rotate(-0 236.52 651.884844)">model)</text>
    </g>
    <g id="text_537">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="236.52" y="646.833906" transform="rotate(-0 236.52 646.833906)">exposure-response model (exposure</text>
+    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="334.44" y="642.035215" transform="rotate(-0 334.44 642.035215)">2019</text>
    </g>
    <g id="text_538">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="236.52" y="651.841875" transform="rotate(-0 236.52 651.841875)">target from the healthy-infant…</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="349.554844" y="641.761875" transform="rotate(-0 349.554844 641.761875)">Mice and ferrets given a lethal</text>
    </g>
    <g id="text_539">
-    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="334.44" y="642.035215" transform="rotate(-0 334.44 642.035215)">2022</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="334.44" y="646.801875" transform="rotate(-0 334.44 646.801875)">influenza A challenge</text>
    </g>
    <g id="text_540">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="349.522187" y="641.890195" transform="rotate(-0 349.522187 641.890195)">BALB/c mouse RSV infection</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="339.84" y="651.841875" transform="rotate(-0 339.84 651.841875)">Challenge benefit absent in…</text>
    </g>
    <g id="text_541">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="334.44" y="646.801875" transform="rotate(-0 334.44 646.801875)">(lung viral load)</text>
+    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="432.36" y="642.035215" transform="rotate(-0 432.36 642.035215)">2019</text>
    </g>
    <g id="text_542">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="339.84" y="651.859062" transform="rotate(-0 339.84 651.859062)">Four patient trials missed primary</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="447.474844" y="641.779062" transform="rotate(-0 447.474844 641.779062)">Structural analysis and</text>
    </g>
    <g id="text_543">
-    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="432.36" y="642.035215" transform="rotate(-0 432.36 642.035215)">2025</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="432.36" y="646.801875" transform="rotate(-0 432.36 646.801875)">target-cell-limited viral kinetic model</text>
    </g>
    <g id="text_544">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="447.442187" y="641.890195" transform="rotate(-0 447.442187 641.890195)">Wistar Han rat 2-week</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="432.36" y="651.859062" transform="rotate(-0 432.36 651.859062)">of antibody-dependent enhanceme…</text>
    </g>
    <g id="text_545">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="432.36" y="646.801875" transform="rotate(-0 432.36 646.801875)">repeat-dose toxicology</text>
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="24.48" y="661.484062" transform="rotate(-0 24.48 661.484062)">respiratory syncytial virus…</text>
    </g>
    <g id="text_546">
-    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="24.48" y="661.501406" transform="rotate(-0 24.48 661.501406)">tinea pedis</text>
+    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="24.48" y="666.769297" transform="rotate(-0 24.48 666.769297)">RSV F protein blockers (8)</text>
    </g>
    <g id="text_547">
-    <text style="font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="24.48" y="666.734062" transform="rotate(-0 24.48 666.734062)">fungal CYP51 (azole) inhibitors (3)</text>
+    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="138.6" y="661.475215" transform="rotate(-0 138.6 661.475215)">2020</text>
    </g>
    <g id="text_548">
-    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="138.6" y="661.475215" transform="rotate(-0 138.6 661.475215)">2006</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="153.701094" y="661.330195" transform="rotate(-0 153.701094 661.330195)">RSV-infected human cell</text>
    </g>
    <g id="text_549">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="153.70625" y="661.219062" transform="rotate(-0 153.70625 661.219062)">In-vitro susceptibility of</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="138.6" y="666.259062" transform="rotate(-0 138.6 666.259062)">culture (clinical-isolate potency pa…</text>
    </g>
    <g id="text_550">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="138.6" y="666.259062" transform="rotate(-0 138.6 666.259062)">dermatophyte isolates (broth diluti…</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="144" y="671.313906" transform="rotate(-0 144 671.313906)">No viral-load fall in patients</text>
    </g>
    <g id="text_551">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="138.6" y="671.281875" transform="rotate(-0 138.6 671.281875)">Patients turned microscopy-negative</text>
+    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="236.52" y="661.475215" transform="rotate(-0 236.52 661.475215)">2025</text>
    </g>
    <g id="text_552">
-    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="236.52" y="661.475215" transform="rotate(-0 236.52 661.475215)">2022</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="251.602188" y="661.233906" transform="rotate(-0 251.602188 661.233906)">Infant population-PK and</text>
    </g>
    <g id="text_553">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="251.602188" y="661.201875" transform="rotate(-0 251.602188 661.201875)">Guinea pig dermatophytosis</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="236.52" y="666.273906" transform="rotate(-0 236.52 666.273906)">exposure-response model (exposure</text>
    </g>
    <g id="text_554">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="236.52" y="666.259062" transform="rotate(-0 236.52 666.259062)">of shaved back skin (Trichophyton</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="236.52" y="671.281875" transform="rotate(-0 236.52 671.281875)">target from the healthy-infant…</text>
    </g>
    <g id="text_555">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="236.52" y="671.281875" transform="rotate(-0 236.52 671.281875)">mentagrophytes)</text>
+    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="334.44" y="661.475215" transform="rotate(-0 334.44 661.475215)">2022</text>
    </g>
    <g id="text_556">
-    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="334.44" y="661.475215" transform="rotate(-0 334.44 661.475215)">2014</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="349.522187" y="661.330195" transform="rotate(-0 349.522187 661.330195)">BALB/c mouse RSV infection</text>
    </g>
    <g id="text_557">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="349.56" y="661.201875" transform="rotate(-0 349.56 661.201875)">Guinea pig dermatophytosis</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="334.44" y="666.241875" transform="rotate(-0 334.44 666.241875)">(lung viral load)</text>
    </g>
    <g id="text_558">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="334.44" y="666.259062" transform="rotate(-0 334.44 666.259062)">of shaved back skin (Trichophyton…</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="339.84" y="671.299062" transform="rotate(-0 339.84 671.299062)">Four patient trials missed primary</text>
    </g>
    <g id="text_559">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="334.44" y="671.410195" transform="rotate(-0 334.44 671.410195)">Patient result unclear</text>
+    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="432.36" y="661.475215" transform="rotate(-0 432.36 661.475215)">2025</text>
    </g>
    <g id="text_560">
-    <text style="font-weight: 700; font-size: 5.5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="432.36" y="661.475215" transform="rotate(-0 432.36 661.475215)">2017</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="447.442187" y="661.330195" transform="rotate(-0 447.442187 661.330195)">Wistar Han rat 2-week</text>
    </g>
    <g id="text_561">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="447.504063" y="661.330195" transform="rotate(-0 447.504063 661.330195)">Human liver microsome CYP</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="432.36" y="666.241875" transform="rotate(-0 432.36 666.241875)">repeat-dose toxicology</text>
    </g>
    <g id="text_562">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="432.36" y="666.259062" transform="rotate(-0 432.36 666.259062)">inhibition assays of luliconazole (in</text>
-   </g>
-   <g id="text_563">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #6b7372" x="432.36" y="671.324844" transform="rotate(-0 432.36 671.324844)">vitro)</text>
-   </g>
-   <g id="text_564">
-    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #6b7372" transform="translate(7.210195 665.490937) rotate(-90)">Infectious disease</text>
+    <text style="font-size: 5px; font-family: 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #6b7372" transform="translate(7.210195 658.673828) rotate(-90)">Inf.</text>
    </g>
   </g>
  </g>

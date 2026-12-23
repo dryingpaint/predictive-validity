@@ -1,0 +1,227 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/atopic-eczema-tacr1-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jiang 2009 abstract (Europe PMC) carries the quote; compound 17's name matches PubChem's IUPAC name for serlopitant. No human serlopitant occupancy in Menlo 10-K or EDGAR full-text search; Frenkl 2010 full text unread. not_measured may fit before unsettled.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: when no human occupancy study of the drug is known to exist in public, is the reason not_measured (which fits first) or unsettled? Drafter's unsettled kept; Frenkl 2010 full text unread."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Jiang 2009 abstract quote. NCT02975206 results carry no PK. Untested stands; no public human plasma level at 1 mg or 5 mg found.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5: unsettled kept. Human serlopitant plasma levels were necessarily measured in Merck's and Menlo's trials but are unreported, which is unsettled, not not_measured."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is footnote 25 of the integrated review (bundle text). Trial start 2013-12-10 confirmed on NCT02004041. Review completed 2025-12-30, URL path 2026; label text has no NOAEL or liver finding."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, including a sponsor press release, even when a later document is the higher-tier source",
+   "note": "Welsh quote verbatim. Vanda's 2019-02-05 press release already said rat and dog studies up to 300 times the human dose found no safety signal: margin public in 2019, still retro. 85 mg twice daily comes from Vanda's 2020 release.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: year is the first public date, a sponsor release included. Vanda's 2019-02-05 release gave the studies, the 300-fold dose multiple and no safety signal. Year 2019; model_src stays the FDA review; own tolerability public 2015, so retro."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ohmura 2004 abstract carries the quote; BIIF 1149 CL 100 mg/kg oral in picryl chloride NC/Nga mice. NCT02975206 start 2016-11 confirmed. No serlopitant or tradipitant itch model found in Europe PMC."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Menlo release of 2018-04-08 read in full: quote verbatim, means -2.01, -2.32 (p=0.11), -2.25. Registry: 484 enrolled, results posted 2019-03-05, same means. No ATOMIK paper in Europe PMC."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Ohmura 2004 abstract. NCT02004041 start 2013-12-10 confirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Vanda release of 2015-03-04: quote verbatim, 100 mg once daily, N=34 vs 35. Registry results posted 2024-06-11 with -40.5 vs -36.5. No publication found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Welsh 2021 full text: quote, n=375, -0.2 (-0.8 to 0.4), P=0.567; epub 2021-01-07. Vanda release 2020-02-25 sets 2020. 2017 release quote verbatim; EPIONE2 terminated, 87 enrolled, 2 vs 4 responders."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote opens section 13.2.3 of the integrated review; Han Wistar 13-week liver findings at margins 8.5 (males) and 85 (females) confirmed. Vanda's 2019-02-05 release said animal studies showed no relevant signal, so the liver finding stayed unpublished."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Welsh quote verbatim but says nothing on liver. Registry tables of all four trials list no hepatic event on tradipitant. Stronger support is the review: liver concern 'not identified in clinical trials with tradipitant up to 90 doses'.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: is tradipitant's toxicology counted twice, retro in dose (margin held) and retro here (rat liver signal above clinical exposure not seen)? 'Count the harm once' covers a harm that occurred. Drafter's retro kept."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Menlo 10-K quote verbatim. The passage does give one finding (not mutagenic or genotoxic), so 'no findings given' should read 'no repeat-dose findings given'. Registry serious events 2/161, 1/160, 2/158 confirmed.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: can a tier-5 10-K, the only public description of the animal data, open a model track when tiers 4-5 are patient-side only? Drafter's untested (unpublished) kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Registry brief summary carries the quote; start 2013-10-15, 257 enrolled, no results posted. Result first public 2014-12-17 (Tigercat release), before tradipitant's 2015 failure, so no retrodiction. cross_indication is an allowed model_kind.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: is a member drug's own trial in another itch indication a cross_indication model, or the straight-to-patients case that leaves no track? Drafter's untested opener kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Menlo release 2018-04-08 quote verbatim; Yosipovitch abstract P=.022/.013, epub 2018-02-17. Model side was public 2014-12-17, not 2018; year stays 2018 (patient side). Endpoints differ (VAS % change vs WI-NRS). AD share of model trial unread.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: is a member drug's own trial in another itch indication a cross_indication model, or the straight-to-patients case that leaves no track? Drafter's contra kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Vanda 2015-03-04 quote verbatim; Azimi published 2016-10-06, 'SP-induced itch was not decreased in NK-1R -/- mice' on journal site. Post-dates the failure: retro. Drug 'class' fits DRAFTER_BRIEF's knockout carve-out. Pairing is the drafter's; acute cheek itch.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: does a drug \"class\" knockout entry score when only member drugs score, and is the drafter's own pairing of an acute substance P itch assay with the 2015 trial retro or untested (no_prediction)? Drafter's retro kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended from `missing`. NCT02196324 read through the ClinicalTrials.gov API: brief summary carries the quote; start 2014-07-09, 128 enrolled, results posted 2021-02-02.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: same as efficacy 6-7, whether a member drug's trial in another itch indication is a cross_indication model or leaves no track. Scored as the chronic pruritus track is."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended. Menlo release 2017-03-08 read in full (primary met, p<0.001 at week 8); Staender 2019 abstract read. Vanda 2015-03-04 quote seen through WebFetch. Post-dates tradipitant's 2015 miss and did not reproduce it.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: same cross_indication question; also whether a serlopitant track may be scored contra, as a retrodiction, against tradipitant's earlier failure in a pairing of our own."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended. Menlo release 2018-04-08 seen through WebFetch: quote found, 'two prior Phase 2 studies' named as chronic pruritus and prurigo nodularis. ATOMIK registry results 2019-03-05. Same status as entry 10, strengthens set.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: same as efficacy 6-7, whether a member drug's trial in another itch indication is a cross_indication model or leaves no track. Scored as the chronic pruritus track is."
+  }
+ ],
+ "missing": [
+  "Dating source, not a new model: Vanda press release 2019-02-05 (https://www.sec.gov/Archives/edgar/data/1347178/000119312519028756/d696277dex991.htm) states three-month rat, six-month rat and three-month dog studies 'at doses up to 300 times the intended human equivalent dose' with no clinically relevant safety signal. It dates tradipitant's toxicology margin to 2019, while EPIONE was running; the tradipitant dose and safety notes saying the data were public only in 2026 need rewording.",
+  "No owed entry found. Leads not read: Frenkl 2010 full text (doi:10.1016/j.juro.2010.03.147) for a human serlopitant PET occupancy statement behind its dose choice; Tauscher 2010 full text (doi:10.1016/j.euroneuro.2009.10.005) for an animal occupancy or PD model of tradipitant. The 2011 guinea pig autoradiography paper (PMID 21295853) uses labelled LY686017 as a tracer blocked by aprepitant, so it is not a tradipitant occupancy model.",
+  "Dating source, not a new model: Tigercat/Velocity press release 2014-12-17 (https://www.biospace.com/velocity-pharmaceutical-development-and-b-tigercat-pharma-inc-b-announce-phase-2-results-for-vpd-737-in-patients-with-chronic-pruritus) reported the chronic pruritus Phase 2 result (significant VAS reduction at 1 mg and 5 mg). The model side of efficacy entry 7 was public in 2014, not at the 2018-02-17 epub its confidence_note gives; year and status are unchanged, the note needs rewording. Menlo's S-1 (2017-12-28) repeats the result.",
+  "Possible second cross-indication system with no track: serlopitant Phase 2 in prurigo nodularis (TCP-102, 127 patients), named beside the chronic pruritus trial in the Menlo release of 2018-04-08 ('Reduction of pruritus has been demonstrated in two prior Phase 2 studies') and in the S-1 (https://www.sec.gov/Archives/edgar/data/1566044/000162828017012730/menlos-1.htm). Its own results release (2017) and paper were not read."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does a sponsor press release that summarises toxicology (species, durations, a 300-fold dose multiple, no findings) set the first public date of the model side under rule 6, given tiers 4-5 are patient-side only? If not, dose entry 3 stays at 2026.",
+  "Tradipitant's toxicology margin is scored retro in dose (margin held) and again retro in safety (rat liver signal above clinical exposure did not appear). Is that one prediction counted twice?",
+  "Serlopitant safety opener cites a tier-5 10-K as the only description of the animal data, with trial_unreported true set to pass lint. Is a tier-5 source allowed to open a model track?",
+  "Serlopitant engagement and dose: when no human occupancy or PK study is known to exist in public, is the reason not_measured (which fits first) rather than unsettled?",
+  "Efficacy entry 8 carries drug \"class\". The runner's house rule says only member drugs score, under the spec's names; DRAFTER_BRIEF's field list allows \"class\" 'only for a system tied to no drug, such as human genetics or a target knockout'. Taken as allowed here (NK1 receptor knockout). Does a class-level retro entry scored against one member's trial (tradipitant 2015) count for the tile?",
+  "Efficacy entry 8: the pairing of the knockout result with tradipitant's atopic dermatitis trial is the drafter's; Azimi 2016 names no atopic dermatitis trial and says its acute cheek model 'is not known to resemble a disease condition in humans'. Is an unstated pairing of an acute substance P itch assay enough for retro, or is it untested (no_prediction)?",
+  "Efficacy entries 6-7: is a member drug's own trial in another itch indication (chronic pruritus of mixed causes, atopic dermatitis share unknown) a cross_indication model, or the 'class went straight to patients on another indication's data' case that the brief says leaves no track?"
+ ],
+ "lint_after_models": [],
+ "lint_after_models_note": "lint.py run after the merge and again by the models checker: unknown keys {}, 0 findings.",
+ "adjudication": {
+  "checked_by": "adjudicator",
+  "missing_settled": [
+   "Vanda 2019-02-05 release: accepted as the dating source of dose entry 3 (2026 -> 2019); dose and safety notes reworded. The liver finding was not in the release, so safety entry 2 stays 2026.",
+   "Frenkl 2010 and Tauscher 2010: full texts not open in Europe PMC, unread; no owed entry. Tauscher's abstract gives human PET only.",
+   "Tigercat/Velocity 2014-12-17 release read: efficacy 6 and 7 confidence notes now date the chronic pruritus result to 2014; year and status unchanged.",
+   "Serlopitant Phase 2 in prurigo nodularis: appended as efficacy 9-11 (opener 2014, contra 2017 as a retrodiction, contra 2018)."
+  ]
+ }
+}

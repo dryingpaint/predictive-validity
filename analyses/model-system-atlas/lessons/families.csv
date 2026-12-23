@@ -160,6 +160,7 @@ acute-myeloid-leukemia-il3ra-directed-depleters,engagement,,primary-cell-adp-rib
 alzheimer-disease-anti-mapt-antibodies,efficacy,,p301s-seed-biosensor-assay,ex_vivo,cell_line_assay,rule,contra,yes,P301S mouse-brain-lysate tau seeding biosensor assay (HEK293 FRET cells)
 alzheimer-disease-chrna7-agonists,safety,,alpha7-5ht3-selectivity-panel,ex_vivo,cell_line_assay,rule,untested,safety,In-vitro receptor selectivity panel (α7 versus 5-HT3 binding)
 alzheimer-disease-chrna7-agonists,safety,,alpha7-5ht3-selectivity-panel,ex_vivo,cell_line_assay,rule,retro,safety,In-vitro receptor selectivity panel (α7 versus 5-HT3 binding)
+atopic-eczema-jak1-inhibitors,engagement,,rat-exvivo-pstat-nk-jak1-selectivity,animal,cell_line_assay,rule,retro,yes,"Rat ex-vivo IL-7 pSTAT5 and NK-cell counts, with in-vitro cytokine pSTAT selectivity"
 b-cell-non-hodgkin-lymphoma-cd19-directed-depleters,efficacy,,car-t-tumour-coculture-cytotoxicity,ex_vivo,cell_line_assay,rule,retro,yes,Killing of CD19-positive tumour cell lines by CAR T cells in co-culture
 b-cell-non-hodgkin-lymphoma-cd19-directed-depleters,safety,,car-t-tumour-coculture-cytokine-release,ex_vivo,cell_line_assay,rule,same,safety,Cytokine release of CAR T cells co-cultured with CD19-positive tumour cells
 b-cell-non-hodgkin-lymphoma-ms4a1-directed-depleters,efficacy,,mb-cart20-1-target-coculture,ex_vivo,cell_line_assay,rule,untested,yes,MB-CART20.1 product co-culture with CD20+ target cells
@@ -356,6 +357,8 @@ asthma-ptgdr2-antagonists,engagement,,human-eos-th2-dp2-assays,ex_vivo,donor_pri
 asthma-ptgdr2-antagonists,engagement,,human-eos-th2-dp2-assays,ex_vivo,donor_primary_human,rule,untested,yes,Human eosinophils and Th2 cells in vitro
 asthma-ptgdr2-antagonists,engagement,,human-eos-th2-dp2-assays,ex_vivo,donor_primary_human,rule,retro,yes,Human eosinophils and Th2 cells in vitro
 atopic-eczema-anti-il33-antibodies,engagement,,etokimab-neutrophil-migration-ex-vivo,ex_vivo,donor_primary_human,rule,retro,yes,In-vitro neutrophil migration to skin interstitial fluid (etokimab)
+atopic-eczema-jak1-inhibitors,engagement,,human-whole-blood-jak1-selectivity,ex_vivo,donor_primary_human,rule,untested,yes,"Human whole-blood and cell cytokine pSTAT assays (JAK1 over JAK2 selectivity, in vitro)"
+atopic-eczema-jak1-inhibitors,safety,,human-whole-blood-jak1-selectivity,ex_vivo,donor_primary_human,rule,contra,safety,"Human whole-blood and cell cytokine pSTAT assays (JAK1 over JAK2 selectivity, in vitro)"
 atopic-eczema-pde4-inhibitors,efficacy,small molecule,human-skin-explant-dofm-camp,ex_vivo,donor_primary_human,override,contra,yes,Human skin explants: dermal open-flow microperfusion with tissue cAMP
 atopic-eczema-pde4-inhibitors,engagement,small molecule,pbmc-cytokine-release,ex_vivo,donor_primary_human,rule,same,yes,Stimulated human blood cells (PBMC cytokine release)
 basal-cell-carcinoma-smo-antagonists,efficacy,,ptch1-het-skin-punch-basaloid,ex_vivo,donor_primary_human,rule,retro,yes,Ptch1+/- mouse skin organ culture (basaloid tumour nests)
@@ -409,6 +412,7 @@ glycogen-storage-disease-ii-gaa-replacement-gene-therapy,engagement,,miglustat-b
 gout-slc22a12-inhibitors,efficacy,,hurat1-cell-urate-uptake,ex_vivo,donor_primary_human,rule,retro,yes,Human URAT1-expressing cells (HEK293/oocyte urate uptake)
 gout-slc22a12-inhibitors,engagement,,hurat1-cell-urate-uptake,ex_vivo,donor_primary_human,rule,retro,yes,Human URAT1-expressing cells (HEK293/oocyte urate uptake)
 hemophilia-a-f8-replacement-gene-therapy,engagement,,hema-mouse-aav6-nab-passive-transfer,animal,donor_primary_human,rule,retro,yes,C57BL/6 mice given human serum then AAV6-hF9 (passive-transfer neutralization model) setting the anti-AAV6 antibody enrollment cutoff for giroctocogene fitelparvovec (SB-525)
+hemophilia-b-anti-tfpi-antibodies,efficacy,,mouse-tfpi-genetic-deficiency-hemophilia,animal,donor_primary_human,rule,same,yes,"Hemophilia A (F8-null) mouse with genetic TFPI deficiency (heterozygous, or absent from blood cells)"
 hepatitis-c-virus-infection-hcv-ns5b-nucleotide-inhibitors,safety,,cyp3a4-o6-alkylguanine,ex_vivo,donor_primary_human,rule,same,safety,Recombinant human CYP3A4 metabolite-formation assay (mutagenic O6-alkylguanine nucleobase release from guanosine nucleotide prodrugs)
 hepatitis-c-virus-infection-hcv-ns5b-nucleotide-inhibitors,safety,,cyp3a4-o6-alkylguanine,ex_vivo,donor_primary_human,rule,retro,safety,Recombinant human CYP3A4 metabolite-formation assay (mutagenic O6-alkylguanine nucleobase release from guanosine nucleotide prodrugs)
 hepatitis-c-virus-infection-hcv-ns5b-nucleotide-inhibitors,safety,,hipsc-cardiomyocyte,ex_vivo,donor_primary_human,rule,retro,safety,Human iPSC-derived cardiomyocytes (MEA / patch / motion imaging)
@@ -848,6 +852,12 @@ atopic-eczema-anti-il33-antibodies,efficacy,,anti-il33-mab-dncb-mouse-ad,animal,
 atopic-eczema-anti-il33-antibodies,efficacy,,anti-il33-mab-dncb-mouse-ad,animal,inflammatory_disease_model,rule,contra,yes,Anti-mouse-IL-33 antibody in DNCB-induced AD mice (Peng 2018)
 atopic-eczema-anti-il33-antibodies,engagement,,anti-il33-mab-dncb-mouse-ad,animal,inflammatory_disease_model,rule,untested,yes,Anti-mouse-IL-33 antibody in DNCB-induced AD mice (Peng 2018)
 atopic-eczema-anti-il33-antibodies,engagement,,anti-il33-mab-dncb-mouse-ad,animal,inflammatory_disease_model,rule,contra,yes,Anti-mouse-IL-33 antibody in DNCB-induced AD mice (Peng 2018)
+atopic-eczema-jak1-inhibitors,efficacy,,canine-atopic-dermatitis-oclacitinib,animal,inflammatory_disease_model,rule,same,yes,Client-owned dogs with spontaneous atopic dermatitis given oclacitinib
+atopic-eczema-jak1-inhibitors,efficacy,,canine-atopic-dermatitis-oclacitinib,animal,inflammatory_disease_model,rule,same,yes,Client-owned dogs with spontaneous atopic dermatitis given oclacitinib
+atopic-eczema-jak1-inhibitors,efficacy,,canine-atopic-dermatitis-oclacitinib,animal,inflammatory_disease_model,rule,same,yes,Client-owned dogs with spontaneous atopic dermatitis given oclacitinib
+atopic-eczema-jak1-inhibitors,efficacy,,dncb-mouse-atopic-dermatitis,animal,inflammatory_disease_model,rule,retro,yes,DNCB-induced atopic dermatitis-like mice
+atopic-eczema-jak1-inhibitors,efficacy,,hdm-ointment-mouse-atopic-dermatitis,animal,inflammatory_disease_model,rule,contra,no,House dust mite (D. farinae) ointment-induced atopic dermatitis-like mice
+atopic-eczema-jak1-inhibitors,engagement,,rat-adjuvant-arthritis-shr0302,animal,inflammatory_disease_model,rule,untested,yes,"Rats with adjuvant-induced arthritis given oral SHR0302 (ivarmacitinib), with JAK1 and STAT3 phosphorylation read by western blot"
 atopic-eczema-pde4-inhibitors,efficacy,small molecule,mouse-acd-leo29102,animal,inflammatory_disease_model,rule,contra,yes,Mouse topical allergic contact dermatitis (LEO 29102)
 atopic-eczema-pde4-inhibitors,efficacy,small molecule,mouse-chronic-acd-difamilast,animal,inflammatory_disease_model,rule,retro,yes,Mouse chronic allergic contact dermatitis (difamilast)
 atopic-eczema-pde4-inhibitors,efficacy,small molecule,mouse-mc903-dermatitis,animal,inflammatory_disease_model,rule,retro,yes,Mouse MC903 (calcipotriol) atopic dermatitis
@@ -1324,6 +1334,7 @@ diabetic-macular-edema-anti-vegfa-antibodies,dose,,rabbit-chronic-rnv-leak,anima
 diabetic-macular-edema-anti-vegfa-antibodies,dose,,rabbit-chronic-rnv-leak,animal,organ_pharmacology_animal,rule,retro,yes,Rabbit chronic retinal-neovascularisation leak model
 hemophilia-a-anti-tfpi-antibodies,dose,,rabbit-induced-hemophilia-cuticle-bleed,animal,organ_pharmacology_animal,rule,untested,yes,Rabbit antibody-induced hemophilia A (cuticle bleeding)
 hemophilia-a-anti-tfpi-antibodies,efficacy,,rabbit-induced-hemophilia-cuticle-bleed,animal,organ_pharmacology_animal,rule,same,yes,Rabbit antibody-induced hemophilia A (cuticle bleeding)
+hemophilia-b-anti-tfpi-antibodies,efficacy,,rabbit-induced-hemophilia-cuticle,animal,organ_pharmacology_animal,rule,same,yes,Rabbit with antibody-induced hemophilia A (cuticle bleeding)
 hyperlipidemia-cetp-inhibitors,safety,,rat-bp-h295r,animal,organ_pharmacology_animal,rule,same,safety,Rat blood pressure + human adrenal H295R cells
 hyperlipidemia-hcar2-agonists,engagement,,mouse-dermal-bloodflow-merck,animal,organ_pharmacology_animal,override,retro,yes,"Wild-type mouse dermal blood-flow (vasodilation / flushing) model after oral agonist, Merck"
 hyperlipidemia-hcar2-agonists,safety,,gp-ear-flush-gsk,animal,organ_pharmacology_animal,override,retro,safety,Guinea pig ear-temperature flush model (GSK)
@@ -1475,6 +1486,9 @@ hemophilia-a-anti-tfpi-antibodies,engagement,,hemophilia-plasma-spiking,ex_vivo,
 hemophilia-a-anti-tfpi-antibodies,engagement,,hemophilia-plasma-spiking,ex_vivo,patient_material_ex_vivo,rule,same,yes,"Hemophilia patient plasma and blood spiked ex vivo (thrombin generation, clot formation)"
 hemophilia-a-anti-tfpi-antibodies,engagement,,hemophilia-plasma-spiking,ex_vivo,patient_material_ex_vivo,rule,retro,yes,"Hemophilia patient plasma and blood spiked ex vivo (thrombin generation, clot formation)"
 hemophilia-a-anti-tfpi-antibodies,safety,,hemophilia-plasma-spiking,ex_vivo,patient_material_ex_vivo,rule,retro,safety,"Hemophilia patient plasma and blood spiked ex vivo (thrombin generation, clot formation)"
+hemophilia-b-anti-tfpi-antibodies,engagement,,hem-plasma-exvivo-spiking,ex_vivo,patient_material_ex_vivo,rule,retro,yes,"Hemophilia patient blood or plasma spiked ex vivo (thrombin generation, clot formation)"
+hemophilia-b-anti-tfpi-antibodies,engagement,,hem-plasma-exvivo-spiking,ex_vivo,patient_material_ex_vivo,rule,same,yes,"Hemophilia patient blood or plasma spiked ex vivo (thrombin generation, clot formation)"
+hemophilia-b-anti-tfpi-antibodies,engagement,,hem-plasma-exvivo-spiking,ex_vivo,patient_material_ex_vivo,rule,same,yes,"Hemophilia patient blood or plasma spiked ex vivo (thrombin generation, clot formation)"
 hepatitis-c-virus-infection-hcv-ns5a-inhibitors,efficacy,,hcv-replicon-ns5a-ras,ex_vivo,patient_material_ex_vivo,rule,same,no,HCV replicon NS5A resistance phenotyping (Huh-7 replicons carrying replicon-selected or patient-derived NS5A substitutions; EC50 fold-shift per variant)
 hepatitis-c-virus-infection-hcv-ns5a-inhibitors,efficacy,,hcv-replicon-ns5a-ras,ex_vivo,patient_material_ex_vivo,rule,same,no,HCV replicon NS5A resistance phenotyping (Huh-7 replicons carrying replicon-selected or patient-derived NS5A substitutions; EC50 fold-shift per variant)
 hepatitis-c-virus-infection-hcv-ns5a-inhibitors,efficacy,,hcv-replicon-ns5a-ras,ex_vivo,patient_material_ex_vivo,rule,same,no,HCV replicon NS5A resistance phenotyping (Huh-7 replicons carrying replicon-selected or patient-derived NS5A substitutions; EC50 fold-shift per variant)
@@ -1792,6 +1806,7 @@ alzheimer-disease-hrh3-antagonists,safety,,azd5213-occupancy-timecourse,in_silic
 asthma-anti-il13-antibodies,dose,,tralo-pkpd-fev1-model,in_silico,poppk_exposure_response,rule,retro,yes,Integrated population PK/PD dose-exposure-FEV1 model of tralokinumab (phase 2a/2b data)
 asthma-chrm3-antagonists,dose,,umec-asthma-fev1-dose-response-nlme,in_silico,poppk_exposure_response,override,retro,yes,Non-linear mixed-effects dose-response model of trough FEV1 for umeclidinium alone and with fluticasone furoate in asthma
 asthma-chrm3-antagonists,efficacy,,asthma-trough-fev1-longitudinal-mbma,in_silico,poppk_exposure_response,rule,retro,yes,"Longitudinal model-based meta-analysis of trough FEV1 over time in asthma (nine trials, placebo, fluticasone furoate/vilanterol and fluticasone furoate/umeclidinium/vilanterol)"
+atopic-eczema-jak1-inhibitors,efficacy,,upadacitinib-ph2b-exposure-response-model,in_silico,poppk_exposure_response,rule,retro,yes,"Exposure-response logistic model of upadacitinib fitted to Phase 2b atopic dermatitis patients, simulated at Phase 3 size"
 cervical-cancer-anti-pdcd1-antibodies,dose,,poppk-prolgolimab-flat,in_silico,poppk_exposure_response,rule,same,yes,BIOCAD population PK model simulating a 250 mg Q3W flat dose of prolgolimab
 chronic-obstructive-pulmonary-disease-mapk14-inhibitors,dose,,bct197-pkpd-tolerance-insilico,in_silico,poppk_exposure_response,rule,untested,yes,BCT197 population PK-PD tolerance model (healthy-volunteer ex-vivo LPS TNF-alpha)
 clear-cell-renal-carcinoma-vegfr-multikinase-inhibitors,dose,,lenvatinib-everolimus-exposure-response-simulation,in_silico,poppk_exposure_response,rule,contra,yes,Exposure-response simulation for lenvatinib plus everolimus (tumour growth inhibition and dose-altering adverse event models fitted to RCC Study 205)
@@ -1811,6 +1826,7 @@ gastroesophageal-reflux-disease-atp4a-blockers,engagement,,multilevel-poppkpd-pc
 gastroesophageal-reflux-disease-atp4a-blockers,engagement,,multilevel-poppkpd-pcab,in_silico,poppk_exposure_response,rule,retro,yes,"Semi-mechanistic multi-level population PK/PD model of P-CABs (food, circadian pH, pH-dependent absorption)"
 hemophilia-a-anti-tfpi-antibodies,dose,,human-pkpd-exposure-model,in_silico,poppk_exposure_response,rule,retro,yes,PK/PD and exposure-response models fitted to early human data (dose selection)
 hemophilia-a-anti-tfpi-antibodies,dose,,human-pkpd-exposure-model,in_silico,poppk_exposure_response,rule,same,yes,PK/PD and exposure-response models fitted to early human data (dose selection)
+hemophilia-b-anti-tfpi-antibodies,dose,,concizumab-pkpd-exposure-response,in_silico,poppk_exposure_response,rule,same,yes,"Concizumab PK/PD exposure-response model fitted to phase 1/1b data (free TFPI, peak thrombin, bleeds)"
 hepatocellular-carcinoma-anti-pdcd1-antibodies,dose,,poppk-regimen-simulation,in_silico,poppk_exposure_response,rule,retro,yes,"Population-PK simulation of penpulimab 200 mg every 3 weeks against the in-vitro PD-1 occupancy concentrations (0.1 ug/mL for 80 %, 0.5 ug/mL for 90-100 %)"
 hepatocellular-carcinoma-vegfr-multikinase-inhibitors,dose,,lenvatinib-hcc-poppk-exposure-response-model,in_silico,poppk_exposure_response,rule,retro,yes,Population PK / exposure-response model of lenvatinib in HCC (phase 1 pool + Study 202) choosing weight-based starting dose
 hereditary-angioedema-klkb1-inhibitors,dose,,poppk-exposure-matching-simulation,in_silico,poppk_exposure_response,rule,same,yes,Population pharmacokinetic model simulations of berotralstat exposure by age and body weight
@@ -1990,6 +2006,8 @@ glycogen-storage-disease-ii-gaa-replacement-gene-therapy,efficacy,,gaa-ko-mouse,
 glycogen-storage-disease-ii-gaa-replacement-gene-therapy,engagement,,gaa-ko-mouse,animal,target_knockout,rule,retro,yes,"Gaa knockout mice (Gaa tm1Rabn; tissue glycogen, muscle and respiratory function)"
 glycogen-storage-disease-ii-gaa-replacement-gene-therapy,engagement,,gaa-ko-mouse,animal,target_knockout,rule,untested,yes,"Gaa knockout mice (Gaa tm1Rabn; tissue glycogen, muscle and respiratory function)"
 hemophilia-a-anti-tfpi-antibodies,efficacy,,f8-null-mouse-tfpi-deficiency,animal,target_knockout,rule,same,yes,"FVIII-null mouse with genetic TFPI deficiency (hematopoietic Tfpi knockout), tail and vein bleeding"
+hemophilia-b-anti-tfpi-antibodies,efficacy,,hemophilia-mouse-tail-clip,animal,target_knockout,rule,untested,yes,FVIII- or FIX-deficient mouse (acute tail clip bleeding)
+hemophilia-b-anti-tfpi-antibodies,efficacy,,hemophilia-mouse-tail-clip,animal,target_knockout,rule,retro,yes,FVIII- or FIX-deficient mouse (acute tail clip bleeding)
 hepatocellular-carcinoma-anti-cd274-antibodies,safety,,pdl1-knockout-mouse,animal,target_knockout,rule,same,safety,PD-L1 (B7-H1)-deficient mouse: spontaneous intrahepatic CD8+ T-cell accumulation and accelerated experimental autoimmune hepatitis
 hepatocellular-carcinoma-anti-pdcd1-antibodies,safety,,pd1-knockout-mouse,animal,target_knockout,rule,same,safety,PD-1 knockout mice
 hereditary-angioedema-klkb1-inhibitors,efficacy,,c1inh-deficient-mouse-permeability,animal,target_knockout,rule,same,yes,C1 inhibitor-deficient mice (Evans blue vascular permeability)
@@ -2171,6 +2189,10 @@ alzheimer-disease-htr6-antagonists,safety,,ind-tox-unpublished,animal,tox_repeat
 asthma-anti-il13-antibodies,safety,,cyno-repeat-dose-tox,animal,tox_repeat_dose,rule,retro,safety,"Cynomolgus repeat-dose toxicology (tralokinumab, lebrikizumab)"
 asthma-anti-il13-antibodies,safety,,cyno-repeat-dose-tox,animal,tox_repeat_dose,rule,retro,safety,"Cynomolgus repeat-dose toxicology (tralokinumab, lebrikizumab)"
 asthma-ptgdr2-antagonists,safety,,dp2-selectivity-tox,animal,tox_repeat_dose,rule,untested,safety,Off-target selectivity panels; animal toxicology unpublished
+atopic-eczema-jak1-inhibitors,dose,,abrocitinib-rat-monkey-chronic-tox,animal,tox_repeat_dose,rule,same,yes,Rat 6-month and cynomolgus 9-month toxicology of abrocitinib
+atopic-eczema-jak1-inhibitors,dose,,upadacitinib-rat-dog-chronic-tox,animal,tox_repeat_dose,rule,same,yes,Rat 26-week and dog 39-week toxicology of upadacitinib
+atopic-eczema-jak1-inhibitors,safety,,abrocitinib-rat-monkey-chronic-tox,animal,tox_repeat_dose,rule,same,safety,Rat 6-month and cynomolgus 9-month toxicology of abrocitinib
+atopic-eczema-jak1-inhibitors,safety,,upadacitinib-rat-dog-chronic-tox,animal,tox_repeat_dose,rule,same,safety,Rat 26-week and dog 39-week toxicology of upadacitinib
 atopic-eczema-pde4-inhibitors,dose,small molecule,minipig-dermal-tox,animal,tox_repeat_dose,rule,retro,yes,Minipig dermal toxicity (3- and 9-month)
 atopic-eczema-pde4-inhibitors,safety,small molecule,rabbit-skin-irritation,animal,tox_repeat_dose,rule,retro,safety,Rabbit primary skin irritation
 b-cell-non-hodgkin-lymphoma-cd19-directed-depleters,dose,antibody,cynomolgus-monkey-b-cell-depletion,animal,tox_repeat_dose,rule,retro,yes,Cynomolgus monkey: peripheral B-cell depletion and repeat-dose toxicology
@@ -2309,6 +2331,15 @@ hemophilia-a-anti-tfpi-antibodies,dose,,rat-toxicology,animal,tox_repeat_dose,ru
 hemophilia-a-anti-tfpi-antibodies,safety,,cyno-toxicology,animal,tox_repeat_dose,rule,contra,safety,Cynomolgus monkey safety and repeat-dose toxicology (thrombus histopathology)
 hemophilia-a-anti-tfpi-antibodies,safety,,cyno-toxicology,animal,tox_repeat_dose,rule,retro,safety,Cynomolgus monkey safety and repeat-dose toxicology (thrombus histopathology)
 hemophilia-a-anti-tfpi-antibodies,safety,,rat-toxicology,animal,tox_repeat_dose,rule,retro,safety,Rat repeat-dose toxicology (lung and injection-site emboli histopathology)
+hemophilia-b-anti-tfpi-antibodies,dose,,cyno-normal-anti-tfpi,animal,tox_repeat_dose,rule,untested,yes,Normal cynomolgus monkey (PK/PD and toxicology)
+hemophilia-b-anti-tfpi-antibodies,dose,,cyno-normal-anti-tfpi,animal,tox_repeat_dose,rule,untested,yes,Normal cynomolgus monkey (PK/PD and toxicology)
+hemophilia-b-anti-tfpi-antibodies,dose,,cyno-normal-anti-tfpi,animal,tox_repeat_dose,rule,retro,yes,Normal cynomolgus monkey (PK/PD and toxicology)
+hemophilia-b-anti-tfpi-antibodies,engagement,,cyno-normal-anti-tfpi,animal,tox_repeat_dose,rule,same,yes,Normal cynomolgus monkey (PK/PD and toxicology)
+hemophilia-b-anti-tfpi-antibodies,engagement,,cyno-normal-anti-tfpi,animal,tox_repeat_dose,rule,same,yes,Normal cynomolgus monkey (PK/PD and toxicology)
+hemophilia-b-anti-tfpi-antibodies,safety,,cyno-normal-anti-tfpi,animal,tox_repeat_dose,rule,untested,safety,Normal cynomolgus monkey (PK/PD and toxicology)
+hemophilia-b-anti-tfpi-antibodies,safety,,cyno-normal-anti-tfpi,animal,tox_repeat_dose,rule,contra,safety,Normal cynomolgus monkey (PK/PD and toxicology)
+hemophilia-b-anti-tfpi-antibodies,safety,,cyno-normal-anti-tfpi,animal,tox_repeat_dose,rule,untested,safety,Normal cynomolgus monkey (PK/PD and toxicology)
+hemophilia-b-anti-tfpi-antibodies,safety,,rat-normal-anti-tfpi-toxicology,animal,tox_repeat_dose,rule,untested,safety,"Hemostatically normal rat (repeat-dose toxicology, alone and with bypassing agents)"
 hemophilia-b-f9-replacement-gene-therapy,safety,,hemb-mouse-healthy-aavrh74var-hfix-padua-tox,animal,tox_repeat_dose,rule,contra,safety,"Healthy male mice given AAVRh74var-hFIX-Padua (fidanacogene predecessor), GLP toxicology"
 hemophilia-b-f9-replacement-gene-therapy,safety,,hemb-nhp-aavrh74var-hfix-padua-tox,animal,tox_repeat_dose,rule,retro,safety,"Cynomolgus monkeys given AAVRh74var-hFIX-Padua (fidanacogene predecessor), GLP toxicology"
 hepatitis-c-virus-infection-hcv-ns3-4a-protease-inhibitors,safety,,rodent-dog-repeat-dose-tox,animal,tox_repeat_dose,rule,same,safety,Rodent and dog repeat-dose toxicology

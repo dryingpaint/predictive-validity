@@ -10,7 +10,14 @@
   "PubMed: upadacitinib AND atopic dermatitis AND (oxazolone OR MC903 OR calcipotriol OR dinitrochlorobenzene)",
   "PubMed: JAK1 gain-of-function germline atopic dermatitis; JAK1 gain-of-function hypereosinophilic syndrome immune dysregulatory",
   "PubMed: Guttman-Yassky upadacitinib Measure Up 1 Lancet; PMID 32492087 (JADE MONO-2) abstract",
-  "ClinicalTrials.gov API: results posting dates for NCT03569293, NCT03607422, NCT02925117"
+  "ClinicalTrials.gov API: results posting dates for NCT03569293, NCT03607422, NCT02925117",
+  "GAP stage, ivarmacitinib (SHR0302; ivarmacitinib sulfate; Reistone/Jiangsu Hengrui): draft and models file searched for these names, none found",
+  "PubMed: ivarmacitinib OR SHR0302 OR SHR-0302 (71 records, titles read)",
+  "Europe PMC: (SHR0302 OR ivarmacitinib) AND (mice OR mouse OR murine OR rats) AND (dermatitis OR eczema) (46 hits, all reviews or other diseases; no eczema model dosed with the drug)",
+  "Europe PMC full text PMC8351769 (Zhao 2021, Phase 2); PubMed abstracts PMID 26832189 (Wu 2016), 40305055 (Zhao 2025, Phase 3), 24581322 (Cosgrove 2013)",
+  "ClinicalTrials.gov API: NCT04162899 (results posted 2023-05-09), NCT04875169 (no results posted)",
+  "WebSearch: Reistone SHR0302 atopic dermatitis Phase 2 topline; BioSpace copy of the 2020-10-26 press release read",
+  "manifest.csv: no row for ivarmacitinib (not FDA-approved)"
  ],
  "added_models": [
   {
@@ -113,6 +120,149 @@
      }
     ]
    }
+  },
+  {
+   "model_id": "rat-adjuvant-arthritis-shr0302",
+   "model": "Rats with adjuvant-induced arthritis given oral SHR0302 (ivarmacitinib), with JAK1 and STAT3 phosphorylation read by western blot",
+   "model_kind": "animal",
+   "model_first_use_year": 2016,
+   "prediction_level": "class",
+   "cells": {
+    "engagement": [
+     {
+      "source_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "model_filed": null,
+      "imported_from": null,
+      "prediction_level": "class",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "drug": "ivarmacitinib",
+      "retrodiction": false,
+      "source_calls_it": null,
+      "comparison_stated": false,
+      "product_in_model": true,
+      "readout_tier": "proximal",
+      "year": 2016,
+      "status": "untested",
+      "untested_reason": "not_measured",
+      "subjects": null,
+      "model_src": null,
+      "model_src_tier": null,
+      "epub_year": 2016,
+      "print_year": 2016,
+      "registry_date": null,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "population": "Rats with adjuvant-induced arthritis given SHR0302 0.3, 1.0 or 3.0 mg/kg",
+      "confidence": "medium",
+      "confidence_note": "Abstract read (PMID 26832189; the paper is paywalled). Online 2016-01-29. No report of JAK1 or STAT phosphorylation in people dosed with ivarmacitinib was found; the Phase 2 eczema paper (Zhao 2021, full text read) measured IgE and eosinophil counts only. The sponsor's Phase 1 pharmacodynamic data are cited there but not published.",
+      "judgement": "The arthritis rat is the only published disease model dosed with ivarmacitinib, so it opens the drug's own track although it is not an eczema model. It is placed in engagement, on its pSTAT readout, and not in efficacy, where its joint readouts have no counterpart in eczema patients; the draft treats the other members' arthritis rats the same way.",
+      "src": "https://doi.org/10.1016/j.jbspin.2015.09.002",
+      "srcLabel": "Wu 2016",
+      "quote": "SHR0302 may attenuate the severity of AA rats, partially through reducing Th17 function and total B cell proportion by inhibiting JAK1-STAT3 phosphorylation.",
+      "note": "SHR0302 lowered JAK1 and STAT3 phosphorylation and arthritis scores in arthritic rats; no pSTAT readout in dosed people has been published.",
+      "short": "Rat pSTAT3 falls; no human readout",
+      "reason": "No human pSTAT data published"
+     }
+    ]
+   }
+  },
+  {
+   "model_id": "canine-atopic-dermatitis-oclacitinib",
+   "model": "Client-owned dogs with spontaneous atopic dermatitis given oclacitinib",
+   "model_kind": "animal",
+   "model_first_use_year": 2013,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "source_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "model_filed": null,
+      "imported_from": null,
+      "prediction_level": "class",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "drug": "ivarmacitinib",
+      "retrodiction": false,
+      "source_calls_it": null,
+      "comparison_stated": false,
+      "product_in_model": false,
+      "endpoint_role": "primary",
+      "outcome_tested": null,
+      "year": 2013,
+      "status": "untested",
+      "subjects": null,
+      "model_src": null,
+      "model_src_tier": null,
+      "epub_year": null,
+      "print_year": 2013,
+      "registry_date": null,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "population": "Client-owned dogs with chronic atopic dermatitis",
+      "confidence": "medium",
+      "confidence_note": "Abstract read (PMID 24581322). No eczema model dosed with ivarmacitinib was found in PubMed or Europe PMC; its one published disease model is the arthritis rat (Wu 2016). Ivarmacitinib has no FDA review in the source bundle.",
+      "judgement": "Spontaneous canine atopic dermatitis treated with a JAK1-preferential sibling drug is counted as a model of the class, as the draft does for abrocitinib and upadacitinib; the dogs never received ivarmacitinib (product_in_model false). The pairing is mine: no tier 1-3 source was found that sets the dog trial beside the ivarmacitinib trials.",
+      "src": "https://doi.org/10.1111/vde.12088",
+      "srcLabel": "Cosgrove 2013",
+      "quote": "Oclacitinib provided rapid, effective and safe control of AD, with substantial improvement in VAS and CADESI-02 scores.",
+      "note": "Oclacitinib, a JAK1-preferential inhibitor, cut itch and lesion scores against placebo in 299 dogs with atopic dermatitis.",
+      "short": "Dogs with AD respond to oclacitinib"
+     },
+     {
+      "source_tier": 1,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "model_filed": null,
+      "imported_from": null,
+      "prediction_level": "class",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "drug": "ivarmacitinib",
+      "retrodiction": false,
+      "source_calls_it": null,
+      "comparison_stated": false,
+      "product_in_model": false,
+      "endpoint_role": "primary",
+      "outcome_tested": null,
+      "year": 2020,
+      "status": "same",
+      "subjects": "patients",
+      "model_src": "https://doi.org/10.1111/vde.12088",
+      "model_src_tier": 1,
+      "epub_year": 2021,
+      "print_year": 2021,
+      "registry_date": "2023-05-09",
+      "magnitude": "direction_only",
+      "magnitude_basis": "lesion-score response against placebo: CADESI-02 in dogs, IGA clear or almost clear in patients",
+      "population": "105 Chinese adults with moderate-to-severe atopic dermatitis (Phase 2, NCT04162899)",
+      "confidence": "medium",
+      "confidence_note": "Full text read (PMC8351769; online 2021-08-09). Year is the sponsor's top-line press release of 2020-10-26 (Reistone, read on BioSpace), which said the trial met its primary endpoint; registry results were posted 2023-05-09. Phase 3 (NCT04875169) read at abstract level (PMID 40305055); it has no registry results.",
+      "judgement": "Spontaneous canine atopic dermatitis treated with a JAK1-preferential sibling drug is counted as a model of the class, as the draft does for abrocitinib and upadacitinib; the dogs never received ivarmacitinib (product_in_model false). The pairing is mine: no tier 1-3 source was found that sets the dog trial beside the ivarmacitinib trials.",
+      "src": "https://doi.org/10.1007/s40257-021-00627-2",
+      "srcLabel": "Zhao 2021",
+      "quote": "The overall efficacy of SHR0302 at both doses was superior to placebo, with the 8 mg group showing greater efficacy than the 4 mg group.",
+      "note": "Phase 2 met its primary IGA endpoint at 8 and 4 mg (54.3% and 25.7% vs 5.7%), the direction dogs on oclacitinib showed.",
+      "short": "Phase 2 IGA response, as in dogs",
+      "reason": "Patients responded as dogs did",
+      "patient_trials": [
+       {
+        "nct": "NCT04875169",
+        "registry_date": null,
+        "doi": "10.1001/jamadermatol.2025.0982",
+        "quote": "once-daily ivarmacitinib demonstrated significant efficacy and a favorable risk-benefit profile for treating moderate to severe AD in adults and adolescents."
+       }
+      ]
+     }
+    ]
+   }
   }
  ],
  "considered_not_added": [
@@ -126,6 +276,18 @@
   "Mouse models of toxic epidermal necrolysis given abrocitinib or upadacitinib (Nordmann 2024, doi:10.1038/s41586-024-08061-0): another disease.",
   "Rat arthritis and anaemia models with healthy-volunteer data for upadacitinib (Voss, ACR abstract in the check): the same rat system the draft tracks under engagement; page not retrieved here either.",
   "Upadacitinib in a mouse eczema model: no study confirmed. The one search hit, a 2026 PARP14-inhibitor paper (doi:10.1021/acs.jmedchem.6c00004), was not opened, so whether it dosed upadacitinib in mice is unverified.",
-  "Not searched: EMA assessment reports, AdCom documents and the FDA review texts for further model reliance; Firecrawl and WebSearch were not used."
+  "Not searched: EMA assessment reports, AdCom documents and the FDA review texts for further model reliance; Firecrawl and WebSearch were not used.",
+  "Ivarmacitinib, arthritis rat in the efficacy cell: its readouts are joint scores with no counterpart in eczema patients, so the system is scored in engagement only; the eczema trial result sits on the canine track.",
+  "Ivarmacitinib, JAK1-over-JAK2 selectivity as a safety prediction: Zhao 2021 says JAK2 is spared 'to minimize the potential risks of neutropenia and anemia' and reports no clinically significant change in haematology, but cites a review for it; no primary selectivity-assay source for SHR0302 was read, so no track was written.",
+  "Ivarmacitinib ointment (Phase 3, doi:10.1093/bjd/ljaf482, title only): a topical route would be its own track, and no model dosed topically with the drug was found.",
+  "Ivarmacitinib in the mouse acute graft-versus-host model (doi:10.1177/09636897211033778) and rat/human metabolism study (PMID 42612544): another disease, and no efficacy readout, respectively.",
+  "Ivarmacitinib toxicology (dose and safety cells): no public non-clinical review; the Chinese NMPA review and the Drugs first-approval summary (doi:10.1007/s40265-025-02202-z, paywalled) were not read."
+ ],
+ "gaps": [
+  {
+   "lead": "ivarmacitinib (SHR0302)",
+   "outcome": "added",
+   "detail": "rat-adjuvant-arthritis-shr0302 (engagement, untested 2016) and an ivarmacitinib track on canine-atopic-dermatitis-oclacitinib (efficacy, untested 2013, same 2020 on Zhao 2021)"
+  }
  ]
 }

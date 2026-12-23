@@ -39,7 +39,6 @@ asthma-tlr7-agonists,respiratory,asthma,TLR7 agonists,2,2,11,54,same,untested,sa
 atopic-conjunctivitis-nr3c1-agonists,allergy,atopic conjunctivitis,NR3C1 agonists,2,3,5,8,untested,untested,untested,untested
 atopic-eczema-anti-il13-antibodies,other,atopic eczema,anti-IL13 antibodies,2,4,9,23,same,same,untested,same
 atopic-eczema-cma1-inhibitors,other,atopic eczema,CMA1 inhibitors,2,2,9,14,untested,same,untested,untested
-atopic-eczema-jak1-inhibitors,other,atopic eczema,JAK1 inhibitors,2,4,9,21,same,same,untested,same
 atopic-eczema-nr3c1-agonists,other,atopic eczema,NR3C1 agonists,2,2,7,14,untested,same,untested,untested
 atopic-eczema-ptgdr2-antagonists,other,atopic eczema,PTGDR2 antagonists,2,2,6,22,same,contra,same,same
 atrial-fibrillation-cacna1c-kcnh2-scn5a-multichannel-blockers,cardiovascular,atrial fibrillation,CACNA1C/KCNH2/SCN5A (multichannel) blockers,2,3,14,29,untested,same,same,contra
@@ -243,3 +242,15 @@ esophageal-cancer-anti-pdcd1-antibodies,oncology,esophageal cancer,anti-PDCD1 an
 colorectal-cancer-braf-inhibitors,oncology,colorectal cancer,BRAF inhibitors,2,4,11,33,untested,same,contra,retro
 non-small-cell-lung-carcinoma-alk-ros1-met-inhibitors,oncology,non-small cell lung carcinoma,ALK/ROS1/MET inhibitors,2,4,12,39,same,same,untested,same
 non-small-cell-lung-carcinoma-ido1-inhibitors,oncology,non-small cell lung carcinoma,IDO1 inhibitors,2,3,7,24,same,contra,same,same
+atopic-eczema-tacr1-antagonists,other,atopic eczema,TACR1 antagonists,2,3,8,18,,,,
+digestive-system-infectious-disorder-bacterial-beta-lactamase-diazabicyclooctane-inhibitors,infectious_disease,digestive system infectious disorder,bacterial beta-lactamase (diazabicyclooctane) inhibitors,2,4,8,32,,,,
+digestive-system-infectious-disorder-bacterial-pbp-beta-lactam-inhibitors,infectious_disease,digestive system infectious disorder,bacterial PBP (beta-lactam) inhibitors,2,2,10,23,,,,
+eosinophilic-esophagitis-anti-il13-antibodies,allergy,eosinophilic esophagitis,anti-IL13 antibodies,2,3,12,29,,,,
+hepatocellular-carcinoma-anti-igf1r-antibodies,oncology,hepatocellular carcinoma,anti-IGF1R antibodies,2,2,2,9,,,,
+hepatocellular-carcinoma-met-vegfr-multikinase-inhibitors,oncology,hepatocellular carcinoma,MET/VEGFR multikinase inhibitors,2,4,7,36,,,,
+hypertensive-disorder-nr3c2-antagonists,cardiovascular,hypertensive disorder,NR3C2 antagonists,2,3,7,27,,,,
+nevoid-basal-cell-carcinoma-syndrome-smo-antagonists,oncology,nevoid basal cell carcinoma syndrome,SMO antagonists,2,3,8,20,,,,
+primary-biliary-cholangitis-slc10a2-inhibitors,gastroenterology,primary biliary cholangitis,SLC10A2 inhibitors,2,2,14,40,,,,
+reactive-cutaneous-fibrous-lesion-ccn2-antisense-sirna,other,reactive cutaneous fibrous lesion,CCN2 antisense / siRNA,2,2,9,37,,,,
+transplant-rejection-anti-cd40-antibodies,autoimmune,transplant rejection,anti-CD40 antibodies,2,2,11,28,,,,
+venous-thromboembolism-f11-blockers,cardiovascular,venous thromboembolism,F11 blockers,2,2,9,38,,,,

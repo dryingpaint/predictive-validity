@@ -9,7 +9,7 @@ autoimmune,4,MONDO:0005011,Crohn disease,37,,36,4,3,35,Steroid-dependent,1
 autoimmune,5,MONDO:0007915,systemic lupus erythematosus,36,,36,3,2,36,neuropsychiatric,1
 autoimmune,7,MONDO:0010030,Sjogren syndrome,17,,17,1,0,17,,0
 autoimmune,10,MONDO:0011849,psoriatic arthritis,12,,12,1,0,12,,0
-cardiovascular,8,MONDO:0005542,acute coronary syndrome,9,,9,1,0,9,,0
+cardiovascular,9,MONDO:0005542,acute coronary syndrome,9,,9,1,0,9,,0
 endocrine,1,MONDO:0005148,type 2 diabetes mellitus,126,MONDO:0005015,126,3,2,126,obese,2
 endocrine,2,MONDO:0005147,type 1 diabetes mellitus,31,,31,1,0,31,,0
 endocrine,3,MONDO:0005133,endometriosis,13,,13,2,1,13,relapsed,1
@@ -17,12 +17,12 @@ endocrine,4,MONDO:0005152,hypopituitarism,6,,6,1,0,6,,0
 endocrine,5,MONDO:0006964,secondary hyperparathyroidism,6,,6,1,0,6,,0
 endocrine,11,MONDO:0006909,pituitary dwarfism,3,,3,1,0,3,,0
 gastroenterology,1,MONDO:0007027,metabolic dysfunction-associated steatohepatitis,76,MONDO:0013209,76,3,2,76,"non-cirrhotic, fibrotic",1
-gastroenterology,3,MONDO:0005388,primary biliary cholangitis,15,,15,1,0,15,,0
+gastroenterology,3,MONDO:0005388,primary biliary cholangitis,16,,15,1,0,15,,0
 gastroenterology,5,MONDO:0007186,gastroesophageal reflux disease,11,,11,1,0,11,,0
 gastroenterology,10,MONDO:0100187,opioid-induced constipation,5,,5,1,0,5,,0
 gastroenterology,12,MONDO:0001684,exocrine pancreatic insufficiency,4,,4,1,0,4,,0
 hematology,2,MONDO:0010602,hemophilia A,17,,15,6,5,13,severe,5
-hematology,3,MONDO:0010604,hemophilia B,10,,10,2,1,10,inhibitor-positive,2
+hematology,3,MONDO:0010604,hemophilia B,12,,10,2,1,10,inhibitor-positive,2
 hematology,6,MONDO:0100244,paroxysmal nocturnal hemoglobinuria,9,,9,2,1,9,acute,1
 infectious_disease,1,MONDO:0005231,hepatitis C virus infection,70,MONDO:0005354,70,9,8,70,genotype 1,11
 infectious_disease,2,MONDO:0005109,HIV infectious disease,32,,32,1,0,32,,0
@@ -52,7 +52,7 @@ oncology,3,MONDO:0005575,colorectal cancer,99,,98,20,19,69,metastatic,62
 oncology,4,MONDO:0008315,prostate cancer,91,,91,19,18,64,metastatic,33
 oncology,5,MONDO:0018874,acute myeloid leukemia,86,,86,8,7,85,relapsed,34
 oncology,6,MONDO:0009693,plasma cell myeloma,79,,79,8,7,73,relapsed,41
-oncology,7,MONDO:0007256,hepatocellular carcinoma,76,,76,7,6,67,advanced,34
+oncology,7,MONDO:0007256,hepatocellular carcinoma,78,,76,7,6,67,advanced,34
 oncology,8,MONDO:0009831,malignant pancreatic neoplasm,74,,74,8,7,58,metastatic,43
 oncology,9,MONDO:0008170,ovarian cancer,62,MONDO:0005140,62,20,19,53,relapsed,20
 oncology,10,MONDO:0005105,melanoma,61,,61,14,13,53,metastatic,42
@@ -86,7 +86,7 @@ ophthalmology,2,MONDO:0006733,dry eye syndrome,52,,52,2,1,52,meibomian gland dys
 ophthalmology,3,MONDO:0005338,open-angle glaucoma,27,MONDO:0005041,27,3,2,27,Primary open angle,2
 ophthalmology,4,MONDO:0004728,diabetic macular edema,21,,21,2,1,21,center-involved,1
 ophthalmology,5,MONDO:0019200,retinitis pigmentosa,14,,14,3,2,12,X-linked,3
-other,1,MONDO:0004980,atopic eczema,85,,85,1,0,85,,0
+other,1,MONDO:0004980,atopic eczema,87,,85,1,0,85,,0
 other,2,MONDO:0005178,osteoarthritis,65,MONDO:0005416,65,3,2,65,primary,1
 other,5,MONDO:0005016,diabetic kidney disease,26,,26,1,0,26,,0
 other,7,MONDO:0005393,gout,19,,19,2,1,18,acute,2

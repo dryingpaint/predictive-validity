@@ -468,7 +468,7 @@
   "mechanism_key": "NR1H4|agonist",
   "mechanism": "NR1H4 agonists",
   "class_programs": 3,
-  "class_share": 0.2,
+  "class_share": 0.188,
   "modality_groups": [
    "small molecule"
   ],
@@ -1142,7 +1142,7 @@
   "mechanism_key": "KDR (VEGFR)|inhibitor",
   "mechanism": "KDR (VEGFR) blockers",
   "class_programs": 4,
-  "class_share": 0.053,
+  "class_share": 0.051,
   "modality_groups": [
    "antibody",
    "small molecule"
@@ -1164,7 +1164,7 @@
   "mechanism_key": "VEGFR multikinase|inhibitor",
   "mechanism": "VEGFR multikinase inhibitors",
   "class_programs": 4,
-  "class_share": 0.053,
+  "class_share": 0.051,
   "modality_groups": [
    "small molecule"
   ],
@@ -1185,7 +1185,7 @@
   "mechanism_key": "CD274|binder_neutralizer",
   "mechanism": "anti-CD274 antibodies",
   "class_programs": 3,
-  "class_share": 0.039,
+  "class_share": 0.038,
   "modality_groups": [
    "antibody"
   ],
@@ -1205,7 +1205,7 @@
   "mechanism_key": "PDCD1|binder_neutralizer",
   "mechanism": "anti-PDCD1 antibodies",
   "class_programs": 5,
-  "class_share": 0.066,
+  "class_share": 0.064,
   "modality_groups": [
    "antibody"
   ],
@@ -1604,7 +1604,7 @@
   "mechanism_key": "IL33|binder_neutralizer",
   "mechanism": "anti-IL33 antibodies",
   "class_programs": 4,
-  "class_share": 0.047,
+  "class_share": 0.046,
   "modality_groups": [
    "antibody"
   ],
@@ -2042,7 +2042,7 @@
   "mechanism_key": "PDE4|inhibitor",
   "mechanism": "PDE4 inhibitors",
   "class_programs": 5,
-  "class_share": 0.059,
+  "class_share": 0.057,
   "modality_groups": [
    "small molecule"
   ],
@@ -2524,7 +2524,7 @@
   "mechanism_key": "F9|replacement",
   "mechanism": "F9 replacement / gene therapy",
   "class_programs": 7,
-  "class_share": 0.7,
+  "class_share": 0.583,
   "modality_groups": [
    "gene therapy",
    "protein"
@@ -3746,7 +3746,7 @@
   "mechanism_key": "GPC3|depleter",
   "mechanism": "GPC3-directed depleters",
   "class_programs": 3,
-  "class_share": 0.039,
+  "class_share": 0.038,
   "modality_groups": [
    "ADC",
    "antibody",
@@ -4688,5 +4688,45 @@
   ],
   "furthest_phase": 3,
   "order": 253
+ },
+ {
+  "slug": "atopic-eczema-jak1-inhibitors",
+  "area": "other",
+  "disease": "atopic eczema",
+  "mondo_id": "MONDO:0004980",
+  "mechanism_key": "JAK1|inhibitor",
+  "mechanism": "JAK1 inhibitors",
+  "class_programs": 3,
+  "class_share": 0.034,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "abrocitinib",
+   "ivarmacitinib",
+   "upadacitinib"
+  ],
+  "furthest_phase": 4,
+  "order": 254
+ },
+ {
+  "slug": "hemophilia-b-anti-tfpi-antibodies",
+  "area": "hematology",
+  "disease": "hemophilia B",
+  "mondo_id": "MONDO:0010604",
+  "mechanism_key": "TFPI|binder_neutralizer",
+  "mechanism": "anti-TFPI antibodies",
+  "class_programs": 3,
+  "class_share": 0.25,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "befovacimab",
+   "concizumab",
+   "marstacimab"
+  ],
+  "furthest_phase": 4,
+  "order": 255
  }
 ]

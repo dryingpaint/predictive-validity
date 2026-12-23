@@ -1,0 +1,342 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/transplant-rejection-anti-cd40-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6: year is the earliest public date (congress abstract counts); a track opens at its own drug's first use in the model",
+   "note": "Okimura abstract and full text read; quote verbatim. Ma 2014 ref 23 cites the monkey PK/PD (occupancy) data as an ATC 2011 abstract (AJT 2011;11 Suppl 2:348), so opener is 2011. Abstract itself not opened.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: can a congress abstract known only from a later paper's reference list (ATC 2011, cited by Ma 2014; unreadable, publisher 403) move a first-public date? Rule 6 does not say; opener kept at 2014."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2013,
+   "rule": "Retrodiction rule: only a model first public AFTER the patient result is retro; a prospective model that agreed is same",
+   "note": "Goldwater quote verbatim (abstract). Monkey occupancy was public at ATC 2011 (cited by Ma 2014), before human occupancy (epub 28 Jan 2013): prospective, so same at 2013, not retro. Earlier non-member anti-CD40 human occupancy not checked.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: same as engagement 1. If the uncited-content ATC 2011 abstract counts, monkey occupancy predates Goldwater (Jan 2013) and this is same at 2013; unread, so drafter's retro 2014 kept. Registry id NCT01565681 added."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2015,
+   "rule": "Evidence rule 6: year is the earliest public date (congress abstract counts); a track opens at its own drug's first use in the model",
+   "note": "Ristov quote verbatim (abstract). CFZ533 monkey germinal-centre and TDAR data were public at ATC 2015 (abstract 4, 3 May; abstract 307 cites non-clinical TDAR), a year before abstract 417.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 (earliest public date; track opens at own drug's first use): ATC 2015 abstracts 4 and 307, both read, show CFZ533 monkey germinal-centre and TDAR data public in May 2015. Year 2015 applied."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2015,
+   "rule": "Evidence rule 6: year is the earliest public date (congress abstract counts); a track opens at its own drug's first use in the model",
+   "note": "Espié quote verbatim (abstract). Volunteer occupancy and KLH suppression first public at ATC 2015 abstract 307 (4 May 2015), not 2016. Retro stands on the any-drug rule (bleselumab human occupancy Jan 2013).",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: ATC 2015 abstract 307 (read) reports volunteer CD40 occupancy and KLH suppression, 4 May 2015. Year 2015 applied; retro stands on the any-drug retrodiction rule (Goldwater 2013). NCT02089087 added."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6: year is the earliest public date (congress abstract counts); a track opens at its own drug's first use in the model",
+   "note": "Ma full text read; quote verbatim; Okimura 100 mg/kg statement verified. Year may be 2011: Ma 2014 cites its own ATC 2011 PK/PD abstract, which I could not open to see whether it states the saturation target.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: as engagement 1. The ATC 2011 PK/PD abstract could not be opened, so whether it stated the saturation target is unknown; a citation alone is not shown to move the date. Opener kept at 2014."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2013,
+   "rule": "Retrodiction rule: only a model first public AFTER the patient result is retro; a prospective model that agreed is same",
+   "note": "Vincenti quote verbatim; ATC 2013 abstract 181 confirms occupancy. If the ATC 2011 monkey abstract stated the saturation target, this is same at 2013, not retro. Okimura's margin (2014) post-dates patient tolerability either way.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: as engagement 1. Same at 2013 would need the unread ATC 2011 abstract to state the saturation target; not verifiable, so the drafter's retro at 2014 is kept."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ristov quote verbatim (abstract; full text paywalled). The 38 µg/mL steady-state target and 40-fold ratio verified in ATC 2016 abstract 417 (14 June 2016)."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT02217410 record opened: quote is the PK outcome description; day 84 mean 247, later means 147-160 µg/mL through day 280; part 2 dosed 10 mg/kg IV. Above the monkey target. No publication found in Europe PMC."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Imai abstract read; quote and survival days (84-379 vs 5-7) verbatim. DOI resolves to Transplantation Oct 2007."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Harland quote verbatim (abstract). ATC 2015 abstract 517 (5 May 2015) gives BPAR 6.3/37.0/9.1%. Song 2014 full text read: both combinations prolonged survival. Same+partial fits the one-of-two-comparisons rule; contra is arguable.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: one primary endpoint, two comparisons; noninferior only with tacrolimus, CNI-free arm failed (37% vs 6%). The co-primary rule follows the authors' call, but is a failed model-supported regimen same with partial, or contra? Drafter's same kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cordoba quote verbatim (abstract). ATC 2015 abstract 4 dated 3 May 2015, two days before bleselumab abstract 517; not a retrodiction. Monkey route not stated in abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry record opened: quote is the analysis comment; tBPAR 7/33 vs 3/18 at month 12, posterior probability 0.8821; results posted 2018-12-21. ATC 2018 abstract 400 (5 June 2018) verified. Success bar absent from record."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Cordoba opener as entry 3, for the IV-load-then-SC track. Quote verbatim (abstract)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT03663335 opened: quote in the detailed description; 60.6/38.6/22.0% with differences 15.80/5.61 as drafted. 2021 date (XOMA 8-K, Novartis 3 Sep 2021) seen through search summary only. Liver quote and date verified."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Imai quote verbatim (abstract); B cells fell to one third. Aoyagi 2009 sentence in confidence_note verbatim (abstract)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Vincenti full text read: quote verbatim, and 'B cell depletion did not occur in patients' found. ATC 2015 abstract 517 states no thromboembolic events and more viral infections. ATC 2013 abstract 181 is silent on thromboembolism, so 2015 holds.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is the B-cell fall seen in every transplanted monkey and absent in patients a predicted harm that never appeared (contra, opposite), or pharmacodynamics outside the safety score? Drafter's same (partial) on thromboembolism kept."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cordoba quote verbatim (abstract). Registry tables verified: X2201 PE and DVT 1/7 each in part 1, 0/34 CNI-free; CIRRUS I on-treatment PE 5/217 vs 1/73. No written conclusion in an admissible source; unsettled stands."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ulrich 2018 abstract (PMID 30099540) re-opened: quote verbatim; Crossref online 7 Aug 2018. Opener untested stands. Full text paywalled; any earlier public showing of the GLP study not found.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Espié quote verbatim (abstract). ATC 2015 abstract 307 re-opened: 'All doses of CFZ533 and KLH were well tolerated', so iscalimab's own human tolerability predates Ulrich 2018: retro at 2018 holds. ATC 2018 abstract 400 not re-opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Flandre 2022 abstract (PMID 35730205) re-opened: quote verbatim; epub 22 Jun 2022 (Crossref). Opener untested stands. Full text paywalled; earlier public date of the study unknown.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Espié quote verbatim (abstract); human tolerability public from ATC 2015 abstract 307 (re-opened), seven years before the rhesus paper: retro at 2022 holds under the dose retrodiction rule.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Oura 2012 abstract re-opened: quote verbatim; epub 15 Mar 2012. ClinicalTrials.gov lists six bleselumab/ASKP1240 studies (kidney, FSGS, psoriasis, healthy), none in liver: untested, not_measured stands. Earlier congress showing not checked.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Oura quote verbatim (abstract). Proxy opener for iscalimab with product_in_model false is allowed; 2012 is the system's first use, before CFZ533 was public (see rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2022,
+   "rule": "Evidence rule 6: year is the earliest public date (sponsor press release counts); src stays the higher-tier registry record, earlier source named in confidence_note",
+   "note": "NCT03781414 re-opened: quote is whyStopped verbatim; 8/48, 12/48, 3/32 match. Contra stands. Novartis Q3 2022 report (25 Oct 2022) already lists liver transplantation as discontinued, 'Less favorable benefit/risk profile compared to tacrolimus': year 2022, not 2024.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6 (sponsor release counts; src stays the higher-tier registry record): Novartis Q3 2022 interim financial report, read, lists liver transplantation as discontinued for less favorable benefit/risk than tacrolimus. Year 2022 applied; contra stands."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Oura 2012 abstract re-opened: quote verbatim. Opener untested at 2012 stands; first transplant-patient safety statement is ATC 2015.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Vincenti 2020 full text re-opened (PMC6972670): quote verbatim in Discussion. ATC 2015 abstract 517 re-opened: 'No subjects experienced thromboembolic events', so 2015 holds. Model side abstract-level. Same on the named harm, as safety 2.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ulrich quote verbatim (abstract). Registry tables re-opened: CIRRUS I serious CMV 16/108, 11/109 vs 0/73, PE 2/108, 3/109 vs 1/73; CONTRAIL I deaths 1 and 4 (3 on-treatment, 1 after) vs 0. No written safety conclusion; unsettled stands (see rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Flandre quote verbatim (abstract), which also reports adenovirus and Cryptosporidium infections on drug. Patient side only in registry tables (CIRRUS I results posted 2026-03-23) and case reports; unsettled stands (see rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Earlier public date, iscalimab engagement: ATC 2015 abstract 307 (Slade et al., 4 May 2015), healthy-volunteer CD40 occupancy for 28 days and KLH response suppression. https://atcmeetingabstracts.com/abstract/cfz533-assessment-of-immunomodulatory-activity-following-single-doses-of-a-novel-anti-cd40-mab-in-healthy-volunteers/",
+  "Earlier public date, bleselumab monkey data: ATC 2011 abstracts cited by Ma 2014 (refs 22-23): Ma et al., PK/PD in normal and transplanted cynomolgus monkeys, Am J Transplant 2011;11(Suppl 2):348; Song et al., mono- and combination therapy renal allograft survival, Am J Transplant 2011;11(Suppl 2):438. Seen as citations only.",
+  "Safety model with no track: 26-week cynomolgus toxicology of CFZ533 (Ulrich 2018, Toxicol Sci, https://doi.org/10.1093/toxsci/kfy196); the draft names it only in a judgement. Not read.",
+  "Safety model with no track: rhesus transplant study of CFZ533 reporting opportunistic infections (Flandre 2022, Toxicol Pathol, https://doi.org/10.1177/01926233221100168). Title only; infections are the harm the registry tables and the uncited case reports concern.",
+  "Liver transplant: CONTRAIL I (NCT03781414, results posted 2024-07-03; composite failure 8/48 and 12/48 vs 3/32; 'terminated following less favorable efficacy') sits only in patient_trials. A cynomolgus liver allograft model exists for bleselumab (Oura 2012, https://doi.org/10.1111/j.1600-6143.2012.04014.x), none read for iscalimab.",
+  "Registry ids left null: the Espié first-in-human trial is probably NCT02089087 (first posted 2014-03-17); NCT01565681 (posted 2012-03-29) is a single-dose ASKP1240 healthy-subject study that may or may not be Goldwater's. Neither matched to the papers.",
+  "Earlier public date, CONTRAIL I: Novartis Q3 2022 financial results (ad hoc announcement, Basel, 25 Oct 2022) pipeline table: 'CFZ533 (iscalimab) Liver transplantation ... Less favorable benefit/risk profile compared to tacrolimus. Program will be discontinued'. https://www.novartis.com/sites/novartis_com/files/q3-2022-media-release-en.pdf . Sets efficacy 9 (cyno-liver-allograft, iscalimab) at 2022."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does a congress abstract known only from a later paper's reference list (Ma 2014 refs 22-23, ATC 2011) move a model's first public date, and so turn bleselumab engagement and dose from retro (2014) to same (2013)?",
+  "Engagement retrodiction counts any drug of the same target and action: does human CD40 occupancy from non-member anti-CD40 antibodies in other diseases (for example lucatumumab in oncology) public before 2011 make the bleselumab monkey occupancy data a retrodiction anyway?",
+  "Bleselumab efficacy: one primary endpoint, two comparisons, noninferior only with tacrolimus; the CNI-free regimen the monkeys supported failed (37% vs 6%). Same with partial, or contra?",
+  "Bleselumab safety: every transplanted monkey lost B cells (Imai 2007, Aoyagi 2009) and patients did not (Vincenti 2020). Is that a predicted harm that never appeared (contra, opposite) or a pharmacodynamic finding outside the safety score?",
+  "The route rule leaves iscalimab's IV track ending same (51 patients) while the same CNI-free regimen failed in CIRRUS I on the IV-load-then-SC track. Is an IV loading dose followed by SC maintenance a different route from IV for track purposes?",
+  "Iscalimab safety: ATC 2018 abstract 400 says 'no infusion related nor thromboembolic events' in the tile's own patients, and the registry shows 0/34. Can a registry count with a congress-abstract sentence score same, or does the absence of a tier 1-5 sentence keep it untested?",
+  "Proxy opener year: iscalimab's proxy track on the cynomolgus liver allograft (run only with ASKP1240) opens at 2012, the system's first use, before CFZ533 was public (first paper 2015). Does a proxy track open at the system's first use or at the proxied drug's first public appearance?",
+  "Iscalimab safety on the two toxicology tracks: the monkeys were 'well tolerated' (rhesus with opportunistic infections read as background) and the CIRRUS I registry table shows serious CMV infection 16/108 and 11/109 vs 0/73 on tacrolimus. Can tier-3 registry counts with no written conclusion score a safety track (contra on tolerability, or same on infection for the rhesus study), or does it stay untested (unsettled)?"
+ ],
+ "lint_after_models": [],
+ "adjudication": {
+  "checked_by": "adjudicator",
+  "missing_decisions": [
+   "ATC 2015 abstract 307: read; applied as the 2015 year of engagement 4 (and, with abstract 4, engagement 3). No new entry: it re-dates an existing one.",
+   "ATC 2011 bleselumab monkey abstracts: not readable (Wiley and Elsevier 403; not on atcmeetingabstracts.com, Europe PMC or Crossref as items). No entry appended, no year moved; rule question recorded.",
+   "Ulrich 2018 and Flandre 2022: tracks cyno-chronic-tox-cfz533 and rhesus-tox-cfz533 exist (dose 5-8, safety 6-7). Nothing further owed.",
+   "Liver trial NCT03781414: scored as efficacy 9 on cyno-liver-allograft. Nothing further owed.",
+   "Registry ids: NCT02089087 set on engagement 4 (the record lists Espié 2020 as its publication; first posted 2014-03-17). NCT01565681 set on engagement 2 (matched to Goldwater on design and size, no linked publication; first posted 2012-03-29).",
+   "Novartis Q3 2022: read in the condensed interim financial report issued with the 25 Oct 2022 results (the line is not in the media-release text); applied as the 2022 year of efficacy 9."
+  ],
+  "rule_question_rulings": [
+   "Non-member human CD40 occupancy before 2011: the retrodiction rule counts any drug, but no source read shows it (Kasran 2005 ch5D12 abstract reports no occupancy); not applied.",
+   "IV load then SC maintenance: coded mixed, an allowed route value, so it is its own track under the one-track-per-route rule.",
+   "Registry adverse-event counts with a congress sentence: rule 3 needs a quotable sentence from a tier 1-5 source; iscalimab safety stays untested (unsettled).",
+   "Proxy opener year: rule 6 opens each cell at model_first_use_year, proxy allowed; the 2012 proxy opener stands."
+  ]
+ }
+}

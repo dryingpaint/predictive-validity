@@ -2,7 +2,7 @@
 
 ## Engagement held, by class outcome
 
-Engagement headline matched in 64 of 118 approved classes and 53 of 99 never-approved classes (Fisher p = 1.00). Among the 117 tiles with engagement held, efficacy was contradicted in 21 of 53 never-approved and 5 of 64 approved classes.
+Engagement headline matched in 65 of 120 approved classes and 53 of 99 never-approved classes (Fisher p = 1.00). Among the 118 tiles with engagement held, efficacy was contradicted in 21 of 53 never-approved and 5 of 65 approved classes.
 
 ## Efficacy contradicted among tiles with engagement held, by readout tier (Wilson 95 %)
 
@@ -10,24 +10,24 @@ Engagement headline matched in 64 of 118 approved classes and 53 of 99 never-app
 |---|---|---|---|
 | Direct (occupancy, free target) | 9/32 | 0.28 | 0.16-0.45 |
 | Proximal (the target's product) | 7/43 | 0.16 | 0.08-0.30 |
-| Downstream biomarker | 8/40 | 0.20 | 0.10-0.35 |
+| Downstream biomarker | 8/41 | 0.20 | 0.10-0.34 |
 
-Chi-square tier x contradicted p = 0.45; direct vs the rest, Fisher p = 0.45. The tier is the headline engagement track's. With the best tier among a tile's matched engagement tracks instead:
+Chi-square tier x contradicted p = 0.44; direct vs the rest, Fisher p = 0.33. The tier is the headline engagement track's. With the best tier among a tile's matched engagement tracks instead:
 
-- Direct (occupancy, free target): 10/37 = 0.27 (0.15-0.43)
+- Direct (occupancy, free target): 10/38 = 0.26 (0.15-0.42)
 - Proximal (the target's product): 7/40 = 0.17 (0.09-0.32)
 - Downstream biomarker: 8/38 = 0.21 (0.11-0.36)
-- chi-square p = 0.59
+- chi-square p = 0.64
 
-Direct-tier tiles outside neurology and psychiatry: 8 of 30 contradicted; non-direct outside: 15 of 76.
+Direct-tier tiles outside neurology and psychiatry: 8 of 30 contradicted; non-direct outside: 15 of 77.
 
 ## Sensitivity: the drafters' statuses instead of the adjudicated ones
 
-Engagement held in 136 tiles (adjudicated: 117); efficacy contradicted among them in 25 (adjudicated: 26). Compared safety contradictions: 142 (adjudicated: 142), 138 in common.
+Engagement held in 137 tiles (adjudicated: 118); efficacy contradicted among them in 25 (adjudicated: 26). Compared safety contradictions: 144 (adjudicated: 144), 140 in common.
 
 ## Safety packages that serve more than one tile
 
-156 typed contradictions on 129 model systems; systems in more than one tile: `cyno-monkey-ro` (2 tiles); `cyno-repeat-dose-tox` (4 tiles); `cynomolgus-toxicology` (2 tiles); `ganetespib-mouse-tox` (2 tiles); `pamiparib-mda-mb-436-xenograft` (2 tiles); `ramucirumab-cyno-repeat-dose-tox` (2 tiles); `rat-dog-glp-tox` (2 tiles); `rat-dog-toxicology` (2 tiles); `rat-monkey-toxicology` (2 tiles); `toripalimab-cynomolgus-repeat-dose-tox` (3 tiles). Harm rows: 194 by track, 170 unique (system, harm, type); the figure counts the unique rows.
+158 typed contradictions on 131 model systems; systems in more than one tile: `cyno-monkey-ro` (2 tiles); `cyno-repeat-dose-tox` (4 tiles); `cynomolgus-toxicology` (2 tiles); `ganetespib-mouse-tox` (2 tiles); `pamiparib-mda-mb-436-xenograft` (2 tiles); `ramucirumab-cyno-repeat-dose-tox` (2 tiles); `rat-dog-glp-tox` (2 tiles); `rat-dog-toxicology` (2 tiles); `rat-monkey-toxicology` (2 tiles); `toripalimab-cynomolgus-repeat-dose-tox` (3 tiles). Harm rows: 196 by track, 172 unique (system, harm, type); the figure counts the unique rows.
 
 ## Second, blind coder on the safety typing
 

@@ -216,3 +216,5 @@ urinary-bladder-cancer-anti-pdcd1-antibodies,oncology,3.0,retro,same,same,untest
 waldenstrom-macroglobulinemia-btk-inhibitors,oncology,3.0,untested,same,retro,untested,False,direct,pkpd_occupancy_animal
 myelofibrosis-smo-antagonists,oncology,2.0,untested,contra,same,retro,False,downstream,target_knockout
 non-small-cell-lung-carcinoma-tubulin-inhibitors,oncology,3.0,contra,same,same,same,False,downstream,pkpd_occupancy_animal
+atopic-eczema-jak1-inhibitors,other,4.0,same,same,untested,same,True,proximal,inflammatory_disease_model
+hemophilia-b-anti-tfpi-antibodies,hematology,4.0,same,same,same,contra,True,downstream,tox_repeat_dose

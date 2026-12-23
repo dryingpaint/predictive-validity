@@ -24,10 +24,10 @@ allergy,MONDO:0044212,chronic idiopathic urticaria,3,BTK|inhibitor,BTK inhibitor
 allergy,MONDO:0044212,chronic idiopathic urticaria,3,CD200R1|agonist,CD200R1 agonists,1,0.333,antibody,,2.0,0.0,ucenprubart,False
 allergy,MONDO:0044212,chronic idiopathic urticaria,3,IGHE|binder_neutralizer,anti-IGHE antibodies,1,0.333,antibody,,3.0,0.0,ligelizumab,False
 allergy,MONDO:0850230,chronic urticaria,1,SIGLEC8|depleter,SIGLEC8-directed depleters,1,1.0,antibody,,2.0,0.0,lirentelimab,False
-allergy,MONDO:0005361,eosinophilic esophagitis,5,NR3C1|agonist,NR3C1 agonists,1,0.2,small molecule,,2.0,0.0,EUR-1100,False
-allergy,MONDO:0005361,eosinophilic esophagitis,5,PTGDR2|antagonist,PTGDR2 antagonists,1,0.2,small molecule,selective,2.0,0.0,timapiprant,False
-allergy,MONDO:0005361,eosinophilic esophagitis,5,IL13|binder_neutralizer,anti-IL13 antibodies,1,0.2,antibody,selective,3.0,0.0,cendakimab,False
-allergy,MONDO:0005361,eosinophilic esophagitis,5,IL4R|binder_neutralizer,anti-IL4R antibodies,1,0.2,antibody,,4.0,0.0,dupilumab,False
+allergy,MONDO:0005361,eosinophilic esophagitis,6,IL13|binder_neutralizer,anti-IL13 antibodies,2,0.333,antibody,selective,3.0,0.0,cendakimab; dectrekumab,False
+allergy,MONDO:0005361,eosinophilic esophagitis,6,NR3C1|agonist,NR3C1 agonists,1,0.167,small molecule,,2.0,0.0,EUR-1100,False
+allergy,MONDO:0005361,eosinophilic esophagitis,6,PTGDR2|antagonist,PTGDR2 antagonists,1,0.167,small molecule,selective,2.0,0.0,timapiprant,False
+allergy,MONDO:0005361,eosinophilic esophagitis,6,IL4R|binder_neutralizer,anti-IL4R antibodies,1,0.167,antibody,,4.0,0.0,dupilumab,False
 allergy,MONDO:0016129,eosinophilic gastroenteritis,1,SIGLEC8|depleter,SIGLEC8-directed depleters,1,1.0,antibody,,3.0,0.0,lirentelimab,False
 allergy,MONDO:0700226,food allergy,4,IL33|binder_neutralizer,anti-IL33 antibodies,1,0.25,antibody,selective,2.0,0.33,etokimab,False
 allergy,MONDO:0019623,hereditary angioedema,4,KLKB1|inhibitor,KLKB1 inhibitors,3,0.75,small molecule,selective,4.0,0.0,avoralstat; berotralstat; sebetralstat,True
@@ -201,7 +201,7 @@ autoimmune,MONDO:0005083,psoriasis,83,SELPLG|depleter,SELPLG-directed depleters,
 autoimmune,MONDO:0005083,psoriasis,83,STAT3|inhibitor,STAT3 inhibitors,1,0.012,small molecule,,2.0,0.14,mol-4239,False
 autoimmune,MONDO:0005083,psoriasis,83,TLR7;TLR8;TLR9|antagonist,TLR7;TLR8;TLR9 antagonists,1,0.012,oligo,,2.0,0.14,bazlitoran,False
 autoimmune,MONDO:0005083,psoriasis,83,TYK2/JAK1|inhibitor,TYK2/JAK1 inhibitors,1,0.012,small molecule,dual,2.0,0.14,brepocitinib,False
-autoimmune,MONDO:0005083,psoriasis,83,CD40|binder_neutralizer,anti-CD40 antibodies,1,0.012,antibody,,2.0,0.14,bleselumab,False
+autoimmune,MONDO:0005083,psoriasis,83,CD40|binder_neutralizer,anti-CD40 antibodies,1,0.012,antibody,selective,2.0,0.14,bleselumab,False
 autoimmune,MONDO:0005083,psoriasis,83,CSF2|binder_neutralizer,anti-CSF2 antibodies,1,0.012,antibody,selective,2.0,0.14,namilumab,False
 autoimmune,MONDO:0005083,psoriasis,83,IL12B|binder_neutralizer,anti-IL12B antibodies,1,0.012,antibody,,3.0,0.14,ebdarokimab,False
 autoimmune,MONDO:0005083,psoriasis,83,IL17A/IL17F|binder_neutralizer,anti-IL17A/IL17F antibodies,1,0.012,antibody,dual,2.0,0.14,sonelokimab,False
@@ -337,10 +337,10 @@ autoimmune,MONDO:0005100,systemic sclerosis,12,TBXA2R|antagonist,TBXA2R antagoni
 autoimmune,MONDO:0005100,systemic sclerosis,12,IL4/IL13|binder_neutralizer,anti-IL4/IL13 antibodies,1,0.083,antibody,dual,2.0,0.1,romilkimab,False
 autoimmune,MONDO:0005100,systemic sclerosis,12,OSM|binder_neutralizer,anti-OSM antibodies,1,0.083,antibody,,2.0,0.1,gsk-2330811,False
 autoimmune,MONDO:0008538,temporal arteritis,2,CSF2RA|binder_neutralizer,anti-CSF2RA antibodies,1,0.5,antibody,,2.0,0.0,mavrilimumab,False
-autoimmune,MONDO:1010185,transplant rejection,8,CD40LG|antagonist,CD40LG antagonists,1,0.125,protein,,2.0,0.0,dazodalibep,False
-autoimmune,MONDO:1010185,transplant rejection,8,IGHG1|degrader,IGHG1 degrader,1,0.125,protein,,2.0,0.0,imlifidase,False
-autoimmune,MONDO:1010185,transplant rejection,8,TRAC|inhibitor,TRAC inhibitors,1,0.125,antibody,,2.0,0.0,tol-101,False
-autoimmune,MONDO:1010185,transplant rejection,8,CD40|binder_neutralizer,anti-CD40 antibodies,1,0.125,antibody,selective,2.0,0.0,iscalimab,False
+autoimmune,MONDO:1010185,transplant rejection,9,CD40|binder_neutralizer,anti-CD40 antibodies,2,0.222,antibody,selective,2.0,0.0,bleselumab; iscalimab,False
+autoimmune,MONDO:1010185,transplant rejection,9,CD40LG|antagonist,CD40LG antagonists,1,0.111,protein,,2.0,0.0,dazodalibep,False
+autoimmune,MONDO:1010185,transplant rejection,9,IGHG1|degrader,IGHG1 degrader,1,0.111,protein,,2.0,0.0,imlifidase,False
+autoimmune,MONDO:1010185,transplant rejection,9,TRAC|inhibitor,TRAC inhibitors,1,0.111,antibody,,2.0,0.0,tol-101,False
 autoimmune,MONDO:0005101,ulcerative colitis,70,S1PR1|agonist,S1PR1 agonists,4,0.057,small molecule,selective,4.0,0.12,CBP-307; etrasimod; mocravimod; ozanimod,True
 autoimmune,MONDO:0005101,ulcerative colitis,70,ITGA4;ITGB7|antagonist,ITGA4;ITGB7 blockers,2,0.029,antibody;peptide,selective,2.0,0.12,PTG-100; abrilumab,False
 autoimmune,MONDO:0005101,ulcerative colitis,70,JAK (pan)|inhibitor,JAK (pan) inhibitors,2,0.029,small molecule,pan,4.0,0.12,peficitinib; tofacitinib,False
@@ -470,19 +470,19 @@ cardiovascular,MONDO:0005252,heart failure,24,TRPV4|blocker,TRPV4 blockers,1,0.0
 cardiovascular,MONDO:0005252,heart failure,24,VEGFA|gene_expression_increase,VEGFA gene therapy,1,0.042,other,,2.0,0.26,AZD8601,False
 cardiovascular,MONDO:0005252,heart failure,24,VIPR1;VIPR2|agonist,VIPR1;VIPR2 agonists,1,0.042,protein,,2.0,0.26,pemziviptadil,False
 cardiovascular,MONDO:0005252,heart failure,24,cardiolipin|other,cardiolipin,1,0.042,peptide,selective,2.0,0.26,elamipretide,False
-cardiovascular,MONDO:0005044,hypertensive disorder,19,ACLY|inhibitor,ACLY inhibitors,1,0.053,small molecule,,3.0,0.19,bempedoic acid,False
-cardiovascular,MONDO:0005044,hypertensive disorder,19,AGT|gene_expression_reduction,AGT antisense / siRNA,1,0.053,oligo,,2.0,0.19,evazarsen,False
-cardiovascular,MONDO:0005044,hypertensive disorder,19,AGTR1|antagonist,AGTR1 antagonists,1,0.053,small molecule,selective,3.0,0.19,fimasartan,False
-cardiovascular,MONDO:0005044,hypertensive disorder,19,CACNA1C|blocker,CACNA1C blockers,1,0.053,small molecule,,3.0,0.19,lercanidipine,False
-cardiovascular,MONDO:0005044,hypertensive disorder,19,CHRN (pan)|antagonist,CHRN (pan) antagonists,1,0.053,small molecule,pan,2.0,0.19,dexmecamylamine,False
-cardiovascular,MONDO:0005044,hypertensive disorder,19,CYP11B1;CYP11B2|inhibitor,CYP11B1;CYP11B2 inhibitors,1,0.053,small molecule,,2.0,0.19,osilodrostat,False
-cardiovascular,MONDO:0005044,hypertensive disorder,19,EDNRA;EDNRB|antagonist,EDNRA;EDNRB antagonists,1,0.053,small molecule,,4.0,0.19,aprocitentan,False
-cardiovascular,MONDO:0005044,hypertensive disorder,19,ENPEP|inhibitor,ENPEP inhibitors,1,0.053,small molecule,,3.0,0.19,firibastat,False
-cardiovascular,MONDO:0005044,hypertensive disorder,19,HSD11B1|inhibitor,HSD11B1 inhibitors,1,0.053,small molecule,selective,2.0,0.19,bms-823778,False
-cardiovascular,MONDO:0005044,hypertensive disorder,19,NPR1|agonist,NPR1 agonists,1,0.053,peptide,,2.0,0.19,pl-3994,False
-cardiovascular,MONDO:0005044,hypertensive disorder,19,NR3C2|antagonist,NR3C2 antagonists,1,0.053,small molecule,selective,3.0,0.19,esaxerenone,False
-cardiovascular,MONDO:0005044,hypertensive disorder,19,OPRL1|partial_agonist,OPRL1 partial_agonist,1,0.053,peptide,,2.0,0.19,ser-100,False
-cardiovascular,MONDO:0005044,hypertensive disorder,19,REN|inhibitor,REN inhibitors,1,0.053,small molecule,,3.0,0.19,sitokiren,False
+cardiovascular,MONDO:0005044,hypertensive disorder,20,NR3C2|antagonist,NR3C2 antagonists,2,0.1,small molecule,selective,3.0,0.18,esaxerenone; ocedurenone,False
+cardiovascular,MONDO:0005044,hypertensive disorder,20,ACLY|inhibitor,ACLY inhibitors,1,0.05,small molecule,,3.0,0.18,bempedoic acid,False
+cardiovascular,MONDO:0005044,hypertensive disorder,20,AGT|gene_expression_reduction,AGT antisense / siRNA,1,0.05,oligo,,2.0,0.18,evazarsen,False
+cardiovascular,MONDO:0005044,hypertensive disorder,20,AGTR1|antagonist,AGTR1 antagonists,1,0.05,small molecule,selective,3.0,0.18,fimasartan,False
+cardiovascular,MONDO:0005044,hypertensive disorder,20,CACNA1C|blocker,CACNA1C blockers,1,0.05,small molecule,,3.0,0.18,lercanidipine,False
+cardiovascular,MONDO:0005044,hypertensive disorder,20,CHRN (pan)|antagonist,CHRN (pan) antagonists,1,0.05,small molecule,pan,2.0,0.18,dexmecamylamine,False
+cardiovascular,MONDO:0005044,hypertensive disorder,20,CYP11B1;CYP11B2|inhibitor,CYP11B1;CYP11B2 inhibitors,1,0.05,small molecule,,2.0,0.18,osilodrostat,False
+cardiovascular,MONDO:0005044,hypertensive disorder,20,EDNRA;EDNRB|antagonist,EDNRA;EDNRB antagonists,1,0.05,small molecule,,4.0,0.18,aprocitentan,False
+cardiovascular,MONDO:0005044,hypertensive disorder,20,ENPEP|inhibitor,ENPEP inhibitors,1,0.05,small molecule,,3.0,0.18,firibastat,False
+cardiovascular,MONDO:0005044,hypertensive disorder,20,HSD11B1|inhibitor,HSD11B1 inhibitors,1,0.05,small molecule,selective,2.0,0.18,bms-823778,False
+cardiovascular,MONDO:0005044,hypertensive disorder,20,NPR1|agonist,NPR1 agonists,1,0.05,peptide,,2.0,0.18,pl-3994,False
+cardiovascular,MONDO:0005044,hypertensive disorder,20,OPRL1|partial_agonist,OPRL1 partial_agonist,1,0.05,peptide,,2.0,0.18,ser-100,False
+cardiovascular,MONDO:0005044,hypertensive disorder,20,REN|inhibitor,REN inhibitors,1,0.05,small molecule,,3.0,0.18,sitokiren,False
 cardiovascular,MONDO:0005045,hypertrophic cardiomyopathy,2,CPT1B|inhibitor,CPT1B inhibitors,1,0.5,small molecule,,2.0,0.0,perhexiline,False
 cardiovascular,MONDO:0005045,hypertrophic cardiomyopathy,2,MYH7|inhibitor,MYH7 inhibitors,1,0.5,small molecule,,4.0,0.0,mavacamten,False
 cardiovascular,MONDO:0005295,intermittent vascular claudication,3,PDE3A;PDE3B|inhibitor,PDE3A;PDE3B inhibitors,1,0.333,small molecule,,2.0,0.67,k-134,False
@@ -513,13 +513,13 @@ cardiovascular,MONDO:0000831,thrombotic disease,3,F11|inhibitor,F11 inhibitors,1
 cardiovascular,MONDO:0000831,thrombotic disease,3,PROC|activator,PROC activators,1,0.333,protein,,2.0,0.0,E-WE thrombin,False
 cardiovascular,MONDO:0019820,univentricular cardiopathy,1,PDE5A|inhibitor,PDE5A inhibitors,1,1.0,small molecule,,3.0,0.0,udenafil,False
 cardiovascular,MONDO:0005385,vascular disorder,1,MAPK14|inhibitor,MAPK14 inhibitors,1,1.0,small molecule,,2.0,0.0,bms-582949,False
-cardiovascular,MONDO:0005399,venous thromboembolism,8,F10|inhibitor,F10 inhibitors,2,0.25,small molecule,selective,3.0,0.0,TeaRx; darexaban,False
-cardiovascular,MONDO:0005399,venous thromboembolism,8,F11|gene_expression_reduction,F11 antisense / siRNA,1,0.125,oligo,,2.0,0.0,ISIS 416858,False
-cardiovascular,MONDO:0005399,venous thromboembolism,8,F11|negative_modulator,F11 negative modulators,1,0.125,antibody,,2.0,0.0,osocimab,False
-cardiovascular,MONDO:0005399,venous thromboembolism,8,F2|inhibitor,F2 inhibitors,1,0.125,antibody,,2.0,0.0,ichorcumab,False
-cardiovascular,MONDO:0005399,venous thromboembolism,8,F8|inhibitor,F8 inhibitors,1,0.125,antibody,,2.0,0.0,TB-402,False
-cardiovascular,MONDO:0005399,venous thromboembolism,8,SELE|antagonist,SELE antagonists,1,0.125,small molecule,,2.0,0.0,uproleselan,False
-cardiovascular,MONDO:0005399,venous thromboembolism,8,SELPLG|binder_neutralizer,anti-SELPLG antibodies,1,0.125,antibody,,2.0,0.0,cepeprubart,False
+cardiovascular,MONDO:0005399,venous thromboembolism,9,F10|inhibitor,F10 inhibitors,2,0.222,small molecule,selective,3.0,0.0,TeaRx; darexaban,False
+cardiovascular,MONDO:0005399,venous thromboembolism,9,F11|binder_neutralizer,F11 blockers,2,0.222,antibody;small molecule,selective,2.0,0.0,milvexian; osocimab,False
+cardiovascular,MONDO:0005399,venous thromboembolism,9,F11|gene_expression_reduction,F11 antisense / siRNA,1,0.111,oligo,,2.0,0.0,ISIS 416858,False
+cardiovascular,MONDO:0005399,venous thromboembolism,9,F2|inhibitor,F2 inhibitors,1,0.111,antibody,,2.0,0.0,ichorcumab,False
+cardiovascular,MONDO:0005399,venous thromboembolism,9,F8|inhibitor,F8 inhibitors,1,0.111,antibody,,2.0,0.0,TB-402,False
+cardiovascular,MONDO:0005399,venous thromboembolism,9,SELE|antagonist,SELE antagonists,1,0.111,small molecule,,2.0,0.0,uproleselan,False
+cardiovascular,MONDO:0005399,venous thromboembolism,9,SELPLG|binder_neutralizer,anti-SELPLG antibodies,1,0.111,antibody,,2.0,0.0,cepeprubart,False
 endocrine,MONDO:0009050,Cushing disease due to pituitary adenoma,1,CYP11B1;CYP11B2|inhibitor,CYP11B1;CYP11B2 inhibitors,1,1.0,small molecule,,4.0,0.0,osilodrostat,False
 endocrine,MONDO:0018912,Cushing syndrome,3,CYP11B1;CYP11B2|inhibitor,CYP11B1;CYP11B2 inhibitors,1,0.333,small molecule,,4.0,0.0,osilodrostat,False
 endocrine,MONDO:0018912,Cushing syndrome,3,NR3C1|antagonist,NR3C1 antagonists,1,0.333,small molecule,,3.0,0.0,relacorilant,False
@@ -617,14 +617,14 @@ endocrine,MONDO:0005148,type 2 diabetes mellitus,126,PPARG|partial_agonist,PPARG
 endocrine,MONDO:0005148,type 2 diabetes mellitus,126,PTPN1|gene_expression_reduction,PTPN1 antisense / siRNA,1,0.008,oligo,,2.0,0.12,ISIS-PTP1BRx,False
 endocrine,MONDO:0005148,type 2 diabetes mellitus,126,REN|inhibitor,REN inhibitors,1,0.008,small molecule,,2.0,0.12,imarikiren,False
 endocrine,MONDO:0005148,type 2 diabetes mellitus,126,SCD|inhibitor,SCD inhibitors,1,0.008,small molecule,,2.0,0.12,mk-8245,False
-endocrine,MONDO:0005148,type 2 diabetes mellitus,126,SLC10A2|inhibitor,SLC10A2 inhibitors,1,0.008,small molecule,,2.0,0.12,linerixibat,False
+endocrine,MONDO:0005148,type 2 diabetes mellitus,126,SLC10A2|inhibitor,SLC10A2 inhibitors,1,0.008,small molecule,selective,2.0,0.12,linerixibat,False
 endocrine,MONDO:0005148,type 2 diabetes mellitus,126,SLC6A2;SLC6A3;SLC6A4|inhibitor,SLC6A2;SLC6A3;SLC6A4 inhibitors,1,0.008,small molecule,,2.0,0.12,tesofensine,False
 endocrine,MONDO:0005148,type 2 diabetes mellitus,126,TBXA2R;TBXAS1|antagonist;inhibitor,TBXA2R;TBXAS1 antagonist;inhibitor,1,0.008,small molecule,,2.0,0.12,ser-150,False
 endocrine,MONDO:0005148,type 2 diabetes mellitus,126,ACVR2A;ACVR2B|binder_neutralizer,anti-ACVR2A;ACVR2B antibodies,1,0.008,antibody,,2.0,0.12,bimagrumab,False
 endocrine,MONDO:0005148,type 2 diabetes mellitus,126,IL1A|binder_neutralizer,anti-IL1A antibodies,1,0.008,antibody,,2.0,0.12,bermekimab,False
 endocrine,MONDO:0005148,type 2 diabetes mellitus,126,mitochondrial respiratory chain|other,mitochondrial respiratory chain,1,0.008,small molecule,selective,2.0,0.12,imeglimin,False
 endocrine,MONDO:0005148,type 2 diabetes mellitus,126,multi-target (mechanism unresolved) (off-class)|other,multi-target (mechanism unresolved) (off-class),1,0.008,small molecule,off-class,2.0,0.12,cannabidiol,False
-gastroenterology,MONDO:0007318,Alagille syndrome,1,SLC10A2|inhibitor,SLC10A2 inhibitors,1,1.0,small molecule,,4.0,0.0,maralixibat,False
+gastroenterology,MONDO:0007318,Alagille syndrome,1,SLC10A2|inhibitor,SLC10A2 inhibitors,1,1.0,small molecule,selective,4.0,0.0,maralixibat,False
 gastroenterology,MONDO:0013662,Barrett esophagus,3,CCKBR|antagonist,CCKBR antagonists,1,0.333,small molecule,,2.0,0.0,netazepide,False
 gastroenterology,MONDO:0019610,Zollinger-Ellison syndrome,1,CCKBR|antagonist,CCKBR antagonists,1,1.0,small molecule,,2.0,0.0,netazepide,False
 gastroenterology,MONDO:0008698,achalasia,1,GUCY1A1;GUCY1B1|positive_modulator,GUCY1A1;GUCY1B1 positive modulators,1,1.0,small molecule,,2.0,0.0,olinciguat,False
@@ -740,25 +740,25 @@ gastroenterology,MONDO:0006896,peptic esophagitis,2,ATP4A|blocker,ATP4A blockers
 gastroenterology,MONDO:0005080,portal hypertension,4,CLCN2|activator,CLCN2 activators,1,0.25,small molecule,,2.0,0.0,cobiprostone,False
 gastroenterology,MONDO:0005080,portal hypertension,4,RXFP1|agonist,RXFP1 agonists,1,0.25,protein,,2.0,0.0,serelaxin,False
 gastroenterology,MONDO:0005080,portal hypertension,4,TBXA2R|antagonist,TBXA2R antagonists,1,0.25,small molecule,,2.0,0.0,ifetroban,False
-gastroenterology,MONDO:0005388,primary biliary cholangitis,15,NR1H4|agonist,NR1H4 agonists,3,0.2,small molecule,selective,2.0,0.0,cilofexor; edp-305; tropifexor,True
-gastroenterology,MONDO:0005388,primary biliary cholangitis,15,CD40|antagonist,CD40 antagonists,1,0.067,antibody,,2.0,0.0,FFP104,False
-gastroenterology,MONDO:0005388,primary biliary cholangitis,15,FGF19 analogue (FGFR4/KLB)|agonist,FGF19 analogue (FGFR4/KLB) agonists,1,0.067,protein,selective,2.0,0.0,aldafermin,False
-gastroenterology,MONDO:0005388,primary biliary cholangitis,15,NOX1;NOX4|inhibitor,NOX1;NOX4 inhibitors,1,0.067,small molecule,,2.0,0.0,setanaxib,False
-gastroenterology,MONDO:0005388,primary biliary cholangitis,15,PPARA;PPARG|agonist,PPARA;PPARG agonists,1,0.067,small molecule,,3.0,0.0,saroglitazar,False
-gastroenterology,MONDO:0005388,primary biliary cholangitis,15,PPARD|agonist,PPARD agonists,1,0.067,small molecule,,4.0,0.0,seladelpar,False
-gastroenterology,MONDO:0005388,primary biliary cholangitis,15,S1PR1|agonist,S1PR1 agonists,1,0.067,small molecule,selective,2.0,0.0,etrasimod,False
-gastroenterology,MONDO:0005388,primary biliary cholangitis,15,SLC10A2|inhibitor,SLC10A2 inhibitors,1,0.067,small molecule,,2.0,0.0,maralixibat,False
-gastroenterology,MONDO:0005388,primary biliary cholangitis,15,CX3CL1|binder_neutralizer,anti-CX3CL1 antibodies,1,0.067,antibody,,2.0,0.0,quetmolimab,False
-gastroenterology,MONDO:0005388,primary biliary cholangitis,15,CXCL10|binder_neutralizer,anti-CXCL10 antibodies,1,0.067,antibody,,2.0,0.0,NI-0801,False
-gastroenterology,MONDO:0005388,primary biliary cholangitis,15,IL17A|binder_neutralizer,anti-IL17A antibodies,1,0.067,antibody,selective,2.0,0.0,netakimab,False
+gastroenterology,MONDO:0005388,primary biliary cholangitis,16,NR1H4|agonist,NR1H4 agonists,3,0.188,small molecule,selective,2.0,0.0,cilofexor; edp-305; tropifexor,True
+gastroenterology,MONDO:0005388,primary biliary cholangitis,16,SLC10A2|inhibitor,SLC10A2 inhibitors,2,0.125,small molecule,selective,2.0,0.0,linerixibat; maralixibat,False
+gastroenterology,MONDO:0005388,primary biliary cholangitis,16,CD40|antagonist,CD40 antagonists,1,0.062,antibody,,2.0,0.0,FFP104,False
+gastroenterology,MONDO:0005388,primary biliary cholangitis,16,FGF19 analogue (FGFR4/KLB)|agonist,FGF19 analogue (FGFR4/KLB) agonists,1,0.062,protein,selective,2.0,0.0,aldafermin,False
+gastroenterology,MONDO:0005388,primary biliary cholangitis,16,NOX1;NOX4|inhibitor,NOX1;NOX4 inhibitors,1,0.062,small molecule,,2.0,0.0,setanaxib,False
+gastroenterology,MONDO:0005388,primary biliary cholangitis,16,PPARA;PPARG|agonist,PPARA;PPARG agonists,1,0.062,small molecule,,3.0,0.0,saroglitazar,False
+gastroenterology,MONDO:0005388,primary biliary cholangitis,16,PPARD|agonist,PPARD agonists,1,0.062,small molecule,,4.0,0.0,seladelpar,False
+gastroenterology,MONDO:0005388,primary biliary cholangitis,16,S1PR1|agonist,S1PR1 agonists,1,0.062,small molecule,selective,2.0,0.0,etrasimod,False
+gastroenterology,MONDO:0005388,primary biliary cholangitis,16,CX3CL1|binder_neutralizer,anti-CX3CL1 antibodies,1,0.062,antibody,,2.0,0.0,quetmolimab,False
+gastroenterology,MONDO:0005388,primary biliary cholangitis,16,CXCL10|binder_neutralizer,anti-CXCL10 antibodies,1,0.062,antibody,,2.0,0.0,NI-0801,False
+gastroenterology,MONDO:0005388,primary biliary cholangitis,16,IL17A|binder_neutralizer,anti-IL17A antibodies,1,0.062,antibody,selective,2.0,0.0,netakimab,False
 gastroenterology,MONDO:0013433,primary sclerosing cholangitis,9,NR1H4|agonist,NR1H4 agonists,2,0.222,small molecule,selective,3.0,0.11,cilofexor; obeticholic acid,False
 gastroenterology,MONDO:0013433,primary sclerosing cholangitis,9,CCR2;CCR5|antagonist,CCR2;CCR5 antagonists,1,0.111,small molecule,,2.0,0.11,cenicriviroc,False
 gastroenterology,MONDO:0013433,primary sclerosing cholangitis,9,DNMT1;DNMT3A;DNMT3B|inhibitor,DNMT1;DNMT3A;DNMT3B inhibitors,1,0.111,small molecule,,2.0,0.11,larsucosterol,False
 gastroenterology,MONDO:0013433,primary sclerosing cholangitis,9,FGF19 analogue (FGFR4/KLB)|agonist,FGF19 analogue (FGFR4/KLB) agonists,1,0.111,protein,selective,2.0,0.11,aldafermin,False
 gastroenterology,MONDO:0013433,primary sclerosing cholangitis,9,LOXL2|inhibitor,LOXL2 inhibitors,1,0.111,antibody,,2.0,0.11,simtuzumab,False
 gastroenterology,MONDO:0013433,primary sclerosing cholangitis,9,PPARD|agonist,PPARD agonists,1,0.111,small molecule,,2.0,0.11,seladelpar,False
-gastroenterology,MONDO:0013433,primary sclerosing cholangitis,9,SLC10A2|inhibitor,SLC10A2 inhibitors,1,0.111,small molecule,,2.0,0.11,maralixibat,False
-gastroenterology,MONDO:0015762,progressive familial intrahepatic cholestasis,1,SLC10A2|inhibitor,SLC10A2 inhibitors,1,1.0,small molecule,,4.0,0.0,maralixibat,False
+gastroenterology,MONDO:0013433,primary sclerosing cholangitis,9,SLC10A2|inhibitor,SLC10A2 inhibitors,1,0.111,small molecule,selective,2.0,0.11,maralixibat,False
+gastroenterology,MONDO:0015762,progressive familial intrahepatic cholestasis,1,SLC10A2|inhibitor,SLC10A2 inhibitors,1,1.0,small molecule,selective,4.0,0.0,maralixibat,False
 gastroenterology,MONDO:0018353,refractory celiac disease,1,IL15|binder_neutralizer,anti-IL15 antibodies,1,1.0,antibody,,2.0,0.0,ordesekimab,False
 gastroenterology,MONDO:0015183,short bowel syndrome,3,GLP2R|agonist,GLP2R agonists,2,0.667,peptide,selective,3.0,0.0,apraglutide; glepaglutide,False
 hematology,MONDO:0009215,Fanconi anemia complementation group A,1,FANCA|replacement,FANCA replacement / gene therapy,1,1.0,cell therapy,,2.0,0.0,mozafancogene autotemcel,False
@@ -804,10 +804,10 @@ hematology,MONDO:0010602,hemophilia A,17,F7|replacement,F7 replacement / gene th
 hematology,MONDO:0010602,hemophilia A,17,PROC|inhibitor,PROC inhibitors,1,0.059,protein,,3.0,0.06,SerpinPC,False
 hematology,MONDO:0010602,hemophilia A,17,VWF|other,VWF,1,0.059,protein,selective,2.0,0.06,OCTA12,False
 hematology,MONDO:0010602,hemophilia A,17,ribosome (nonsense readthrough)|other,ribosome (nonsense readthrough),1,0.059,small molecule,selective,2.0,0.06,ataluren,False
-hematology,MONDO:0010604,hemophilia B,10,F9|replacement,F9 replacement / gene therapy,7,0.7,gene therapy;protein,selective,4.0,0.0,AAV5-hFIX; AskBio009; DTX101; albutrepenonacog alfa; dalcinonacog alfa; fidanacogene elaparvovec,True
-hematology,MONDO:0010604,hemophilia B,10,PROC|inhibitor,PROC inhibitors,1,0.1,protein,,3.0,0.0,SerpinPC,False
-hematology,MONDO:0010604,hemophilia B,10,TFPI|binder_neutralizer,anti-TFPI antibodies,1,0.1,antibody,selective,4.0,0.0,concizumab,False
-hematology,MONDO:0010604,hemophilia B,10,ribosome (nonsense readthrough)|other,ribosome (nonsense readthrough),1,0.1,small molecule,selective,2.0,0.0,ataluren,False
+hematology,MONDO:0010604,hemophilia B,12,F9|replacement,F9 replacement / gene therapy,7,0.583,gene therapy;protein,selective,4.0,0.0,AAV5-hFIX; AskBio009; DTX101; albutrepenonacog alfa; dalcinonacog alfa; fidanacogene elaparvovec,True
+hematology,MONDO:0010604,hemophilia B,12,TFPI|binder_neutralizer,anti-TFPI antibodies,3,0.25,antibody,selective,4.0,0.0,befovacimab; concizumab; marstacimab,True
+hematology,MONDO:0010604,hemophilia B,12,PROC|inhibitor,PROC inhibitors,1,0.083,protein,,3.0,0.0,SerpinPC,False
+hematology,MONDO:0010604,hemophilia B,12,ribosome (nonsense readthrough)|other,ribosome (nonsense readthrough),1,0.083,small molecule,selective,2.0,0.0,ataluren,False
 hematology,MONDO:0002243,hemorrhagic disease,1,F7|replacement,F7 replacement / gene therapy,1,1.0,protein,,2.0,0.0,eptacog alfa pegol (activated),False
 hematology,MONDO:0017570,leukocyte adhesion deficiency,1,SLC35C1|other,SLC35C1,1,1.0,small molecule,,3.0,0.0,elfucose,False
 hematology,MONDO:0007293,leukocyte adhesion deficiency 1,1,ITGB2|replacement,ITGB2 replacement / gene therapy,1,1.0,cell therapy,,4.0,0.0,marnetegragene autotemcel,False
@@ -905,8 +905,8 @@ infectious_disease,MONDO:0005132,cytomegalovirus infection,6,CMV pentameric comp
 infectious_disease,MONDO:0005132,cytomegalovirus infection,6,CMV terminase (UL56)|inhibitor,CMV terminase (UL56) inhibitors,1,0.167,small molecule,selective,4.0,0.67,letermovir,False
 infectious_disease,MONDO:0005132,cytomegalovirus infection,6,CMV gB|binder_neutralizer,anti-CMV gB antibodies,1,0.167,antibody,selective,2.0,0.67,ljp-538,False
 infectious_disease,MONDO:0005132,cytomegalovirus infection,6,CMV gH|binder_neutralizer,anti-CMV gH antibodies,1,0.167,antibody,selective,2.0,0.67,MCMV5322A,False
-infectious_disease,MONDO:0043424,digestive system infectious disorder,2,bacterial PBP (beta-lactam)|inhibitor,bacterial PBP (beta-lactam) inhibitors,1,0.5,small molecule,selective,2.0,0.5,ancremonam,False
-infectious_disease,MONDO:0043424,digestive system infectious disorder,2,bacterial beta-lactamase (diazabicyclooctane)|inhibitor,bacterial beta-lactamase (diazabicyclooctane) inhibitors,1,0.5,small molecule,selective,4.0,0.5,relebactam,False
+infectious_disease,MONDO:0043424,digestive system infectious disorder,4,bacterial PBP (beta-lactam)|inhibitor,bacterial PBP (beta-lactam) inhibitors,2,0.5,small molecule,selective,2.0,0.25,ancremonam; ceftolozane,False
+infectious_disease,MONDO:0043424,digestive system infectious disorder,4,bacterial beta-lactamase (diazabicyclooctane)|inhibitor,bacterial beta-lactamase (diazabicyclooctane) inhibitors,2,0.5,small molecule,selective,4.0,0.25,avibactam; relebactam,False
 infectious_disease,MONDO:0020920,escherichia coli infection,2,E. coli Shiga toxin 1|binder_neutralizer,anti-E. coli Shiga toxin 1 antibodies,1,0.5,antibody,selective,2.0,1.0,cαStx1,False
 infectious_disease,MONDO:0020920,escherichia coli infection,2,E. coli Shiga toxin 2|binder_neutralizer,anti-E. coli Shiga toxin 2 antibodies,1,0.5,antibody,selective,2.0,1.0,cαStx2,False
 infectious_disease,MONDO:0005770,genital herpes,3,HSV helicase-primase|inhibitor,HSV helicase-primase inhibitors,1,0.333,small molecule,selective,4.0,0.5,pritelivir,False
@@ -1327,7 +1327,7 @@ neurology,MONDO:0013792,intracerebral hemorrhage,3,GLP1R|agonist,GLP1R agonists,
 neurology,MONDO:0013792,intracerebral hemorrhage,3,LRP1|agonist,LRP1 agonists,1,0.333,peptide,,2.0,0.0,cn-105,False
 neurology,MONDO:0013792,intracerebral hemorrhage,3,S1PR1/S1PR5|agonist,S1PR1/S1PR5 agonists,1,0.333,small molecule,dual,2.0,0.0,siponimod,False
 neurology,MONDO:1060198,ischemic stroke,20,CPB2|inhibitor,CPB2 inhibitors,1,0.05,small molecule,,2.0,0.33,ds-1040,False
-neurology,MONDO:1060198,ischemic stroke,20,F11|inhibitor,F11 inhibitors,1,0.05,small molecule,,3.0,0.33,milvexian,False
+neurology,MONDO:1060198,ischemic stroke,20,F11|inhibitor,F11 inhibitors,1,0.05,small molecule,selective,3.0,0.33,milvexian,False
 neurology,MONDO:1060198,ischemic stroke,20,F2RL3|antagonist,F2RL3 antagonists,1,0.05,small molecule,,2.0,0.33,bms-986141,False
 neurology,MONDO:1060198,ischemic stroke,20,FGA;FGB;FGG|degrader,FGA;FGB;FGG degrader,1,0.05,protein,,2.0,0.33,fibrinolysin (human),False
 neurology,MONDO:1060198,ischemic stroke,20,GP6|inhibitor,GP6 inhibitors,1,0.05,antibody,,3.0,0.33,glenzocimab,False
@@ -1985,53 +1985,53 @@ oncology,MONDO:0010150,head and neck squamous cell carcinoma,26,CD274|binder_neu
 oncology,MONDO:0010150,head and neck squamous cell carcinoma,26,CTLA4|binder_neutralizer,anti-CTLA4 antibodies,1,0.038,antibody,selective,3.0,0.04,tremelimumab,False
 oncology,MONDO:0010150,head and neck squamous cell carcinoma,26,ERBB3|binder_neutralizer,anti-ERBB3 antibodies,1,0.038,antibody,,2.0,0.04,cdx-3379,False
 oncology,MONDO:0010150,head and neck squamous cell carcinoma,26,KLRC1|binder_neutralizer,anti-KLRC1 antibodies,1,0.038,antibody,,3.0,0.04,monalizumab,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,5,0.066,antibody,selective,4.0,0.13,camrelizumab; nivolumab; penpulimab; serplulimab; spartalizumab,True
-oncology,MONDO:0007256,hepatocellular carcinoma,76,KDR (VEGFR)|inhibitor,KDR (VEGFR) blockers,4,0.053,antibody;small molecule,selective,4.0,0.13,axitinib; ramucirumab; rivoceranib; tivozanib,True
-oncology,MONDO:0007256,hepatocellular carcinoma,76,VEGFR multikinase|inhibitor,VEGFR multikinase inhibitors,4,0.053,small molecule,pan,4.0,0.13,catequentinib; donafenib; lenvatinib; regorafenib,True
-oncology,MONDO:0007256,hepatocellular carcinoma,76,GPC3|depleter,GPC3-directed depleters,3,0.039,ADC;antibody;cell therapy,selective,2.0,0.13,BMS-986183; GPC3-CAR-T cells; codrituzumab,True
-oncology,MONDO:0007256,hepatocellular carcinoma,76,CD274|binder_neutralizer,anti-CD274 antibodies,3,0.039,antibody,selective,4.0,0.13,benmelstobart; durvalumab; sugemalimab,True
-oncology,MONDO:0007256,hepatocellular carcinoma,76,FGFR/VEGFR multikinase|inhibitor,FGFR/VEGFR multikinase inhibitors,2,0.026,small molecule,pan,3.0,0.13,brivanib alaninate; dovitinib,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,MET|inhibitor,MET inhibitors,2,0.026,small molecule,selective,3.0,0.13,capmatinib; tepotinib,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,ADORA3|agonist,ADORA3 agonists,1,0.013,small molecule,,3.0,0.13,namodenoson,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,ARG1|other,ARG1,1,0.013,protein,,2.0,0.13,bct-100,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,ARG1|replacement,ARG1 replacement / gene therapy,1,0.013,protein,,2.0,0.13,pegzilarginase,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,ATP2A1;ATP2A2;ATP2A3|inhibitor,ATP2A1;ATP2A2;ATP2A3 inhibitors,1,0.013,peptide,,2.0,0.13,mipsagargin,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,CDK2|inhibitor,CDK2 inhibitors,1,0.013,small molecule,,2.0,0.13,milciclib,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,CRBN|degrader,CRBN degrader,1,0.013,small molecule,selective,2.0,0.13,avadomide,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,DNA (hypoxia-activated radical)|other,DNA (hypoxia-activated radical),1,0.013,small molecule,selective,3.0,0.13,tirapazamine,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,DNA (nitrogen mustard alkylator)|other,DNA (nitrogen mustard alkylator),1,0.013,small molecule,selective,2.0,0.13,pr-104,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,DNMT1|inhibitor,DNMT1 inhibitors,1,0.013,small molecule,,2.0,0.13,guadecitabine,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,FGFR/VEGFR/PDGFR multikinase|inhibitor,FGFR/VEGFR/PDGFR multikinase inhibitors,1,0.013,small molecule,pan,2.0,0.13,nintedanib,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,FGFR4|inhibitor,FGFR4 inhibitors,1,0.013,small molecule,,2.0,0.13,fisogatinib,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,HDAC (pan)|inhibitor,HDAC (pan) inhibitors,1,0.013,small molecule,pan,2.0,0.13,resminostat,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,HTR2B|agonist,HTR2B agonists,1,0.013,small molecule,,2.0,0.13,clemizole,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,IGF1R;INSR|inhibitor,IGF1R;INSR inhibitors,1,0.013,small molecule,,2.0,0.13,linsitinib,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,MAP2K1/2|inhibitor,MAP2K1/2 inhibitors,1,0.013,small molecule,selective,2.0,0.13,refametinib,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,MET/VEGFR multikinase|inhibitor,MET/VEGFR multikinase inhibitors,1,0.013,small molecule,pan,4.0,0.13,cabozantinib,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,MTOR|inhibitor,MTOR inhibitors,1,0.013,small molecule,,2.0,0.13,onatasertib,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,MYC|gene_expression_reduction,MYC antisense / siRNA,1,0.013,oligo,,2.0,0.13,DCR-MYC,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,NQO1 (bioactivated quinone; STAT3 claimed) (off-class)|other,NQO1 (bioactivated quinone; STAT3 claimed) (off-class),1,0.013,small molecule,off-class,2.0,0.13,napabucasin,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,PLK1|gene_expression_reduction,PLK1 antisense / siRNA,1,0.013,oligo,,2.0,0.13,TKM-080301,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,RARA|agonist,RARA agonists,1,0.013,small molecule,,2.0,0.13,amsilarotene,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,RARA/RARB|agonist,RARA/RARB agonists,1,0.013,small molecule,dual,2.0,0.13,Z-208,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,STAT3|inhibitor,STAT3 inhibitors,1,0.013,small molecule,selective,2.0,0.13,OPB-31121,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,STK33|inhibitor,STK33 inhibitors,1,0.013,small molecule,,2.0,0.13,amcasertib,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,TGFBR1|inhibitor,TGFBR1 inhibitors,1,0.013,small molecule,,2.0,0.13,galunisertib,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,TNFRSF10A|agonist,TNFRSF10A agonists,1,0.013,antibody,,2.0,0.13,mapatumumab,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,TNFRSF10B|agonist,TNFRSF10B agonists,1,0.013,antibody,selective,2.0,0.13,tigatuzumab,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,TOP1|inhibitor,TOP1 inhibitors,1,0.013,small molecule,selective,2.0,0.13,tlc-388,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,TP53|replacement,TP53 replacement / gene therapy,1,0.013,gene therapy,,2.0,0.13,gendicine,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,TRAP1|inhibitor,TRAP1 inhibitors,1,0.013,small molecule,,2.0,0.13,foslinanib,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,VEGFR/AURK multikinase|inhibitor,VEGFR/AURK multikinase inhibitors,1,0.013,small molecule,pan,2.0,0.13,ibcasertib,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,XIAP|gene_expression_reduction,XIAP antisense / siRNA,1,0.013,oligo,,2.0,0.13,aeg-35156,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,ACVRL1|binder_neutralizer,anti-ACVRL1 antibodies,1,0.013,antibody,,2.0,0.13,ascrinvacumab,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,ANGPT1;ANGPT2|binder_neutralizer,anti-ANGPT1;ANGPT2 antibodies,1,0.013,protein,,2.0,0.13,trebananib,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,BMP10;GDF2|binder_neutralizer,anti-BMP10;GDF2 antibodies,1,0.013,protein,,2.0,0.13,dalantercept,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,CTLA4|binder_neutralizer,anti-CTLA4 antibodies,1,0.013,antibody,selective,4.0,0.13,tremelimumab,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,DLL1 (PD-1 claimed) (off-class)|binder_neutralizer,anti-DLL1 (PD-1 claimed) (off-class) antibodies,1,0.013,antibody,off-class,2.0,0.13,pidilizumab,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,ENG|binder_neutralizer,anti-ENG antibodies,1,0.013,antibody,,2.0,0.13,carotuximab,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,IGF1R|binder_neutralizer,anti-IGF1R antibodies,1,0.013,antibody,selective,2.0,0.13,veligrotug,False
-oncology,MONDO:0007256,hepatocellular carcinoma,76,tubulin (MET claimed) (off-class)|inhibitor,tubulin (MET claimed) (off-class) inhibitors,1,0.013,small molecule,off-class,3.0,0.13,tivantinib,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,PDCD1|binder_neutralizer,anti-PDCD1 antibodies,5,0.064,antibody,selective,4.0,0.12,camrelizumab; nivolumab; penpulimab; serplulimab; spartalizumab,True
+oncology,MONDO:0007256,hepatocellular carcinoma,78,KDR (VEGFR)|inhibitor,KDR (VEGFR) blockers,4,0.051,antibody;small molecule,selective,4.0,0.12,axitinib; ramucirumab; rivoceranib; tivozanib,True
+oncology,MONDO:0007256,hepatocellular carcinoma,78,VEGFR multikinase|inhibitor,VEGFR multikinase inhibitors,4,0.051,small molecule,pan,4.0,0.12,catequentinib; donafenib; lenvatinib; regorafenib,True
+oncology,MONDO:0007256,hepatocellular carcinoma,78,GPC3|depleter,GPC3-directed depleters,3,0.038,ADC;antibody;cell therapy,selective,2.0,0.12,BMS-986183; GPC3-CAR-T cells; codrituzumab,True
+oncology,MONDO:0007256,hepatocellular carcinoma,78,CD274|binder_neutralizer,anti-CD274 antibodies,3,0.038,antibody,selective,4.0,0.12,benmelstobart; durvalumab; sugemalimab,True
+oncology,MONDO:0007256,hepatocellular carcinoma,78,FGFR/VEGFR multikinase|inhibitor,FGFR/VEGFR multikinase inhibitors,2,0.026,small molecule,pan,3.0,0.12,brivanib alaninate; dovitinib,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,MET|inhibitor,MET inhibitors,2,0.026,small molecule,selective,3.0,0.12,capmatinib; tepotinib,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,MET/VEGFR multikinase|inhibitor,MET/VEGFR multikinase inhibitors,2,0.026,small molecule,pan,4.0,0.12,cabozantinib; golvatinib,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,IGF1R|binder_neutralizer,anti-IGF1R antibodies,2,0.026,antibody,selective,2.0,0.12,cixutumumab; veligrotug,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,ADORA3|agonist,ADORA3 agonists,1,0.013,small molecule,,3.0,0.12,namodenoson,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,ARG1|other,ARG1,1,0.013,protein,,2.0,0.12,bct-100,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,ARG1|replacement,ARG1 replacement / gene therapy,1,0.013,protein,,2.0,0.12,pegzilarginase,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,ATP2A1;ATP2A2;ATP2A3|inhibitor,ATP2A1;ATP2A2;ATP2A3 inhibitors,1,0.013,peptide,,2.0,0.12,mipsagargin,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,CDK2|inhibitor,CDK2 inhibitors,1,0.013,small molecule,,2.0,0.12,milciclib,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,CRBN|degrader,CRBN degrader,1,0.013,small molecule,selective,2.0,0.12,avadomide,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,DNA (hypoxia-activated radical)|other,DNA (hypoxia-activated radical),1,0.013,small molecule,selective,3.0,0.12,tirapazamine,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,DNA (nitrogen mustard alkylator)|other,DNA (nitrogen mustard alkylator),1,0.013,small molecule,selective,2.0,0.12,pr-104,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,DNMT1|inhibitor,DNMT1 inhibitors,1,0.013,small molecule,,2.0,0.12,guadecitabine,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,FGFR/VEGFR/PDGFR multikinase|inhibitor,FGFR/VEGFR/PDGFR multikinase inhibitors,1,0.013,small molecule,pan,2.0,0.12,nintedanib,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,FGFR4|inhibitor,FGFR4 inhibitors,1,0.013,small molecule,,2.0,0.12,fisogatinib,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,HDAC (pan)|inhibitor,HDAC (pan) inhibitors,1,0.013,small molecule,pan,2.0,0.12,resminostat,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,HTR2B|agonist,HTR2B agonists,1,0.013,small molecule,,2.0,0.12,clemizole,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,IGF1R;INSR|inhibitor,IGF1R;INSR inhibitors,1,0.013,small molecule,,2.0,0.12,linsitinib,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,MAP2K1/2|inhibitor,MAP2K1/2 inhibitors,1,0.013,small molecule,selective,2.0,0.12,refametinib,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,MTOR|inhibitor,MTOR inhibitors,1,0.013,small molecule,,2.0,0.12,onatasertib,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,MYC|gene_expression_reduction,MYC antisense / siRNA,1,0.013,oligo,,2.0,0.12,DCR-MYC,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,NQO1 (bioactivated quinone; STAT3 claimed) (off-class)|other,NQO1 (bioactivated quinone; STAT3 claimed) (off-class),1,0.013,small molecule,off-class,2.0,0.12,napabucasin,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,PLK1|gene_expression_reduction,PLK1 antisense / siRNA,1,0.013,oligo,,2.0,0.12,TKM-080301,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,RARA|agonist,RARA agonists,1,0.013,small molecule,,2.0,0.12,amsilarotene,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,RARA/RARB|agonist,RARA/RARB agonists,1,0.013,small molecule,dual,2.0,0.12,Z-208,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,STAT3|inhibitor,STAT3 inhibitors,1,0.013,small molecule,selective,2.0,0.12,OPB-31121,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,STK33|inhibitor,STK33 inhibitors,1,0.013,small molecule,,2.0,0.12,amcasertib,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,TGFBR1|inhibitor,TGFBR1 inhibitors,1,0.013,small molecule,,2.0,0.12,galunisertib,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,TNFRSF10A|agonist,TNFRSF10A agonists,1,0.013,antibody,,2.0,0.12,mapatumumab,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,TNFRSF10B|agonist,TNFRSF10B agonists,1,0.013,antibody,selective,2.0,0.12,tigatuzumab,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,TOP1|inhibitor,TOP1 inhibitors,1,0.013,small molecule,selective,2.0,0.12,tlc-388,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,TP53|replacement,TP53 replacement / gene therapy,1,0.013,gene therapy,,2.0,0.12,gendicine,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,TRAP1|inhibitor,TRAP1 inhibitors,1,0.013,small molecule,,2.0,0.12,foslinanib,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,VEGFR/AURK multikinase|inhibitor,VEGFR/AURK multikinase inhibitors,1,0.013,small molecule,pan,2.0,0.12,ibcasertib,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,XIAP|gene_expression_reduction,XIAP antisense / siRNA,1,0.013,oligo,,2.0,0.12,aeg-35156,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,ACVRL1|binder_neutralizer,anti-ACVRL1 antibodies,1,0.013,antibody,,2.0,0.12,ascrinvacumab,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,ANGPT1;ANGPT2|binder_neutralizer,anti-ANGPT1;ANGPT2 antibodies,1,0.013,protein,,2.0,0.12,trebananib,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,BMP10;GDF2|binder_neutralizer,anti-BMP10;GDF2 antibodies,1,0.013,protein,,2.0,0.12,dalantercept,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,CTLA4|binder_neutralizer,anti-CTLA4 antibodies,1,0.013,antibody,selective,4.0,0.12,tremelimumab,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,DLL1 (PD-1 claimed) (off-class)|binder_neutralizer,anti-DLL1 (PD-1 claimed) (off-class) antibodies,1,0.013,antibody,off-class,2.0,0.12,pidilizumab,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,ENG|binder_neutralizer,anti-ENG antibodies,1,0.013,antibody,,2.0,0.12,carotuximab,False
+oncology,MONDO:0007256,hepatocellular carcinoma,78,tubulin (MET claimed) (off-class)|inhibitor,tubulin (MET claimed) (off-class) inhibitors,1,0.013,small molecule,off-class,3.0,0.12,tivantinib,False
 oncology,MONDO:0043455,humoral hypercalcemia of malignancy,1,TNFSF11|binder_neutralizer,anti-TNFSF11 antibodies,1,1.0,antibody,,4.0,0.0,denosumab,False
 oncology,MONDO:0017594,indolent B-cell non-Hodgkin lymphoma,1,FCGR2B|binder_neutralizer,anti-FCGR2B antibodies,1,1.0,antibody,,2.0,0.0,bi-1206,False
 oncology,MONDO:0006804,inflammatory breast carcinoma,1,AXL|inhibitor,AXL inhibitors,1,1.0,small molecule,,2.0,0.0,bemcentinib,False
@@ -2257,7 +2257,7 @@ oncology,MONDO:0019496,neuroendocrine neoplasm,4,NCL|other,NCL,1,0.25,small mole
 oncology,MONDO:0019496,neuroendocrine neoplasm,4,SSTR2|antagonist,SSTR2 antagonists,1,0.25,other,,2.0,0.0,satoreotide tetraxetan,False
 oncology,MONDO:0019496,neuroendocrine neoplasm,4,TRAP1|inhibitor,TRAP1 inhibitors,1,0.25,small molecule,,2.0,0.0,foslinanib,False
 oncology,MONDO:0019496,neuroendocrine neoplasm,4,tubulin|inhibitor,tubulin inhibitors,1,0.25,small molecule,selective,2.0,0.0,fosbretabulin,False
-oncology,MONDO:0007187,nevoid basal cell carcinoma syndrome,2,SMO|antagonist,SMO antagonists,1,0.5,small molecule,selective,3.0,0.0,patidegib,False
+oncology,MONDO:0007187,nevoid basal cell carcinoma syndrome,3,SMO|antagonist,SMO antagonists,2,0.667,small molecule,selective,3.0,0.0,patidegib; sonidegib,False
 oncology,MONDO:0002937,nodular basal cell carcinoma,1,TLR7;TLR8|agonist,TLR7;TLR8 agonists,1,1.0,small molecule,,2.0,0.0,resiquimod,False
 oncology,MONDO:0018908,non-Hodgkin lymphoma,6,CD19;TNFRSF9|other;agonist,CD19;TNFRSF9 other;agonist,1,0.167,protein,,2.0,0.17,englumafusp alfa,False
 oncology,MONDO:0018908,non-Hodgkin lymphoma,6,L-arginine (arginine deiminase)|other,L-arginine (arginine deiminase),1,0.167,protein,selective,2.0,0.17,pegargiminase,False
@@ -2720,7 +2720,7 @@ ophthalmology,MONDO:0005150,age-related macular degeneration,52,C3|inhibitor,C3 
 ophthalmology,MONDO:0005150,age-related macular degeneration,52,CCR3|antagonist,CCR3 antagonists,2,0.038,small molecule,selective,2.0,0.17,MT-0814; lazucirnon,False
 ophthalmology,MONDO:0005150,age-related macular degeneration,52,KDR (VEGFR)|inhibitor,KDR (VEGFR) inhibitors,2,0.038,small molecule,selective,2.0,0.17,acrizanib; cp-547632,False
 ophthalmology,MONDO:0005150,age-related macular degeneration,52,C5|binder_neutralizer,anti-C5 antibodies,2,0.038,antibody;oligo,selective,2.0,0.17,avacincaptad pegol; tesidolumab,False
-ophthalmology,MONDO:0005150,age-related macular degeneration,52,CCN2|gene_expression_reduction,CCN2 antisense / siRNA,1,0.019,oligo,,2.0,0.17,RXI-109,False
+ophthalmology,MONDO:0005150,age-related macular degeneration,52,CCN2|gene_expression_reduction,CCN2 antisense / siRNA,1,0.019,oligo,selective,2.0,0.17,RXI-109,False
 ophthalmology,MONDO:0005150,age-related macular degeneration,52,CFB|gene_expression_reduction,CFB antisense / siRNA,1,0.019,oligo,,2.0,0.17,sefaxersen sodium,False
 ophthalmology,MONDO:0005150,age-related macular degeneration,52,CFI|replacement,CFI replacement / gene therapy,1,0.019,gene therapy,,2.0,0.17,gt-005,False
 ophthalmology,MONDO:0005150,age-related macular degeneration,52,DDIT4|gene_expression_reduction,DDIT4 antisense / siRNA,1,0.019,oligo,,2.0,0.17,pf-655,False
@@ -2882,50 +2882,50 @@ other,MONDO:0005339,androgenetic alopecia,16,JAK1/JAK3|inhibitor,JAK1/JAK3 inhib
 other,MONDO:0005339,androgenetic alopecia,16,PRKAA1|activator,PRKAA1 activators,1,0.062,small molecule,,2.0,0.77,ENERGI-F701,False
 other,MONDO:0003816,articular cartilage disorder,4,FGF18;FGFR3|replacement;agonist,FGF18;FGFR3 replacement;agonist,1,0.25,protein,,2.0,0.5,sprifermin,False
 other,MONDO:0003816,articular cartilage disorder,4,ITGA5;ITGB1|agonist,ITGA5;ITGB1 agonists,1,0.25,protein,,2.0,0.5,LNA043,False
-other,MONDO:0004980,atopic eczema,85,PDE4|inhibitor,PDE4 inhibitors,5,0.059,small molecule,selective,4.0,0.28,DRM02; an-2898; crisaborole; difamilast; leo-29102,True
-other,MONDO:0004980,atopic eczema,85,IL33|binder_neutralizer,anti-IL33 antibodies,4,0.047,antibody,selective,2.0,0.28,etokimab; itepekimab; torudokimab; tozorakimab,True
-other,MONDO:0004980,atopic eczema,85,CMA1|inhibitor,CMA1 inhibitors,2,0.024,small molecule,selective,2.0,0.28,ASB17061; SUN13834,False
-other,MONDO:0004980,atopic eczema,85,HRH4|antagonist,HRH4 antagonists,2,0.024,small molecule,selective,2.0,0.28,adriforant; jnj-39758979,False
-other,MONDO:0004980,atopic eczema,85,JAK1|inhibitor,JAK1 inhibitors,2,0.024,small molecule,selective,4.0,0.28,abrocitinib; upadacitinib,False
-other,MONDO:0004980,atopic eczema,85,NR3C1|agonist,NR3C1 agonists,2,0.024,small molecule,selective,2.0,0.28,gw-870086; mapracorat,False
-other,MONDO:0004980,atopic eczema,85,PTGDR2|antagonist,PTGDR2 antagonists,2,0.024,small molecule,selective,2.0,0.28,fevipiprant; timapiprant,False
-other,MONDO:0004980,atopic eczema,85,IL13|binder_neutralizer,anti-IL13 antibodies,2,0.024,antibody,selective,4.0,0.28,lebrikizumab; tralokinumab,False
-other,MONDO:0004980,atopic eczema,85,AHR|agonist,AHR agonists,1,0.012,small molecule,,4.0,0.28,tapinarof,False
-other,MONDO:0004980,atopic eczema,85,FNTB;PGGT1B|inhibitor,FNTB;PGGT1B inhibitors,1,0.012,small molecule,,2.0,0.28,antroquinonol,False
-other,MONDO:0004980,atopic eczema,85,GATA3|gene_expression_reduction,GATA3 antisense / siRNA,1,0.012,oligo,,2.0,0.28,hgd40,False
-other,MONDO:0004980,atopic eczema,85,HTR2A|agonist,HTR2A agonists,1,0.012,small molecule,,2.0,0.28,cis-urocanic acid,False
-other,MONDO:0004980,atopic eczema,85,HTR2B|antagonist,HTR2B antagonists,1,0.012,small molecule,,2.0,0.28,AM1030,False
-other,MONDO:0004980,atopic eczema,85,IGHE|depleter,IGHE-directed depleters,1,0.012,antibody,,2.0,0.28,fb-825,False
-other,MONDO:0004980,atopic eczema,85,INPP5D|activator,INPP5D activators,1,0.012,small molecule,,2.0,0.28,rosiptor,False
-other,MONDO:0004980,atopic eczema,85,JAK (pan)|inhibitor,JAK (pan) inhibitors,1,0.012,small molecule,pan,2.0,0.28,delgocitinib,False
-other,MONDO:0004980,atopic eczema,85,JAK (pan)/SYK|inhibitor,JAK (pan)/SYK inhibitors,1,0.012,small molecule,pan,2.0,0.28,gusacitinib,False
-other,MONDO:0004980,atopic eczema,85,JAK1/JAK2|inhibitor,JAK1/JAK2 inhibitors,1,0.012,small molecule,dual,3.0,0.28,baricitinib,False
-other,MONDO:0004980,atopic eczema,85,JAK1/JAK3|inhibitor,JAK1/JAK3 inhibitors,1,0.012,small molecule,dual,2.0,0.28,ifidancitinib,False
-other,MONDO:0004980,atopic eczema,85,MMP (pan)|inhibitor,MMP (pan) inhibitors,1,0.012,small molecule,pan,2.0,0.28,SRD441,False
-other,MONDO:0004980,atopic eczema,85,NR1H2;NR1H3|agonist,NR1H2;NR1H3 agonists,1,0.012,small molecule,,2.0,0.28,rovazolac,False
-other,MONDO:0004980,atopic eczema,85,NTRK1|inhibitor,NTRK1 inhibitors,1,0.012,small molecule,,2.0,0.28,pegcantratinib,False
-other,MONDO:0004980,atopic eczema,85,PLA2G4A|inhibitor,PLA2G4A inhibitors,1,0.012,small molecule,selective,2.0,0.28,pf-5212372,False
-other,MONDO:0004980,atopic eczema,85,PTGDR|agonist,PTGDR agonists,1,0.012,small molecule,selective,2.0,0.28,ts-022,False
-other,MONDO:0004980,atopic eczema,85,RYR2|inhibitor,RYR2 inhibitors,1,0.012,small molecule,,2.0,0.28,jtv-519,False
-other,MONDO:0004980,atopic eczema,85,S1PR1|agonist,S1PR1 agonists,1,0.012,small molecule,selective,3.0,0.28,etrasimod,False
-other,MONDO:0004980,atopic eczema,85,TACR1|antagonist,TACR1 antagonists,1,0.012,small molecule,selective,3.0,0.28,tradipitant,False
-other,MONDO:0004980,atopic eczema,85,TNFRSF4|antagonist,TNFRSF4 antagonists,1,0.012,antibody,,2.0,0.28,telazorlimab,False
-other,MONDO:0004980,atopic eczema,85,TNFRSF4|depleter,TNFRSF4-directed depleters,1,0.012,antibody,,3.0,0.28,rocatinlimab,False
-other,MONDO:0004980,atopic eczema,85,TRPV1|antagonist,TRPV1 antagonists,1,0.012,small molecule,,3.0,0.28,asivatrep,False
-other,MONDO:0004980,atopic eczema,85,TYK2/JAK1|inhibitor,TYK2/JAK1 inhibitors,1,0.012,small molecule,dual,2.0,0.28,brepocitinib,False
-other,MONDO:0004980,atopic eczema,85,VDR|agonist,VDR agonists,1,0.012,small molecule,,2.0,0.28,CD2027,False
-other,MONDO:0004980,atopic eczema,85,IGHE|binder_neutralizer,anti-IGHE antibodies,1,0.012,antibody,,2.0,0.28,ligelizumab,False
-other,MONDO:0004980,atopic eczema,85,IL17C|binder_neutralizer,anti-IL17C antibodies,1,0.012,antibody,,2.0,0.28,MOR106,False
-other,MONDO:0004980,atopic eczema,85,IL1A|binder_neutralizer,anti-IL1A antibodies,1,0.012,antibody,,2.0,0.28,bermekimab,False
-other,MONDO:0004980,atopic eczema,85,IL1RL1|binder_neutralizer,anti-IL1RL1 antibodies,1,0.012,antibody,selective,2.0,0.28,astegolimab,False
-other,MONDO:0004980,atopic eczema,85,IL1RL2|binder_neutralizer,anti-IL1RL2 antibodies,1,0.012,antibody,selective,2.0,0.28,spesolimab,False
-other,MONDO:0004980,atopic eczema,85,IL31RA|binder_neutralizer,anti-IL31RA antibodies,1,0.012,antibody,,4.0,0.28,nemolizumab,False
-other,MONDO:0004980,atopic eczema,85,IL4R|binder_neutralizer,anti-IL4R antibodies,1,0.012,antibody,,4.0,0.28,dupilumab,False
-other,MONDO:0004980,atopic eczema,85,TNFSF4|binder_neutralizer,anti-TNFSF4 antibodies,1,0.012,antibody,,3.0,0.28,amlitelimab,False
-other,MONDO:0004980,atopic eczema,85,TSLP|binder_neutralizer,anti-TSLP antibodies,1,0.012,antibody,,3.0,0.28,tezepelumab,False
-other,MONDO:0004980,atopic eczema,85,bacterial cell membrane (antimicrobial peptide)|other,bacterial cell membrane (antimicrobial peptide),1,0.012,peptide,selective,2.0,0.28,DPK-060,False
-other,MONDO:0004980,atopic eczema,85,bacterial cell membrane (cationic peptide)|other,bacterial cell membrane (cationic peptide),1,0.012,peptide,selective,2.0,0.28,omiganan,False
-other,MONDO:0004980,atopic eczema,85,sPLA2 (pan)|inhibitor,sPLA2 (pan) inhibitors,1,0.012,small molecule,pan,2.0,0.28,MRX-6,False
+other,MONDO:0004980,atopic eczema,87,PDE4|inhibitor,PDE4 inhibitors,5,0.057,small molecule,selective,4.0,0.27,DRM02; an-2898; crisaborole; difamilast; leo-29102,True
+other,MONDO:0004980,atopic eczema,87,IL33|binder_neutralizer,anti-IL33 antibodies,4,0.046,antibody,selective,2.0,0.27,etokimab; itepekimab; torudokimab; tozorakimab,True
+other,MONDO:0004980,atopic eczema,87,JAK1|inhibitor,JAK1 inhibitors,3,0.034,small molecule,selective,4.0,0.27,abrocitinib; ivarmacitinib; upadacitinib,True
+other,MONDO:0004980,atopic eczema,87,CMA1|inhibitor,CMA1 inhibitors,2,0.023,small molecule,selective,2.0,0.27,ASB17061; SUN13834,False
+other,MONDO:0004980,atopic eczema,87,HRH4|antagonist,HRH4 antagonists,2,0.023,small molecule,selective,2.0,0.27,adriforant; jnj-39758979,False
+other,MONDO:0004980,atopic eczema,87,NR3C1|agonist,NR3C1 agonists,2,0.023,small molecule,selective,2.0,0.27,gw-870086; mapracorat,False
+other,MONDO:0004980,atopic eczema,87,PTGDR2|antagonist,PTGDR2 antagonists,2,0.023,small molecule,selective,2.0,0.27,fevipiprant; timapiprant,False
+other,MONDO:0004980,atopic eczema,87,TACR1|antagonist,TACR1 antagonists,2,0.023,small molecule,selective,3.0,0.27,serlopitant; tradipitant,False
+other,MONDO:0004980,atopic eczema,87,IL13|binder_neutralizer,anti-IL13 antibodies,2,0.023,antibody,selective,4.0,0.27,lebrikizumab; tralokinumab,False
+other,MONDO:0004980,atopic eczema,87,AHR|agonist,AHR agonists,1,0.011,small molecule,,4.0,0.27,tapinarof,False
+other,MONDO:0004980,atopic eczema,87,FNTB;PGGT1B|inhibitor,FNTB;PGGT1B inhibitors,1,0.011,small molecule,,2.0,0.27,antroquinonol,False
+other,MONDO:0004980,atopic eczema,87,GATA3|gene_expression_reduction,GATA3 antisense / siRNA,1,0.011,oligo,,2.0,0.27,hgd40,False
+other,MONDO:0004980,atopic eczema,87,HTR2A|agonist,HTR2A agonists,1,0.011,small molecule,,2.0,0.27,cis-urocanic acid,False
+other,MONDO:0004980,atopic eczema,87,HTR2B|antagonist,HTR2B antagonists,1,0.011,small molecule,,2.0,0.27,AM1030,False
+other,MONDO:0004980,atopic eczema,87,IGHE|depleter,IGHE-directed depleters,1,0.011,antibody,,2.0,0.27,fb-825,False
+other,MONDO:0004980,atopic eczema,87,INPP5D|activator,INPP5D activators,1,0.011,small molecule,,2.0,0.27,rosiptor,False
+other,MONDO:0004980,atopic eczema,87,JAK (pan)|inhibitor,JAK (pan) inhibitors,1,0.011,small molecule,pan,2.0,0.27,delgocitinib,False
+other,MONDO:0004980,atopic eczema,87,JAK (pan)/SYK|inhibitor,JAK (pan)/SYK inhibitors,1,0.011,small molecule,pan,2.0,0.27,gusacitinib,False
+other,MONDO:0004980,atopic eczema,87,JAK1/JAK2|inhibitor,JAK1/JAK2 inhibitors,1,0.011,small molecule,dual,3.0,0.27,baricitinib,False
+other,MONDO:0004980,atopic eczema,87,JAK1/JAK3|inhibitor,JAK1/JAK3 inhibitors,1,0.011,small molecule,dual,2.0,0.27,ifidancitinib,False
+other,MONDO:0004980,atopic eczema,87,MMP (pan)|inhibitor,MMP (pan) inhibitors,1,0.011,small molecule,pan,2.0,0.27,SRD441,False
+other,MONDO:0004980,atopic eczema,87,NR1H2;NR1H3|agonist,NR1H2;NR1H3 agonists,1,0.011,small molecule,,2.0,0.27,rovazolac,False
+other,MONDO:0004980,atopic eczema,87,NTRK1|inhibitor,NTRK1 inhibitors,1,0.011,small molecule,,2.0,0.27,pegcantratinib,False
+other,MONDO:0004980,atopic eczema,87,PLA2G4A|inhibitor,PLA2G4A inhibitors,1,0.011,small molecule,selective,2.0,0.27,pf-5212372,False
+other,MONDO:0004980,atopic eczema,87,PTGDR|agonist,PTGDR agonists,1,0.011,small molecule,selective,2.0,0.27,ts-022,False
+other,MONDO:0004980,atopic eczema,87,RYR2|inhibitor,RYR2 inhibitors,1,0.011,small molecule,,2.0,0.27,jtv-519,False
+other,MONDO:0004980,atopic eczema,87,S1PR1|agonist,S1PR1 agonists,1,0.011,small molecule,selective,3.0,0.27,etrasimod,False
+other,MONDO:0004980,atopic eczema,87,TNFRSF4|antagonist,TNFRSF4 antagonists,1,0.011,antibody,,2.0,0.27,telazorlimab,False
+other,MONDO:0004980,atopic eczema,87,TNFRSF4|depleter,TNFRSF4-directed depleters,1,0.011,antibody,,3.0,0.27,rocatinlimab,False
+other,MONDO:0004980,atopic eczema,87,TRPV1|antagonist,TRPV1 antagonists,1,0.011,small molecule,,3.0,0.27,asivatrep,False
+other,MONDO:0004980,atopic eczema,87,TYK2/JAK1|inhibitor,TYK2/JAK1 inhibitors,1,0.011,small molecule,dual,2.0,0.27,brepocitinib,False
+other,MONDO:0004980,atopic eczema,87,VDR|agonist,VDR agonists,1,0.011,small molecule,,2.0,0.27,CD2027,False
+other,MONDO:0004980,atopic eczema,87,IGHE|binder_neutralizer,anti-IGHE antibodies,1,0.011,antibody,,2.0,0.27,ligelizumab,False
+other,MONDO:0004980,atopic eczema,87,IL17C|binder_neutralizer,anti-IL17C antibodies,1,0.011,antibody,,2.0,0.27,MOR106,False
+other,MONDO:0004980,atopic eczema,87,IL1A|binder_neutralizer,anti-IL1A antibodies,1,0.011,antibody,,2.0,0.27,bermekimab,False
+other,MONDO:0004980,atopic eczema,87,IL1RL1|binder_neutralizer,anti-IL1RL1 antibodies,1,0.011,antibody,selective,2.0,0.27,astegolimab,False
+other,MONDO:0004980,atopic eczema,87,IL1RL2|binder_neutralizer,anti-IL1RL2 antibodies,1,0.011,antibody,selective,2.0,0.27,spesolimab,False
+other,MONDO:0004980,atopic eczema,87,IL31RA|binder_neutralizer,anti-IL31RA antibodies,1,0.011,antibody,,4.0,0.27,nemolizumab,False
+other,MONDO:0004980,atopic eczema,87,IL4R|binder_neutralizer,anti-IL4R antibodies,1,0.011,antibody,,4.0,0.27,dupilumab,False
+other,MONDO:0004980,atopic eczema,87,TNFSF4|binder_neutralizer,anti-TNFSF4 antibodies,1,0.011,antibody,,3.0,0.27,amlitelimab,False
+other,MONDO:0004980,atopic eczema,87,TSLP|binder_neutralizer,anti-TSLP antibodies,1,0.011,antibody,,3.0,0.27,tezepelumab,False
+other,MONDO:0004980,atopic eczema,87,bacterial cell membrane (antimicrobial peptide)|other,bacterial cell membrane (antimicrobial peptide),1,0.011,peptide,selective,2.0,0.27,DPK-060,False
+other,MONDO:0004980,atopic eczema,87,bacterial cell membrane (cationic peptide)|other,bacterial cell membrane (cationic peptide),1,0.011,peptide,selective,2.0,0.27,omiganan,False
+other,MONDO:0004980,atopic eczema,87,sPLA2 (pan)|inhibitor,sPLA2 (pan) inhibitors,1,0.011,small molecule,pan,2.0,0.27,MRX-6,False
 other,MONDO:0004691,autosomal dominant polycystic kidney disease,3,ABL1;BCR;SRC|inhibitor,ABL1;BCR;SRC inhibitors,1,0.333,small molecule,,2.0,0.0,bosutinib,False
 other,MONDO:0004691,autosomal dominant polycystic kidney disease,3,AVPR2|antagonist,AVPR2 antagonists,1,0.333,small molecule,,3.0,0.0,lixivaptan,False
 other,MONDO:0004691,autosomal dominant polycystic kidney disease,3,EGFR/HER2/VEGFR/SRC multikinase|inhibitor,EGFR/HER2/VEGFR/SRC multikinase inhibitors,1,0.333,small molecule,pan,2.0,0.0,tesevatinib,False
@@ -3013,7 +3013,7 @@ other,MONDO:0021178,injury,6,IGF2R|antagonist,IGF2R antagonists,1,0.167,small mo
 other,MONDO:0021178,injury,6,bacterial cell membrane (quaternary ammonium antiseptic)|other,bacterial cell membrane (quaternary ammonium antiseptic),1,0.167,small molecule,pan,2.0,0.25,cetrimide,False
 other,MONDO:0011385,intervertebral disk degenerative disorder,7,BMPR1B|agonist,BMPR1B agonists,1,0.143,protein,,2.0,0.71,radotermin,False
 other,MONDO:0011385,intervertebral disk degenerative disorder,7,TGFB1|binder_neutralizer,anti-TGFB1 antibodies,1,0.143,peptide,,2.0,0.71,YH14618,False
-other,MONDO:0005348,keloid,5,CCN2|gene_expression_reduction,CCN2 antisense / siRNA,1,0.2,oligo,,2.0,0.0,RXI-109,False
+other,MONDO:0005348,keloid,5,CCN2|gene_expression_reduction,CCN2 antisense / siRNA,1,0.2,oligo,selective,2.0,0.0,RXI-109,False
 other,MONDO:0005348,keloid,5,HSPB6|other,HSPB6,1,0.2,peptide,,2.0,0.0,azx-100,False
 other,MONDO:0005348,keloid,5,MIR29B1|replacement,MIR29B1 replacement / gene therapy,1,0.2,oligo,,2.0,0.0,remlarsen,False
 other,MONDO:0005348,keloid,5,TGFBR1;TGFBR2|agonist,TGFBR1;TGFBR2 agonists,1,0.2,protein,,2.0,0.0,avotermin,False
@@ -3069,11 +3069,11 @@ other,MONDO:0024575,pregnancy disorder,3,OXTR|antagonist,OXTR antagonists,1,0.33
 other,MONDO:0024575,pregnancy disorder,3,PTGFR|antagonist,PTGFR antagonists,1,0.333,small molecule,,2.0,0.0,ebopiprant,False
 other,MONDO:0004169,premenstrual tension,4,ESR1;ESR2|agonist,ESR1;ESR2 agonists,1,0.25,small molecule,,2.0,0.0,estriol,False
 other,MONDO:0100324,primary focal segmental glomerulosclerosis,2,KEAP1|inhibitor,KEAP1 inhibitors,1,0.5,small molecule,,2.0,0.0,cxa-10,False
-other,MONDO:0100324,primary focal segmental glomerulosclerosis,2,CD40|binder_neutralizer,anti-CD40 antibodies,1,0.5,antibody,,2.0,0.0,bleselumab,False
+other,MONDO:0100324,primary focal segmental glomerulosclerosis,2,CD40|binder_neutralizer,anti-CD40 antibodies,1,0.5,antibody,selective,2.0,0.0,bleselumab,False
 other,MONDO:0026045,prurigo nodularis,2,IL31RA|binder_neutralizer,anti-IL31RA antibodies,1,0.5,antibody,,4.0,0.0,nemolizumab,False
 other,MONDO:0026045,prurigo nodularis,2,OSMR|binder_neutralizer,anti-OSMR antibodies,1,0.5,antibody,,2.0,0.0,vixarelimab,False
 other,MONDO:0043771,radiodermatitis,3,NFE2L2|activator,NFE2L2 activators,1,0.333,small molecule,,2.0,0.67,omaveloxolone,False
-other,MONDO:0006603,reactive cutaneous fibrous lesion,1,CCN2|gene_expression_reduction,CCN2 antisense / siRNA,1,1.0,oligo,,2.0,0.0,PF-06473871,False
+other,MONDO:0006603,reactive cutaneous fibrous lesion,2,CCN2|gene_expression_reduction,CCN2 antisense / siRNA,2,1.0,oligo,selective,2.0,0.0,PF-06473871; RXI-109,False
 other,MONDO:0009179,recessive dystrophic epidermolysis bullosa,7,COL7A1|replacement,COL7A1 replacement / gene therapy,5,0.714,gene therapy;protein,selective,4.0,0.0,Hologene 7; PTR-01; beremagene geperpavec; dabocemagene autoficel; prademagene zamikeracel,True
 other,MONDO:0009179,recessive dystrophic epidermolysis bullosa,7,COL7A1|other,COL7A1,1,0.143,oligo,,2.0,0.0,QR-313,False
 other,MONDO:0009179,recessive dystrophic epidermolysis bullosa,7,TMSB4X|replacement,TMSB4X replacement / gene therapy,1,0.143,peptide,,2.0,0.0,thymosin .beta.-4,False

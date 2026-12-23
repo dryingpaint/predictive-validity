@@ -730,7 +730,7 @@
   "mechanism_key": "IL13|binder_neutralizer",
   "mechanism": "anti-IL13 antibodies",
   "class_programs": 2,
-  "class_share": 0.024,
+  "class_share": 0.023,
   "modality_groups": [
    "antibody"
   ],
@@ -749,7 +749,7 @@
   "mechanism_key": "CMA1|inhibitor",
   "mechanism": "CMA1 inhibitors",
   "class_programs": 2,
-  "class_share": 0.024,
+  "class_share": 0.023,
   "modality_groups": [
    "small molecule"
   ],
@@ -761,25 +761,6 @@
   "order": 1043
  },
  {
-  "slug": "atopic-eczema-jak1-inhibitors",
-  "area": "other",
-  "disease": "atopic eczema",
-  "mondo_id": "MONDO:0004980",
-  "mechanism_key": "JAK1|inhibitor",
-  "mechanism": "JAK1 inhibitors",
-  "class_programs": 2,
-  "class_share": 0.024,
-  "modality_groups": [
-   "small molecule"
-  ],
-  "members": [
-   "abrocitinib",
-   "upadacitinib"
-  ],
-  "furthest_phase": 4,
-  "order": 1044
- },
- {
   "slug": "atopic-eczema-nr3c1-agonists",
   "area": "other",
   "disease": "atopic eczema",
@@ -787,7 +768,7 @@
   "mechanism_key": "NR3C1|agonist",
   "mechanism": "NR3C1 agonists",
   "class_programs": 2,
-  "class_share": 0.024,
+  "class_share": 0.023,
   "modality_groups": [
    "small molecule"
   ],
@@ -806,7 +787,7 @@
   "mechanism_key": "PTGDR2|antagonist",
   "mechanism": "PTGDR2 antagonists",
   "class_programs": 2,
-  "class_share": 0.024,
+  "class_share": 0.023,
   "modality_groups": [
    "small molecule"
   ],
@@ -3975,7 +3956,7 @@
   "mechanism_key": "F10|inhibitor",
   "mechanism": "F10 inhibitors",
   "class_programs": 2,
-  "class_share": 0.25,
+  "class_share": 0.222,
   "modality_groups": [
    "small molecule"
   ],
@@ -4051,7 +4032,7 @@
   "mechanism_key": "HRH4|antagonist",
   "mechanism": "HRH4 antagonists",
   "class_programs": 2,
-  "class_share": 0.024,
+  "class_share": 0.023,
   "modality_groups": [
    "small molecule"
   ],
@@ -4660,5 +4641,234 @@
   ],
   "furthest_phase": 3,
   "order": 1278
+ },
+ {
+  "slug": "atopic-eczema-tacr1-antagonists",
+  "area": "other",
+  "disease": "atopic eczema",
+  "mondo_id": "MONDO:0004980",
+  "mechanism_key": "TACR1|antagonist",
+  "mechanism": "TACR1 antagonists",
+  "class_programs": 2,
+  "class_share": 0.023,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "serlopitant",
+   "tradipitant"
+  ],
+  "furthest_phase": 3,
+  "order": 1279
+ },
+ {
+  "slug": "digestive-system-infectious-disorder-bacterial-beta-lactamase-diazabicyclooctane-inhibitors",
+  "area": "infectious_disease",
+  "disease": "digestive system infectious disorder",
+  "mondo_id": "MONDO:0043424",
+  "mechanism_key": "bacterial beta-lactamase (diazabicyclooctane)|inhibitor",
+  "mechanism": "bacterial beta-lactamase (diazabicyclooctane) inhibitors",
+  "class_programs": 2,
+  "class_share": 0.5,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "avibactam",
+   "relebactam"
+  ],
+  "furthest_phase": 4,
+  "order": 1280
+ },
+ {
+  "slug": "digestive-system-infectious-disorder-bacterial-pbp-beta-lactam-inhibitors",
+  "area": "infectious_disease",
+  "disease": "digestive system infectious disorder",
+  "mondo_id": "MONDO:0043424",
+  "mechanism_key": "bacterial PBP (beta-lactam)|inhibitor",
+  "mechanism": "bacterial PBP (beta-lactam) inhibitors",
+  "class_programs": 2,
+  "class_share": 0.5,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "ancremonam",
+   "ceftolozane"
+  ],
+  "furthest_phase": 2,
+  "order": 1281
+ },
+ {
+  "slug": "eosinophilic-esophagitis-anti-il13-antibodies",
+  "area": "allergy",
+  "disease": "eosinophilic esophagitis",
+  "mondo_id": "MONDO:0005361",
+  "mechanism_key": "IL13|binder_neutralizer",
+  "mechanism": "anti-IL13 antibodies",
+  "class_programs": 2,
+  "class_share": 0.333,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "cendakimab",
+   "dectrekumab"
+  ],
+  "furthest_phase": 3,
+  "order": 1282
+ },
+ {
+  "slug": "hepatocellular-carcinoma-anti-igf1r-antibodies",
+  "area": "oncology",
+  "disease": "hepatocellular carcinoma",
+  "mondo_id": "MONDO:0007256",
+  "mechanism_key": "IGF1R|binder_neutralizer",
+  "mechanism": "anti-IGF1R antibodies",
+  "class_programs": 2,
+  "class_share": 0.026,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "cixutumumab",
+   "veligrotug"
+  ],
+  "furthest_phase": 2,
+  "order": 1283
+ },
+ {
+  "slug": "hepatocellular-carcinoma-met-vegfr-multikinase-inhibitors",
+  "area": "oncology",
+  "disease": "hepatocellular carcinoma",
+  "mondo_id": "MONDO:0007256",
+  "mechanism_key": "MET/VEGFR multikinase|inhibitor",
+  "mechanism": "MET/VEGFR multikinase inhibitors",
+  "class_programs": 2,
+  "class_share": 0.026,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "cabozantinib",
+   "golvatinib"
+  ],
+  "furthest_phase": 4,
+  "order": 1284
+ },
+ {
+  "slug": "hypertensive-disorder-nr3c2-antagonists",
+  "area": "cardiovascular",
+  "disease": "hypertensive disorder",
+  "mondo_id": "MONDO:0005044",
+  "mechanism_key": "NR3C2|antagonist",
+  "mechanism": "NR3C2 antagonists",
+  "class_programs": 2,
+  "class_share": 0.1,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "esaxerenone",
+   "ocedurenone"
+  ],
+  "furthest_phase": 3,
+  "order": 1285
+ },
+ {
+  "slug": "nevoid-basal-cell-carcinoma-syndrome-smo-antagonists",
+  "area": "oncology",
+  "disease": "nevoid basal cell carcinoma syndrome",
+  "mondo_id": "MONDO:0007187",
+  "mechanism_key": "SMO|antagonist",
+  "mechanism": "SMO antagonists",
+  "class_programs": 2,
+  "class_share": 0.667,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "patidegib",
+   "sonidegib"
+  ],
+  "furthest_phase": 3,
+  "order": 1286
+ },
+ {
+  "slug": "primary-biliary-cholangitis-slc10a2-inhibitors",
+  "area": "gastroenterology",
+  "disease": "primary biliary cholangitis",
+  "mondo_id": "MONDO:0005388",
+  "mechanism_key": "SLC10A2|inhibitor",
+  "mechanism": "SLC10A2 inhibitors",
+  "class_programs": 2,
+  "class_share": 0.125,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "linerixibat",
+   "maralixibat"
+  ],
+  "furthest_phase": 2,
+  "order": 1287
+ },
+ {
+  "slug": "reactive-cutaneous-fibrous-lesion-ccn2-antisense-sirna",
+  "area": "other",
+  "disease": "reactive cutaneous fibrous lesion",
+  "mondo_id": "MONDO:0006603",
+  "mechanism_key": "CCN2|gene_expression_reduction",
+  "mechanism": "CCN2 antisense / siRNA",
+  "class_programs": 2,
+  "class_share": 1.0,
+  "modality_groups": [
+   "oligo"
+  ],
+  "members": [
+   "PF-06473871",
+   "RXI-109"
+  ],
+  "furthest_phase": 2,
+  "order": 1288
+ },
+ {
+  "slug": "transplant-rejection-anti-cd40-antibodies",
+  "area": "autoimmune",
+  "disease": "transplant rejection",
+  "mondo_id": "MONDO:1010185",
+  "mechanism_key": "CD40|binder_neutralizer",
+  "mechanism": "anti-CD40 antibodies",
+  "class_programs": 2,
+  "class_share": 0.222,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "bleselumab",
+   "iscalimab"
+  ],
+  "furthest_phase": 2,
+  "order": 1289
+ },
+ {
+  "slug": "venous-thromboembolism-f11-blockers",
+  "area": "cardiovascular",
+  "disease": "venous thromboembolism",
+  "mondo_id": "MONDO:0005399",
+  "mechanism_key": "F11|binder_neutralizer",
+  "mechanism": "F11 blockers",
+  "class_programs": 2,
+  "class_share": 0.222,
+  "modality_groups": [
+   "antibody",
+   "small molecule"
+  ],
+  "members": [
+   "milvexian",
+   "osocimab"
+  ],
+  "furthest_phase": 2,
+  "order": 1290
  }
 ]

@@ -1,0 +1,286 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/digestive-system-infectious-disorder-bacterial-pbp-beta-lactam-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract (PMID 22064538) holds the quote verbatim; epub 2011-11-07. Untested/not_measured is sound: cIAI trials presume eradication from clinical cure. Takeda 2006 used lung, urinary and burn models, not thigh."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF rule 6 (dating: congress abstract)",
+   "note": "Year only: a published ASM Microbe 2017 report (PMC6459577) says LYS228 preclinical PK/PD was presented there (Sat-297), so the opener may be 2017; the abstract itself was not found. Quote verbatim in the PubMed abstract; Crossref online date 2018-10-15.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: year stays 2018. The ASM Microbe 2017 report (PMC6459577, Sat-297) mentions LYS228 preclinical PK/PD only, not the thigh model or its target; no earlier public thigh data were read. Untested opener stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Mice were dosed to mimic human 1 g q8h exposure; no target of the model's own stated, so untested stands as an opener."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote near-verbatim (PubMed prints +/- for ±); epub 2012-12-28 confirmed. Target stated, untested until human attainment shown."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF rule 6 (dating: earliest public date)",
+   "note": "Year only. Quote verbatim in bundle ClinPharmR; its PTA table shows 30-35% T>MIC reached in ~100% at MIC ≤8, so same holds. Review posting date not found: earliest archive capture 2015-03-31; the 2014 label gives no attainment.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does the review PDF Last-Modified header (23 Jan 2015; approval 19 Dec 2014) set the year, and is the 2012 target a retrodiction given 2010 volunteer PK? Kept same, 2014; header re-read, web archive offline."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF rule 6 (dating: congress abstract)",
+   "note": "Year only: a published ASM Microbe 2017 report (PMC6459577) says LYS228 preclinical PK/PD was presented there (Sat-297), so the opener may be 2017; the abstract itself was not found. Quote verbatim in the PubMed abstract; Crossref online date 2018-10-15.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: year stays 2018. The ASM Microbe 2017 report (PMC6459577, Sat-297) mentions LYS228 preclinical PK/PD only, not the thigh model or its target; no earlier public thigh data were read. Untested opener stands."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Full text read (PMC6591616); quote matches bar the subscript. Osborn names the thigh driver but sets no numbers side by side. As free drug, 2 g q8h on day 6 (72.7% total) is below the 83% upper bound: partial at best."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. But Cubist's Phase 2 cIAI topline was public 16-17 June 2011 (BioCentury 2011-06-17), before this paper's epub of 2011-11-07; see missing and rule_questions."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "House rule: a model first made public after the patient result was known is retro",
+   "note": "Appended by the adjudicator. Lucasti 2014 abstract read (PubMed/PMC; full text not open): quote verbatim. BioCentury 17 June 2011 read: topline 91% vs 94%. Bulik was online 7 Nov 2011, later, so retro. An ICAAC 2010 thigh abstract was not searched.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read (PMC4412191): quote verbatim, epub 2015-02-10, registry 2015-01-15. Topline dated 16 Dec 2013 by trade-press reprints (release not opened). Solomkin cites no animal model. Judgement text should say Phase 2 was public June 2011."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF efficacy: primary endpoint governs; an unselected trial counts for a biomarker context only at ≥80% of its population; CHECKER_BRIEF 3 (conditions never tested → untested)",
+   "note": "Quote verbatim in abstract (paywalled; full text not read). The patient side is a 13-v-11 secondary subgroup, about 3% of the trial, with inoculum unmeasured; the model's high-inoculum ESBL condition was never tested in patients.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy rule: the primary endpoint governs and a subgroup counts only at 80% of the trial. A 13-v-11 subgroup with inoculum unmeasured is no comparison. Untested (not_measured), kept on its own track; retrodiction flag removed per house rule."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF rule 6 (dating: congress abstract)",
+   "note": "Year only: a published ASM Microbe 2017 report (PMC6459577) says LYS228 preclinical PK/PD was presented there (Sat-297), so the opener may be 2017; the abstract itself was not found. Quote verbatim in the PubMed abstract; Crossref online date 2018-10-15.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: year stays 2018. The ASM Microbe 2017 report (PMC6459577, Sat-297) mentions LYS228 preclinical PK/PD only, not the thigh model or its target; no earlier public thigh data were read. Untested opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ClinicalTrials.gov v2 record read: whyStopped verbatim, results posted 2019-10-08, clinical success 2/2 on LYS228 and 0/1 on standard of care, dosing every 6 h, no PK values posted. Untested/unsettled is right."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF rule 6 (dating: earliest public date)",
+   "note": "Year only. Quote verbatim in bundle MedR; PharmR calls the reversible hyaline droplets 'not expected to be clinically adverse'. Posting date not found (first archive capture 2015-03-31); the label omits the kidney finding. Safety pool is about half cIAI (482).",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: toxicology and the patient renal signal first public in one review (same or retro?); pool is 47% cIAI (mostly another disease?); does the 23 Jan 2015 Last-Modified header set the year? Kept same, 2014."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read: quote verbatim; Osborn gives nonclinical metabolism and renal elimination only, no toxicology findings. Untested/unpublished stands. Novartis and Boston Pharmaceuticals documents not searched."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract (PMID 23629705) holds the quote verbatim; epub 2013-04-29. A tazobactam %Time>threshold target is stated, with no human attainment public yet, so the untested opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF rule 6 (dating: earliest public date)",
+   "note": "Year only. Quote verbatim in bundle ClinPharmR (p. 23); same/partial holds on the footing of dose 3 (simulated attainment, to MIC 1). The three review PDFs carry Last-Modified 2015-01-23, so 2015 is likely; archive lookup was offline.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does the review PDF Last-Modified header (23 Jan 2015) set the year at 2015 for a comparison public only in the review package? Kept same (partial), 2014; the status does not depend on it."
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF dose (a target scores on the track of the model that stated it; whether the reached dose worked is efficacy); CHECKER_BRIEF 3 (`same` on a target the system never stated)",
+   "note": "Quote verbatim (MicroR p. 97). It shows a flat exposure-response on few Phase 2 failures, not attainment; the 30% T>MIC target is the thigh model's and the simulation runs on clinical PK. Propose untested (unsettled); review likely posted 2015.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose rule: a target scores on the track of the model that stated it. The 30% T>MIC target is the thigh model's and attainment is dose 3's comparison; a flat Phase 2 exposure-response is inconclusive. Untested (unsettled); year unchanged."
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF dose (whether the reached dose worked is the efficacy question)",
+   "note": "Quote verbatim in PubMed abstract (PMID 29596902, epub 2018-03-27); full text paywalled, obese cure rates unread. Retro by date is right, but the check is cure rates, not exposure, and the 32.2% target is the thigh model's: cell is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: a post-Phase 3 simulation checked by cure rates, not exposure, on a target the thigh model stated: dose retro, efficacy retro, or untested? Kept retro under dose. Abstract only; full text paywalled."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract (PMID 17145788) holds the quote verbatim; epub 2006-12-04. No patient treated then, so the untested opener stands. An earlier congress abstract was not searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF rule 5 (unsettled: patients measured, result inconclusive); status table (`same` needs a comparison showing agreement)",
+   "note": "Quote verbatim (MicroR p. 147), but the same review gives cure 94.4% at MIC ≤8 vs 85.7% at ≥16 (E. coli 95.2% vs 100%) and calls failure-MIC correlation difficult; MedR says insufficient data. Propose untested (unsettled); year likely 2015.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5 and status table: at patient level `same` needs outcome to follow MIC; too few high-MIC isolates were treated and the medical reviewer found the data insufficient. Untested (unsettled), strengthening the 2006 opener; year unchanged."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract (PMID 30038040) holds the quote, MIC90 printed as MIC(90); first in PubMed 2018-07-25. NCT03354754 re-read: 2 on LYS228, results 2019-10-08, no outcome by MIC. Untested (unsettled) stands. ASM Microbe 2017 posters not checked.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF rule 6 (dating: earliest public date)",
+   "note": "Year only; retro holds either way. Quote verbatim (MicroR p. 76); sepsis studies are sponsor reports, public after the Dec 2013 topline. PDF Last-Modified 2015-01-23, so 2015 is likely. Earlier congress showing not searched; Takeda 2007 abstract has no sepsis model.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: does the review PDF Last-Modified header (23 Jan 2015) set the year at 2015? Kept retro, 2014; retro holds under either year. ICAAC 2010-2013 abstracts for the sepsis studies were not searched."
+  }
+ ],
+ "missing": [
+  "Possible owed efficacy entry, ceftolozane thigh track, 2011: Phase 2 cIAI trial NCT01147640 (Lucasti 2014, https://doi.org/10.1128/AAC.00049-14; cure 83.6% vs 96.0% mMITT, not powered). Topline was public 16-17 June 2011 (Cubist release reported by BioCentury, https://www.biocentury.com/article/31411/cubist-reports-phase-ii-data: 91% vs 94%). The draft lists it only under patient_trials and says its pre-2014 publicity was unchecked.",
+  "Not owed, for the record: Weiss 2019 (https://doi.org/10.1128/AAC.02214-18, online Jan 2019) repeats the LYS228 neutropenic thigh model with KPC-2/NDM-1 K. pneumoniae and adds a murine pyelonephritis model (urinary, not this disease); it could be cited on the ancremonam thigh track.",
+  "Not owed: Takeda 2007 (https://doi.org/10.1128/AAC.00860-06, epub 2006-12-04) tested FR264205 (ceftolozane) in murine lung, urinary tract and burn-wound P. aeruginosa models; none is the thigh model or an abdominal model, and none was compared with cIAI patients.",
+  "Not checked as a further patient result for ceftolozane: the Japanese single-arm cIAI trial (J Infect Chemother, PMID 30528561, online Dec 2018).",
+  "Models check, not searched: congress abstracts (ICAAC 2010-2013) for the Monte Carlo dose-selection simulations and the mouse sepsis studies (CRE060041, CXA201-M-010, CXA201-M-014). An earlier public date would move those tracks' first-use year, and a sepsis showing before December 2013 would make that track an untested opener plus `same` rather than `retro`.",
+  "Models check, not owed: the FDA microbiology review (https://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/206829Orig1s000MicroR.pdf) also describes mouse pneumonia, burn-wound and urinary infection models and a rabbit tissue-penetration model; none is abdominal and none was compared with cIAI patients."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy retrodiction for a me-too beta-lactam: the first public ceftolozane thigh paper (Bulik, Nov 2011) post-dates the drug's own Phase 2 cIAI topline (June 2011) and decades of patient results for other PBP inhibitors. Read literally the track is a retrodiction until Phase 3; the draft treats it as prospective. I kept `same` for Phase 3 as the first prospective prediction after the model.",
+  "Dose retrodiction: ceftolozane human PK at 1 g q8h was public in 2010 (Ge, PMID 20457817), before the thigh target (Craig, Dec 2012). Is the target then a retrodiction for dose, or does the 2014 patient population-PK attainment count as a fresh prospective test?",
+  "Safety: the toxicology and the patient renal signal first became public in the same FDA review, while general trial safety was public earlier (Dec 2013 topline, Lucasti June 2014). Is that `same` or `retro`?",
+  "Safety pool: the medical review's renal statement covers Phase 3 cIAI (482) and urinary infection (533) together. Is a pool that is just under half this disease 'mostly from another disease' (untested, unsettled)?",
+  "Canovas 2020: if the adjudicator accepts `untested`, the entry cannot carry `retrodiction: true`; should it stay as an untested entry on its own track or be dropped?",
+  "Models check: is a population-PK Monte Carlo simulation a model system with its own dose track? It is built on clinical PK, states no target of its own (30-32% T>MIC is the thigh model's) and is the human-attainment side of the thigh track's 2014 `same`, so scoring it again counts one comparison twice.",
+  "Models check, Xiao 2018: a simulation run after Phase 3 and checked by the trials' cure rates rather than measured exposure. Does it sit under dose as `retro`, under efficacy as `retro`, or as untested under dose?",
+  "Models check, MIC track: the draft sets prediction_level `patient`. If the level were `class` (low MICs predict the drug works), the 2014 entry could stay `same` on the Phase 3 result; at patient level too few high-MIC isolates were treated to test it. Which level does a susceptibility test carry?",
+  "Models check, FDA review dating: the ClinPharm, medical and microbiology review PDFs all carry Last-Modified 23 Jan 2015. Does that header set the year (2015) for entries whose comparison is public only in the review package, here dose 3, 7, 8, efficacy 7, 9 and safety 1?"
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/digestive-system-infectious-disorder-bacterial-pbp-beta-lactam-inhibitors.json",
+  "output": "unknown keys: {}\n0 findings",
+  "findings": [],
+  "checked_by": "CHECKER_BRIEF / models"
+ }
+}

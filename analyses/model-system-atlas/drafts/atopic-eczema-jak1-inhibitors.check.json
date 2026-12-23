@@ -206,6 +206,36 @@
    "status_supported": true,
    "checked_by": "CHECKER_BRIEF / models",
    "note": "Lancet abstract (PMID 34023008): quote verbatim; EASI-75 70%/60%, vIGA 48%/39% at 15 mg. AbbVie release of 18 June 2020 opened and confirms co-primaries met before the model went online 2020-12-05: retro, year 2020, within_2x hold."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMID 26832189 abstract only (paywalled): quote verbatim; 0.3, 1.0, 3.0 mg/kg, p-JAK1 and p-STAT3 by western blot; online 2016-01-29. Oral route not in abstract. PubMed shows no pSTAT in dosed people; untested, not_measured holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Cosgrove 2013 abstract (PMID 24581322): quote verbatim, 299 client-owned dogs; online 2013-11-21 (epub_year is null, year unchanged). Same opener as entries 1 and 3; no source ties the dogs to ivarmacitinib. Untested opener holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Zhao 2021 full text (PMC8351769): quote verbatim; primary IGA 54.3%/25.7% vs 5.7%; no dog or oclacitinib mention. Reistone release of 2020-10-26 opened (BioSpace): primary endpoint met, so 2020 holds. Registry 2023-05-09 and Phase 3 abstract quote confirmed."
   }
  ],
  "missing": [

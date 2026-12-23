@@ -1,0 +1,416 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/hemophilia-b-anti-tfpi-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hilden 2012 resolves (PMID 22563084, epub 2012-05-04); quote verbatim in abstract. Untested opener fits. Nordfang 1991 first-use year and hemophilia B donors not re-verified."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Waters 2017 (epub 2017-06-08): quote is the first clause of the abstract conclusion, verbatim. Same paper spikes patient plasma and doses healthy men; stated comparison holds. Donor hemophilia type not in abstract."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shapiro 2019 quote verbatim in abstract; 8 HBwI exposed. NCT03196284 results posted 2021-10-22, with free TFPI and thrombin generation outcomes. ASH 2018 abstract not found; Eichler 2018 has earlier patient thrombin generation (see missing)."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Patel-Hett 2019 (epub 2019-07-23) quote verbatim in abstract. Published after Cardinal 2018 (epub 2018-07-20) and Waters 2017, so retro holds. Hemophilia B donor count not in abstract."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mahlangu full text read: quote verbatim; 3 of 26 hemophilia B. NCT02974855 posting of 2019-12-04 does carry thrombin generation, dPT, total TFPI, D-dimer and F1+2 outcomes, so 2019 holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Parng 2018 (epub 2018-03-20) quote verbatim in abstract. Public after concizumab human thrombin generation (Waters 2017): retro under the target rule. Earlier congress posting of the monkey PD not checked."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cardinal 2018 (epub 2018-07-20) quote verbatim in abstract; healthy volunteers. NCT02531815 has no posted results. Pairing year is the later side, 2018 either way."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same Mahlangu passage, verbatim in full text; registry PD posting 2019-12-04 confirmed. Strengthening same is supported; cohort is 23 hemophilia A, 3 hemophilia B."
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 3 (untested only when no quote exists) and rule 6 (dating by earliest public date); engagement: healthy volunteers or patients count",
+   "note": "Gu 2017 quote verbatim in abstract, but Mancuso 2022 full text does quote phase 1 patient PD: 'PD analyses showed dose-dependent suppression of circulating TFPI', citing Chowdary ASH 2018 (abstract not opened). Append same, 2018.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: is this opener a retrodiction on concizumab human PD (2015), like Parng 2018? Drafter's untested kept at 2017 (house rule: opener stays); the 2018 phase 1 patient PD is appended as engagement 10, same."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Agersø 2014 (epub 2014-02-22) quote verbatim in abstract; PK and TMDD only, no human target or margin. Alhemo label (openFDA) confirms monkey thrombi at 308-fold or more; no pre-2020 public source found."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Parng 2018 quote verbatim in abstract; the paper itself says the comparison was retrospective, so retro holds. Which human study supplied the exposures is not in the abstract."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gu 2017 quote verbatim in abstract; a model offered for prediction with no stated human exposure, regimen or margin. no_prediction fits."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hilden 2012 quote verbatim in abstract. Rabbit is antibody-induced hemophilia A per the same group's Lauritzen 2019 abstract; Erhardtsen 1995 first-use year not re-verified.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: is an antibody-induced hemophilia A rabbit an admissible class efficacy model on a hemophilia B tile when no FIX-deficient animal was used? Drafter's track kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shapiro 2019 quote verbatim in abstract; HBwI ABR 5.9 (4.2; 8.5) confirmed. Registry primary outcome is number of bleeding episodes. Year 2019 stands; no 2018 abstract found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2023,
+   "rule": "Checker rule: a year later than the earliest public date (congress abstract); evidence rule 6",
+   "note": "Chowdary 2024 quote verbatim in abstract; status same supported. But explorer8 primary analysis was public at ISTH 2023 (OC 59.1, doi 10.1016/j.rpth.2023.100444; title-level read) and ASH 2023. Year should be 2023.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 (earliest public date): explorer8 primary analysis was presented at ISTH 2023 (OC 59.1, title-level read). Status same stands; year set to 2023, source stays the 2024 paper."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2023,
+   "rule": "Retrodiction rule (a prospective model marked retrodiction) and rule 6 (a track opens at its own drug's first use in the model)",
+   "note": "Jin 2026 quote found in full text. But PF-06741086 cut tail bleeding in hemophilia A mice at ASH 2016 (doi 10.1182/blood.v128.22.3761.3761), before any anti-TFPI patient efficacy. Prospective: same at BASIS, public 2023.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: are FIX- and FVIII-deficient mice one system? Drafter's pooling kept: FIX-deficient data (public 2024, after BASIS) stay retro; hemophilia A opener 2016 and BASIS same 2023 appended as efficacy 7-9, so the track ends same."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lauritzen 2019 (epub 2019-02-20) quote verbatim in abstract. Alhemo label confirms the 28-day monkey study with rFVIIa: no adverse findings at 205-fold human exposure."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shapiro 2022 full text: quote verbatim, pause dated 16 March 2020. Seremetis ASH 2020 abstract: all three patients used concomitant hemostatic medication. rFVIIa for the HBwI patient specifically not verified. Contra supported.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: had the monkey thrombi at 308-fold exposure been public before March 2020, would the harm count under dose (margin misplaced) instead of safety? No pre-2020 source found; drafter's contra kept."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gu 2017 quote verbatim in abstract; no tolerability statement there. Opener untested fits."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mancuso full text: quote verbatim; all three thrombotic SAEs in hemophilia A patients. NCT03597022 terminated 'Due to thrombosis', results posted 2020-11-30. Hemophilia B count of 5 not located. Reason 'unpublished' arguably fits first.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: three thromboses, all in hemophilia A patients, none in the hemophilia B patients: untested/unsettled (mixed cohort) or same on this disease's own patients? Drafter's untested kept."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Hympavzi label via openFDA (version effective 2026-11-26): quote found, continues with doses. No general toxicology finding stated. Label now carries a boxed warning for thromboembolic events. No FDA review in the bundle.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (safety: same drug's patient result public first). The 2024 FDA review gives the monkey NOAEL, public after marstacimab patient safety results; entry rewritten from untested/unpublished to retro."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Eichler full text (Europe PMC, PMC7379180): quote is the abstract conclusion; 0.15 mg/kg daily expected trough 140 ng/mL also there. Epub 2018-11-08. No tolerability margin stated. Untested opener at 2018 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shapiro full text opened (PMC6895373 HTML): quote verbatim; regimen credited to Eichler (ref 21), >100 ng/mL in two-thirds; mean 351 and 195 ng/mL at 0.15 mg/kg. First public ISTH July 2019. Paper calls 0.15 mg/kg suboptimal for some.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is a PK/PD model fitted to the same drug's phase 1 patient data an admissible in-silico dose system, tested by phase 2? Drafter's same kept; full text confirms the 100 ng/mL target."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Maroney abstract (PubMed 22355108, epub 2012-02-21): quote verbatim; Tfpi+/- alone did not change bleeding; a non-member anti-TFPI antibody also cut tail bleeding. Drug 'class' fits DRAFTER_BRIEF's knockout clause; see rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shapiro full text: quote verbatim; explorer4 ABR ratio 0.22 versus on-demand rFVIIa, HBwI ABR 5.9 (n=8), no HB comparator. ISTH July 2019, so 2019 holds. Direction-only pairing is the drafter's. Mouse side abstract-level.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: knockout track carries drug \"class\" (drafter brief) but is scored on concizumab's phase 2, and the house rule lets only member drugs score. Drafter's \"class\" and same kept on efficacy 5-6."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review re-downloaded (PDF created 2024-11-12, so 2024 holds): quote, NOAEL about 200X and the no-thromboembolic-events sentence all found. Rat data public after patient results: retro. source_calls_it 'match' overstates; the review does not pair them.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retro stands. source_calls_it cleared: the FDA review does not pair rat and patient results (checker's models note)."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Matino full text (Europe PMC): quote verbatim; aPCC 34.24 IU/kg, rFVIIa 94.20 μg/kg per dose. FDA review shows 16MA086 and 19GR258. June 2025 release confirmed by search summary only. Eight HB patients: same or unsettled is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: no thromboembolic events among 8 hemophilia B inhibitor patients in a mostly hemophilia A cohort: same, or untested/unsettled? Drafter's same kept; the later label events are appended as safety 8."
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "ASH 2018 abstract (doi 10.1182/blood-2018-99-114683) read through Crossref: quote verbatim; 30 hemophilia A, 2 hemophilia B. Prospective same after the 2017 opener.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Martin 2021 (online 2021-04-29) abstract read through Crossref: quote verbatim; FVIII-deficient donors. Public after befovacimab patient PD (ASH 2018): retro.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Eichler 2018 full text (PMC7379180): quote verbatim in the abstract; explorer3 patients, hemophilia A only. Strengthening same between Waters 2017 and Shapiro 2019.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "ASH 2016 abstract (doi 10.1182/blood.v128.22.3761.3761) read through Crossref: quote verbatim; hemophilia A mice. Untested opener at 2016.",
+   "checked_by": "adjudicator",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: is a congress abstract with a DOI an admissible model-side source and first public date? Taken as such under rule 6, which makes the 2016 mouse result prospective and BASIS same."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Pittman 2022 abstract (PubMed 35316941): quote verbatim; hemophilia A mice with aPCC. Untested, strengthens.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "BASIS paper full text (PMC12824696): quote verbatim. ASH 2023 abstract (doi 10.1182/blood-2023-181263) read: first public 2023, 27 hemophilia B participants. Same on the 2016 mouse opener.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "ASH 2015 abstract (doi 10.1182/blood.v126.23.3500.3500) read through Crossref: quote verbatim; hemophilia A mice. Untested opener at 2015.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mancuso 2022 full text (PMC9545794): quote verbatim in the abstract; bleeding rate secondary, study stopped early. Hemophilia type split not found. Untested, unsettled.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hympavzi label (openFDA, effective 2026-11-26): quote is the opening of the 2/259 sentence in section 5.1; boxed warning present. Patients' hemophilia type not in the label. Untested, unsettled.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same label passage on the monkey track; follows the 2024 retro entry. Untested, unsettled.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Befovacimab efficacy track, hemophilia A mouse tail clip: Xu et al., ASH 2015, Blood 126(23):3500, doi 10.1182/blood.v126.23.3500.3500 (abstract read via Crossref: BAY 1093884 reduced blood loss dose-dependently). Opener 2015; phase 2 (Mancuso 2022) had ABR only as a secondary endpoint and stopped early, so latest entry untested/unsettled. The tile note 'no published animal bleeding model' for befovacimab is untrue, and model_first_use_year for the mouse system is 2015 or earlier, not 2022.",
+  "Marstacimab mouse track opener: Jasuja et al., ASH 2016, Blood 128(22):3761, doi 10.1182/blood.v128.22.3761.3761 (PF-06741086 1-6 mg/kg after tail transection in hemophilia A mice, 51-76% less blood loss); then Pittman 2022, doi 10.1002/rth2.12679 (marstacimab plus aPCC in hemophilia A mice; also hemophilia A or B plasma in vitro). BASIS non-inhibitor results first public at ASH 2023 (doi 10.1182/blood-2023-181263, title-level read).",
+  "Befovacimab engagement in patients: phase 1 PD (Chowdary et al., ASH 2018, cited as ref 22 in Mancuso 2022; abstract not opened), quoted in Mancuso 2022 full text.",
+  "Befovacimab on the ex vivo spiking system: Martin 2021, doi 10.1111/hae.14314 (befovacimab spiked into blood and plasma of severe FVIII-deficient patients; ROTEM, TGA, dPT improved). Published after the phase 1 patient PD, so a retrodiction track.",
+  "Concizumab patient PD earlier than 2019: Chowdary 2015 explorer1, doi 10.1111/jth.12864 (healthy volunteers and hemophilia A or B patients; dose-dependent rise in D-dimer and F1+2), and Eichler 2018, doi 10.1111/hae.13627 (thrombin generation in dosed hemophilia patients, epub 2018-11-08). The second would put a patient thrombin generation entry at 2018.",
+  "Public sources for the March 2020 concizumab pause: Seremetis et al., ASH 2020, doi 10.1182/blood-2020-139563 (abstract read), and a Novo Nordisk 2020 news item cited by Mancuso 2022 (novonordisk.com news-details 2265611; not opened).",
+  "Hympavzi label (openFDA, effective 2026-11-26) carries a boxed warning for thromboembolic events and 2 of 259 patients with events in the extension study; the marstacimab safety entry mentions the warning but not the boxed status.",
+  "Rat track (and the marstacimab safety track generally) owes a later entry: Pfizer told WFH/NBDF in December 2025 that an extension-study patient with hemophilia A and active inhibitors died on 2025-12-14 of a thrombotic stroke after minor surgery, on marstacimab plus perioperative rFVIIa (Fierce Pharma, Bloomberg 2025-12-23, WFH statement; web-search summary only, pages not opened). The Hympavzi label (openFDA, effective 2026-11-26, read) now says 2 of 259 extension-study patients had thromboembolic events, 'including one patient with inhibitors who died due to complications resulting from an event of cerebral infarction post-surgery', names high or frequent bypassing-agent doses as a risk factor and caps rFVIIa at 90 mcg/kg per dose. The other event was a deep vein thrombosis in a participant without inhibitors (Matino 2026 text, citing an ISTH 2025 abstract, Res Pract Thromb Haemost 2025;9(suppl S2):e102925); its hemophilia type was not found. No hemophilia B patient with an event was found."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does a congress abstract with a DOI (Blood supplement) count as the model side's first public date, so that the marstacimab mouse result of 2016 is prospective and BASIS scores same rather than retro?",
+  "On a hemophilia B tile, is the FIX-deficient mouse a separate system from the FVIII-deficient mouse? The draft pools them under one model_id; FIX-deficient marstacimab data were first public in Jin 2026.",
+  "Gu 2017 (befovacimab monkey free TFPI) was first public after concizumab human PD (2015). Should that opener be retro, as the draft scored Parng 2018, with the 2018 phase 1 patient PD as the fresh prospective entry?",
+  "Is an antibody-induced hemophilia A rabbit an admissible class efficacy model for a hemophilia B tile when no FIX-deficient animal was used for concizumab?",
+  "Befovacimab safety: Mancuso 2022 itself sets favourable preclinical results against the thromboses, but all three were in hemophilia A patients and the 5 hemophilia B patients had none. Untested/unsettled, or same on this disease's own patients?",
+  "Concizumab: the label reports monkey thrombi at 308-fold or more of human exposure. If that was public before March 2020, does the harm count under dose (margin misplaced) rather than safety?",
+  "Models check, TFPI-deficient mouse (efficacy 5-6): DRAFTER_BRIEF allows drug 'class' for a system tied to no drug, such as a target knockout, but the house rule says only member drugs score under the spec's names, and efficacy 6 compares with concizumab's own phase 2 result. Is the 'class' track admissible as entered, or should the 2019 entry carry drug 'concizumab'?",
+  "Models check, concizumab PK/PD model (dose 4-5): is an exposure-response model fitted to the same drug's phase 1 patient data an admissible in_silico model system for dose, with the phase 2 trial as its prospective test? Phase 2 reached the 100 ng/mL target and showed proof of concept, yet Shapiro 2019 calls 0.15 mg/kg suboptimal for some patients and phase 3 moved to the highest dose.",
+  "Models check, rat with bypassing agents (safety 7): no thromboembolic events among the BASIS inhibitor cohort's hemophilia B patients (8 in the on-demand group) scores same, or untested/unsettled for so few patients? The fatal thrombotic stroke made public in December 2025 was in a hemophilia A inhibitor patient on rFVIIa, so it is another disease's harm on this tile."
+ ],
+ "lint_after_models": {
+  "command": "lint.py hemophilia-b-anti-tfpi-antibodies.json",
+  "findings": [],
+  "output": "0 findings"
+ }
+}

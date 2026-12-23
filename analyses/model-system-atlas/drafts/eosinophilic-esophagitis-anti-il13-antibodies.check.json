@@ -1,0 +1,349 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/eosinophilic-esophagitis-anti-il13-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 18073124 abstract: quote verbatim (Conclusions). No antibody in the cells; opener untested at 2007 stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 25226850 abstract: quote verbatim; epub 2014-09-13. NCT01022970 has no posted results. Europe PMC and Crossref show no earlier congress abstract. Prospective same, downstream tier, stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Blanchard 2007 abstract, quote verbatim. Proxy opener for cendakimab at the system's year."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 41067281 abstract: quote verbatim; CCL26 and POSTN named. Crossref confirms the AAAAI abstract of the same title, issued Feb 2023 (title only). Year 2023 and same stand."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tripp 2017 full text: quote verbatim. Status and proxy year stand, but 'unpublished until 2017' is doubtful: Tripp says results were earlier reported as abstracts (ATS May 2010, ACAAI Nov 2014). Adjudicator: 'unpublished until 2017' reworded to 'published in full in 2017'; the ATS 2010 abstract could not be read.",
+   "amended_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "proposed_status": "same",
+   "rule": "Retrodiction is set by the model's first public date against the earliest patient result for the target (DRAFTER_BRIEF, What the model is; rule 6 dating).",
+   "note": "Quote verbatim. Retro rests on the mouse data being first public in 2017, but Tripp cites an ATS 2010 abstract (AJRCCM 181:A4035) and ACAAI 2014 as earlier reports. Neither readable; if public in 2010, this may be prospective same.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: does an unread congress abstract known by title (ATS May 2010) set a model's first public date? ACAAI 2014 abstract, read, has no mouse or sputum-gene data. On read sources the model is first public 2017: retro kept."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tripp 2017 Discussion: quote verbatim (90%; Results give 95% at the same 151 ug/mL, as the drafter notes). Same caveat on 'unpublished until 2017' as engagement 5. Adjudicator: 'unpublished until 2017' reworded to 'published in full in 2017'; the ATS 2010 abstract could not be read.",
+   "amended_by": "adjudicator"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "proposed_status": "retro",
+   "rule": "Dose: the same drug's own patient result, public earlier, makes a model first public afterwards a retrodiction; retro is never same (house rule).",
+   "note": "Quote verbatim; Cmax 7, 68, 292 ug/mL confirmed. Unsettled: HEROES (same drug, ACG Oct 2016) preceded the 2017 paper, so the house rule may make this retro; the 2010 and 2014 abstracts were not readable.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "House rule: a model first public after the drug's own patient result is retro, never same. ACAAI Nov 2014 abstract (read) made the human PK public; the mouse target is first readable in 2017. Open: transient Cmax, unread ATS 2010."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 16120093 abstract: quote verbatim. CAT-354, not a member; product_in_model false is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 25226850 abstract: both quotes verbatim; 40.0% vs 12.5%, lower 90% limit 22% against a 35% bar. Primary not met, so contra follows the primary-endpoint rule. See rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Blanchard 2005 abstract, quote verbatim. Proxy opener with a sibling antibody."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract: quotes and numbers verbatim; epub 2018-11-02. Year 2016: Crossref ACG abstract (Oct 2016) titled as HEROES results; Tripp 2017 full text says primary endpoint met, citing ACG and UEGW 2016."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract: quotes verbatim, both coprimaries met. Registry results posted 2025-03-13 (confirmed). Year 2024 rests on the Medicom UEGW 2024 report title 'Cendakimab meets primary endpoints' (Crossref, 2024-11-28), not read."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Hirano abstract. Tripp 2017 full text has no toxicology or animal tolerability statement. NCT00986037 start Oct 2009 confirmed. Untested/unpublished stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2006,
+   "rule": "Rule 6: each cell opens at model_first_use_year, proxy allowed; the proxy for toxicology is the drug's first-in-human start, not this disease's trial.",
+   "note": "Quote verbatim. Proxy year too late: QAX576 first-in-human NCT00417196 (healthy volunteers) started Dec 2006, registered 2006-12-28. Open the toxicology track at 2006 (year and model_first_use_year). Status untested stands.",
+   "adjudicated_status": "untested",
+   "adjudicated_year": 2006,
+   "adjudication_note": "Rule 6: a cell opens at the model's first use, proxy allowed. Registry record read: QAX576 first-in-human NCT00417196 started 2006-12. Year and model_first_use_year set to 2006; untested (unpublished) stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PubMed 20543112 abstract: quote verbatim (PMC3746758 words it slightly differently). Crossref confirms the 2008 Clin Immunol abstract of the lung IL-13 transgene EoE model, title only. No drug; class-level opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "Dating (DRAFTER_BRIEF rule 6): the year is the earliest public date of the comparison, congress abstract included; src stays the published paper.",
+   "note": "Gann abstract: quote verbatim. Same data were a DDW abstract in May 2018 (doi:10.1016/s0016-5085(18)31192-2) whose title states the result; AAAAI Feb 2019 too. Year 2018, status same kept. Readouts differ from the mouse's: rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudicated_year": 2018,
+   "adjudication_note": "RULE QUESTION: does a same-pathway patient readout (vimentin, E-cadherin) count as the PD readout the model used (hyperplasia, collagen, angiogenesis)? Drafter's same kept. Year 2018 accepted under rule 6: the DDW May 2018 abstract title states the result."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PubMed 23689305 abstract: quote verbatim. PMC3947911 warns against IL-13-based therapy in allergen-induced EoE, so the negative prediction is the authors'. DDW May 2013 abstract confirmed in Crossref by title. Opener 2013 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 25226850 abstract: both quotes verbatim; epub 2014-09-13. Primary missed, so same under the primary-endpoint rule, as efficacy 2 is contra on this trial. Eosinophils fell 60% against the knockout: partial is right. Rule question raised.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 30395812 abstract: both quotes verbatim. Crossref confirms the ACG October 2016 HEROES abstract; its title does not state the result. Knockout (2013) predates it; prospective contra, year as efficacy 4.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 40985784 abstract: both quotes verbatim. Crossref dates the UEGW report 2024-11-28, title 'Cendakimab meets primary endpoints', so 2024 holds; registry results posted 2025-03-13. Strengthening contra stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PubMed 38310974 abstract: quote verbatim; epub 2024-02-03. AAAAI abstracts of the EoE33 mouse exist from Feb 2021, 2022, 2023 (titles only, none names IL-13); if one reported the deletion, the opener is earlier. Status unaffected.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hirano abstract: quotes verbatim. Masuda full text (PMC11070306) says the deletion 'supports efforts targeting IL-13 in humans'. First public after 2014 and 2016 patient results on any reading: retro, partial. Year could be 2021-2023, as efficacy 10.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Checked for a retrodiction: none. Model epub 2024-02-03; phase 3 first public at UEGW October 2024 (report dated 2024-11-28), primary completion 2024-01-11, no earlier release found. Model precedes the patient result, so same stands; low confidence fits.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC9892241 full text: quote verbatim (abstract Results). Anti-IL-13 given from day 17 against isotype control; clone and supplier not in the main text. AAAAI Feb 2022 abstract is the same year. Proxy opener 2022 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Rothenberg abstract: quotes verbatim. Avlas does describe QAX576 as lowering eosinophil counts. Retrodiction against a missed primary it did not reproduce: contra under the retrodiction rule, consistent with efficacy 2. Partial and low confidence are right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same Avlas passage, verbatim in PMC9892241. Proxy opener for cendakimab at the model's year; no member drug in the mouse.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hirano abstract: quotes verbatim. Avlas cites the RPC4046 result as background only. Mouse antibody data first public 2022, after HEROES (2016): retro stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Dellon abstract: quotes verbatim. Mouse public 2022, phase 3 first public late 2024 (UEGW report dated 2024-11-28): prospective same after the retro stands. Surrogate antibody, direction only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Earlier public sources for the hil13-challenge-mouse-airway track, cited by Tripp 2017 as prior reports of these results: Melim et al., ATS 2010, Am J Respir Crit Care Med 181:A4035 (doi:10.1164/ajrccm-conference.2010.181.1_MeetingAbstracts.A4035, in Crossref, no abstract text); Tripp et al., ACAAI 2014, Ann Allergy Asthma Immunol 113:A104-A105. They may move the model's first public date to 2010 and the human comparison to 2014. Not read.",
+  "Gann 2020 (doi:10.1016/j.jaci.2020.03.045, epub 2020-05-11, abstract read): RPC4046 (cendakimab) reduced epithelial-mesenchymal transition markers (vimentin, E-cadherin) in HEROES biopsies. A cendakimab patient PD result in EoE public before the 2023 transcript abstract; not the IL-13 transcript readout, so no change to engagement 4, but an IL-13-induced EMT cell model would be its own track if one was relied on.",
+  "DDW 2025 abstract, phase 3 biopsies: 'Cendakimab reverses the biomarkers representing fibrotic tissue remodeling' (doi:10.1016/s0016-5085(25)03456-0), title only; a possible strengthening engagement entry for cendakimab.",
+  "Models with no track, found by title only and not shown to have been compared with a member drug: lung-specific IL-13 transgenic mouse EoE model (doi:10.1016/j.clim.2008.03.114); allergen-induced EoE in IL-13-deficient mice, 'IL-13 promotes esophageal eosinophilia but not required for the induction of allergen-induced EoE' (doi:10.1016/s0016-5085(13)60294-2). The second argues against an absolute IL-13 requirement.",
+  "Earlier public record of the Gann 2020 result (engagement 8): DDW May 2018, 'Markers of Esophageal Epithelial-Mesenchymal Transition (EMT) are Significantly Reduced in Active Eosinophilic Esophagitis Following 16 Weeks of Treatment with RPC4046' (doi:10.1016/s0016-5085(18)31192-2), and AAAAI Feb 2019 (doi:10.1016/j.jaci.2018.12.409). Titles only, from Crossref.",
+  "Earlier AAAAI abstracts of the EoE33 mouse (Doyle, Masuda et al.): Feb 2021 (doi:10.1016/j.jaci.2020.12.352), Feb 2022 (doi:10.1016/j.jaci.2021.12.524), Feb 2023 (doi:10.1016/j.jaci.2022.12.285). Titles only; none names IL-13. If one reported the IL-13 deletion, efficacy 10 and 11 move to its year; statuses do not change.",
+  "Model with no track, title only, not shown to have been compared with a member drug: conditional IL-13 overexpression mouse model of pediatric EoE (DDW 2018, doi:10.1016/s0016-5085(18)31101-6; DDW 2023, doi:10.1016/s0016-5085(23)01573-1). May overlap the cc10-il13 transgenic track."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose retrodiction when model and human PK are first public in the same paper (Tripp 2017) but the same drug's efficacy result (HEROES, Oct 2016) was public earlier and carried no PK: is the model a retrodiction (retro) or prospective (same)?",
+  "A model whose only earlier public record is a congress abstract known by title (ATS 2010): does the title set the model's first public date for the retrodiction test, or only a source whose content was read?",
+  "Dectrekumab efficacy: the primary endpoint was a responder-rate bar on the lower 90% limit and was missed, while mean eosinophils fell 60% (P=.004) in the direction the mouse predicted. Scored contra on the primary-endpoint rule; confirm that a pre-set bar missed with a significant same-direction effect is contra, not same with source_calls_it partial.",
+  "Dose target reached only at Cmax of a single top IV dose in asthma patients, while the tile's patients received 360 mg SC weekly (no stated model target for that regimen; Du 2026 gives a clinical EC50 of 76.5 ug/mL, no mouse comparison): does a transient Cmax satisfy 'target reached'?",
+  "Efficacy 7 (models): a knockout predicts the target is dispensable; the trial missed its primary responder bar but the model's own readout (eosinophils) fell 60%, P=.004, and the authors call the drug active. Is that `same` on the primary-endpoint rule, or `contra`/`untested`?",
+  "Engagement 8 (models): the transgenic mouse read epithelial hyperplasia, collagen and angiogenesis; the patients, vimentin and E-cadherin. Does a patient readout of the same pathway but not the model's own readout count as 'the PD readout the model used'?"
+ ],
+ "lint_after_models": [],
+ "adjudicated_by": "adjudicator (ADJ_TASK, widened by the house rules)",
+ "missing_adjudication": [
+  "ATS 2010 (Melim, AJRCCM 181:A4035): could not be read. atsjournals.org now redirects to academic.oup.com (403); Crossref, OpenAlex, Semantic Scholar and Europe PMC hold the title only; the one Wayback capture is a cookie page. No entry appended. ACAAI 2014 (Tripp, P285, Ann Allergy Asthma Immunol 113:A104-A105): READ in the supplement PDF (PMC7129510). It reports first-in-human PK (Cmax table) and safety of RPC4046 in healthy volunteers and asthma patients, and no mouse or sputum-gene data. No entry owed: it holds no model side. It is the earlier public record of the human PK, which makes dose 2 a retrodiction, and is named in the confidence notes of engagement 6 and dose 2.",
+  "Gann 2020: abstract read (PubMed 32407835); already carried by engagement 8. No further entry owed.",
+  "DDW 2025 phase 3 biomarker abstract (doi:10.1016/s0016-5085(25)03456-0): title only in Crossref, OpenAlex and Semantic Scholar; gastrojournal.org returns 403. No quote can be taken, so no entry appended (rule 3).",
+  "Lung-specific IL-13 transgenic mouse (Clin Immunol 2008) and IL-13-deficient allergen model (DDW 2013): both already have tracks from the models pass (engagement 7-8, efficacy 6-9), and these abstracts set their opening years. Titles only; no member-drug comparison in either, nothing further owed.",
+  "DDW May 2018 and AAAAI February 2019 abstracts of the Gann result: Crossref confirms title, authors and issue date; text not readable (publisher 403, no abstract in Crossref, OpenAlex or Semantic Scholar). Accepted as the earlier public date of engagement 8 (year 2018) because the title states the result; src stays Gann 2020.",
+  "AAAAI 2021-2023 EoE33 abstracts: titles only (Crossref); none names IL-13 or its deletion, and the text could not be opened. Efficacy 10 and 11 stay at 2024; their statuses would not change with an earlier year.",
+  "Conditional IL-13 overexpression pediatric EoE model (DDW 2018, DDW 2023): titles only; no comparison with a member drug shown and the text could not be opened. No track added."
+ ],
+ "could_not_read": [
+  "ATS 2010 abstract AJRCCM 181:A4035 (doi:10.1164/ajrccm-conference.2010.181.1_MeetingAbstracts.A4035)",
+  "DDW 2018 abstract doi:10.1016/s0016-5085(18)31192-2 and AAAAI 2019 abstract doi:10.1016/j.jaci.2018.12.409 (titles only)",
+  "DDW 2025 abstract doi:10.1016/s0016-5085(25)03456-0 (title only)",
+  "AAAAI 2021-2023 EoE33 abstracts and DDW 2018/2023 conditional IL-13 model abstracts (titles only)",
+  "Values in the Cmax table of the ACAAI 2014 abstract (table not in the PDF text layer)"
+ ],
+ "rule_question_rulings": [
+  "Dose retrodiction (Tripp 2017): not needed as posed. The drug's own human PK was public at ACAAI in November 2014 (read), before the mouse target is readable (2017), so dose 2 is retro whether or not the HEROES efficacy result counts.",
+  "Title-only congress abstract as a model's first public date: RULE QUESTION, undecided. Engagement 6 keeps the drafter's retro; dose 2's retro rests on the same reading. If the ATS 2010 title is taken to date the model, both would be prospective.",
+  "Efficacy 2 (pre-set responder bar missed, significant same-direction fall in eosinophils): the efficacy rule scores the primary endpoint, so contra stands; both verdicts confirmed, not reopened.",
+  "Transient Cmax at the top single IV dose in asthma against a weekly SC regimen in EoE: RULE QUESTION, undecided. The drafter's reading that the stated exposure was reached is kept on dose 2.",
+  "Efficacy 7 (knockout predicts dispensable, primary missed, eosinophils fell 60%): the primary-endpoint rule gives same with source_calls_it partial; confirmed verdict, not reopened. Still a RULE QUESTION for the mirror case.",
+  "Engagement 8 (same-pathway readout, not the model's own): RULE QUESTION, undecided. The drafter's same is kept."
+ ],
+ "lint_after_adjudication": []
+}
