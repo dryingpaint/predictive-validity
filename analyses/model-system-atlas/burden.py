@@ -117,6 +117,17 @@ MAP = {
     "MONDO:0009688": ("none", [], "inside Other neurological conditions"),
     "MONDO:0011849": ("none", [], "inside Other musculoskeletal disorders"),
     "MONDO:0100338": ("none", [], "inside Other urinary diseases"),
+    "MONDO:0002009": ("broader", [830], "Depressive disorders; major depressive disorder is most of it"),
+    "MONDO:0001187": ("exact", [750], "Bladder cancer"),
+    "MONDO:0040679": ("shared", [750], "within Bladder cancer, held by urinary bladder cancer"),
+    "MONDO:0005005": ("shared", [745], "within Kidney cancer, held by renal cell carcinoma"),
+    "MONDO:0015459": ("exact", [622], "Nasopharynx cancer"),
+    "MONDO:0020804": ("broader", [692], "Non-melanoma skin cancer; basal cell carcinoma is one of its two main types"),
+    "MONDO:0000607": ("shared", [762], "within Non-Hodgkin lymphoma, held by follicular lymphoma"),
+    "MONDO:0002083": ("shared", [762], "within Non-Hodgkin lymphoma, held by follicular lymphoma"),
+    "MONDO:0019623": ("none", [], "inside Other endocrine, blood and immune disorders"),
+    "MONDO:0009655": ("none", [], "inside Other endocrine, blood and immune disorders"),
+    "MONDO:0001516": ("none", [], "inside Other neurological conditions"),
 }
 
 

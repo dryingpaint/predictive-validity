@@ -237,6 +237,37 @@ SUNPG1622 and SUNPG1623 are tildrakizumab (`same_entity_as`). Pathogen and non-p
 written as free-text labels (`bacterial FabI`, `M. tuberculosis DprE1`, `influenza HA stem`), one label
 per target. A drug with several unrelated targets carries `selectivity = no target` and forms no mechanism.
 
+## 6. Blocking actions pooled, and a completeness check of the programs
+
+Two changes to how the register is drawn, then a redraw.
+
+**One mechanism per blocked target.** Within a disease, every drug that blocks a target counts toward one
+mechanism, whatever it is made of. An antibody that neutralises a receptor or its ligand and a small molecule
+that inhibits the same receptor are members of the same mechanism (`BLOCKING` in `class_audit.py`). Drugs that
+deplete the cells carrying a target, drugs that lower its expression, and agonists stay separate mechanisms.
+A tile that pooling absorbed is folded into the tile that absorbed it, and a drafted tile keeps its slug when
+its mechanism's name changes.
+
+**Programs the database does not link.** Every disease's programs were screened by two models for drugs that
+entered Phase 2 in the window and are missing from the register or sit in the wrong mechanism. 141 moieties
+were then checked against sources and added to or corrected in `reviews.csv`. A second pass asked which
+industry Phase 2 entrants of 2008 to 2019 each tracked mechanism lacks. Twenty-five of them were confirmed in
+the trial registry and are listed, with the registry number and start date, in `added_programs.csv`. These are
+programs whose trial the database does not link to the drug and disease. `lists.py` reads that file alongside
+the database's programs, so the register counts them without a change to the shared trial links. A Phase 2/3
+trial is a Phase 3 entry and does not qualify. Ovarian carcinoma is merged into ovarian cancer.
+
+**Result: 3,431 register rows; 216 tracked tiles in 101 diseases; a second tier of 242 two-program mechanisms.**
+Thirty-three mechanisms are new among the tracked tiles. Twenty-five had two programs before and eight are
+new to the atlas. Three tracked tiles left the set. Atopic eczema HRH4 antagonists and primary erythermalgia
+SCN9A blockers now have two programs, and the anti-RSV F protein antibodies are members of the pooled RSV F
+protein blockers. Thirty-eight mechanisms across both tiers were compiled from nothing, and 37 existing tiles
+gained one or more member drugs, each searched for its model systems and patient results by the same passes
+as every other tile.
+
+The paper's figures do not read this redraw. They read the atlas as the manuscript reports it, held fixed
+under `paper_freeze/`.
+
 ## Not verified
 
 - 42 moieties (44 programs) have an undisclosed mechanism (e.g. AL-53817, BLI1100-x, SPARC codes) and are

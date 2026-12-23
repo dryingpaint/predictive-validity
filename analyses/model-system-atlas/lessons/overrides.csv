@@ -100,4 +100,27 @@ respiratory-syncytial-virus-infectious-disease-rsv-f-protein-inhibitors,rsv-neon
 urinary-tract-infection-bacterial-beta-lactamase-diazabicyclooctane-inhibitors,mouse-disseminated-pulmonary-imi-rel,infected_or_chimeric_liver,animal infected with the pathogen
 urinary-tract-infection-bacterial-beta-lactamase-diazabicyclooctane-inhibitors,mouse-pyelonephritis-kidney-clearance,infected_or_chimeric_liver,animal infected with the pathogen
 urinary-tract-infection-bacterial-beta-lactamase-diazabicyclooctane-inhibitors,neutropenic-mouse-thigh-lung-abc,infected_or_chimeric_liver,animal infected with the pathogen
-melanoma-map2k1-2-inhibitors,mouse-echocardiography-mek,tox_cv_safety_pharm,"echocardiography and heart histopathology in dosed mice: a cardiac safety study"
+melanoma-map2k1-2-inhibitors,mouse-echocardiography-mek,tox_cv_safety_pharm,echocardiography and heart histopathology in dosed mice: a cardiac safety study
+acute-lymphoblastic-leukemia-cd22-directed-depleters,all-blast-exposure-time-exvivo-ha22,patient_material_ex_vivo,trial patients' leukaemic blasts tested in culture
+age-related-macular-degeneration-vegfr-multikinase-inhibitors,chick-cam-vegf-sponge,organ_pharmacology_animal,evoked angiogenesis on the chick membrane
+age-related-macular-degeneration-vegfr-multikinase-inhibitors,mouse-angiogenesis-assays,organ_pharmacology_animal,evoked angiogenesis in plug and cornea
+alzheimer-disease-hrh3-antagonists,azd5213-occupancy-timecourse,poppk_exposure_response,occupancy time course projected from human PET and plasma levels
+asthma-chrm3-antagonists,umec-asthma-fev1-dose-response-nlme,poppk_exposure_response,dose-response model fitted to the phase 2 trials
+b-cell-non-hodgkin-lymphoma-cd19-directed-depleters,tricar-t-cd19-undisclosed-preclinical,xenograft_cell_line,undisclosed CAR-T package; the system is not named
+basal-cell-carcinoma-smo-antagonists,mouse-taste-bud-smo-inhibition,tox_repeat_dose,taste-bud loss in dosed mice: a mechanistic toxicity model
+breast-cancer-anti-erbb2-antibodies,margetuximab-nonclinical-pd-trough-target,cell_line_assay,in-vitro PD activity range as the trough target
+chronic-myeloid-leukemia-abl1-inhibitors,zebrafish-kdrl-egfp-vascular-toxicity,tox_repeat_dose,vascular toxicity screen in zebrafish embryos
+colorectal-cancer-kdr-vegfr-inhibitors,dc101-mouse-plasma-vegf,pkpd_occupancy_animal,circulating VEGF rise as a PD marker of receptor block
+hemophilia-a-anti-tfpi-antibodies,hema-mouse-tail-clip,genetic_disease_model,"the knockout is the disease, as hemb-mouse-tailtip-rixfp"
+major-depressive-disorder-grin-pan-positive-modulators,rat-rotarod,behaviour_cns_model,rotarod is a behavioural safety readout
+major-depressive-disorder-grin-pan-positive-modulators,rat-slice-ltp,behaviour_cns_model,brain-slice plasticity electrophysiology
+major-depressive-disorder-grin2b-antagonists,crs-mouse-despair,behaviour_cns_model,chronic restraint stress with despair tests
+major-depressive-disorder-grin2b-antagonists,rat-chronic-unpredictable-stress,behaviour_cns_model,chronic unpredictable stress
+major-depressive-disorder-grin2b-antagonists,rat-novelty-suppressed-feeding,behaviour_cns_model,novelty-suppressed feeding test
+major-depressive-disorder-grin2b-antagonists,rodent-forced-swim-test,behaviour_cns_model,forced swim test
+mucopolysaccharidosis-type-3a-sgsh-replacement-gene-therapy,mps3a-mouse-sgsh-spontaneous,genetic_disease_model,spontaneous Sgsh mutation: the mutation is the disease
+myelofibrosis-smo-antagonists,ipi926-nonmarrow-fibrosis-mice,inflammatory_disease_model,induced fibrosis outside the marrow
+non-small-cell-lung-carcinoma-kdr-vegfr-inhibitors,dc101-mouse-plasma-vegf,pkpd_occupancy_animal,circulating VEGF rise as a PD marker of receptor block
+psoriasis-rorc-inverse-agonists,jte451-nonclinical-undisclosed,inflammatory_disease_model,undisclosed nonclinical package; the system is not named
+ulcerative-colitis-s1pr1-agonists,rat-blood-lymphocytes-cbp307,pkpd_occupancy_animal,blood lymphocyte count as a PD marker of receptor engagement
+urothelial-carcinoma-fgfr1-fgfr2-fgfr3-inhibitors,mouse-serum-phosphate,pkpd_occupancy_animal,serum phosphate after one dose: a PD readout

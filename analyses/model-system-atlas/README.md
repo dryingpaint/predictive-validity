@@ -28,6 +28,17 @@ by hand; `lessons/LESSONS.md`, `lessons/robustness.md`); its figures are not pap
 .venv/bin/python analyses/model-system-atlas/lessons/lessons.py all        # exploratory; read-only
 ```
 
+## What counts as one mechanism
+
+Within a disease, every drug that blocks a target is one mechanism, whatever its modality: an antibody against a
+receptor and a small-molecule inhibitor of it are members of the same tile. Depleters, expression-lowering drugs
+and agonists are separate mechanisms. `lists/class_audit/added_programs.csv` lists Phase 2 entries confirmed in the
+trial registry that the database's trial links miss; `lists.py` counts them with the database's programs
+(`lists/class_audit/AUDIT.md`, section 6).
+
+`drafts/merge_models.py` appends a tile's added model systems to its draft. Run it once per tile, when the tile is
+first compiled; a second run appends the same entries again.
+
 ## Two tiers
 
 `drafts/tiles.json` lists the tiles every atlas figure and every paper number draws: mechanisms with at least three

@@ -13,28 +13,23 @@ acute-coronary-syndrome-f10-inhibitors,,rabbit-av-shunt-tissue-factor-thread / l
 acute-coronary-syndrome-f10-inhibitors,,rabbit-plaque-disruption-atherothrombosis / darexaban / oral,yes
 acute-coronary-syndrome-f10-inhibitors,,rat-fecl3-carotid-antiplatelet-background / letaxaban / oral,yes
 acute-coronary-syndrome-f10-inhibitors,,vte-prophylaxis-orthopaedic-surgery-trials / darexaban / oral,yes
-acute-lymphoblastic-leukemia-cd22-directed-depleters,,all-blast-stroma-exvivo-ha22 / moxetumomab pasudotox / iv,yes
-acute-lymphoblastic-leukemia-cd22-directed-depleters,,daudi-nsg-ucart22 / lasmecabtagene timgedleucel / iv,yes
-acute-lymphoblastic-leukemia-cd22-directed-depleters,,jd38-ncr-xenograft-cat8015 / moxetumomab pasudotox / iv,yes
-acute-lymphoblastic-leukemia-cd22-directed-depleters,,orthotopic-all-mouse-ucart22 / lasmecabtagene timgedleucel / iv,yes
 acute-lymphoblastic-leukemia-men1-inhibitors,,kmt2ar-pdx-vtp50469 / revumenib / oral,yes
+acute-myeloid-leukemia-flt3-kit-csf1r-inhibitors,,baf3-flt3itd-kd-mutants / pexidartinib / oral,yes
+acute-myeloid-leukemia-flt3-kit-csf1r-inhibitors,,molm13-flt3itd-mouse / NMS-03592088 / oral,yes
+acute-myeloid-leukemia-flt3-kit-csf1r-inhibitors,,mv411-flt3itd-xenograft / pexidartinib / oral,yes
 acute-myeloid-leukemia-hdac-pan-inhibitors,,aml-cell-lines-primary-blasts / panobinostat / oral,yes
 acute-myeloid-leukemia-hdac-pan-inhibitors,,aml-xenograft-mv411-hel-hl60 / pracinostat / oral,yes
 acute-myeloid-leukemia-idh1-inhibitors,,idh1m-aml-blasts-ex-vivo / ivosidenib / oral,yes
 acute-myeloid-leukemia-idh1-inhibitors,,tf1-idh1-r132h-cells / ivosidenib / oral,yes
-acute-myeloid-leukemia-il3ra-directed-depleters,,aml-pdx-tagraxofusp-azacitidine / tagraxofusp / iv,no
-acute-myeloid-leukemia-il3ra-directed-depleters,,aml-pdx-ucart123 / CD123 CAR-T cells / iv,no
-acute-myeloid-leukemia-il3ra-directed-depleters,,nod-scid-primary-aml-dt388il3 / tagraxofusp / iv,yes
-acute-myeloid-leukemia-il3ra-directed-depleters,,nrgs-aml-pdx-sl401-alone / tagraxofusp / iv,yes
-acute-myeloid-leukemia-il3ra-directed-depleters,,nsg-aml-xenograft-cd123-car / CD123 CAR-T cells / iv,yes
-acute-myeloid-leukemia-il3ra-directed-depleters,,nsg-primary-aml-cart123 / CD123 CAR-T cells / iv,yes
-acute-myeloid-leukemia-il3ra-directed-depleters,,scid-tf1-vsrc-dt388il3 / tagraxofusp / iv,no
 acute-myeloid-leukemia-men1-inhibitors,,kmt2ar-npm1c-aml-xenograft / revumenib / oral,yes
 acute-myeloid-leukemia-men1-inhibitors,,kmt2ar-npm1c-aml-xenograft / ziftomenib / oral,yes
 acute-myeloid-leukemia-men1-inhibitors,,leukaemia-cell-line-genotype-panel / revumenib / oral,no
 acute-myeloid-leukemia-plk1-inhibitors,,aml-primary-specimen-karyotype-screen / volasertib / iv,yes
 acute-myeloid-leukemia-plk1-inhibitors,,onvansertib-aml-disseminated-scid-mice / onvansertib / oral,yes
 acute-myeloid-leukemia-plk1-inhibitors,,volasertib-aml-xenograft-immunodeficient-mice / volasertib / iv,yes
+age-related-macular-degeneration-anti-c5-antibodies,,a2e-rpe-human-serum-complement-attack / tesidolumab / intravitreal,yes
+age-related-macular-degeneration-anti-c5-antibodies,,mouse-systemic-sodium-iodate-c5-blockade / avacincaptad pegol / intravitreal,yes
+age-related-macular-degeneration-anti-c5-antibodies,,mouse-systemic-sodium-iodate-c5-blockade / tesidolumab / intravitreal,yes
 age-related-macular-degeneration-c3-inhibitors,,c3-r102g-amd-risk-genetics / class / intravitreal,yes
 age-related-macular-degeneration-c3-inhibitors,,laser-cnv-c3-knockout-mouse / al-78898a / intravitreal,yes
 age-related-macular-degeneration-ccr3-antagonists,,matrigel-cnv-rodent-ccr3-blockade / lazucirnon / oral,no
@@ -51,6 +46,7 @@ alopecia-areata-jak1-jak2-inhibitors,,c3h-hej-graft-mouse / deuruxolitinib / ora
 alopecia-areata-jak1-jak2-inhibitors,,c3h-hej-graft-mouse / jaktinib / oral,unclear
 alpha-1-antitrypsin-deficiency-serpina1-antisense-sirna,,aat-null-genotype / class / not_applicable,yes
 alpha-1-antitrypsin-deficiency-serpina1-antisense-sirna,,piz-transgenic-mouse / fazirsiran / sc,yes
+alzheimer-disease-gamma-secretase,,app-transgenic-mouse-plaque-memory / EVP-0962 / oral,yes
 alzheimer-disease-hsd11b1-inhibitors,,aged-mouse-hsd1-deficiency / abt-384 / oral,yes
 alzheimer-disease-hsd11b1-inhibitors,,aged-mouse-hsd1-deficiency / emestedastat / oral,yes
 alzheimer-disease-hsd11b1-inhibitors,,carbenoxolone-human-cognition / abt-384 / oral,yes
@@ -108,6 +104,19 @@ atopic-eczema-anti-il13-antibodies,,k5-il13-transgenic-mouse / class / sc,yes
 atopic-eczema-cma1-inhibitors,,dnfb-mouse-dermatitis / SUN13834 / oral,no
 atopic-eczema-cma1-inhibitors,,ncnga-mouse-dermatitis / ASB17061 / oral,yes
 atopic-eczema-cma1-inhibitors,,ncnga-mouse-dermatitis / SUN13834 / oral,yes
+atopic-eczema-hrh4-antagonists,,h4-dog-hdm-atopic-dermatitis / adriforant / oral,no
+atopic-eczema-hrh4-antagonists,,h4-dog-hdm-atopic-dermatitis / jnj-39758979 / oral,no
+atopic-eczema-hrh4-antagonists,,h4-human-histamine-itch-challenge / adriforant / oral,yes
+atopic-eczema-hrh4-antagonists,,h4-mouse-hapten-contact-dermatitis / adriforant / oral,yes
+atopic-eczema-hrh4-antagonists,,h4-mouse-hapten-contact-dermatitis / jnj-39758979 / oral,no
+atopic-eczema-hrh4-antagonists,,h4-mouse-mc903-dermatitis / adriforant / oral,yes
+atopic-eczema-hrh4-antagonists,,h4-mouse-pruritus / adriforant / oral,yes
+atopic-eczema-hrh4-antagonists,,h4-mouse-th2-dermatitis / adriforant / oral,yes
+atopic-eczema-hrh4-antagonists,,h4-mouse-th2-dermatitis / jnj-39758979 / oral,yes
+atopic-eczema-hrh4-antagonists,,h4-mouse-tncb-chronic-dermatitis / adriforant / oral,yes
+atopic-eczema-hrh4-antagonists,,h4-mouse-tncb-chronic-dermatitis / jnj-39758979 / oral,yes
+atopic-eczema-hrh4-antagonists,,h4-ncnga-chronic-dermatitis / adriforant / oral,yes
+atopic-eczema-hrh4-antagonists,,h4-ncnga-chronic-dermatitis / jnj-39758979 / oral,yes
 atopic-eczema-jak1-inhibitors,,canine-atopic-dermatitis-oclacitinib / abrocitinib / oral,yes
 atopic-eczema-jak1-inhibitors,,canine-atopic-dermatitis-oclacitinib / upadacitinib / oral,yes
 atopic-eczema-jak1-inhibitors,,hdm-ointment-mouse-atopic-dermatitis / abrocitinib / oral,no
@@ -117,6 +126,16 @@ atopic-eczema-ptgdr2-antagonists,,mouse-allergic-skin-crth2-blockade / timapipra
 atopic-eczema-ptgdr2-antagonists,,oc000459-asthma-patient-trials / timapiprant / oral,yes
 atrial-fibrillation-cacna1c-kcnh2-scn5a-multichannel-blockers,,canine-perfused-atria-ach-af / azd-1305 / iv,yes
 atrial-fibrillation-cacna1c-kcnh2-scn5a-multichannel-blockers,,canine-sterile-pericarditis / vanoxerine / oral,yes
+attention-deficit-hyperactivity-disorder-chrna4-chrnb2-agonists,,adhd-acute-nicotine-stop-signal / azd-1446 free base / oral,yes
+attention-deficit-hyperactivity-disorder-chrna4-chrnb2-agonists,,adhd-acute-nicotine-stop-signal / ispronicline / oral,yes
+attention-deficit-hyperactivity-disorder-chrna4-chrnb2-agonists,,ispronicline-nonadhd-human-attention / ispronicline / oral,yes
+attention-deficit-hyperactivity-disorder-chrna4-chrnb2-agonists,,monkey-delayed-recall-distractor / azd-1446 free base / oral,yes
+attention-deficit-hyperactivity-disorder-chrna4-chrnb2-agonists,,monkey-delayed-recall-distractor / ispronicline / oral,yes
+attention-deficit-hyperactivity-disorder-chrna4-chrnb2-agonists,,normal-rodent-cognition-tasks / azd-1446 free base / oral,yes
+attention-deficit-hyperactivity-disorder-chrna4-chrnb2-agonists,,normal-rodent-cognition-tasks / ispronicline / oral,yes
+attention-deficit-hyperactivity-disorder-chrna4-chrnb2-agonists,,shr-water-maze-abt418 / azd-1446 free base / oral,yes
+attention-deficit-hyperactivity-disorder-chrna4-chrnb2-agonists,,shrsp-juvenile-ymaze-alternation / azd-1446 free base / oral,yes
+attention-deficit-hyperactivity-disorder-chrna4-chrnb2-agonists,,shrsp-juvenile-ymaze-alternation / ispronicline / oral,yes
 attention-deficit-hyperactivity-disorder-slc6a2-3-4-triple-inhibitors,,neonatal-6ohda-rat-hyperactivity / OPC-64005 / oral,yes
 attention-deficit-hyperactivity-disorder-slc6a2-3-4-triple-inhibitors,,neonatal-6ohda-rat-hyperactivity / centanafadine / oral,yes
 attention-deficit-hyperactivity-disorder-slc6a2-3-4-triple-inhibitors,,neonatal-6ohda-rat-hyperactivity / class / oral,yes
@@ -128,17 +147,15 @@ attention-deficit-hyperactivity-disorder-slc6a2-inhibitors,,rat-impulsivity-atte
 attention-deficit-hyperactivity-disorder-slc6a2-inhibitors,,rat-impulsivity-attention-tasks / viloxazine / oral,yes
 attention-deficit-hyperactivity-disorder-slc6a2-inhibitors,,shr-atomoxetine-behaviour / ampreloxetine / oral,no
 attention-deficit-hyperactivity-disorder-slc6a2-inhibitors,,shr-atomoxetine-behaviour / viloxazine / oral,no
+autoimmune-thrombocytopenic-purpura-fcgrt-blockers,,abdeg-mouse-igg-autoimmunity / efgartigimod alfa / iv,yes
+autoimmune-thrombocytopenic-purpura-fcgrt-blockers,,abdeg-mouse-igg-autoimmunity / efgartigimod alfa / sc,yes
+autoimmune-thrombocytopenic-purpura-fcgrt-blockers,,passive-itp-mouse-anti-fcrn / rozanolixizumab / sc,no
 autoimmune-thrombocytopenic-purpura-mpl-agonists,,tpor-ki-shi-mouse / lusutrombopag / oral,yes
-basal-cell-carcinoma-smo-antagonists,,ptch1-germline-lof-gorlin / patidegib / topical,yes
-basal-cell-carcinoma-smo-antagonists,,ptch1-germline-lof-gorlin / sonidegib / oral,yes
 benign-prostatic-hyperplasia-esr2-agonists,,arko-mouse-prostate-hyperplasia / erteberel / oral,yes
 benign-prostatic-hyperplasia-esr2-agonists,,berko-mouse-prostate / class / oral,yes
 benign-prostatic-hyperplasia-esr2-agonists,,cd1-mouse-ventral-prostate / erteberel / oral,yes
 benign-prostatic-hyperplasia-esr2-agonists,,human-bph-tissue-xenograft / erteberel / oral,yes
 benign-prostatic-hyperplasia-esr2-agonists,,rat-equol-prostate / equol / oral,yes
-breast-cancer-anti-erbb2-antibodies,,her2-xenograft-n87-calu3-nude-mouse / anbenitamab / iv,yes
-breast-cancer-anti-erbb2-antibodies,,human-pbmc-adcc-cd16a-genotyped / margetuximab / iv,yes
-breast-cancer-anti-erbb2-antibodies,,jimt1-xenograft-hcd16a-158f-mouse / margetuximab / iv,yes
 breast-cancer-anti-erbb3-antibodies,,erbb-network-model-xenograft-hrg / seribantumab / iv,no
 breast-cancer-anti-erbb3-antibodies,,mcf7ca-letrozole-xenograft / seribantumab / iv,yes
 breast-cancer-anti-igf1-igf2-antibodies,,igf-driven-tumours-mouse / dusigitumab / iv,yes
@@ -146,6 +163,13 @@ breast-cancer-anti-igf1-igf2-antibodies,,mcf7-aromatase-xenograft-igf-blockade-h
 breast-cancer-anti-igf1-igf2-antibodies,,rapamycin-combination-xenografts / xentuzumab / iv,yes
 breast-cancer-anti-pdcd1-antibodies,,emt6-syngeneic-reovirus-anti-pd1 / retifanlimab / iv,yes
 breast-cancer-anti-pdcd1-antibodies,,pd1-mrna-tumour-expression / spartalizumab / iv,yes
+breast-cancer-erbb2-directed-depleters,,bcbm-orthotopic-pdx / trastuzumab deruxtecan / iv,yes
+breast-cancer-erbb2-directed-depleters,,her2-low-breast-pdx / trastuzumab deruxtecan / iv,yes
+breast-cancer-erbb2-directed-depleters,,her2-mixed-tumour-bystander / trastuzumab deruxtecan / iv,yes
+breast-cancer-erbb2-directed-depleters,,tdm1-insensitive-her2-xenograft / trastuzumab deruxtecan / iv,yes
+breast-cancer-esr1-antagonists,,er-pos-breast-cdx-pdx-mouse / h3b-6545 / oral,yes
+breast-cancer-esr1-antagonists,,esr1-wt-mutant-breast-cancer-cell-lines / h3b-6545 / oral,no
+breast-cancer-esr1-antagonists,,mcf7-esr1-mutant-mind-xenograft / lasofoxifene / oral,yes
 breast-cancer-fgfr-vegfr-multikinase-inhibitors,,4t1-67nr-syngeneic-mammary-tumours / dovitinib / oral,yes
 breast-cancer-fgfr-vegfr-multikinase-inhibitors,,e3810-nude-mouse-xenograft-panel / lucitanib / oral,yes
 breast-cancer-fgfr-vegfr-multikinase-inhibitors,,fgfr1-amplified-vs-wildtype-xenografts-lucitanib / lucitanib / oral,no
@@ -171,7 +195,6 @@ clear-cell-renal-carcinoma-cxcr4-antagonists,,rcc-xenograft-monotherapy-tgi / ly
 clear-cell-renal-carcinoma-cxcr4-antagonists,,renca-syngeneic-axitinib / mavorixafor / oral,yes
 colorectal-cancer-anti-hgf-antibodies,,crc-cells-hgf-rescue-egfr-blockade / rilotumumab / iv,yes
 colorectal-cancer-anti-hgf-antibodies,,hct116-fibroblast-xenograft-cpt11 / umikibart / iv,no
-colorectal-cancer-anti-kdr-vegfr-antibodies,,dc101-colon-xenograft / ramucirumab / iv,yes
 colorectal-cancer-cd38-directed-depleters,,kp-llc-lung-syngeneic-anti-cd38-pdl1 / daratumumab / iv,yes
 colorectal-cancer-cd38-directed-depleters,,kp-llc-lung-syngeneic-anti-cd38-pdl1 / isatuximab / iv,yes
 colorectal-cancer-parp1-2-inhibitors,,crc-atm-deficient-cells / olaparib / oral,yes
@@ -191,15 +214,14 @@ crohn-disease-anti-il6-antibodies,,dss-colitis-mouse-anti-il6-ligand-antibody / 
 crohn-disease-anti-il6-antibodies,,il6-knockout-mouse-tnbs-colitis / class / not_applicable,yes
 crohn-disease-anti-il6-antibodies,,murine-th1-colitis-il6-pathway-blockade / pacibekitug / sc,yes
 crohn-disease-anti-il6-antibodies,,tocilizumab-crohn-pilot-trial / pacibekitug / sc,yes
-crohn-disease-jak1-inhibitors,,dss-colitis-mouse / filgotinib / oral,yes
-crohn-disease-jak1-inhibitors,,dss-colitis-mouse-therapeutic / filgotinib / oral,yes
+crohn-disease-s1pr1-agonists,,cd45rbhi-transfer-colitis-scid / amiselimod / oral,yes
+crohn-disease-s1pr1-agonists,,cd45rbhi-transfer-colitis-scid / ozanimod / oral,yes
+crohn-disease-s1pr1-agonists,,ozanimod-uc-patients-phase2 / ozanimod / oral,yes
+crohn-disease-s1pr1-agonists,,tnbs-colitis-rat / ozanimod / oral,yes
 cystic-fibrosis-elane-inhibitors,,cigarette-smoke-mouse-guinea-pig / alvelestat / oral,yes
 cystic-fibrosis-elane-inhibitors,,cigarette-smoke-mouse-guinea-pig / lonodelestat / inhaled,yes
 cystic-fibrosis-elane-inhibitors,,hne-instilled-rodent-lung-injury / alvelestat / oral,yes
 cystic-fibrosis-elane-inhibitors,,scnn1b-tg-ne-knockout-mouse / class / mixed,yes
-cystic-fibrosis-scnn1a-scnn1b-scnn1g-blockers,,cf-hbe-asl-isc / idrevloride / inhaled,yes
-cystic-fibrosis-scnn1a-scnn1b-scnn1g-blockers,,pha1-enac-lof-humans / class / inhaled,yes
-cystic-fibrosis-scnn1a-scnn1b-scnn1g-blockers,,sheep-mcc / idrevloride / inhaled,yes
 cytomegalovirus-infection-anti-cmv-pentameric-complex-antibodies,,hcmv-neutralization-cell-culture / LJP539 / iv,yes
 cytomegalovirus-infection-anti-cmv-pentameric-complex-antibodies,,hcmv-neutralization-cell-culture / mcmv-3068a / iv,yes
 diabetic-neuropathy-anti-ngf-antibodies,,dbdb-mouse-anti-ngf-allodynia / fulranumab / sc,yes
@@ -207,6 +229,16 @@ diabetic-neuropathy-anti-ngf-antibodies,,dbdb-mouse-anti-ngf-allodynia / tanezum
 diabetic-neuropathy-anti-ngf-antibodies,,hsan-ngf-trka-loss-of-function / class / not_applicable,yes
 diabetic-neuropathy-anti-ngf-antibodies,,stz-rat-anti-ngf-allodynia / fulranumab / sc,yes
 diabetic-neuropathy-anti-ngf-antibodies,,stz-rat-anti-ngf-allodynia / tanezumab / sc,yes
+diabetic-neuropathy-hrh3-antagonists,,mouse-cci-neuropathic / azd-5213 / oral,yes
+diabetic-neuropathy-hrh3-antagonists,,mouse-sni-neuropathic / azd-5213 / oral,yes
+diabetic-neuropathy-hrh3-antagonists,,rat-cci-vzv-neuropathic / azd-5213 / oral,yes
+diabetic-neuropathy-hrh3-antagonists,,rat-snl-neuropathic / azd-5213 / oral,yes
+diabetic-neuropathy-hrh3-antagonists,,stz-diabetic-rat / azd-5213 / oral,yes
+diastolic-heart-failure-gucy1a1-gucy1b1-positive-modulators,,dahl-ss-rat-high-salt / praliciguat / oral,yes
+diastolic-heart-failure-gucy1a1-gucy1b1-positive-modulators,,dahl-ss-rat-high-salt / vericiguat / oral,yes
+diastolic-heart-failure-gucy1a1-gucy1b1-positive-modulators,,dtgr-renin-angiotensinogen-rat-hfpef / vericiguat / oral,yes
+diastolic-heart-failure-gucy1a1-gucy1b1-positive-modulators,,rentg-lname-rat-vericiguat / vericiguat / oral,yes
+diastolic-heart-failure-gucy1a1-gucy1b1-positive-modulators,,zsf1-obese-rat-vericiguat / vericiguat / oral,yes
 diffuse-large-b-cell-lymphoma-btk-inhibitors,,abc-dlbcl-cell-lines / ibrutinib / oral,yes
 diffuse-large-b-cell-lymphoma-btk-inhibitors,,abc-dlbcl-xenograft-mouse / ibrutinib / oral,yes
 diffuse-large-b-cell-lymphoma-btk-inhibitors,,abc-dlbcl-xenograft-mouse / zanubrutinib / oral,yes
@@ -214,9 +246,15 @@ diffuse-large-b-cell-lymphoma-btk-inhibitors,,canine-spontaneous-bcell-lymphoma 
 diffuse-large-b-cell-lymphoma-btk-inhibitors,,gcb-dlbcl-xenograft-mouse / ibrutinib / oral,yes
 diffuse-large-b-cell-lymphoma-cd37-directed-depleters,,b-cell-lymphoma-xenograft-mice / naratuximab emtansine / iv,yes
 diffuse-large-b-cell-lymphoma-cd37-directed-depleters,,dlbcl-xenograft-rituximab-combination / naratuximab emtansine / iv,yes
+diffuse-large-b-cell-lymphoma-crbn-degrader,,dlbcl-immune-gene-expression-classifier / avadomide / oral,yes
 dry-age-related-macular-degeneration-c3-inhibitors,,amd-complement-risk-variants / class / intravitreal,yes
 dry-age-related-macular-degeneration-c3-inhibitors,,cyno-early-onset-drusen / pegcetacoplan / intravitreal,yes
 dry-eye-syndrome-nr3c1-agonists,,rabbit-atropine-dry-eye / mapracorat / ocular_topical,yes
+dry-eye-syndrome-ntrk1-agonists,,dog-surgical-kcs / cenegermin / ocular_topical,yes
+dry-eye-syndrome-ntrk1-agonists,,dog-surgical-kcs / nerve growth factor / ocular_topical,yes
+dry-eye-syndrome-ntrk1-agonists,,neurotrophic-keratitis-cross-indication / cenegermin / ocular_topical,yes
+dry-eye-syndrome-ntrk1-agonists,,neurotrophic-keratitis-cross-indication / nerve growth factor / ocular_topical,yes
+dry-eye-syndrome-ntrk1-agonists,,rat-scopolamine-dry-eye / tavilermide / ocular_topical,yes
 duchenne-muscular-dystrophy-dmd-replacement-gene-therapy,,becker-inframe-deletion-patients / class / not_applicable,yes
 duchenne-muscular-dystrophy-dmd-replacement-gene-therapy,,grmd-dog-systemic-aav-microdystrophin / delandistrogene moxeparvovec / iv,yes
 duchenne-muscular-dystrophy-dmd-replacement-gene-therapy,,mdx-mouse-systemic-aav-microdystrophin / delandistrogene moxeparvovec / iv,yes
@@ -226,13 +264,9 @@ endometrial-cancer-pi3k-pan-inhibitors,,endometrial-pdx-nod-scid / pilaralisib /
 endometrial-cancer-pi3k-pan-inhibitors,,xl147-cell-line-panel-genotype / pilaralisib / oral,yes
 esophageal-cancer-vegfr-multikinase-inhibitors,,escc-pdx-scid-mouse / catequentinib / oral,yes
 esophageal-cancer-vegfr-multikinase-inhibitors,,kyse150r-radioresistant-xenograft-mouse / catequentinib / oral,yes
-gastric-cancer-anti-met-antibodies,,emibetuzumab-vegfr2-surrogate-combination-xenograft / emibetuzumab / iv,yes
-gastric-cancer-anti-met-antibodies,,hs746t-met-exon14-amplified-gastric-xenograft / emibetuzumab / iv,no
-gastric-cancer-anti-met-antibodies,,kp4-hgf-autocrine-pancreatic-xenograft / onartuzumab / iv,yes
-gastric-cancer-anti-met-antibodies,,mkn45-met-amplified-gastric-xenograft / emibetuzumab / iv,yes
-gastric-cancer-anti-pdcd1-antibodies,,hpd1-knockin-mc38 / camrelizumab / iv,yes
-gastric-cancer-anti-pdcd1-antibodies,,hupbmc-xenograft-nod-scid / camrelizumab / iv,yes
-gastric-cancer-anti-pdcd1-antibodies,,hupbmc-xenograft-nod-scid / tislelizumab / iv,yes
+gastric-cancer-erbb2-directed-depleters,,her2-low-breast-pdx / trastuzumab deruxtecan / iv,yes
+gastric-cancer-erbb2-directed-depleters,,nci-n87-gastric-xenograft / disitamab vedotin / iv,yes
+gastric-cancer-erbb2-directed-depleters,,nci-n87-gastric-xenograft / trastuzumab deruxtecan / iv,yes
 gastric-cancer-vegfr-multikinase-inhibitors,,telatinib-phase1-mixed-solid-tumours / telatinib / oral,yes
 gastroesophageal-reflux-disease-htr4-agonists,,revexepride-sponsor-animal-gastric-emptying / revexepride / oral,yes
 gastroparesis-ghsr-agonists,,primate-normal-gastric-emptying / relamorelin / sc,yes
@@ -242,8 +276,18 @@ generalized-pustular-psoriasis-anti-il1rl2-antibodies,,il36r-knockout-imiquimod-
 generalized-pustular-psoriasis-anti-il1rl2-antibodies,,il36rn-lof-ditra / class / iv,yes
 generalized-pustular-psoriasis-anti-il1rl2-antibodies,,imiquimod-mouse-surrogate / spesolimab / iv,yes
 generalized-pustular-psoriasis-anti-il1rl2-antibodies,,psoriatic-skin-xenograft-anti-il36r / class / iv,yes
+glioblastoma-met-blockers,,hgf-autocrine-gbm-xenograft / capmatinib / oral,yes
+glioblastoma-met-blockers,,u87-orthotopic-oa5d5 / onartuzumab / iv,yes
+glioblastoma-met-blockers,,u87-systemic-onartuzumab / onartuzumab / iv,yes
+glioblastoma-met-blockers,,vegf-ablated-gbm-met-knockdown / class / iv,yes
 glioblastoma-pi3k-mtor-inhibitors,,u87-gs2-orthotopic-gbm-mouse / paxalisib / oral,yes
 glioblastoma-tubulin-inhibitors,,sc-xenograft-mouse-non-glioma / verubulin / iv,yes
+head-and-neck-squamous-cell-carcinoma-anti-egfr-antibodies,,adcc-assay-glycoengineered-egfr-mab / tomuzotuximab / iv,yes
+head-and-neck-squamous-cell-carcinoma-anti-egfr-antibodies,,ctxr-h226-xenograft / futuximab / iv,yes
+head-and-neck-squamous-cell-carcinoma-anti-egfr-antibodies,,ctxr-h226-xenograft / modotuximab / iv,yes
+head-and-neck-squamous-cell-carcinoma-anti-egfr-antibodies,,egfr-xenograft-sym004 / futuximab / iv,yes
+head-and-neck-squamous-cell-carcinoma-anti-egfr-antibodies,,egfr-xenograft-sym004 / modotuximab / iv,yes
+head-and-neck-squamous-cell-carcinoma-anti-egfr-antibodies,,fcgr3a-allotype-adcc-assay / tomuzotuximab / iv,yes
 head-and-neck-squamous-cell-carcinoma-pan-her-inhibitors,,erbb-xenograft-panel-non-hnscc / dacomitinib / oral,yes
 head-and-neck-squamous-cell-carcinoma-pan-her-inhibitors,,fadu-hnscc-xenograft / dacomitinib / oral,yes
 head-and-neck-squamous-cell-carcinoma-pan-her-inhibitors,,fadu-hnscc-xenograft / tarloxotinib / iv,yes
@@ -254,8 +298,6 @@ hepatocellular-carcinoma-fgfr-vegfr-multikinase-inhibitors,,hcc-patient-derived-
 hepatocellular-carcinoma-fgfr-vegfr-multikinase-inhibitors,,hcc-patient-derived-xenograft-mouse / dovitinib / oral,yes
 hepatocellular-carcinoma-fgfr-vegfr-multikinase-inhibitors,,rip1-tag2-pnet-mouse-vegf-evasive-resistance / brivanib alaninate / oral,yes
 hepatocellular-carcinoma-met-inhibitors,,mhcc97h-hcc-explant-mice / tepotinib / oral,yes
-hereditary-angioedema-klkb1-inhibitors,,c1inh-deficient-mouse-permeability / berotralstat / oral,yes
-hereditary-angioedema-klkb1-inhibitors,,c1inh-deficient-mouse-permeability / sebetralstat / oral,yes
 herpes-zoster-vzv-dna-polymerase-nucleoside-inhibitors,,svv-african-green-monkey / sorivudine / oral,yes
 herpes-zoster-vzv-dna-polymerase-nucleoside-inhibitors,,vzv-cell-culture-plaque-reduction / sorivudine / oral,yes
 hodgkins-lymphoma-pik3cd-inhibitors,,hl-cell-lines-stroma-coculture / idelalisib / oral,yes
@@ -275,6 +317,9 @@ infertility-disorder-oxtr-antagonists,,human-myometrium-ex-vivo / nolasiban / or
 infertility-disorder-oxtr-antagonists,,oocyte-donor-luteal-contractions / barusiban / sc,yes
 irritable-bowel-syndrome-tph1-inhibitors,,mouse-gut-5ht-depletion / LX1033 / oral,yes
 irritable-bowel-syndrome-tph1-inhibitors,,mouse-gut-5ht-depletion / lx-1031 / oral,yes
+lupus-nephritis-cd40-blockers,,lupus-mouse-anti-cd40-201a3 / BI 655064 / sc,yes
+lupus-nephritis-cd40-blockers,,lupus-mouse-anti-cd40-201a3 / iscalimab / iv,yes
+lupus-nephritis-cd40-blockers,,sjogren-poc-cross-indication / iscalimab / iv,yes
 major-depressive-disorder-avpr1b-antagonists,,rodent-depression-behaviour / brezivaptan / oral,yes
 major-depressive-disorder-crhr1-antagonists,,fsl-rat-swim / crinecerfont / oral,yes
 major-depressive-disorder-crhr1-antagonists,,mouse-chronic-mild-stress / crinecerfont / oral,yes
@@ -287,21 +332,11 @@ major-depressive-disorder-faah-inhibitors,,faah-knockout-mouse-despair-tests / c
 major-depressive-disorder-faah-inhibitors,,hv-fmri-emotion-face-task / jnj-42165279 / oral,yes
 major-depressive-disorder-faah-inhibitors,,rodent-despair-stress-faah-inhibitor / SSR411298 / oral,yes
 major-depressive-disorder-faah-inhibitors,,rodent-despair-stress-faah-inhibitor / jnj-42165279 / oral,yes
-major-depressive-disorder-grin-pan-positive-modulators,,mouse-chronic-social-deficit / zelquistinel / oral,yes
-major-depressive-disorder-grin-pan-positive-modulators,,mouse-chronic-unpredictable-stress / zelquistinel / oral,yes
-major-depressive-disorder-grin-pan-positive-modulators,,rat-antidepressant-behaviour / rapastinel / iv,yes
-major-depressive-disorder-grin-pan-positive-modulators,,rat-antidepressant-behaviour / zelquistinel / oral,yes
-major-depressive-disorder-grin2b-antagonists,,crs-mouse-despair / rislenemdaz / oral,yes
-major-depressive-disorder-grin2b-antagonists,,mouse-tail-suspension-tetrabenazine-ptosis / rislenemdaz / oral,yes
-major-depressive-disorder-grin2b-antagonists,,rat-chronic-unpredictable-stress / rislenemdaz / oral,yes
-major-depressive-disorder-grin2b-antagonists,,rat-novelty-suppressed-feeding / rislenemdaz / oral,yes
-major-depressive-disorder-grin2b-antagonists,,rodent-forced-swim-test / rislenemdaz / oral,yes
 major-depressive-disorder-grm5-negative-modulators,,rodent-behavioural-depression-models / basimglurant / oral,yes
 major-depressive-disorder-oprd1-agonists,,oprd1-knockout-mouse / class / oral,yes
 major-depressive-disorder-oprd1-agonists,,prenatal-stress-rat / azd-2327 / oral,yes
 major-depressive-disorder-oprd1-agonists,,rat-learned-helplessness / azd-2327 / oral,yes
 major-depressive-disorder-oprd1-agonists,,rat-learned-helplessness / azd-7268 / oral,yes
-marginal-zone-lymphoma-pik3cd-inhibitors,,malignant-bcell-lines-primary-cells / idelalisib / oral,yes
 melanoma-il12a-il12b-gene-therapy,,b16f10-mouse-it-pil12-electroporation / tavokinogene telseplasmid / not_applicable,yes
 melanoma-vegfr-multikinase-inhibitors,,syngeneic-mouse-lenvatinib-antipd1-eisai / lenvatinib / oral,yes
 melanoma-vegfr-multikinase-inhibitors,,yummer17-syngeneic-melanoma / lenvatinib / oral,yes
@@ -322,7 +357,6 @@ metabolic-dysfunction-associated-steatohepatitis-thrb-agonists,,gan-dio-nash-mou
 metachromatic-leukodystrophy-arsa-replacement-gene-therapy,,as2-ko-mouse-lv-arsa-hspc / atidarsagene autotemcel / ex_vivo_cells,yes
 metachromatic-leukodystrophy-arsa-replacement-gene-therapy,,asa-ko-mouse-icv-rhasa / cebsulfase alfa / intrathecal,yes
 metachromatic-leukodystrophy-arsa-replacement-gene-therapy,,asa-ko-mouse-iv-rhasa / cebsulfase alfa / iv,yes
-mucopolysaccharidosis-type-3a-sgsh-replacement-gene-therapy,,mps3a-mouse-sgsh-spontaneous / sobi-003 / iv,yes
 multiple-sclerosis-btk-inhibitors,,btk-microglia-hipsc-mouse-cns / tolebrutinib / oral,yes
 multiple-sclerosis-btk-inhibitors,,eae-mouse / evobrutinib / oral,yes
 multiple-sclerosis-btk-inhibitors,,eae-mouse / tolebrutinib / oral,yes
@@ -334,9 +368,6 @@ narcolepsy-hrh3-inverse-agonists,,human-pk-pet-occupancy-simulation / enerisant 
 narcolepsy-hrh3-inverse-agonists,,orexin-b-saporin-rat-sleep-eeg / samelisant / oral,yes
 narcolepsy-hrh3-inverse-agonists,,orexin-knockout-mouse-sleep-eeg / samelisant / oral,yes
 narcolepsy-hrh3-inverse-agonists,,rat-sleep-eeg-wake / enerisant / oral,yes
-nasopharyngeal-carcinoma-anti-pdcd1-antibodies,,hpd1-knockin-mouse-mc38 / penpulimab / iv,yes
-nasopharyngeal-carcinoma-anti-pdcd1-antibodies,,pd1-other-tumours-cross-indication / spartalizumab / iv,yes
-nasopharyngeal-carcinoma-anti-pdcd1-antibodies,,scid-beige-raji-pdl1-human-pbmc-xenograft / penpulimab / iv,yes
 nasopharyngeal-carcinoma-vegfr-multikinase-inhibitors,,antiangiogenic-pd1-other-tumours-cross-indication / famitinib / oral,yes
 nasopharyngeal-carcinoma-vegfr-multikinase-inhibitors,,cne2-xenograft-radiation / famitinib / oral,yes
 nasopharyngeal-carcinoma-vegfr-multikinase-inhibitors,,npc-xenograft-sunitinib / famitinib / oral,yes
@@ -350,22 +381,9 @@ non-small-cell-lung-carcinoma-anti-cd274-antibodies,,nod-scid-xenograft-human-t-
 non-small-cell-lung-carcinoma-anti-cd274-antibodies,,syngeneic-ct26-anti-pdl1-oxaliplatin / durvalumab / iv,yes
 non-small-cell-lung-carcinoma-anti-cd274-antibodies,,syngeneic-mouse-pro314483 / atezolizumab / iv,yes
 non-small-cell-lung-carcinoma-anti-cd274-antibodies,,syngeneic-mouse-radiotherapy-anti-pdl1 / durvalumab / iv,yes
-non-small-cell-lung-carcinoma-anti-egfr-antibodies,,egfr-t790m-transgenic-mouse-dual-egfr / nimotuzumab / iv,yes
-non-small-cell-lung-carcinoma-anti-egfr-antibodies,,ga201-orthotopic-xenograft-chemo-combination / imgatuzumab / iv,yes
-non-small-cell-lung-carcinoma-anti-egfr-antibodies,,ga201-xenograft-adcc-series / imgatuzumab / iv,yes
-non-small-cell-lung-carcinoma-anti-egfr-antibodies,,nsclc-xenograft-radiation-h292-ma1 / nimotuzumab / iv,yes
-non-small-cell-lung-carcinoma-anti-egfr-antibodies,,spc-a1-dtx-xenograft-docetaxel / nimotuzumab / iv,yes
-non-small-cell-lung-carcinoma-anti-kdr-vegfr-antibodies,,ct322-human-tumour-xenografts / pegdinetanib / iv,yes
-non-small-cell-lung-carcinoma-anti-kdr-vegfr-antibodies,,dc101-llc-chemo-partner / pegdinetanib / iv,yes
-non-small-cell-lung-carcinoma-anti-kdr-vegfr-antibodies,,dc101-llc-chemo-partner / ramucirumab / iv,yes
-non-small-cell-lung-carcinoma-anti-kdr-vegfr-antibodies,,dc101-nsclc-xenograft / ramucirumab / iv,yes
 non-small-cell-lung-carcinoma-anti-lag3-antibodies,,melanoma-patients-relatlimab-nivolumab / relatlimab / iv,yes
 non-small-cell-lung-carcinoma-anti-lag3-antibodies,,syngeneic-mouse-surrogate-anti-lag3-anti-pd1 / favezelimab / iv,yes
 non-small-cell-lung-carcinoma-anti-lag3-antibodies,,syngeneic-mouse-surrogate-anti-lag3-anti-pd1 / relatlimab / iv,yes
-non-small-cell-lung-carcinoma-anti-met-antibodies,,kp4-bxpc3-pancreatic-xenograft-onartuzumab / onartuzumab / iv,yes
-non-small-cell-lung-carcinoma-anti-met-antibodies,,met-driven-xenografts-emibetuzumab / emibetuzumab / iv,yes
-non-small-cell-lung-carcinoma-anti-met-antibodies,,nci-h596-hhgftg-scid-xenograft / onartuzumab / iv,yes
-non-small-cell-lung-carcinoma-anti-met-antibodies,,pc9-hhgf-xenograft-onartuzumab-erlotinib / onartuzumab / iv,yes
 non-small-cell-lung-carcinoma-anti-pdgfra-antibodies,,calu6-hpdgfra-knockin-scid / tovetumab / iv,yes
 non-small-cell-lung-carcinoma-anti-pdgfra-antibodies,,nsclc-xenograft-stromal-pdgfra / olaratumab / iv,yes
 non-small-cell-lung-carcinoma-anti-tigit-antibodies,,syngeneic-mouse-merck-18g10-anti-tigit-pd1 / vibostolimab / iv,yes
@@ -375,10 +393,9 @@ non-small-cell-lung-carcinoma-atr-inhibitors,,atm-ddr-deficient-xenograft / cera
 non-small-cell-lung-carcinoma-atr-inhibitors,,cancer-cell-line-panel-atm-function-in-vitro / ceralasertib / oral,yes
 non-small-cell-lung-carcinoma-atr-inhibitors,,nsclc-cell-lines-atm-knockdown-in-vitro / ceralasertib / oral,no
 non-small-cell-lung-carcinoma-atr-inhibitors,,syngeneic-mouse-anti-pdl1 / ceralasertib / oral,yes
-non-small-cell-lung-carcinoma-kdr-vegfr-inhibitors,,egfr-mutant-nsclc-xenograft-egfr-tki-combination / rivoceranib / oral,yes
-non-small-cell-lung-carcinoma-kdr-vegfr-inhibitors,,nsclc-xenograft-nude-mouse / fruquintinib / oral,yes
-non-small-cell-lung-carcinoma-kdr-vegfr-inhibitors,,nsclc-xenograft-nude-mouse / rivoceranib / oral,yes
-non-small-cell-lung-carcinoma-kdr-vegfr-inhibitors,,syngeneic-lung-mouse-low-dose-vegfr-pd1 / rivoceranib / oral,yes
+non-small-cell-lung-carcinoma-erbb2-directed-depleters,,erbb2-altered-lung-pdx / trastuzumab deruxtecan / iv,yes
+non-small-cell-lung-carcinoma-erbb2-directed-depleters,,erbb2-mutant-isogenic-cells-adc-internalization / trastuzumab deruxtecan / iv,yes
+non-small-cell-lung-carcinoma-erbb2-directed-depleters,,her2-xenografts-ds8201 / trastuzumab deruxtecan / iv,yes
 non-small-cell-lung-carcinoma-map2k1-2-inhibitors,,binimetinib-xenograft-mice / binimetinib / oral,yes
 non-small-cell-lung-carcinoma-map2k1-2-inhibitors,,braf-v600e-lung-gemm / binimetinib / oral,yes
 non-small-cell-lung-carcinoma-map2k1-2-inhibitors,,braf-v600e-lung-gemm / trametinib / oral,yes
@@ -404,6 +421,11 @@ non-small-cell-lung-carcinoma-tacstd2-directed-depleters,,trop2-nsclc-xenograft-
 non-small-cell-lung-carcinoma-tnfrsf10b-agonists,,h2122-nsclc-xenograft / conatumumab / iv,yes
 non-small-cell-lung-carcinoma-tnfrsf10b-agonists,,h2122-nsclc-xenograft / tigatuzumab / iv,yes
 non-small-cell-lung-carcinoma-top1-inhibitors,,h1299-nsclc-xenograft / davamotecan pegadexamer / iv,yes
+non-small-cell-lung-carcinoma-tubulin-inhibitors,,lewis-lung-3ll-mouse / ombrabulin / iv,no
+non-small-cell-lung-carcinoma-tubulin-inhibitors,,lx1-m109-mouse-ac7700-cisplatin / ombrabulin / iv,yes
+non-small-cell-lung-carcinoma-tubulin-inhibitors,,nsclc-xenograft-mouse-ca4p / fosbretabulin / iv,yes
+non-small-cell-lung-carcinoma-vegfr-met-tam-multikinase-inhibitors,,rtk-altered-xenografts / sitravatinib / oral,yes
+non-small-cell-lung-carcinoma-vegfr-met-tam-multikinase-inhibitors,,syngeneic-mouse-antipd1-tme / sitravatinib / oral,yes
 obesity-disorder-gcgr-glp1r-agonists,,dio-mouse / cotadutide / sc,yes
 obesity-disorder-gcgr-glp1r-agonists,,dio-mouse / efinopegdutide / sc,yes
 obesity-disorder-gcgr-glp1r-agonists,,human-glp1-glucagon-coinfusion / cotadutide / sc,yes
@@ -427,9 +449,6 @@ ovarian-cancer-folr1-directed-depleters,,fr-positive-xenograft-mouse / mirvetuxi
 ovarian-cancer-folr1-directed-depleters,,fr-positive-xenograft-mouse / vintafolide / iv,yes
 ovarian-cancer-folr1-directed-depleters,,fra-ihc-ps2plus-patient-tumour / mirvetuximab soravtansine / iv,yes
 ovarian-cancer-folr1-directed-depleters,,imgn853-combination-eoc-xenograft-pdx / mirvetuximab soravtansine / iv,yes
-ovarian-cancer-top1-inhibitors,,a2780-ovarian-xenograft-nktr102 / etirinotecan pegol / iv,yes
-ovarian-cancer-top1-inhibitors,,crlx101-metastatic-ovarian-mouse / davamotecan pegadexamer / iv,yes
-ovarian-cancer-top1-inhibitors,,crlx101-ovarian-xenograft-combinations / davamotecan pegadexamer / iv,yes
 overactive-bladder-adrb3-agonists,,cynomolgus-intravesical-pressure / ritobegron / oral,yes
 overactive-bladder-adrb3-agonists,,human-isolated-detrusor-strips / ritobegron / oral,yes
 overactive-bladder-adrb3-agonists,,rat-anesthetized-intravesical-pressure / ritobegron / oral,yes
@@ -459,7 +478,6 @@ phenylketonuria-phenylalanine-enzymatic-degradation,,synb1618-gut-mechanistic-mo
 plasma-cell-myeloma-anti-pdcd1-antibodies,,5tgm1-mouse-anti-pd1 / cemiplimab / iv,yes
 plasma-cell-myeloma-anti-pdcd1-antibodies,,lung-tumour-mouse-cd38-pdl1-blockade / cemiplimab / iv,yes
 plasma-cell-myeloma-anti-pdcd1-antibodies,,mm-pbmc-coculture-isatuximab-adcc / cemiplimab / iv,yes
-plasma-cell-myeloma-crbn-degrader,,crbn-depleted-myeloma-cells / pomalidomide / oral,no
 plasma-cell-myeloma-cxcr4-antagonists,,c57bl6-mouse-t140-hspc-mobilization / motixafortide / sc,yes
 plasma-cell-myeloma-cxcr4-antagonists,,mouse-burixafor-wbc-mobilization / burixafor / iv,yes
 plasma-cell-myeloma-dna-alkylating-agent,,5t33mm-mouse / evofosfamide / iv,no
@@ -472,6 +490,8 @@ postherpetic-neuralgia-cacna1b-blockers,,rodent-inflammatory-pain-np118809 / z-1
 postherpetic-neuralgia-cacna1b-blockers,,rodent-neuropathic-pain-z160 / z-160 / oral,yes
 postpartum-depression-gabr-pan-positive-modulators,,gabrd-deficient-postpartum-mouse / brexanolone / iv,yes
 postpartum-depression-gabr-pan-positive-modulators,,gabrd-deficient-postpartum-mouse / ganaxolone / oral,yes
+primary-erythermalgia-scn9a-blockers,,scn9a-human-genetics / funapide / oral,yes
+primary-erythermalgia-scn9a-blockers,,scn9a-human-genetics / pf-05089771 / oral,yes
 primary-sclerosing-cholangitis-nr1h4-agonists,,cilofexor-rat-nash-fibrosis / cilofexor / oral,yes
 primary-sclerosing-cholangitis-nr1h4-agonists,,mdr2-ko-mouse / cilofexor / oral,yes
 primary-sclerosing-cholangitis-nr1h4-agonists,,mdr2-ko-mouse / obeticholic acid / oral,no
@@ -485,6 +505,8 @@ prostate-cancer-akt1-akt2-akt3-inhibitors,,akt-pathway-altered-model-panel / ipa
 prostate-cancer-akt1-akt2-akt3-inhibitors,,lucap-pdx-crpc-mouse / ipatasertib / oral,no
 prostate-cancer-akt1-akt2-akt3-inhibitors,,pten-knockout-gem-prostate-mouse / ipatasertib / oral,no
 prostate-cancer-akt1-akt2-akt3-inhibitors,,pten-null-tumour-xenograft-mouse / ipatasertib / oral,no
+prostate-cancer-tubulin-inhibitors,,arv7-prostate-xenograft / sabizabulin / oral,yes
+prostate-cancer-tubulin-inhibitors,,pc3-txr-xenograft / sabizabulin / oral,yes
 psoriasis-egfr-inhibitors,,icotinib-rodent-psoriasis-like-models / CD10367 / topical,yes
 psoriasis-egfr-inhibitors,,icotinib-rodent-psoriasis-like-models / icotinib / topical,yes
 psoriasis-egfr-inhibitors,,psoriatic-keratinocyte-cultures / icotinib / topical,yes
@@ -496,6 +518,8 @@ psoriasis-hrh4-antagonists,,psoriasis-patient-pdc-h4r / adriforant / oral,yes
 psoriasis-hrh4-antagonists,,psoriasis-patient-pdc-h4r / toreforant / oral,yes
 psoriasis-jak-pan-inhibitors,,mouse-cp690550-immunosuppression / tofacitinib / oral,yes
 psoriasis-jak-pan-inhibitors,,rodent-arthritis-cp690550 / tofacitinib / oral,yes
+psoriasis-s1pr1-agonists,,mouse-dth-skin / amiselimod / oral,yes
+psoriasis-s1pr1-agonists,,mouse-dth-skin / ponesimod / oral,yes
 psoriasis-tyk2-inhibitors,,tyk2-ko-il23-ear-mouse / class / oral,yes
 psoriasis-tyk2-inhibitors,,tyk2-p1104a-carriers / class / oral,yes
 psoriasis-vdr-agonists,,skin-cell-proliferation-in-vitro / maxacalcitol / topical,yes
@@ -507,10 +531,13 @@ renal-cell-carcinoma-top1-inhibitors,,nonrenal-xenograft-mouse / davamotecan peg
 rheumatoid-arthritis-anti-il17a-antibodies,,mouse-cia-anti-il17 / CNTO 6785 / sc,yes
 rheumatoid-arthritis-anti-il17a-antibodies,,mouse-cia-anti-il17 / ixekizumab / iv,yes
 rheumatoid-arthritis-anti-il17a-antibodies,,mouse-cia-anti-il17 / ixekizumab / sc,yes
-rheumatoid-arthritis-anti-il20-antibodies,,rat-cia-anti-il20-7e / NNC109-0012 / sc,yes
 rheumatoid-arthritis-anti-il6r-antibodies,,il6r-asp358ala-genetics / class / not_applicable,yes
 rheumatoid-arthritis-anti-il6r-antibodies,,rhesus-cia / vobarilizumab / sc,yes
 rheumatoid-arthritis-anti-tnf-antibodies,,cia-mouse / ozoralizumab / sc,yes
+rheumatoid-arthritis-c5ar1-blockers,,c5ar-knockout-mouse-antibody-induced-arthritis / class / not_applicable,yes
+rheumatoid-arthritis-c5ar1-blockers,,mouse-cia-anti-mc5ar-surrogate / NNC 0151-0000-0000 / sc,yes
+rheumatoid-arthritis-c5ar1-blockers,,ra-synovial-fluid-leukocyte-migration-ex-vivo / NNC 0151-0000-0000 / sc,yes
+rheumatoid-arthritis-c5ar1-blockers,,rat-antigen-induced-arthritis-oral-c5ar-antagonist / MP-435 / oral,yes
 rheumatoid-arthritis-ccr1-antagonists,,ccr1-leukocyte-infiltration-preclinical / bms-817399 / oral,yes
 rheumatoid-arthritis-ccr1-antagonists,,mouse-cia-ccr1-antagonist / bms-817399 / oral,yes
 rheumatoid-arthritis-ccr1-antagonists,,ra-monocyte-synovial-fluid-chemotaxis / bms-817399 / oral,yes
@@ -526,14 +553,14 @@ rheumatoid-arthritis-pde4-inhibitors,,caia-mouse-balbc / apremilast / oral,yes
 rheumatoid-arthritis-pde4-inhibitors,,cia-mouse-dba1 / apremilast / oral,yes
 rheumatoid-arthritis-pde4-inhibitors,,cia-mouse-dba1 / revamilast / oral,yes
 rheumatoid-arthritis-pde4-inhibitors,,scid-rasf-cartilage-implant / apremilast / oral,yes
-richter-transformation-btk-inhibitors,,canine-spontaneous-b-cell-lymphoma / ibrutinib / oral,yes
-richter-transformation-btk-inhibitors,,emu-myc-tcl1-engraftment / ibrutinib / oral,no
 schizophrenia-grm2-positive-modulators,,mouse-pcp-hyperlocomotion / azd-8529 / oral,yes
 schizophrenia-grm2-positive-modulators,,mouse-pcp-hyperlocomotion / jnj-40411813 / oral,yes
 schizophrenia-hrh3-antagonists,,abbott-rodent-cognition-battery / abt-288 / oral,yes
 schizophrenia-hrh3-antagonists,,gsk-rat-cognition-models / gsk-239512 / oral,yes
 short-bowel-syndrome-glp2r-agonists,,rat-massive-small-bowel-resection / apraglutide / sc,yes
 short-bowel-syndrome-glp2r-agonists,,rat-massive-small-bowel-resection / glepaglutide / sc,yes
+sickle-cell-disease-hba1-hba2-positive-modulators,,ss-blood-ex-vivo / voxelotor / oral,yes
+sickle-cell-disease-hba1-hba2-positive-modulators,,townes-ss-mouse / voxelotor / oral,yes
 sickle-cell-disease-hbb-replacement-gene-therapy,,scd-mouse-berk-sad-t87q-lvv / lovotibeglogene autotemcel / ex_vivo_cells,yes
 small-cell-lung-carcinoma-anti-ctla4-antibodies,,syngeneic-mouse-ctla4-chemo / ipilimumab / iv,yes
 small-cell-lung-carcinoma-anti-ctla4-antibodies,,syngeneic-mouse-ctla4-pd1-axis / ipilimumab / iv,yes
@@ -546,9 +573,6 @@ small-cell-lung-carcinoma-vegfr-multikinase-inhibitors,,h446-sclc-xenograft-nude
 small-cell-lung-carcinoma-vegfr-multikinase-inhibitors,,nonsclc-xenograft-panel-nude-mouse / catequentinib / oral,yes
 small-cell-lung-carcinoma-vegfr-multikinase-inhibitors,,nonsclc-xenograft-panel-nude-mouse / vorolanib / oral,yes
 soft-tissue-sarcoma-top2a-inhibitors,,doxo-emch-mouse-tumour-panel / aldoxorubicin / iv,yes
-spinal-muscular-atrophy-smn2-gene-therapy,,sma-mouse-smn2-transgenic / nusinersen / intrathecal,yes
-spinal-muscular-atrophy-smn2-gene-therapy,,sma-mouse-smn2-transgenic / risdiplam / oral,yes
-spinal-muscular-atrophy-smn2-gene-therapy,,smn2-copy-number-genetics / class / mixed,yes
 spondyloarthropathy-jak1-inhibitors,,rat-aia-jak-selectivity / upadacitinib / oral,yes
 spondyloarthropathy-jak1-inhibitors,,rodent-cia-glpg0634 / filgotinib / oral,yes
 staphylococcus-aureus-infection-s-aureus-peptidoglycan-lysin,,mouse-mrsa-bacteremia-cf301 / exebacase / iv,yes
@@ -558,12 +582,20 @@ staphylococcus-aureus-infection-s-aureus-peptidoglycan-lysin,,rabbit-mrsa-aortic
 staphylococcus-aureus-infection-s-aureus-peptidoglycan-lysin,,rat-mrsa-aortic-valve-ie / exebacase / iv,yes
 staphylococcus-aureus-infection-s-aureus-peptidoglycan-lysin,,sev-pkpd-model-mrsa-cf301 / exebacase / iv,yes
 systemic-lupus-erythematosus-jak1-inhibitors,,nzbw-f1-mouse-jak1-inhibitor / upadacitinib / oral,yes
+tenosynovial-giant-cell-tumor-csf1r-blockers,,tgct-csf1-translocation-landscape / class / mixed,yes
+tenosynovial-giant-cell-tumor-csf1r-blockers,,tgct-renal-subcapsular-xenograft / cabiralizumab / iv,yes
+tenosynovial-giant-cell-tumor-csf1r-blockers,,tgct-renal-subcapsular-xenograft / vimseltinib / oral,yes
 tinea-unguium-fungal-cyp51-azole-inhibitors,,guinea-pig-dermatophytosis-t-mentagrophytes / oteseconazole / oral,yes
 type-1-diabetes-mellitus-cxcr1-cxcr2-negative-modulators,,cxcr2-knockout-mouse-islet-recipient / class / iv,yes
 type-1-diabetes-mellitus-cxcr1-cxcr2-negative-modulators,,mouse-intrahepatic-islet-transplant / reparixin / iv,yes
 type-1-diabetes-mellitus-cxcr1-cxcr2-negative-modulators,,nod-mld-stz-mouse / ladarixin / oral,yes
 type-1-diabetes-mellitus-cxcr1-cxcr2-negative-modulators,,stz-rat-established-diabetes / ladarixin / oral,yes
 type-1-diabetes-mellitus-insr-agonists,,uva-padova-t1d-simulator / insulin degludec / sc,yes
+type-2-diabetes-mellitus-anti-il1b-antibodies,,3t3-l1-adipocyte-il1b-insulin-resistance / gevokizumab / sc,yes
+type-2-diabetes-mellitus-anti-il1b-antibodies,,cohen-diabetes-sensitive-rat / gevokizumab / sc,yes
+type-2-diabetes-mellitus-anti-il1b-antibodies,,db-db-mouse-uninephrectomized / abdakibart / sc,no
+type-2-diabetes-mellitus-anti-il1b-antibodies,,dio-mouse-hfd / abdakibart / sc,yes
+type-2-diabetes-mellitus-anti-il1b-antibodies,,dio-mouse-hfd / gevokizumab / sc,yes
 type-2-diabetes-mellitus-ffar1-agonists,,gpr40-knockout-overexpression-mouse-steneberg / class / oral,no
 type-2-diabetes-mellitus-ffar1-agonists,,hgpr40-beta-cell-transgenic-mouse / class / oral,yes
 type-2-diabetes-mellitus-ffar1-agonists,,t2d-rat-ogtt-insulin / fasiglifam / oral,yes
@@ -578,6 +610,8 @@ ulcerative-colitis-anti-il13-antibodies,,uc-lamina-propria-il13-ex-vivo / tralok
 ulcerative-colitis-anti-il13-antibodies,,uc-mucosal-explant-il13-production-biancheri / tralokinumab / sc,no
 ulcerative-colitis-anti-il23a-antibodies,,cd4-transfer-colitis-anti-il23p19 / mirikizumab / iv,yes
 ulcerative-colitis-anti-il23a-antibodies,,il23r-variant-carriers-ibd-genetics / class / iv,yes
+ulcerative-colitis-itga4-itgb7-blockers,,cotton-top-tamarin-colitis / abrilumab / sc,yes
+ulcerative-colitis-itga4-itgb7-blockers,,ibd-gwas-itga4-expression / class / not_applicable,yes
 ulcerative-colitis-jak-pan-inhibitors,,mouse-oxazolone-colitis / peficitinib / oral,yes
 urinary-bladder-cancer-anti-tigit-antibodies,,bladder-cd8-til-exvivo-pd1-tigit-coblockade / tiragolumab / iv,yes
 urinary-bladder-cancer-anti-tigit-antibodies,,bladder-cd8-til-exvivo-pd1-tigit-coblockade / vibostolimab / iv,yes
@@ -587,9 +621,6 @@ urinary-tract-infection-bacterial-pbp-beta-lactam-inhibitors,,immunocompetent-mu
 urinary-tract-infection-bacterial-pbp-beta-lactam-inhibitors,,murine-uti-kidney-burden / ceftolozane / iv,yes
 urinary-tract-infection-bacterial-pbp-beta-lactam-inhibitors,,neutropenic-murine-thigh / cefiderocol / iv,yes
 urinary-tract-infection-bacterial-pbp-beta-lactam-inhibitors,,neutropenic-murine-thigh / ceftolozane / iv,yes
-urothelial-carcinoma-fgfr1-fgfr2-fgfr3-inhibitors,,fgfr-altered-cell-line-panel / pemigatinib / oral,yes
-urothelial-carcinoma-fgfr1-fgfr2-fgfr3-inhibitors,,rt112-rat-xenograft / pemigatinib / oral,yes
-urothelial-carcinoma-fgfr1-fgfr2-fgfr3-inhibitors,,uc-cdx-pdx-mouse / derazantinib / oral,yes
 uterine-corpus-leiomyoma-gnrhr-antagonists,,hgnrhr-knockin-mouse / relugolix / oral,yes
 venous-thromboembolism-f10-inhibitors,,mouse-pe-fecl3-venous-thrombosis / darexaban / oral,yes
 venous-thromboembolism-f10-inhibitors,,rabbit-av-shunt-thrombosis-bleeding / darexaban / oral,yes
@@ -598,5 +629,3 @@ venous-thromboembolism-f10-inhibitors,,rat-fecl3-venous-arterial-thrombosis-tail
 venous-thromboembolism-f10-inhibitors,,rat-venous-av-shunt-thrombosis / darexaban / oral,yes
 von-hippel-lindau-disease-epas1-inhibitors,,ccrcc-vhl-null-xenograft / belzutifan / oral,yes
 von-hippel-lindau-disease-epas1-inhibitors,,ccrcc-vhl-null-xenograft / pt-2385 / oral,yes
-waldenstrom-macroglobulinemia-btk-inhibitors,,wm-myd88-l265p-vs-wildtype-transduced-cells / acalabrutinib / oral,yes
-waldenstrom-macroglobulinemia-btk-inhibitors,,wm-myd88-l265p-vs-wildtype-transduced-cells / orelabrutinib / oral,yes
