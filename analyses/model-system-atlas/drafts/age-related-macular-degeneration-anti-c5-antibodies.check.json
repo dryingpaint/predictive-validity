@@ -1,0 +1,253 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/age-related-macular-degeneration-anti-c5-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in bundle PharmR (IND review filed 2008-09-26). ClinPharmR has no PD or haemolysis section; plasma Cmax stated over 140X below complete C5 inhibition. untested/not_measured holds. readout_tier is not recorded."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in PharmR. Rabbit NOAEL >=1.5 mg/eye (2X), dog 1.0 mg/eye (0.66X); rabbit and dog named low-activity species. Opener untested holds; 2008 is the IND review date, a proxy."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in PharmR; FDA sets animal vacuolation beside patient OCT. No pre-2023 public tox source found (web search; SEC full-text search refused), so retro stands. 'match' is generous: dog NOAEL was 0.66X the clinical dose."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry summary quote matches NCT01255462 (first posted 2010-12-07, no results, arms 0.15-5 mg). PubMed and Europe PMC searches gave no LFG316 nonclinical ocular paper. Placeholder untested/unpublished holds; tier 3 cites a record without results."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bora 2006 abstract quote verbatim; DOI matches. NCT00709527 and NCT03362190 are ranibizumab combinations with safety primaries. Phase 2a results were first public by press release 2018-11-12, not the 2022 registry posting; status unchanged.",
+   "adjudication_note": "Text only. Confidence note now dates the phase 2a to the 2018-11-12 press release (8-K exhibit read); judgement names Jo 2017 beside Poor 2014 and gives the 7% v 4% source. Status untested stays."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Bora quote. NCT01535950 (completed 2013-07) and NCT01624636 (terminated) have no posted results; web search found no report of either. untested/unsettled holds.",
+   "adjudication_note": "Text only. Confidence note names Jo 2017 and Poor 2014. Status untested stays."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Baas 2010 abstract quote verbatim (part of a sentence); epub 2009-12-22. no_prediction is a fair reading of a null association. Judgement text dates the tesidolumab GA failure to 2018; it was public 2016-02-15.",
+   "adjudication_note": "Text only. Judgement dates the tesidolumab failure to 2016-02-15 (Healio read), names NCT00950638 and the three later geographic atrophy models. Status untested stays."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found in PharmR, one sentence across a page break (pages 6-7). Opener untested holds."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jaffe 2021 abstract quote verbatim; model side re-read in PharmR. Retro stands as for dose. Label 5.2 and GATHER2 abstract confirm neovascularisation 7% v 4%; healthy rabbit and dog eyes could not show it.",
+   "adjudication_note": "Text only. Judgement gives 7% v 4% as the label's pooled figure and GATHER2's own. Status retro stays."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same registry quote. NCT01527500 results (posted 2018-07-27) confirm serious events 27/99 v 11/51 and lesion growth 1.95 v 1.58. No public nonclinical source found; untested/unpublished holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Fujii 2025 full text (PMC11669843; online 2024-12-26). Quote verbatim. About 36% less growth, F(5,50)=0.3564, p=0.8757; authors compare with GATHER1 at 18 months. Direction reproduced, so retro/partial holds; significance is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "RULE QUESTION: does a non-significant model effect in the patients' direction count as reproduced? Drafter's retro kept. Note now gives p = 0.8757 and the 18-month GATHER1 comparison."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Katschke 2018 full text (PMC5943270; online 2018-05-09). Quote verbatim less reference superscript 66 (eculizumab COMPLETE). NCT02534909 is LFG316 in PNH; NCT01527500 results and cohort quote confirmed. BB5.1 given i.p. protected retina; retrodiction contra holds.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "Year 2018 and contra stay. The 2016-02-15 congress report keeps this a retrodiction; the 2018-07-27 registry posting came after the paper. Judgement says so."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Katschke 2018 full text. Quote verbatim apart from superscript spacing. No avacincaptad pegol in the model; no controlled GA result for it public in 2018. Untested opener at 2018 holds. Publisher correction (2018-08-24) concerns author indexing and a figure key.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jaffe 2021 abstract quote verbatim (PMID 32882310, epub 2020-09-01). Sponsor 10-K states top-line data announced October 2019; BioWorld headline 2019-10-29. Press release itself not opened. Model public 2018, so prospective; same, direction only, holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Adv Sci full text (PMC13715677; published 2026-10-28). Quote verbatim. Cell model used C5-DNb, a two-nanobody C5 blocker; avacincaptad pegol appears only in the haemolysis assay. Retro with product_in_model false holds. Tesidolumab is not mentioned.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "Retro stays. The drafter's rule question is decided by the retrodiction rule: a tesidolumab contra track is owed and is appended as efficacy 9."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Fujii 2025 full text. Quote verbatim; angiography was done to look for the patients' neovascularisation. No inflammation; turbidity in 3 of 6 eyes confirmed. Label 5.2 gives 7% v 4% for clinical trials pooled, not GATHER2 alone.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "Text only. Confidence note gives 7% v 4% as the label's pooled figure (section 5.2 re-read) and GATHER2's own. Status retro stays."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended at adjudication. NCT01527500 results record read (API): primary outcome description verbatim, 1.95 v 1.58 mm2. Chen 2026 full text read: C5-DNb protected the cells; tesidolumab not mentioned. Retrodiction rule: contra on the tesidolumab track."
+  }
+ ],
+ "missing": [
+  "Earlier public date for the tesidolumab geographic atrophy failure (NCT01527500): presented by P. Zamiri at Angiogenesis, Exudation, and Degeneration 2016, reported 2016-02-15 ('No efficacy was observed'), https://www.healio.com/news/ophthalmology/20160215/anticomplement-c5-monotherapy-ineffective-in-reducing-geographic-atrophy-lesion-size . The draft dates it by the 2018-07-27 registry posting (efficacy 3 judgement and patient_trials). No status changes; the text and any patient_trials date should say 2016.",
+  "Earlier public date for the avacincaptad pegol neovascular AMD phase 2a (NCT03362190, OPH2007): Ophthotech press release 2018-11-12, https://businesswire.com/news/home/20181112005203/en/Ophthotech-Announces-Results-Phase-2a-Safety-Trial (open-label, dose-ranging, all with ranibizumab, no control; sponsor stopped the wet AMD programme). Read through search summary only. Belongs in efficacy 1 confidence_note; the entry stays untested.",
+  "Jo 2017, Oncotarget, doi 10.18632/oncotarget.17221 (PMID 28477014, abstract read): an anti-mouse C5 antibody inhibited laser-induced CNV in mice. Same system as the mouse-laser-cnv-c5-pathway track and closer to the tile's action (a C5 binder) than C5 knockout or C5a blockade; no patient comparison, so no new status, but the track's note should name it alongside Poor 2014 (PMID 25205860), which did not reproduce the C5 effect.",
+  "NCT00950638: avacincaptad pegol (ARC1905) phase 1 in geographic atrophy, first posted 2009-08-03, completed 2011, no posted results. The draft does not name it; it changes no status.",
+  "No disease model for geographic atrophy compared with patients was found for either member (PubMed, Europe PMC, FDA pharmacology review: no disease-model study listed). I agree the GA trials have no model track."
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "Drafter's question, still open: sham-controlled GATHER trials showed more macular neovascularisation on avacincaptad pegol (7% v 4%; label warning 5.2), the opposite direction to the mouse laser-CNV readout. It is a safety event in geographic atrophy eyes, not a primary efficacy endpoint in neovascular AMD. Do the rules let it count against the mouse CNV efficacy track, or does it stay unscored?",
+  "Dose 2: rabbits and dogs showed retinal vacuolation at or below the clinical dose multiple (dog: every dose, NOAEL 0.66X), the FDA judged it non-adverse, and patients showed none on OCT. Is that a tolerability margin that held (retro, as drafted), or a predicted finding that never appeared (contra, magnitude opposite, under the safety rule)? OCT cannot resolve histological vacuoles, so the patient side is a weak test either way.",
+  "Efficacy 1: the single-arm and combination rules both score a trial on its primary endpoint, but the avacincaptad pegol neovascular AMD studies had safety primaries and no control. The drafter left the track untested (unsettled); the rules do not say whether a visual-acuity secondary from such a study can score.",
+  "Models check, efficacy 4 (macaque sodium iodate): the lesion-growth difference was not statistically significant (p = 0.8757, six eyes per group), yet its direction and size match the patient result and the authors call the findings comparable. The retro rule says 'reproduced' without saying whether a non-significant model effect of the same direction counts. Kept retro with source_calls_it partial.",
+  "Models check, efficacy 8 (A2E cell model): the retrodiction rule scores a model against every patient result on the target public before it, 'including a failure of another drug it did not reproduce'. C5 blockade protected the cells, tesidolumab had failed in 2016, and the paper does not mention tesidolumab. Is a tesidolumab contra track owed for this model (paired, comparison_stated false, against NCT01527500), as the mouse sodium iodate model has one where its authors cite the failure? The same question applies to the macaque model.",
+  "Models check, efficacy 7 (mouse sodium iodate, avacincaptad pegol): the 2018 result was itself a retrodiction on the target (contra on the tesidolumab track), and the proxy was a systemic antibody in a model driven by blood monocytes, while the trial drug is an intravitreal aptamer. The rules allow a sibling drug and score the first later prediction as usual, so 'same' was kept; they do not say whether a route and compartment mismatch of this kind makes it 'untested'.",
+  "Models check: the macaque and A2E tracks open with their retro entry at model_first_use_year and have no separate untested opener. Lint accepts this; the dating rule says each cell opens untested at first use."
+ ],
+ "lint_after_models": [],
+ "adjudication": [
+  {
+   "item": 1,
+   "what": "Tesidolumab geographic atrophy failure dated 2016-02-15 (Healio report of the congress talk, read in full). The trial has no journal publication; no entry cited it with a tier-5 source, so no src changed. Efficacy 3 judgement and confidence note, efficacy 5 judgement and safety 3 confidence note corrected. No year or status depends on the registry date: efficacy 5 (Katschke, online 2018-05-09) is a retrodiction only on the 2016 date, which is what the draft used. patient_trials registry_date values are first postings (2012-02-07) and were left."
+  },
+  {
+   "item": 2,
+   "what": "Avacincaptad pegol phase 2a in neovascular AMD (NCT03362190) dated to the press release of 2018-11-12, read as SEC 8-K exhibit 99.1 (filed 2018-11-13); Business Wire refused the fetch. Written into efficacy 1 confidence_note. Entry stays untested, unsettled."
+  },
+  {
+   "item": 3,
+   "what": "Jo 2017 (PMID 28477014, abstract read) named beside Poor 2014 (PMID 25205860, abstract read) in efficacy 1 judgement and confidence_note and efficacy 2 confidence_note. No status change."
+  },
+  {
+   "item": 4,
+   "what": "NCT00950638 (registry record read: first posted 2009-08-03, completed 2011-03-24, no results) named in efficacy 3 judgement and added to its patient_trials."
+  },
+  {
+   "item": 5,
+   "what": "Tile note and efficacy 3 judgement no longer say the geographic atrophy trials had no model: no model preceded the tesidolumab result, the mouse sodium iodate model (2018) preceded GATHER1, the macaque (2024) and cell (2026) models followed approval. The fifth 'missing' line of the first check is superseded by the merged model tracks."
+  },
+  {
+   "item": 6,
+   "what": "Efficacy 4: p = 0.8757 in the note; the 18-month GATHER1 comparison (Patel 2023, PMID 36964259) named in note, confidence_note, magnitude_basis and patient_trials. 7% v 4% attributed to the label's pooled trials, with GATHER2's own 15 (7%) v 9 (4%), in efficacy 1 judgement, safety 2 judgement and safety 4 confidence_note."
+  },
+  {
+   "item": "appended",
+   "what": "Efficacy 9: a2e-rpe-human-serum-complement-attack, tesidolumab, contra, 2026, retrodiction, paired; src ClinicalTrials.gov NCT01527500 results (tier 3), model_src Chen 2026 (tier 1). Efficacy 8 srcLabel set to Chen 2026."
+  }
+ ],
+ "rule_question_rulings": [
+  {
+   "question": 1,
+   "ruling": "Decided. The efficacy rule scores the trial's primary endpoint; macular neovascularisation in the GATHER trials was a safety event, so it does not count against the mouse laser-CNV efficacy track."
+  },
+  {
+   "question": 2,
+   "ruling": "RULE QUESTION: open. Drafter's retro on dose 2 kept."
+  },
+  {
+   "question": 3,
+   "ruling": "RULE QUESTION: open. The rules score a primary endpoint and do not say whether a visual-acuity safety measure from an uncontrolled study with safety primaries can score. Drafter's untested (unsettled) kept."
+  },
+  {
+   "question": 4,
+   "ruling": "RULE QUESTION: open. Drafter's retro with source_calls_it partial kept on efficacy 4."
+  },
+  {
+   "question": 5,
+   "ruling": "Decided for the cell model: the retrodiction rule scores a retrodiction against every earlier patient result on the target, including another drug's failure it did not reproduce, and a track is per member drug; efficacy 9 (tesidolumab, contra) appended. RULE QUESTION for the macaque model: whether its non-significant effect reproduced or missed tesidolumab's null result turns on question 4, so no entry was written."
+  },
+  {
+   "question": 6,
+   "ruling": "RULE QUESTION: open. Drafter's same on efficacy 7 kept."
+  },
+  {
+   "question": 7,
+   "ruling": "Decided. Rule 6 asks each cell to open untested at first use, and the efficacy and safety cells do; a model first public as a retrodiction cannot carry an untested opener of its own year, because an untested entry is never a retrodiction."
+  }
+ ]
+}

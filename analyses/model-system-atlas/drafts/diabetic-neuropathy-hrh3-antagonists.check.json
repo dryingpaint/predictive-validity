@@ -1,0 +1,218 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/diabetic-neuropathy-hrh3-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jucaite abstract only (PMID 23217964, epub 2012-12-10; full text 403). Quote verbatim. Abstract cites rodent cognition models only, no animal occupancy; untested/unpublished stands. No AZD5213 animal occupancy paper in PubMed."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Medhurst abstract only (PMID 18164820, epub 2007-12-31). Quote verbatim. Sibling mg/kg doses, no human target or margin stated; NCT01928381 gives no AZD5213 dose. Untested/no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Cowart abstract only (PMID 22504024, epub 2012-04-05). Quote verbatim. A-960656, not ABT-652; NCT01579279 arms 6, 12, 12-18 mg twice daily, 1 enrolled. Untested/no_prediction stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Medhurst abstract only. Quote verbatim. Opener at proxy 2013: NCT01928381 first posted 2013-08-23, confirmed. No human H3-antagonist pain result was public before it (GSK189254 volunteer study NCT00387413 never posted results)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Alexander abstract only (LWW 403). Quote verbatim. Registry confirms results posted 2016-10-03, 4.41/4.27/4.24, diff 0.13 (-0.34 to 0.61), p=0.57; pregabalin vs placebo p=0.89. Contra under combination rule; see rule question 1.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: combination rule scores the primary endpoint, but pregabalin did not separate from placebo (p=0.89) in NCT01928381; does a trial without assay sensitivity score, or is it untested/unsettled? Drafter's status kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hsieh abstract only (PMID 20682302, epub 2010-08-01). Quote verbatim. GSK189254 i.p., not a member; proxy opener 2013 confirmed from registry first-posted date.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: retrodiction rule says 'same target and action' without naming the disease; do earlier H3-antagonist patient results in narcolepsy or cognition make this pain-model result a retrodiction? Checker read no; drafter's prospective opener kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same trial check as efficacy 2: quote verbatim in Alexander abstract, registry numbers and 2016-10-03 posting confirmed, Crossref online 2020-10-20. Contra under combination rule; rule question 1.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: combination rule scores the primary endpoint, but pregabalin did not separate from placebo (p=0.89) in NCT01928381; does a trial without assay sensitivity score, or is it untested/unsettled? Drafter's status kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hsieh abstract only; quote verbatim. NCT01579279: first posted 2012-04-17, terminated, 'Study Stopped', 1 enrolled, no results. No ABT-652 paper in PubMed; no reason for stopping found by web search. not_measured fits first.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: retrodiction rule says 'same target and action' without naming the disease; do earlier H3-antagonist patient results in narcolepsy or cognition make this pain-model result a retrodiction? Checker read no; drafter's prospective opener kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hasanein abstract only (PMID 21237180, epub 2011-01-13). Quote verbatim. Thioperamide 5-30 mg/kg inactive in formalin test in STZ rats; proxy opener 2013 confirmed.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: retrodiction rule says 'same target and action' without naming the disease; do earlier H3-antagonist patient results in narcolepsy or cognition make this pain-model result a retrodiction? Checker read no; drafter's prospective opener kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both abstracts re-read; quote verbatim. Null model vs null primary endpoint is same/direction_only under the neg rule (thioperamide never in patients). Trial had no assay sensitivity and model was not class-relied; rule questions 1 and 2.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: same assay-sensitivity question as efficacy 2. Otherwise decided: a sibling-dosed academic model is a track (What the model is), and null model with null trial is same, direction_only (neg row). Drafter's status kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chaumette abstract only (PMID 28877402; Crossref online 2017-09-06, after 2016-10-03 posting). Quote verbatim, mid-sentence. Retrodiction that did not reproduce the null trial: contra. Riddy 2018 sigma-1 caveat confirmed in its abstract."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jucaite abstract only; quote verbatim. Registry AEs confirmed: serious 0/28, 0/30, 0/30; other 11/28, 11/30, 8/30; sleep disorder 1 and nightmare 1 on combination. No public AZD5213 toxicology found. product_in_model false looks wrong for the drug's own toxicology."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Cowart abstract only; quote verbatim. A-960656 tolerated in rat CNS screens; ABT-652 trial enrolled 1, no results; osteoarthritis trials NCT01207115 and NCT01444365 completed, no results posted. Untested/not_measured stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Popiolek-Barczyk abstract only (PMID 29486058; in PubMed 2018-02-28, epub 2018-05-31). Quote verbatim. E-162 in mouse CCI, after the 2016-10-03 registry posting and not reproducing the null primary endpoint: retrodiction contra. No earlier mouse nerve-injury H3-antagonist paper found.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Degutis abstract only (PMID 39818100, epub 2025-01-15). Quote verbatim. E-98 in male mouse CCI; same contra as index 9, strengthens. Registry primary endpoint re-read: 4.41 vs 4.27 vs 4.24, p=0.57.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Borgonetti abstract only (PMID 36430790, published 2022-11-18). Quote verbatim (PubMed spells the micro sign out). GSK189254 in mouse SNI, effect absent in H4-deficient mice. Post-dates the trial posting and does not reproduce it: retrodiction contra.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Le abstract only (PMID 18305012, epub 2008-02-27). Quote verbatim. Sibling compounds, class level. Opener at proxy 2013: NCT01928381 first posted 2013-08-23, confirmed. Not a retrodiction under the safety rule (no earlier AZD5213 patient result).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry record read via API: results posted 2016-10-03; sleep disorder 1/28, nightmare 1/28, insomnia 0/28 on combination; insomnia 1/30 placebo, 1/30 pregabalin. Quote is an adverse-event term, not a sentence. Untested/unsettled supported; Alexander abstract gives no safety data.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chaumette abstract only (PMID 28877402; online 2017-09-06, after the 2016-10-03 registry posting). CCI antihyperalgesia after chronic S 38093 does not reproduce the null trial: second retrodiction contra on the track, strengthens.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [],
+ "overall": "accept",
+ "rule_questions": [
+  "Combination rule without assay sensitivity: in NCT01928381 pregabalin itself did not separate from placebo (difference 0.03, p=0.89) and the authors attribute that to the small enriched sample. Does the primary endpoint still score contra (and same on the null-predicting track), or is it untested/unsettled?",
+  "Does an academic null result that the class did not rely on (Hasanein 2011: thioperamide, an H3/H4 ligand, in the formalin test of diabetic rats) form a scoring track, and does a null model paired by the drafter with a null trial score same?",
+  "Retrodiction scope for efficacy: patient results for H3 antagonists in other diseases (narcolepsy, cognition) were public before Hsieh 2010, Hasanein 2011 and Cowart 2012. Read here as not making those pain-model results retrodictions, since no H3-antagonist pain result in patients preceded them; the brief says 'same target and action' without naming the disease."
+ ],
+ "lint_after_models": [],
+ "missing_settled": [
+  {
+   "item": "Safety, class sleep effect: rodent wake-promotion by H3 antagonists has no track. Le 2008 (doi:10.1124/jpet.107.135343, epub 2008-02-27, abstract read): GSK189254, thioperamide, ciproxifan and ABT-239 promoted wake in rats, robustly above 80% ex vivo occupancy. Griebel 2012 (doi:10.1016/j.bbr.2012.04.033, abstract read): GSK189254 10 mg/kg p.o. increased wakefulness on rat EEG. Patient side for azd-5213: NCT01928381 (results posted 2016-10-03) sleep disorder 1/28 and nightmare 1/28 on AZD5213+pregabalin, insomnia 0/28, against insomnia 1/30 on placebo and 1/30 on pregabalin. Sibling compounds only; too few events to call, so an untested opener plus an unsettled latest entry is the likely shape.",
+   "outcome": "tracked",
+   "detail": "Safety track rat-wake-eeg-h3-occupancy (azd-5213, oral): entries 3 (Le 2008 opener, untested) and 4 (NCT01928381 results, untested/unsettled), both confirmed. No entry added.",
+   "settled_by": "adjudicator"
+  },
+  {
+   "item": "Efficacy, rat-cci-vzv-neuropathic track (azd-5213): Chaumette 2018 (doi:10.1002/ejp.1097, online 2017-09-06, abstract read) also ran S 38093 in rat chronic constriction injury, antihyperalgesic only after chronic dosing. It post-dates the 2016-10-03 trial posting, so it is a second retrodiction contra there (strengthens, no status change).",
+   "outcome": "entry",
+   "detail": "Appended as efficacy entry 12 on rat-cci-vzv-neuropathic (azd-5213, oral): 2017 retrodiction contra, strengthens; abstract re-read by the adjudicator.",
+   "settled_by": "adjudicator"
+  }
+ ]
+}

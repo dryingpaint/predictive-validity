@@ -133,6 +133,50 @@
    "status_supported": true,
    "checked_by": "CHECKER_BRIEF / fields",
    "note": "Quote in Hollenback 2024 abstract. Screen first public 2024, after cilofexor's own 2016 HV data, so retro under the safety rule. Judgement still holds the superseded 'Not a retrodiction for cilofexor' sentence; delete it."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Chianelli 2020 (PMID 31940200) full text re-read from the Wayback copy of the ACS page; quote verbatim; published online 2020-01-15 (PubMed epub 2020-02-05), so 2020. Opener untested as on the tropifexor PD track. Not the track's latest entry, so untested_reason is not required."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in Chianelli (cites ref 46 for it). Rat data first public 2020, after Huttner EASL 2017 (Crossref title: 'demonstrates modulation of ... FGF19 and C4 in healthy subjects'): retro, 2020. Huttner body unreadable; direction of the human change not stated in any source read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in Chianelli full text (Wayback); N = 3 per group and the triglyceride text/legend conflict are as the judgement says. Opener untested 2020; no nidufexor trial read histology. Not the track's latest entry, so untested_reason is not required."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "Rule 2 (tier 1 is a peer-reviewed paper; the higher-tier record read sets the status) and rule 3 (quote is the sentence that supports the status)",
+   "note": "Status retro and year 2020 hold: NCT02913105 results posted 2019-11-26, before Chianelli online 2020-01-15; ALT ratio vs placebo 0.72/0.74 (p=0.0005), liver fat 0.68/0.71 (p<0.0001) re-read. Source correction: the src is an unread congress abstract quoted by title (Elsevier 403, no abstract in Crossref/Semantic Scholar/OpenAlex; no trial paper on PubMed/Europe PMC). Cite the registry record, https://clinicaltrials.gov/study/NCT02913105, source_tier 3, trial_unreported false, with the abstract named in confidence_note; registry text has no result sentence (outcome title 'Change From Baseline in Alanine Aminotransferase (ALT) Levels').",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: does a registry outcome title satisfy rule 3's quote when results are tables, or is the entry untested? Source correction accepted (rule 2): src is the registry record read, tier 3; abstract body unread."
   }
  ],
  "missing": [
@@ -148,6 +192,7 @@
   "Safety, askable silence on pruritus: every member had dose-limiting pruritus (tropifexor, EDP-305 50.9%, cilofexor, vonafexor). Mice can show scratching, but no member's rodent studies measured it. Is 'measurable in the model species at the time' satisfied by the behaviour being measurable, or does it require an FXR-itch mouse readout to have existed? If the former, safety should carry a contra on pruritus.",
   "Dose tie without a stated exposure target: cilofexor efficacy is contra at 30 mg (rat effective dose 10-30 mg/kg, no human exposure mapping). Does row 3 ('reached, failed, abandoned' -> dose contra derived_from efficacy) apply when the model never stated a target, or does dose stay untested as drafted?",
   "Is a conference abstract with a DOI in a journal supplement (Reiberger 2016) an admissible tier-1 model-side source for dating and for model_first_use_year?",
-  "Safety, healthy-volunteer retrodiction across tracks: Papazyan 2018 sets the PXB mouse LDL rise beside both tropifexor's and cilofexor's lipid-neutral 2016 HV abstracts. The cilofexor track scores it retro contra; the tropifexor track skips it because NASH patients were later measured. The imported-harm rule covers other diseases, not volunteers; which treatment is right, and does a later patient 'same' then override an earlier HV contra?"
+  "Safety, healthy-volunteer retrodiction across tracks: Papazyan 2018 sets the PXB mouse LDL rise beside both tropifexor's and cilofexor's lipid-neutral 2016 HV abstracts. The cilofexor track scores it retro contra; the tropifexor track skips it because NASH patients were later measured. The imported-harm rule covers other diseases, not volunteers; which treatment is right, and does a later patient 'same' then override an earlier HV contra?",
+  "Patient-side congress abstract with no paper (nidufexor NCT02913105; Aspinall, J Hepatol 2020 73(S1):S4-S5, body unread): is a DOI-bearing supplement abstract tier 1, and may its title serve as the quote? If the registry record (tier 3) is the source instead, its results are tables with no sentence: which registry text is the quote, or does rule 3 ('cannot quote it: untested') apply?"
  ]
 }

@@ -333,13 +333,128 @@
    "status_supported": true,
    "note": "Appended by the adjudicator from `missing`. Hua 2011 abstract read (epub 2011-10-05); quote verbatim. No patient comparison of systemic with intrathecal dosing exists: untested, not_measured. Abstract-level.",
    "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Palacino 2015 abstract (PMID 26030728, online 2015-06-01); quote verbatim. Keller 2022 full text names NVS-SM1 as branaplam. NCT02268552 first posted 2014-10-20. Opener, proxy year. The trial protocol confirms the mouse SMN rise.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim (abstract). Mouse data public June 2015, after the nusinersen autopsy release (2014), so retro. NCT01839656 results 2018-10-30 confirmed. Protocol shows blood SMN protein was collected in infants; no result is public.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 13,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dose: a target scores on the track of the model system that stated it; evidence rule 5 (`no_prediction` only when the model gave nothing checkable)",
+   "note": "Theil 2021 full text; quote verbatim. Opener stays untested at 2014, but `no_prediction` is wrong: the registry protocol states a mouse PK/PD target (0.3 mg/kg, AUC0-24h ~239 ng.h/mL) that patients exceeded. Later entry owed; see `missing`.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5: no_prediction fails, since the registry protocol states a mouse PK/PD exposure target (re-read). Opener stays untested at 2014; reason set to unpublished, the target not being public until 2025. Later entry appended as dose 14."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Palacino 2015 abstract; quote verbatim. Cheung 2018 abstract and the trial protocol (dose-dependent survival extension in SMNΔ7 mice, 0.03-3 mg/kg) agree. Opener, proxy year 2014; first infant dosed April 2015.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2023,
+   "rule": "Evidence rule 6: year is the earliest public date (registry results posting)",
+   "note": "Registry quote verbatim; 12 deaths of 38, CHOP INTEND 43.6 and 38.1 confirmed. The same results were first posted on the EU register (EudraCT 2014-002053-19) on 2023-07-14: year 2025 -> 2023. Primaries are safety; untested/unsettled kept, see rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: safety primaries only; does the single-arm rule score the CHOP INTEND secondaries as same? Drafter's untested/unsettled kept. Rule 6: year 2025 -> 2023 accepted; EudraCT v1 (2023-07-14) re-read, same tables."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Theil 2021 full text; quote verbatim. Novartis letter of 2016-05-25 (SMA Foundation, posted 2016-06-01) read: enrolment paused on a year-long daily-dosing animal study. Protocol names it the 52-week daily-dosing juvenile Beagle study. Year 2016 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Safety: a model never run under the regimen or dose schedule the trial used (a daily clamp for a weekly drug) made no prediction for it: `untested`",
+   "note": "Quote verbatim. Regimen now sourced: the registry protocol and Novartis's 2016 letter say the dogs were dosed daily for 52 weeks and infants weekly, weekly dosing 'expected to potentially mitigate this risk'. Untested (no_prediction), not contra.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Safety regimen rule: dogs were dosed daily for 52 weeks, infants weekly (protocol and 2016 Novartis letter re-read), so the finding made no prediction for the trial regimen. Untested, no_prediction, strengthens true; year 2021 unchanged."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended from `missing`. Registry protocol v11 (full text; my own download) quote verbatim. Blood SMN protein and SMN2 mRNA were collected; EudraCT v1 (2023-07-14) and ClinicalTrials.gov (2025-04-09) post neither. Untested, unsettled.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "dose",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended from `missing`. Registry protocol v11 (full text; my own download) quote verbatim; mouse target AUC0-24h ~239 ng.h/mL, infants 1470 at 60 mg/m2. Retro, not same: target first public 2025-04-09, patient exposures 2023-07-14 (EudraCT v1, read). RULE QUESTION: does the worsening after the cut to 6 mg/m2 make it contra? C/+ mouse line, scored on the SMN2 mouse track.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "dose",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended from `missing`. Registry protocol v11 (full text; my own download) quote verbatim. Daily-dosing dog study set no safety margin: untested, no_prediction under the dose table. Proxy year 2016; the source was public 2025-04-09.",
+   "checked_by": "adjudicator"
   }
  ],
  "missing": [
   "SMA mouse, route prediction for nusinersen: Hua 2011 (Nature, doi:10.1038/nature10485, abstract read) found systemic ASO rescued severe SMA mice much better than intracerebroventricular dosing and called peripheral SMN restoration essential; patients dosed intrathecally only met the primary endpoints (ENDEAR, CHERISH). No entry or note records this comparison.",
   "Risdiplam engagement, patient side: Sturm 2019 (doi:10.1111/bcp.13786, first online 2018-11-16, abstract read) showed the SMN2 full-length mRNA shift in healthy volunteers; the draft dates risdiplam engagement only from the SUNFISH blood SMN protein congress abstract (Mercuri 2017, doi:10.1016/j.nmd.2017.06.415, not retrievable).",
   "Population PK model of nusinersen: Biliouris 2018 (doi:10.1002/psp4.12323, abstract read) published the model that Finkel 2022 and Finkel 2023 simulate from; model_first_use_year 2022 dates the higher-dose simulation, not the system.",
-  "Not read, so a pointer only: SMA patient-derived fibroblasts and iPSC motor neurons were used to optimise risdiplam (Ratni 2018 full text paywalled; Poirier 2018 reports in-vitro work). No ex-vivo track exists; whether any source compares them with patients was not established."
+  "Not read, so a pointer only: SMA patient-derived fibroblasts and iPSC motor neurons were used to optimise risdiplam (Ratni 2018 full text paywalled; Poirier 2018 reports in-vitro work). No ex-vivo track exists; whether any source compares them with patients was not established.",
+  "Branaplam dose, mouse track, owed entry (2025): the registry protocol of NCT02268552 (https://cdn.clinicaltrials.gov/large-docs/52/NCT02268552/Prot_000.pdf, v11, public with the results posting of 2025-04-09; tier 3, full text read) states the mouse target, 'PK/PD modeling based on PK and brain SMN protein levels in mice suggested that 0.3 mg/kg (projected plasma AUC0-24h ~239 ng.h/mL in infants) could be a minimally efficacious dose', and the comparison, 'This exposure was about 6-fold higher than the projected efficacious AUC exposure based on nonclinical animal models' (AUC0-24h 1470 ng.h/mL at 60 mg/m2). Under the dose table the target was reached: `same`, comparison_stated true, modality small molecule. The modelling used the C/+ mouse (a mild SMN2-bearing line), not the Taiwanese or SMNΔ7 lines the model_id names. See the rule question on the dose cut.",
+  "Branaplam dose, dog toxicology track (branaplam-juvenile-dog-tox has no dose entry): the same protocol says of the 52-week daily-dosing juvenile dog study 'No safety margin could be established in the dog', and that the finding led to an urgent safety measure cutting every infant past week 13 to 6 mg/m2 weekly; 'The clinical worsening associated with the dose reduction either led to or contributed to a fatal outcome in 5 patients'. Dosing then returned to 0.625 and 2.5 mg/kg weekly. No entry, note or tile text records that the animal finding was acted on in patients this way.",
+  "Branaplam engagement, patient side: the protocol lists blood SMN protein and SMN2 mRNA collections as the pharmacodynamic readout and says 'Preliminary data on SMN protein and SMN2 mRNA splicing as well as efficacy data are presented in the Investigator Brochure'; neither registry (ClinicalTrials.gov, EudraCT) posts them. A prospective entry after the 2015 retro would be untested, unsettled (measured, unreported). Pointer only.",
+  "Branaplam trial results, earlier posting: EudraCT 2014-002053-19 results, first version published 2023-07-14 (https://www.clinicaltrialsregister.eu/ctr-search/trial/2014-002053-19/results, v1 read), carry the same CHOP INTEND, death and adverse-event tables as the ClinicalTrials.gov posting of 2025-04-09 that efficacy 12 and the confidence notes of safety 6 date from."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -347,13 +462,19 @@
   "Safety 2 (nusinersen): does a harm the label ties to the oligonucleotide class (thrombocytopenia), on which the product toxicology was silent in a species that can show it, score contra under the silence rule, or stay same/partial on the reviewer-stated renal match?",
   "Dose 6 and safety 4 (risdiplam): the monkey retinal finding is scored once, as a dose margin that held, and not as a safety contra for a predicted harm that never appeared. The dose table and the safety rule both fit; the draft choice is kept.",
   "Efficacy 8-9: human SMN2 copy-number genetics is scored as a class-level model against ENDEAR, a trial in two-copy infants. Whether a severity-modifier correlation is a prediction that a drug raising SMN2 output will work is assumed, not stated by a source.",
-  "Efficacy 10 (Hua 2011, appended): the mouse found systemic ASO far better than CNS dosing and called peripheral SMN restoration essential; patients dosed intrathecally only met primary endpoints. Is that a contra on the route prediction, or untested/not_measured (as entered) because no patient study compared the routes?"
+  "Efficacy 10 (Hua 2011, appended): the mouse found systemic ASO far better than CNS dosing and called peripheral SMN restoration essential; patients dosed intrathecally only met primary endpoints. Is that a contra on the route prediction, or untested/not_measured (as entered) because no patient study compared the routes?",
+  "Safety 6 (branaplam dogs): the regimen rule makes a daily-dosing dog finding no prediction for weekly-dosed infants (untested). The sponsor nonetheless treated it as one: it paused enrolment, cut the dose and added nerve conduction monitoring. Does acting on a finding make it a prediction for the trial regimen (contra, as drafted), or does the regimen rule govern (untested, as the checker proposes)?",
+  "Dose, branaplam mouse track (owed entry): patients were dosed to about 6-fold above the mouse-projected efficacious exposure, which is `same` (target reached). But infants cut back to 6 mg/m2, the projected minimally efficacious dose, worsened clinically, in an uncontrolled setting where the first cohort had responded at that dose. Is that 'reached, failed, a higher dose later worked' (`contra`, target too low), or `same`?",
+  "Efficacy 12 (branaplam): an open-label trial the protocol calls 'proof of concept' and 'non-confirmatory', with safety primary endpoints and motor scores as secondaries with no success bar. The single-arm rule scores the primary endpoint, which here is not an efficacy measure. Untested/unsettled as drafted, or `same` on the CHOP INTEND and milestone secondaries?"
  ],
- "lint_after_models": [],
+ "lint_after_models": [
+  "spinal-muscular-atrophy-smn2-gene-therapy | safety | entry 6: latest entry of its track is untested without untested_reason (raised by the models check's proposed status untested for safety 6; the draft itself lints clean. If the proposal is accepted the draft entry needs `untested_reason: \"no_prediction\"`; if contra is kept the finding goes away.)"
+ ],
  "not_verified": [
   "fc.py search returned HTTP 402 (no credits), so no web search was possible: earlier congress or sponsor reports of the nusinersen autopsy data (engagement 2, dose 2), of risdiplam eye monitoring (dose 6) and of DEVOTE part A levels or the higher-dose model (dose 9-10) were not searched.",
   "Biogen press releases of 2016-08-01 (ENDEAR) and 2024-09-04 (DEVOTE) returned 403.",
-  "Ratni 2018 and the Lancet, NEJM and Lancet Neurology papers were read at abstract level; full texts of Finkel 2022 (PMC9186144) and Chiriboga 2016 (PMC4782111) did not download."
+  "Ratni 2018 and the Lancet, NEJM and Lancet Neurology papers were read at abstract level; full texts of Finkel 2022 (PMC9186144) and Chiriboga 2016 (PMC4782111) did not download.",
+  "Branaplam models check: Palacino 2015 and Cheung 2018 were again read as abstracts only (Nature and ACS full texts closed or 403; no PMC copy), so their own dose or margin statements were not seen; the registry protocol's preclinical section was read in their place. The Charnas 2017 congress abstract resolved in Crossref (Neuromuscul Disord 27:S207-S208, record created 2017-09-12, print October 2017) but its text was not retrievable, so whether interim CHOP INTEND, SMN or nerve findings were public in 2017 is not established; Jevtic 2019 and Peters 2019 were not found. Theil 2023 (30-week dog study) was read as an abstract. Read and confirmed: the Novartis letters of 2016-05-25 (pause; SMA Foundation post) and 2021-07-21 (end of SMA development; letter PDF), and the September 2017 resumption (SMA News Today, 2017-09-28)."
  ],
  "adjudication": {
   "checked_by": "adjudicator",
@@ -362,19 +483,27 @@
    "dose 2: same, year 2016 -> 2014 (same autopsy release)",
    "dose 8: untested (no_prediction)",
    "safety 2: same, RULE QUESTION",
-   "efficacy 7, dose 6, safety 4, efficacy 9: draft status kept, RULE QUESTION"
+   "efficacy 7, dose 6, safety 4, efficacy 9: draft status kept, RULE QUESTION",
+   "dose 13 (branaplam): untested kept at 2014; untested_reason no_prediction -> unpublished",
+   "efficacy 12 (branaplam): untested/unsettled kept, RULE QUESTION; year 2025 -> 2023 (EudraCT 2023-07-14)",
+   "safety 6 (branaplam): contra -> untested (no_prediction), regimen rule"
   ],
   "appended": [
    "engagement 5 (Sturm 2019, retro)",
    "dose 12 (Biliouris 2018, retro, monkey kinetics track)",
-   "efficacy 10 (Hua 2011, untested not_measured)"
+   "efficacy 10 (Hua 2011, untested not_measured)",
+   "dose 14 (branaplam mouse PK/PD target, registry protocol, retro, 2025; RULE QUESTION retro vs contra on the dose cut)",
+   "dose 15 (branaplam juvenile dog toxicology, no safety margin, untested no_prediction, proxy year 2016)",
+   "engagement 8 (branaplam patient SMN readout collected and unreported, untested unsettled, 2025)"
   ],
   "not_appended": [
-   "Patient fibroblasts / iPSC motor neurons (ex vivo): no source read that compares them with patients, so no entry."
+   "Patient fibroblasts / iPSC motor neurons (ex vivo): no source read that compares them with patients, so no entry.",
+   "EudraCT 2014-002053-19 results posting of 2023-07-14: not an entry of its own; applied as the year and registry date of efficacy 12 and named in the confidence notes of dose 13 and safety 6."
   ],
   "not_verified": [
    "Whether Finkel 2022 and Finkel 2023 simulate from the Biliouris 2018 model (monkey-built) or from a separate human population model: not established, so model_first_use_year 2022 on nusinersen-poppk-exposure-response is left.",
-   "fc.py search returned HTTP 402; Biogen releases of 2016-08-01 and 2024-09-04 not re-opened; congress reports of risdiplam eye monitoring (dose 6) and DEVOTE part A not searched."
+   "fc.py search returned HTTP 402; Biogen releases of 2016-08-01 and 2024-09-04 not re-opened; congress reports of risdiplam eye monitoring (dose 6) and DEVOTE part A not searched.",
+   "Branaplam: Palacino 2015 and Cheung 2018 not read beyond abstracts, so whether the mouse exposure target was public before 2025 (which would make dose 14 same, not retro) is not established. The Investigator Brochure is not public. Charnas 2017 and Jevtic 2019 congress abstracts not read."
   ]
  }
 }

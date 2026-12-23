@@ -1,0 +1,248 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/prostate-cancer-tubulin-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Li 2012 full text (PMC3646298): sentence is a section heading in title case; body has 'They bind to the colchicine-binding site on tubulin, inhibit tubulin polymerization'. Compound II's chemical name matches sabizabulin. Online 4 Jul 2012."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6: year is the earliest public date; a cell opens at model_first_use_year",
+   "note": "Quote verbatim in the appendix (PMC3609871). The 142 ng/mL tubulin threshold was already public in ASCO 2012 abstract 4654 (doi 10.1200/jco.2012.30.15_suppl.4654, 20 May 2012), read in full via Crossref, so the track opens in 2012, not 2013. Status stands.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: the 142 ng/mL threshold was public in ASCO 2012 abstract 4654 (re-read), so the track opens in 2012. Untested, not_measured stands. Year and model_first_use_year set to 2012."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2012 full text: weight-gain sentence verbatim; opener with no human data."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Checker rule 3: dose `same` on a target the model system never stated; dose table row 1 (no stated target: untested, no_prediction)",
+   "note": "Sentence verbatim, but it follows the human RP2D choice and the only PK described is the six-patient substudy. Li 2012 and the 2012 and 2019 abstracts state no human exposure or regimen target, so no checkable target exists.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: Li 2012 states a margin (effective dose tolerated) but no human exposure target. Does Decision 16 score that margin `same`, or is it untested (no_prediction)? Drafter's status kept; year 2019 (8-K, rule 6)."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6: congress abstract sets the year; src stays the published paper",
+   "note": "Contra holds: Cmax 61 (16-129) against 142 ng/mL, verbatim. Both numbers were public in ASCO 2012 abstract 4654 (doi 10.1200/jco.2012.30.15_suppl.4654, 20 May 2012), read in full via Crossref, so year 2012. Threshold post-dates Phase 1 PK (ASCO 2009 abstract 3511, PK table not seen): retrodiction flag is a rule question.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: Cmax 61 against >142 ng/mL was public in ASCO 2012 abstract 4654 (re-read), so year 2012; contra stands. Retrodiction flag left false: Phase 1 Cmax table (ASCO 2009) unread, a rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended at adjudication from `missing`: ASCO GU 2019 abstract 167 read in full via Crossref; its 'well tolerated' sentence is verbatim. Opener, no human data at its date."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended at adjudication: Markowski sentence verbatim (PMC9774054). Same margin comparison as dose 2 on the 22Rv1 track; shares dose 2's RULE QUESTION on Decision 16."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2012 full text. AACR 2012 abstract 2788 (GTx-230, read) reports the same PC-3/TXR result at 6.7 mg/kg in the same year."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6: sponsor press release sets the year; src stays the published paper, earlier source named in confidence_note",
+   "note": "Registry primary (Phase 2) is PSA50 rate; single-arm, no bar, so direction-only `same` stands. First public earlier: Veru 8-K 12 Dec 2019 (PSA -63% with nodes shrinking); PSA50 2 of 8 and 2 objective responses in 8-K 13 May 2020.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: a sponsor filing sets the year. The 12 Dec 2019 8-K (re-read) reports a 63% PSA fall with nodes shrinking; direction-only single-arm `same` stands at 2019. Model public 2012, so prospective."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Markowski sentence verbatim. The ASCO GU 2019 abstract was read in full: its DOI is 10.1200/jco.2019.37.7_suppl.167, not .299; it names 22Rv1 in SCID mice (tumours 31% and 49% smaller), dated 1 Mar 2019."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6: sponsor press release sets the year",
+   "note": "Same patient result as efficacy 2: first public Dec 2019 (8-K), after the 22Rv1 abstract (Mar 2019), so still prospective. model_src should be the 2019 abstract (doi .167), not the trial paper.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: year 2019 (8-K, 12 Dec 2019). 22Rv1 abstract dated 1 Mar 2019 (re-read) precedes it, so prospective `same`, not retro. model_src corrected to doi 10.1200/jco.2019.37.7_suppl.167."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Antonarakis sentence verbatim, citing AACR 2007 abstract 3245 and 2008 abstract 4983; neither is in Crossref and neither was read. Year 2007 versus 2008 and the PC-3 in the model_id are unsupported by anything I read.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 3: the Antonarakis sentence (re-read, verbatim) supports an untested opener. AACR 2007 abstract 3245 and 2008 abstract 4983 could not be found; year 2007 and the PC-3 cell line stay unconfirmed, low confidence."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6: congress abstract sets the year; src stays the published paper",
+   "note": "Abstract sentence near-identical in ASCO 2012 abstract 4654 (doi 10.1200/jco.2012.30.15_suppl.4654, 20 May 2012), read in full via Crossref, which reports the futility stop and the unmet threshold. Year 2012. Untested follows the dose table (target never reached for PK reasons).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: futility stop and the unmet 142 ng/mL threshold were public in ASCO 2012 abstract 4654 (re-read), so year 2012. Dose table: target never reached for PK reasons leaves efficacy untested (unsettled)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract (PMID 24403252, epub 11 Oct 2013): sentence verbatim. Public after the Phase 2 result (May 2012); stays untested because no trial dosed at castration."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Markowski sentence verbatim. AACR 2012 abstract 2788 read: mice on rotarod and hotplate showed no peripheral neuropathy, which supports 2012 for neurotoxicity only; liver, marrow, rat and dog findings appear nowhere before the 2022 paper."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6: sponsor press release sets the year",
+   "note": "Quote verbatim; the sentence names neurotoxicity and neutropenia, both absent in patients; ALT rise 18.5% found. Absence of both was public in Veru 8-K 12 Dec 2019. `same` + partial follows the status table.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: year 2019 by rule 6 (8-K, re-read). Is the 'no liver toxicity' statement, first public in 2022 with the ALT rises, a separate contra entry or part of `same`/partial? Drafter's status kept."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appendix sentence verbatim. No prostate trial used once-daily dosing, so `not_measured` fits before `unsettled` in rule 5's order; status untested either way."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "FDA review text (bundle): dog sentence verbatim; studies 7709-102/-103 carry no dates. Proxy 2007 fits ClinicalTrials.gov: NCT00646139 started Oct 2007 (posted 2008-03-28, earlier than the entry's registry_date), NCT00658970 Nov 2007. Untested, unpublished stands."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Antonarakis full text (PMC3609871): quote verbatim. Review: marrow hypocellularity, lower RBC/WBC, raised AST (rats), ALT (dogs). Same drug's harms public May 2012 (ASCO 4654, read), so retro. Review PDF last modified 29 Dec 2020, first archived 13 Jan 2021."
+  }
+ ],
+ "missing": [
+  "Tirbanibulin Phase 2 first public report: ASCO 2012 abstract 4654, doi 10.1200/jco.2012.30.15_suppl.4654 (futility stop, Cmax 61 ng/mL, Cmax >142 ng/mL needed). Sets 2012 for engagement 2, dose 3 and efficacy 6.",
+  "Sabizabulin Phase 1b first public reports: Veru 8-K exhibits of 2019-12-12 (https://www.sec.gov/Archives/edgar/data/863894/000119312519312046/d841687dex991.htm) and 2020-05-13 (https://www.sec.gov/Archives/edgar/data/863894/000119312520141018/d930626dex991.htm); ESMO 2020 abstract 615MO (doi 10.1016/j.annonc.2020.08.874, title only). The ASCO GU 2021 abstract the draft dates from carries Phase 1b data only.",
+  "MTD conflict: the 2020-05-13 8-K and ASCO GU 2021 abstract 131 say the MTD is 72 mg (grade 3 diarrhoea in 3 of 11); the 2022 paper and the draft note for dose 2 say no MTD was defined.",
+  "VERACITY (NCT04844749) ending: Veru 10-Q filed 2023-05-11 says sabizabulin was reserved for infectious disease and the trial terminated; no efficacy readout (https://www.sec.gov/Archives/edgar/data/863894/000086389423000006/veru-20230331x10q.htm).",
+  "22Rv1 abstract (doi 10.1200/jco.2019.37.7_suppl.167) also states oral VERU-111 was well tolerated in mice (weight kept or gained); the draft has no dose or safety opener on that track.",
+  "Tirbanibulin Phase 1 (ASCO 2009 abstract 3511) reported one prostate patient with PSA 205 to 39 ng/mL: a patient signal public before the Phase 2, not in the draft (not a primary endpoint, so it would not score).",
+  "No further model system compared with patients was found (no patient-derived organoid or regulator in-vitro basis); the search for one was brief."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "dose 3: the 142 ng/mL threshold was first public in May 2012, after tirbanibulin's Phase 1 PK (ASCO 2009). Does that make it a retrodiction (`contra` either way), given the 40 mg Cmax values were in a table I could not read?",
+  "dose 2: a mouse paper says its effective dose was tolerated but gives no human exposure target. Does Decision 16 let that qualitative margin score `same` when patients tolerated the dose that produced responses, or is it untested (no_prediction)?",
+  "efficacy 2 and 4, safety 2: for a direction-only single-arm call, is the year the first sponsor report of any response (8-K Dec 2019), the first response rates (8-K May 2020), or the first Phase 2 primary-endpoint data (2021)?",
+  "safety 2: the animal 'no liver toxicity' statement is first public in the 2022 paper that also reports ALT rises in 18.5% of patients. Is that part a failed retrodiction (`contra`), or does partial agreement keep the entry `same`?",
+  "Whether docetaxel's patient results in prostate cancer count as an earlier result 'for the same target and action' (tubulin), which would make every efficacy model here a retrodiction; I read stabilisers as a different action and left it.",
+  "safety 5 (models check): the FDA review PDF is last modified 29 Dec 2020 and first archived 12-13 Jan 2021 (TOC page 12 Jan); its Drugs@FDA posting day was not found. Is the year 2020 (file date) or 2021 (first proof it was public)? Status is `retro` either way.",
+  "safety 5 (models check): animals showed minimal AST/ALT rises while 48% of patients had LFT elevations (6.5% grade 3-4); marrow and gut findings match. Is that `retro` in full, or `retro` with source_calls_it 'partial'?"
+ ],
+ "lint_after_models": [
+  "prostate-cancer-tubulin-inhibitors | dose | entry 2: latest entry of its track is untested without untested_reason"
+ ],
+ "missing_adjudicated": [
+  "ASCO 2012 abstract 4654: read in full. Applied as year 2012 on engagement 2, dose 3 and efficacy 6 (and model_first_use_year 2012 for the threshold system); no new entry, since it changes no status and the published paper stays the source.",
+  "Veru 8-Ks of 2019-12-12 and 2020-05-13: read through WebFetch (excerpts). Applied as year 2019 on efficacy 2, efficacy 4, safety 2 and dose 2; no new entry. ESMO 2020 abstract 615MO has no abstract text in Crossref and was not read.",
+  "MTD conflict: confirmed in the sources (8-K May 2020 and ASCO GU 2021 abstract 131 say 72 mg; the 2022 paper says not reached under the pre-set criteria). Written into the dose notes; the paper, as the higher tier, governs.",
+  "VERACITY (NCT04844749): ClinicalTrials.gov read: terminated, 'Administrative reasons', completed 2023-05-04, no results. Added to patient_trials on efficacy 2 and 4; it changes no status. The 10-Q passage itself could not be read (sec.gov refuses curl; WebFetch returned a truncated page).",
+  "22Rv1 'well tolerated' statement: abstract read; a dose opener and its margin comparison appended on that track (dose 4 and 5). No separate safety track, following the draft's handling of the same body-weight statement on the PC-3/TxR track.",
+  "Tirbanibulin Phase 1 (ASCO 2009 abstract 3511): read in full; one prostate patient with PSA 205 to 39 ng/mL in a mixed solid-tumour cohort. Not a primary endpoint and not this disease's trial, so no entry."
+ ]
+}

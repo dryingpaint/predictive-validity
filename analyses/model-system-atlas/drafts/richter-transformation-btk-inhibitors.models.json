@@ -9,7 +9,13 @@
   "Bertilaccio and Chen 2024 review of CLL and Richter mouse models (PMC11186982), read as a pointer to models dosed with ibrutinib",
   "OpenAlex: open copies and online dates for Chakraborty 2021, Kohlhaas 2021 and Ten Hacken 2023",
   "WebSearch: Richter transformation cell line OR xenograft OR ex vivo, ibrutinib OR acalabrutinib sensitivity, U-RT1 OR PDX",
-  "Not searched: FDA or EMA reviews of ibrutinib and acalabrutinib for Richter-specific model reliance (the draft already tracks their toxicology; neither drug is labelled for Richter transformation), in-silico dose models, patient-level ex-vivo sensitivity used to choose treatment"
+  "Not searched: FDA or EMA reviews of ibrutinib and acalabrutinib for Richter-specific model reliance (the draft already tracks their toxicology; neither drug is labelled for Richter transformation), in-silico dose models, patient-level ex-vivo sensitivity used to choose treatment",
+  "GAP, nemtabrutinib (ARQ 531, MK-1026): Europe PMC (nemtabrutinib OR ARQ 531 OR ARQ-531 OR MK-1026) AND Richter (74 hits; 11 with xenograft/PDX/mouse/murine/ex vivo, reviews excluded)",
+  "GAP: full text read, Reiff 2018 (PMC6261467, NCBI efetch); Richter reviews PMC11720094, PMC10047346, PMC12938405 and Elgamal 2022 (PMC9664697) searched for nemtabrutinib model or patient data, as pointers",
+  "GAP: Crossref abstracts read: Reiff ASH 2016 (10.1182/blood.V128.22.3232.3232), Woyach ASH 2018 (10.1182/blood-2018-99-116338), EHA 2019 (10.1097/01.hs9.0000562884.42743.6c), ASH 2019 (10.1182/blood-2019-127260), Hall AACR 2018 (10.1158/1538-7445.am2018-lb-018); EHA 2023 BELLWAVE-001 update (PMC10428690)",
+  "GAP: ClinicalTrials.gov v2 API, nemtabrutinib OR ARQ 531 OR MK-1026 (NCT03162536 has no posted results; NCT04728893 and NCT05458297 enrol Richter patients, no results; NCT06863402 with pembrolizumab withdrawn)",
+  "GAP: PubMed abstract of Woyach 2024 (PMID 37930156); full text not reachable (aacrjournals.org 403, Unpaywall and Semantic Scholar list no open copy, Internet Archive offline)",
+  "GAP, not searched: FDA or EMA reviews (nemtabrutinib is not approved; no row in sources/manifest.csv); ASH 2017 and ASH 2021-2022 abstracts; sponsor press releases"
  ],
  "added_models": [
   {
@@ -332,6 +338,89 @@
      }
     ]
    }
+  },
+  {
+   "model_id": "emu-myc-tcl1-engraftment",
+   "model": "Eμ-MYC/TCL1 leukaemic B cells engrafted into C57BL/6 mice",
+   "model_kind": "animal",
+   "model_first_use_year": 2015,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "patient_signal_reversed": false,
+      "registry_date": null,
+      "model_filed": null,
+      "product_in_model": true,
+      "imported_from": null,
+      "population": "DLBCL-type Richter transformation of CLL",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "drug": "nemtabrutinib",
+      "trial_unreported": false,
+      "subjects": null,
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": null,
+      "model_src_tier": null,
+      "epub_year": 2018,
+      "print_year": 2018,
+      "retrodiction": false,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "confidence": "medium",
+      "confidence_note": "Full text read (PMC6261467, author manuscript). Online 9 Aug 2018 (Europe PMC), print Oct 2018. The paper calls the drug ARQ 531; nemtabrutinib (MK-1026) is its later name. Mice were dosed by daily oral gavage. Reiff's ASH 2016 abstract (doi:10.1182/blood.V128.22.3232.3232, Crossref abstract read) reports only the Eμ-TCL1 CLL mice, not this model; whether an ASH 2017 abstract or a sponsor release showed the Richter-model result before Aug 2018 was not checked.",
+      "judgement": "The only later entry on this track is a retrodiction, so the opener carries the reason. Same system as the draft's ibrutinib track (same model_id), opened here for nemtabrutinib at its own first use.",
+      "year": 2018,
+      "status": "untested",
+      "src": "https://doi.org/10.1158/2159-8290.CD-17-1409",
+      "srcLabel": "Reiff 2018",
+      "quote": "75 mg/kg ARQ 531 prolonged survival in this model with a median survival of 47 days compared to ibrutinib (median survival 38 days, p=0.036) and vehicle treatment (median survival 35.5 days, p=0.008)",
+      "note": "Nemtabrutinib (ARQ 531, 75 mg/kg a day by mouth) lengthened survival of the engrafted mice: median 47 days against 35.5 on vehicle.",
+      "short": "Mice live longer on nemtabrutinib",
+      "untested_reason": "not_measured"
+     },
+     {
+      "patient_signal_reversed": false,
+      "registry_date": null,
+      "model_filed": null,
+      "product_in_model": true,
+      "imported_from": null,
+      "population": "DLBCL-type Richter transformation of CLL",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "drug": "nemtabrutinib",
+      "trial_unreported": false,
+      "subjects": "patients",
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": "https://doi.org/10.1158/2159-8290.CD-17-1409",
+      "model_src_tier": 1,
+      "epub_year": 2019,
+      "print_year": 2019,
+      "retrodiction": true,
+      "magnitude": "direction_only",
+      "magnitude_basis": "median survival 47 vs 35.5 days in mice vs 1 partial response among 6 Richter patients",
+      "source_calls_it": "partial",
+      "confidence": "low",
+      "confidence_note": "Source is the ASH 2019 congress abstract (Blood 2019;134 suppl 1:4298, online 13 Nov 2019), read in full through Crossref; it is abstract-level and gives 'Richter's transformation (n=6)' in another sentence, with no doses or response duration for those six. The trial is published (Woyach 2024, Cancer Discov, doi:10.1158/2159-8290.CD-23-0670, online 6 Nov 2023), but the paper is paywalled and was not read (publisher 403, no open copy; its PubMed abstract does not mention Richter), so no quote could be taken from it; src should move to it once read. NCT03162536 (first posted 2017-05-22) has no posted results. The Richter reviews read (e.g. PMC11720094) cite this abstract for the 1-of-6 figure. Model side: Reiff 2018, 'Based on our data in the Eμ-MYC/TCL1 mouse, ARQ 531 may be an effective therapy in patients with aggressive lymphomas, including those with Richter’s transformation.'",
+      "judgement": "Pairing made here: the abstract names the Richter mouse model in its introduction but does not set the result beside it. Retrodiction by the target rule, as for this tile's acalabrutinib dog track: the mouse result (2018) follows BTK inhibitor responses in Richter patients (ibrutinib 2012-2015, acalabrutinib 2016). Scored retro with 'partial': a response occurred where the model predicted one (single-arm, no bar; response was a secondary endpoint, primary safety and phase 2 dose, endpoint_role null), but one of six in a dose-escalation study does not show the superiority over ibrutinib the mice showed. Other readings: same, if nemtabrutinib's own later patient result counts as the model's first prospective prediction; untested (unsettled), if six patients at mixed doses are too few to score.",
+      "year": 2019,
+      "status": "retro",
+      "src": "https://doi.org/10.1182/blood-2019-127260",
+      "srcLabel": "Woyach 2019",
+      "quote": "Ten partial responses (PRs) were achieved mainly in the higher dose cohorts, and included patients with CLL (n=7), Richter's transformation (n=1), DLBCL (n=1) and follicular lymphoma (n=1).",
+      "note": "One of six Richter patients had a partial response to nemtabrutinib in the dose-escalation study; the mice had lived longer on it.",
+      "short": "1 of 6 Richter patients responds",
+      "reason": "One response, as BTK inhibitors before",
+      "endpoint_role": null,
+      "outcome_tested": null
+     }
+    ]
+   }
   }
  ],
  "considered_not_added": [
@@ -342,6 +431,16 @@
   "Nadeu 2022 (Nat Med, PMC9388377, full text searched): describes low BCR signalling in Richter cells as a reason for poor response to BCR inhibitors, but tested no BTK inhibitor on a model.",
   "Reiff 2018 Eμ-MYC/TCL1 engraftment and Fiskus 2021 HPRT xenograft cells: already tracked in the draft.",
   "Vaisitti 2021 (VLS-101) and Vaisitti 2017 (NF-κB inhibitor) in Richter xenografts: no member drug tested as far as the titles and abstracts show.",
-  "A Richter cell line (U-RT1): one web search found nothing on a BTK inhibitor test; not pursued."
+  "A Richter cell line (U-RT1): one web search found nothing on a BTK inhibitor test; not pursued.",
+  "GAP, nemtabrutinib engagement and dose: Reiff 2018 chose 50-75 mg/kg from pBTK inhibition in a mouse xenograft ('adequate pBTK inhibition in mouse can be achieved at 50 mg/kg to 75 mg/kg dose ranges'), a lymphoma xenograft and not a Richter model, with no human exposure target stated; patient pBTK inhibition (ASH 2019: 'complete pBTK inhibition' at 65 mg) is not reported for Richter patients apart. Not entered.",
+  "GAP, nemtabrutinib in TMD8 DLBCL xenografts (Eathiraj, AACR 2018 abstract 1963, title only): another disease's model, not read.",
+  "GAP, later nemtabrutinib cohorts: EHA 2023 BELLWAVE-001 update (PMC10428690) reports CLL/SLL responses only; no Richter result found after the 1 of 6 of ASH 2019."
+ ],
+ "gaps": [
+  {
+   "lead": "nemtabrutinib (MK-1026, ARQ 531)",
+   "outcome": "added",
+   "detail": "No track under any name (the draft names ARQ 531 only inside a quote on the ibrutinib entry). Added track emu-myc-tcl1-engraftment / nemtabrutinib / oral, efficacy: untested 2018 (Reiff 2018), retro 2019 (Woyach ASH 2019, 1 partial response in 6 Richter patients)."
+  }
  ]
 }

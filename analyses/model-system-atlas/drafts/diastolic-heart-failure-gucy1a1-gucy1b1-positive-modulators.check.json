@@ -1,0 +1,398 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/diastolic-heart-failure-gucy1a1-gucy1b1-positive-modulators.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hanrahan and Tobin abstracts read; quote verbatim. Retro holds on the target rule. The same phase 1 study was public September 2017 (Hypertension abstract P493, doi:10.1161/hyp.70.suppl_1.p493); year stays 2018, the model side."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2021,
+   "rule": "Evidence rule 6: year is the earliest public date; checker step 3, a year later than the earliest public date",
+   "note": "Boettcher full text: quote verbatim. Dog blood-pressure fall and heart-rate rise from 0.6 mg/kg are in the EMA assessment report EMA/394228/2021 (CHMP 20 May 2021), so the model was public in 2021, not 2023. Retro stands.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6, earliest public date: EMA/394228/2021 and the FDA review (telemetered Beagles) read; dog findings public 2021. Year and model_first_use_year set to 2021, model_filed true. Retro stands.",
+   "adjudicated_by": "adjudicator",
+   "adjudicated_year": 2021
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6: a track opens at its own drug's first use in the model, dated by earliest public date",
+   "note": "Tobin abstract: quote verbatim. The rat whole-body autoradiography and PK study was public April 2017 (FASEB J abstract, doi:10.1096/fasebj.31.1_supplement.666.7), without the once-daily statement. Opener and model_first_use_year move to 2017.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: rat autoradiography and PK abstract of April 2017 read (Crossref), so opener and model_first_use_year move to 2017. Latest prospective entry of its track once entry 2 is retro; untested_reason not_measured (rule 5).",
+   "adjudicated_by": "adjudicator",
+   "adjudicated_year": 2017
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "Retrodiction: for dose the same drug's own earlier public human result makes the model a retrodiction; a model first made public after the patient result was known is retro, never same",
+   "note": "Quote verbatim (abstract). The same human half-life (24-37 h, once daily) was public September 2017 in abstract P493, and a July 2015 Ironwood release already called phase 1 data supportive of once-daily dosing; Tobin's prediction appeared April 2018. Retro, not same.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "House rule: a model first public after the patient result is retro, never same. Human PK public July 2015 (release read) and September 2017 (P493 read), before the rat data (April 2017) and the prediction (April 2018). Year 2018.",
+   "adjudicated_by": "adjudicator",
+   "adjudicated_year": 2018,
+   "drafter_status": "same"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Boettcher full text: quote and 22 h half-life verbatim; Follmann abstract read. Retro accepted. Year is a rule question: once-daily patient dosing was public by 2016 and the model in June 2017, the half-life itself only in 2020.",
+   "adjudication_note": "Rule 6 decides the year: the comparison is stated in Boettcher, public October 2020, so 2020. model_filed set true (EMA report, nonclinical pharmacokinetics)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Geschka full text: quote verbatim; riociguat in Dahl rats, improved systolic function and survival. Sibling opener is allowed; opening a vericiguat track in 2011 is a rule question.",
+   "adjudication_note": "RULE QUESTION: may a member's track open at a sibling drug's first use of the system when the member was never dosed in it (rule 6 against 'proxy allowed')? Drafter's 2011 opener kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Pieske full text: quote verbatim, both primary endpoints unchanged, no rat work cited. Registry date matches. The 22 May 2016 congress date was seen only as a search result of the ESC365 listing."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract: quote verbatim; KCCQ physical limitation score not improved at 10 or 15 mg. Registry results date 2020-12-03 matches. Strengthens is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6: year is the earliest public date (congress abstract); a paired comparison is dated at the later of its two sides",
+   "note": "Praliciguat's Dahl data with cardiac readouts were public April 2017: Shea, FASEB J abstract (doi:10.1096/fasebj.31.1_supplement.676.2), NT-proBNP 271 vs 585 pg/ml. Still after the May 2016 trial result, so contra retrodiction stands; year 2017, and the note's 'not cardiac' caveat falls.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: Shea's April 2017 abstract read in full; Dahl cardiac data public 2017, still after SOCRATES-PRESERVED, so contra retrodiction at 2017. model_src set to the abstract; the 'not cardiac' caveat removed.",
+   "adjudicated_by": "adjudicator",
+   "adjudicated_year": 2017
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract: quote and -0.30 mL/kg/min verbatim; Shea 2019 epub 2019-10-14 confirmed. The 30 October 2019 Cyclerion release was seen only through a search summary (the release returned HTTP 403).",
+   "adjudication_note": "Owed entry 2 applied: model_src is now Shea's April 2017 abstract (read in full). Cyclerion's release of 30 October 2019 read as SEC 8-K Exhibit 99.2; year 2019 confirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wilck abstract (published 2018-02-22) reports improved diastolic function and survival with BAY 41-8543; trial quote verbatim in Pieske full text. Contra retrodiction follows the rule."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Armstrong abstract: quote verbatim. First prospective comparison for the double-transgenic rat track; contra with strengthens is right."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Tobin abstract: quote verbatim. Rat blood-pressure lowering was public by April 2017 at the latest (the FASEB abstracts say 'previously shown'); I found no dated earlier source, so the 2018 opener is left.",
+   "adjudication_note": "RULE QUESTION: is blood-pressure lowering reported as pharmacology a safety prediction of hypotension when the source never calls it a hazard? Drafter's scoring of entries 1-3 kept."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "Retrodiction: for safety the same drug's own earlier public human result makes the model a retrodiction; a model first made public after the patient result was known is retro, never same",
+   "note": "Quote verbatim (abstract). The same study's adverse events (headache, dizziness, orthostatic hypotension) were public September 2017 in abstract P493, before the rat source (Tobin, April 2018). Retro, not same. An undated rat disclosure before July 2015 cannot be excluded.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Drug rule: volunteer adverse events were public September 2017 (P493 read) and July 2015 (release read), before any dated rat source (April 2017 at the earliest). Retro, year 2018. Pharmacology-as-hazard stays an open rule question.",
+   "adjudicated_by": "adjudicator",
+   "adjudicated_year": 2018,
+   "drafter_status": "same"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Udelson abstract: quote verbatim; same is supported. Year 2019 needs adverse-event data in the 30 October 2019 release, which I could not open; otherwise 2020. If entry 2 becomes retro, strengthens is no longer needed here.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Verified: the Cyclerion release of 30 October 2019 (SEC 8-K Exhibit 99.2, read) lists hypotension, dizziness and headache among the most common adverse events. Year 2019 stands; strengthens removed because entry 2 is now retro.",
+   "adjudicated_by": "adjudicator",
+   "adjudicated_year": 2019
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2021,
+   "rule": "Evidence rule 6: year is the earliest public date; checker step 3, a year later than the earliest public date",
+   "note": "Armstrong abstract: quote verbatim. The dog blood-pressure and heart-rate findings and the absence of a QTc signal are in the EMA assessment report EMA/394228/2021, public 2021. Retro stands; year and model_first_use_year become 2021.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6, earliest public date: dog blood-pressure, heart-rate and QTc findings read in EMA/394228/2021 and the FDA review. Year and model_first_use_year set to 2021, model_filed true. Retro stands.",
+   "adjudicated_by": "adjudicator",
+   "adjudicated_year": 2021
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract (epub 2017-06-12): quote verbatim; it names no haemodynamic result. Full text not read (HTTP 403); Boettcher cites it for the preclinical haemodynamic profile. Untested opener at 2017 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Boettcher full text (PMC7935833): quote verbatim, reference 10 is Follmann 2017; stated comparison. Retro holds on the target rule. Whether vericiguat volunteer haemodynamics were public before October 2020 was not checked.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "Rule 6 decides the year: a stated comparison is dated when its source was public, October 2020. model_filed set true (EMA report describes the rat and dog haemodynamics)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6: year is the earliest public date; a track opens at its own drug's first use in the model; a paired comparison is dated at the later of its two sides",
+   "note": "Abstract P17 in PMC6694467: quote verbatim. A 2024 review (PMC11222283) cites Follmann 2017 for vericiguat's L-NAME renin-transgenic rat study; EMA's 3 and 10 mg/kg doses differ from P17's. Opener 2017; Follmann full text not read.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Year correction not applied: 2017 rests on a review's citation of Follmann 2017, whose full text could not be read (HTTP 403); a review is a pointer, not a source (rule 2). Opener stays 2019; a human should check.",
+   "adjudicated_by": "adjudicator",
+   "adjudicated_year": 2019
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6: year is the earliest public date; a track opens at its own drug's first use in the model; a paired comparison is dated at the later of its two sides",
+   "note": "Pieske full text (PMC5400074): quote verbatim. Contra retrodiction stands. If the rat study was public in Follmann (June 2017), the pairing dates to 2017, not 2019; rests on a review's citation, not the primary.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Follows entry 8: model side stays the 2019 abstract, so the pairing stays 2019. Contra retrodiction holds at either year, since both follow SOCRATES-PRESERVED (May 2016).",
+   "adjudicated_by": "adjudicator",
+   "adjudicated_year": 2019
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Armstrong PubMed abstract: quote verbatim. Rat benefit public by 2019 at the latest, VITALITY-HFpEF October 2020, so a prospective contra with strengthens is right. Registry date not re-checked.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract (epub 2025-08-12): quote verbatim; obese ZSF1 rats, 3 mg/kg/d for 4 weeks, diastolic function improved. Untested opener at 2025 holds. An earlier congress abstract of the study was not searched for.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Both abstracts read; Armstrong quote verbatim. Model public 2025, after both null HFpEF trials: a retrodiction that did not reproduce them is contra. Early-stage rats against post-decompensation patients is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "RULE QUESTION: does a disease-stage mismatch (early-stage rats, patients after decompensation) make a retrodiction untested, as the safety clause on trial population does? Drafter's contra kept."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EMA/394228/2021 (CHMP 20 May 2021) read as text: quote verbatim, in the repeat-dose toxicity discussion; gastrointestinal and bone findings as noted. Tier 2 correct. Untested opener at 2021 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Armstrong abstract: hypotension quote verbatim. Toxicology public 2021, after vericiguat's HFpEF results, so retro with partial holds. FDA review confirms more sudden cardiac deaths on vericiguat in VITALITY-HFpEF; leaving that unscored is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "RULE QUESTION: does an unsettled imbalance in sudden cardiac deaths, with no causal conclusion by FDA, turn a partial retro into contra? Drafter's retro (partial) kept. FDA text read: 5 sudden cardiac deaths in each vericiguat group, none on placebo."
+  }
+ ],
+ "missing": [
+  "Vericiguat's own disease model has no track: renin-transgenic rats (hypertension and heart failure) dosed with vericiguat, survival 70% and 90% at 3 and 10 mg/kg vs 25% on placebo, with heart and kidney protection. Source: EMA assessment report for Verquvo, EMA/394228/2021 (https://www.ema.europa.eu/en/documents/assessment-report/verquvo-epar-public-assessment-report_en.pdf); the discovery paper Follmann 2017 (https://doi.org/10.1021/acs.jmedchem.7b00449) is the likely first publication (June 2017, abstract only read). It post-dates SOCRATES-PRESERVED (May 2016), so it would open as a contra retrodiction, then VITALITY-HFpEF 2020 as a prospective contra, with product_in_model true.",
+  "Praliciguat Dahl salt-sensitive rat study with cardiac readouts, called an HFpEF model by its authors: Shea et al., FASEB J April 2017, https://doi.org/10.1096/fasebj.31.1_supplement.676.2 (lower heart mass and NT-proBNP, higher ejection fraction). It belongs on the praliciguat Dahl track as the earlier public source for efficacy entry 4 and as model_src for the CAPACITY entry.",
+  "Engagement, vericiguat: Boettcher 2021 itself compares volunteers with the preclinical pharmacology of Follmann 2017 ('As anticipated from the pharmacological profile of vericiguat in pre-clinical experiments [10], the expected hemodynamic effects were observed in healthy subjects'), a stated comparison (comparison_stated true) on a rat/dog haemodynamic track public in 2017, earlier than the dog telemetry pairing the draft made.",
+  "Vericiguat filed toxicology and safety pharmacology are public in the EMA assessment report EMA/394228/2021 (26-week rat and 39-week dog studies: vasodilation-related findings, gastrointestinal effects, heart-rate rise, no QTc signal). No safety entry scores them against the HFpEF trials, and model_filed is null throughout.",
+  "Earlier public dates for praliciguat's human data, not named in the draft: Ironwood release of 22 July 2015 (single-ascending-dose topline, 'well tolerated', 'potential once-daily oral therapy'; https://www.biospace.com/ironwood-progresses-sgc-stimulator-platform-with-positive-top-line-phase-i-data-on-iw-1973), JACC abstract April 2016 (doi:10.1016/s0735-1097(16)31285-2, title only seen) and Hypertension abstract P493, September 2017 (https://doi.org/10.1161/hyp.70.suppl_1.p493)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy entry 1: may a member drug's track open at a sibling drug's first use of the system (vericiguat track opened in 2011 on riociguat Dahl data), when rule 6 says a track opens at its own drug's first use in the model and the member was never dosed in it?",
+  "Dose entry 3: for a regimen retrodiction, is the year the model's public date (2017, once-daily patient dosing already public) or the date the human half-life was published (2020)?",
+  "Dose entry 2 and safety entry 2: the animal work was public in part (rat PK, April 2017) before the multiple-dose human abstract (September 2017), but the prediction itself (once-daily dosing; blood-pressure lowering in normotensive rats) was first stated in April 2018. Does the date of the model data or of the stated prediction decide retro vs same?",
+  "Safety entries 1-3: is blood-pressure lowering reported as efficacy pharmacology in rats a safety prediction of hypotension, when the source never presents it as a hazard?",
+  "Efficacy entry 4: a retrodiction entry on the praliciguat track is scored against vericiguat's trial and cites the vericiguat paper as src. Is `drug` praliciguat correct there, given `drug` is defined as the member whose patient result the entry compares?",
+  "Efficacy entries 8-9 (models check): the renin-transgenic L-NAME rat study in the discovery paper (2017, per a review and the EMA report; primary not read) was framed as hypertension with organ damage, and the HFpEF framing first appears in the 2019 abstract. Does the track open at the drug's first use of the system (2017) or at its first use as an HFpEF model (2019)?",
+  "Efficacy entry 12 (models check): a retrodiction in an early-stage model scored contra against trials in patients after decompensation. The trial source does not attribute the null result to disease stage; does the stage mismatch move the entry to untested?",
+  "Safety entry 6 (models check): the FDA review reports more sudden cardiac deaths on vericiguat in VITALITY-HFpEF, a harm the toxicology (no QTc signal) did not show, with no causal conclusion drawn. Does an unsettled imbalance leave the retrodiction at retro (partial) or make it contra?",
+  "Engagement entry 4 (models check): same question as dose entry 3. If vericiguat's volunteer haemodynamics were public before the 2017 model paper, is the year the stated comparison's (2020) or the later of the two sides (2017)?"
+ ],
+ "lint_after_models": [
+  "dose | entry 1: latest entry of its track is untested without untested_reason (the praliciguat PK opener; follows from the pending first-check correction on dose 1 and 2, left for the adjudicator)"
+ ],
+ "rule_question_rulings": [
+  {
+   "question": 1,
+   "entries": "efficacy 1",
+   "ruling": "RULE QUESTION",
+   "note": "Rule 6 (a track opens at its own drug's first use) and 'proxy allowed' with product_in_model false pull apart when the member was never dosed in the system. Drafter's 2011 sibling opener kept."
+  },
+  {
+   "question": 2,
+   "entries": "dose 3",
+   "ruling": "settled",
+   "note": "Rule 6: the year is the earliest date the comparison was public. The comparison is stated in Boettcher (online October 2020) and uses the human half-life first reported there, so 2020."
+  },
+  {
+   "question": 3,
+   "entries": "dose 2, safety 2",
+   "ruling": "settled without deciding",
+   "note": "Praliciguat's human results were public in July 2015 (Ironwood release, read) and September 2017 (P493, read), before both the earliest rat data (April 2017) and the stated prediction (April 2018). Retro on either reading; which date governs in general is still open."
+  },
+  {
+   "question": 4,
+   "entries": "safety 1-3",
+   "ruling": "RULE QUESTION",
+   "note": "The brief scores a stated prediction or a statement of tolerability; it does not say whether pharmacology the source never calls a hazard is one. Drafter's scoring kept (entry 2 retro on the dating rule, entry 3 same)."
+  },
+  {
+   "question": 5,
+   "entries": "efficacy 4",
+   "ruling": "RULE QUESTION",
+   "note": "`drug` is defined as the member whose patient result is compared, but a track is the member the model was run for, and a retrodiction may be scored against another drug's failure. Drafter's `drug` praliciguat kept."
+  },
+  {
+   "question": 6,
+   "entries": "efficacy 8-9",
+   "ruling": "settled on the rule, evidence open",
+   "note": "Rule 6: a track opens at its own drug's first use in the system, whatever the framing, so 2017 if Follmann 2017 reports the study. The paper could not be read; the year stays 2019 until someone reads it. No status depends on it."
+  },
+  {
+   "question": 7,
+   "entries": "efficacy 12",
+   "ruling": "RULE QUESTION",
+   "note": "The 'never run under the patient population the trial used' clause is written under safety and its examples are regimen and obesity, not disease stage. Drafter's contra kept."
+  },
+  {
+   "question": 8,
+   "entries": "safety 6",
+   "ruling": "RULE QUESTION",
+   "note": "The rules do not say how an unattributed death imbalance scores against toxicology that showed no QTc signal. Drafter's retro (partial) kept."
+  },
+  {
+   "question": 9,
+   "entries": "engagement 4",
+   "ruling": "settled",
+   "note": "Same as question 2: a stated comparison is dated when its source was public, October 2020. Whether vericiguat volunteer haemodynamics were public before 2017 changes nothing; the entry is already a retrodiction on the target rule."
+  }
+ ],
+ "missing_resolution": [
+  "1: already on track rentg-lname-rat-vericiguat (efficacy 8-10); opener year left at 2019 because Follmann 2017 could not be read; model_filed set true (EMA report describes the study).",
+  "2: Shea 2017 abstract read in full; it now dates efficacy 4 (2017) and is model_src of efficacy 4 and 5. No new entry.",
+  "3: already on track vericiguat-discovery-rat-dog-haemodynamics (engagement 3-4); model_filed set true.",
+  "4: already on track vericiguat-repeat-dose-toxicology (safety 5-6). model_filed set true on the vericiguat dog entries (engagement 2, safety 4; FDA review and EMA report read), dose 3, engagement 3-4 and efficacy 8-10. Praliciguat and tool-compound entries stay null: no filing is public.",
+  "5: named in the confidence notes of dose 2, safety 2 and engagement 1. Ironwood release of 22 July 2015 and abstract P493 read; the JACC abstract of April 2016 seen as a title only (Crossref has no abstract text)."
+ ],
+ "lint_after_adjudication": "0 findings",
+ "adjudicated_by": "adjudicator"
+}

@@ -186,6 +186,138 @@
    "status_supported": true,
    "note": "Full text read: quote verbatim; the paper names DIVERSITY as the failure it addresses. Published 2026, after the 2023 result: retrodiction. Only the ileal half reproduces the failure, so retro with partial is supported.",
    "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF evidence rule 6: the year is the earliest date the comparison was public (congress abstract, press release)",
+   "note": "Full text read (PMC6390583): quote verbatim, IC50s 78 and 207 nM in Table 1. Year not settled: ACR 2014 abstract 1499 (acrabstracts.org, 403; search snippet only) reports ABT-494 whole-blood IL-6 potency, so the assay may be public from 2014.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: ACR 2014 abstract 1499 (November 2014, read in full via Wayback) reports ABT-494 whole-blood IL-6 potency, about 10 times GM-CSF. Opener and model_first_use_year 2014; untested stands. No IC50, pSTAT3 or species named there."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF retrodiction rule: engagement is a retrodiction only when the model result was first public after a patient result on the target",
+   "note": "Full text read: quote verbatim; the paper says volunteers confirmed the preclinical data. Retro holds only if the in-vitro values were first public in 2018. If ACR 2014 abstract 1499 carried them (snippet only, body 403), the model predates the tile's 2015 volunteer result and this is same.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Retrodiction rule: the whole-blood IL-6 result was public November 2014 (ACR abstract 1499, read), before the tile's first human pSTAT result (2015) and the volunteer pSTAT3 data (2018). Prospective, so same at 2018; draft status changed."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6: the year is the earliest date the comparison was public (congress abstract, press release)",
+   "note": "Full text read (PMC7027977): quote verbatim. The CELEST exposure-response models were public earlier: UEG Week 2017 OP010 (Mohamed et al., UEG J 5(5 Suppl), 2017-10-29, read in PMC7672684) and DDW 2018 Sa1764 (doi 10.1016/S0016-5085(18)31588-9). Opener and model_first_use_year are 2017. The 2017 abstract states 18-24 mg twice daily (immediate release); 45-60 mg once daily is first in the 2019 paper.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: UEG Week 2017 OP010 (2017-10-29, re-read) showed the CELEST exposure-response models. Opener and model_first_use_year 2017; untested stands. The 2017 abstract supports 18-24 mg twice daily; 45-60 mg once daily is from the 2019 paper."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6: the year is the earliest date the comparison was public (congress abstract, press release)",
+   "note": "Full text read: quote verbatim. Retro stands: models fitted to CELEST, whose results were public 2017-05-09 (AbbVie release, read). The fit was itself public in October 2017 (UEG Week 2017 OP010, read: responses 'correlated with upadacitinib plasma exposures'), so the year is 2017, not 2019.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Evidence rule 6 and retrodiction rule: CELEST results public 2017-05-09, the fit public October 2017 (UEG OP010). Year 2017; retro stands, the models reproduce the trial they were fitted to."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract-level (PMID 38982567): quote verbatim. AbbVie release of 2021-12-06 read: 45 mg once daily for 12 weeks, both primary endpoints met. The 45-60 mg target is from the 2019 paper, before any phase 3 result: not a retrodiction. Phase 3 began in 2017 at 45 mg, so the model chose rather than forecast the dose.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2013,
+   "rule": "DRAFTER_BRIEF evidence rule 6: the year is the earliest date the comparison was public (congress abstract, press release)",
+   "note": "Full text read: quote verbatim; FDA review lists Study R&D/12/444. EULAR 2014 body refused (403). The same title is ACR 2013 abstract 2374 (October 2013), which names ABT-494 in rat adjuvant arthritis; page refused, read as search snippets only. Opener and model_first_use_year 2013 on that evidence.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: ACR 2013 abstract 2374 (October 2013, read in full via Wayback) calls ABT-494 a potent inhibitor of inflammation and bone loss in rat adjuvant arthritis. Opener and model_first_use_year 2013; untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract-level (PMID 32044319): quote and numbers verbatim. 2017 confirmed by the AbbVie release of 2017-05-09 (read): endoscopic remission 22% v 0% at 24 mg twice daily, clinical remission 27% v 11% at 6 mg. DDW abstract body refused. Not a retrodiction: rat data public by 2014, before FITZROY. Same with partial fits the co-primary rule.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract-level (PMID 37224198): quote and numbers verbatim. AbbVie release of 2021-12-06 read: U-EXCEED met both primary endpoints, so 2021 holds. Registry dates confirmed (2022-08-15, 2022-11-23, none for NCT03345823). Same after same, strengthens set.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA pharmacology review read from the bundle: quote verbatim (executive summary); rat liver necrosis and kidney tubular degeneration at high doses confirmed. CELEST start 2015-03-17 (registry). 2015 is a proxy; the findings were not public before 2019.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract-level (PMID 32044319): quote verbatim. Retro supported: the AbbVie release of 2017-05-09 (read) says infections were numerically higher with upadacitinib than placebo, two years before the 2019 review made the toxicology public. Year 2019 is the later side.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2021,
+   "rule": "DRAFTER_BRIEF evidence rule 6: the year is the earliest date the comparison was public (congress abstract, press release)",
+   "note": "Abstract-level (PMID 37224198): quote verbatim; status same supported. Year is 2021, not 2022: the AbbVie release of 2021-12-06 (read) gives serious infections 2.8% v 1.8% and herpes zoster 1.5% in the upadacitinib group only. The confidence_note's account of that release is wrong. Hepatic events are first in 2022-23.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: AbbVie release of 2021-12-06 (re-read) gives serious infections 2.8% v 1.8% and herpes zoster 1.5% on upadacitinib only. Year 2021; same stands. confidence_note corrected; hepatic events first public 2022-23."
   }
  ],
  "missing": [
@@ -207,5 +339,6 @@
   "A member drug with no model in this disease and an unreported trial (ivarmacitinib): a cross_indication track with untested, or no entry at all?",
   "Therapeutic-dosing DSS (filgotinib from day 5 of DSS) has its own model_id beside the prophylactic DSS track: same mouse, inducer, drug and route, differing only in when dosing starts. Is a dosing schedule a separate system, or is this one system split across two model_ids? As two tracks, DIVERSITY counts as two contras for one mouse model.",
   "A regimen target from a model fitted to healthy-volunteer pSTAT1 (maximal effect at 200 mg daily): is it 'reached' when patients were simply given that dose and the pharmacodynamic maximum was never measured in them, or is that untested (not_measured)? And is a PK/PD model fitted to human data a model system with its own track?"
- ]
+ ],
+ "lint_after_models": []
 }

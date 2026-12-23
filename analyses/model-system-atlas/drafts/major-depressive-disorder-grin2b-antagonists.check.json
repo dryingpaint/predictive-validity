@@ -181,6 +181,86 @@
    "status_supported": true,
    "note": "Skolnick abstract (PMID 25858023, epub 10 Apr 2015) holds the quote. Ro 25-6981 active in both mouse tests after rislenemdaz's pilot missed its primary: retrodiction that did not reproduce it, contra, as on entry 4. Authors blame clinical dosing; see rule questions.",
    "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Keavy 2016 full text (PMC4817977, epub 1 Apr 2016) holds the quote. Monkeys got traxoprodil and BMT-108908, no member drug; no human comparison in it. Untested opener at 2016, downstream readout.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gomez-Mancilla 2023 full text (PMC10651655, epub 10 Oct 2023) holds the quote and cites Keavy as ref 18; gamma rose at 0.16 and 0.24 mg/kg. Stated comparison in healthy volunteers, prospective: same, partial, 2023.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed abstract; PMC3068225 full text read too. Li 2011 itself calls the Ro 25-6981 result consistent with CP-101,606 in patients (Preskorn 2008), so it post-dates and reproduces it: retro, 2011. Gomez-Mancilla cites it (ref 6).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shelton 2025 abstract (PMID 40767837) holds the quote. NCT03756129 record: results first posted 2021-05-19, primary MADRS at 24 h, differences -8.25 (P 0.0013) and -5.71 (P 0.0196). Prospective after the 2011 model: same, 2021.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EU register page read: first published 9 Oct 2024, ended prematurely, quote present. NCT04722666 gives the same means; 0.16 mg/kg minus placebo is +1.1 (SE 2.0), 61 v 33. Primary did not respond: contra. Early stop, no test: rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same source and reading as efficacy 10 (Li 2011 abstract verbatim, full text PMC3068225 read). Subcutaneous is its own track, so it carries its own opener: retro, 2011. The patients compared (traxoprodil) were dosed intravenously.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EU register page read: v1 published 12 Dec 2024, quote present, pre-specified MCP-Mod test P = 0.0242, 60 analysed. NCT05454410 (posted 2025-04-04) gives the same means and 90% intervals but not that test. Primary responded: same, 2024.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in Gomez-Mancilla 2023 full text, part of one sentence. No species, finding or margin given, so untested, unpublished. NCT03756129 first submitted 2018-11-13, posted 2018-11-28; the paper gives no study dates, so 2018 is a fair proxy.",
+   "checked_by": "CHECKER_BRIEF / models"
   }
  ],
  "missing": [
@@ -202,5 +282,6 @@
   "A registry whyStopped field and the sponsor's press release give different reasons for a termination (FDA hold versus voluntary, recruitment). Which does the note follow, and is a registry record without results tier 3?",
   "Efficacy (models check): a model paper run after a failed trial shows a sibling drug active and attributes the clinical failure to insufficient dosing (Skolnick 2015). The untested rule for unmodelled conditions names the trial source in a pairing; does a model source's own stated attribution leave the retrodiction contra, or make it untested?",
   "Efficacy (models check): novelty-suppressed feeding was split from forced swim as a separate readout of the same paper (Li 2010), while tail suspension and tetrabenazine-induced ptosis from one paper (Skolnick 2015) share one model_id. Is each behavioural readout its own system, or each paper's battery one?"
- ]
+ ],
+ "lint_after_models": []
 }

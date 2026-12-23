@@ -1,0 +1,365 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/autoimmune-thrombocytopenic-purpura-fcgrt-blockers.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 29093180 abstract re-read; quote verbatim. Opener year is a proxy (NCT02220153 start 2014-07, registry checked). Full text paywalled (science.org 403)."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. Retro holds on dates: ASH abstract of 2 Dec 2016 (Crossref text read) gives human IgG fall up to 85% with ARGX-113. Earlier congress showing of the monkey data searched, none found."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, a congress abstract included; a paired comparison dates to the later of its two sides",
+   "note": "Key Point confirmed on PMC (fetch truncated it). BioCentury, 2 Mar 2018, reports interim ITP data from the ASH Dec 2017 abstract: IgG down 43.6% and 50.5%. Year 2017, not 2019; abstract itself not read.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 (dating): year 2017 applied. ASH Dec 2017 interim abstract read (OpenAlex text): IgG down 43.6% and 50.5% in ITP patients. Published trial stays src; abstract named in confidence_note. Status same."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "JCI full text read on jci.org; quote verbatim. NCT03457649 start 2015-09-09 confirmed. Maximum 75% monkey IgG fall after repeated 20 mg/kg confirmed in text."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (JCI abstract). ASH 2016 abstract read: monkey elimination and human IgG fall up to 85% public together on 2 Dec 2016. Earlier human results for other FcRn blockers not exhaustively searched."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC7004056 full text. BioPharma Dive, 18 Sept 2018, read: topline reported platelets only, so 2019 stands. NCT03102593 has no posted results."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC8752106. Opener; year proxy as on the engagement track."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Quote verbatim; paper first public 2021-11-23 (Europe PMC). Retro versus same-2017 turns on whether Kiessling 2017 full text already gives predicted versus observed IgG; science.org and the Cardiff repository both refused. Status not settled by me.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: post-dating alone decides. The only source read that gives predicted versus observed IgG is Lledo-Garcia, first public 2021-11-23; retro, 2021 kept. Kiessling 2017 full text still unread (science.org, Cardiff 403)."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in JCI full text. The urine observation behind 20 mg/kg is 'data not shown', as the draft says."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Monkey saturating dose and the human result were first public in the same paper (24 July 2018); ASH 2016 abstract gives no doses. Same, 2-fold, stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASH 2016 abstract text read via Crossref; quote verbatim; models unnamed. Ulrichts 2018 refs 16-17 are Challa 2013 (EAE) and Patel 2011 (arthritis): neither is an ITP model. Congress abstract coded tier 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC7004056. Topline date confirmed: BioPharma Dive, 18 Sept 2018, citing argenx's Monday statement. Safety was the primary objective; poc_gate is the drafter's call (rule question)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PMID 37778358 abstract; p=0.032. Registry results 2025-03-13 confirmed. May 2022 topline release not re-read; year rests on it."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same ASH 2016 abstract; quote verbatim. Opener for the sc track."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in PMID 41943179 abstract; 17/124 vs 11/68, p=0.51. Registry results 2024-10-31 confirmed. Abstract does not blame an untested condition; full text not open (not in PMC). Nov 2023 release not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 30529500 abstract re-read; quote verbatim; epub 4 Dec 2018. Opener year 2016 is a proxy from NCT02718716 start (2016-03-02, confirmed)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, a congress abstract included; a paired comparison dates to the later of its two sides",
+   "note": "Quote confirmed on PMC. Patient platelet result was public at ASH Dec 2017 (BioCentury 2 Mar 2018: 53.3% and 30.8% reached 50); mouse paper online 4 Dec 2018. Year 2018, retro stays, now on rozanolixizumab's own result.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: year 2018, the later of the patient result (ASH Dec 2017 abstract, read) and the mouse paper (4 Dec 2018). Retro kept. Unread ASH 2017 abstract 230 may put the mouse model in Dec 2017 too; see confidence_note."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both quotes verbatim in PMC11829145. Registry: results 2023-08-08, terminated for 'Strategic Business Decision; Not a safety decision'. Status kept as drafted; scoring a truncated descriptive trial is a rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim. FDA review text for BLA 761286 in the bundle holds the sentence the draft cites (line 4062)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2017,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest public date, a congress abstract included; a paired comparison dates to the later of its two sides",
+   "note": "'No serious infections occurred.' confirmed on PMC. Interim safety was public with the ASH Dec 2017 abstract (BioCentury: headache most common). Year 2017 proposed; whether that abstract reported infections was not read.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: year 2017 applied. ASH Dec 2017 interim abstract read: 'No opportunistic infections were reported', headache most frequent, well tolerated. Monkey statement public 1 Nov 2017. Status same; published trial stays src."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in JCI full text, which reports no monkey safety findings. Opener."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Newland quote verbatim. EMA report (EMA/641081/2022, 23 June 2022) downloaded: NOAEL sentence verbatim. FDA review of BLA 761195 not reachable (TOC 404), so 2021 versus 2022 stays open."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Smith 2018 full text (PMC6291300): quote verbatim. Opener year is a proxy (first-in-human start 2014). Methods: Tg32 mice dosed IV at 10-250 mg/kg; track coded sc. No earlier public showing of the mouse data found (Crossref, Europe PMC).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote near-verbatim (citation number dropped). Retro holds: Crossref online 21 Aug 2018, after Kiessling (1 Nov 2017, abstract read). The sentence sets preclinical and clinical falls against plasmapheresis, not mouse against human directly; Kiessling full text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 16549777 abstract: quote verbatim; epub 20 Mar 2006. PMC returned the abstract only. The siblings' IgG levels (11% and 25% of normal) are from Waldmann and Terry 1990, as Smith 2018 cites them, not from Wani 2006.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (jci.org full text read). ASH abstract of 2 Dec 2016 read on Crossref: IgG down up to 85%, so 2016 stands. Ulrichts states the comparison itself ('This nadir is similar to the low IgG titers observed in 2 patients with familial hypercatabolic hypoproteinemia'): comparison_stated should be true, source_calls_it match. Draft note says 'up to 75%'; the source says on average 75%.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Status and year unchanged. Second checker's field fixes verified on jci.org and applied: comparison_stated true, source_calls_it match, note now '75% on average', confidence_note and judgement rewritten; Waldmann and Terry 1990 named."
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC7004056. Year 2019: ASH abstract doi:10.1182/blood-2019-128022 issued 13 Nov 2019 (Crossref), epub 10 Dec 2019. Newland does not mention the syndrome, so the pairing is the drafter's; strengthens is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 30471293 abstract: quote verbatim; epub 22 Nov 2018, print Jan 2019. Paywalled, full text not read. Opener at the model's own publication year.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote and prediction errors verbatim in abstract. Retro holds under the dose rule: rozanolixizumab's own human IgG data were public 1 Nov 2017. Route not verifiable: Kiessling gave 1, 4 and 7 mg/kg both IV and SC; the abstract does not say which was simulated.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended at adjudication (owed under missing). Smith 2018 full text read on Europe PMC (PMC6291300); quote verbatim in its abstract. Opener for the transgenic-mouse albumin track; year a proxy as on the engagement track."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended at adjudication. Robak 2020 abstract quote verbatim; ASH Dec 2017 interim abstract (read via OpenAlex) reports no clinically relevant albumin change in ITP patients; mouse data first public 21 Aug 2018, so retro. Scored on ITP patients, not healthy volunteers."
+  }
+ ],
+ "missing": [
+  "Rozanolixizumab phase 2 ITP interim results (28 patients: platelet responses 53.3% and 30.8%, IgG down 43.6% and 50.5%, headache most common) were in an abstract released ahead of ASH, December 2017, per BioCentury, 2 March 2018 (https://www.biocentury.com/article/293553/ucb-reports-interim-phase-ii-data-for-rozanolixizumab-in-thrombocytopenia). The draft dates three rozanolixizumab entries from EHA June 2019. The ASH abstract was not found on Crossref and was not read.",
+  "Human-FcRn transgenic mouse IgG lowering with rozanolixizumab (Smith 2018, mAbs, doi:10.1080/19420862.2018.1505464) has no engagement track; the draft cites the paper only for the monkey NOAEL. First public Aug 2018, after the human IgG data, so it would enter as a retrodiction. Seen as a search summary only.",
+  "ASH 2019 final-results abstract for the rozanolixizumab phase 2 trial (doi:10.1182/blood-2019-129839, 13 Nov 2019) is not named; it changes no status.",
+  "No engagement, dose or safety track for subcutaneous efgartigimod PH20 (the drafter says so); no source was read for one.",
+  "Human-FcRn transgenic mouse, safety (albumin): Smith 2018 (doi:10.1080/19420862.2018.1505464, full text read) states the comparison, 'rozanolixizumab caused no reduction in plasma albumin concentration outside the normal range; an observation also reported in healthy volunteers', citing Kiessling 2017. The models pass considered and did not add it. It would be a retro entry (mouse data public Aug 2018); whether healthy-volunteer albumin can score a safety cell is for the adjudicator. Robak 2020 (ITP patients) could not be read.",
+  "FcRn-deficiency genetics, engagement 10: Ulrichts 2018 (doi:10.1172/JCI97911, jci.org full text read) itself compares the efgartigimod IgG nadir with the two familial hypercatabolic hypoproteinemia patients, citing Waldmann and Terry 1990 (doi:10.1172/JCI114947) and Wani 2006. The entry is coded as the drafter's own pairing (comparison_stated false); it is a stated comparison."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "efficacy 8: two randomised phase 3 trials stopped early by the sponsor and reported descriptively (durable response 4/21 vs 0/12 and 1/20 vs 0/10). Is that scored on direction, as the single-arm rule does (same, partial), or is it untested with reason unsettled ('inconclusive')?",
+  "efficacy 2 and 7: both phase 2 ITP trials had safety as the primary objective. Does a secondary platelet response govern as poc_gate when the sponsor named no proof-of-concept gate in advance?",
+  "efficacy 1-5: efgartigimod went into ITP on mouse models of other IgG-driven diseases (EAE, arthritis), none an ITP model. Is that a scored animal track, as drafted, or the 'no disease model was relied on' case that leaves the cell empty?",
+  "dose 2 and 4: a prediction made before the first human dose but first published years after the human data is retro (rozanolixizumab, 2021), while a monkey figure first published in the same paper as the human data is same (efgartigimod, 2018). Is same-paper publication prospective?",
+  "efficacy 1 and 4: a congress abstract with a DOI is coded source_tier 1; the tier list has no place for congress abstracts."
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/autoimmune-thrombocytopenic-purpura-fcgrt-blockers.json",
+  "findings": [],
+  "output": "unknown keys: {} / 0 findings"
+ },
+ "adjudicated_by": "adjudicator",
+ "adjudication": {
+  "missing": [
+   "ASH December 2017 interim abstract (Blood 130 Suppl 1:15): read through OpenAlex's copy of the abstract text; sets year 2017 on engagement 3 and safety 2 and the patient-side date on efficacy 7. Named in confidence_note; the trial is published as Robak 2020, which stays src.",
+   "Human-FcRn transgenic mouse, engagement: already on the draft as engagement 7 and 8 (added by the models pass).",
+   "Human-FcRn transgenic mouse, safety (albumin): appended as safety 5 (opener) and 6 (retro 2018), scored on ITP patients' albumin (Robak 2020; ASH 2017 abstract), not on healthy volunteers.",
+   "ASH 2019 final-results abstract (doi:10.1182/blood-2019-129839): read on Crossref and named in the confidence_note of engagement 3 and efficacy 7; changes no status.",
+   "Subcutaneous efgartigimod PH20 engagement, dose and safety tracks: stay out; no source was read for one.",
+   "Waldmann and Terry 1990 (doi:10.1172/JCI114947): abstract read (PMID 2254461); named as the source of the siblings' IgG levels on engagement 9 and 10. Engagement 10 recoded as a stated comparison."
+  ],
+  "rule_questions": [
+   "RULE QUESTION: efficacy 8, two phase 3 trials stopped early and reported descriptively: same (partial) by analogy with the single-arm rule, or untested (unsettled)? Drafter's status kept.",
+   "RULE QUESTION: efficacy 2 and 7, safety was the primary objective and no proof-of-concept gate was named in advance: does the secondary platelet response govern as poc_gate? Drafter's coding kept.",
+   "RULE QUESTION: efficacy 1-5, efgartigimod went into ITP on mouse models of other IgG-driven diseases (EAE, arthritis): a scored animal track, as drafted, or the empty-cell case? Drafter's track kept.",
+   "RULE QUESTION: dose 2 and 4, and efficacy 7 if ASH 2017 abstract 230 showed the mouse ITP model beside the patient interim: is a model result first public in the same paper or at the same meeting as the human data prospective (same) or a retrodiction? Drafter's statuses kept.",
+   "RULE QUESTION: efficacy 1 and 4, a congress abstract with a DOI is coded source_tier 1; the tier list has no place for congress abstracts. Drafter's coding kept.",
+   "RULE QUESTION: safety 2 and dose, does a healthy-volunteer result count as the drug's own 'patient result' for the dose and safety retrodiction rule? Healthy-volunteer rozanolixizumab data were on a July 2017 poster (unread) before the monkey paper of Nov 2017."
+  ],
+  "could_not_read": [
+   "Kiessling 2017 full text (science.org 403, Cardiff repository 403, not in PMC): dose 2 stays retro 2021 on the sources read.",
+   "ASH 2017 abstract 230 (Eddleston et al., Blood 130 Suppl 1:230): ashpublications.org, sciencedirect.com and the Adventist digital library refused; OpenAlex and Semantic Scholar hold no abstract text. Title, authors and date only.",
+   "ASH 2017 abstract 15 on the publisher's page (403); its text was read from OpenAlex's index.",
+   "Kiessling et al. poster P3_48, Peripheral Nerve Society, July 2017."
+  ]
+ },
+ "lint_after_adjudication": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/autoimmune-thrombocytopenic-purpura-fcgrt-blockers.json",
+  "findings": [],
+  "output": "unknown keys: {} / 0 findings"
+ }
+}

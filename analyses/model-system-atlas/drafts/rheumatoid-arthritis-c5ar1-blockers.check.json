@@ -1,0 +1,216 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/rheumatoid-arthritis-c5ar1-blockers.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Andersson 2014 full text read (PMC4089171); quote verbatim; accepted 13 Mar 2014, PubMed 29 Mar 2014. Surrogate anti-mouse antibody, so product_in_model false is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Synopsis quote verbatim (Conclusions). Unread: SAT0254 body (403) sets 2014 vs 2015; EULAR 2009 first-in-human abstract of this antibody (result reference on NCT02151409) may hold earlier human occupancy, which would make this retro.",
+   "rule": "Evidence rule 6 (dating by earliest public date); retrodiction rule (engagement: a model first public after a human result on the same target is retro)",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 6: SAT0254 read; occupancy reported June 2014, after the March 2014 mouse paper, so same and 2014 stand. AB0236 (2009) body unreadable. CCX168's earlier human blockade (2012) is appended as retro entry engagement 3."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Andersson 2014 quote verbatim; paper states benefit of dosing above C5aR saturation. Opener untested is right."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Synopsis quote verbatim; it gives no occupancy values, says escalation ended after dose level 5 for safety, and no margin was stated by the model, so untested/unsettled holds. Year 2014 rests on unread SAT0254; else 2015.",
+   "rule": "Evidence rule 6 (dating); dose table: toxicity with no stated margin is untested",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: SAT0254 body read in the EULAR abstract archive (June 2014); 2014 stands. Dose table: stopped for cytopenias at moderate occupancy, no stated margin, so untested (unsettled)."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT01143337 read via API: quote verbatim in the arm description; registered 9 Jun 2010, results posted 13 Oct 2014. No MP-435 nonclinical publication found in Europe PMC or web search; untested/unpublished holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Woodruff 2002 abstract (PMID 12355496): quote verbatim; rats dosed orally with PMX53, not MP-435. No source shows Mitsubishi Tanabe relied on this model; sibling stand-in is allowed by the brief."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry primary outcome title verbatim; week 12 ACR20 39.5 vs 39.5 (PPS 47 vs 46), LOCF 42.6 vs 34.8; no analysis posted; 400 mg arm stopped for ALT, excluded. Contra follows 'as the trial showed'; no earlier public result found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lee 2006 abstract (PMID 16980974, epub 17 Sep 2006): quote verbatim. Andersson 2014 (Novo Nordisk) cites it as the anti-C5aR antibody arthritis evidence, but no source read says NNC0151-0000 derives from these antibodies."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Synopsis quote verbatim. Primary endpoint was safety; efficacy measures were secondary with no confirmatory or pre-specified analysis, so untested/unsettled holds. Year 2014 rests on unread SAT0254; else 2015.",
+   "rule": "Evidence rule 6 (dating); efficacy is scored on the primary endpoint or a pre-specified PoC gate",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: SAT0254 (June 2014) read; it reports no significant difference in clinical measures; 2014 stands. Primary endpoint was safety, efficacy exploratory: untested (unsettled)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Andersson 2014 quote verbatim (abstract and full text). Opener untested at 2014 is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Vergunst 2007 abstract (PMID 17965442, epub 27 Oct 2007): quote verbatim. Brief's retrodiction rule names another drug's failure the model did not reproduce as contra. Patients got oral PMX53, not the entry's drug/route: see rule question.",
+   "rule": "Retrodiction rule: efficacy, same target and action, member drug or any other drug"
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Synopsis quote verbatim (Conclusions); AE and anti-drug antibody figures match. NCT02151409 start June 2008 confirmed. No NNC0151-0000 toxicology found; untested/unpublished holds. FRI0315 (403) not read, so the redesign attribution stays unsupported."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT01143337: quote verbatim; liver function test abnormal 8/50 vs 2/49, GGT increased 6/50 vs 0/49, and the 'higher than assumption' comment all match. No public MP-435 toxicology; untested/unpublished holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Grant 2002 full text (PMC2194257, print 2 Dec 2002): quote verbatim, closing sentence. Text says C5aR-/- mice 'completely protected' in three experiments. Target knockout, class-level opener untested at 2002 is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy scored on the primary endpoint, combination_with set; contra rests on open rule question 2 (equality with placebo at the only tolerated dose)",
+   "note": "NCT01143337 via API: primary outcome title verbatim; week 12 ACR20 39.5 vs 39.5, LOCF 42.6 vs 34.8, no analysis posted, results first posted 13 Oct 2014. Model 2002, so prospective. Same call as confirmed efficacy 2.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "rule": "Checker rule 3: drug/route must match; member drug's own model. Track belongs on the member whose product was in the model",
+   "note": "Hornum 2017 quote verbatim (abstract), epub 8 Dec 2017. S4 Text read: test antibody is 'anti-C5aR h7/16 (0151-0000-0000 2A ... IgG4)', i.e. member NNC 0151-0000-0000. Propose drug NNC 0151-0000-0000, product_in_model true; status and year stand.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Track rule (drug the model was run for): S4 Text names 0151-0000-0000, so drug NNC 0151-0000-0000, sc, product_in_model true. Evidence rule 6: result first public at EULAR June 2013 (THU0084, read); year 2013. Opener stays untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "rule": "Retrodiction rule (efficacy: same target, member or any other drug); checker rule 3 on drug/route; open rule questions 1 and 2",
+   "note": "Registry title and figures verbatim; 2014 posting precedes the 2017 assay, so retrodiction is right. Assay used NNC 0151-0000-0000 (S4 Text), so the track's drug is that member and the contra borrows oral MP-435's result, as efficacy 6 borrows PMX53's.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: may non-member PMX53's 2007 failure set contra on a member track (retrodiction rule vs member-only rule)? Model first public June 2013 (THU0084), before MP-435's 2014 posting, so MP-435 is not the basis. Drafter's contra kept."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "Owed entry from missing. Andersson 2014 full text read (PMC4089171): quote verbatim (Results, Fig. 1c); no tolerability claim; surrogate Fc-silenced. Untested, no_prediction; rule question in the entry's judgement."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "rule": "Retrodiction rule: engagement, same target and action, member drug or any other drug; open rule question 1",
+   "note": "Appended by the adjudicator. Bekker 2016 abstract (PMID 27768695): quote verbatim. EULAR 2012 OP0204 read: the human CD11b blockade was public in June 2012, before Andersson 2014. Non-member drug sets retro, as efficacy 6."
+  }
+ ],
+ "missing": [
+  "First-in-human trial of NNC 0151-0000-0000 in healthy subjects (NCT02151409, June 2008 to Oct 2009): the registry lists a result reference, 'The first-in-human trial of the humanised monoclonal antibody NNC 0151-0000-0000 blocking the C5a receptor (C5aR)', EULAR 2009, Copenhagen. The draft says nothing public was found for this trial. Abstract text not located; if it reported C5aR occupancy, PK or cytopenias it dates the antibody's first human engagement and safety results to 2009, before the 2014 mouse surrogate paper (engagement becomes retro).",
+  "Andersson 2014 (doi:10.1111/cei.12338) reports that multiple dosing with the effector-silent anti-mouse C5aR surrogate 'resulted in decreased PMN numbers' in blood (Fig. 1c), read by the authors as a treatment effect; patients on NNC0151-0000 had transient dose-dependent neutropenia (EudraCT 2009-011791-30 synopsis). The safety cell has no entry for this surrogate-mouse observation; the paper makes no stated tolerability claim."
+ ],
+ "overall": "accept",
+ "rule_questions": [
+  "Efficacy entry 6 (mouse CIA track, drug NNC 0151-0000-0000, route sc) takes its contra from oral PMX53, a non-member, under the retrodiction rule (a failure of another drug the model did not reproduce). The checker rule on drug/route matching the patients compared and the member-only rule point the other way. Which governs when the only earlier patient result is a non-member's?",
+  "MP-435 efficacy: the higher dose arm (400 mg twice daily) was stopped for liver toxicity and only 100 mg was analysed, with no public exposure target. Is equality with placebo at the only tolerated dose a contra against a sibling-drug model, or untested as for a target never reached because of toxicity?",
+  "A congress abstract known only by title and date (SAT0254, June 2014) sets the year of three entries whose content was read from a 2015 register synopsis. Does the title's date suffice for a secondary readout (occupancy, exploratory efficacy) that the title does not name?",
+  "Efficacy entry 10 (ex-vivo migration track): Hornum 2017 S4 Text shows the assay antibody was member NNC 0151-0000-0000, whose own RA trial was exploratory with efficacy unsettled. Its retrodiction contra then rests on another member's (oral MP-435) placebo-equal result. Does a retrodiction on one member's track score against a different member's failure when the track's own drug has only an unsettled patient result?"
+ ],
+ "lint_after_models": []
+}

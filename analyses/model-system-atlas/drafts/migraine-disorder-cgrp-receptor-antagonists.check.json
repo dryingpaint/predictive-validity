@@ -251,6 +251,111 @@
       "rule": "retrodiction: engagement/efficacy, any drug of the same target and action",
       "note": "Moore 2020 (PMID 31992609, Jan 28 2020) abstract: quote verbatim, rhesus 3.2 vs human 2.6 nM in one source. Human target engagement public since Petersen 2005, so retro; drug ubrogepant, route oral, healthy volunteers fit.",
       "checked_by": "CHECKER_BRIEF / fields"
+    },
+    {
+      "cell": "engagement",
+      "index": 5,
+      "verdict": "confirmed",
+      "source_resolves": true,
+      "quote_found": "abstract_only",
+      "status_supported": true,
+      "note": "Shi 2016 abstract (PMID 26559125, epub 2015-11-11): quote verbatim; valid opener. But note's 'no human blood-flow data public yet' is untrue: phase 1 and DBF PK/PD posters were shown at IHC, May 2015 (titles only read).",
+      "checked_by": "CHECKER_BRIEF / models"
+    },
+    {
+      "cell": "engagement",
+      "index": 6,
+      "verdict": "corrected",
+      "source_resolves": true,
+      "quote_found": "verbatim",
+      "status_supported": true,
+      "proposed_status": "retro",
+      "proposed_year": 2015,
+      "rule": "Dating: earliest public date incl. congress abstract; a paired comparison takes the later of its two sides",
+      "note": "Vu 2017 full text (PMC5533838): quote verbatim; retro right. Human DBF data first public at IHC May 2015 (posters IHC15-0266/-0285, Amgen release 2015-05-11; titles only read), so pairing dates to Shi, Nov 2015.",
+      "checked_by": "CHECKER_BRIEF / models",
+      "adjudicated_status": "retro",
+      "adjudication_note": "Dating rule: earliest public date, later side of a pairing. Human blood-flow data shown at IHC May 2015 (release read; poster titles only); Shi epub November 2015. Year 2015; retro stands."
+    },
+    {
+      "cell": "dose",
+      "index": 5,
+      "verdict": "confirmed",
+      "source_resolves": true,
+      "quote_found": "verbatim",
+      "status_supported": true,
+      "note": "Vu 2017 full text: quote and 21 mg projection verbatim; FDA MedR confirms the pre-trial prediction. Contra stands. PK/PD model was a poster at IHC May 2015 beside the phase 2 result, so retrodiction false is supportable; poster text unread.",
+      "checked_by": "CHECKER_BRIEF / models"
+    },
+    {
+      "cell": "efficacy",
+      "index": 6,
+      "verdict": "confirmed",
+      "source_resolves": true,
+      "quote_found": "abstract_only",
+      "status_supported": true,
+      "note": "Shi 2016 abstract: quote verbatim; opener valid. Note's 'no erenumab patient result was public' is untrue: Amgen's 2015-05-15 release gave the phase 2 primary result (70 mg -3.4 vs -2.28 days, p=0.021) before Shi's November epub.",
+      "checked_by": "CHECKER_BRIEF / models"
+    },
+    {
+      "cell": "efficacy",
+      "index": 7,
+      "verdict": "corrected",
+      "source_resolves": true,
+      "quote_found": "abstract_only",
+      "status_supported": true,
+      "proposed_status": "retro",
+      "proposed_year": 2015,
+      "rule": "Dating: earliest public date incl. press release; a paired comparison takes the later of its two sides",
+      "note": "Sun 2016 abstract (PMID 26879279): quote verbatim, primary met at 70 mg; retro right. Result first public in Amgen release and IHC oral, 2015-05-15; later side is Shi, Nov 2015, so year 2015. Keep src, name release in confidence_note.",
+      "checked_by": "CHECKER_BRIEF / models",
+      "adjudicated_status": "retro",
+      "adjudication_note": "Dating rule: press release sets the year of a published trial. Amgen release 2015-05-15 read (70 mg, p=0.021); later side is Shi, November 2015. Year 2015; src stays Sun 2016; retro stands."
+    },
+    {
+      "cell": "safety",
+      "index": 12,
+      "verdict": "corrected",
+      "source_resolves": true,
+      "quote_found": "abstract_only",
+      "status_supported": true,
+      "proposed_status": "retro",
+      "proposed_year": 2016,
+      "rule": "Dating: earliest public date incl. congress abstract; a paired comparison takes the later of its two sides",
+      "note": "Sun abstract and FDA PharmR quotes verbatim; retro right. Coronary study was first public as an abstract, Rubio-Beltran, Cephalalgia 2016;36 Suppl 1:41 (citation seen in PMC6348461; abstract text unread), after Sun (Feb 2016): year and first use 2016.",
+      "checked_by": "CHECKER_BRIEF / models",
+      "adjudicated_status": "retro",
+      "adjudication_note": "Dating rule: congress abstract counts. Model first public September 2016 (Cephalalgia 36 Suppl 1:41; text unread, authors cite it for no contraction), after phase 2 safety. Year and first use 2016; retro stands."
+    },
+    {
+      "cell": "safety",
+      "index": 13,
+      "verdict": "confirmed",
+      "source_resolves": true,
+      "quote_found": "abstract_only",
+      "status_supported": true,
+      "note": "Kudrow abstract (PMID 31852816, epub 2019-12-18): quote verbatim; no earlier abstract found. Retro with strengthens right. Rubio-Beltran 2019 abstract reports CGRP-relaxation blockade only; the no-contraction finding is in FDA PharmR and Bussiere 2019.",
+      "checked_by": "CHECKER_BRIEF / models"
+    },
+    {
+      "cell": "safety",
+      "index": 14,
+      "verdict": "confirmed",
+      "source_resolves": true,
+      "quote_found": "abstract_only",
+      "status_supported": true,
+      "note": "Goadsby 2017 abstract: quote verbatim. FDA PharmR (bundle): monkey telemetry and 6-month toxicology clean at over 10x exposure, quote verbatim; review public 2018, after phase 2/3 safety results, so retro, 2018.",
+      "checked_by": "CHECKER_BRIEF / models"
+    },
+    {
+      "cell": "safety",
+      "index": 15,
+      "verdict": "confirmed",
+      "source_resolves": true,
+      "quote_found": "verbatim",
+      "status_supported": true,
+      "note": "Label S-007 PDF (approved 2020-04-30, openFDA): quote verbatim, section 5.3. Telemetry measured arterial pressure, no effect (PharmR); Bussiere abstract 'no safety signal of concern'. Prospective for this harm, so contra. Rule question: spontaneous reports against pooled trials showing no excess.",
+      "checked_by": "CHECKER_BRIEF / models"
     }
   ],
   "missing": [

@@ -13,9 +13,106 @@
   "WebSearch: RORgt inhibitor trial candidiasis/infections vs human RORC deficiency (Okada 2015) for BI 730357 or VTP-43742",
   "WebSearch: GSK2981278 ointment lack of efficacy, skin penetration, explant, Kang 2018 plaque test",
   "Gap pass: Europe PMC '\"VTP-43742\"' (25 hits; no healthy-volunteer PK/PD paper indexed); ClinicalTrials.gov API NCT03835481 status (TERMINATED, whyStopped 'Due to company decision.')",
-  "Gap pass (ESR-114): ClinicalTrials.gov API term 'ESR-114 OR ESR114' (only NCT03630939, completed 2019-06-12, no results posted); PubMed esearch '\"ESR-114\" OR ESR114' (1 unrelated hit); fc.py search for ESR-114 identity, synonyms, trial results (Escalier/Forbion press release, Patsnap, AdisInsight, IntechOpen 2022 topical-psoriasis chapter); Europe PMC returned 503, fc.py search for Escalier preclinical data returned 429; neither retried"
+  "Gap pass (ESR-114): ClinicalTrials.gov API term 'ESR-114 OR ESR114' (only NCT03630939, completed 2019-06-12, no results posted); PubMed esearch '\"ESR-114\" OR ESR114' (1 unrelated hit); fc.py search for ESR-114 identity, synonyms, trial results (Escalier/Forbion press release, Patsnap, AdisInsight, IntechOpen 2022 topical-psoriasis chapter); Europe PMC returned 503, fc.py search for Escalier preclinical data returned 429; neither retried",
+  "Gap pass (JTE-451): ClinicalTrials.gov API term 'JTE-451 OR JTE451' (NCT03018509 Phase 1, no results; NCT03832738 Phase 2, results posted 2021-08-16, read in full with its posted protocol by pdftotext: nonclinical section redacted); PubMed esearch '\"JTE-451\" OR JTE451' and 'retezorogant' (0 hits each), 'JTE-151' (6 hits, abstracts read: a different Japan Tobacco compound) and Japan Tobacco/Akros ROR papers (13 summaries, abstract of PMID 41371311); Europe PMC '\"JTE-451\" OR JTE451' (20 hits, full texts of PMC9967035, PMC10334362, PMC12650349, PMC8254604 grepped) and 'retezorogant' (2 hits); PubChem and ChEMBL retezorogant records (structure and synonyms); sources/manifest.csv grep (no row)"
  ],
- "added_models": [],
+ "added_models": [
+  {
+   "model_id": "jte451-nonclinical-undisclosed",
+   "model": "JTE-451 nonclinical studies (not public)",
+   "model_kind": "animal",
+   "model_first_use_year": 2017,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "subjects": null,
+      "comparison_stated": false,
+      "source_tier": 3,
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": null,
+      "print_year": null,
+      "registry_date": "2021-08-16",
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": false,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "population": "Unselected",
+      "confidence": "medium",
+      "year": 2017,
+      "status": "untested",
+      "untested_reason": "unpublished",
+      "src": "https://cdn.clinicaltrials.gov/large-docs/38/NCT03832738/Prot_000.pdf",
+      "srcLabel": "JTE-451 protocol (NCT03832738)",
+      "population_group": "unselected",
+      "combination_with": null,
+      "drug": "JTE-451",
+      "route": "oral",
+      "confidence_note": "Year 2017 is a proxy for first use: JTE-451's first registered patient study (NCT03018509) was posted 2017-01-12, so the nonclinical work predates it. The protocol (v3.0, 24 Jun 2019) became public with the results posting on 2021-08-16 (registry_date); its Nonclinical Information section (1.2.1) is fully redacted. Protocol read in full text (pdftotext). No JTE-451 paper is indexed in PubMed; Japan Tobacco's JTE-151 papers describe a different compound. Patient result from the NCT03832738 registry record (results posted 2021-08-16, read through the ClinicalTrials.gov API); the trial has no publication.",
+      "note": "JTE-451's nonclinical pharmacology is redacted in the posted protocol. Phase 2 PASI-75: 22.0% (400 mg BID) and 11.8% (200 mg BID) vs 7.8% placebo.",
+      "short": "Model data redacted; Phase 2 partly positive",
+      "quote": "A brief summary of the nonclinical and clinical findings is included below. Additional details are described in the JTE-451 Investigator’s Brochure (IB).",
+      "reason": "No public model data for JTE-451",
+      "judgement": "A model was used (the protocol summarises nonclinical findings) but none of it is public, so the 2021 Phase 2 result (PASI-75 met at 400 mg BID, p=0.035; not at 200 mg BID, p=0.558) has no prediction to be compared with: untested, unpublished. The result is listed in patient_trials and changes no status. model_kind animal is assumed, as on the tile's other undisclosed-nonclinical track.",
+      "endpoint_role": null,
+      "outcome_tested": null,
+      "patient_trials": [
+       {
+        "nct": "NCT03832738",
+        "registry_date": "2021-08-16",
+        "doi": null,
+        "quote": "Percentage of Subjects Achieving a Minimum 75% Improvement From Baseline in the Psoriasis Area and Severity Index (PASI-75) at End-of-treatment (EOT)"
+       }
+      ]
+     }
+    ],
+    "dose": [
+     {
+      "subjects": null,
+      "comparison_stated": false,
+      "source_tier": 3,
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": null,
+      "print_year": null,
+      "registry_date": "2021-08-16",
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": false,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "population": "Unselected",
+      "confidence": "medium",
+      "year": 2017,
+      "status": "untested",
+      "untested_reason": "unpublished",
+      "src": "https://cdn.clinicaltrials.gov/large-docs/38/NCT03832738/Prot_000.pdf",
+      "srcLabel": "JTE-451 protocol (NCT03832738)",
+      "population_group": "unselected",
+      "combination_with": null,
+      "drug": "JTE-451",
+      "route": "oral",
+      "confidence_note": "Year 2017 is a proxy for first use: JTE-451's first registered patient study (NCT03018509) was posted 2017-01-12, so the nonclinical work predates it. The protocol (v3.0, 24 Jun 2019) became public with the results posting on 2021-08-16 (registry_date); its Nonclinical Information section (1.2.1) is fully redacted. Protocol read in full text (pdftotext). No JTE-451 paper is indexed in PubMed; Japan Tobacco's JTE-151 papers describe a different compound. The sentence quoted runs into a redacted span after 'healthy subjects'.",
+      "note": "Phase 2 doses (200 and 400 mg BID) were set partly on nonclinical studies; the exposure target and margin are redacted, so nothing can be checked.",
+      "short": "Dose basis redacted in protocol",
+      "quote": "Selection of JTE-451 doses in this study (200 mg BID and 400 mg BID) is based on the collective data from nonclinical studies and Phase 1 clinical studies in healthy subjects",
+      "reason": "Nonclinical dose target not public",
+      "judgement": "The protocol says nonclinical data fed the dose choice but the target is redacted and no JTE-451 PK or model paper exists, so neither half of the dose question (target reached, margin held) can be scored: untested, unpublished.",
+      "blocked_by": null,
+      "margin_stated": null
+     }
+    ]
+   }
+  }
+ ],
  "considered_not_added": [
   "BI 730357 human whole-blood ex vivo IL-17 assay (Harcken 2021, IC50 ~140 nM): the same system as the draft's human-whole-blood-il17-vtp track (human whole-blood IL-17 secretion ex vivo); a BI-side entry would not change that track's status, and the Harcken full text could not be fetched to quote it.",
   "IL-23 minicircle mouse (BI 730357) for engagement: already tracked (il23-minicircle-mouse-bi, efficacy cell). Lead for the main draft, not a new system: Delic 2026 JID (doi:10.1016/j.jid.2025.06.1588, PMID 40683336) reports lesional-skin IL-23/IL-17 gene inhibition >1.5-fold at 100-200 mg but shallower than anti-IL-17 antibodies, the patient side of the mouse's skin IL-17A mRNA readout (up to 109% inhibition). Research letter, paywalled; read via search snippet only.",
@@ -24,7 +121,8 @@
   "RORgt-null / adult-deleted mouse thymic lymphoma and thymocyte-apoptosis in vitro margin (PMC11737796, AZ compounds; Guntermann 2017 JCI Insight, Novartis compound): no member drug tested and no trial long enough to compare; the draft's safety judgement already names the concern.",
   "JNJ-54271074 human psoriatic epidermal cell + skin-homing T cell co-culture and IL-23 mouse (Xue 2016 Sci Rep): compound is not a class member, and no member was run in it with a patient comparison.",
   "VTP-43742 nonclinical models (patent-only, Expert Opin Ther Pat 2016/2017) and AGN-242428 nonclinical package (protocol defers to the IB): no published model data, nothing to compare.",
-  "GSK2981278 post-hoc skin penetration work: none found beyond the sRICA explants and IMQ mouse the draft already tracks; Sci Rep 2021 (PMC8080595) notes skin exposure was never disclosed but runs a different compound."
+  "GSK2981278 post-hoc skin penetration work: none found beyond the sRICA explants and IMQ mouse the draft already tracks; Sci Rep 2021 (PMC8080595) notes skin exposure was never disclosed but runs a different compound.",
+  "JTE-151 IL-23-induced dermatitis and MOG ear-swelling mice (Arita 2025 Biol Pharm Bull, PMID 40691069) and CIA mouse (Arita 2024, PMID 39675971): JTE-151 is an isoxazole, a different compound from JTE-451 (retezorogant, a dihydropyrimidinone) and not a class member; no JTE-451 run in these models is published."
  ],
  "gaps": [
   {
@@ -46,6 +144,11 @@
    "lead": "ESR-114 (member drug never mentioned)",
    "outcome": "none",
    "detail": "Escalier Biosciences' topical RORgt inhibitor gel (synonym ESR 114 only; not another name for a drafted drug). Its one trial, NCT03630939 (Phase 1/2a, completed 2019-06), has no posted or published results and no preclinical model data are published, so no model-to-patient comparison exists."
+  },
+  {
+   "lead": "JTE-451 (member drug never mentioned)",
+   "outcome": "added",
+   "detail": "Japan Tobacco/Akros oral RORgamma antagonist, INN retezorogant; not another name for a drafted drug (JTE-151 is a different JT compound). Its nonclinical models are redacted in the posted protocol and unpublished, so jte451-nonclinical-undisclosed opens untested (unpublished) in efficacy and dose; the Phase 2 result (NCT03832738, PASI-75 22.0% at 400 mg BID vs 7.8% placebo) is listed in patient_trials."
   }
  ]
 }

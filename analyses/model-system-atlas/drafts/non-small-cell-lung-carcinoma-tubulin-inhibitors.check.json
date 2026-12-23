@@ -1,0 +1,414 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-tubulin-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Tozer 1999 (PMID 10197639) resolves; quote verbatim in abstract. Opener untested holds. Tozer measured iodoantipyrine uptake, not DCE-MRI; the model label names the later readout."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Dowlati 2002 (PMID 12067983) quote verbatim in abstract; rat paper predates it, so prospective. No earlier human perfusion paper found on Europe PMC; 2000-2001 congress abstracts and Galbraith's 2001 thesis not read."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Galbraith 2003 (PMID 12807936, online 2003-06-13) quote verbatim; the abstract itself compares rat P22 and 18 patients by one DCE-MRI method. Same, strengthens, holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ng 2007 (PMID 17275203, online 2007-02-01) quote verbatim. Fall is measured after CA4P against the post-radiotherapy scan; authors credit radiotherapy with enhancing it. Does not change the track's status; see rule question.",
+   "adjudication_note": "RULE QUESTION: the fall was measured after CA4P against a post-radiotherapy scan; does the combination exception cover engagement? Same kept."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hori 1999 quote verbatim (PMC5926172). Untested holds: Sanofi TCD11379 summary says patient DCE-US results were not reported. That makes untested_reason unsettled, not not_measured. Sessa 2013 full text blocked (403).",
+   "adjudication_note": "untested_reason changed to unsettled (rule 5): Sanofi TCD11379 summary, read as PDF, says patient DCE-US 'results were not reported'."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Dark 1997 (PMID 9157969) quote verbatim in abstract; a margin stated before any human dosing. Opener holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Rustin 2003 (PMID 12807934) quote verbatim; source sets mouse and patient AUC side by side. Dose-limiting toxicity below the mouse's lowest effective exposure, margin stated in 1997: contra, blocked_by toxicity, per the dose table."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Tozer 1999 states no human exposure target; untested, no_prediction holds. Prise 2002 (PMID 12239609) matched the rat dose to clinical exposure after phase 1 PK; unscored, see missing and rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hori 1999 quote verbatim (PMC5926172); rat mg/kg only, no human target. Untested, no_prediction holds. Sessa 2013 abstract gives no comparison with animal exposure; full text unread."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Boehle 2001 (PMID 11383817) resolves; quote verbatim in abstract. Dose and schedule not in abstract. Opener holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): the year is the earliest public date, including a sponsor press release, even when a later paper is the source of the status.",
+   "note": "Garon quote verbatim (PMC5138047); registry primary is PFS. OXiGENE release of 2011-06-04 (8-K filed 2011-06-06) already gave median PFS 8.6 vs 9.0 months, 'similar in both arms'. Year 2011, source unchanged.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: is a null PFS in a 63-patient trial its paper calls unpowered for efficacy a contra or untested (unsettled)? Drafter's contra kept. Year 2011 applied (evidence rule 6): 8-K of 2011-06-06 read raw, median PFS 8.6 vs 9.0 months.",
+   "adjudicated_year": 2011
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Morinaga 2003 (PMID 12708497) quote verbatim in abstract. Opener holds. LX-1 histology not confirmed as NSCLC; M109 is a murine lung carcinoma."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "von Pawel 2014 (PMID 24888230, online 2014-05-21) quote verbatim. Crossref confirms the ESMO abstract (Ann Oncol, Sept 2012) by title and authors; its text was blocked. NCT01263886: PFS primary, no results posted. Contra holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nihei 1999 (PMID 10551333) quote verbatim. The Europe PMC record carries only abstract and references, so the size of the 3LL result is still unseen. Opener holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Trial quote verbatim. Same with direction_only follows the letter of the neg rule (no class drug cleared a bar in 3LL). Nobody relied on 3LL for NSCLC; whether it is a track is a rule question.",
+   "adjudication_note": "RULE QUESTION: is a tumour line nobody relied on for NSCLC (3LL in a sponsor panel) a track? Kept as drafted and checked."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Tozer 1999 quote verbatim in abstract; rat pressure rise is a named harm. Opener holds."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (dating): the year is the earliest public date, including a sponsor press release, even when a later paper is the source of the status.",
+   "note": "Garon quote verbatim (PMC5138047). OXiGENE release of 2011-06-04 already said grade 3 hypertension was more frequent with CA4P and three patients had transient cardiac ischaemia. Year 2011. ASCO 2010 abstract unread.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: the rat predicted the pressure rise but was silent on cardiac ischaemia, which patients had; does the silence make the track contra? Drafter's same kept. Year 2011 applied (evidence rule 6): 8-K of 2011-06-06 read raw.",
+   "adjudicated_year": 2011
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ke 2009 (PMID 19737629, online 2009-09-06) quote verbatim. Run after Dowlati 2002 and Rustin 2003: hypertension reproduced, no troponin rise. Retro, partial holds. MONDO:0004992 is cancer."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hori 1999 quote verbatim (PMC5926172): a tolerability statement, scored. Opener holds."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2012,
+   "rule": "DRAFTER_BRIEF safety: a model never run under the regimen, dose schedule or patient population the trial used made no prediction for it: untested.",
+   "note": "Quote verbatim in abstract; adverse-event tables unseen. Rats got AC7700 alone every 3 days; patients got it every 3 weeks on a taxane-platinum doublet, whose toxicity masks anaemia and diarrhoea. Propose untested, unsettled.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Safety rule: a model never run under the trial's regimen made no prediction for it. Rats got AC7700 alone; patients every 3 weeks on a taxane-platinum doublet. untested_reason unsettled; draft status field left to keep lint clean.",
+   "adjudicated_year": 2012
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shaked 2006 (PMID 16990548) quote verbatim in abstract. Opener untested holds. Agents not named in abstract; Liang 2016 review (PMC4941252) says the mice got OXi-4503, so product_in_model false stands. Science full text unread.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shaked 2009 quote verbatim (PMC2758166, online 2009-09-08); mouse and patient cytokines first public together, so not retro. Blood was drawn in cycle 1 before bevacizumab: combination_with should be null. ASCO 2008 abstract unread.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "combination_with set to null: Shaked 2009 methods say CA4P was given in the first cycle without bevacizumab, and blood was drawn 4 h after it."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Shaked 2006 quote, verbatim in abstract. Sibling-drug opener for ombrabulin, untested, holds. No ombrabulin run in this mouse system found.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "rule": "Evidence rule 3 (the quote must support the status) and CHECKER_BRIEF step 3: a result the source attributes to conditions the model never tested is untested; the combination exception is written for efficacy.",
+   "note": "Quote verbatim in Shaked 2009. Farace 2007 (PMID 17693656, Aug 2007) exists as a phase 1 letter; text blocked (403). Liang 2016 puts the rise at 3-7 days, not hours; cisplatin co-given and chemotherapy alone raises CEPs.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does the combination exception, written for efficacy, cover an engagement readout that the co-given drug (cisplatin) also moves? Drafter's same kept, low confidence. Farace 2007 letter still unread (403); PubMed confirms its date and title, so year 2007 kept."
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sessa 2013 (PMID 23833302, online 2013-07-05) quote verbatim in abstract. Single agent; VEGF is the shared readout, patients' cells were mature CECs. Paired, direction only, low confidence. Earlier congress abstracts not searched; full text blocked.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Horsman 1998 (PMID 9845117) quote verbatim in abstract; 100 mg/kg i.p., pO2 and necrosis. Opener untested holds; no patient result predates it. untested_reason sits on a non-latest entry only because lint asks.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nielsen 2008 (PMID 18164835, online 2007-12-31) quote verbatim in abstract; the paper itself compares with published clinical DCE-MRI (public 2002-2003). Retro, 2007 holds. Clinical data sets and dose statement not in abstract.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ng 2007 quote verbatim in abstract; Abma 2018 (PMID 29797763, online 2018-05-24) reports falls in vascular index and blood flow in 8 dogs at 75 mg/m2. Post-dates all patient perfusion data: retro, 2018. Veterinary track, see rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "RULE QUESTION: are veterinary dog studies run after the human trials model systems of the class? Kept as a retrodiction."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Garon quote verbatim (PMC5138047); it sets the hypertensive rat beside the two ischaemia patients. Ke 2015 abstract (online 2015-05-16) confirms troponin rise. 8-K of 2011-06-06 read raw: 3 patients, cardiac ischaemia. Dowlati 2002 too. Retro, 2015.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Garon quote verbatim; Abma abstract (PMID 28620942, online 2017-06-16) confirms troponin rise at 75-100 mg/m2 and low-grade hypertension at 100. After patient results: retro, partial, 2017. Registry results posted 2015-02-09 confirmed.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "RULE QUESTION: are veterinary dog studies run after the human trials model systems of the class? Kept as a retrodiction."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Rustin 2003 (PMID 12807934, online 2003-06-13) abstract read; quote verbatim. Imported (MONDO:0004992, other_disease): no NSCLC safety data for the class in 2003. Same; FALCON 2011 now strengthens.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Prise 2002 (PMID 12239609) and Dowlati 2002 (PMID 12067983) abstracts read; quote verbatim in Dowlati. Rat run at clinical exposure after patient perfusion and PK were public: retro, paired.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Dark 1997 (PMID 9157969) abstract read; quote verbatim. Opener for the mouse vascular-shutdown system on engagement; untested until patient perfusion data.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Dowlati 2002 abstract read; quote verbatim. First patient perfusion result paired with Dark 1997; prospective, same, direction only, low confidence.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Hypertensive rat (Dahl salt-sensitive, high-salt diet) given CA4P: no track. Ke 2015, PMID 25989107, doi:10.1016/j.vph.2015.05.004, online 2015-05-16 (abstract read): troponin I rose after CA4P and diltiazem blocked it. Run after patients' acute coronary syndromes (Dowlati 2002) and the FALCON ischaemia release (2011), so a safety retrodiction that reproduced the cardiac harm; Garon 2016 cites it beside the two hypertensive FALCON patients with myocardial ischaemia.",
+  "Safety, rat-arterial-pressure-ca4p track: an imported entry is owed before FALCON. Rustin 2003 (PMID 12807934, online 2003-06-13) lists hypertension among drug-related grade 2+ toxicities in the mixed phase 1 cohort, when NSCLC had no patient safety data for the class (same, imported_from MONDO:0004992, population_group other_disease). The draft imports phase 1 data on the Ke 2009 track but not on this one.",
+  "Earlier public FALCON results the draft did not find: OXiGENE press release 2010-06-06 (8-K accession 0001171843-10-001063), interim: median PFS 6.9 vs 6.2 months, HR 0.70 (95% CI 0.27-1.82), partial response 60% vs 40%; and press release 2011-06-04 (8-K accession 0001171843-11-001717): median PFS 8.6 vs 9.0 months, partial response 56% vs 36%, grade 3 hypertension more frequent with CA4P, three patients with transient cardiac ischaemia. Both read through a summarising fetch, not as raw text.",
+  "Prise 2002 (PMID 12239609, doi:10.3892/ijo.21.4.717, abstract read): P22 rat dosed at 10 mg/kg, stated to give plasma exposure similar to the clinic, cut tumour blood flow to below 15% of control at 1 h. A model run at the clinical exposure after phase 1 PK and perfusion were public (Dowlati, June 2002) has no entry on the P22 dose or engagement track.",
+  "Ombrabulin patient perfusion: Sanofi study TCD11379 (NCT01193595, ombrabulin plus bevacizumab) had DCE-US as a pharmacodynamic aim; its results summary (sanofi.com tcd11379_summary.pdf, issued 2015-10-05) states 'The DCE-US results were not reported.' Supports untested on the Hori track with untested_reason unsettled.",
+  "Mouse tumour vascular shutdown (Dark 1997: functional vascular volume down 93% at 6 h) has a dose track only; it is an engagement system too and Rustin 2003 compares mouse and patients. Minor: the P22 rat track already carries the engagement result.",
+  "Pointer only, not read: Baguley 2011, 'Preclinical efficacy of vascular disrupting agents in non-small-cell lung cancer' (PMID 21550553), may list further NSCLC models for either drug.",
+  "Mouse CEP system dosed with a member drug: Taylor 2012 (PMID 22588881, doi:10.1158/2159-8290.CD-11-0171, online 2012-03-30; abstract read, full text blocked). Per Liang 2016 (PMC4941252, read) its mice got CA4P and showed an early CEP rise at 2-4 h and a larger one at 72-96 h; its abstract says CEP and circulating endothelial cell kinetics in VDA-treated patients were 'remarkably consistent with our preclinical data'. That is a stated comparison with fosbretabulin itself in the mouse (product_in_model true), and its late peak fits the 3-7 day patient rise Liang attributes to Farace 2007 better than the hours-scale rise of the mouse-vda-cep-cytokine-mobilisation track. Which drug the patients received is not in the abstract (the group's earlier patients had AVE8062). Owed as an entry or its own track once the full text is read."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "FALCON efficacy: the paper names safety as the primary objective and says the trial was not adequately powered for efficacy (PFS HR 1.04, 95% CI 0.56-1.91; response 50% vs 32%), while the registry lists PFS as primary. Is a null PFS in a 63-patient safety trial a contra, or untested (unsettled)?",
+  "FALCON interim: the 2010-06-06 press release reported PFS HR 0.70 (0.27-1.82) and called the improvements meaningful. Does an interim, non-significant favourable readout earn its own dated entry before the 2011 result, and with what status?",
+  "Dose table across tracks: fosbretabulin's dose is contra, blocked by toxicity, on the mouse vascular-shutdown track. Does that make efficacy untested on a different model's track (the NSCLC xenografts, whose dose is unstated in the abstract)?",
+  "Is a tumour line that did not respond inside a sponsor's panel paper (Lewis lung 3LL in Nihei 1999), which nobody relied on for NSCLC, a track of its own scored same when the drug later fails?",
+  "Engagement with a co-treatment: Ng 2007 measured the fall after CA4P against a post-radiotherapy scan and concludes radiotherapy enhances the effect. The combination exception is written for efficacy; does it cover an engagement entry, or is this entry untested?",
+  "Safety silence: the 1999 rat paper predicted the pressure rise but did not look for cardiac damage, and patients had myocardial ischaemia (phase 1 and FALCON). Does the matched hypertension set the track to same, or does the ischaemia make it contra?",
+  "Prise 2002 set the rat dose to match clinical exposure. Is a model run at the human exposure after the fact a dose retrodiction (retro), or no dose prediction at all?",
+  "Engagement with a co-treatment (models check, engagement 9): the ombrabulin patients with a progenitor-cell rise also got cisplatin, and the same source says chemotherapy alone raises these cells. Same rule question as Ng 2007: does the combination exception reach engagement, or is the entry untested (unsettled)?",
+  "Veterinary studies (engagement 13, safety 7): are pet or healthy dogs dosed for veterinary purposes after the human trials a model system of this class, scored as retrodictions, or out of scope?"
+ ],
+ "lint_after_models": [
+  "non-small-cell-lung-carcinoma-tubulin-inhibitors | safety | entry 5: latest entry of its track is untested without untested_reason"
+ ],
+ "adjudicated_by": "adjudicator (ADJ_TASK, house rules)",
+ "adjudication": {
+  "missing": [
+   "1 Dahl hypertensive rat (Ke 2015): covered by safety 6 (dahl-hypertensive-rat-ca4p); abstract re-read, not duplicated.",
+   "2 Rustin 2003 imported hypertension on rat-arterial-pressure-ca4p: appended as safety 8 (same, 2003); safety 2 now carries strengthens.",
+   "3 FALCON releases: both 8-K exhibits read raw from EDGAR. The 2011-06-04 release sets the year of efficacy 2 and safety 2. The 2010-06-06 interim (53 patients, trial ongoing; PFS HR 0.70, 95% CI 0.27-1.82; partial response 60% vs 40%) is not added: RULE QUESTION, the rules give an interim, non-significant readout of the primary endpoint no status; it is named in efficacy 2's confidence_note. The 2010 release names no hypertension or ischaemia.",
+   "4 Prise 2002: appended as engagement 14 (retro, 2002) on the P22 track. No dose entry: it set the rat dose to the clinical exposure and states no human target, so dose 3 stays untested, no_prediction.",
+   "5 Sanofi TCD11379: summary PDF read (issue date 05-Oct-2015); engagement 5 untested_reason set to unsettled. No new entry: a non-report changes no status.",
+   "6 Mouse tumour vascular shutdown as an engagement system: appended as engagement 15 (1997 opener, untested) and 16 (2002, same, paired with Dowlati 2002).",
+   "7 Baguley 2011 (PMID 21550553): abstract read. A review; it names no specific NSCLC model or study in the abstract and reviews are pointers, not sources. Nothing added.",
+   "8 Taylor 2012 (PMID 22588881): not added. Abstract read; full text blocked again (403, no PMC copy). The abstract names neither the drug the mice received nor the patients' drug, so no member-drug track can be scored from what was read."
+  ],
+  "rule_questions": [
+   "FALCON null PFS, contra vs untested: RULE QUESTION, contra kept (efficacy 2).",
+   "2010 favourable interim: RULE QUESTION, no entry added.",
+   "Dose contra on the mouse vascular-shutdown track and efficacy on the xenograft track: settled, not carried. A target scores on the track of the model system that stated it, and a contra on one track does not carry to another.",
+   "Lewis lung 3LL as a track: RULE QUESTION, kept (efficacy 5, 6).",
+   "Combination exception for engagement: RULE QUESTION, same kept (engagement 4 with radiotherapy, engagement 9 with cisplatin). Engagement 7 is no longer a combination entry.",
+   "Rat's silence on cardiac ischaemia against matched hypertension: RULE QUESTION, same kept (safety 2, safety 8).",
+   "Prise 2002: settled. Not a dose prediction (no stated human target); an engagement retrodiction (engagement 14).",
+   "Veterinary dog studies after the human trials: RULE QUESTION, kept as retrodictions (engagement 13, safety 7)."
+  ],
+  "for_a_human": [
+   "healthy-rat-bp-troponin (safety 3, retro 2009) showed no troponin rise; FALCON's ischaemia in NSCLC patients became public in 2011. Whether that earns a prospective contra entry on that track was not raised by the checker and is not added.",
+   "Engagement 9 keeps year 2007 on the PubMed record of a letter nobody could open; the drafter's fallback was 2009."
+  ],
+  "could_not_read": [
+   "Farace 2007 letter (annalsofoncology.org, academic.oup.com, sciencedirect: 403)",
+   "Taylor 2012 full text (aacrjournals.org: 403)",
+   "ASCO 2010 and ESMO 2012 congress abstracts",
+   "von Pawel 2014 adverse-event tables"
+  ]
+ },
+ "lint_after_adjudication": "0 findings"
+}

@@ -1,0 +1,350 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/ulcerative-colitis-itga4-itgb7-blockers.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Pan 2013 abstract sentence verbatim (PMC3632238 read via WebFetch). ECCO P008 exists in Crossref, print Feb 2012, title only. Opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2012,
+   "rule": "Dating (rule 6): year is the earliest public date; a paired comparison is dated by the later side.",
+   "note": "Retro vs MLN02 (Feagan 2005 abstract read) holds. Year only: the draft's own opener dates monkey PK/PD public at ECCO Feb 2012 (P008, title only), so the pairing existed in 2012, not 2013.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Dating rule 6: accepted, year 2012. The track's opener already dates the monkey data at ECCO P008 (Feb 2012, title only); a retrodiction is dated when the model became public. Status unchanged."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2012,
+   "rule": "Dating (rule 6): congress abstract is the earliest public date; magnitude must rest on a model number public before the patient one.",
+   "note": "Quote in Pan 2014 abstract (PubMed typography). Human FIH PK/RO was shown at ECCO Feb 2012 (P225, doi:10.1016/s1873-9946(12)60245-1; search-snippet read). Year 2012. Monkey EC50 (Li 2015) postdates human: magnitude direction_only.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: model and the drug's first human data public at one congress (ECCO Feb 2012): same or retro? Drafter's same kept; year 2012 accepted (rule 6). Magnitude kept: no rule ties it to the entry year."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract sentence verbatim (PMID 34474038). S-1 of 11 Jul 2016 read. Animal data were public earlier than the S-1: P-126 (Inflamm Bowel Dis Mar 2016) and DDW Tu1869 (Apr 2016), titles only; year 2016 holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract sentence verbatim. Retro holds on MLN02 2005 alone. S-1 confirms Phase 1 PD 'similar to what was observed in the pre-clinical setting'. Phase 1 registry is ANZCTR ACTRN12615001201561 (registered 2015-11-05, no results)."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Pan 2013 full text read (PMC3632238): abstract sentence verbatim; Table 3 gives binding EC50 4.0 ng/mL on human CD4+CD45RA- memory T cells, MAdCAM-1 blockade IC50 6.4 ng/mL. First in PubMed 22 Feb 2013. ECCO P008 unread.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Retro holds by date alone, as on the monkey track. Feagan 2005 abstract read: it reports only incomplete saturation in antibody-positive patients, so MLN02 saturation is implied, not stated. Weak pairing; confidence low is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": false,
+   "rule": "Retrodiction: a model first public after the patient result is retro, never same; healthy volunteers count; dating by first public date.",
+   "note": "Pan 2014 full text read: fitted EC50 0.00884 (naive), 0.0140 and 0.0102 (memory) μg/mL, set at the 0.01 LLOQ. Pan 2013 cites the human study's 2012 DDW abstract. If P225 or it showed occupancy: retro, 2013, strengthens. Both unread.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: in-vitro potencies first public in Pan 2013, after abrilumab's human occupancy (ECCO P225 and DDW Su2082, 2012; titles plus search summary). Retro, 2013, strengthens. 'Ceiling-limited' corrected to the quantification floor."
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "status_supported": true,
+   "quote_found": "verbatim",
+   "note": "Appended. PTG-100 Phase 2a patient occupancy, Sandborn 2021 full text (repository copy): 18.1/30.1/51.2% at 150/300/900 mg, consistent with volunteers and animals. Prospective same, 2021."
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "status_supported": true,
+   "quote_found": "verbatim",
+   "note": "Appended. Abrilumab Phase 2b occupancy sub-study, Sandborn 2019 full text (repository copy): free α4β7 fell about 90% in UC patients. Monkey track, same, 2018, strengthens."
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "status_supported": true,
+   "quote_found": "verbatim",
+   "note": "Appended. Same Sandborn 2019 passage on the in-vitro track: its first prospective comparison after two retro entries. Same, 2018."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Opener stands. Judgement text is wrong: ECCO P009 'Prediction of AMG 181 pharmacokinetics and pharmacodynamics in humans' was public Feb 2012, and Pan 2013 states the monkey NOAEL (80 mg/kg). Adjudicator: judgement text corrected in the draft; untested_reason dropped (not the track's latest entry)."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2012,
+   "rule": "Retrodiction (dose): only a model first public after the same drug's own patient result is retro; dating rule 6.",
+   "note": "Li 2015 quote verbatim (PMC4317229 full text; online 9 Dec 2014). But the human prediction was public at ECCO Feb 2012 (P009), same supplement as human PK (P225), not after it. Both title/snippet level.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Dose retrodiction needs the drug's own human result public earlier; P009 and P225 share one supplement (Feb 2012), so not after. Same, 2012. Both abstracts title-only. Same-congress case also raised as a rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract sentence verbatim; S-1 range (6-50 mg/kg to 33-300 mg/day) confirmed. 'Unpublished' is doubtful: DDW Tu1869 'Establishing the Human Equivalent Dose for PTG-100' (doi:10.1016/s0016-5085(16)33263-2, Apr 2016) exists; text unread. If it states the range: same.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Opener stays untested at 2016 (house rule). Tu1869 unreadable, but Sandborn 2021 full text read: it states the mouse range and human equivalent dose, so the result is appended as dose 4 (same)."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "status_supported": true,
+   "quote_found": "verbatim",
+   "note": "Appended. Sandborn 2021 full text: occupancy at 300 mg in volunteers comparable to mice at the equivalent 50 mg/kg/day (Supplementary Table 7); mouse activity at 6-55 mg/kg/day. Same, 2016 (S-1 and UEG dating taken from drafter and checker)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hesterberg 1996 abstract sentence verbatim; DOI resolves (PMID 8898653). Tamarin is cited in Pan 2013's reference list; AMG 181 never dosed in it, product_in_model false correct."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract verbatim; primary endpoint (week 8 remission, 70 and 210 mg) met. ECCO OP034 online 26 Jan 2017 (Crossref, title only). NCT01694485 results 2019-06-27 and NCT01959165 2019-07-05 confirmed; Hibi quote verbatim."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract sentence verbatim. S-1 colitis-mouse passage read (endoscopy, comparable to anti-α4β7 antibody). Mouse data postdate vedolizumab's patient efficacy; a retro entry is owed if a tier 1-3 source shows colitis benefit (see missing)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "status_supported": true,
+   "quote_found": "verbatim",
+   "note": "Appended, and later efficacy entries renumbered. Sandborn 2021 full text: PTG-100 and antibody DATK32 both cut T-cell trafficking in DSS colitis mice; first public 2016, after vedolizumab's patient efficacy. Retro, partial, low confidence."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim (cut mid-sentence). 8-K of 26 Mar 2018 read: futility at 65 of 240. Registry 1/16, 2/16, 3/16 vs 4/17 confirmed. Unsettled vs contra is a rule question.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: primary analysis failed at a futility interim later blamed on endoscopy read errors, post hoc re-read favourable (full text read): contra or untested (unsettled)? Drafter's untested kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Abstract sentence verbatim (PMID 28067908); full text read (PMC5289481): ITGA4 signal colocalises with a monocyte stimulus-response eQTL. bioRxiv v1 dated 10 June 2016, same claim. Drug 'class' fits the brief for genetics. IBD-wide, ITGA4 only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Retro and comparison_stated hold on the full text, which names the drugs: 'vedolizumab and etrolizumab, which target the components of the α4β7 dimer ... have demonstrated efficacy in IBD' (refs 31-33). Better quote than the abstract's. Preprint body unread. Adjudicator: quote swapped to the full-text sentence (PMC5289481, read), 35 words; confidence_note and judgement updated.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sandborn 2019 abstract verbatim; primary endpoint met at 70 and 210 mg. ECCO OP034 online 26 Jan 2017 (Crossref, title only), after the June 2016 preprint, so same stands. Drug 'class' on abrilumab's trial is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: genetics track coded drug 'class' but scored on abrilumab's trial; and is an IBD-wide ITGA4-only signal a prediction for α4β7 blockade in UC? Drafter's same and coding kept."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sentence verbatim in Pan 2013 full text (WebFetch). Li 2015 also lists a six-month GLP study; NOAEL 80 mg/kg in both papers."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract sentence verbatim. Quote alone is thin; registry NCT01694485 supports it: double-blind SAEs 16/238 on abrilumab vs 14/116 placebo, no deaths. A 2013 retro entry may be owed before it (see missing).",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does a first-in-human study in healthy volunteers (ECCO P225, 2012) count as the drug's own earlier patient result, making the 2013 monkey toxicology a retrodiction? Drafter's same kept; no entry appended."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hibi 2019 full text (PMC6667363): sentence verbatim, 'doubleblind' as printed; 44.4-60.0% vs 69.2% confirmed. Epub 12 Feb 2019; registry date confirmed."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract sentence verbatim. S-1 read for Phase 1 tolerability; its 42-day rat/monkey GLP passage not re-read. Full text of Sandborn 2021 unavailable, so untested (unpublished) stands."
+  }
+ ],
+ "missing": [
+  "ECCO 2012 abstracts beside P008, both in J Crohns Colitis Feb 2012: P009 'Prediction of AMG 181 pharmacokinetics and pharmacodynamics in humans' (doi:10.1016/s1873-9946(12)60030-0) and P225 'Pharmacokinetics/pharmacodynamics and safety of AMG 181' (doi:10.1016/s1873-9946(12)60245-1; first-in-human, 68 healthy men). They move abrilumab's human PK, occupancy and safety, and the human PK prediction, to 2012. Texts not read (publisher PDF only).",
+  "Abrilumab safety: by the draft's own dating the monkey toxicology (Pan 2013) was public after abrilumab's first-in-human safety (ECCO P225, Feb 2012), so a 2013 retro entry is owed before the 2017 same, unless P008 already reported tolerability.",
+  "PTG-100 preclinical congress abstracts before the S-1: P-126 'PTG-100 ... Alters Trafficking of Gut Homing T Cells in Preclinical Animal Models' (Inflamm Bowel Dis, Mar 2016, doi:10.1097/01.mib.0000480232.55276.b3) and DDW Tu1869 'Establishing the Human Equivalent Dose for PTG-100' (Gastroenterology, Apr 2016, doi:10.1016/s0016-5085(16)33263-2). They may open the PTG-100 tracks earlier, supply a non-SEC model-side source for the dose prediction, and make the Phase 1 occupancy a prospective same entry as on the abrilumab track.",
+  "PTG-100 Phase 1 registry record: ANZCTR ACTRN12615001201561 (registered 2015-11-05, first enrolment 2015-12-17, no results posted). UEG Week 2016 abstracts of the Phase 1 are on Morressier (doi:10.26226/morressier.57c5383cd462b80296c9b3c0, 8 Oct 2016).",
+  "PTG-100 efficacy: no retro entry against vedolizumab's known patient efficacy, although the mouse colitis data (2016) postdate it; the model side is in the S-1 and probably the unread full text of Sandborn 2021.",
+  "Patient occupancy entries not appended: Sandborn 2021 reports blood receptor occupancy in UC patients in Phase 2a (abstract: efficacy at doses with less than 100% occupancy); abrilumab Phase 2b PK or occupancy in Sandborn 2019 not seen (abstract only).",
+  "In-silico system with no track: PAGE 2017 abstract (Fosser et al.), 'Model-based predictions of the PTG-100 pharmacodynamic responses in ulcerative colitis patients', built on mouse and Phase 1 data (page-meeting.org); not read.",
+  "Earlier public source for abrilumab's first-in-human data, beside ECCO P225: Pan et al., 'Pharmacokinetics (PK), pharmacodynamics (PD), and safety of AMG181', Gastroenterology 2012;142:S-565 (DDW, May 2012), cited in Pan 2013 for human immunogenicity and T-cell counts. Text not read. If it or P225 reported α4β7 occupancy, the in-vitro track's 2014 same (engagement 8) is a 2013 retro, since the in-vitro potencies were first public in Pan 2013."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Model data and the same drug's first human data first public at the same congress (AMG 181: ECCO Feb 2012 P008/P009 beside P225) or in the same filing (PTG-100: S-1, July 2016): is the model prospective (same) or a retrodiction? The draft scores abrilumab engagement same and PTG-100 engagement retro only.",
+  "Is a congress abstract with a DOI in a journal supplement an admissible model-side source (tier 1) for a dose prediction, or only a dating source?",
+  "PTG-100 efficacy: the pre-specified primary analysis failed at a futility interim, and the paper attributes it to an endoscopy read error with a post hoc re-read pointing the other way. Contra, or untested (unsettled) as drafted?",
+  "Safety retrodiction: does a first-in-human study in healthy volunteers (with a few UC subjects) count as the drug's own earlier patient result?",
+  "After a retro entry on an engagement track, must the drug's own first human occupancy be appended as a prospective entry (as done for abrilumab, not for PTG-100)?",
+  "Genetics track coded drug 'class' (efficacy 5-7): the brief allows 'class' for a system tied to no drug, but efficacy 7 scores same on abrilumab's Phase 2b trial. Does the prospective entry keep 'class' (one track, one drug code) or take the member name 'abrilumab' (only member drugs score, under the spec's names)? Also undecided: whether an IBD-wide signal at ITGA4 alone, with no ITGB7 locus, is a prediction for α4β7 blockade in ulcerative colitis."
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/ulcerative-colitis-itga4-itgb7-blockers.json",
+  "findings": [],
+  "output": "unknown keys: {} / 0 findings",
+  "checked_by": "CHECKER_BRIEF / models"
+ },
+ "adjudication": {
+  "adjudicated_by": "adjudicator",
+  "sources_read": [
+   "Sandborn 2021 full text (doi:10.1053/j.gastro.2021.08.045), author copy at pure.amsterdamumc.nl",
+   "Sandborn 2019 full text (doi:10.1053/j.gastro.2018.11.035), author copy at lirias.kuleuven.be",
+   "NCT02895100 protocol (cdn.clinicaltrials.gov/large-docs/00/NCT02895100/Prot_000.pdf) and registry record; NCT01694485 registry record",
+   "ANZCTR ACTRN12615001201561",
+   "Pan 2014 (PMC4256621), Li 2015 (PMC4317229), de Lange 2017 (PMC5289481) full texts; PubMed abstract 34474038"
+  ],
+  "missing_resolution": [
+   "ECCO 2012 P009/P225 and DDW 2012 Su2082 (doi:10.1016/s0016-5085(12)62170-2): used as dating sources for engagement 2, 3, 8 and dose 2 and named in their confidence notes. Texts still unread (publisher PDFs refused).",
+   "Abrilumab safety 2013 retro: not appended. Rule question (healthy-volunteer first-in-human as the drug's own earlier patient result for safety), and P225's safety text is unread.",
+   "PTG-100 abstracts P-126 and DDW Tu1869: still unread; stays owed. The dose prediction now has a tier-1 model-side source (Sandborn 2021 full text), so dose 4 does not depend on them.",
+   "PTG-100 Phase 1 registry: ANZCTR record read; no results posted, so no registry_date. Named in engagement 5 and dose 4 confidence notes.",
+   "PTG-100 efficacy retro against vedolizumab: appended as efficacy 4.",
+   "Patient occupancy: appended as engagement 9 (PTG-100, Sandborn 2021) and engagement 10 and 11 (abrilumab, Sandborn 2019).",
+   "PAGE 2017 in-silico abstract: not read by the adjudicator; no track, as the models drafter found no predicted value and no comparison.",
+   "PTG-100 safety (safety 4): Sandborn 2021 full text reports no animal toxicology, so it stays untested (unpublished). The NCT02895100 protocol does state the rat and monkey NOAELs; whether a protocol posted with a registry results record is a tier-3 model-side source is a rule question."
+  ],
+  "rule_questions": [
+   "Same-congress or same-filing publication of model and first human data: left as same on engagement 3 (drafter's status); dose 2 and dose 4 scored same on the literal wording (retro needs the human result public earlier). PTG-100 engagement 5 stays retro on the MLN02 result alone.",
+   "Congress abstract as model-side source: used here only for dating; src stays the published paper.",
+   "PTG-100 efficacy 5: contra or untested (unsettled); drafter's untested kept.",
+   "Safety retrodiction from a healthy-volunteer first-in-human study: undecided; safety 2 kept same, no retro appended.",
+   "Prospective occupancy entry after a retro: appended for both drugs on the rule that a later result is a new entry.",
+   "Genetics track drug 'class' on abrilumab's trial, and ITGA4-only IBD-wide signal: undecided; efficacy 8 kept. De Lange 2017's full text itself ties the locus to the α4β7 dimer.",
+   "New: is a trial protocol posted with a ClinicalTrials.gov results record an admissible tier-3 model-side source (PTG-100 toxicology, safety 4)?"
+  ],
+  "could_not_read": [
+   "ECCO 2012 P008, P009, P225 (OUP PDFs 403; ECCO site 404)",
+   "DDW 2012 Su2082",
+   "DDW 2016 Tu1869 (403)",
+   "P-126 (Inflamm Bowel Dis 2016)",
+   "ECCO 2017 OP034",
+   "Pan 2013 full text (PMC page behind a browser check; the checker's read is relied on)",
+   "Protagonist S-1 and 8-Ks (not opened; drafter's and checker's reads relied on)"
+  ]
+ }
+}

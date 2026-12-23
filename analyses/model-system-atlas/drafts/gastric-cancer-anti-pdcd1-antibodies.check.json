@@ -282,6 +282,162 @@
    "status_supported": true,
    "note": "Added on adjudication. Peng 2021 abstract read through Crossref (online 2021-03-25): quote verbatim, 'Primary endpoint was objective response rate'; registry primary outcome ORR, results posted 2024-01-11. Same, 2021; an earlier congress date was not checked.",
    "checked_by": "ADJ_TASK / added on adjudication"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Fu 2017 abstract (PubMed) has the quote verbatim; body not open on Europe PMC, PMC or nature.com. Received 2016-07-20, so the 2016 opener holds. Note names the wrong trial: Wei 2020 is NCT02857166; NCT02836795 (Tang) started 2016-04.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "Consistency pass 2026-12-22: the combined binding-and-occupancy system was split into the monkey occupancy track (engagement) and the in-vitro ligand-blockade track (dose), the ids the other toripalimab tiles use; years and statuses unchanged."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kd quote verbatim in Fu 2017 abstract (epub 2017-03-20); Brahmer 2010 abstract has the >70% occupancy sentence (epub 2010-06-01) and is in Fu's reference list. Retro against a non-member antibody follows the target rule.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tang 2019 full text (PMC6332582, 2019-01-14): quote verbatim. ASCO 2017 abstract 3067 (same trial, read) reports PK and responses, no occupancy. ESMO 2017 (doi:10.1093/annonc/mdx376.051) and ASCO 2018 e15108 texts not obtainable; year could be earlier.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "IC50 quote verbatim in Fu 2017 abstract; body unread, so whether Fu names a human target concentration stays unchecked. 2016 opener supported by the July 2016 submission date.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "Consistency pass 2026-12-22: the combined binding-and-occupancy system was split into the monkey occupancy track (engagement) and the in-vitro ligand-blockade track (dose), the ids the other toripalimab tiles use; years and statuses unchanged."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "rule": "Dose: a target scores on the track of the model system that stated it",
+   "note": "Tang 2019 quote verbatim; the sentence before it cites Fu's IC50. Fu's abstract states no human exposure target: the benchmark framing is the trial authors'. Fu body unread. Same only if an in-vitro IC50 counts as a model-stated target.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: Fu 2017 reports a blocking IC50 and no human exposure target (body unreadable); Tang 2019 sets patients' troughs against it. Is that IC50 a model-stated dose target, or the trial authors' benchmark (untested)? Drafter's status kept."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review text (bundle) has the quote verbatim; the 4-week study was reviewed 'at the time of original IND submission'. No earlier public monkey toxicology found in Europe PMC full-text search; Chinese filings and the 2018 prospectus not searched.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "Consistency pass 2026-12-22: opener year 2016 \u2192 2015 (the 4-week study and its 7-week recovery had to finish before first-in-human dosing on 15 March 2016)."
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; review gives monkey exposure at 100 mg/kg as 13 to 23-fold patient AUC. Patient dosing public from May 2017 (ASCO abstract 3067: no DLT), so retro. Earlier publication of the NOAEL not found, not excluded.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; untested at 2016 holds (Liu 2019 control antibody lot 20160929). But the note is untrue: the study was public in ASCO 2017 abstract 3067 and in full in Liu 2019, doi:10.1080/19420862.2019.1596513, which should be the source.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6: year is the earliest date the comparison was public; tier-1 paper as src, congress abstract named in confidence_note",
+   "note": "Mouse result was public before the review: ASCO May 2017 abstract 3067 ('eradicates established tumor in human PD-1 Knock-in mouse model'); Liu 2019 (mAbs, 2019-04-19) reports the same MC38 study. Retro dates to 2017; toripalimab's own gastric results become prospective.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: a congress abstract dates the result (ASCO, May 2017); source now Liu 2019. Still retro under the target rule: pembrolizumab and nivolumab gastric results were public first. Toripalimab's own results are prospective entries 16 and 17."
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Evidence rule 5: patients measured but the result is inconclusive is untested (unsettled)",
+   "note": "Full text (PMC10994245; online 2024-02-16): trial terminated early, 51 patients, power about 34%; authors: 'Due to being underpowered, the study's outcomes are inconclusive.' Design null was 25% 1-year survival; the arm reached 43.3%. Not a failure the authors call.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "drop",
+   "adjudication_note": "Rule 5: stopped early at about 34% power and called inconclusive by its authors, so not contra. An unsettled trial changes no status on a track already matched (entries 16, 17); kept in entry 17's patient_trials."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same FDA review sentence, verbatim. Opener untested at 2016 holds; no public monkey toxicology found before the October 2023 review (Europe PMC full-text search; Chinese filings not searched).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "Consistency pass 2026-12-22: opener year 2016 \u2192 2015 (the 4-week study and its 7-week recovery had to finish before first-in-human dosing on 15 March 2016)."
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA quote verbatim; the next sentence reports minimal infiltrates in all groups including controls. Wang 2019 irAE sentence verbatim (PMC6771223); gastric cohort first public February 2018 (ASCO GI abstract 108). Drug's own patient harms precede the monkey data: contra.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended at adjudication. Wang 2019 full text (PMC6771223): quote verbatim, primary end point ORR, single arm. ASCO GI 2018 abstract 108 read (2018-02-01): ORR 20% of 25. Same under the single-arm rule; after the model's May 2017 first public date.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended at adjudication. Yuan 2024 abstract (PMID 38167937): quote verbatim, primary endpoint TRG 0/1 met. ASCO 2023 abstract 4001 read (2023-06-01): 44.4% vs 20.4%, P=0.009. Second same on the track: strengthens. Wei 2024 quote verbatim in PMC10994245.",
+   "checked_by": "adjudicator"
   }
  ],
  "missing": [
@@ -293,7 +449,10 @@
   "Camrelizumab's monkey toxicology is public: NCT03092895 protocol, section 1.5.1.4 (https://cdn.clinicaltrials.gov/large-docs/95/NCT03092895/Prot_000.pdf; dated 2018-05-12, uploaded to ClinicalTrials.gov 2023-07-04, checked in the registry API). Acute study: 'The maximum tolerated dose (MTD) of SHR-1210 was \u2265 800 mg/kg.' Four-week study at 20, 50 and 100 mg/kg weekly: 'well-tolerated in both sexes' and 'No changes in organ weight, gross lesions, or histopathological changes associated with SHR-1210 were observed.' The same protocol reports skin capillary hyperplasia in 81.8% of 258 phase 1 patients. So the camrelizumab-nonclinical-package entries (engagement 2, dose 3, safety 3), their untested_reason 'unpublished', the model label '(not public)' and the tile note are right only up to 2023. Their earlier 'confirmed' verdicts stand for the 2016 openers; each track needs a 2023 entry. Safety: contra (retrodiction; the monkeys' clean histopathology did not reproduce the capillary growths already known in patients), by the reasoning of the safety 2 verdict. Dose: retro (tolerated to 100 mg/kg weekly; patients had no dose-limiting toxicity to 400 mg), or untested/no_prediction if an MTD with no human dose target is not a stated margin. Engagement: the protocol gives binding affinity (human 6.9 and 3.0 nM, monkey 4.1 nM, rat none), PD-1/PD-L1 blockade and monkey PK, but no animal occupancy or PD, so the reason becomes no_prediction.",
   "Xu 2019, Clin Cancer Res (doi:10.1158/1078-0432.CCR-18-2484, epub 2018-10-22; ASCO abstract doi:10.1200/jco.2018.36.15_suppl.4075, May 2018; NCT02942329): camrelizumab plus apatinib in gastric or oesophagogastric junction and liver cancer patients. It is the direct patient counterpart of the mouse combination in efficacy 8, which cites only a chemotherapy-containing regimen. The abstract gives 30.8% of 39 responding overall and 8 of 16 liver patients, which leaves about 4 of 23 gastric patients (checker's subtraction, full text not read): no better than camrelizumab alone, which bears on the retro-versus-contra call.",
   "Lin's neoadjuvant trial (efficacy 9) was public as an SSRN preprint before the mouse data: doi:10.2139/ssrn.4380067, Crossref record created 2023-03-08, same title and first author (abstract not opened). DRAGON IV's first interim analysis was presented at ESMO in October 2023: Annals of Oncology abstract 1512MO, doi:10.1016/j.annonc.2023.09.1425 (title seen, abstract text not opened).",
-  "Tislelizumab gastric and oesophageal subsets of its phase 1, ESMO 2017: Desai et al., Annals of Oncology September 2017, doi:10.1093/annonc/mdx367.021 (title seen, abstract not read). An earlier gastric cohort on a member drug than Huang 2019; if it reports immune-related events, the knockout track's first match (safety 6) dates to 2017."
+  "Tislelizumab gastric and oesophageal subsets of its phase 1, ESMO 2017: Desai et al., Annals of Oncology September 2017, doi:10.1093/annonc/mdx367.021 (title seen, abstract not read). An earlier gastric cohort on a member drug than Huang 2019; if it reports immune-related events, the knockout track's first match (safety 6) dates to 2017.",
+  "Toripalimab's human PD-1 knock-in MC38 study is published: Liu 2019, mAbs (doi:10.1080/19420862.2019.1596513, PMID 30892132, PMC6601540, first published 2019-04-19; full text read): 'inhibition of tumor growth was observed in a dose-dependent manner with substantial antitumor efficacy in 1, 3, and 10 mg/kg treatment groups', same doses and twice-weekly i.p. schedule as the FDA review's study TR003. Its first public mention is ASCO 2017 abstract 3067 (doi:10.1200/jco.2017.35.15_suppl.3067, 2017-05-20; text read through Crossref): 'JS001 blocks the interaction between PD-1 and its ligands and eradicates established tumor in human PD-1 Knock-in mouse model'. The toripalimab-hpd1-exon2-ki-mc38 track should cite Liu 2019 (tier 1), not the 2023 FDA review; neither source names the tumour line in 2017 or the exon-2 design before 2023, so identity with TR003 rests on the matching doses and schedule.",
+  "Owed on toripalimab-hpd1-exon2-ki-mc38 once the retro moves to 2017: a prospective efficacy entry for toripalimab's own gastric cohort. ASCO GI 2018 abstract 108 (doi:10.1200/jco.2018.36.4_suppl.108, 2018-02-01; NCT02915432; text read): 5 partial responses in 25 evaluable chemo-refractory gastric patients (ORR 20%); published as Wang 2019 (doi:10.1093/annonc/mdz197; primary end point ORR, 12.1% of 58, single-arm, no bar). Under the single-arm rule that is same, year 2018. NEOSUMMIT-01 (ASCO 2023 abstract 4001, doi:10.1200/jco.2023.41.16_suppl.4001, text read: primary endpoint TRG 0/1; Yuan 2024, doi:10.1038/s41591-023-02721-w, abstract: 44.4% vs 20.4%, P = 0.009, with chemotherapy) would follow as a strengthening same in 2023.",
+  "Not obtained by the models checker: Fu 2017 body (only the abstract and reference list are served by PubMed, Europe PMC, PMC efetch and nature.com); the ESMO 2017 phase Ia abstract (doi:10.1093/annonc/mdx376.051) and ASCO 2018 abstract e15108, either of which could date toripalimab's patient occupancy and trough data before January 2019; Keam 2019 (doi:10.1007/s40265-019-01076-2), Junshi's 2018 Hong Kong prospectus and Chinese regulatory documents, any of which could have made the monkey toxicology public before the October 2023 FDA review."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -306,6 +465,12 @@
   "A retrodiction whose model effect did not depend on the drug: in the organoid-fibroblast-T-cell co-culture, podoplanin-positive fibroblasts lowered T-cell activation with and without anti-PD-1, while the patient result is response to anti-PD-1 plus chemotherapy by fibroblast type. Is that retro with 'partial', or untested (no_prediction) because the model showed nothing about response to the drug?",
   "Camrelizumab's capillary growths are attributed to off-target binding of human receptors (Finlay 2019). Does a monkey's clean histopathology count as silence 'on a harm the species could have shown' when the antibody's binding to the monkey versions of those receptors is unknown?",
   "Is a monkey MTD or tolerated dose stated in mg/kg, with no human dose, exposure or occupancy target beside it, a 'stated tolerability margin' under Decision 16 (camrelizumab dose 4 scored retro on it), or is the entry untested with no_prediction?",
-  "When the registry lists objective response among a single-arm trial's primary outcomes and the paper names safety and tolerability primary with response secondary (tislelizumab NCT03469557, efficacy 3), which governs the single-arm rule?"
+  "When the registry lists objective response among a single-arm trial's primary outcomes and the paper names safety and tolerability primary with response secondary (tislelizumab NCT03469557, efficacy 3), which governs the single-arm rule?",
+  "Dose: when a trial paper sets patients' trough concentrations against the model paper's in-vitro blocking IC50 and concludes the receptor is fully occupied (Tang 2019 on Fu 2017, toripalimab dose 6), is the IC50 a target 'the model system stated', scored same, or a benchmark chosen by the sponsor's trial authors, leaving the entry untested (no_prediction)?",
+  "Dating a model result whose first public trace is one sentence in a congress abstract's background (ASCO 2017 abstract 3067: 'eradicates established tumor in human PD-1 Knock-in mouse model') with the data published two years later (Liu 2019): does the retrodiction date to 2017 or to 2019? Either way toripalimab's own gastric results (2018 on) come after 2017, and after 2019 only NEOSUMMIT-01 and later trials do.",
+  "Efficacy, combination rule: a randomised trial that replaces chemotherapy with the member drug plus another active drug, stopped early and called inconclusive by its authors (Wei 2024, toripalimab plus apatinib): is it scored on its primary endpoint as a failure (contra), or left unsettled?"
+ ],
+ "lint_after_models": [
+  "efficacy | entry 15: latest entry of its track is untested without untested_reason. Raised by this pass's proposed_status 'untested' on efficacy 15, not by the draft (0 findings before the verdicts were appended); if the adjudicator accepts the correction the draft entry needs untested_reason 'unsettled'."
  ]
 }

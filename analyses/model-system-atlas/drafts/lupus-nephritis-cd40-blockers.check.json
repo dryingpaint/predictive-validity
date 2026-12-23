@@ -1,0 +1,301 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/lupus-nephritis-cd40-blockers.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Albach 2017 full text (PMC5765193): quote verbatim in the introduction. Opener, untested; 2012 proxy from NCT01510782 first posting 2012-01-16 (registry checked)."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Albach abstract. Goldwater 2013 quote verified (abstract, online 2013-01-28), so retro holds. Year 2015 rests on Schwabe EULAR 2015 title/date only (Crossref); abstract text unreadable."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cordoba 2015 abstract (PMID 26139432, epub 2015-07-02): quote verbatim. Opener, untested."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2016,
+   "rule": "Evidence rule 6 (dating: earliest public date incl. congress abstract; a pairing is dated by the later of its two sides)",
+   "note": "Quote verbatim in Espié abstract; retro stands. The same first-in-human study was a EULAR 2016 abstract (Slade, FRI0230, doi 10.1136/annrheumdis-2016-eular.3467; title/date only, text unreadable). Year 2016, or 2018 if Ristov must be the model side.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6, later side dates a pairing. Slade EULAR 2016 abstract read: human occupancy and KLH suppression. Monkey KLH response first public in Ristov (online 2018-05-24); Cordoba 2015 readouts unread. Retro stands; year 2018, not 2016."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Albach full text: NOAEL sentence verbatim, flagged there as unpublished data. Opener, untested."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2017,
+   "rule": "Checker item: margin_stated where no model source stated the margin before the trial; retrodiction rule for dose (same drug's own earlier patient result)",
+   "note": "Quote verbatim. Albach gives the NOAEL as '(unpublished data)', not ref 26, so the margin first became public in the trial paper (2017-11-10), after the volunteer result (EULAR 2015, title only). Retro, not same.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "House rule: a model first public after the drug's own patient result is retro. FRI0168 read: volunteers tolerated all doses, public 2015-06-09; the NOAEL first appears in Albach 2017. Retro, year 2017."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ulrich 2018 abstract (PMID 30099540; Crossref online 2018-08-07): quote verbatim. Opener, untested."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "Retrodiction rule for dose (same drug's own patient result public earlier); house rule: a model first made public after the patient result is retro, never same",
+   "note": "Quote verbatim (Espié abstract). Iscalimab's own human safety/PK/PD result was public at EULAR 2016 (Slade, title only), before the 26-week monkey study (Ulrich, 2018-08-07). Under the dose retrodiction rule this is retro, dated 2018.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "House rule and dose retrodiction rule. Slade EULAR 2016 read: all doses safe and well tolerated, full occupancy. The 26-week monkey study came online 2018-08-07. Retro; rule 6 dates the pairing 2018."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ristov 2018 abstract: quote verbatim; full text blocked for me too (403), so the monkey exposure target stays unread. Shen 2025 mean steady-state Cmax 263 µg/mL verified in full text. Untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Perper 2019 abstract (PMID 31109957, epub 2019-05-20): quote verbatim; 201A3 is an anti-mouse surrogate, product_in_model false correct. Opener, untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jayne 2023 abstract: quote verbatim. Registry primary is CRR at week 52; results posted 2021-07-12. Earlier same-year source: ERA-EDTA abstract FC049 (doi 10.1093/ndt/gfab140.001, 2021-05-29, read). Contra and 2021 stand."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Perper 2019 abstract: quote verbatim. Opener for iscalimab, untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shen 2025 full text (PMC12352177): quote verbatim. Registry: UPCR ratio at day 169 is a primary outcome; results posted 2024-07-18. Met on a predefined >20% criterion (one-sided p=0.0788). No earlier abstract found."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Albach full text: quote verbatim. Opener, untested."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jayne abstract: quote verbatim; full text unreadable. Untested at 2021 stands, but a later entry is owed: Furie 2025 full text reports no thrombotic events or cytokine release syndrome in these patients (see missing)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ulrich 2018 abstract: quote verbatim. Opener, untested."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shen full text: quote verbatim. Registry AE table (threshold 0) lists no thrombotic or embolic term; one haemophagocytic lymphohistiocytosis on iscalimab. Same with partial stands; fatality of that case not checked by me."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Albach 2017 full text (PMC5765193): quote verbatim in Methods. Opener, untested; 2012 is the registry proxy (NCT01510782), the projection itself first public 2017-11-10. A later entry follows, so untested_reason is not needed."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6 (dating: earliest public date incl. congress abstract; a pairing is dated by the later of its two sides); house rule: a model first made public after the patient result is retro",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Schwabe 2018 quote verbatim (full text open, PMC6282763). EULAR 2015 FRI0168 text read (British Library record, 2015-06-09): it reports this weekly 80-240 mg study, so the pairing dates to Albach, 2017. Retro stands; persistent >90% only from 120 mg weekly.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: does a retrodiction reproduce human data when its dose (50 mg weekly) was never given and 80 mg gave about 89% after one dose? Drafter's retro kept. Year 2017 applied: FRI0168 read, pairing dates to Albach."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6 (dating: earliest public date incl. congress abstract)",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Fisher 2020 quote verbatim (PubMed abstract; accepted manuscript read). Opener, untested. Year: an ACR 2017 abstract of this trial (Arthritis Rheumatol 2017;69 suppl 10; presented 2017-11-06) appears in search excerpts only; both pages returned 403, so 2017 is not a direct read.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6. ACR 2017 abstract 1784 read in a Web Archive copy: first published 2017-09-18, presented 2017-11-06, ESSDAI difference 5.64 favouring 10 mg/kg IV. Untested opener; year and model_first_use_year 2017."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Shen 2025 full text (PMC12352177): quote and patient_trials quote verbatim; Shen cites the Sjogren's result (ref 39) in its discussion. Primary endpoint, direction only. Not a retrodiction: no lupus nephritis CD40 result before 2021. Year 2024 as on efficacy 4."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Albach full text: quote verbatim, cited to ref 26 = Ralph, EULAR 2015 THU0407 (Crossref: June 2015). Abstract text still unread, so the platelets' species is not confirmed. Schwabe 2018 repeats the sentence with the same reference. Opener, untested."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2015,
+   "rule": "Evidence rule 6 (dating: earliest public date incl. congress abstract)",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Albach quote verbatim. EULAR 2015 FRI0168 text read (British Library record, 2015-06-09): 'There was no evidence of thromboembolism or bleeding ... no relevant change in safety laboratory tests including coagulation parameters.' Same supplement as the assay abstract, so same, year 2015.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 and safety retrodiction rule. FRI0168 and THU0407 both read, both published 2015-06-09; the volunteer result was not public earlier than the assay, so not a retrodiction. Same, year 2015."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Furie 2025 full text (PMC12008471): quote verbatim. No earlier explicit statement found: ERA-EDTA 2021 abstract is silent on thrombosis; NCT02770170 registry (posted 2021-07-12) lists no thrombotic serious event. Jayne 2023 full text not open. Same, strengthens, 2025 stand."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "Appended at adjudication from check.json missing. Furie 2025 full text (PMC12008471) read: quote verbatim; ocular lymphoma death and serious-infection excess at 240 mg confirmed. Same, partial, 2025, on the monkey toxicology track."
+  }
+ ],
+ "missing": [
+  "Safety, BI 655064, cyno-repeat-dose-tox track: owed appended entry, status same (source_calls_it partial). Furie 2025 (doi 10.1177/09612033251326990, tier 1, full text PMC12008471, maintenance trial NCT03385564 in lupus nephritis): 'There were no thrombotic events, hepatic events, cytokine release syndrome or injection site reactions.' These are the two harms the monkeys were stated not to show. Paper online 2025-03-19; registry results posted 2022-07-13 list no serious thrombotic term (other events only at >=5%), so the explicit statement dates to 2025 unless Jayne 2023 full text says the same. Partial because the 240 mg arm had more serious infections and one ocular lymphoma death judged treatment-related.",
+  "Earlier public report of the iscalimab first-in-human study: Slade et al., EULAR 2016, FRI0230, 'Assessment of Safety, Pharmacokinetics and Pharmacodynamics of A Novel anti-CD40 Monoclonal antibody, CFZ533, in Healthy Volunteers and in Rheumatoid Arthritis Patients', doi 10.1136/annrheumdis-2016-eular.3467 (June 2016; title and date from Crossref, abstract text not readable). It moves engagement entry 4 to 2016 and makes the 2018 monkey toxicology a retrodiction for dose.",
+  "Earlier same-year reports of the BI 655064 Phase 2 result to name in confidence_note: ERA-EDTA 2021 abstract FC049 (doi 10.1093/ndt/gfab140.001, 2021-05-29; read: 'none of the BI 655064 doses increased rates of CRR at Wk 52 compared with placebo') and EULAR 2021 POS0687 (doi 10.1136/annrheumdis-2021-eular.1401, title only). Year stays 2021.",
+  "Engagement in lupus nephritis patients, iscalimab: Shen 2025 full text, 'Increased levels of sCD40 concentration with time indicate iscalimab target engagement.' Not entered by the drafter; whether the monkeys were read on total soluble CD40 could not be confirmed (Ristov 2018 and Ulrich 2018 full texts not readable), so no entry is proposed without that read.",
+  "No further model system with a patient comparison was found for this class in lupus nephritis (search not exhaustive). Outside this disease: Faustino 2021 (doi 10.3389/fendo.2021.691781) reports CD40 gene variants predicting response to iscalimab in Graves' disease, a patient-level human-genetic system that does not belong to this tile.",
+  "Models check: the EULAR 2015 volunteer abstract FRI0168 (Schwabe, doi 10.1136/annrheumdis-2015-eular.1525, 2015-06-09) is readable in full at the British Library record https://eld.bl.uk/catalog/100163646407_0x000001. It covers the single-dose AND the weekly 80-240 mg study: 'After multiple dosing, persistent >90% RO and >90% inhibition of CD40L-induced CD54 upregulation was maintained for the entire treatment period and for 3 weeks after the last dose for all doses of 120 mg q1w and above.' Earlier entries dated on its title alone (engagement 2; the pending dose 2 correction) can be checked against this text.",
+  "Models check, safety, BI 655064, platelet-in-vitro-anti-cd40 track: Schwabe 2018 full text (PMC6282763, weekly dosing for 4 weeks in volunteers) states 'There were no thromboembolic events.' Not entered; it is the same volunteer programme as safety entry 6 and was already public in the 2015 abstract, so no further entry is proposed.",
+  "Models check, efficacy, BI 655064: no cross-indication track. The drafter set aside the rheumatoid arthritis trial (Visvanathan 2019, primary endpoint not met) because the lupus nephritis trial started first; that trial was at EULAR 2016 (Daniluk, SAT0147, doi 10.1136/annrheumdis-2016-eular.1271, June 2016; Crossref title and date only, text not read), about when NCT02770170 began (registry start date checked). No source read relies on the rheumatoid arthritis result for lupus nephritis, so no entry is proposed; listed for the adjudicator."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose, BI 655064: the monkey margin (NOAEL 50 mg/kg) is first public in the same paper as the volunteer result, cited there as unpublished data, and the volunteer result had a congress abstract two years earlier. Is that retro (margin first public after the patient result), same, or untested for want of a prior model source?",
+  "Safety, iscalimab: the 26-week monkey study (2018) postdates the drug's own first-in-human safety result (EULAR 2016). The 2024 lupus nephritis result is then a later prospective prediction and stays same; is a retro entry at 2018 also owed on that track, given the 2016 patients were another disease?",
+  "Efficacy: does a patient result for the same target in another disease make a model a retrodiction in this tile? BI 655064 missed its primary endpoint in rheumatoid arthritis (Visvanathan, online 2019-03-22) two months before the lupus mouse paper (2019-05-20). Read here as no: no lupus nephritis result existed.",
+  "Efficacy: both trials added the antibody to background mycophenolate/glucocorticoids in both arms, a regimen the mice never had. The draft leaves combination_with null and scores on the primary endpoint; the rules name only combinations with another active drug.",
+  "Efficacy, iscalimab: the primary endpoint is called met on a predefined >20% relative-reduction criterion with one-sided p=0.0788 in a 57-patient trial with 54% completion. Scored same as the authors call it.",
+  "Dose, BI 655064, human PK model (models check): the model's stated dose (50 mg weekly for >90% occupancy) was never given. Volunteers held >90% throughout only from 120 mg weekly; 80 mg gave about 89% at 72 hours and >90% after the fourth dose (Schwabe 2018 full text). Does a retrodiction 'reproduce' the human data when its own dose was not tested and the nearest tested dose was borderline, or is it contra? Kept retro, direction only, as drafted.",
+  "Safety, BI 655064, platelet assay (models check): the in-vitro abstract and the volunteer abstract appeared in the same congress supplement (June 2015). Read here as not a retrodiction (neither side is public after the other), so same at 2015 with the opener also at 2015."
+ ],
+ "lint_after_models": [
+  "lupus-nephritis-cd40-blockers | dose | entry 1: latest entry of its track is untested without untested_reason",
+  "lupus-nephritis-cd40-blockers | dose | entry 3: latest entry of its track is untested without untested_reason"
+ ],
+ "adjudication_rule_questions": [
+  "RULE QUESTION: is a retro safety entry owed on a toxicology track when the monkey safety statement was first public after the drug's own volunteer or other-disease result (iscalimab 2018 after EULAR 2016; BI 655064 2017 after EULAR 2015), before the later lupus nephritis 'same'? None appended.",
+  "RULE QUESTION: does a patient result for the same target in another disease (BI 655064 rheumatoid arthritis, online 2019-03-22; iscalimab Sjögren's, 2017) make the 2019 lupus mouse model a retrodiction for efficacy in this tile? Drafter's prospective scoring kept.",
+  "RULE QUESTION: should combination_with name background mycophenolate and glucocorticoids given in both arms? Left null as drafted.",
+  "RULE QUESTION: iscalimab's primary endpoint was called met on a predefined >20% criterion with one-sided p=0.0788; kept same as the authors call it."
+ ],
+ "lint_after_adjudication": []
+}

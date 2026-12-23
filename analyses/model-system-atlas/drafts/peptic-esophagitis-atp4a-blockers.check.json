@@ -1,0 +1,245 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/peptic-esophagitis-atp4a-blockers.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "DOI resolves to Kodama 2010 (PMID 20484556); quote verbatim in the PubMed abstract. JPET full text blocked (Cloudflare). Opener at 2010 is right; the 2012 chapter by the same authors repeats the dog pH data."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6 (dating: earliest public date, congress abstract included); checker step 3 'a year later than the earliest public date'",
+   "note": "Quote verbatim in Toda abstract; NCT02509923 fits (Zeria, crossover vs rabeprazole, healthy males). But E3710 human 24-h pH was public May 2012 (DDW Mo1069, doi 10.1016/S0016-5085(12)62249-5, Eisai NCT01390714); abstract text unreadable (403). If it shows pH rose, year is 2012.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: retro stands at either year. Rule 6 year kept 2017: DDW Mo1069 text still unreadable, so what it showed is unverified. NCT02509923 arms (10, 20 mg) do not fully match Toda; noted in the entry."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Yi 2017 abstract (PMID 28543183). No public YH4808 animal or cell pharmacology found in PubMed, Europe PMC, Crossref, two reviews or WebSearch; a 2026 model paper lists YH4808's in-vitro IC50 as 'unknown'. Placeholder stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "rule": "Dose: 'was the exposure / occupancy / regimen target the model stated reached'",
+   "note": "Quote verbatim in abstract; JPET full text unreadable. The same authors' 2012 chapter says the dog work showed E3710 'would be useful with once-daily administration'. Whether that is a stated regimen target (then met in humans) is a rule question.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: is 'would be useful with once-daily administration', drawn from 24-26 h dog inhibition, a stated regimen target (then `same` once humans were dosed once daily)? Drafter's untested/no_prediction kept. JPET full text still unread."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6 (a track opens at its own drug's first use in the model; year is the earliest public date)",
+   "note": "Quote verbatim in Xenobiotica abstract, but the in-vitro result was public March 2012: chapter says 'The primary metabolic enzyme for E3710 in human microsomes was CYP3A4'. Opener year and model_first_use_year 2012; system is human liver microsomes. Status unchanged.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 (earliest public date): accepted. Chapter read; CYP3A4 result in human microsomes public 16 March 2012. Year and model_first_use_year set to 2012 on the track; tier-1 paper kept as src; opener stays untested."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Toda abstract, which states the in-vitro claim and the human result together. Prospective: no genotype PK public before Nov 2017. model_first_use_year should follow entry 2 (2012). Whether genotype-invariant exposure is a dose target is a rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote and the 'failed to predict' sentence verbatim in Lee 2019 abstract (epub 2019-01-11). Yi 2017 PK was public first, so retro/partial holds. NCT01007019 arms (30-800 mg single, 100-400 mg repeat, placebo, esomeprazole) match Yi 2017."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Kodama abstract. The 2012 chapter confirms the dog pH work was run 'to predict clinical superiority and usefulness'. Untested opener at 2010 stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read (PMC6054772): quote verbatim; exploratory, 'sample size was not determined by a statistical method'; cites Kodama (ref 10) without comparing. NCT02463643 posted 2015-06-04, no results. No earlier congress abstract or release found (Crossref, one WebSearch)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote is the official title in NCT01538849 (first posted 2012-02-24, n=154, primary completion 2013-11, no results, no linked papers). 2018-19 reviews still list YH4808 as phase 2 with no clinical reports. Tier 3 for a record without results is loose."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "Safety: 'A statement that the drug was well tolerated or showed no toxicity ... is a safety prediction of that model and is scored'; evidence rule 5 (untested_reason unpublished only when the model data are not public)",
+   "note": "Kinoshita quote verbatim, but the toxicology is public (2012 chapter, doi 10.5772/29085): hERG, dog telemetry, NOAELs, 'low risk for adverse effects'. 'Unpublished' is untrue. Opener becomes 2012 with the chapter; a same entry at 2018 against Kinoshita is owed.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5: 'unpublished' was untrue; chapter read. Opener stays untested, moved to 2012 on the chapter; `same` appended at 2018 (safety 3) against Kinoshita. RULE QUESTION: is the InTech chapter tier 1?"
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Yi 2017 abstract. No public YH4808 toxicology found; phase 2 safety unreported (NCT01538849 has no results). Yi full text not readable."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "DOI is Kodama 2010 (PMID 20484556, epub 2010-05-19); quote verbatim in the PubMed abstract. Enzyme assay is a separate system from the dog. Untested opener at 2010, not_measured, as for engagement 1. JPET full text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6 (dating: earliest public date, congress abstract included); checker step 3 'a year later than the earliest public date'",
+   "note": "Quote verbatim in Toda abstract (epub 2017-11-28); retro holds at either year. Same open year as engagement 2: DDW 2012 Mo1069 still unreadable (403). NCT02509923 lists only 10 and 20 mg arms; Toda also reports 40 mg.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: retro stands. Rule 6 year kept 2017, as for engagement 2: DDW 2012 abstract unreadable on a third attempt. Registry arms (10, 20 mg) lack Toda's 40 mg; registry_date kept as nearest record, caveat written."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read (PMC9469698, 2022): quote verbatim in abstract; Fig. 4 sets observed 400 mg once-daily pH against the 95% simulated interval. Fitted to Yi 2017 volunteers, so retro. NCT01007019 (posted 2009-11-03) arms re-read and match.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read (PMC12823312, epub 2026-01-15): quote verbatim; 42% predicted vs 43% reported in results. Reference 31 is Yi 2017 (resolved); YH4808 data were digitised from Chung 2022. The 43% is not in Yi's abstract.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (Study Highlights). Chung's own text gives the observed side: simulated 76.3% vs observed 70.2% at 200 mg or more, 'consistent'; so not Yi-abstract-only. Yi 2017 predates the model: retro. No reported patient trial of 200 mg daily.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "Appended from `missing`. Chapter (10.5772/29085) and Kinoshita 2018 (PMC6054772) both read in full; quotes verbatim. Toxicology said profile like the class; phase 2 adverse events matched rabeprazole. Prospective: no earlier patient result of the drug."
+  }
+ ],
+ "missing": [
+  "SAFETY, azeloprazole: sponsor toxicology is public. Kodama et al. 2012, InTech chapter 'E3710, Long-Acting PPI as New Approach for the Treatment of Unmet Medical Needs for GERD', https://doi.org/10.5772/29085 (open PDF https://cdn.intechopen.com/pdfs/32243.pdf, read in full), section 4.4.2: 'The level for no observed adverse effect in 4-week repeated oral dose toxicity study was 10 mg/kg in rats and 3 mg/kg in dogs.' and 'The toxicological profile of E3710 is similar to those of other compounds in the same class.'; also hERG IC50 88.2 umol/L, no QT effect in telemetered dogs up to 30 mg/kg, low genotoxic risk, no carcinogenicity in p53+/- mice at 26 weeks, and the sentence that the results 'suggested that E3710 is a low risk for adverse effects on the cardiovascular, respiratory and central nervous system' (split across a page break in the PDF). Owed: opener untested at 2012 on this source, then `same` at 2018 paired with Kinoshita 2018 (reflux esophagitis patients: 'Incidences of adverse events/adverse drug reactions did not markedly differ between the Z-215 and 10-mg RPZ groups.'), comparison_stated false, model_src the chapter. The chapter also reports human tolerability itself (section 4.4.3, non-erosive GERD patients, 14 days up to 180 mg: 'there were no clinically significant safety issues and the overall safety profile was similar to other PPIs in the clinical studies so far'), which could date a comparison to 2012 in a neighbouring population.",
+  "ENGAGEMENT, azeloprazole: congress abstract Tonomura H, Nagakawa J, et al. 'Mo1069 Effect of Oral Administration of a New Proton Pump Inhibitor E3710 on 24-h Intra-Gastric pH in Japanese Subjects', Gastroenterology 2012;142(5 Suppl 1):S-586, https://doi.org/10.1016/S0016-5085(12)62249-5 (DDW, May 2012; Eisai study NCT01390714, comparators rabeprazole or esomeprazole per the registry). First public human pH data for the drug, five years before Toda. Text not read (publisher 403; Crossref and Semantic Scholar carry no abstract). It may also be the only human test of the dog's claim that E3710 outlasts esomeprazole. Companion abstract Mo1070 'A Novel PPI Inhibitor E3710 With Acid-Induced Split Mechanism' (10.1016/S0016-5085(12)62250-1) not read.",
+  "DOSE, azeloprazole: the in-vitro CYP result was public in March 2012, not November 2017. Kodama et al. 2012, InTech chapter 'E3710, Long-Acting PPI as New Approach for the Treatment of Unmet Medical Needs for GERD', https://doi.org/10.5772/29085 (open PDF https://cdn.intechopen.com/pdfs/32243.pdf, read in full), section 4.4.1: 'The primary metabolic enzyme for E3710 in human microsomes was CYP3A4 and contributions of another CYP were negligible.' and 'The metabolism of E3710 and its efficacy may be less affected by CYP2C19 polymorphism'. This also names the assay system (human liver microsomes), which the draft left as an assumption.",
+  "DOSE, azeloprazole (possible track, rule question): the same chapter states tolerability margins (NOAEL 10 mg/kg rat, 3 mg/kg dog, 4-week oral) and that ascending doses were 'well tolerated up to 180 mg designed as the maximum dose'; Kinoshita 2018 adds a single dose up to 540 mg in healthy subjects (unpublished findings). The chapter does not itself relate the NOAEL to the effective dose, so a margin would be the reader's arithmetic.",
+  "ENGAGEMENT, YH4808 (low priority, rule question): two in-silico PK/PD models fitted to the published human data describe YH4808 intragastric pH: Chung 2022, https://doi.org/10.1002/psp4.12839 (PMC9469698), and Jung 2026, https://doi.org/10.1002/psp4.70181 (PMC12823312: 'Predicted pH profiles and holding times above pH 4 closely matched reported clinical outcomes'). Both are fits to clinical data, not preclinical models; by parity with the PBPK dose track they would be `retro` engagement entries if admitted.",
+  "DOSE/SAFETY, YH4808 (low priority): Lee 2020, https://doi.org/10.12793/tcp.2020.28.e5 (PMC7136080) sets an in-vitro finding beside a human interaction result: 'in vitro metabolic reaction phenotyping studies showed that YH4808 had a moderate inhibitory effect on the phase I and II hepatic enzymes including CYP3A', with raised clarithromycin exposure in volunteers. A drug-interaction comparison in healthy volunteers; no track in the draft."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Is the InTech (IntechOpen) book chapter by the Eisai discovery team (DOI 10.5772/29085, original data, edited open-access book) a tier 1 source, or inadmissible as a non-journal source? The safety correction and the 2012 dose opener rest on it.",
+  "Safety, azeloprazole: the chapter makes the toxicology public in the same document that first reports human tolerability (non-erosive GERD patients, 2012). Is the model then prospective (`same`) or, having been published with the human result already known to its authors, a retrodiction? The brief says only an EARLIER public patient result of the same drug makes a dose or safety model a retrodiction.",
+  "Safety, azeloprazole: do non-erosive GERD patients (2012 chapter) count as this tile's disease (peptic esophagitis), so that the comparison dates to 2012, or only the reflux esophagitis patients of Kinoshita 2018?",
+  "Dose, azeloprazole dog track: is 'would be useful with once-daily administration' (drawn from 24-26 h inhibition in the dog) a stated regimen target? If so the track would be `same` once humans were dosed once daily (2017/2018) rather than untested/no_prediction.",
+  "Dose, in-vitro CYP track: is a prediction that exposure does not vary with CYP2C19 genotype a dose prediction (the draft scores `same`), given that it names no exposure, occupancy or regimen target?",
+  "Engagement and efficacy, azeloprazole dog track: the retrodiction covers the known direction (a PPI raises pH and heals). The dog's new, prospective claim was superiority over esomeprazole ('to predict clinical superiority'). Published human data compare only with rabeprazole (10 mg azeloprazole 52.5-60.3% vs 10 mg rabeprazole 59.2-72.3%; healing equal). Does that prospective claim need its own entry after the retro, and can a rabeprazole comparison score it?",
+  "Dating a comparison from a congress abstract of a DIFFERENT, otherwise unpublished trial of the same drug (Eisai NCT01390714, DDW 2012) than the published trial the entry cites (Zeria NCT02509923, Toda 2017): does the entry move to 2012 with the paper kept as src, or is a separate 2012 entry on the abstract owed?",
+  "Placeholder tracks for sponsor data that are not public (YH4808 engagement, efficacy, safety): the brief says an empty list when no model was relied on and `untested` when a model existed and nobody compared it. Is 'must have existed' enough for a track with a proxy year?",
+  "Efficacy 3 cites a registry record with no posted results as source_tier 3 ('registry results record'). Is that tier right for an untested placeholder?"
+ ],
+ "lint": "0 findings",
+ "not_read": [
+  "Kodama 2010 JPET full text (Cloudflare block; abstract only)",
+  "Toda 2018 J Clin Pharmacol, Toda 2018 Xenobiotica, Yi 2017 Aliment Pharmacol Ther, Lee 2019 Eur J Pharm Sci full texts (paywalled; abstracts only)",
+  "DDW 2012 abstracts Mo1069 and Mo1070 (publisher 403; no abstract text in Crossref or Semantic Scholar)",
+  "Yuhan patents US 7662832 / US 8188114, which may hold in-vitro and rat data for the YH4808 series (not opened)",
+  "Korean-language sources and Zeria/Yuhan press releases (one WebSearch each found none)",
+  "A US phase 2 of E3710 in GERD said by Wikipedia to have finished in 2016 (no registry record found under E3710, azeloprazole or Z-215)"
+ ],
+ "lint_after_models": "0 findings (lint.py run by the models checker after the merge; exit 0)",
+ "not_read_models": [
+  "Kodama 2010 JPET, Toda 2018 J Clin Pharmacol and Yi 2017 Aliment Pharmacol Ther full texts (abstracts only, PubMed efetch)",
+  "DDW 2012 abstracts Mo1069 and Mo1070 (gastrojournal.org and sciencedirect.com 403; Semantic Scholar abstract elided; Europe PMC no hit)",
+  "Chung 2022 and Jung 2026 figures and supplements (text and captions only)"
+ ],
+ "missing_adjudication": [
+  "1 SAFETY azeloprazole: done. Safety 1 is now the 2012 opener on the chapter; safety 3 is the appended `same` at 2018 against Kinoshita 2018. A 2012 comparison on the chapter's non-erosive GERD patients was not written (rule question: not this tile's disease).",
+  "2 ENGAGEMENT azeloprazole, DDW 2012 Mo1069: not appended. The abstract text could not be read (gastrojournal.org and Elsevier blocked; no abstract in Crossref, OpenAlex, Semantic Scholar, Unpaywall or Europe PMC; one WebSearch found no copy). NCT01390714 has no posted results.",
+  "3 DOSE azeloprazole, in-vitro CYP result: done as a year correction on dose 2 (2012), with model_first_use_year 2012 and the system named as human liver microsomes on dose 2 and dose 3. No new entry needed.",
+  "4 DOSE azeloprazole, NOAEL margin: not appended. The chapter gives NOAELs and the tolerated human doses but never relates one to the other; the dose rules exclude a margin that is the reader's own mg/kg arithmetic.",
+  "5 ENGAGEMENT YH4808, PK/PD models: already met by the MODELS stage (engagement 6, engagement 7, dose 5; all confirmed by the models checker).",
+  "6 DOSE/SAFETY YH4808, Lee 2020 (PMC7136080, read in full): not appended. The in-vitro CYP3A finding is cited there as an unpublished 2008 KIST study, the paper says the raised clarithromycin and metabolite exposure 'cannot be explained by a simple inhibitory action on CYP3A', and it is an interaction in healthy volunteers on H. pylori triple therapy: no stated dose target, margin or named harm for this tile."
+ ],
+ "adjudicated_by": "adjudicator",
+ "not_read_adjudication": [
+  "DDW 2012 abstracts Mo1069 and Mo1070 (publisher blocked curl and WebFetch; indexes carry no abstract text)",
+  "Kodama 2010 JPET, Toda 2018 J Clin Pharmacol, Toda 2018 Xenobiotica, Yi 2017 and Lee 2019 full texts (PubMed abstracts only)"
+ ],
+ "lint_after_adjudication": "0 findings (lint.py run by the adjudicator after its edits; exit 0)"
+}

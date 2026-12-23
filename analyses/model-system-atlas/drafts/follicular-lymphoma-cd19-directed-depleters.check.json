@@ -283,6 +283,106 @@
    "rule": "untested_reason no_prediction",
    "note": "Breyanzi SBRA (fda.gov/media/146242) quote verbatim. The filed rodent models named no CRS, neurotoxicity or margin; xenogeneic GVHD has no autologous patient counterpart. Untested 2015 opener, model_filed and product_in_model true, consistent with confirmed dose 2.",
    "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "rule 5 not_measured",
+   "note": "AACR 2011 abstract 625 read in full (Crossref); quote verbatim. No patient B-cell counts in ASH 2013/2014/2015 abstracts; registry has no results. Untested, not_measured stands. Patients' CD19 occupancy was modelled (AACR 2014 abstract 4642), a different readout.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: as efficacy 7, does this 2011 monkey result owe a retro entry after the 2010 CAR-T patient report? Untested, not_measured kept; note now says patient CD19 occupancy was measured (a different readout)."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim in the AACR 2011 abstract (abstract-level; it is the whole record). Only a qualitative mouse margin, no mg/kg or exposure. Untested 2011 opener stands; no earlier patient dosing of this drug.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2013,
+   "rule": "rule 6 dating: earliest public date; dose is a claim about the drug",
+   "note": "Quote verbatim (ASH 2014). Same stands: doses reached 6 mg/kg, no stated target blocked, unpredicted keratopathy is safety's. But this drug's patients were public 2013-11-15 (ASH 2013 abstract 1437, NCT01786096: CR at 1.3 mg/kg, MTD not identified).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 dating; dose is a claim about the drug. ASH 2013 abstract 1437 already showed a remission with MTD not identified, so year 2013 accepted. Status same kept; src stays ASH 2014, the 2013 abstract named in confidence_note."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "untested opener stays at its own year",
+   "note": "Quote verbatim; DOI resolves to Law 2011 abstract. Untested opener at 2011 stands under the opener rule. Confidence_note's 'no full preclinical paper found' overlooks Jones 2019 (PMID 31012549, ALL PDX), which the models file itself lists.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: the target rule makes a 2011 model result a retrodiction of the 2010 CD19 CAR-T patient report, yet the liso-cel track was confirmed prospective. Does an ADC track owe a retro entry? Opener kept untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "efficacy: patients of the context's disease only; rule 5 unsettled",
+   "note": "Quote verbatim in ASH 2014 abstract 1741: 1 FL3 of 44, ORR 30% not split by histology; ASH 2015: 3 of 62. Registry: no results for NCT01786135; both patient_trials quotes and dates match. Untested, unsettled stands. Phase 1 ORR was not the primary endpoint.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: a congress abstract with a DOI for a trial never published fits neither tier 1 (peer-reviewed paper) nor tier 5 (press release). Which tier, with trial_unreported true? Untested, unsettled kept."
+  },
+  {
+   "cell": "safety",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote verbatim. The abstract names no harm and no toxicology; the margin statement is the only safety claim. Untested 2011 opener stands; no patient data for this drug before 2013.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "safety: a mixed cohort mostly from another disease is not this disease's data",
+   "note": "Quote verbatim (25 of 44, 57%). Cohort 89% DLBCL with one FL3, so the brief's mixed-cohort clause gives untested, unsettled. Tier 1 with trial_unreported true is truthful: abstract only, no paper, no registry results.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: dose 4 counts the mostly-DLBCL cohort while safety sets it aside under the mixed-cohort clause, so keratopathy scores in neither cell. Is that what 'count the harm once' intends? Untested, unsettled kept."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "rule 5 not_measured; missing-list entry appended by the adjudicator",
+   "note": "AACR 2014 abstract 4642 read in full (Crossref); quote verbatim. In-silico PK-PD model stating a schedule target (saturation); no patient occupancy by schedule is public. Untested, not_measured. Whether a model fitted to patients also owes a retro entry is left open.",
+   "checked_by": "adjudicator"
   }
  ],
  "missing": [
@@ -291,11 +391,14 @@
   "Humanized NSG-SGM3 patient-derived ALL xenograft CRS/neuroinflammation model with GM-CSF neutralization (Sterner 2019, Blood, https://doi.org/10.1182/blood-2018-10-881722, epub 2018-11-21, PMC6376281): a retrodiction with a prospective test in ZUMA-19 (NCT04314843, lenzilumab + axi-cel in LBCL; results posted 2024-03-04; phase 2 primary = grade >=2 neurologic events within 28 days), imported from LBCL. No track.",
   "The Giavridis track's own prospective test: 'IL-1 blockade abates CRS' was tested in Park 2023 (https://doi.org/10.1038/s41591-023-02404-6: all-grade CRS 74%, severe 6.4%, LBCL/MCL) and in https://doi.org/10.1182/bloodadvances.2024015161 (2025: once-daily anakinra insufficient to prevent grade >=2 CRS/NT with axi-cel). Belongs on scid-beige-raji-crs-mouse as a dated entry (same + partial, or contra), not only on the Norelli track.",
   "The safety cell has no entry for the liso-cel track (raji-nsg-xenograft-fmc63-41bb-car). The Breyanzi SBRA (https://www.fda.gov/media/146242/download) states: 'Animal studies to assess the long-term safety of BREYANZI were limited because BREYANZI does not survive in immunocompetent rodents and induces graft-versus-host disease in immunocompromised mice.' An untested 2015 opener with that quote.",
-  "Not found (reported, not a miss): no press release, SEC filing or EMA document reporting a member failure in FL (ZUMA-5, TRANSCEND FL, RELIANCE all positive); no FL patient-derived organoid or ex-vivo system used to pick CAR-T patients surfaced in Europe PMC. I ran no dedicated WebSearch, so an FL-specific ex-vivo model could still exist."
+  "Not found (reported, not a miss): no press release, SEC filing or EMA document reporting a member failure in FL (ZUMA-5, TRANSCEND FL, RELIANCE all positive); no FL patient-derived organoid or ex-vivo system used to pick CAR-T patients surfaced in Europe PMC. I ran no dedicated WebSearch, so an FL-specific ex-vivo model could still exist.",
+  "Denintuzumab mafodotin, in-silico: semi-mechanistic PK-PD model fitted to the phase 1 patients' PK, marrow burden and CD19 occupancy (Zhao 2014, AACR abstract 4642, https://doi.org/10.1158/1538-7445.am2014-4642): 'Multiple dosing schedules were predicted to achieve target saturation.' A dose-schedule prediction made before the 3 mg/kg q6wk cohort (ASH 2015 abstract 182, https://doi.org/10.1182/blood.v126.23.182.182); no dose track, and not in the models file's considered_not_added. It also shows patient CD19 occupancy was measured, which the engagement entry's note does not mention.",
+  "Denintuzumab mafodotin patient-side sources the appended entries do not cite: ASH 2013 abstract 1437 (https://doi.org/10.1182/blood.v122.21.1437.1437, NCT01786096, first patient data for the drug, 2013-11-15) and ASH 2014 abstract 963 (https://doi.org/10.1182/blood.v124.21.963.963: 3 DLTs, keratopathy 34% of adults, MTD not determined). They bear on the dose track's year and on its 'no DLT' reading; neither is an FL cohort."
  ],
  "could_not_verify": [
   "Full text of Kochenderfer 2010 (PMC2981541), Kochenderfer 2012 (PMC3327450) and the 2010 case report (PMC2993617): Europe PMC fullTextXML returned HTTP 500, PMC HTML returned a challenge page, NCBI efetch served front matter only then rate-limited (not retried), and the PubMed plugin returned empty full_text. The three draft quotes from those bodies (Introduction comparison sentence, hypogammaglobulinemia sentence, Discussion B-cell warning) and the Table 1 FL assignments are therefore abstract-level only.",
-  "Giavridis 2018 and Park 2023 full texts (same blocks); their quotes are verbatim in the abstracts."
+  "Giavridis 2018 and Park 2023 full texts (same blocks); their quotes are verbatim in the abstracts.",
+  "Denintuzumab mafodotin entries (models check): all reads abstract-level, through Crossref and PubMed. ASCO 2014 abstract 8505 (10.1200/jco.2014.32.15_suppl.8505) has no abstract text in Crossref, so its content is unread and only its date (2014-05-20) is confirmed. Van Epps 2016 ASH abstract 4177 and any poster data behind the AACR 2011 abstract (xenograft lines, mouse MTD, doses) were not read."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -307,6 +410,9 @@
   "safety 13 (scid-beige-raji-crs-mouse, Park 2023): cohort 1 started anakinra on day 2 or after early CRS, not the prophylaxis Giavridis tested, and severe CRS 6.4% (ASTCT) is close to real-world axi-cel ~7% (Nastoupil 2020, Park ref 11); Blood Adv 2025 (10.1182/bloodadvances.2024015161) found once-daily anakinra insufficient to prevent grade >=2 CRS/NT. Rules do not decide between same+partial (vs ZUMA-1 13%), contra, or untested (condition not tested).",
   "Stated-comparison entries (engagement 2, efficacy 2, safety 2 on the C3H track) now date to 2010 from a pairing (model paper + case report that never names the mouse), while comparison_stated stays true from the 2011 paper: should the 2010 entry carry comparison_stated false?",
   "Jensen 2010 (BBMT, PMID 20304086, epub 2010-03-19) treated FL patients with a CD19 CAR before the C3H model paper (epub 2010-07-14): under the target rule, is the C3H track a retrodiction for engagement and efficacy?",
-  "Safety 12: when a sponsor press release is the earliest report but shows only part of the data and a reading that differs from the later registry, does rule 6 date the registry-based status to the press release, or does rule 7 keep the registry date (or require a separate tier-5 entry first)?"
+  "Safety 12: when a sponsor press release is the earliest report but shows only part of the data and a reading that differs from the later registry, does rule 6 date the registry-based status to the press release, or does rule 7 keep the registry date (or require a separate tier-5 entry first)?",
+  "SGN-19A tracks and the target rule: the xenograft and cynomolgus work (AACR, April 2011) became public after the 2010 CD19 CAR-T FL patient report this draft already dates to 2010. Under 'engagement and efficacy are claims about the target' are these tracks retrodictions owing a 2011 retro entry after the untested opener (as safety 8-9 are coded), or does an ADC count as a different action from CAR-T? The liso-cel Raji/NSG track (opener 2015, same 2023) was confirmed as prospective.",
+  "Congress abstract with a DOI as patient-side src for a trial never published in full (ASH 2014 abstract 1741): the tier list has no abstract tier. Is it tier 1 with trial_unreported true (as drafted, lint-clean), or does trial_unreported belong only to tier 5?",
+  "Dose 4 (SGN-19A): the mouse margin is qualitative ('well below its maximum tolerated dose') with no figure that translates to people, and no human MTD was ever set. Is 'responses with MTD not reached' a margin that held (same, direction_only), or is there nothing checkable (untested, no_prediction)? And since dose counts the mostly-DLBCL cohort while safety 16 sets it aside, the keratopathy is counted in neither cell: is that the intended result of 'count the harm once'?"
  ]
 }

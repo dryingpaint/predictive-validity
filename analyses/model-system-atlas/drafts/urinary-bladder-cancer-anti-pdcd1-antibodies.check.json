@@ -1,0 +1,455 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/urinary-bladder-cancer-anti-pdcd1-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Fu 2017 resolves (PMID 28317872, online 2017-03-20); quote verbatim in abstract; full text returned HTTP 500. NCT02836795 first posted 2016-07-19. Opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Fu abstract. Brahmer 2010 abstract re-read: sustained >70% PD-1 occupancy, online 2010-06-01, so the 2017 monkey occupancy is a retrodiction. Both sides abstract-level."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tang 2019 full text (PMC6332582) has the quote, spaced '(> 80%)'; online 2019-01-14. No earlier congress report of occupancy found in Crossref; not searched further."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "DeAngelis 2022 full text (PMC8956561) has the quote; online 2022-03-17. NCT02908906 first posted 2016-09-21. No earlier congress abstract of the mouse data found in Crossref."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; Felip 2022 occupancy sentence found in a figure legend of the full text. Nivolumab occupancy (2010) predates the mouse data, so retro holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EPAR EMA/CHMP/359838/2023 read from a web-archive copy (EMA site returned 429); quote verbatim. NCT02407990 first posted 2015-04-03."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EPAR quote verbatim; archive capture 2023-10-26 confirms 2023 posting. Ye was public 2019, so retro holds. `magnitude: off_by_2-5x` records the margin, not an error; direction_only fits better."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review BLA 761240 bundle text has the quote (4-week monkey study). Opener at 2016 stands.",
+   "adjudication_note": "Consistency pass 2026-12-22: opener year 2016 → 2015 (the 4-week study and its 7-week recovery had to finish before first-in-human dosing on 15 March 2016); toripalimab's monkey toxicology now has its own model_id, apart from the other drugs' cyno-repeat-dose-tox tracks."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (dating by earliest public date)",
+   "note": "Both quotes verbatim in the FDA review; retro supported. Posting year not confirmed: approval 2023-10-27, earliest archive capture 2024-07-15, so 2023 or 2024. Review also states monkey exposure 13 to 23-fold patients' AUC.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: openFDA dates the BLA 761240 review document 2023-12-04; year 2023 and retro stand. Quote replaced by the review's stated monkey-to-patient exposure comparison (13 to 23-fold); comparison_stated now true."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in DeAngelis 2022 discussion; the paper gives a monkey NOAEL of 100 mg/kg/week."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Retro verified: LUC1001 interim results were at ASCO-SITC 2018 (Calvo, 10.1200/jco.2018.36.5_suppl.58; title seen in Crossref, abstract not read), four years before the monkey paper. Felip quote verbatim."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in DeAngelis abstract (body text gives P < 0.001 for the same result). Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Retro holds. KEYNOTE-045 DOI resolves to Bellmunt 2017 (online 2017-02-17); its abstract did not load, but Brahmer 2010 already shows responses to anti-PD-1 in patients."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in abstract and full text (PMC12622271). Paper footnote and the Janssen release of 2023-04-30 (search summary: cetrelimab alone CR 38.1%) confirm AUA 2023. Success bar is in the Data Supplement, not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "DOI resolves to Shariat 2026 (PMID 43159681, online 2026-12-09); quote verbatim in abstract. October 2024 stop confirmed at search-result level (OncLive 2024-10-08, others); page not opened. No registry results."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in DeAngelis abstract; the body gives 32% tumour volume reduction in the LG1306 lung PDX."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same checks as efficacy 2; retro holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same checks as efficacy 3; 2023 confirmed by the paper's footnote (AUA 2023)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same checks as efficacy 4."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review BLA 761240 has the MC38 sentence verbatim (Applicant's study TR003). An earlier public disclosure of these mouse data was not searched for.",
+   "adjudication_note": "Consistency pass 2026-12-22: toripalimab's knock-in mouse now has its own model_id, apart from cetrelimab's. Liu 2019 (doi:10.1080/19420862.2019.1596513) and ASCO 2017 abstract 3067 report this mouse result before the 2023 review; efficacy 10's retro year was not re-scored."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (dating by earliest public date)",
+   "note": "Retro supported; POLARIS-03 quote verbatim in abstract (online 2021-11-05), NCT03113266 has no results. FDA review posting year not confirmed (2023 or 2024; earliest archive capture 2024-07-15).",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: openFDA dates the BLA 761240 review document 2023-12-04, so the model was first public in 2023, after POLARIS-03 (2021). Year 2023 and retro stand."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "DOI resolves to Sheng 2025 NEJM (PMID 41124210, online 2025-10-19); quote matches the abstract up to the P value. NCT05302284 has no results. An earlier topline release would still be 2025 at most; not searched."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhang 2018 quote verbatim. But the A431/PBMC data were public at AACR 2016 (Song, Abstract 5002), so the note's 'unpublished until 2018' should read 2016. EPAR names the model as epidermoid carcinoma xenograft, not A431."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2016,
+   "rule": "Evidence rule 6: year is the earliest public date, congress abstract included",
+   "note": "A431/PBMC xenograft results were presented at AACR April 2016 (Song, 10.1158/1538-7445.am2016-5002; read as a search summary). Year 2016; still retro, anchored on Brahmer 2010, since KEYNOTE-045 (2017) is later.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: the AACR abstract (April 2016) is the earliest public date; year set to 2016. Still retro: patient responses to anti-PD-1 were public in 2010 (Brahmer) and in urothelial cancer in 2015. Opener note corrected."
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6: year is the earliest public date, congress abstract included",
+   "note": "Trial first reported at ESMO 2019 (Ye, Ann Oncol 30 suppl 5, 10.1093/annonc/mdz249.019; title seen, abstract not read). Year 2019. Full text sets a bar: null ORR 10%, one-sided alpha 0.025; cleared, so same stands.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: first reported at ESMO 2019 (Crossref title and date; abstract text unreadable); year set to 2019. The full text pre-set a 10% null response rate, cleared at 24%: same stands, judgement text corrected."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EPAR quote verbatim (web-archive copy). The EPAR also reports a 60 mg/kg female euthanised at day 31, 'possibly attributed to immunogenicity'."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ye full text (PMC7780053) has the quote, and reports immune-related events in 27% (hepatitis 3%, all grade 3-4), so the harm is immune-mediated. EPAR public by 2023-10-26; patient data from 2019. Retro contra holds."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review has the quote verbatim (4-week study, line-wrapped); FDA agrees no toripalimab-related adverse effects to 100 mg/kg over 26 weeks.",
+   "adjudication_note": "Consistency pass 2026-12-22: opener year 2016 → 2015 (the 4-week study and its 7-week recovery had to finish before first-in-human dosing on 15 March 2016); toripalimab's monkey toxicology now has its own model_id, apart from the other drugs' cyno-repeat-dose-tox tracks."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (dating by earliest public date)",
+   "note": "Quote verbatim in POLARIS-03 abstract (paywalled); it gives treatment-related, not immune-related, events. Contra supported under the brief. FDA review posting year not confirmed (2023 or 2024).",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: review document dated 2023-12-04 (openFDA); year 2023 stands. A no-toxicity statement is a scored safety prediction (brief, safety), and treatment-related harms in POLARIS-03 patients contradict it: retro contra stands."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in DeAngelis 2022 (two passages). Opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2024,
+   "rule": "Retrodiction: for dose and safety the same drug's own earlier patient result makes it one; evidence rule 6 for the year",
+   "note": "Quote verbatim in Necchi abstract. Cetrelimab's own patient results were public in 2018 (Calvo, ASCO-SITC), before the monkey paper, so retrodiction is true, as dose 6 assumes. SunRISe-4 was at ESMO 2024: year 2024.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Retrodiction rule (safety: the drug's own earlier patient result): cetrelimab patient safety was public in 2018 (Calvo, read), before the 2022 monkey paper; retrodiction true. Rule 6: SunRISe-4 at ESMO 2024, year 2024. Contra stands."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in FDA review 761240 (bundle text). Patient ex-vivo cells are an allowed system, so the opener stands; but the quoted 20 µg/mL is the sponsor's trough, the assay's own statement is saturation above 3 µg/mL.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: same question as dose 8 (model track, or patient occupancy already under engagement?). Drafter's untested opener kept; its quote now gives the assay's own >3 µg/mL statement, not the sponsor's 20 µg/mL trough."
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "rule": "Dose: a target scores on the track of the model system that stated it; a sponsor's trough is not one. Evidence rule 6 for the year",
+   "note": "Quote verbatim. Retro stands, but on the assay's stated >3 µg/mL saturation, not the sponsor's 20 µg/mL trough: troughs 19 to 35 µg/mL exceed it 6 to 12-fold, so within_2x is wrong. Posting year unconfirmed (PDF created 2023-12-04).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: is an in-vitro assay on the drug's own phase 1 patients' T cells a model track, or the patient occupancy already under engagement? Drafter's retro kept, rescored on the assay's >3 µg/mL statement; magnitude corrected; year 2023 confirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the AACR 2016 abstract (Crossref, whole abstract; no full paper). Opener stands. Tier 1 for a congress abstract is a rule question. FDA 761232 body is scanned, only contents titles seen.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Retro at 2016 supported: Brahmer 2010 (PMID 20516446) resolves, and KEYNOTE-012 urothelial cohort was at ASCO 2015 (10.1200/jco.2015.33.15_suppl.4502, title seen), a same-disease anchor, so other_disease is not needed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Ye 2021 abstract (epub 2020-11-06). ESMO 2019 abstract: Crossref title 'First report of efficacy and safety…' dated 2019-10, text not readable, so 2019 stands. Results posted 2023-03-16 confirmed. Prospective for the 2016 model: same.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 18,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the AACR 2016 abstract (Crossref). Opener stands; same tier question as efficacy 15. FDA 761232 body not readable, contents title only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 19,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Retro at 2016 supported on Brahmer 2010 and the KEYNOTE-012 urothelial cohort (ASCO 2015, title seen); a same-disease anchor exists, so other_disease is not needed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 20,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "As efficacy 17: Ye 2021 quote verbatim in abstract; ESMO 2019 first report confirmed by Crossref title and date only; registry results 2023-03-16 confirmed; same stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 21,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in FDA review 761240 (Study TR003, bundle text). Fu 2017 abstract (PMID 28317872) reports no mouse tumour model, so no earlier public account found; opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 22,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (dating by earliest public date)",
+   "note": "Model quote verbatim; POLARIS-03 quote verbatim in abstract (epub 2021-11-05); NCT03113266 has no results. Retro, partial, supported. Review posting year not confirmed: PDF created 2023-12-04, so 2023 likely, 2024 possible.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: is an unquantified 'minor antitumor activity' a part-reproduction of a 26% response rate (retro, partial) or a failure to reproduce (contra)? Drafter's retro kept. Year 2023 confirmed: openFDA dates the review 2023-12-04."
+  },
+  {
+   "cell": "efficacy",
+   "index": 23,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Sheng 2025 abstract (PMID 41124210, epub 2025-10-19). Combination scored on primary endpoint with partner named; NCT05302284 recruiting, no results. Earlier topline release not searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  }
+ ],
+ "missing": [
+  "Tislelizumab mouse data were public in 2016: Song et al., AACR 2016 Abstract 5002 (10.1158/1538-7445.am2016-5002) reports the A431/PBMC xenograft plus BCCO-028 colon and BCLU-054 lung PDX models. The colon and lung PDX models and the PD-1 transgenic mouse (FDA review BLA 761232 contents, Figures 5-7; EPAR studies 126-128, 135) have no track.",
+  "Tislelizumab phase 2 in PD-L1-positive urothelial carcinoma was first reported at ESMO 2019: Ye et al., Ann Oncol 2019;30(suppl 5), 10.1093/annonc/mdz249.019.",
+  "Cetrelimab LUC1001 congress reports: Calvo et al., ASCO-SITC 2018 (10.1200/jco.2018.36.5_suppl.58) and Rutkowski et al., ASCO-SITC 2019 (10.1200/jco.2019.37.8_suppl.31). They date cetrelimab's first patient safety, dosing and probably occupancy results to 2018.",
+  "SunRISe-4 at ESMO 2024 (Necchi, Eur Urol Open Sci 2024, 10.1016/s2666-1683(24)01380-6) sets 2024 for the cetrelimab-alone neoadjuvant result. The Janssen release of 2023-04-30 for AUA 2023 already gave grade 3 or higher adverse events in 8.3% on cetrelimab alone (SunRISe-1 cohort 3), an earlier bladder-cancer safety datum for the cetrelimab monkey track.",
+  "No tislelizumab engagement or dose-occupancy track: the EPAR and FDA review describe tislelizumab pharmacology in monkeys and transgenic mice; whether a model occupancy readout exists and was compared with patients was not checked.",
+  "FDA review BLA 761240 puts monkey and patient exposure side by side for toripalimab (100 mg/kg monkey exposure 13 to 23-fold the AUC in patients), a stated comparison the dose entry could quote instead of a pairing.",
+  "A bladder tumour model exists for the class with a surrogate antibody: van Hooren et al., Eur J Immunol 2017 (10.1002/eji.201646583), anti-PD-1 in the MB49 mouse bladder cancer model. Title only seen; whether any member programme relied on it is unknown.",
+  "Tislelizumab PD-1 transgenic mouse (FDA review BLA 761232 contents, Table 6 and Figure 7) still has no track: the review body is a scan with no text layer (pdftotext returns nothing for the pharmacology pages), so no quote could be taken. Models check.",
+  "Same-disease anchor for the 2016 tislelizumab retro entries (efficacy 13, 16, 19): pembrolizumab KEYNOTE-012 urothelial cohort, Plimack et al., ASCO 2015 abstract 4502 (10.1200/jco.2015.33.15_suppl.4502, dated 2015-05-20; title seen in Crossref). Models check."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Cetrelimab safety (safety 6): the monkey paper (2022) postdates cetrelimab's own patient results in other tumours (2018) but predates every bladder-cancer result (2023 on). The retrodiction rule names 'the same drug's own earlier patient result' without limiting it to the tile's disease; dose 6 on the same track is already retro. Is a safety entry then a retrodiction scored against later bladder patients, and at which year?",
+  "SunRISe-2 (efficacy 4 and 8): the member drug was combined with a gemcitabine device and lost on superiority to chemoradiotherapy, with a 61.5% clinical complete response in its own arm and no cetrelimab-alone arm. The combination rule gives contra; is that intended when the comparator is an active standard of another modality?",
+  "Clean healthy-monkey toxicology scored contra against immune-related harms (safety 2, 4, 6): the brief scores a 'no toxicity' statement, but also excuses silence on a harm the species could not show. Cynomolgus monkeys rarely show immune-related events on anti-PD-1 alone.",
+  "Retro efficacy anchor: the draft names KEYNOTE-045 (2017) as the known result, but the tislelizumab xenograft was public in 2016. The rule counts any earlier patient result on the target, in any disease (Brahmer 2010). Should the note name a same-disease result where one exists?",
+  "Year of a regulator-sourced retro entry when the review's posting date cannot be fixed (toripalimab FDA review: approved 2023-10-27, earliest archive capture 2024-07-15).",
+  "Toripalimab T-cell saturation track (dose 7, 8): the FDA review says the saturating concentration (>3 µg/mL) was measured in vitro on circulating T cells obtained during phase 1 studies. The brief allows patient ex-vivo cells as a system, but these cells come from the drug's own trial patients, the assay cannot predate the first-in-human study, and the 20 µg/mL figure is the sponsor's trough set about 7-fold above it. Is this a model track, or the patient occupancy measurement already on the engagement track (Tang 2019)?",
+  "Source tier of a congress abstract with a DOI used as the only public account of a model (Song, AACR 2016; efficacy 15, 16, 18, 19): the tier list has no line for it and the drafter coded tier 1.",
+  "A retrodiction whose model showed only 'minor antitumor activity' with no number (efficacy 22): coded retro with source_calls_it partial. Is a minor effect a reproduction of a 26% response rate, or a failure to reproduce (contra)?"
+ ],
+ "lint_after_models": []
+}

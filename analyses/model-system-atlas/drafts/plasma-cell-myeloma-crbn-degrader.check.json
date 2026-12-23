@@ -212,6 +212,56 @@
    "status_supported": true,
    "note": "Lonial quote verbatim (PMID 42790445, epub 25 Sep 2026). Sponsor topline on MRD was 23 Sep 2025 (Business Wire, via secondary coverage); mouse data public only in the 2026 review, so retro and 2026 hold. Class level fits.",
    "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the ASH 2019 abstract (Crossref, published 13 Nov 2019). It reports cell-line and PBMC degradation only, no patient data, so untested at 2019 holds. Hansen 2020 read at abstract level.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Bjorklund (abstract; full text read, its own patient figure is NCT03989414). ASCO 2020 abstracts 8531 and 8500 (20 May 2020) set 2020. Retro holds: lenalidomide and pomalidomide patient degradation predates the 2019 cell data.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the ASH 2019 abstract (Crossref, 13 Nov 2019): SCID mice, H929-1051, minus 84% with dexamethasone. Preclinical only, so untested at 2019 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed abstract. Response was the expansion cohort's objective; ASCO 2020 escalation responses (21%) were not a primary endpoint (rule question 1). ASH 2022 abstract dated by Crossref, text not opened. Retro holds by the target rule.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote matches the PubMed abstract (decimal points for the Lancet's raised dots; epub 14 Jun 2026). Registry primary endpoint is PFS. Topline 8 Mar 2026 by secondary coverage. Carfilzomib partner is scored under the combination rule; retro and strengthens hold.",
+   "checked_by": "CHECKER_BRIEF / models"
   }
  ],
  "missing": [

@@ -1,0 +1,276 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/prostate-cancer-bet-pan-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date, congress abstract included); CHECKER_BRIEF 3: a year later than the earliest public date",
+   "note": "Quote verbatim in Crossref abstract. Same xenograft claim was public at AACR-NCI-EORTC, 5-9 Nov 2015 (doi:10.1158/1535-7163.TARG-15-C86): prostate xenografts, 'modulating target gene expression'. Year and model_first_use_year 2015; status stays untested.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "DRAFTER_BRIEF evidence rule 6: abstract C86 (5-9 Nov 2015) re-read via Crossref and carries the claim. Year and model_first_use_year 2015 applied; src kept, earlier source in confidence_note; status untested."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Crossref abstract is complete, not cut off; quote verbatim; mice and monkeys dosed with ZEN-3694 named. Model public Nov 2015, before the CPI-0610 abstract (Blood, 3 Dec 2015), so same stands on that ground."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date, congress abstract included); CHECKER_BRIEF 3: a year later than the earliest public date",
+   "note": "Quote verbatim in full text (PMC7572827). The same trial's blood PD was public at AACR 2019 (CT095: 'exposure-dependent, up to 4-fold decrease in expression of BETi targets'). Year 2019; status same stands.",
+   "adjudicated_status": "same",
+   "adjudication_note": "DRAFTER_BRIEF evidence rule 6: AACR 2019 CT095 re-read via Crossref reports the up-to-4-fold fall in blood BET targets. Year 2019 applied; published paper stays src, abstract named in confidence_note; status same."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed 27903752, epub 2016-11-30; quote is a verbatim clause of the abstract. Yeh 2017 abstract (epub 2017-01-10) confirms CCR2 in xenografts and rat blood with AZD5153. Opener untested holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read (PMC9475238, epub 2022-07-11); quote verbatim; markers cited to Yeh and Lin. Registry posts no PD outcome. Same/partial kept; whether a 2016-17 marker model is a retrodiction is a rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date, congress abstract included); CHECKER_BRIEF 3: a year later than the earliest public date",
+   "note": "Quote verbatim. 'Efficacious at well-tolerated doses' in prostate xenografts was already public in Nov 2015 (doi:10.1158/1535-7163.TARG-15-C86). Year 2015; status stays untested.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date. Abstract C86 (AACR-NCI-EORTC, 5-9 Nov 2015) re-read via Crossref and carries the claim. Year 2015 applied; src kept, earlier source named in confidence_note; status untested."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in full text. Same holds on the source's stated comparison and no MTD to 144 mg. Model numbers are unpublished: magnitude should be direction_only, not within_2x, and confidence low.",
+   "adjudication_note": "Status same kept. Checker's point accepted (evidence rule 2, data not shown): no model numbers are public, so magnitude set to direction_only and confidence to low in the draft."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Sperandio 2019 (epub 2018-11-15) read at abstract only: it names neither GS-5829 nor an EC50; full text is paywalled. Opener untested holds; registry dates 2015-03-19 and 2015-11-17 confirmed."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; Discussion gives EC50 ~176 ng/mL, Cmax 263-526, Ctau 70.9-180, and 'Combination therapy did not achieve this level'. EC50 not confirmed in Sperandio. Peak-versus-trough is a rule question; drafter's contra kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date, congress abstract included); CHECKER_BRIEF 3: a year later than the earliest public date",
+   "note": "Quote verbatim (2016 abstract; LuCaP 35CR appears only there). ZEN-3694 efficacy in prostate xenografts was first public Nov 2015 (doi:10.1158/1535-7163.TARG-15-C86). Year 2015; status stays untested. Wyce 2013 full text confirms LuCaP 35CR.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date. Abstract C86 (AACR-NCI-EORTC, 5-9 Nov 2015) re-read via Crossref and carries the claim. Year 2015 applied; src kept, earlier source named in confidence_note; status untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both quotes verbatim. Registry and paper give safety and MTD as primary; PSA50 and rPFS are uncontrolled secondaries. CT095 (AACR 2019) sets 2019. NCT04986423 still recruiting, NCT02705469 no results. Untested holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Asangani 2016 abstract (JQ1, OTX015 with AR antagonists) and Wyce 2013 full text (I-BET762 in LuCaP 35CR) confirm the sibling-drug xenografts. No alobresib prostate xenograft found. Opener holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Both quotes verbatim. Registry posted week-24 non-progression on 2020-12-08. Untested follows the dose contra under the dose/efficacy table; if dose is settled as same, this entry becomes contra."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date, congress abstract included); CHECKER_BRIEF 3: a year later than the earliest public date",
+   "note": "Quote verbatim. 'Well-tolerated doses' in xenograft mice was first public Nov 2015 (doi:10.1158/1535-7163.TARG-15-C86). Year 2015; status stays untested.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date. Abstract C86 (AACR-NCI-EORTC, 5-9 Nov 2015) re-read via Crossref and carries the claim. Year 2015 applied; src kept, earlier source named in confidence_note; status untested."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; 18.7% grade 3+, thrombocytopenia 15%, visual symptoms 67% confirmed. CT095 (2019) reports no MTD and photophobia 66%. Mice were dosed with ZEN-3694 alone, patients with enzalutamide: see rule questions."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; 16.1% decreased platelets confirmed. Formal toxicology is unpublished, so untested holds for this model. But Bonazzoli 2018 full text reports GS-5829-dosed mice 'well tolerated': an owed track, see missing.",
+   "adjudication_note": "Status untested/unpublished kept. Reason, note and confidence_note reworded to formal toxicology: the drug's own xenograft mice now have their track (safety 4-5)."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Full text (PMC6168417, epub 2018-06-25): quote verbatim; GS-5829 itself dosed orally in SCID mice. No platelet or blood counts reported. No alobresib patient result public before 2018, so a prospective opener; untested holds."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Full text (PMC9475238): quote verbatim; 16.1% related grade 3+, 16.1% decreased platelets (one grade 3), two unrelated deaths. Registry posting 2020-12-08 sets 2020; not retro. Same by parity with safety 2; platelet silence and schedule are rule questions."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Full text (PMC8416959, epub 2021-06-18): quote verbatim. ZEN-3694 run in MR42D/F and ResA (gene expression) and LuCaP cultures (cell death); organoid growth data name only 'BETi'. No earlier abstract or preprint found. Opener holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim; 168/40 vs 16/8.5 weeks and 4 of 13 biopsies confirmed. Model public June 2021, after Aggarwal 2020's low-AR signal (July 2020): retro, never same. Patients were a post hoc subset, not biomarker-selected; admissibility is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "Owed entry appended. PubMed 29555663 abstract read (epub 2018-03-19): quote verbatim; JQ1 and I-BET151, not a member drug. Aggarwal 2022 full text cites it as reference 17. Opener untested, unsettled."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "Owed entry appended. PMC6677126 read (online 2019-04-17): quote verbatim; JQ1 only, PC3 xenografts in SCID mice. Aggarwal 2020 cites it as reference 29. Opener untested, unsettled; the low-AR correlate is a rule question."
+  }
+ ],
+ "missing": [
+  "Earlier source for all four ZEN-3694 openers: Attwell et al., AACR-NCI-EORTC 5-9 Nov 2015, Mol Cancer Ther 2015;14(12 Suppl 2):C86, doi:10.1158/1535-7163.TARG-15-C86: 'Xenograft studies conducted with ZEN-3694 in AML, prostate and breast cancer models have demonstrated that it is efficacious at well-tolerated doses, modulating target gene expression and halting tumor growth in a dose-dependent manner.' Sets year 2015 for the openers and model_first_use_year 2015 for zen3694-blood-target-gene-pd.",
+  "Safety track owed for alobresib: xenograft mice dosed with GS-5829 (Bonazzoli 2018, doi:10.1158/1078-0432.CCR-18-0864, epub 2018-06-25, full text PMC6168417 read): 'Twice daily oral doses of GS-5829 10 mg/kg and 20 mg/kg were well tolerated with no clear impact on body weight compared with vehicle control.' A uterine serous carcinoma xenograft, but the drug's own mice; a tolerability statement is a scored safety prediction. Opener 2018 untested; then against mCRPC patients (Aggarwal 2022; registry adverse events 2020-12-08; 'generally tolerated', decreased platelets 16.1%, one grade 3), by parity with the ZEN-3694 safety entry `same`, direction only, year 2020. The draft's 'Animal toxicology never published' reason on safety 3 should say formal toxicology. The same paper gives single-dose mouse PK/PD at 10-40 mg/kg, not read for a dose target.",
+  "Sperandio 2019 (doi:10.1016/j.bmc.2018.11.020) abstract: the optimized inhibitor 'inhibited tumor growth in two proof-of-concept preclinical animal models'. If the compound is GS-5829 these are the member drug's own animal models and have no track. Full text paywalled; not verified.",
+  "Welti 2018 (doi:10.1158/1078-0432.CCR-17-3571, abstract-level), cited by the alobresib trial paper as rationale: BET inhibitors (JQ1, I-BET151) 'reduce growth of prostate cancer cells and patient-derived organoids' and of a CRPC patient-derived xenograft. Patient-derived organoids are a sibling-drug system with no track (would be untested).",
+  "Not found: any press release or congress abstract on alobresib's prostate results before the registry posting of 2020-12-08 (PubMed and Crossref searches on GS-5829/alobresib; WebSearch not used). NCT02705469 (ZEN-3694 monotherapy) confirmed completed with no posted results or paper.",
+  "Coleman 2019 (doi:10.1038/s41388-019-0815-5, Oncogene, online 2019-04-17, full text PMC6677126 read), the AR-independent CRPC models Aggarwal 2020 cites for its low-AR finding: retrieved. Only JQ1 was run (13 CRPC cell lines incl. AR-independent ones, PC3 xenografts in SCID mice); ZEN-3694 does not appear and no patient comparison is made. So no earlier prospective ZEN-3694 patient-level track exists there. It is a sibling-drug system (product_in_model false) with no track: 'BET bromodomain inhibition blocks growth of a diverse set of CRPC cell models, including those that are AR-independent or in which c-Myc is not suppressed.' Whether it is prospective against the low-AR patient signal depends on whether AACR 2019 CT095 (meeting 29 Mar-3 Apr 2019) already reported that signal; not checked.",
+  "Not found: any alobresib patient safety result public before Bonazzoli 2018 (NCT02607228 results first posted 2020-12-08, NCT02392611 on 2020-12-29; Europe PMC and Crossref searches on GS-5829/alobresib return no trial abstract), and any congress abstract or preprint of Kim 2021 before its epub (Crossref title search). Sperandio 2019 remains paywalled and unread."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Retrodiction, engagement 5: the HEXIM1/CCR2 marker models (Nov 2016, Jan 2017) were first public after patient blood-marker data for a non-member BET inhibitor (CPI-0610, CCR1, Blood 3 Dec 2015; Lin's own abstract cites earlier OTX015 patient PD attempts). CHECKER_BRIEF 3 reads this as a retrodiction (`retro`); DRAFTER_BRIEF scores a retrodictive model's first prospective prediction 'as usual' (`same`). Alobresib's patient result (2022) came after the model. Drafter's `same` kept.",
+  "Retrodiction, engagement 2-3: with the 2015 abstract the ZEN-3694 xenograft result (5-9 Nov 2015) precedes the CPI-0610 abstract's publication date (3 Dec 2015; ASH abstracts go online in early November, not checked). Does a null patient PD result for another BET inhibitor (OTX015, reported earlier per Lin 2016; date not verified) count as 'a patient result for the same target'?",
+  "Dose 4: mean Cmax exceeded the preclinical EC50 in every monotherapy cohort, mean trough generally did not, and combination cohorts never reached it. The table has 'target reached' and 'target never reached (PK)' but not peak-only coverage of a cell-assay EC50. Efficacy 4 (untested vs contra) turns on the answer.",
+  "Efficacy 2: single-arm combination trial whose primary endpoint is safety/MTD. The single-arm rule scores 'on its primary endpoint'; no efficacy primary exists. Untested/unsettled kept; the alternative is scoring the uncontrolled secondaries.",
+  "Safety 2: the mice were dosed with ZEN-3694 alone (abstracts report enzalutamide synergy only in VCaP cells), the patients with ZEN-3694 plus enzalutamide. Does 'a model never run under the regimen the trial used made no prediction' apply to a combination partner in safety as it does not in efficacy?",
+  "Source tier: AACR meeting abstracts (DOI in a Cancer Research supplement, not peer-reviewed papers) are coded tier 1. The tier list has no congress-abstract tier.",
+  "Safety 5 (gs5829-usc-xenograft-mice): the mouse paper states 'well tolerated' and 'no evidence of acute or chronic toxicity' on weight and behaviour only; no blood counts. Patients: 'generally well tolerated', but decreased platelets in 16.1% (all judged drug-related, one grade 3) and grade 3 thrombocytopenia was dose-limiting in the solid-tumour Study 1599 (MTD 4 mg). Is an unmeasured harm the species could have shown 'silence contradicted' (`contra`), or does the stated tolerability prediction holding in the authors' words give `same`? The ZEN-3694 safety entry (thrombocytopenia 15%) was scored `same`; drafter's `same` kept for parity.",
+  "Safety 5: mice were dosed 10-20 mg/kg twice daily alone for 28 days (mouse PK 'data not shown'); patients 2-9 mg once daily, 8 of 31 with enzalutamide, and the draft's dose 4 holds that patients did not sustain the preclinical EC50. Does 'a model never run under the regimen, dose schedule ... the trial used made no prediction' (`untested`) cover a twice-daily mouse schedule against once-daily patients at unmatched exposure?",
+  "Efficacy 6 (tnepc-enzr-lines-organoids): the human result the retrodiction reproduces is an exploratory correlate (lower baseline AR activity, longer time on study, R2=0.38; Aggarwal 2020) of a single-arm combination trial whose primary endpoint is safety, and Kim 2021's own comparison is four post hoc patients. Efficacy 2 holds the same trial's efficacy `untested`/unsettled for want of an efficacy primary. Is an exploratory subgroup correlate an admissible patient result for a patient-level `retro`, with `endpoint_role` null? If not, the track has only its opener. Also `source_calls_it`: the authors write 'Corroborating our preclinical results' (match), while two of four t-NEPC patients progressed early (partial).",
+  "Efficacy 6: `population_group` is biomarker_selected, but the trial enrolled unselected mCRPC and the four t-NEPC patients were identified post hoc from baseline biopsies. Is a post hoc biomarker-defined subset 'biomarker_selected' or the trial's own `stage_or_line`?"
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/prostate-cancer-bet-pan-inhibitors.json",
+  "findings": [],
+  "output": "unknown keys: {} / 0 findings"
+ },
+ "adjudication": {
+  "adjudicated_by": "adjudicator",
+  "appended": [
+   "efficacy 7 (crpc-patient-derived-organoids, alobresib, Welti 2018)",
+   "efficacy 8 (crpc-ar-independent-lines-jq1, zen-3694, Coleman 2019)"
+  ],
+  "not_appended": [
+   "Sperandio 2019 (doi:10.1016/j.bmc.2018.11.020): full text paywalled, not in Europe PMC; abstract names neither GS-5829 nor the two animal models, so no entry."
+  ],
+  "rule_questions_open": "All ten recorded rule_questions stay open; drafter statuses kept."
+ }
+}

@@ -1,0 +1,356 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/clear-cell-renal-carcinoma-vegfr-multikinase-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Wilhelm abstract (PMID 21170960) carries the quote verbatim. PubMed entry date 2010-12-21: the model data were public in December 2010, not 2011. Untested opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Mross abstract quote verbatim; Strumberg 2012 abstract confirms 'decreased tumour perfusion in most patients'. Hahn 2008 sorafenib DCE-MRI confirmed in Crossref, so retro holds. ASCO 2008 abstract 2558 text not readable; year could be 2010."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Matsuki abstract and full text (PMC5406533) read; quote verbatim. CD31 microvessel density is the readout; no patient counterpart found. In PubMed from 2017-01-21."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Xie full text (PMC5891194): quote verbatim; CD31 density measured in SW620 xenografts (Fig. 5D). In PubMed 2018-02-16. Proxy opener year matches NCT02072031 start (2013-12)."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found verbatim in bundle text 203085Orig1s000PharmR.txt. Review states exposures below human exposure, no target or margin; untested / no_prediction stands. NCT00664326 start 2008-04-30 confirmed."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote found verbatim in 206947Orig1s000PharmR.txt. No model-stated human target or margin; Molina abstract confirms 18 mg was a phase 1b MTD. NCT01136733 start 2010-08-05 confirmed."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Xie full text: quote verbatim; Table 2 gives Caki-1 inhibition 80% at 3 mg/kg, sunitinib 78%. No human dose or exposure target stated."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Wilhelm abstract quote verbatim. Opener proxy at trial start confirmed in registry. Data public December 2010 (PubMed entry 2010-12-21), not 2011."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 (dating): a paired comparison's year is the later of the two sides' first public dates; online publication counts.",
+   "note": "Eisen quote verbatim (PMID 22959186). ASCO 2009 abstract 5033 read in Crossref: 27% partial response in 33 evaluable. Wilhelm entered PubMed 2010-12-21, so both sides were public in 2010. Retro stands.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: a paired comparison dates to the later side. ASCO 2009 abstract read (27% partial response); Wilhelm in PubMed 2010-12-21. Year 2010 accepted and applied; retro stands.",
+   "drafter_year": 2011
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Matsuki full text read; it names the phase II result (NCT01136733) as its starting point. Motzer 2015 abstract quote verbatim; registry results 2019-02-27 confirmed. Retro, partial, stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6 (dating): earliest public date, here a sponsor press release, sets the year; src stays the published paper.",
+   "note": "NEJM abstract quote verbatim. Eisai/Merck release of 2020-11-10 (eisai.com/news/2020/news202073.html) says lenvatinib plus everolimus 'also met the trial's primary endpoint of PFS'. Clear-cell component confirmed in NCT02811861 eligibility. Status same stands.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: the Eisai/Merck release of 2020-11-10, read, says lenvatinib plus everolimus met the PFS primary endpoint. Year 2020 accepted and applied; the paper stays src, release named in confidence_note.",
+   "drafter_year": 2021
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "NEJM quote verbatim; Adachi abstract and full text (PMC9397636) confirm the RAG model and the model-side sentence, online 2021-11-09. No earlier RAG report found (SITC 2018/2019 books searched; ESMO 2021 poster also post-dates CLEAR)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Xie full text: quote verbatim; Caki-1 80% vs sunitinib 78% in Table 2. Opener proxy matches NCT02072031 start."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zhou abstract quote verbatim. ASCO 2016 abstract 4565 exists in Crossref (title only, text not read); Xie in PubMed 2018-02-16, so 2018 holds. Registry requires a clear-cell component; no results posted."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2024,
+   "rule": "Evidence rule 6 (dating): a congress abstract earlier than the paper sets the year.",
+   "note": "Quote now verified verbatim in the PubMed abstract (first author Zhou; clear-cell required; PFS by central review primary; interim analysis). First shown at ESMO 2024 as LBA76 (doi 10.1016/j.annonc.2024.08.2319, 15 Sep 2024; seen through Crossref and search summaries).",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: first shown at ESMO 2024 (LBA76); abstract text unreadable, result confirmed from a 2024-09-17 news report. Year 2024 accepted and applied; paper stays src. No strengthens: the Ma 2020 entry is retro.",
+   "drafter_year": 2025
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in 203085Orig1s000PharmR.txt. Untested opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Eisen abstract quote verbatim; both FDA sentences in the confidence note found verbatim in the bundle. Results posted 2012-11-28 confirmed. Retro, partial, is a fair reading. FDA posting date not checked."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Closing sentence of the Wilhelm abstract, verbatim. Basis of the tolerability statement not read (full text not open)."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6 (dating) with the retrodiction rule: a retrodiction is scored against the patient results public before it; the cited serious-event data were public only in 2012.",
+   "note": "Eisen quote verbatim. The ASCO 2009 abstract did not carry this picture: it reports grade 3-4 hand-foot reaction 13% and renal failure 8% and concludes 'good tolerability'. The quoted comparison first existed in September 2012. Retrodiction stays true.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: what patient result contradicts an absolute 'well tolerated', and is a retro owed at 2010 against ASCO 2009 'good tolerability'? Drafter's contra kept; year 2012 accepted (rule 6: serious-event data first public September 2012).",
+   "drafter_year": 2011
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in 206947Orig1s000PharmR.txt. Untested opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Molina abstract quote verbatim; full text (PMC3889692) shows phase 1b took any histologically confirmed RCC, no clear-cell requirement. FDA sentences found verbatim. Retro at 2015 holds; FDA posting date not checked."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Motzer 2015 abstract quote verbatim. ASCO 2015 abstract 4506 exists (May 2015), after the February 2015 approval, so a prospective same in 2015 holds. Clear-cell requirement confirmed in abstract and registry."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "Retrodiction rule: retro when it reproduced the patient results public before it, source_calls_it partial when it reproduced part of them; contra only when it did not.",
+   "note": "Both quotes verbatim. The mouse statement is comparative: no more weight loss than either monotherapy. Patients: grade 3-4 events 71% on the combination vs 79% lenvatinib, 50% everolimus. That is reproduced in part, not contradicted.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: a retrodiction that reproduced part of the earlier patient result is retro, partial. The mouse claim is comparative; patients matched it against lenvatinib alone (71% vs 79%), not everolimus (50%). Applied to the draft.",
+   "drafter_status": "contra"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Xie full text, but it describes the SW620 experiment (Fig. 5B), which this draft gives a separate model_id. The abstract's 'well-tolerated' sentence would fit this track better. Status unaffected."
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zhou abstract quote verbatim. Xie full text confirms 'well-tolerated' and 'fewer side-effects', and itself cites clinical 'manageable toxicity', so retrodiction holds. Partial reading kept; see rule question on tolerability statements."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "EMA/578759/2016 (21 July 2016) downloaded; quote verbatim in 2.4.3, the sentence ends \"in a planned study 218\". Tier 2, year 2016 and untested stand. The report gives no simulated numbers.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2021,
+   "rule": "Evidence rule 2: reviews may point you to a source but are not one; a paired comparison names its model side in model_src (tier 1-3).",
+   "note": "Pal quote verbatim (abstract); registry results posted 2021-03-05; contra and 2021 stand (safety co-primary also missed, 83% vs 80%). Source only: model_src Al-Huniti is a review; use the EMA report, keep the review quote in confidence_note.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 2: a review is not a source. model_src moved to the EMA report (tier 2, read: models chose doses for Study 218); the review's 'comparable' sentence kept in confidence_note. Contra 2021 stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Erne abstract (PMID 35925246, online 2022-06-08) carries the quote verbatim; German abstract adds that the patient responded and the metastasis was clear-cell. After CLEAR (2020-21), so retro holds. Full text not reachable; PD-1 drug unnamed.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended at adjudication. Ma 2020 abstract and full text (PMC7221023) read; quote verbatim. Entered as retro at 2018, not same at 2020: the paper says the PFS result was reported at ASCO 2016, before Xie 2018."
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended at adjudication. NEJM abstract (PMID 33616314) read; quote verbatim. Strengthening same at 2021 on the lenvatinib toxicology track; model side confirmed in the FDA review text."
+  }
+ ],
+ "missing": [
+  "Anlotinib second-line phase 2 (Ma 2020, Front Oncol, PMID 32457838, NCT02072044, online 2020-05-07): single-arm, PFS primary, median 14.0 months, ORR 16.7%. Owed as a prospective `same` on the caki-1 efficacy track at 2020, before ETER100; ETER100 then needs strengthens: true. Abstract read.",
+  "CLEAR topline press release, Eisai/Merck 2020-11-10 (https://www.eisai.com/news/2020/news202073.html): sets the lenvatinib plus everolimus phase 3 comparison to 2020. Read.",
+  "ETER100 at ESMO 2024, LBA76 (doi 10.1016/j.annonc.2024.08.2319): sets the anlotinib phase 3 comparison to 2024. Abstract text not opened; date and numbers from Crossref and search summaries.",
+  "ASCO 2009 abstract 5033 (doi 10.1200/jco.2009.27.15_suppl.5033) is readable in Crossref: 27% partial response, grade 3-4 hand-foot reaction 13%, renal failure 8%, authors conclude good tolerability. It dates the regorafenib efficacy comparison and bears on the 786-O safety entry.",
+  "No missed model system with a member drug was found. RCC patient-derived xenograft panels (Hong 2017, PMID 28548943; Gurgen 2022, PMID 35800063) and organoid papers surfaced in Europe PMC; the abstracts name sorafenib, sunitinib, axitinib or unnamed standard drugs, not a member. Yamamoto 2014 (PMC4156793) names no RCC line in its main text.",
+  "CLEAR safety (grade 3 or higher events 83.1% on lenvatinib plus everolimus; hypertension, diarrhoea) has no entry on the lenvatinib toxicology track; it would be a strengthening `same` at 2020/2021.",
+  "[models check] No further model system found. Source owed for the exposure-response simulation track: Al-Huniti 2020 (PMC7438808, full text read) cites the simulation to Liu C, FDA-AACR oncology dose finding workshop, 13 June 2016 (its reference 42; the aacr.org URL now returns 404). That is the primary public statement of the 14 mg prediction in 2016. The review says the models used phase III data, while the EMA report says RCC Study 205 (phase 2). The 2018 trial-in-progress abstract (doi 10.1200/jco.2018.36.6_suppl.tps707, read in Crossref) states the hypothesis (similar efficacy, better safety) but does not name the simulation."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A mouse 'well tolerated' statement is scored three ways here: contra for regorafenib (786-O), contra for lenvatinib plus everolimus, retro/partial for anlotinib. What patient result contradicts such a statement, and does a comparative claim (no worse than monotherapy; fewer side-effects than other inhibitors) get scored on the comparison rather than on absolute event rates?",
+  "786-O safety: the patient result public before the model statement (ASCO 2009) itself concluded 'good tolerability'; the full 2012 report showed 35% drug-related serious events. Is a `retro` owed at 2010 and the `contra` then a later entry at 2012, or does the 2012 report of the same trial alone set the status?",
+  "Engagement on the rat DCE-MRI track is compared with a mixed solid-tumour phase 1 (population_group other_disease). Engagement accepts any dosed human; should the tile's cell still colour from patients who mostly did not have RCC?",
+  "A prospective `same` after a monotherapy xenograft retrodiction rests on combination trials against sunitinib (CLEAR, ETER100) under the combination rule. Should the single-arm second-line anlotinib trial (Ma 2020) open the prospective record instead, as the closer test of the model?"
+ ],
+ "lint_after_models": {
+  "findings": 0,
+  "unknown_keys": {},
+  "output": "unknown keys: {} / 0 findings",
+  "run_by": "CHECKER_BRIEF / models"
+ },
+ "adjudication": {
+  "adjudicated_by": "ADJ_TASK",
+  "appended": [
+   "efficacy 10: Ma 2020 (NCT02072044), retro 2018, strengthens",
+   "safety 11: CLEAR safety (Motzer 2021), same 2021, strengthens"
+  ],
+  "not_appended": [
+   "No retro entry at 2010 on the 786-O safety track against ASCO 2009: left as a rule question.",
+   "Liu C, FDA-AACR dose finding workshop 2016: not retrievable (aacr.org 404, no archive copy found), so the simulation's prediction is still quoted from the review only."
+  ],
+  "rule_questions": [
+   "RULE QUESTION (safety 4): an absolute mouse 'well tolerated' statement is scored, but the rules do not say which patient result contradicts it. Kept contra for regorafenib 786-O.",
+   "RULE QUESTION (safety 4): the patient report public before the model statement (ASCO 2009) called tolerability good; the 2012 report of the same trial showed 35% drug-related serious events. Is a retro owed at 2010 with the contra following at 2012?",
+   "Settled: a comparative tolerability claim is scored on the comparison, and partial reproduction by a retrodiction is retro, partial (safety 8, as safety 10).",
+   "Settled: engagement asks whether the readout moved in dosed humans, healthy volunteers included, so the mixed solid-tumour phase 1 colours the cell (engagement 2 unchanged).",
+   "Settled by dating: the single-arm anlotinib trial (Ma 2020) cannot open the prospective record because its result was public in 2016, before the xenograft data; ETER100 is the first prospective test."
+  ]
+ }
+}

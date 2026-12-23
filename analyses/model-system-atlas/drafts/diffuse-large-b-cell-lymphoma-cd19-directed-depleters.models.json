@@ -165,6 +165,106 @@
      }
     ]
    }
+  },
+  {
+   "model_id": "sgn19a-b-lineage-xenograft",
+   "model": "Human B-lineage malignancy xenografts incl. lymphoma in mice (SGN-CD19A)",
+   "model_kind": "animal",
+   "model_first_use_year": 2011,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "subjects": "patients",
+      "patient_signal_reversed": false,
+      "model_filed": null,
+      "product_in_model": true,
+      "imported_from": null,
+      "population": "Unselected (relapsed/refractory DLBCL)",
+      "outcome_tested": null,
+      "drug": "denintuzumab mafodotin",
+      "route": "iv",
+      "population_group": "stage_or_line",
+      "combination_with": null,
+      "endpoint_role": "primary",
+      "year": 2011,
+      "status": "untested",
+      "note": "SGN-19A (hBU12-mcMMAF) regressed B-lineage xenografts and prolonged survival in mice; no patient dosed until 2013.",
+      "short": "Xenograft regressions, no patients yet",
+      "src": "https://doi.org/10.1158/1538-7445.AM2011-625",
+      "srcLabel": "Law 2011",
+      "quote": "In mouse xenografts modeling different B-lineage malignancies, SGN-19A demonstrated antitumor activity including tumor regression and prolonged survival at doses well below its maximum tolerated dose.",
+      "confidence": "low",
+      "confidence_note": "Congress abstract only (AACR 2011, Cancer Res 71(8 Suppl) abstract 625), read in full via Crossref; SGN-CD19A's lymphoma xenograft data never appeared in a full paper (Ryan 2017 Blood, full text, cites only this abstract). Xenograft lines not named beyond 'different B-lineage malignancies'.",
+      "comparison_stated": false,
+      "source_tier": 1,
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "epub_year": 2011,
+      "print_year": 2011,
+      "registry_date": null,
+      "retrodiction": false,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "untested_reason": null,
+      "judgement": "Judgement call: the only source for this drug's own xenograft is a congress abstract with a DOI; coded source_tier 1 because the tiers have no slot for a model-side abstract. Dated 2011, before any DLBCL patient result on this tile, so prospective."
+     },
+     {
+      "subjects": "patients",
+      "patient_signal_reversed": false,
+      "model_filed": null,
+      "product_in_model": true,
+      "imported_from": null,
+      "population": "Unselected (relapsed/refractory DLBCL)",
+      "outcome_tested": null,
+      "drug": "denintuzumab mafodotin",
+      "route": "iv",
+      "population_group": "stage_or_line",
+      "combination_with": null,
+      "endpoint_role": null,
+      "year": 2014,
+      "status": "same",
+      "note": "Phase 1 single agent, 89% DLBCL: ORR 30% (CR 16%) of 43 evaluable; 33% (CR 22%) of 60 by ASH 2015. Single-arm dose escalation with safety primaries; ORR was a secondary endpoint, so not scored.",
+      "short": "Phase 1 responses, secondary endpoint only",
+      "reason": "Responses only as a phase 1 secondary",
+      "src": "https://doi.org/10.1182/blood.V124.21.1741.1741",
+      "srcLabel": "Moskowitz 2014 (ASH)",
+      "quote": "In the 43 efficacy-evaluable patients, the objective response rate (ORR) is 30% (95% CI [17, 46]), including 7 complete responses (CRs; 16%) and 6 partial responses (PRs; 14%).",
+      "confidence": "low",
+      "confidence_note": "Trial NCT01786135 has no journal publication and no registry results; src is the ASH 2014 abstract (read in full via Crossref). First shown at ASCO 2014 (J Clin Oncol 32:15_suppl, 8505; not read), same year. Model side is also a congress abstract.",
+      "comparison_stated": false,
+      "source_tier": 5,
+      "model_src": "https://doi.org/10.1158/1538-7445.AM2011-625",
+      "model_src_tier": 1,
+      "trial_unreported": true,
+      "epub_year": 2014,
+      "print_year": 2014,
+      "registry_date": null,
+      "retrodiction": false,
+      "magnitude": "direction_only",
+      "magnitude_basis": "objective responses in patients against tumour regression in xenografts",
+      "source_calls_it": null,
+      "untested_reason": "unsettled",
+      "patient_trials": [
+       {
+        "nct": "NCT01786135",
+        "registry_date": null,
+        "doi": "https://doi.org/10.1182/blood.V126.23.182.182",
+        "quote": "Overall, 20 (33%) of 60 efficacy-evaluable pts achieved objective responses, including 13 (22%) with CRs."
+       },
+       {
+        "nct": "NCT02592876",
+        "registry_date": "2019-05-17",
+        "doi": null,
+        "quote": "Number of patients with complete metabolic response by PET (positive emission tomography) and CT (computed tomography) scans, or complete radiologic response by CT only."
+       }
+      ],
+      "judgement": "Adjudicated untested (unsettled): the efficacy rule scores a trial's primary endpoint or a pre-specified proof-of-concept gate, and the single-arm no-bar rule scores the primary endpoint. NCT01786135's registered primaries are adverse events and laboratory abnormalities; objective response is a secondary with no gate, so endpoint_role is null and the phase 1 ORR scores nothing. The only trial with an efficacy primary, the randomised phase 2 with RICE (NCT02592876, registry results 2019-05-17: CR by independent review 25/40 vs 18/40 with RICE alone), was stopped for sponsor portfolio reasons with no test posted, so it is inconclusive and stays in patient_trials. The draft status field keeps the drafter's call (same); the stored status is the verdict's adjudicated_status. Coded tier 5 with trial_unreported because the trial is abstract-only. Open rule question, moot while the track is untested: the xenograft went public in April 2011, after coltuximab ravtansine's phase 1 reported responses in mixed B-NHL (Younes, ASH 2009), so a later scored match could be a retrodiction. Paired by the drafter."
+     }
+    ]
+   }
   }
  ],
  "considered_not_added": [
@@ -194,6 +294,16 @@
    "lead": "CBER review of Kymriah DLBCL supplement (BLA 125646)",
    "outcome": "none",
    "detail": "SBRA 2018-04-13 section 4: 'No new nonclinical pharmacology/toxicology information was included in this supplement'; original-BLA NSG xenograft already tracked as ctl019-nsg-all-xenograft."
+  },
+  {
+   "lead": "denintuzumab mafodotin (SGN-CD19A, SGN-19A, hBU12-491, hBU12-mcMMAF; Seattle Genetics CD19 antibody-MMAF conjugate)",
+   "outcome": "added",
+   "detail": "sgn19a-b-lineage-xenograft, efficacy: untested 2011 (Law, AACR abstract 625) then a 2014 entry drafted same and adjudicated untested/unsettled (phase 1 NCT01786135, ASH abstract: ORR is a secondary endpoint, primaries are safety; abstract-only on both sides). Not tracked in the draft under any name. Not added: Van Epps 2015 AACR 2541 (same xenografts plus R-ICE/R-CHOP, run after the phase 1 result); Jones 2019 paediatric ALL PDX (another disease); cynomolgus B-cell depletion and toxicology (no human counterpart reported; ocular keratopathy in 84% of patients has no public animal prediction); Gerber 2009 hBU12-vcMMAE (sibling conjugate, not this drug)."
+  },
+  {
+   "lead": "Gerber 2009 Blood 10.1182/blood-2008-09-179143 (PMID 19147785): hBU12-vcMMAE lymphoma xenografts (check.json missing item)",
+   "outcome": "none",
+   "detail": "No entry owed. hBU12-vcMMAE is a sibling conjugate that was never given to patients and is not a member drug; denintuzumab mafodotin (hBU12-mcMMAF) went into patients on its own xenograft, already tracked as sgn19a-b-lineage-xenograft (CHECKER_BRIEF 4: the system the class relied on), and no admissible patient comparison exists for it (efficacy 14 adjudicated untested/unsettled), so the sibling system has no comparison to score (MODELS_TASK 3; DRAFTER_BRIEF: only member drugs score). Abstract read by the adjudicator."
   }
  ]
 }

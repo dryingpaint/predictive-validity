@@ -1,0 +1,231 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-erbb2-directed-depleters.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ogitani 2016 abstract (PMID 27026201) has the quote verbatim; AACR full text 403 for me too. FDA review 761139 confirms KPL-4 for Chk1/H2A.X. No NSCLC on-treatment tumour PD study found."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the PubMed abstract. FDA review confirms the 0.8 mg/kg first dose as one-twelfth of the human equivalent of the monkey HNSTD. Opener untested is right."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC8292921; registry date 2021-06-23 confirmed. 2018 rests on Crossref title/date of the WCLC abstract (text unread). Same vs contra/blocked_by toxicity is a rule question; Lung02 ILD 12.9% vs 28.0% confirmed.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: the model named monkey lung toxicity from 30 mg/kg and patients had fatal ILD at 6.4 mg/kg, yet 5.4 mg/kg was reached and effective. Misplaced margin (contra, blocked_by toxicity) or target reached? May other-disease patients (2017) date it?"
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the abstract. FDA review confirms KPL-4, JIMT-1, breast PDX in vivo and Calu-3 in vitro only. T-DM1 lung result first public ASCO 2017 (Crossref 2017-05-20), after March 2016."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and 55.6% (10/18) found in PMC8292921. Single-arm, direction scored. 2018 rests on Crossref for the WCLC abstract; a search snippet of the sponsor release gives 72.7% of 11 HER2-mutant; abstract text unread."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC9066448; registry 2022-05-17 confirmed. ASCO 2020 abstract 9504 in Crossref (2020-05-20); OncLive 2020-05-29 reports interim ORR 61.9% in 42 patients, so 2020 holds. Lung02 quote found in PMC10617843."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in PMC7196485; PDX complete regression and donor patient on NCT02564900 confirmed. Retro holds: T-DM1 in HER2-mutant lung cancer (Li 2018 JCO, epub 2018-07-10, 44% PR, abstract read) preceded the 2020-03-25 paper."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same Li 2022 quote, verified. DESTINY-Lung01 interim (ASCO, May 2020) followed the PDX paper (online 2020-03-25), so a first prospective entry in 2020 is allowed. FDA 2022 sBLA review not read; model_filed null stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yao 2015 abstract (epub 2015-08-08) has the quote verbatim. Li 2016 abstract confirms the NCI-N87 gastric xenograft. Opener untested is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (dating: earliest public date, congress abstract included)",
+   "note": "Quote verbatim in PMC11576286; NCT04311034 completed, no results; untested/unsettled supported. Year not settled: ESMO Asia 2023 abstract 588P, a real-world HER2 ADC series in HER2-altered NSCLC, may be this series (page 404, unread). If so, 2023.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: is a retrospective series, 21 of 22 on physician-chosen combinations, scoreable as a trial? Kept untested, unsettled. Year set to 2023 (rule 6): ESMO Asia 2023 poster 588P is the same series, same authors and 22 patients."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the abstract; opener untested is right. But the note's claim that target organs were not public until the 2019 FDA review is wrong: Nakada 2019 (doi:10.1248/cpb.c18-00744, 2019-03-01) Table 3 lists monkey lungs at 30 mg/kg.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Opener stays untested at 2016. Text fixed: Ogitani 2016 full text names monkey pulmonary toxicity from 30 mg/kg, so the target organ was public in 2016; untested_reason not_measured, quote now the full-text sentence."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "rule": "DRAFTER_BRIEF, retrodiction: for dose and safety only the same drug's own earlier patient result makes a model a retrodiction",
+   "note": "Li 2022 quote and FDA lung wording verified. Ogitani 2016 full text still unread (403). Kumagai 2020 cites it, with Nakada 2019, for monkey lung toxicity at 30 mg/kg or more; if it reported that, this is a prospective same.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Retrodiction rule: Ogitani 2016 full text (archived AACR page, read) reports pulmonary toxicity in monkeys at 30 mg/kg and above, before any patient ILD (first public 2018). Prospective same; model_src now Ogitani 2016."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in the PubMed abstract (PMID 31877330, epub 2019-12-23); full text unread. ClinicalTrials.gov: NCT04311034 completed 2022-05, no results posted. A tolerated monkey dose with NSCLC patients dosed but unreported fits untested, unsettled."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in PMC7196485. Confirmed: isogenic MCF10A and NCI-H2030 cells, pHrodo-labelled T-DM1; the 49 patients received T-DM1. Retro holds under the any-drug-on-target rule; the abstract extends the mechanism to trastuzumab deruxtecan in cell lines and PDX.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: the internalisation assay and the patient responses beside it used trastuzumab emtansine, not a member drug. Retro under the any-drug-on-target rule, or no entry because only member drugs score? Kept retro."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in PMC9066448; the sentence before it cites Li 2020 (ref 33). 9 of 53 had no detectable HER2. ASCO 2020 abstract 9504 text (Crossref) gives no response-by-expression result, so 2021 holds; the 2020 slides were not read."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in PMC13346878 (published 2026-05-21; no preprint in Europe PMC). Mice dosed intravenously, 200 mg/kg weekly x4 and 100 mg/kg every 3 days. Compared patients are pooled across tumours; DESTINY-Lung01 ILD 26% verified in Li 2022. Retro holds.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: the source compares its mice with pooled T-DXd patients of all tumour types; NSCLC ILD is paired by the drafter. Does comparison_stated hold for the tile disease? Retro kept: ILD in NSCLC patients was public first."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in the PubMed abstract; full text unread, so the phase 1/2 patients it matches are unnamed. PubMed lists no NSCLC trial of disitamab vedotin beyond the Zhang 2024 retrospective series and case reports. Untested, unsettled fits."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "Appended from missing. Smit 2024 abstract (PMID 38547891) has the quote verbatim; ORR 26.5% (13/49) and 34.1% (14/41), primary endpoint, single arm: same, strengthens. 2021 rests on Crossref title and date of the WCLC 2020 abstract (text unread)."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: is a no-toxicity statement from NSG mice given a non-cross-reactive antibody at 10 mg/kg a failed safety retrodiction (contra) or a harm the species could not show? Entered untested, no_prediction.",
+   "note": "Appended from missing. Quote verbatim in PMC7196485 (parentheses around the figure callouts as in the text); dose 10 mg/kg every 3 weeks and daily observation for toxicity confirmed. Status is a rule question."
+  }
+ ],
+ "missing": [
+  "DESTINY-Lung01 HER2-overexpressing cohorts (Smit 2024, Lancet Oncol, doi:10.1016/S1470-2045(24)00064-0, abstract read): confirmed ORR 26.5% (13/49) at 6.4 mg/kg and 34.1% (14/41) at 5.4 mg/kg; adjudicated drug-related ILD 20% and 5%. This is the HER2-overexpressing population the gastric and breast xenografts modelled; owed on the her2-xenografts-ds8201 efficacy track (same, strengthens; first public as an interim abstract, Nakagawa, J Thorac Oncol 2021;16:S109, unread).",
+  "Disitamab vedotin monkey toxicology (Jiang 2020, Toxicol Lett, doi:10.1016/j.toxlet.2019.12.027, epub 2019-12-23, abstract read): monkeys tolerated 6 mg/kg; bone marrow/haematology and lymphoid organ toxicity; 'consistent with data acquired from clinical phase I/II patients'. No dose or safety track exists for disitamab vedotin; for NSCLC it would be untested (the only NSCLC safety data are the Zhang 2024 combination series). Preclinical PK: ADMET DMPK 2025, PMID 40314006 (not read).",
+  "Earlier public source for the monkey lung finding: Nakada 2019, Chem Pharm Bull, doi:10.1248/cpb.c18-00744 (2019-03-01), Table 3 lists monkey target organs 'lungs, skin, testes' at 30 mg/kg, nine months before the FDA review the draft uses as model_src (read through a page summary, not directly). Kumagai 2020 cites both Nakada 2019 and Ogitani 2016 for 'T-DXd induced lung toxicity in monkeys at 30 mg/kg or more'.",
+  "Li 2020 (doi:10.1158/2159-8290.CD-20-0215) states the lung PDX mice were treated 'without any sign of toxicity' (verified in PMC7196485). The brief scores a no-toxicity statement in an efficacy paper as that model's safety prediction; the draft leaves the erbb2-altered-lung-pdx without a safety track."
+ ],
+ "lint_after_models": [],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Safety 2: when the model source that would make a prediction prospective (Ogitani 2016 full text) cannot be read by drafter or checker, but a later paper by the same sponsor cites it for the finding, is the entry scored on the earliest source actually read (retro) or on the cited one (same)?",
+  "Dose 2: the monkey package named lung toxicity from 30 mg/kg and patients had fatal ILD at 6.4 mg/kg, after which NSCLC moved to 5.4 mg/kg (still effective, ORR 49%). Is that 'model predicted the harm but misplaced the margin' (dose contra, blocked_by toxicity) or, as drafted, a target that was reached (same) with ILD counted once in safety?",
+  "Dose 2: may a dose entry be dated from other-disease patients of the same drug (Doi 2017: breast and gastric patients dosed to 8.0 mg/kg, MTD not reached), or only from the tile disease's patients (2018)?",
+  "Lung PDX 'without any sign of toxicity' (March 2020, after patient ILD was public): is silence on ILD from an NSG mouse given a non-cross-reactive antibody a scoreable safety retrodiction (contra) or a harm the species could not show (no entry)? Rats, also non-cross-reactive, showed no lung toxicity up to 198 mg/kg.",
+  "Efficacy 7: is a retrospective real-world series in which 21 of 22 patients received physician-chosen combinations scoreable under the combination rule (ORR 45.5%, same) or not a trial at all (untested, unsettled) as drafted?",
+  "Is a sponsor-authored review article that first publishes the sponsor's own toxicology table (Nakada 2019) an admissible model source for dating, given 'reviews may point you to a source but are not one'?"
+ ],
+ "missing_settled": [
+  "1. DESTINY-Lung01 HER2-overexpressing cohorts (Smit 2024): appended as efficacy 10 on her2-xenografts-ds8201 (same, strengthens, year 2021 from the WCLC 2020 abstract, text unread).",
+  "2. Disitamab vedotin monkey toxicology (Jiang 2020): covered by dose 3 and safety 4 (cyno-toxicology-rc48), added by the models stage; nothing appended.",
+  "3. Nakada 2019 as earlier source of the monkey lung finding: superseded. Ogitani 2016 full text itself reports it (read in an archived copy); safety 2 model_src is now Ogitani 2016 and Nakada 2019 (Table 3 read directly, J-STAGE PDF) is named in confidence_note only.",
+  "4. Li 2020 lung PDX 'without any sign of toxicity': appended as safety 5 on erbb2-altered-lung-pdx, untested (no_prediction), rule question."
+ ],
+ "rule_questions_settled": [
+  "Q1 (safety 2, unread source): moot. Ogitani 2016 full text was read; prospective same.",
+  "Q2 (dose 2, same vs contra blocked_by toxicity): open, kept same. Sharper now that the model is known to have named lung toxicity.",
+  "Q3 (dose 2, dating from other-disease patients): open, kept 2018. The dose rule counts healthy volunteers and names no disease restriction, which leans to 2017 (Doi 2017).",
+  "Q4 (lung PDX no-toxicity statement): open; entered as safety 5, untested.",
+  "Q5 (efficacy 7, retrospective combination series): open, kept untested (unsettled).",
+  "Q6 (sponsor review as model source): moot for this tile; Nakada 2019 cites Ogitani 2016 for its Table 3 and is no longer the model source."
+ ]
+}

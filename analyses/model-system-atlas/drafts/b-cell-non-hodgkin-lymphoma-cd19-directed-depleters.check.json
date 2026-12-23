@@ -125,6 +125,161 @@
    "rule": "retrodiction: engagement/efficacy, any drug on the target; single-arm rule; rule 6 later of two sides",
    "note": "Huang 2020 quote verbatim (abstract); P185, P189 CR at day 30 per table; Ma 2019 quote verbatim. Assay first public 2020, after CD19 CAR T lymphoma results: retro. Year 2020 holds only via Huang's data-not-shown statement; Ho 2021 is 2021.",
    "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "rule 6 opener",
+   "note": "Zalevsky 2009 (PMID 19109559, epub 2008-12-24): quote verbatim in abstract. Full text not reachable (not in PMC, publisher 403). Opener untested at 2008 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "engagement; retrodiction: same target and action",
+   "note": "FDA review text: quote verbatim; nadir -80% (MOR208C201, method-related) to -100% (L-MIND), 97% at day 8. No earlier public B-cell counts in lymphoma patients found (one search; L-MIND registry results 2020-02-05). Blinatumomab rule question applies.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "dose table row 1",
+   "note": "Zalevsky 2009 abstract: quote verbatim; no human dose, exposure target or margin in the abstract. Jurczak 2018 full text confirms 12 mg/kg came from the CLL phase 1. Full text of Zalevsky not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "retrodiction: dose/safety same drug; margin_stated needs a model source stating the margin before the trial",
+   "note": "Quote verbatim (Applicant's position). Margin sentence decoded: monkey 4595 ug/mL, 8375 ug.day/mL, 8 to 9-fold human values at 12 mg/kg (547.4; 914.3). Earlier public tolerability not settled: Woyach 2014 and Zalevsky 2009 full texts unreachable. margin_stated on a retro entry is doubtful.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retro: margin first public in the 2020 review, after the drug's own patient dosing (Woyach 2014, read in full, names no animal toxicology). margin_stated set false: not stated before the trials. Zalevsky 2009 full text unread."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "rule 6 opener",
+   "note": "Horton 2008 (PMID 18829563, print 2008-10-01): quote verbatim in abstract, which names no cell line or mouse strain; FDA review confirms Raji/Ramos in SCID mice. Full text and earlier congress abstracts not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "single-arm rule; year = earliest public date; retrodiction: same target and action",
+   "note": "Jurczak 2018 quote verbatim (PMC full text). Year 2014 holds: ASH 2014 abstract 3089 (text read via Crossref) gives stage 1 ORR 24% (12/51). Rule question: blinatumomab lymphoma responses (Science 2008-08-15) predate the model paper; retro if it counts.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "rule 6 opener",
+   "note": "Horton 2008 abstract: quote verbatim; patient-derived mantle cell lymphoma ADCC also in abstract. FDA review confirms the filed ADCC assays. Full text not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "single-arm rule; year = earliest public date; retrodiction: same target and action",
+   "note": "Same patient source and year as efficacy 7, both verified (ASH 2014 abstract carries responses). MCL 0/12 confirmed from the cohort list. Rule question: blinatumomab lymphoma responses (Science 2008-08-15) predate the model paper; retro if it counts.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "rule": "efficacy scored on a secondary endpoint without endpoint_role: poc_gate; strengthens needs a new result",
+   "note": "Quote verbatim in Jurczak 2018 Discussion. But PFS by NK count is an exploratory post hoc subgroup (ROC-chosen cut-off), not the primary endpoint, so endpoint_role 'primary' is untrue. No status change; fix endpoint_role or fold into entry 9's note.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: may a post hoc patient-level subgroup (PFS by NK count) stand as a strengthening entry on a class-level track, or only as a note? Status same kept; endpoint_role set null (neither primary nor PoC gate)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2017,
+   "rule": "year = earliest public date of the model result quoted",
+   "note": "FDA quote verbatim, but Winderlich 2012 (text read via Crossref) reports disseminated Ramos with MOR208 alone (+26% survival) and fludarabine (+65%), no lenalidomide. Earliest lenalidomide in-vivo statement found: ASCO 2017 abstract 7514. Or re-source a 2012 opener without combination_with.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Untested kept at 2012, not 2017: rule 6 opens a track at its drug's first use, and Winderlich 2012 (read) reports this model with tafasitamab alone and with fludarabine. Re-sourced to it; combination_with removed; untested_reason not_measured."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "a model first made public after the patient result was known is retro, never same",
+   "note": "Salles 2020 quote verbatim (abstract). Year 2017 holds: ASCO 2017 abstract gives ORR 58% (15/26). But the lenalidomide mouse result was not public before it (same abstract at earliest; data 2020), after single-agent responses (2014). Rule question; DLBCL-only cohort.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Drafter same, now retro: the system's results (2012; lenalidomide arm 2017 at earliest) followed CD19-directed lymphoma regression in patients (Kochenderfer 2010) and single-agent tafasitamab responses (2014). Efficacy retrodiction rule. Year 2017 kept."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "rule 5 unpublished; rule 6 opener",
+   "note": "Zalevsky 2009 abstract: quote verbatim; no tolerability statement in the abstract. Full text not reachable, so whether it carries clinical observations from the monkeys is not checked.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "retrodiction: dose/safety same drug",
+   "note": "FDA quote verbatim; monkey falls in lymphocytes, WBC, neutrophils, tremors and raised temperature confirmed. Jurczak: infusion reactions 12%, neutropenia 12% confirmed. Retro holds unless toxicology was public before patient safety data (2012-2014); Woyach 2014 and Zalevsky 2009 full texts unreachable.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retro under the dose/safety same-drug rule: monkey toxicology first public in the 2020 review; Woyach 2014 (read in full) reports patient safety and names no animal toxicology. Zalevsky 2009 full text unread; its abstract has no tolerability statement."
   }
  ],
  "missing": [
@@ -136,13 +291,42 @@
  "not_verified": [
   "Europe PMC refused all four searches; PubMed E-utilities and one web search were used instead. No congress-abstract (ASH, EHA) search was run, so an earlier public date for the Raji mouse data or the lymphoma series cannot be excluded.",
   "Ho 2021 supplement (Figures S4-S6) not read: whether mice had CAR T counts in blood, which would give engagement a readout, is unchecked.",
-  "Huang 2020 epub date within 2020 not established (PubMed gives 'Sep 2020' only)."
+  "Huang 2020 epub date within 2020 not established (PubMed gives 'Sep 2020' only).",
+  "models check: Woyach 2014 (CLL phase 1, PMC4256907) full text unreachable (PMC captcha, Europe PMC HTTP 500, OAI and BioC no record, publisher 403); read at abstract level only. Whether it or Zalevsky 2009 states monkey tolerability or a tolerated dose before 2020 is not settled, so dose 3 and safety 7 stay retro on what could be read.",
+  "models check: Zalevsky 2009 and Horton 2008 read at abstract level only (neither is in PMC; publisher 403). Earlier congress abstracts of either (ASH 2007, AACR 2008) not searched.",
+  "models check: first public report of the tafasitamab + lenalidomide mouse survival study (MOR208P009) not found before the ASCO 2017 L-MIND abstract (two web searches, Europe PMC 2009-2017); a patent filing or the L-MIND protocol may describe it earlier. ASCO 2015 abstract 8500 has no deposited text and was not read.",
+  "models check: engagement year 2020: no earlier public report of blood B-cell counts in lymphoma patients on tafasitamab found (one web search); congress posters 2015-2019 not opened. NCT01685008 lists B-cell change as an outcome, registry results posted 2023-11-07.",
+  "models check: Bargou 2008 (blinatumomab, Science, PMID 18703743) dated from PubMed only, not opened."
  ],
  "overall": "accept",
  "rule_questions": [
   "A member that is a sponsor's generic product ('autologous CD19-targeting CAR T cells') with successive constructs (Senl-B19/CAR19, then 1904A, 1904B): is each construct its own drug for the dose/safety retrodiction rule and for product_in_model? The draft counts all 11 patients (9 on CAR19) as the member's efficacy result, but only the 2 on 1904B for safety, and calls the co-culture prediction prospective because 1904B had no earlier patient data, although the member's CRS and neurotoxicity were public in 2019 (Ma 2019). If one drug, safety 4 is a retrodiction.",
   "A model result and the patient result it is compared with first become public in the same paper, the model side as 'unpublished result' (safety 4): prospective `same`, or a retrodiction because the authors wrote the prediction with the patient outcome in hand?",
   "A member with no public preclinical model and no reported trial (TriCAR-T-CD19): an `untested`/`unpublished` track with a placeholder model_kind, or no entry at all? The brief separates 'no model relied on' (empty) from 'model existed, nobody compared' (untested) but not 'unknown whether a model existed'. Related: is a registry record with no results a tier 3 source?",
-  "A mouse 'safe' statement whose only content is no GVHD and no deaths, for an autologous product whose patient harms (CRS, CRES, hypogammaglobulinaemia) the species cannot show: scored `retro` partial as drafted, or `untested`/`no_prediction` because nothing it stated has a patient counterpart?"
+  "A mouse 'safe' statement whose only content is no GVHD and no deaths, for an autologous product whose patient harms (CRS, CRES, hypogammaglobulinaemia) the species cannot show: scored `retro` partial as drafted, or `untested`/`no_prediction` because nothing it stated has a patient counterpart?",
+  "models check: is blinatumomab (CD19xCD3 T-cell engager; lymphoma regressions public 2008-08-15, Bargou, Science) the 'same target and action' as an Fc-enhanced CD19 antibody in a tile whose class 'CD19-directed depleters' already joins antibodies and CAR T cells? If yes, efficacy 7 and 9 (models public 2008-10-01) and engagement 3 (monkey public 2008-12-24) are retro, not same. Blinatumomab is a member of no tile in tiles.json.",
+  "models check: efficacy 11/12: the disseminated Ramos system was public in 2012 with tafasitamab alone and with fludarabine; its lenalidomide result is first stated in the same 2017 abstract that gives the L-MIND response rate. Is the combination entry scored from the system's 2012 single-agent result (same) or from the lenalidomide result's own public date (retro)?",
+  "models check: L-MIND enrolled DLBCL only, and tafasitamab is also a member of the diffuse large B-cell lymphoma tile. Does a DLBCL-only trial score on the broader B-cell NHL tile, or only on the DLBCL tile?",
+  "models check: a toxicology margin stated only in a regulator's review after the trials (dose 3): retro with margin_stated true as drafted, or untested (unpublished) because no model source stated the margin before patients were dosed?",
+  "models check: a post hoc patient-level subgroup analysis (PFS by baseline NK count, efficacy 10) from the same trial paper as the entry before it: a strengthening entry on a class-level track, or only a note?"
+ ],
+ "lint_after_models": {
+  "findings": 4,
+  "detail": [
+   "dose entry 2: modality 'antibody' not in modality_groups",
+   "dose entry 3: modality 'antibody' not in modality_groups",
+   "safety entry 6: modality 'antibody' not in modality_groups",
+   "safety entry 7: modality 'antibody' not in modality_groups"
+  ],
+  "cause": "The draft's top-level modality_groups is [\"cell therapy\"]; the tile spec in tiles.json gives [\"antibody\", \"cell therapy\"]. Setting the draft's modality_groups to the spec's clears all four; the entries' modality is right. Not edited by the checker."
+ },
+ "overall_after_models": "accept_with_corrections",
+ "adjudication_rule_questions": [
+  "models: blinatumomab. RULE QUESTION carried: the reviewed class table puts no CD19xCD3 engager in any CD19|depleter tile, which reads as a different action, so engagement 3 and efficacy 7 and 9 stay same; a human should confirm that a T-cell engager is not 'the same target and action'.",
+  "models: efficacy 11/12 dating. Settled: the track opens at the drug's first public use in the system (2012, rule 6); the L-MIND entry is retro because the system's results postdate CD19-directed patient responses in lymphoma (Kochenderfer 2010, CAR T, this tile's mechanism) and the lenalidomide arm was not public before the patient result. RULE QUESTION left: the single-agent trial result (2014) is not entered on this track; if entered it would also be retro.",
+  "models: L-MIND DLBCL-only. Settled for this tile: DLBCL patients are patients of the context's disease (a subtype of B-cell NHL), so the trial scores here. RULE QUESTION carried: whether one trial may score on both this tile and the DLBCL tile.",
+  "models: margin stated only after the trials (dose 3). Settled: retro (first made public after the drug's own patient result), with margin_stated false because no model source stated the margin before patients were dosed.",
+  "models: post hoc strengthening entry (efficacy 10). RULE QUESTION carried on the verdict; entry kept as same with endpoint_role null.",
+  "adjudication: Winderlich 2012 is a congress abstract used as the src of an untested opener (efficacy 11); the tiers name no tier for a congress abstract of model data. Given tier 1 and said so in confidence_note. RULE QUESTION."
  ]
 }

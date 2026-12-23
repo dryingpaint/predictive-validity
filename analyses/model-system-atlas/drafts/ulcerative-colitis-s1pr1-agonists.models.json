@@ -8,7 +8,12 @@
   "Europe PMC: (ozanimod OR etrasimod) AND predict response AND (biomarker OR S1PR1 expression) AND ulcerative colitis",
   "Europe PMC: (ozanimod OR etrasimod OR mocravimod OR KRP-203) AND DSS colitis",
   "Europe PMC: S1PR1 genetic variant OR polymorphism inflammatory bowel disease",
-  "Checker missing list (ulcerative-colitis-s1pr1-agonists.check.json)"
+  "Checker missing list (ulcerative-colitis-s1pr1-agonists.check.json)",
+  "Gap stage, CBP-307 (icanbelimod; Connect Biopharma; S1P1 agonist): grep of the draft, check and models files for CBP-307|icanbelimod (no mention, not tracked under another name)",
+  "Europe PMC: icanbelimod; \"CBP-307\"; CBP307 (one primary paper, Lickliter 2024 PMID 38953034, full text read; the rest reviews and receptor-structure papers)",
+  "ClinicalTrials.gov v2: CBP-307 OR icanbelimod (NCT02280434 phase 1, NCT04700449 phase 2 UC with results posted 2023-11-02, NCT04818229 QTc, NCT05040113 mass balance)",
+  "SEC EDGAR full-text search: \"CBP-307\" in F-1 filings; Connect Biopharma F-1/A 2021-03-18 read for preclinical and phase 1 statements",
+  "Crossref: CBP-307 icanbelimod S1P1 colitis (phase 2 UC congress abstract, Am J Gastroenterol 2023 S2, doi 10.14309/01.ajg.0000995744.18012.0c; no preclinical report)"
  ],
  "added_models": [
   {
@@ -298,6 +303,165 @@
      }
     ]
    }
+  },
+  {
+   "model_id": "rat-blood-lymphocytes-cbp307",
+   "model": "Rat blood lymphocyte counts (CBP-307)",
+   "model_kind": "animal",
+   "model_first_use_year": 2014,
+   "prediction_level": "class",
+   "cells": {
+    "engagement": [
+     {
+      "population": "Unselected",
+      "population_group": "unselected",
+      "drug": "CBP-307",
+      "route": "oral",
+      "combination_with": null,
+      "retrodiction": false,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "imported_from": null,
+      "registry_date": null,
+      "model_filed": null,
+      "source_calls_it": null,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "model_src": null,
+      "model_src_tier": null,
+      "subjects": null,
+      "comparison_stated": false,
+      "source_tier": 1,
+      "product_in_model": true,
+      "epub_year": 2024,
+      "print_year": 2024,
+      "src": "https://doi.org/10.3389/fimmu.2024.1380975",
+      "srcLabel": "Lickliter 2024",
+      "year": 2014,
+      "status": "untested",
+      "readout_tier": "downstream",
+      "confidence_note": "Study date not given; 2014 is a proxy for the pharmacology done before the first-in-human study (NCT02280434, started 2014-11). The animal data are public only as summary statements: Connect Biopharma's F-1 (2021) and this paper; no primary preclinical report was found. Full text read (PMC11216006).",
+      "note": "Before first-in-human dosing, CBP-307 lowered blood lymphocyte counts by more than half in animals, with a 5.3 h half-life in rats.",
+      "short": "Rats: CBP-307 lowers blood lymphocytes",
+      "quote": "In vivo animal studies demonstrated large (>50%) reductions in lymphocyte counts and, notably, a short elimination half-life (5.3 hours in rats) when indirectly compared with fingolimod (23.4 hours)",
+      "confidence": "medium",
+      "judgement": "Opener at a proxy first-use year for CBP-307's own pharmacology model; the species behind the >50% figure is given only as 'animal studies' (rats named for the half-life and the minimal efficacious dose).",
+      "untested_reason": "unpublished"
+     },
+     {
+      "population": "Unselected",
+      "population_group": "unselected",
+      "drug": "CBP-307",
+      "route": "oral",
+      "combination_with": null,
+      "retrodiction": true,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "imported_from": null,
+      "registry_date": null,
+      "model_filed": null,
+      "source_calls_it": null,
+      "magnitude": "within_2x",
+      "magnitude_basis": "% fall in circulating lymphocytes (animals >50%, dose not given; healthy men 49% at 0.15 mg and 75% at 0.25 mg once daily, day 14)",
+      "model_src": "https://doi.org/10.3389/fimmu.2024.1380975",
+      "model_src_tier": 1,
+      "subjects": "healthy_volunteers",
+      "comparison_stated": false,
+      "source_tier": 1,
+      "product_in_model": true,
+      "epub_year": 2024,
+      "print_year": 2024,
+      "src": "https://doi.org/10.3389/fimmu.2024.1380975",
+      "srcLabel": "Lickliter 2024",
+      "year": 2021,
+      "status": "retro",
+      "readout_tier": "downstream",
+      "confidence_note": "Year 2021 is the first public date of both sides: Connect Biopharma's F-1 (SEC, filed 2021-02-26; read in the F-1/A of 2021-03-18) gives the preclinical lymphocyte fall and the 75% fall at 0.25 mg in healthy adults. The trial is published (Lickliter 2024, epub 2024-06-17), which is the source quoted. NCT02280434 has no registry results. Lymphocyte counts in the UC phase 2 (NCT04700449) are not in its registry record.",
+      "note": "Retrodiction: S1P1 agonists' lymphocyte fall in people was known (fingolimod, ozanimod) before CBP-307's animal data were public; healthy men fell 49-75%.",
+      "short": "Healthy men: lymphocytes fell 49-75%",
+      "quote": "Icanbelimod demonstrated high potency in reducing circulating lymphocyte counts, with maximum decreases of 49% and 75% with 0.15 mg and 0.25 mg QD dosing, respectively, on Day 14.",
+      "confidence": "medium",
+      "reason": "Lymphocytes fell in people as in animals",
+      "judgement": "Paired within one paper, which reports the animal fall in its introduction and the human fall in its results without setting them side by side (comparison_stated false). Engagement is a claim about the target, and the animal result was first public in 2021, after human lymphocyte falls on S1P1 agonism (fingolimod from 2002, ozanimod 2016), so retro, as ruled for the ozanimod mouse track. Healthy volunteers count for engagement. Lymphocyte count scored downstream."
+     }
+    ],
+    "dose": [
+     {
+      "population": "Unselected",
+      "population_group": "unselected",
+      "drug": "CBP-307",
+      "route": "oral",
+      "combination_with": null,
+      "retrodiction": false,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "imported_from": null,
+      "registry_date": null,
+      "model_filed": null,
+      "source_calls_it": null,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "model_src": null,
+      "model_src_tier": null,
+      "subjects": null,
+      "comparison_stated": false,
+      "source_tier": 1,
+      "product_in_model": true,
+      "epub_year": 2024,
+      "print_year": 2024,
+      "src": "https://doi.org/10.3389/fimmu.2024.1380975",
+      "srcLabel": "Lickliter 2024",
+      "year": 2014,
+      "status": "untested",
+      "blocked_by": null,
+      "margin_stated": null,
+      "confidence_note": "Study date not given; 2014 proxy (first-in-human study NCT02280434 started 2014-11). The rat dose figure was found only in the 2024 paper; the 2021 F-1 does not give it.",
+      "note": "The rat minimal lymphocyte-lowering dose, 0.01 mg/kg, was scaled to 0.12 mg in a 70-kg person and set the lowest human dose.",
+      "short": "Rat dose scales to 0.12 mg in people",
+      "quote": "The lowest dose was selected on the basis that the minimal efficacious dose in rats (0.01 mg/kg when reducing peripheral blood lymphocyte counts) corresponds to 0.12 mg for a 70-kg person.",
+      "confidence": "medium",
+      "judgement": "Opener: the model stated a human-equivalent minimal active dose, a checkable dose prediction. The NOAEL margin in the same paragraph comes from the 28-day rat and dog toxicology studies, a different system, so margin_stated is left null here.",
+      "untested_reason": "unpublished"
+     },
+     {
+      "population": "Unselected",
+      "population_group": "unselected",
+      "drug": "CBP-307",
+      "route": "oral",
+      "combination_with": null,
+      "retrodiction": true,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "imported_from": null,
+      "registry_date": null,
+      "model_filed": null,
+      "source_calls_it": null,
+      "magnitude": "within_2x",
+      "magnitude_basis": "minimal lymphocyte-lowering dose (rat-scaled 0.12 mg; healthy men 0.1 mg single dose -11%, 0.25 mg -40%, 0.15 mg once daily -49%)",
+      "model_src": "https://doi.org/10.3389/fimmu.2024.1380975",
+      "model_src_tier": 1,
+      "subjects": "healthy_volunteers",
+      "comparison_stated": false,
+      "source_tier": 1,
+      "product_in_model": true,
+      "epub_year": 2024,
+      "print_year": 2024,
+      "src": "https://doi.org/10.3389/fimmu.2024.1380975",
+      "srcLabel": "Lickliter 2024",
+      "year": 2024,
+      "status": "retro",
+      "blocked_by": null,
+      "margin_stated": null,
+      "confidence_note": "The rat study preceded the human study, but its dose figure was first public in this 2024 paper, after the healthy-volunteer lymphocyte result was public in the 2021 F-1 (75% fall at 0.25 mg), so it is scored retro under the first-public rule; a human should confirm that reading. NCT02280434 has no registry results. The UC phase 2 used 0.1 and 0.2 mg once daily (NCT04700449).",
+      "note": "Healthy men showed a minimal lymphocyte fall (11%) at 0.1 mg and 49% at 0.15 mg daily, near the 0.12 mg scaled from rats.",
+      "short": "0.1 mg barely active, as rats implied",
+      "quote": "Following single-dose 0.1, 0.25, 0.5, and 2.5 mg icanbelimod, maximal mean decreases in lymphocyte count (approximately 6 hours post-dose) were 11%, 40%, 71%, and 77%, respectively.",
+      "confidence": "low",
+      "reason": "Rat-scaled active dose held in people",
+      "judgement": "Paired within one paper (comparison_stated false). The rat-scaled minimal active dose (0.12 mg) sat where human activity began (0.1 mg, 11% fall; 0.15 mg daily, 49%), within 2x. Scored retro, not same, only because the prediction was first public after the drug's own human result; the study itself was prospective. Whether the reached dose worked in UC is the efficacy question: the phase 2 primary endpoint at 0.2 mg was not met, and no colitis model of CBP-307 is public to score it against."
+     }
+    ]
+   }
   }
  ],
  "considered_not_added": [
@@ -309,7 +473,10 @@
   "Etrasimod ELEVATE mucosal/blood immunophenotyping (doi 10.1093/ecco-jcc/jjag159): patient biomarker study, no model prediction; lymphocyte fall did not differ between remitters and non-remitters.",
   "Patient-level predictors (S1PR1 expression, genetic variants, organoids, ex vivo sensitivity): none found for a member drug.",
   "Mouse EAE and cuprizone models (ozanimod): MS efficacy, not UC.",
-  "Rat/rabbit embryo-fetal toxicity: no patient comparison available."
+  "Rat/rabbit embryo-fetal toxicity: no patient comparison available.",
+  "CBP-307 efficacy in UC (phase 2 NCT04700449, registry results 2023-11-02: primary endpoint, change in adapted Mayo score at week 12, 0.2 mg -2.60 vs placebo -1.95, not met; clinical remission 28.3% vs 9.6%): no colitis or other disease model of CBP-307 is public (F-1 and Lickliter 2024 give only lymphocyte pharmacology and toxicology), so there is no CBP-307 model prediction to score. Not added as a sibling-drug track on mouse-tnbs-transfer-colitis (product_in_model false); a human should rule whether that track is owed, since it would be a contra.",
+  "CBP-307 28-day rat and dog toxicology (NOAEL 1 mg/kg, scaled to 11.2 mg and 35 mg in people, Lickliter 2024) vs bradycardia with transient asystole at a single 2.5 mg dose: not added. No harm was named by the model, and the tile's adjudication holds that rats and dogs do not show S1P1 first-dose bradycardia, so the silence is not scoreable; effective doses (0.1-0.25 mg) were reached below the toxic dose, so it is not a dose contra either.",
+  "CBP-307 receptor selectivity in CHO cells (no notable S1P3 activity) vs the heart-rate fall in healthy men: an in-vitro selectivity assay, not the S1P3-knockout mouse system the draft tracks; the source states no heart-rate prediction for CBP-307 from it."
  ],
  "gaps": [
   {
@@ -320,7 +487,7 @@
   {
    "lead": "Safety: etrasimod dog CV safety pharmacology silent (NOEL 350 mg/kg) vs patients' HR fall",
    "outcome": "covered",
-   "detail": "check.json safety 7 (dog-cv-telemetry-etrasimod, 2023) already proposes contra -> untested (adjudicated untested; Bolli 2013 PMID 24069292: dogs do not show S1P1 first-dose bradycardia). No further change."
+   "detail": "check.json safety 7 (dog-cv-telemetry-etrasimod, 2023) already proposes contra -> untested (adjudicated untested; Rey 2013 PMID 24069292: dogs do not show S1P1 first-dose bradycardia). No further change."
   },
   {
    "lead": "Efficacy patient_trials: NCT02447302 (etrasimod OASIS) lacks DOI; Sandborn 2020 doi 10.1053/j.gastro.2019.10.035",
@@ -333,9 +500,14 @@
    "detail": "Checker searched: ozanimod (True North) and etrasimod (ELEVATE) met UC endpoints; mocravimod NCT01375179 terminated with no reason or results, so no patient result to compare (already noted in efficacy entry 1)"
   },
   {
-   "lead": "Safety: conscious guinea-pig telemetry with ponesimod (Bolli 2013, PMID 24069292)",
+   "lead": "Safety: conscious guinea-pig telemetry with ponesimod (Rey 2013, PMID 24069292)",
    "outcome": "none",
    "detail": "Outside the rules for added_models: ponesimod is not a member drug and the comparison was with ponesimod healthy-volunteer data, not a member drug's patient result; serves only as the evidence behind verdict safety 7"
+  },
+  {
+   "lead": "Member drug never mentioned: CBP-307 (icanbelimod, Connect Biopharma; oral S1P1 agonist)",
+   "outcome": "added",
+   "detail": "rat-blood-lymphocytes-cbp307: engagement 2014 untested + 2021 retro; dose 2014 untested + 2024 retro (Lickliter 2024, healthy volunteers). Not tracked in the draft under any name. No efficacy track: no CBP-307 colitis model is public; phase 2 UC missed its primary endpoint (NCT04700449)."
   }
  ]
 }

@@ -1,0 +1,406 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/attention-deficit-hyperactivity-disorder-chrna4-chrnb2-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Obinu 2002 abstract (PMID 12369266) re-read; quote verbatim. Cortical ACh microdialysis has no human counterpart, so untested/no_prediction holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Nirogi 2012 abstract (PMID 22546347, epub 2012-04-21); quote verbatim. NCT00686413 completed 2008-08, no results posted; no AZD3480 occupancy publication found in PubMed or web search. Unsettled holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "rule": "DRAFTER_BRIEF 'What the model is': untested means a model existed and nobody compared it; no model relied on is an empty cell",
+   "note": "Jucaite 2013 full text (PMC3838503): quote verbatim. The model itself is inferred from the title of the CINP 2012 abstract, which I could not retrieve either; whether any animal occupancy data exist is unconfirmed.",
+   "adjudicated_status": "drop",
+   "adjudication_note": "DRAFTER_BRIEF 'What the model is': untested needs a model that existed. Jucaite 2013 full text re-read: human PET only, no animal occupancy data; CINP 2012 abstract not retrievable. No model shown, so no entry."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Obinu 2002 abstract; quote verbatim. Gatto 2004 PMC record holds the abstract only (checked). No human exposure, occupancy or regimen target stated; no_prediction holds.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Untested kept; reason changed to not_measured. Dunbar 2007 AAMI abstract (PMID 17329297, re-read) says the best Cmax range 'had been predicted from pre-clinical animal studies', so no_prediction does not hold."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jucaite 2013 full text; quote verbatim. Dose choice also leaned on the human PET in-vivo affinity (128 nmol/L) and AZD3480 occupancy on file; no preclinical target is public. Untested/unpublished holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2002,
+   "rule": "CHECKER_BRIEF 3: for engagement and efficacy a model first public after a patient result on the same target (member or not) is a retrodiction; DRAFTER_BRIEF: a retrodiction that reproduced the human data is retro",
+   "note": "Quote verbatim. But ABT-418, an α4β2 agonist, had a positive adult ADHD trial in Dec 1999 (PMID 10588407), before this 2002 rodent result; the member-or-not clause makes the opener a retrodiction. Latest status unaffected.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does ABT-418's positive adult ADHD trial (December 1999, non-member, PMID 10588407 re-read) make this later opener retro under the any-other-drug clause, or does an untested opener stay untested? Drafter's untested kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Potter 2014 abstract only (closed; OpenAlex shows no open copy); quote verbatim. 8-K 11 May 2009 read and supports 2009. Registry and 10-K list CAARS-INV total as sole primary, SST secondary; both improved, status unaffected."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Mazurov 2012 abstract (PMID 22793665, epub 2012-07-27); quote verbatim. Targacept 10-K filed 2009-03-13 confirms Phase 1 began December 2008. Opener holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2012,
+   "rule": "DRAFTER_BRIEF evidence rule 6: a comparison exists only once both sides are public, so its year is the later of the two",
+   "note": "Jucaite 2013 full text: both quotes verbatim; 8-K 7 Oct 2010 read. Contra holds. With retrodiction true the model side was first public July 2012, so the comparison dates to 2012, as the draft dates its other retrodiction.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: a comparison exists once both sides are public. Rodent efficacy first public July 2012 (Mazurov), trial October 2010 (8-K re-read). Year 2012 applied; contra with retrodiction true kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Rezvani 2012 (PMID 22526540, epub 2012-04-20) and Potter 2014 abstracts; quote verbatim. Reversal at 0.01 and 0.1 mg/kg s.c., no baseline gain. Post-dates the May 2009 result; retro with partial holds."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gatto 2004 abstract; quote verbatim. Potter 2014 safety text unreadable by me too, so untested stands under the quote rule. The owed patient-side entry is in missing."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jucaite 2013 full text; quote verbatim; Table 6 gives nausea 21.6% at 80 mg tid vs 7.8% placebo. No public AZD1446 toxicology found; untested/unpublished holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Potter 2004 abstract (PMID 15083253, epub 2004-04-09); quote verbatim. No earlier patient Stop Signal result for the target found, so the opener stays untested, not a retrodiction.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2009,
+   "rule": "DRAFTER_BRIEF evidence rule 6: the year is the earliest date the comparison was public (press release, SEC filing, congress abstract, epub or print)",
+   "note": "Potter 2014 abstract; quote verbatim; same holds. Targacept 8-K of 11 May 2009 (read) reports significance at 50 mg on 'Stop Signal Reaction Time', so the comparison was public in 2009, not 2013.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: year is the first public date. The 8-K of 11 May 2009 (re-read) reports significance at 50 mg on Stop Signal Reaction Time. Year 2009 applied; src stays Potter 2014; same kept."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jucaite 2013 full text (PMC3838503, epub 2013-05-03); quote verbatim. The 8-K of 7 Oct 2010 (read) does not mention the Stop Signal Task, so 2013 stands. Measured but unreported: unsettled holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Dunbar 2007 AAMI abstract (PMID 17329297); quote verbatim. Potter 2014 is closed access, so ADHD plasma exposure could not be read; if PK was taken and left unreported the reason would be unsettled, status unchanged.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2002,
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; one that reproduced it is retro",
+   "note": "Ueno 2002 abstract (PMID 12065705); quote verbatim. ABT-418's positive adult ADHD trial (Dec 1999, PMID 10588407) precedes it: same clause as first-check efficacy 1. Latest status of the track unaffected.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does ABT-418's positive adult ADHD trial (December 1999, non-member, PMID 10588407 re-read) make this later opener retro under the any-other-drug clause, or does an untested opener stay untested? Drafter's untested kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Potter 2014 abstract; quote verbatim. 8-K of 11 May 2009 read: CAARS-INV total, the primary measure, improved at 50 mg (p<.01), so 2009 holds. Prospective test of the 2002 rat result: same holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2002,
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; one that reproduced it is retro",
+   "note": "Same Ueno 2002 opener on the AZD1446 track; quote verbatim. Post-dates the 1999 ABT-418 patient result, so the member-or-not clause makes it a retrodiction, as on efficacy 6. Latest status unaffected.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does ABT-418's positive adult ADHD trial (December 1999, non-member, PMID 10588407 re-read) make this later opener retro under the any-other-drug clause, or does an untested opener stay untested? Drafter's untested kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jucaite 2013 full text; quote verbatim. 8-K of 7 Oct 2010 read: AZD1446 'did not improve core symptoms of ADHD' on primary CAARS-INV, so 2010 holds. Class-level sibling-drug prediction failed prospectively: contra holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Guo 2012 (PMID 22985505, epub 2012-09-07) and Potter 2014 abstracts; both sentences verbatim. Rat study post-dates the May 2009 result (8-K read); retro, partial, dated 2012 by the later side holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jucaite 2013 full text; quote verbatim. Guo 2012 post-dates the Oct 2010 failure (8-K read) and shows benefit. The brief scores a retrodiction that did not reproduce another drug's failure contra; retrodiction true is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 1996,
+   "rule": "DRAFTER_BRIEF evidence rule 6: each cell opens at model_first_use_year, the system's first use",
+   "note": "Potter 2004 quote verbatim; untested holds. Acute nicotine patch challenge in adults with ADHD was first public in 1996 (Levin, doi:10.1007/BF02246281; Conners, PMID 8927677), before ABT-418's trial, so the system's opener is prospective.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: the cell opens at the system's first use. Levin 1996 (PMID 8741955, abstract re-read) is the same acute nicotine patch design in ADHD adults. Year 1996 and source applied; untested kept. One model_id or two: rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Potter 2014 and Potter & Newhouse 2008 (PMID 18022679) abstracts; both sentences verbatim. 8-K of 11 May 2009 read; primary CAARS-INV improved at 50 mg. Same, 2009, prospective holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 1996,
+   "rule": "DRAFTER_BRIEF evidence rule 6: each cell opens at model_first_use_year, the system's first use",
+   "note": "Same opener on the AZD1446 track; quote verbatim, untested holds. The acute nicotine challenge system in ADHD patients dates to 1996 (Levin; Conners), not 2004; see efficacy 12.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6, as efficacy 12: the acute nicotine challenge in ADHD patients was first public in 1996 (Levin; Conners, abstracts re-read). Year 1996 and source applied to the draft entry; untested kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jucaite 2013 full text; quote verbatim; primary CAARS-INV total showed no effect (p>0.10). 8-K of 7 Oct 2010 read, 2010 holds. Potter & Newhouse 2008 abstract read. Contra, prospective, holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2004,
+   "rule": "DRAFTER_BRIEF evidence rule 6: the year is the earliest date the comparison was public (press release, SEC filing, congress abstract, epub or print); DRAFTER_BRIEF 'What the model is': for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction; one that reproduced it is retro",
+   "note": "Dunbar 2007 abstract (PMID 17225162); quote verbatim. Targacept S-1 of 14 May 2004 already reports the 10-day attention effect and AAMI interim attention gains, so first public 2004. Post-dates ABT-418 1999: same retro question as efficacy 6.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does ABT-418's 1999 trial make this opener retro (any-other-drug clause) or does it stay untested? Untested kept. Year 2004 applied under rule 6: S-1 of 14 May 2004 (re-read) reports the 10-day attention effect."
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Potter 2014 abstract; quote verbatim; 8-K of 11 May 2009 read, 2009 holds. cross_indication is an allowed model_kind and rodent tracks exist, so the empty-cell rule does not remove this track. Same holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 18,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Prendergast 1998 abstract (PMID 9537682) read; quote verbatim. Public March 1998, before ABT-418's December 1999 trial, so a prospective untested opener. Appended from the checker's owed list.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 19,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Potter 2014 abstract (quote verbatim) paired with Prendergast 1998 abstract; 8-K of 11 May 2009 read, primary CAARS-INV improved at 50 mg. Same, 2009, prospective; follows the tile's other sibling-drug tracks.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 20,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Prendergast 1998 opener on the AZD1446 track; abstract read, quote verbatim. Prospective untested opener at 1998.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 21,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Jucaite 2013 full text read; quote verbatim; it cites Prendergast 1998. 8-K of 7 Oct 2010 read: primary CAARS-INV not improved. Contra, 2010, prospective; sibling-drug contra kept as on the tile's other tracks.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Ispronicline safety, patient side: Targacept 10-K filed 2010-03-11 (https://www.sec.gov/Archives/edgar/data/1124105/000119312510053929/d10k.htm) says of the ADHD trial 'AZD3480 was well tolerated in the study, and there were no serious adverse events.' This would append `same` on the tc1734-nonclinical-tox track (year 2010, src Potter 2014) once a verbatim safety sentence from Potter 2014 is read; the paper is closed access and I could not read it. The draft's confidence_note calls this the 10-K 'for 2010'; it is the 10-K for fiscal 2009.",
+  "No track for the one ADHD animal model the class literature cites: juvenile stroke-prone spontaneously hypertensive rats, where nicotine and the α4β2 agonist RJR-2403 improved spontaneous alternation (Ueno 2002, https://doi.org/10.1124/jpet.302.1.95, abstract read). Jucaite 2013 cites it and says no known ADHD animal model was used for AZD1446. Neither member drug was dosed (product_in_model false) and it post-dates the 1999 ABT-418 trial, so it would enter as a retrodiction.",
+  "Searched and not found: the Jucaite CINP 2012 abstract (AZD1446 PET, model side); any human AZD3480 occupancy result (NCT00686413 has none posted); any public AZD1446 rodent efficacy data before Mazurov 2012 (the Targacept 10-Ks filed 2009-03-13 and 2010-03-11 carry no AZD1446 preclinical efficacy statement; the Szeliga Society for Neuroscience abstract is October 2012). No further ADHD trial of either drug is registered; the AZD3480 Phase 2b the March 2010 10-K expected never appeared.",
+  "Earlier use of the acute nicotine challenge system (adhd-acute-nicotine-stop-signal): Levin 1996 (https://doi.org/10.1007/BF02246281) and Conners 1996 (PMID 8927677, abstract read): acute transdermal nicotine vs placebo in 17 adults with ADHD; 'Results indicate significant clinician-rated global improvement, self-rated vigor and concentration, and improved performance on chronometric measures of attention and timing accuracy.' It predates the ABT-418 trial (Dec 1999), so the efficacy opener of this system belongs at 1996 and is prospective. The models drafter listed these papers as patient results of a non-member drug, not as a model system, while treating Potter 2004, the same design, as one.",
+  "No track for adult monkeys on a delayed-recall task with distractors (Prendergast 1998, https://doi.org/10.1007/s002130050538, abstract read): ABT-418, ABT-089 and nicotine reduced distractibility, 'a target for the pharmacologic treatment of disorders associated with susceptibility to distraction'. Jucaite 2013 cites it among the grounds for α4β2 agonists in ADHD. Sibling drugs only (product_in_model false); public March 1998, before any α4β2 agonist patient result, so it would be the class's one prospective animal efficacy track (untested 1998, then same 2009 for ispronicline and contra 2010 for AZD1446 if paired as the other added tracks are).",
+  "Earlier public source for ispronicline-nonadhd-human-attention: Targacept S-1 filed 2004-05-14 (https://www.sec.gov/Archives/edgar/data/1124105/000119312504088910/ds1.htm) reports the multiple rising dose trial ('We observed a dose-dependent positive effect on attention at the end of the trial') and interim AAMI data at 50 mg (improvements in attention). It gives no plasma Cmax target, so the dose entry (dose 3) stays at 2007 while model_first_use_year would become 2004.",
+  "Ispronicline safety, patient side (the first check's owed entry): the 8-K press release of 11 May 2009 (https://www.sec.gov/Archives/edgar/data/1124105/000119312509106221/0001193125-09-106221-index.htm) already says 'AZD3480 was well tolerated in the study, and there were no serious adverse events.' The owed entry's year would be 2009, not 2010.",
+  "Noted, not re-verdicted (dose index 1, confirmed in the first check as untested/no_prediction): the Dunbar 2007 AAMI abstract (PMID 17329297) says the cognitive benefit 'was seen most strongly in a Cmax range that had been predicted from pre-clinical animal studies', which is a claim that the rodent work did state a human exposure target. The abstract does not name the animal source or the predicted range; the full text was not read."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy 1: does a positive trial of a non-member drug on the same target (ABT-418, 1999) turn a member drug's later model opener into `retro`, when the house rule says an untested opener stays untested and only member drugs score? The 2009 `same` is prospective either way.",
+  "Efficacy 4: is a retrodictive `contra` dated by the trial result (2010) or by the later model publication (2012)? The draft uses the trial year here and the model year on efficacy 5.",
+  "One model_id (normal-rodent-cognition-tasks) covers ispronicline's mouse object recognition and rat radial arm maze and AZD1446's four-task battery, and its model text lists visual signal detection, while ispronicline's own signal detection study (Rezvani 2012, dizocilpine-impaired) sits on a separate model_id. One system or two?",
+  "Efficacy 2: the registry (NCT00683462) and the sponsor's 10-K name CAARS-INV total symptoms as the single primary and Stop Signal Reaction Time as secondary; the paper calls both a priori primary. Both improved, so the status does not turn on it.",
+  "Models check, efficacy 6, 8, 16 (and efficacy 1 from the first check): the same question. ABT-418's positive adult ADHD trial (Dec 1999) precedes every added system except the acute nicotine challenge (1996). Under the member-or-not clause each opener is a retrodiction (`retro`); under the house rule an untested opener stays untested and only member drugs score. The later `same`/`contra` entries are prospective either way.",
+  "Models check, efficacy 12 and 14: if the acute nicotine challenge opens at 1996 (Levin/Conners, clinical and attention readouts) while its Stop Signal readout dates to 2004, is that one model_id with model_first_use_year 1996, or a second system? And do nicotine patch results in ADHD patients (1996) count as 'a patient result for the same target and action' that would itself make the 1999-and-later systems retrodictions?",
+  "Models check, efficacy 11 (also 9 and 15): a model dosed only with sibling drugs scores `contra` on the AZD1446 track because the class-level prediction failed for that member. The brief's retrodiction clause covers 'a failure of another drug it did not reproduce', but it also says a contra on one drug's track does not carry to another. Kept as drafted."
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/attention-deficit-hyperactivity-disorder-chrna4-chrnb2-agonists.json",
+  "findings": []
+ },
+ "adjudication": {
+  "by": "adjudicator",
+  "missing_resolved": [
+   "Ispronicline safety, patient side: not appended. Potter 2014 is closed access (PubMed abstract only; no copy in PMC, Europe PMC, OpenAlex or Semantic Scholar), so no verbatim safety sentence from the published trial could be read. The 8-K of 11 May 2009 was read and carries the sentence; the draft note now names it and the fiscal-2009 10-K, and the owed entry would be dated 2009.",
+   "SHRSP track: met. shrsp-juvenile-ymaze-alternation is efficacy 6 to 9.",
+   "Levin 1996 / Conners 1996: applied. Efficacy 12 and 14 open at 1996 on Levin 1996; model_first_use_year is 1996 on every entry of adhd-acute-nicotine-stop-signal; the engagement opener stays at 2004, the first use of the Stop Signal readout.",
+   "Monkey distractibility task (Prendergast 1998): appended as efficacy 18 to 21 (untested 1998 and same 2009 for ispronicline; untested 1998 and contra 2010 for AZD1446).",
+   "Targacept S-1 of 14 May 2004: read. Efficacy 16 dated 2004 and model_first_use_year 2004 on ispronicline-nonadhd-human-attention; dose 3 stays 2007, the S-1 gives no plasma target.",
+   "Dose 1: the Dunbar 2007 AAMI abstract bears it out; untested_reason changed from no_prediction to not_measured and the note rewritten. Not appended as same: the abstract names neither the animal studies nor the range they predicted, and the exposure it reports is in older adults without ADHD.",
+   "CINP 2012 abstract (AZD1446 PET): still not retrievable; engagement 3 adjudicated drop."
+  ],
+  "rule_questions": [
+   "Efficacy 1, 6, 8, 16: does a non-member α4β2 agonist's patient result (ABT-418, December 1999) make a later model opener a retrodiction (retro), as the brief's any-other-drug clause reads, or does an untested opener stay untested because only member drugs score? Kept untested.",
+   "Do the 1996 nicotine patch results in adults with ADHD count as a patient result for the same target and action? If so every system first public after January 1996 is a retrodiction, and the challenge itself is a patient result, not a model system.",
+   "adhd-acute-nicotine-stop-signal now covers the 1996 clinical and attention readouts and the 2004 Stop Signal readout under one model_id (as normal-rodent-cognition-tasks covers several tasks). One system or two?",
+   "normal-rodent-cognition-tasks lists visual signal detection while ispronicline's own signal detection study sits on rat-signal-detection-dizocilpine. Left as drafted.",
+   "Sibling-drug contra on AZD1446 tracks (efficacy 9, 11, 15 and the appended 21): kept as drafted.",
+   "CAARS-INV as sole primary (registry, 8-K) against the paper's two a priori primaries: both improved, status does not turn on it. Left as drafted.",
+   "Engagement 3 was dropped because no read source shows the animal occupancy model exists; a reviewer who holds that an unread congress title is enough would restore untested/unpublished.",
+   "Dose 1: is the sponsor's statement that the effective Cmax range in older adults 'had been predicted from pre-clinical animal studies' a stated match (same, 2007) on the rodent dose track?"
+  ]
+ },
+ "lint_after_adjudication": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/attention-deficit-hyperactivity-disorder-chrna4-chrnb2-agonists.json",
+  "findings": []
+ }
+}

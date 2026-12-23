@@ -247,19 +247,118 @@
    "adjudicated_status": "untested",
    "adjudication_note": "Rule 6: accepted, year 2018. ASCO 2018 abstract (read) reports bleeding 57%, contusion 29%, four grade 3/4 events. No ibrutinib arm, so untested with unsettled stands.",
    "adjudicated_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2016,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date; a track opens at its drug's first use in the model); CHECKER_BRIEF step 3 (year later than the earliest public date)",
+   "note": "Quote verbatim (Gomez 2023 full text). FDA review NDA 216059 titles a pirtobrutinib study REDX08608: same compound. ASH 2016 abstract (read) gives OCI-LY10 cell data and announces in vivo efficacy; xenograft numbers unseen there. SOHO 2018 text unopened.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: rule 6 does not say whether an abstract announcing in vivo efficacy without naming the xenograft or its result (ASH 2016) opens the track. REDX08608 is pirtobrutinib (FDA review). Drafter's 2018 kept; untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (PMC author manuscript). ASH 2020 abstract read: 60% of 15 evaluable Waldenstr\u00f6m patients; ASH 2019 abstract had CLL and MCL only, so 2020 holds. Retro under the target rule. Other-lymphoma xenograft pairing: rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2016,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date; a track opens at its drug's first use in the model); CHECKER_BRIEF step 3 (year later than the earliest public date)",
+   "note": "Quote verbatim. ASH 2016 abstract (read) reports REDX08608 equipotent on wild-type and C481S BTK in biochemical and cell assays; FDA review NDA 216059 ties REDX08608 to pirtobrutinib. Year and model_first_use_year 2016. C481S xenograft data in 2016 unseen.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 (earliest public date; track opens at the drug's first use): ASH 2016 abstract, read, reports REDX08608 equipotent on wild-type and C481S BTK; FDA review ties it to pirtobrutinib. Year and model_first_use_year set to 2016."
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF status table (untested: no admissible comparison of the model's prediction with patient results) and evidence rule 5 (not_measured); CHECKER_BRIEF step 3 (population that does not match the patients compared)",
+   "note": "Quote verbatim; 2020 holds (ASH 2020: 60% with prior BTKi). Waldenstr\u00f6m patients were not genotyped for BTK C481 nor split by resistance; prior exposure is not the model's readout. Untested, not_measured. If the proxy is accepted: same, not retro.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: may prior covalent BTK inhibitor exposure stand in for C481 genotype when Waldenström patients were not genotyped, and is agreement then same or retro? Rules do not decide; drafter's same kept. Year 2020 holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF status table (untested: no admissible comparison of the model's prediction with patient results) and evidence rule 5 (not_measured); CHECKER_BRIEF step 3 (population that does not match the patients compared)",
+   "note": "Quote verbatim in the PubMed abstract. Same proxy: prior exposure, not C481 genotype; no genotype result found. Untested, untested_reason not_measured. ASH 2022 abstract unopened; trade coverage of it gives 66.7% major response in 63 pretreated, so 2022 holds.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: same as efficacy 15: prior covalent exposure as proxy for BTK C481 genotype, and same versus retro. Rules do not decide; drafter's same kept, strengthens true. Year 2022 holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2021,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date; a track opens at its drug's first use in the model); CHECKER_BRIEF step 3 (year later than the earliest public date)",
+   "note": "Quote verbatim (abstract). The work was public at ASH 2021 (doi 10.1182/blood-2021-153856, read): BCWM.1 and TMD-8 cells expressing BTK Cys481Ser, primary Waldenstr\u00f6m cells. Year and model_first_use_year 2021; still after BRUIN (2020), so retro stands.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6 (earliest public date): ASH 2021 abstract, read, reports the BTK Cys481Ser cell work. Year and model_first_use_year set to 2021; still after BRUIN's Waldenström responses (2020), so retro stands under the retrodiction rule."
+  },
+  {
+   "cell": "efficacy",
+   "index": 18,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Owed entry appended by the adjudicator (missing item on Waldenström cell lines and primary cells). ASH 2021 abstract (doi 10.1182/blood-2021-153856) read through Crossref; patient quote verbatim in Mato 2021. Retro under the target rule. RULE QUESTION: tier of a congress abstract with a DOI.",
+   "checked_by": "adjudicator"
   }
  ],
  "missing": [
   "Orelabrutinib long-term follow-up of NCT04440059 (ASH 2023, doi 10.1182/blood-2023-181500, abstract read): PFS did not differ by MYD88/CXCR4 genotype (P=0.69; 30-month PFS 86.2%, 75%, 75%). A later patient result for both orelabrutinib patient-level tracks (wm-myd88-l265p-vs-wildtype-transduced-cells and wm-cxcr4-s338x-transduced-cells); owed as an appended entry or a patient_trials row. It does not change the primary-endpoint status of either track.",
-  "No further model system compared with Waldenström patients on acalabrutinib or orelabrutinib was found; the lymphoma xenografts and canine lymphoma in the FDA review are other diseases."
+  "No further model system compared with Waldenstr\u00f6m patients on acalabrutinib or orelabrutinib was found; the lymphoma xenografts and canine lymphoma in the FDA review are other diseases.",
+  "Pirtobrutinib, earlier public sources for tracks already drafted: ASH 2016 abstract on REDX08608 (doi 10.1182/blood.V128.22.4399.4399, read; the FDA review of NDA 216059 titles study LOXO-305-TOX-013 'REDX08608', so it is pirtobrutinib) and ASH 2021 abstract of the Munshi cell work (doi 10.1182/blood-2021-153856, read). Each belongs in the confidence_note of efficacy 12, 14 and 17.",
+  "Pirtobrutinib in Waldenstr\u00f6m cell lines and primary patient cells (ASH 2021 abstract, doi 10.1182/blood-2021-153856, read): selective killing of MYD88-mutated BCWM.1 and MWCL-1 cells and apoptosis of primary MYD88-mutated Waldenstr\u00f6m cells. A class-level efficacy result in the disease's own cells, first public after the BRUIN Waldenstr\u00f6m responses (2020), so a retrodiction; the draft's 2024 track covers only the BTK Cys481-mutant cells.",
+  "The models file (gaps) says a pirtobrutinib track was added on wm-cxcr4-s338x-transduced-cells (2013 untested, 2026 same), but the draft holds no pirtobrutinib entry on that model (efficacy 9 to 11 are orelabrutinib). Either the entries are owed or the models file is wrong."
  ],
- "lint_after_models": [],
+ "lint_after_models": [
+  "efficacy | entry 16: latest entry of its track is untested without untested_reason (raised by this check's proposed_status 'untested' on efficacy 16; the draft itself lints clean. If the correction is accepted the entry needs untested_reason 'not_measured'.)"
+ ],
  "overall": "accept_with_corrections",
  "rule_questions": [
   "Class-level cell model first public in 2012, after ibrutinib's patient responses: the draft scores the member drugs' later trials (2018, 2021) retro. DRAFTER_BRIEF also says a retrodiction's first prospective prediction afterwards is a fresh entry scored as usual, which would make them same. Confirmed as retro under the house rule; the rules do not say which governs.",
   "Does a congress abstract that states a result without a number (ASCO 2018: BTK occupancy 'consistent with previous acalabrutinib studies') set the year of an engagement entry, or does the year wait for the paper that gives the value?",
   "A congress abstract with a DOI (AACR 2020 CT132) is coded source_tier 1; the tier list names only peer-reviewed papers for tier 1.",
-  "Genotype subgroups: four MYD88 wild-type patients are enough for same on the orelabrutinib MYD88 track, while four CXCR4-mutant patients leave the CXCR4 track untested (unsettled). No rule sets a minimum subgroup size."
+  "Genotype subgroups: four MYD88 wild-type patients are enough for same on the orelabrutinib MYD88 track, while four CXCR4-mutant patients leave the CXCR4 track untested (unsettled). No rule sets a minimum subgroup size.",
+  "Pirtobrutinib, BTK C481S track (efficacy 15, 16): may prior covalent BTK inhibitor exposure stand in for the BTK C481 genotype a patient-level model predicts on, when the trial reported neither genotype nor resistance for this disease's patients? The same tile left CXCR4 unscored for acalabrutinib because genotype was not collected.",
+  "Same track, if the proxy is admitted: the C481S model (2016) came after ibrutinib's Waldenstr\u00f6m responses but before any patient result in covalent-resistant disease (first C481S responder on a non-covalent inhibitor: ASH 2019, CLL). The target rule read literally gives retro; the 'first prospective prediction afterwards' clause gives same.",
+  "Pirtobrutinib's DLBCL and mantle-cell xenografts are paired with Waldenstr\u00f6m patients (efficacy 12, 13), while acalabrutinib's OCI-LY10 and Jeko-1 xenografts were set aside in this tile as models of other lymphomas. One rule should cover both.",
+  "BRUIN's phase 2 primary endpoint (response rate) was analysed in CLL/SLL and mantle cell lymphoma (Palomba 2026 abstract); the Waldenstr\u00f6m cohort sits outside it. Is endpoint_role 'primary' right for efficacy 13, 15 and 16?"
  ],
  "not_read": [
   "fc.py returned HTTP 402 (Firecrawl credit) on every call; not retried. Sources were read through Europe PMC, PubMed, Crossref, OpenAlex, ClinicalTrials.gov, figshare and the FDA bundle.",
@@ -267,6 +366,7 @@
   "Owen 2020: PubMed abstract plus the authors' submitted manuscript (figshare 11527830); the published Lancet Haematology text and appendix were not read.",
   "Byrd 2016: PMC author manuscript main text only; supplementary Figure S3 (platelet and thrombus data) not opened.",
   "ASCO 2018 abstract 7501: text read from the OpenAlex index, not the publisher page.",
-  "Owen 2026 five-year follow-up and BRAWM: abstracts only."
+  "Owen 2026 five-year follow-up and BRAWM: abstracts only.",
+  "Models check, pirtobrutinib entries (efficacy 12 to 17): SOHO 2018 LOXO-305 abstract (publisher page blocked; Crossref, OpenAlex and Semantic Scholar hold no text) and ASH 2022 Waldenstr\u00f6m abstract (ashpublications.org returned 403; figures seen only in trade coverage). Palomba 2026 and Munshi 2024: abstracts only. The ASH 2016 poster with the REDX08608 in vivo data was not found. FDA review NDA 216059 was downloaded and grepped, not read through."
  ]
 }

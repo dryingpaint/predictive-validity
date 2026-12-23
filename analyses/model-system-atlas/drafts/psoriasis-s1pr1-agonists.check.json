@@ -1,0 +1,258 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/psoriasis-s1pr1-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bolli 2010 (PMID 20446681) resolves; quote verbatim in abstract. Opener untested is right; print May 2010."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Brossard 2013 quote verbatim in abstract; online Apr 2013 (PubMed entry 19 Apr), so 2013 holds. Retro basis checked: Budde 2002 reports fingolimod lymphopenia in people, before the 2010 rat data."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2014,
+   "rule": "Evidence rule 6: year is the earliest date the comparison was public, even when a later document is the quoted source",
+   "note": "Synopsis PDF read; quote verbatim; posted 29 Dec 2016. But Sugahara 2017 full text cites Vaclavkova 2014 for 56% and 65% lymphocyte falls in psoriasis patients, so the datum was public in 2014. Lancet text itself unread.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Evidence rule 6 (first public date): Sugahara 2017 full text re-read, cites Vaclavkova 2014 for 56% and 65% falls in psoriasis patients. Year set to 2014; quote stays the 2016 synopsis. Lancet full text unreadable."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bolli 2010 quote verbatim in abstract. model_filed left null although the FDA non-clinical review is in the bundle; no status effect."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Brossard 2013 quote verbatim in abstract; half-life 21.7-33.4 h. Once-daily regimen is a stated target. No earlier indexed human PK found; congress abstracts before 2010 not searchable."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Rey 2013 full text read (PMC3771878); quote verbatim; published 12 Sep 2013. FDA non-clinical review describes the guinea pig study, so model_filed true holds."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Brossard 2014 quote verbatim in abstract; epub 9 Jan 2014, after Rey. Its abstract says human part A elicited the up-titration; the psoriasis trial up-titrated from 2010. See rule question.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Retrodiction rule dates by first public date: model Sept 2013, first human up-titration result Dec 2013 (Reyes 2013 abstract, online 22 Dec), so prospective: same. Year moved 2014 to 2013 under evidence rule 6."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Owed entry appended by the adjudicator. Synopsis PDF read (posted 25 Aug 2016): 10 mg Day 1, 20 mg Day 8, 40 mg Day 15; Day 1 heart-rate change -13.2 and -13.5 bpm vs +1.7 on placebo; smaller after up-titration. Same with partial; Lancet full text unread.",
+   "checked_by": "adjudicator",
+   "adjudicated_status": "same",
+   "adjudication_note": "Dose rule: the stated regimen prediction held in direction for patients; partial agreement is same with source_calls_it partial. Dated by the register posting read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Piali 2011 quote verbatim in abstract; epub 23 Feb 2011. No delayed-type hypersensitivity or psoriasis model in the FDA non-clinical review text, so model_filed false holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lancet abstract quote verbatim. Dec 2012 release read in a reprint (bionity, 21 Dec 2012): PASI75 46% and 48% vs 13%. NCT01208090 has no posted results; EU synopsis posted 25 Aug 2016. Year 2012 holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "EU register page read: first published 16 Jul 2016; PASI75 primary; p=0.644, 0.073, 0.058. Quote is the flattened table text. NCT01987843 has no results or publication. Contra follows the primary-endpoint rule.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Efficacy rule: the registered primary endpoint (PASI75) decides, and no dose reached significance; a sibling-dosed model is in scope (product_in_model false). Contra on amiselimod's own track, low confidence; it does not carry to ponesimod."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Rey 2013 full text; quote verbatim. Opener untested with a forced reason, since the next entry is a retrodiction."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Earlier patient result confirmed: the Dec 2012 release reports transient heart-rate and AV effects in psoriasis patients. FDA Table 57 figures match (bradycardia 3.5%/4.5%/1.1%; AV block 2.9%/3.0%/1.1%)."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA non-clinical review text: quote verbatim; rat enhanced pause (bronchoconstriction) confirmed. No earlier public source for the animal lung findings found; not exhaustively searched."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA medical review quote verbatim; Table 57 dyspnoea 8.2% and 26.3% vs 1.1%. Dyspnoea public in the Dec 2012 release and the Lancet abstract, before the animal findings: retro holds."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sugahara full text (PMC5221453) read; quote verbatim; online 2016 (PubMed entry 8 Oct, PMC 17 Nov)."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (discussion). Kappos 2016 epub 16 Aug 2016 and register 16 Jul 2016 precede it: retro holds. Register: no bradycardia row; second-degree AV block only on placebo; 5% threshold stated."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Rey 2013 full text (PMC3771878, epub 12 Sep 2013): quote verbatim, given without a citation. FDA non-clinical review confirms rat (30-600 mg/kg) and dog (10-100 mg/kg) silence. No earlier public source found; Bolli 2010, Piali 2011 full texts unread.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim, one passage. Brossard 2013 on PubMed 19 Apr 2013, before Rey: retrodiction holds. FDA Table 57 rows re-read and match. Contra rests on rats and dogs being able to show bradycardia; the first check's species rule question stands.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: rats and dogs can show bradycardia (rats via S1P3, per Rey 2013), but perhaps not through S1P1. Does 'a harm the species could have shown' mean the phenotype or the drug's mechanism? Contra kept."
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sugahara full text (PMC5221453; PubMed 8 Oct 2016, epub 17 Nov 2016): quote verbatim. Atrium from one cardiac-surgery patient, n=4 myocytes, confirmed. Opener untested, forced reason, as on the monkey track.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote verbatim but for the t1/2 subscript. EU register re-read: posted 16 Jul 2016, no bradycardia row at the 5% threshold, second-degree AV block on placebo only. Kappos epub 16 Aug 2016. Retro with partial holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Owed entry appended by the adjudicator. Synopsis PDF read: second-degree AV block led to four Day 1 discontinuations on 10 mg; 12 Mobitz I cases on Day 1; PR over 200 ms in 19 of 259 vs none on placebo; heart rate -13 bpm.",
+   "checked_by": "adjudicator",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: the drug's own patient heart effects were public before the model (Dec 2012 vs Sept 2013) and the model reproduced the AV block: retro, partial, strengthens."
+  }
+ ],
+ "missing": [
+  "Safety, ponesimod, rat and dog cardiovascular studies: a stated comparison the draft declined to score. Rey 2013 full text (https://doi.org/10.1371/journal.pone.0074285): \"In rats and dogs, these cardiac effects upon oral administration of ponesimod were not observed. The ponesimod findings in humans were unexpected\". The remark is about ponesimod itself, not selective S1P1 modulators in general as the draft's judgement says. The FDA non-clinical review adds that no ECG effect was seen in the dog toxicity studies. Candidate contra track (2013), unless the adjudicator rules these species could not show the harm.",
+  "Dose and safety, guinea-pig-telemetry track, psoriasis patients: the 16-week trial's CSR synopsis on the EU register (2010-019283-36, posted 25 Aug 2016, https://www.clinicaltrialsregister.eu/ctr-search/rest/download/result/attachment/2010-019283-36/1/12887) was not read by the drafter. Patients started on 10 mg and were up-titrated to 20 mg (Day 8) and 40 mg (Day 15); first-dose heart-rate fall of about 13 bpm and second-degree AV block leading to four Day 1 discontinuations still occurred on 10 mg. This is the psoriasis-patient test of the up-titration regimen, which the draft's dose entry takes from healthy volunteers only."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose, guinea-pig-telemetry: the human up-titration study and the psoriasis trial (dosed from Sept 2010) ran before the guinea pig paper was public, and Brossard 2014 says the human part A findings prompted the up-titration. By public dates (model Sept 2013, human result Jan 2014) it is `same`. Does a model published after the human regimen was already in use, but before its result was public, count as prospective?",
+  "Engagement entry 3: the earliest psoriasis-patient lymphocyte datum is in the Lancet 2014 full text, known here only through Sugahara 2017's citation; the only quotable source is the 2016 register synopsis of a different, unpublished trial. Should the entry take the 2014 year without a verbatim quote from the 2014 paper?",
+  "Efficacy entry 3: amiselimod's trial named safety and tolerability as its main objective, had about 35 patients per arm and odds ratios of 4.6 and 4.9 (p=0.073, 0.058) on the PASI75 primary. The primary-endpoint rule gives `contra`; do the rules intend that for a trial not powered for efficacy, on a model dosed only with a sibling drug?",
+  "Safety, rat and dog silence on first-dose heart effects: Rey 2013 attributes it to species-dependent receptor control of heart rate. Is that a harm the species could not have shown (no track) or a contradicted silence (contra)?"
+ ],
+ "lint_after_models": {
+  "command": "lint.py analyses/model-system-atlas/drafts/psoriasis-s1pr1-agonists.json",
+  "findings": [],
+  "result": "0 findings"
+ },
+ "adjudication": {
+  "by": "adjudicator",
+  "missing": [
+   "Rat and dog cardiovascular studies: satisfied by the MODELS-stage track rat-dog-cardiovascular (safety 7 untested 2013, safety 8 contra 2013). Species question left as a RULE QUESTION on safety 8.",
+   "16-week trial synopsis (EU register 2010-019283-36): read; appended dose 5 (same, partial, 2016) and safety 11 (retro, partial, 2016) on the guinea-pig-telemetry tracks."
+  ],
+  "rule_questions": [
+   "Guinea pig dose entry: decided by public dates (model Sept 2013, first human up-titration result Dec 2013): prospective, same; year 2014 to 2013.",
+   "Engagement 3: decided by evidence rule 6: year 2014 on Sugahara 2017's citation of the Lancet paper; the quote stays the 2016 synopsis.",
+   "Efficacy 3: decided by the primary-endpoint rule: contra, low confidence.",
+   "RULE QUESTION left open on safety 8: phenotype or mechanism for 'a harm the species could have shown'."
+  ],
+  "unread": [
+   "Vaclavkova 2014 Lancet full text (paywalled; abstract read)",
+   "Actelion release of 18 Dec 2012"
+  ]
+ }
+}

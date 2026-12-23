@@ -326,6 +326,120 @@
    "checked_by": "CHECKER_BRIEF / dates",
    "rule": "DRAFTER_BRIEF retrodiction (dose/safety: same drug's earlier patient result); rule 6",
    "note": "6 Sept 2017 ICIEM release lists drug SAEs incl. alteration of consciousness and CSF pleocytosis; dog tolerability claim first public 2022 JPET, so retrodiction true; did not reproduce them, contra; year 2022."
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF rule 6 (track opening); retrodiction (engagement: any patient result on the target)",
+   "note": "PMID 21386820 abstract, quote verbatim; epub 8 Mar 2011, before any NAGLU-replacement patient result, so a prospective untested opener at 2011."
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF rule 6 (earliest public date); rule 2 (tier 5, trial_unreported)",
+   "note": "Slide title verbatim in the 6 Dec 2018 deck, ABT-002 section. First public earlier: 7 Feb 2018 release (recapped in 8-K ex99.1 of 11 May 2018) reports HS reductions in the first subject. Year 2018 stands; NCT03315182 has no results."
+  },
+  {
+   "cell": "engagement",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "House rule: consecutive entries of one status need strengthens",
+   "note": "16 Mar 2020 release, quote verbatim, n=8 in the next bullet. Same direction as the mouse, strengthens set. An Aug 2019 deck already charted CSF and urine HS; status unaffected."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF rule 6 (track opening)",
+   "note": "PMID 21386820 abstract, quote verbatim (behaviour, survival >18 months). Untested opener at 2011, prospective."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF efficacy (single-arm, primary endpoint); rule 5 untested_reason unsettled",
+   "note": "10-K of 31 Mar 2022: both quotes verbatim; development discontinued March 2022. Registry: co-primary 24-month developmental age, terminated, no results. No primary value public, so untested / unsettled is right."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF dose (stated tolerability margin); rule 6",
+   "note": "PMID 26684447 abstract, quote verbatim; 1E14 and 2E14 vg/kg, acute liver toxicity in 5/15 WT males at 2E14. Published Dec 2015, before the trial opened Oct 2017. Full text is open (PMC4733322), not read."
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF dose table (margin stated, dosed to target without that toxicity: same, margin_stated true)",
+   "note": "12 Feb 2021 release, quote verbatim. It gives no n or dose; cohort 3 at 1E14 comes from the registry arms and the 9 Nov 2020 release (11 dosed, 4 in cohort 3). Model predates patients, so not retro."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF safety (a no-toxicity statement is a prediction); rule 6",
+   "note": "PMID 24720466 abstract, quote verbatim; n=8 monkeys at 1E13 or 2E13 vg/kg, no CTL response. Epub 10 Apr 2014, so untested opener at 2014."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date (DRAFTER_BRIEF rule 6)",
+   "note": "Quote verbatim in the 16 Mar 2020 release; same/partial supported. But patient tolerability was first public on 7 Feb 2018 ('ABO-101 is well tolerated', first subject, 30 days; 8-K ex99.1 of 11 May 2018). Year 2018, as engagement 12.",
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6, first public date: 7 Feb 2018 release read (one child, 30 days). An n=8 release of 2020 cannot carry 2018, so the 2018 datum is appended as safety 9; this entry stays 2020 with strengthens."
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "rule": "DRAFTER_BRIEF rule 6 (first public date); RUNNER house rules (later result appended; model public 2014, so same not retro)",
+   "note": "Abeona release of 7 Feb 2018 read on the company investor site; quote verbatim. First patient, 2E13 vg/kg, no treatment-related AEs or SAEs through 30 days. Recap in 8-K ex99.1 of 11 May 2018 also read. same/partial at 2018."
   }
  ],
  "missing": [
@@ -343,5 +457,6 @@
   "Member 'lesinidase alfa' is assumed to be SBC-103 (Alexion/Synageva rhNAGLU). I did not confirm the INN mapping.",
   "Models check: efficacy 7-8 on naglu-ko-mouse-aav-intracerebral rest on rule question 1 (secondary efficacy). If admitted, does Deiva 2021's age-dependent outcome (youngest patient benefited; mice treated at 6 weeks) make the 2021 entry contra or untested (condition not tested)?",
   "Models check: dose 6 (mps3b-dog-icv-ta) proposed retro because Ellinwood 2022 states the 300 mg margin while citing Muschol 2021 patient CSF HS normalization; if the dog dosing ran pre-trial, does a margin first stated after patient results count as margin_stated (rule question 3) or only as retro?"
- ]
+ ],
+ "lint_after_models": []
 }

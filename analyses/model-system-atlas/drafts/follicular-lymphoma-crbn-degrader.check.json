@@ -1,0 +1,312 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/follicular-lymphoma-crbn-degrader.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2014,
+   "rule": "Evidence rule 6 (dating: earliest public date, congress abstract); house rule keeps src as the published paper",
+   "note": "Quote verbatim (abstract; full text read on PMC: two DLBCL patients' node biopsies). Model and patient Aiolos loss were both public at ASH 2014 (Hagner #3035, Ribrag #3500): year 2014; model_first_use_year 2012 (Gandhi ASH 2012).",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 (earliest public date): model and patient Aiolos loss were both public at ASH 2014 (abstracts read). Year set to 2014, src kept as Hagner 2015; model_first_use_year 2012 (Gandhi ASH 2012) on every entry of the system."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the Rasco 2018 abstract (paywalled). Peripheral B- and T-cell Aiolos loss was already public in Ribrag ASH 2014, so this only strengthens. model_first_use_year should read 2012."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Patient quote verbatim (Rasco abstract); model statement verbatim in Carrancio ASH 2021 (Crossref). Retro by date holds; the patient result is a member drug's. Lopez-Girona ICML June 2021 had no retrievable abstract; same year."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote matches the Michot ASH 2021 abstract except Crossref's entity for '>'. Same supported. Source is a congress abstract of a trial with no full paper: tier 1 versus tier 5 is a rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "rule": "Evidence rule 3 (no quote, status is untested); checker step 4 (the system the class relied on)",
+   "note": "Schafer quote verbatim, but the model abstract gives no iberdomide result, only that golcadomide degraded faster. Retro rests on an inference; untested unless Mo 2025 full text shows iberdomide data. Volunteer data were public at EULAR 2015.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 3: Carrancio 2021 gives no iberdomide result and Mo 2025 full text is not open. Untested, unpublished; draft entry changed to match. Iberdomide's own system (Schafer 2018) is appended as engagement 7 and 8."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6 (cell opens at model_first_use_year; earliest public date)",
+   "note": "Full text read: xenografts dosed 3 or 30 mg/kg, no human exposure, regimen or tolerability target stated, so untested holds. Opener belongs at 2012, when the lymphoma lines and xenografts were first public (Gandhi ASH 2012).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: opener moved to 2012, when the lymphoma lines and xenografts were first public (Gandhi ASH 2012, read). No human target is stated, so untested holds; a later entry closes the track."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Nastoupil 2022 full text (PMC9175947) once reference marks are dropped. Dose set from clinical data, so untested with no_prediction holds. model_first_use_year should read 2012."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Carrancio ASH 2021 abstract. It gives mouse mg/kg only; no human target or margin. Mo 2025 full text is not open and was not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6 (dating); retrodiction rule (model first public after a patient result on the same target)",
+   "note": "Witzig quote verbatim (abstract). Retro by date holds against a non-member sibling, as the brief allows. The model was public at ASH 2012 (xenograft models of human lymphoma), so the entry year is 2012, not 2015.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6 and the retrodiction rule: xenograft activity in lymphoma was public at ASH 2012 (read), after Witzig 2009. Year set to 2012; retro kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "rule": "Checker step 4 and 'What the model is': the model is the system the class relied on for that question; a different system gets its own model_id",
+   "note": "Full text read: expansion bars were 90% response in lenalidomide-naive (got 77%) and 30% in pretreated (got 25%); contra as poc_gate holds. But the trial cites avadomide plus obinutuzumab follicular models (Chiu ASH 2015), not the DLBCL monotherapy system.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: is an expansion-cohort response hypothesis (90% and 30%; observed 77% and 25%, full text read) a poc gate? Contra kept. Checker step 4: entry moved to the trial's rationale model (Chiu 2015), off the DLBCL track."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Leonard quote verbatim (abstract; AUGMENT is NCT01938001, results posted 2019-08-13, first reported ASH 2018). Xenograft quote verbatim in Carrancio 2021. Retro by date against a non-member sibling, as the brief allows."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Chavez ASH 2024 abstract. Registry primary outcomes for NCT03930953 are adverse events, DLT and MTD, so the single-arm response sets no status. Unsettled fits. Tier coding of the abstract is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Carrancio 2021. No iberdomide lymphoma-model result is public, so untested holds. Thieblemont ASH 2022 patient abstract could not be read (no abstract text in Crossref or Semantic Scholar)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim (Rasco abstract). NCT01421524 first posted 2011-08-23. Hagner full text and the ASH 2012-2014 abstracts make no tolerability statement, so no public animal prediction exists. Proxy-dated opener as the brief allows."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 6 (dating: congress abstract earlier than the paper); house rule keeps src as the published paper",
+   "note": "Quote verbatim in the Europe PMC abstract. Untested holds. Neutropenia in the follicular cohort was public at ASH 2018 (grade 3/4 in 58% of 38 follicular patients, 10.1182/blood-2018-99-110213), so the year is 2018.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: the follicular cohort's neutropenia (grade 3/4 in 58% of 38) was public at ASH 2018 (abstract read). Year set to 2018; src stays Michot 2020 under the house dating rule."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Michot ASH 2021 abstract; NCT03930953 first posted 2019-04-29. One model_id covers two drugs' separate toxicology programmes; acceptable only because nothing about either is public."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Chavez ASH 2024 abstract. Carrancio 2021 makes no tolerability statement. Mo 2025 full text was not readable, so a xenograft tolerability statement there cannot be excluded."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (full text, PMC8397660); 18 and 14 patients confirmed. Retro holds: built on avadomide patients' counts. Epub 2021-08-27, bioRxiv 2021-04-29. ACoP11 2020 abstract not retrievable, so 2020 unconfirmed. margin_stated true is doubtful for a post-hoc model.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "rule": "Checker step 3 (one system split across two model_ids) and 'What the model is' (model, model_kind and model_first_use_year describe the system)",
+   "note": "Quotes verbatim (Leonard abstract; Ribrag full text). Retro holds. Supplement: the xenograft is DOHH2 in SCID mice, rituximab 1 mg/kg weekly, avadomide dose unstated; Chiu ASH 2015 calls this system follicular. ASH 2016 and 2018 abstracts do not mention it.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: is the DOHH2 xenograft with an anti-CD20 antibody one system or one per partner? Kept separate from the obinutuzumab track (efficacy 2 and 8). Model renamed DOHH2, model_kind animal; first use stays 2022. Supplement not retrievable."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (full text). Primary endpoints safety and tolerability; registry primary outcome is Safety, so untested, unsettled holds. Follicular response was public at ASH 2018 (65% of 37, 10.1182/blood-2018-99-114409); the model side sets 2022. Model is DOHH2: see efficacy 6.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Safety: a model never run under the regimen, dose schedule or patient population the trial used made no prediction for it (untested); dose, Decision 16: count the harm once",
+   "note": "Quote verbatim (abstract). The model ran avadomide alone in virtual DLBCL patients, cycle 1 (13.5% grade 3 at 3 mg 5/7, verified); these patients had obinutuzumab and were mostly follicular. Untested, not_measured; the neutropenia is already scored in dose 4.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Safety rule: a model never run under the trial's regimen or population made no prediction for it; Decision 16 counts the harm once (dose 4). Untested, not_measured; draft status and retrodiction changed to match."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener for the avadomide DLBCL system at its first public year. Gandhi ASH 2012 (read via Crossref) has no Aiolos or Ikaros readout; quote is the Hagner 2015 abstract sentence the draft already uses.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Rasco quote as on engagement 3. Schafer 2018 full text read: whole blood treated at 1-100 nM lost Ikaros and Aiolos. Retro by date against avadomide patients (ASH 2014). EULAR 2015 abstract text not retrievable; 2015 rests on its title.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Schafer 2018 full text (Europe PMC) after a reference mark. In-vitro and volunteer Aiolos loss in one paper; first public EULAR 2015 by title only. Same, comparison stated.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chiu ASH 2015 read via Crossref (DOHH2 xenograft, DOHH2 and RL lines, synergy in follicular lymphoma). CALGB 50401 quote verbatim in the PubMed abstract (online 2015-08-24). Retro by date against non-member lenalidomide.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "STILL OWED after adjudication: iberdomide lymphoma patient results (Thieblemont ASH 2022, https://doi.org/10.1182/blood-2022-162559; NCT04464798 terminated, 'Business objectives have changed.', no results posted) are in no entry or patient_trials list. The abstract text could not be read: Crossref, Europe PMC, OpenAlex and Semantic Scholar carry none and the publisher page returns HTTP 403 to curl.",
+  "STILL OWED after adjudication: the EULAR 2015 abstract (https://doi.org/10.1136/annrheumdis-2015-eular.3498) that dates engagement 7 and 8 could not be read; its title names Aiolos and Ikaros degradation and healthy volunteers. If its text lacks the in-vitro data, engagement 7 moves to 2018.",
+  "STILL OWED after adjudication: the Ribrag 2022 supplement (Figure S1) was read by the checker only; the adjudicator could not retrieve it (Europe PMC supplementary-files download returned nothing, PMC blocks curl). The DOHH2 identity of the rituximab xenograft on efficacy 6 and 7 rests on the checker's reading."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Congress abstracts in a Blood supplement (DOI, no full paper of the trial) are coded tier 1 with trial_unreported false on engagement 4, efficacy 4, safety 3 and safety 4. The brief's tiers have no slot for a congress abstract; the house rule gives an unpublished trial a tier-5 src with trial_unreported true, which would then need a tier 1-3 model_src. Which coding applies?",
+  "Three retro entries (efficacy 1 and 3, engagement 3) are scored against a sibling's patient result; two of the siblings (lenalidomide) are not members. The brief's retrodiction rule allows any drug on the same target; the house rule says only member drugs score. Read here as compatible because each entry's drug is a member, but the rule should say so.",
+  "Efficacy 2: a missed prespecified response-rate threshold in the expansion of a safety-primary phase 1b is scored contra as poc_gate although 68% of patients responded (77% of lenalidomide-naive follicular patients against a 90% bar). Is a sample-size hypothesis in an expansion cohort the sponsor's proof-of-concept gate?",
+  "Efficacy 2: the trial's own rationale is a follicular combination model (Chiu 2015). Does the contra sit only on that track, or also on the DLBCL monotherapy track under the combination exception?",
+  "Safety: one model_id (sponsor-toxicology, model_first_use_year 2011) is shared by avadomide and golcadomide, whose unpublished toxicology programmes are separate studies. Should each drug's inferred toxicology be its own system?",
+  "Models check, efficacy 6 and 7: the rituximab xenograft is DOHH2 (Ribrag 2022 supplement), which the sponsor calls a DLBCL model in Ribrag 2022 and a follicular model in Chiu ASH 2015 (DOHH2 xenograft with obinutuzumab, same SCID strain; the missing track above). Is the DOHH2 xenograft with an anti-CD20 antibody one system (first use 2015, model_kind animal) with a track per partner, or two systems?",
+  "Models check, dose 4 and safety 5: a model fitted to the drug's own patient neutrophil counts reproduces neutropenia by construction. May the same harm earn retro in both dose and safety, and may safety pair it with a combination cohort in another lymphoma than the one simulated?",
+  "ADJUDICATOR, on the congress-abstract tier question: the house rule was applied. Engagement 4, efficacy 4, safety 3 and safety 4 (trial CC-99282-NHL-001, no full paper found) are now source_tier 5 with trial_unreported true. Model-side abstracts (Carrancio ASH 2021 as src of dose 3 and efficacy 5, and as model_src elsewhere; Chiu ASH 2015 as model_src) stay tier 1: they are not trials, and lint needs model_src_tier 1-3.",
+  "ADJUDICATOR: dose 4 keeps margin_stated true as drafted (its verdict was confirmed), but the model post-dates the trial and stated no margin beforehand; a human should rule whether it becomes null.",
+  "ADJUDICATOR: lint tracks by (model_id, drug, route), not by partner, so one DOHH2 system for both antibodies would read retro 2015, contra 2020, retro 2022 on one track and fail lint. Two systems were kept; ruling them one system needs a rule for partner-specific tracks."
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/follicular-lymphoma-crbn-degrader.json",
+  "findings": 0,
+  "output": "0 findings",
+  "findings_list": []
+ },
+ "missing_settled": [
+  "Item 1 (avadomide plus obinutuzumab follicular models, Chiu ASH 2015): appended as efficacy 8 (2015 retro, model_id dohh2-fl-xenograft-obinutuzumab); the 2020 contra (efficacy 2) was moved onto that track. Chiu abstract and Michot 2020 full text read.",
+  "Item 2 (earlier dates for the avadomide DLBCL system): applied. model_first_use_year 2012 on every entry of dlbcl-cell-lines-xenografts; engagement 1 dated 2014, dose 1 and efficacy 1 dated 2012; a 2012 untested engagement opener appended as engagement 6. All three ASH abstracts read via Crossref.",
+  "Item 3 (iberdomide's own engagement systems): Schafer 2018 full text read and appended as engagement 7 (2015 retro against avadomide patients) and engagement 8 (2015 same, healthy volunteers). Matyskiela 2017 (abstract read) reports cell-line degradation assays with no patient comparison and is named in the confidence note of engagement 7; it gets no track of its own.",
+  "Item 4 (avadomide plus rituximab lymphoma model cited by Nastoupil 2022): confirmed covered. Nastoupil's reference 21 for that sentence is Ribrag 2022, the source of the efficacy 6 and 7 track.",
+  "Item 5 (Abbiati 2021 QSP neutropenia model): settled. It is scored in dose 4 (retro); safety 5 is adjudicated untested, not_measured."
+ ],
+ "overall_after_adjudication": "accept_with_corrections",
+ "lint_after_adjudication": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/follicular-lymphoma-crbn-degrader.json",
+  "findings": 0,
+  "output": "0 findings"
+ }
+}

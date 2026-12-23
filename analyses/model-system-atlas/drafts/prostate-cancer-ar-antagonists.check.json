@@ -172,6 +172,61 @@
    "rule": "Evidence rule 6 (earliest public date; paired = later side); retrodiction rule",
    "note": "ASCO GU 2021 abstract 108 (JCO 39:6_suppl, print 2021-02-20) is this phase II, PSA50 41.9%; no earlier PubMed/Crossref report. Model side Zhou 2020 EJC epub 2020-05-24 earlier, so 2021. Post-dates enzalutamide CRPC results: retro.",
    "checked_by": "CHECKER_BRIEF / dates"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (track opens at its own drug's first use, untested)",
+   "note": "Myung 2013 JCI full text (PMC): quote verbatim; the PK figure is for the EPI-001 mixture, as the entry says. Online 2013-06-03. Opener untested, class level, ralaniten oral: correct.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Dose table: target never reached in humans (PK) is contra; evidence rule 6 (dating)",
+   "note": "Obst 2019 full text: quote verbatim; online 2019-09-26. Contra holds. ASCO 2017 abstract 5032 (doi:10.1200/jco.2017.35.15_suppl.5032) already said 'sub-therapeutic exposure in preclinical studies' at doses to 1280 mg, mid-escalation: human to rule on 2017 versus 2019.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6 (track opens at its own drug's first use, untested)",
+   "note": "Myung 2013 abstract and full text: quote verbatim; VCaP oral 200 mg/kg EPI-002 and LNCaP i.v. confirmed. Online 2013-06-03. Untested opener; no retrodiction flag on an untested entry.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Dose table (PK shortfall leaves efficacy untested); evidence rule 6; house dating rule",
+   "note": "Maurice-Dror 2021 abstract (PubMed, epub 2021-11-29): quote verbatim. ESSA 6-K of 2017-09-11 read: 28 patients, PSA declines 4-29% in five, development stopped. 2017 holds (ASCO abstract 5032, May 2017, is earlier in the same year). Untested, unsettled: supported.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Safety: a model never run at the exposure the trial used made no prediction for it; house rule on appending later results",
+   "note": "Myung 2013 full text: quote verbatim; mice scored on behaviour and weight only. Untested at 2013 holds. Patient side (2017 release: DLTs at 3600 mg, grade 3 AST/ALT) belongs in an appended 2017 entry; its status needs a human ruling.",
+   "checked_by": "CHECKER_BRIEF / models"
   }
  ],
  "missing": [
@@ -186,5 +241,6 @@
   "Rule 6 opener: when the model's first use (2010 dog study) became public only in the same document that carries the comparison (2018 FDA review), is an untested opener at model_first_use_year still required? The draft skipped it and lint did not flag it.",
   "Population mismatch for a member drug on its own model: if a castration-resistant (NHA-naive) xenograft is paired with a post-abiraterone phase 3 failure (proxalutamide), is the cell untested under 'conditions the model never tested', or contra?",
   "Patient-level parallel tracks (efficacy 6): when the model predicts a resistance mutation and the patient datum is an exploratory cfDNA finding in progressing patients (not a trial endpoint, no carrier vs non-carrier comparison), does it count as an admissible 'primary' efficacy comparison, or should it be untested?"
- ]
+ ],
+ "lint_after_models": "0 findings"
 }
