@@ -79,7 +79,7 @@
   "mechanism_key": "IL23A|binder_neutralizer",
   "mechanism": "anti-IL23A antibodies",
   "class_programs": 3,
-  "class_share": 0.083,
+  "class_share": 0.081,
   "modality_groups": [
    "antibody"
   ],
@@ -488,7 +488,7 @@
   "mechanism_key": "F8|replacement",
   "mechanism": "F8 replacement / gene therapy",
   "class_programs": 8,
-  "class_share": 0.533,
+  "class_share": 0.471,
   "modality_groups": [
    "gene therapy",
    "protein"
@@ -1102,7 +1102,7 @@
   "mechanism_key": "PARP1/2|inhibitor",
   "mechanism": "PARP1/2 inhibitors",
   "class_programs": 3,
-  "class_share": 0.075,
+  "class_share": 0.073,
   "modality_groups": [
    "small molecule"
   ],
@@ -1122,7 +1122,7 @@
   "mechanism_key": "ERBB2|binder_neutralizer",
   "mechanism": "anti-ERBB2 antibodies",
   "class_programs": 3,
-  "class_share": 0.075,
+  "class_share": 0.073,
   "modality_groups": [
    "antibody"
   ],
@@ -2064,7 +2064,7 @@
   "mechanism_key": "MS4A1|depleter",
   "mechanism": "MS4A1-directed depleters",
   "class_programs": 3,
-  "class_share": 0.375,
+  "class_share": 0.333,
   "modality_groups": [
    "antibody",
    "cell therapy"
@@ -2751,7 +2751,7 @@
   "mechanism_key": "CD19|depleter",
   "mechanism": "CD19-directed depleters",
   "class_programs": 3,
-  "class_share": 0.75,
+  "class_share": 0.6,
   "modality_groups": [
    "cell therapy"
   ],
@@ -2771,7 +2771,7 @@
   "mechanism_key": "BTK|inhibitor",
   "mechanism": "BTK inhibitors",
   "class_programs": 4,
-  "class_share": 0.267,
+  "class_share": 0.25,
   "modality_groups": [
    "small molecule"
   ],
@@ -2792,7 +2792,7 @@
   "mechanism_key": "CD19|depleter",
   "mechanism": "CD19-directed depleters",
   "class_programs": 3,
-  "class_share": 0.2,
+  "class_share": 0.188,
   "modality_groups": [
    "ADC",
    "cell therapy"
@@ -2813,7 +2813,7 @@
   "mechanism_key": "MS4A1|depleter",
   "mechanism": "MS4A1-directed depleters",
   "class_programs": 3,
-  "class_share": 0.333,
+  "class_share": 0.273,
   "modality_groups": [
    "antibody"
   ],
@@ -2943,7 +2943,7 @@
   "mechanism_key": "JAK2|inhibitor",
   "mechanism": "JAK2 inhibitors",
   "class_programs": 3,
-  "class_share": 0.143,
+  "class_share": 0.13,
   "modality_groups": [
    "small molecule"
   ],
@@ -3539,7 +3539,7 @@
   "mechanism_key": "MS4A1|depleter",
   "mechanism": "MS4A1-directed depleters",
   "class_programs": 3,
-  "class_share": 0.375,
+  "class_share": 0.333,
   "modality_groups": [
    "antibody"
   ],
@@ -4167,7 +4167,7 @@
   "mechanism_key": "MET|binder_neutralizer",
   "mechanism": "MET blockers",
   "class_programs": 3,
-  "class_share": 0.075,
+  "class_share": 0.073,
   "modality_groups": [
    "antibody",
    "small molecule"
@@ -4365,5 +4365,308 @@
   ],
   "furthest_phase": 2,
   "order": 236
+ },
+ {
+  "slug": "b-cell-non-hodgkin-lymphoma-cd19-directed-depleters",
+  "area": "oncology",
+  "disease": "B-cell non-Hodgkin lymphoma",
+  "mondo_id": "MONDO:0015759",
+  "mechanism_key": "CD19|depleter",
+  "mechanism": "CD19-directed depleters",
+  "class_programs": 3,
+  "class_share": 0.333,
+  "modality_groups": [
+   "antibody",
+   "cell therapy"
+  ],
+  "members": [
+   "TriCAR-T-CD19",
+   "autologous CD19-targeting CAR T cells",
+   "tafasitamab"
+  ],
+  "furthest_phase": 2,
+  "order": 237
+ },
+ {
+  "slug": "clear-cell-renal-carcinoma-vegfr-multikinase-inhibitors",
+  "area": "oncology",
+  "disease": "clear cell renal carcinoma",
+  "mondo_id": "MONDO:0005005",
+  "mechanism_key": "VEGFR multikinase|inhibitor",
+  "mechanism": "VEGFR multikinase inhibitors",
+  "class_programs": 3,
+  "class_share": 0.429,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "catequentinib",
+   "lenvatinib",
+   "regorafenib"
+  ],
+  "furthest_phase": null,
+  "order": 238
+ },
+ {
+  "slug": "crohn-disease-jak1-inhibitors",
+  "area": "autoimmune",
+  "disease": "Crohn disease",
+  "mondo_id": "MONDO:0005011",
+  "mechanism_key": "JAK1|inhibitor",
+  "mechanism": "JAK1 inhibitors",
+  "class_programs": 3,
+  "class_share": 0.081,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "filgotinib",
+   "ivarmacitinib",
+   "upadacitinib"
+  ],
+  "furthest_phase": 4,
+  "order": 239
+ },
+ {
+  "slug": "gastric-cancer-anti-pdcd1-antibodies",
+  "area": "oncology",
+  "disease": "gastric cancer",
+  "mondo_id": "MONDO:0001056",
+  "mechanism_key": "PDCD1|binder_neutralizer",
+  "mechanism": "anti-PDCD1 antibodies",
+  "class_programs": 3,
+  "class_share": 0.073,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "camrelizumab",
+   "tislelizumab",
+   "toripalimab"
+  ],
+  "furthest_phase": 4,
+  "order": 240
+ },
+ {
+  "slug": "hemophilia-a-anti-tfpi-antibodies",
+  "area": "hematology",
+  "disease": "hemophilia A",
+  "mondo_id": "MONDO:0010602",
+  "mechanism_key": "TFPI|binder_neutralizer",
+  "mechanism": "anti-TFPI antibodies",
+  "class_programs": 3,
+  "class_share": 0.176,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "befovacimab",
+   "concizumab",
+   "marstacimab"
+  ],
+  "furthest_phase": 4,
+  "order": 241
+ },
+ {
+  "slug": "hereditary-angioedema-klkb1-inhibitors",
+  "area": "allergy",
+  "disease": "hereditary angioedema",
+  "mondo_id": "MONDO:0019623",
+  "mechanism_key": "KLKB1|inhibitor",
+  "mechanism": "KLKB1 inhibitors",
+  "class_programs": 3,
+  "class_share": 0.75,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "avoralstat",
+   "berotralstat",
+   "sebetralstat"
+  ],
+  "furthest_phase": 4,
+  "order": 242
+ },
+ {
+  "slug": "mantle-cell-lymphoma-ms4a1-directed-depleters",
+  "area": "oncology",
+  "disease": "mantle cell lymphoma",
+  "mondo_id": "MONDO:0018876",
+  "mechanism_key": "MS4A1|depleter",
+  "mechanism": "MS4A1-directed depleters",
+  "class_programs": 3,
+  "class_share": 0.188,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "epcoritamab",
+   "imvotamab",
+   "ublituximab"
+  ],
+  "furthest_phase": 3,
+  "order": 243
+ },
+ {
+  "slug": "marginal-zone-lymphoma-btk-inhibitors",
+  "area": "oncology",
+  "disease": "marginal zone lymphoma",
+  "mondo_id": "MONDO:0017604",
+  "mechanism_key": "BTK|inhibitor",
+  "mechanism": "BTK inhibitors",
+  "class_programs": 3,
+  "class_share": 0.273,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "orelabrutinib",
+   "pirtobrutinib",
+   "zanubrutinib"
+  ],
+  "furthest_phase": 4,
+  "order": 244
+ },
+ {
+  "slug": "marginal-zone-lymphoma-pik3cd-inhibitors",
+  "area": "oncology",
+  "disease": "marginal zone lymphoma",
+  "mondo_id": "MONDO:0017604",
+  "mechanism_key": "PIK3CD|inhibitor",
+  "mechanism": "PIK3CD inhibitors",
+  "class_programs": 3,
+  "class_share": 0.273,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "idelalisib",
+   "parsaclisib",
+   "zandelisib"
+  ],
+  "furthest_phase": 3,
+  "order": 245
+ },
+ {
+  "slug": "mucopolysaccharidosis-type-3a-sgsh-replacement-gene-therapy",
+  "area": "metabolic",
+  "disease": "mucopolysaccharidosis type 3A",
+  "mondo_id": "MONDO:0009655",
+  "mechanism_key": "SGSH|replacement",
+  "mechanism": "SGSH replacement / gene therapy",
+  "class_programs": 3,
+  "class_share": 1.0,
+  "modality_groups": [
+   "gene therapy",
+   "protein"
+  ],
+  "members": [
+   "SAF-301",
+   "n-sulfoglucosamine sulfohydrolase",
+   "sobi-003"
+  ],
+  "furthest_phase": 2,
+  "order": 246
+ },
+ {
+  "slug": "nasopharyngeal-carcinoma-anti-pdcd1-antibodies",
+  "area": "oncology",
+  "disease": "nasopharyngeal carcinoma",
+  "mondo_id": "MONDO:0015459",
+  "mechanism_key": "PDCD1|binder_neutralizer",
+  "mechanism": "anti-PDCD1 antibodies",
+  "class_programs": 4,
+  "class_share": 0.4,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "camrelizumab",
+   "penpulimab",
+   "spartalizumab",
+   "toripalimab"
+  ],
+  "furthest_phase": 4,
+  "order": 248
+ },
+ {
+  "slug": "richter-transformation-btk-inhibitors",
+  "area": "oncology",
+  "disease": "Richter transformation",
+  "mondo_id": "MONDO:0002083",
+  "mechanism_key": "BTK|inhibitor",
+  "mechanism": "BTK inhibitors",
+  "class_programs": 3,
+  "class_share": 0.6,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "acalabrutinib",
+   "ibrutinib",
+   "nemtabrutinib"
+  ],
+  "furthest_phase": 2,
+  "order": 249
+ },
+ {
+  "slug": "urinary-bladder-cancer-anti-pdcd1-antibodies",
+  "area": "oncology",
+  "disease": "urinary bladder cancer",
+  "mondo_id": "MONDO:0001187",
+  "mechanism_key": "PDCD1|binder_neutralizer",
+  "mechanism": "anti-PDCD1 antibodies",
+  "class_programs": 3,
+  "class_share": 0.125,
+  "modality_groups": [
+   "antibody"
+  ],
+  "members": [
+   "cetrelimab",
+   "tislelizumab",
+   "toripalimab"
+  ],
+  "furthest_phase": 3,
+  "order": 250
+ },
+ {
+  "slug": "waldenstrom-macroglobulinemia-btk-inhibitors",
+  "area": "oncology",
+  "disease": "Waldenstrom macroglobulinemia",
+  "mondo_id": "MONDO:0100280",
+  "mechanism_key": "BTK|inhibitor",
+  "mechanism": "BTK inhibitors",
+  "class_programs": 3,
+  "class_share": 0.333,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "acalabrutinib",
+   "orelabrutinib",
+   "pirtobrutinib"
+  ],
+  "furthest_phase": 3,
+  "order": 251
+ },
+ {
+  "slug": "myelofibrosis-smo-antagonists",
+  "area": "oncology",
+  "disease": "myelofibrosis",
+  "mondo_id": "MONDO:0044903",
+  "mechanism_key": "SMO|antagonist",
+  "mechanism": "SMO antagonists",
+  "class_programs": 3,
+  "class_share": 0.13,
+  "modality_groups": [
+   "small molecule"
+  ],
+  "members": [
+   "glasdegib",
+   "patidegib",
+   "sonidegib"
+  ],
+  "furthest_phase": 2,
+  "order": 252
  }
 ]

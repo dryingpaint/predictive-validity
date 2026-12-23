@@ -70,13 +70,7 @@ def cohort() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     """Phase 2 entries in the window as lists.main() draws them, the diseases, and the programs frame."""
     snap = frame.snapshot()
     progs, trials = frame.programs(), frame.program_trials()
-    rows = section1.phase_rows(progs, trials, snap, window=lists.WINDOW)
-    ent = rows[(rows.phase == lists.PHASE) & ~rows.credited][
-        ["program_id", "moiety_id", "bio_area", "novel", "modality", "entry", "entry_year"]].copy()
-    ent["mondo_id"] = ent.program_id.map(progs.set_index("program_id").mondo_id)
-    ent = ent[ent.mondo_id.notna()]
-    ent["disease"] = ent.mondo_id.map(lambda m: lists.MERGE.get(m, m))
-    ent = ent[~ent.disease.isin(lists.DROP)]
+    ent = lists.entries(progs, trials, snap)
     named = pd.read_csv(os.path.join(HERE, "lists", "named_indications.csv"))
     return ent, named, progs
 
