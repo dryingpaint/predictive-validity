@@ -237,6 +237,149 @@
    "checked_by": "CHECKER_BRIEF / fields",
    "adjudicated_status": "retro",
    "adjudication_note": "Retrodiction rule: post-dating alone; Tian 2011 postdates VEGFR-TKI CRC patient results (vatalanib CONFIRM-1/2 2005-06), any drug counts for efficacy; single-arm Chen 2019 activity reproduced, so retro, not same."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 15374976 resolves to Bocci 2004; quote is the abstract's last sentence, verbatim. Opener, untested is right. [verdict carried from the absorbed tile colorectal-cancer-anti-kdr-vegfr-antibodies]"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 20048182, epub 2010-01-04; quote verbatim. Mouse rise up to 10x (Bocci abstract) vs 1.5-3.5x. Earlier congress abstracts of this phase 1 not checked (search budget exhausted). [verdict carried from the absorbed tile colorectal-cancer-anti-kdr-vegfr-antibodies]"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Bocci quote; opener for pegdinetanib on the surrogate-antibody marker. NCT00374179 start 2006-08 confirmed in the registry; proxy year stands. [verdict carried from the absorbed tile colorectal-cancer-anti-kdr-vegfr-antibodies]"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 21224368, epub 2011-01-11; quote verbatim. NCT00374179 has no posted results (registry checked). [verdict carried from the absorbed tile colorectal-cancer-anti-kdr-vegfr-antibodies]"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 10537299 (Prewett 1999, no DOI in PubMed); quote verbatim. The abstract states no trough target, as the draft says; opener only. [verdict carried from the absorbed tile colorectal-cancer-anti-kdr-vegfr-antibodies]"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Spratlin quote verbatim. FDA ClinPharm review confirms the 18 ug/mL xenograft target, ~95% (55/58) above it, geometric mean Cmin 50 ug/mL. The model is named only in the 2014 review, not the 2010 abstract. [verdict carried from the absorbed tile colorectal-cancer-anti-kdr-vegfr-antibodies]"
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 20190562 (Mamluk 2010); quote verbatim. Proxy year 2006 matches NCT00374179 start. [verdict carried from the absorbed tile colorectal-cancer-anti-kdr-vegfr-antibodies]"
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Tolcher quote verbatim. The preclinical concentration target is asserted by the trial authors; Mamluk's abstract gives doses, not concentrations. Full texts not read; see rule question 4. [verdict carried from the absorbed tile colorectal-cancer-anti-kdr-vegfr-antibodies]"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "FDA PharmR text: quote found across a line break; HCT-116 and GEO DC101 studies listed. PMID 11506500 is KM12L4 carcinomatosis (2001) and cites earlier DC101 colon work, so 2001 is a late proxy at most. [verdict carried from the absorbed tile colorectal-cancer-anti-kdr-vegfr-antibodies]"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2014,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, press release included",
+   "note": "Status same holds, year is late. Lilly announced RAISE met its OS primary on 2014-09-12; the single-arm first-line phase 2 (PMID 24674871, epub 2014-03-27) met its PFS design target. Then Moore 2016 turns the track contra (see missing). [verdict carried from the absorbed tile colorectal-cancer-anti-kdr-vegfr-antibodies]"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Mamluk quote verbatim. Registry: NCT00851045 completed, primary completion 2011-09, no results posted. No publication searched beyond PubMed; untested/unsettled stands. [verdict carried from the absorbed tile colorectal-cancer-anti-kdr-vegfr-antibodies]"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "FDA PharmR: glomerulonephritis sentence found across a line break; 'no ramucirumab-related changes in ECG measurements or in blood pressure in either study' confirmed. Proxy year 2005 not verifiable. [verdict carried from the absorbed tile colorectal-cancer-anti-kdr-vegfr-antibodies]"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2014,
+   "rule": "Evidence rule 6 (dating): year is the earliest public date, press release included",
+   "note": "Contra holds; quote verbatim in RAISE abstract. Colorectal hypertension was public in 2014: grade 3 16.7% in PMID 24674871 (epub 2014-03-27) and named in Lilly's 2014-09-12 RAISE release. Retrodiction flag: rule question 2. [verdict carried from the absorbed tile colorectal-cancer-anti-kdr-vegfr-antibodies]"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Mamluk quote verbatim. Tolcher phase 1 is mixed solid tumours and NCT00851045 is unreported, so untested/unsettled follows the mixed-cohort rule. [verdict carried from the absorbed tile colorectal-cancer-anti-kdr-vegfr-antibodies]"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Efficacy: a member drug combined with another active drug is scored on the trial's primary endpoint; a failed model stays failed on its track",
+   "note": "PMID 27733377 abstract: quote verbatim, primary PFS, HR 1.116, P=0.623, epub 2016-10-11; registry results 2019-08-06. FDA review holds the DC101 HT-29/HCT-116/GEO studies. contra, 2016, class, not retro. Earlier congress abstract not found (search exhausted). [verdict carried from the absorbed tile colorectal-cancer-anti-kdr-vegfr-antibodies]",
+   "checked_by": "CHECKER_BRIEF / models"
   }
  ],
  "missing": [
@@ -244,7 +387,11 @@
   "EMA Fotivda EPAR, EMA/CHMP/437168/2017 (22 Jun 2017, https://www.ema.europa.eu/en/documents/assessment-report/fotivda-epar-public-assessment-report_en.pdf): regulator-stated safety-pharmacology-to-clinic blood-pressure comparison (model side rats/monkeys; 48% hypertension AEs in study 301), the tier-2 record four years before the FDA 2021 review; also the 14-model nude-rat xenograft panel (Study PRT/02149.1) with LoVo colon carcinoma regression at 1 mg/kg, and phase I DCE-MRI/sVEGFR2 text. Should replace the FDA 2021 review as src for safety entry 2 and be cited on the tivozanib xenograft track.",
   "Rivoceranib (apatinib) CRC xenografts, model side for the member drug the draft left unmodelled: LoVo colon xenograft vessel-normalisation study, Acta Pharmacol Sin 2019, doi 10.1038/s41401-018-0058-y (PMID 29977004); and Onco Targets Ther 2020, doi 10.2147/OTT.S266549 (PMID 33154652), apatinib CRC xenograft via VEGFR2/beta-catenin. Both sit on the crc-xenograft-rodent track; patient side is single-arm only (Oncologist 2019 doi 10.1634/theoncologist.2019-0164; Clin Colorectal Cancer 2018 pilot doi 10.1016/j.clcc.2018.02.011), so the rivoceranib arm stays untested, but the model should be listed, not described as 'no CRC-specific preclinical model found'.",
   "Sun 2014 abstract states fruquintinib was tested in 'a panel of tumor xenograft and patient derive[d] xenograft models in mouse'. If any PDX was colorectal, PDX is a second system with no track. Full text could not be retrieved (Europe PMC fullTextXML HTTP 500; NCBI efetch returned abstract only); unverified.",
-  "Searched (Europe PMC, title/abstract) for patient-derived organoids or ex-vivo patient cells compared with response for fruquintinib/rivoceranib/tivozanib in CRC: none found. No randomized rivoceranib CRC trial found (only single-arm/pilot and meta-analyses); no press-release failure beyond BATON-CRC found. FRUQUITAS (TAS-102 +/- fruquintinib, phase III) is ongoing, design paper only."
+  "Searched (Europe PMC, title/abstract) for patient-derived organoids or ex-vivo patient cells compared with response for fruquintinib/rivoceranib/tivozanib in CRC: none found. No randomized rivoceranib CRC trial found (only single-arm/pilot and meta-analyses); no press-release failure beyond BATON-CRC found. FRUQUITAS (TAS-102 +/- fruquintinib, phase III) is ongoing, design paper only.",
+  "Efficacy, track dc101-colon-xenograft / ramucirumab: a 2016 `contra` entry is missing. Moore et al., Ann Oncol 2016;27:2216 (PMID 27733377, https://doi.org/10.1093/annonc/mdw412, epub 2016-10-11; NCT01111604, registry results 2019-08-06): randomized phase 2, mFOLFOX-6 with or without ramucirumab, second line after irinotecan, primary PFS 21.4 vs 18.4 weeks, stratified HR 1.116 (95% CI 0.713-1.745), P = 0.623. Quote: 'In this study population, combining ramucirumab or icrucumab with mFOLFOX-6 did not achieve the predetermined improvement in PFS.' combination_with mFOLFOX-6; endpoint_role primary. Under 'a failed model stays failed on its track' the cell's latest status becomes contra (2016) unless rule question 1 is decided the other way.",
+  "Efficacy patient_trials: NCT00862784 has a paper, Garcia-Carbonero et al., Oncologist 2014;19:350 (PMID 24674871, https://doi.org/10.1634/theoncologist.2014-0028, epub 2014-03-27): single-arm first-line ramucirumab + mFOLFOX-6, sample size set on median PFS 8 -> 11 months, observed 11.5 months (95% CI 8.6-13.1). Its doi is null in the draft; it is the earliest colorectal efficacy and hypertension record found.",
+  "RAISE topline press release: Eli Lilly, 2014-09-12, 'the RAISE trial ... met its primary endpoint of overall survival' (reprinted https://www.news-medical.net/news/20140915/Ramucirumab-Phase-III-study-meets-primary-endpoint-in-patients-with-metastatic-colorectal-cancer.aspx); it also lists hypertension among grade >=3 events more frequent on the ramucirumab arm.",
+  "No further model system compared with patients was found (PubMed only). Not checked, because WebSearch ran out and Europe PMC returned 503: congress abstracts that could date the phase 1 engagement/dose entries and the two phase 2 trials earlier, and any sponsor disclosure of the pegdinetanib colorectal phase 2 (NCT00851045)."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -254,6 +401,10 @@
   "Engagement across indications: the tivozanib DCE-MRI/sVEGFR2 readout comes from a phase I in advanced solid tumours, not CRC. Since healthy volunteers count for engagement, any dosed humans presumably count; confirm that engagement entries from other-indication patients need no imported_from.",
   "Quote attribution inside patient_trials: when the quoted sentence comes from an FDA review rather than the DOI listed, should the entry carry the review URL as its source? Status-neutral, but lint does not catch it.",
   "Tivozanib hypertension is now scored twice on tox-rodent-nonrodent: dose index 5 contra (monkey margin misplaced, Eskens 2011) and safety index 2 same (monkey BP rise predicted hypertension). Under 'count the harm once' the predicted-but-misplaced harm belongs in dose; should safety index 2 be withdrawn or kept as the direction-only call?",
-  "Cross-drug retrodiction for efficacy (fields pass): vatalanib (CONFIRM-1/2, 2005) and cediranib (HORIZON III, 2010) VEGFR TKI CRC results predate Tian 2011 and Nakamura 2006. Under the target-level rule these xenograft models are retrodictions, but the prior human data were negative while the models predicted activity; does that make efficacy 7/9 (and efficacy 2/4, prior checks treated as prospective) retrodictions, and is the status then contra or scored against the trial compared?"
+  "Cross-drug retrodiction for efficacy (fields pass): vatalanib (CONFIRM-1/2, 2005) and cediranib (HORIZON III, 2010) VEGFR TKI CRC results predate Tian 2011 and Nakamura 2006. Under the target-level rule these xenograft models are retrodictions, but the prior human data were negative while the models predicted activity; does that make efficacy 7/9 (and efficacy 2/4, prior checks treated as prospective) retrodictions, and is the status then contra or scored against the trial compared?",
+  "A randomized phase 2 of the same member drug missed its primary (NCT01111604, mFOLFOX-6 partner, after irinotecan, ~50 per arm) two years after the phase 3 (RAISE, FOLFIRI partner, after bevacizumab/oxaliplatin) met its primary. Does the later, smaller miss with a different partner and prior therapy turn the same drug-route track contra, or is it a different regimen the track's status should not follow?",
+  "Safety retrodiction: the monkey toxicology was run before first dosing in people but first became public (FDA review, 2014) after the same drug's patient hypertension was published (2010). Does 'built or run after' or 'first public after' decide `retrodiction` for dose and safety? The status is contra either way.",
+  "A single-arm trial whose sample size was set on a stated improvement (median PFS 8 -> 11 months) and which reached it (11.5): the brief covers only a single-arm trial with no success bar set in advance. Does this score `same` and date the efficacy cell (2014-03, before the phase 3 release)?",
+  "Dose: the trial authors state that plasma concentrations 'active in preclinical models' were reached, but the model paper states doses, not a concentration target. Is the trial authors' assertion a target 'the model system stated', or is the track untested (no_prediction) until the model-side number is seen?"
  ]
 }

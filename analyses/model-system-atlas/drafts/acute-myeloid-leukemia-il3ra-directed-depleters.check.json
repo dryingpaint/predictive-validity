@@ -410,6 +410,120 @@
    "rule": null,
    "note": "Reviewer comment found (line break mid-sentence). Monkey data public 2018, after the drug's own patient harms (Frankel 2008): retro, partial. AML alone: 0 of 36 grade 3+ creatinine. A retrodiction, so not `same`.",
    "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Kovtun 2018 (PMC page) carries the quote. ASH 2016 abstract 2832 read in full via Crossref: mouse MTD 8,000 mcg/kg, 'therapeutic index of 1000', so the margin and the 2016 year hold. Opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF dose table: stated effective exposure tolerated, patients dosed without that toxicity = same, margin_stated",
+   "note": "Daver 2024 full text and ASH 2018 abstract read: responses at 0.015-0.18 mg/kg with no DLT in 2018; later DLTs from 0.18 (4x chosen dose). Margin stated 2016, held in direction; partial. Mouse margin is payload-only (no CD123 binding).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "FDA review (bundle) carries the quote, in an applicant-written passage above Table 6. Margins are back-computed from human exposure at 0.045 mg/kg; no monkey-derived human dose. Opener, no_prediction. Earlier public monkey data: none found (Europe PMC, Crossref).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 23,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Kovtun 2018 carries the quote. ASH 2016 abstract 2832 read in full: 8/8 complete responses at 240 mcg/kg in EOL-1, survival gain in disseminated models; it cites an EHA June 2016 report, same year. Opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 24,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote in Kovtun 2018 discussion. Frankel 2008 abstract re-read (PMID 18297533): 1 CR and 1 PR in 40 AML patients, public before the 2016 mice, so retro under the target rule, as on the tile's other xenograft tracks.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 25,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF efficacy: single-arm trial with no success bar",
+   "note": "Daver 2024 and ASH 2018 quotes verbatim; 2018 holds (4 of 12 responded). Response was a secondary endpoint (primary: MTD, RP2D), so endpoint_role 'primary' mislabels it; status kept as the tile scores its other phase 1 trials. Rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Kovtun 2018 carries the quote. ASH 2016 abstract 768 read in full: normal progenitors affected only at 150-fold higher concentrations, 'in the absence of or with limited myelosuppression'. Opener, 2016.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_untested_reason": "unsettled",
+   "rule": "DRAFTER_BRIEF evidence rule 5: patients measured but result inconclusive = untested, unsettled; safety status needs a comparison that separates the harm",
+   "note": "Quote verbatim, but it says haematological events were as frequent as on other AML drugs and only 'probably' disease. Single arm; 3 of 4 first responders CRi; FDA 2026 lists grade 3-4 neutrophil falls. Inconclusive, as tagraxofusp cytopenias were here.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rules 3 and 5: the quote puts blood-count harms level with other AML drugs and only 'probably' disease; FDA says one arm cannot separate them. Inconclusive: untested, unsettled. Open rule question: can a single-arm trial score this."
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "FDA review (bundle), nonclinical executive summary (section 5.1), carries the quote. Opener at 2026. Europe PMC and Crossref searches found no earlier public report of the monkey toxicology; EHA 2016 abstract text not retrievable.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Quote in FDA section 5.1. Monkey data public 2026, after the drug's own AML patient harms (ASH 2018, Daver 2024): retro. Pool is 91 AML of 176-179. Review itself notes edema, so 'partial' may fit better than 'match'.",
+   "checked_by": "CHECKER_BRIEF / models"
   }
  ],
  "missing": [
@@ -433,6 +547,9 @@
   "A single-arm trial with an activity bar set in advance (activity-constrained design) that reports remissions but says the desired activity was not reached: same, or contra? And does an interim congress `same` then turn `contra` on the final report?",
   "Dose track = model x drug x route: is a monkey margin stated for every-other-day dosing scored against the same drug's human MTD on a daily-x5 schedule (12 ug/kg/day, fatal capillary leak at 16), i.e. contra with blocked_by toxicity, or is the schedule change 'no prediction'?",
   "For a `patient`-level efficacy prediction (a marker picks responders), which patient analysis is admissible: must it be pre-specified, and does a post hoc association inside a combination trial that enrolled only marker-positive patients count?",
-  "The member 'CD123 CAR-T cells' covers several products. May one product's patients score a model run with another product once the modelled product has its own patient data, and for safety (a claim about the drug) at all?"
+  "The member 'CD123 CAR-T cells' covers several products. May one product's patients score a model run with another product once the modelled product has its own patient data, and for safety (a claim about the drug) at all?",
+  "Phase 1/2 single-arm trial whose primary endpoints are tolerated and recommended dose, with response a secondary endpoint (NCT03386513, pivekimab sunirine): the single-arm rule scores 'its primary endpoint', which here is not an efficacy endpoint. Is response scored with endpoint_role 'primary' (as drafted, and as Frankel 2008 is on this tile), or does the entry need another role or stay untested?",
+  "Ex-vivo normal-marrow colony assay predicting 'reduced likelihood' of myelosuppression (IMGN632): can a single-arm AML trial, where cytopenias are attributed to drug or disease only by investigators, score it (same), or is the comparison unsettled as for tagraxofusp cytopenias on this tile?",
+  "Mouse tolerability margin for an ADC whose antibody does not bind the mouse target (payload-only tolerability, measured in non-tumour-bearing mice): does it count as a 'stated tolerability margin' for `same` with margin_stated, when patients tolerated the active dose but had dose-limiting harms at 4 times it against a 10- to 1,000-fold mouse margin?"
  ]
 }

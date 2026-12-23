@@ -1,0 +1,247 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/parkinson-disease-adora2a-blockers.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT00605553 v2 API: quote is the brief summary; first posted 2008-01-31, start 2008-04, no results. Opener only; 2008 is a proxy and the rodent papers stay unidentified."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract 21123574: clause verbatim, comparison stated by the source. PMC XML withheld by publisher, so the rodent papers and their dates (needed for same vs retro) were not seen.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Evidence rule 1 and the retrodiction rule: the source states the comparison, and it cites the rodent studies as prior work in the paper reporting the first patient readout, so they predate it. Same; papers unidentified, confidence medium."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Abstract 25082853, epub 2014-07-31; quote verbatim but for EC(50)/A(2A) subscripts. PubMed tozadenant/SYN115 list (33 records) has no human occupancy study; 2024 [11C]tozadenant paper is in vitro."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Same Barret 2014 abstract. Forecast of occupancy at doses already tested, no numeric target in abstract; no human occupancy found, so untested/not_measured holds. Full text not read."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract 37146707 (epub 2023-05-03): quote verbatim. NCT02939391 start 2016-09, first posted 2016-10-20. Proxy opener; the Phase 1 study 6356-001 (no NCT) was earlier but undated."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Both Ohno 2023 abstracts give mg/kg doses only, no human exposure, occupancy or margin; no_prediction holds at abstract level. Full texts paywalled."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hauser 2014 abstract (25008546): sentence verbatim. No tozadenant animal efficacy paper predates it in PubMed's tozadenant/SYN115 list. Opener at proxy year 2008."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2012,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating: earliest public date, press release included); checker item 3, year later than the earliest public date",
+   "note": "Quote verbatim in abstract; status holds. Phase 2b result was first public in Biotie's release of 2012-12-11 (primary endpoint met, 420 patients), not at the 2014 epub. Keep src, year 2012, name the release.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6 and house dating rule: year 2012 from Biotie's release of 2012-12-11 (read); src stays Hauser 2014, release named in confidence_note. Status untested (unpublished) unchanged; year applied to the draft."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Michel 2014 full text (PMC4267740): the 80-minute sentence is verbatim and the paper itself cites off-time reduction by A2A add-on. Retro, partial holds; year 2014 is the later side (2014-12-16). Hauser abstract-level."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Michel 2017 full text (PMC5576667): quote verbatim; drugs given without L-Dopa. No tozadenant monotherapy trial among the six registry records or PubMed, so untested/not_measured holds.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: the retrodiction rule scores against any drug's patient result; the members-only rule lets only member drugs score. Non-member monotherapy failures would make this retro. Drafter's untested (not_measured) kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ohno 2023 abstract quote verbatim; proxy opener at the 2016 Phase 2a start, model data unpublished until 2023."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Maeda 2023 abstract: conclusion verbatim, no p-value. BioCentury 2018-08-31 confirms the Lyon congress disclosure with the same numbers, so the 2023 marmoset paper is a retrodiction. Significance test not verified (full text 403)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kyowa Kirin release 2020-10-21 read: quote verbatim. MDS 2022 abstract 743 read: p=.006 and p=.049. No journal paper in PubMed (6 KW-6356 records), no registry results. Ohno adjunct abstract epub 2023-05-11."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry summary verbatim, but it only shows the drug reached patients. No public toxicology found (Europe PMC tozadenant + agranulocytosis/neutropenia/toxicology: reviews only). Opener stands as untested."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT03051607: quote verbatim, results posted 2019-05-03, agranulocytosis SAE 2/66. November 2017 disclosure confirmed from trade and foundation coverage, not the 8-K itself. No public nonclinical findings found; unpublished holds.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 3 and rule 5 (unpublished): 'unexpected' is the sponsor's word about the signal, not a quotable toxicology finding. No source states what the animals showed, so not contra; untested, unpublished."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Michel 2017 full text: sentence verbatim up to the figure reference. Marmosets had no L-Dopa; Hauser abstract gives dyskinesia 8/16/20%. Untested under the regimen rule; efficacy uses not_measured for the same gap."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ohno 2023 abstract: dyskinesia sentence verbatim. Proxy opener at 2016."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Maeda abstract: quote verbatim (opening of the sentence), no dyskinesia count. Release and MDS abstract 743 give no dyskinesia rates for the adjunct trial. Unsettled holds; Maeda full text not read."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Lee 2019 full text (PMC6479388, published 2019-04-02): quote and Table 7 verbatim (AUC 49.6 vs 35.0, 1.4-fold). Mancel abstract epub 2016-09-02 has the observed values, so retro. Whether a PK forecast with no target scores is the open rule question.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: does a model's human PK forecast with no exposure, occupancy or regimen target score under dose (retro), or is it untested (no_prediction) under the dose table's first row? Drafter's retro kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: appended from missing. Michel 2015 full text read; tozadenant alone, no L-Dopa, no member monotherapy trial, so untested (not_measured). Would be contra or partial if non-member monotherapy failures score.",
+   "note": "Michel 2015 full text (PMC4555651, published 2015-08-31): quote verbatim; tozadenant 30 mg/kg alone raised distance travelled (p<0.001) and turns (p<0.01) over vehicle. Same 6-OHDA rat system as efficacy 3; the 2014 retro entry is unchanged."
+  }
+ ],
+ "missing": [],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Is a model's human PK forecast (Lee 2019 PBPK, predicted vs observed profile at 240 mg) a dose prediction that scores, or does dose need a stated exposure, occupancy or regimen target to aim at?",
+  "Efficacy, tozadenant marmoset monotherapy (Michel 2017): the retrodiction rule scores against patient results 'from a member drug or any other drug', and non-member A2A antagonists failed as monotherapy before 2017. Does that make this entry retro, or does the members-only rule keep it untested?"
+ ],
+ "lint_after_models": [],
+ "missing_settled": [
+  {
+   "item": "Dose, tozadenant: Lee 2019 (Molecules 24:1295, PMID 30987056, doi 10.3390/molecules24071295) built a rat-based PBPK model and states its predicted human PK at 240 mg oral was 'similar to the observed clinical data'. A model compared with human data by its own source, with no track; it post-dates tozadenant's human PK (Mancel 2016, Xenobiotica, PMID 27489076), so it would be a retrodiction. Abstract-level read.",
+   "settled": "Not owed any more: added by the MODELS stage as dose index 4 (rat-pbpk-tozadenant-gastroplus, retro, 2019) and confirmed by its check. Not appended again."
+  },
+  {
+   "item": "Efficacy, tozadenant, 6-OHDA rat track: Michel 2015 (PLoS One 10:e0135949, PMID 26322641, published 2015-08-31) ran tozadenant alone and with radiprodil in the same unilateral 6-OHDA rat without L-Dopa; the draft does not cite it. Monotherapy, so no patient counterpart (untested), but it is a later result on that track. Abstract-level read.",
+   "settled": "Appended as efficacy index 8 (6ohda-rat-unilateral, tozadenant, untested / not_measured, 2015) after a full-text read; verdict confirmed by the adjudicator."
+  },
+  {
+   "item": "Efficacy, tozadenant, dating: Biotie press release of 2012-12-11 (reproduced at https://www.bionity.com/en/news/140903 and europawire.eu) is the first public report of the Phase 2b primary endpoint; the draft names no source earlier than the 2014 epub.",
+   "settled": "Read (bionity.com copy). Efficacy index 2 moved to 2012 and the release named in its confidence_note; efficacy index 3 names it too and keeps 2014, the later side (Michel 2014, 2014-12-16). No other entry's year depends on it."
+  },
+  {
+   "item": "Tozadenant Phase 2a clinical results: Black KJ et al., Neurology 74(9):A317, 2010 (AAN abstract, listed as a RESULT reference on NCT00605553) is the first patient clinical readout and the 'clinical data reported separately' in Black 2010; the draft has no entry or mention of it. Not read.",
+   "settled": "Confirmed as a RESULT reference on NCT00605553 (ClinicalTrials.gov v2 API). The abstract itself could not be read, so no entry is scored on it; it is named in the confidence_note of engagement index 2 and efficacy index 2."
+  }
+ ],
+ "rule_question_rulings": [
+  {
+   "question": "Is a model's human PK forecast (Lee 2019 PBPK, predicted vs observed profile at 240 mg) a dose prediction that scores, or does dose need a stated exposure, occupancy or regimen target to aim at?",
+   "ruling": "RULE QUESTION, open. The dose rules define a prediction as a stated exposure, occupancy or regimen target or a margin and do not say whether a PK forecast counts. Drafter's retro kept on dose index 4."
+  },
+  {
+   "question": "Safety, agranulocytosis: the sponsor's registry text calls the signal 'unexpected', which implies the toxicology was silent. Does that wording make an unpublished package scoreable as contra, or does it stay untested (unpublished) until a source states what the animals showed?",
+   "ruling": "Settled: untested (unpublished). Evidence rule 3 needs a quotable model result and rule 5 names unpublished toxicology as its own untested reason; the sponsor's 'unexpected' does not state what the animals showed."
+  },
+  {
+   "question": "Efficacy, tozadenant marmoset monotherapy (Michel 2017): the retrodiction rule scores against patient results 'from a member drug or any other drug', and non-member A2A antagonists failed as monotherapy before 2017. Does that make this entry retro, or does the members-only rule keep it untested?",
+   "ruling": "RULE QUESTION, open. The retrodiction rule ('a member drug or any other drug', 'a failure of another drug it did not reproduce') and the members-only rule point opposite ways. Drafter's untested kept on efficacy index 4; the same question applies to efficacy index 8."
+  },
+  {
+   "question": "Engagement, Black 2010: the entry is same on rodent work with other A2A antagonists whose papers and dates nobody has identified. Is an unreferenced 'as predicted by preclinical studies' enough to date the model before the patient readout?",
+   "ruling": "Settled: same. The paper that reports the first patient readout cites the rodent studies as existing work and states the comparison itself, so the model side was public before the patient side; the papers stay unidentified and confidence stays medium."
+  }
+ ]
+}

@@ -292,6 +292,69 @@
    "rule": "Retrodiction rule (safety: same drug's own earlier patient result); retro with partial when it reproduced part",
    "note": "Wang quote verbatim; it cites Kwak 2017 only. Do 2020 (PMC7187446): treatment-related CV events 10%/6% vs 1%, arterial events at 400 mg, untested statistically. Radotinib's own results precede 2023: retro; partial defensible, contra arguable. Kwak's CV table not read.",
    "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 18,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Ren 2013 PubMed abstract (PMID 23301703, epub 2013-01-28): quote verbatim, superscripts rendered in brackets. Full text closed (not in Europe PMC). Untested opener at 2013 holds; later result is entry 19.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 19,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction rule (efficacy: same target, any drug); single-arm rule; evidence rule 6 (dating)",
+   "note": "Jiang quote verbatim (PMC9389804). ASH 2020 abstract (2020-11-05): MCyR 31/41, MaHR 18/23, the phase 2 primaries; 2020 holds as for entry 17. ASH 2018 calls phase 1 MCyR its primary efficacy endpoint, not secondary: fix confidence_note.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 20,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Ren 2013 abstract; no mutant but T315I named there. Review PMC12894599 says Ren ran Ba/F3 cells with native and 15 mutant BCR-ABL1, so the track fits. model_first_use_year 2015 postdates this 2013 use.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 21,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction rule (efficacy: same target, any drug); retro with partial; evidence rule 6 (dating)",
+   "note": "Jiang quote verbatim (Discussion); Jabbour quote verbatim (abstract). ASH 2018 (2018-11-29): active with or without T315I, so 2018 holds. Retro, partial defensible; the weaker non-T315I responses were first public in 2022, ASH 2021 said unaffected by genotype.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Cheng 2021 full text (PMC8558359, published 2021-10-18): quote verbatim; HQP1351 1 uM gave vessel stenosis and cerebral thrombosis like ponatinib. Untested opener at 2021 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction rule (safety: same drug's own earlier patient result); House rule on retrodiction",
+   "note": "Jiang quote verbatim. ASH 2018, 2019, 2020 abstract texts name no cardiovascular event (nor ASH 2021); cardiovascular disease was excluded at entry. First public 2022, after the fish: same holds. TRAE table images unread (hypertension could sit in 2019's).",
+   "checked_by": "CHECKER_BRIEF / models"
   }
  ],
  "missing": [
@@ -311,6 +374,8 @@
   "Patient-level mutation track: when the screen flagged compound-mutant vulnerability but its headline claim was complete suppression at 40 nM, does later clinical compound-mutant escape at above-40 nM exposure score contra or same/partial?",
   "Can a short (median ~6 months, n=51) phase 1 with no arterial occlusive events score `same` for a vascular-safety prediction when the reference drug's events accrued over years (vamotinib safety 5)?",
   "Safety retrodiction (radotinib safety 7): the in-vitro result reproduces the 12-month trial data its source cites but not a later, numerically higher and statistically untested cardiovascular event rate public before the model (RERISE 48 months). Is that retro + partial, contra, or untested/unsettled?",
-  "Efficacy dating for a phase 1/2 single-arm trial (vodobatinib efficacy 17): major cytogenetic responses were public from the phase 1 part (ASH 2019) as a secondary endpoint; the phase 2 primary endpoint was first public in 2025. Does the entry date at the first public responses or at the primary endpoint?"
+  "Efficacy dating for a phase 1/2 single-arm trial (vodobatinib efficacy 17): major cytogenetic responses were public from the phase 1 part (ASH 2019) as a secondary endpoint; the phase 2 primary endpoint was first public in 2025. Does the entry date at the first public responses or at the primary endpoint?",
+  "Safety retrodiction (olverembatinib safety 9): the drug's patient safety summaries were public before the zebrafish study (ASH 2018 to 2020) but reported no cardiovascular events; those were first public in 2022. Does any earlier patient safety result of the same drug make the model a retrodiction, or only an earlier result on the harm it predicts? Kept same.",
+  "Efficacy dating (olverembatinib efficacy 19): the ASH 2018 phase 1 abstract names major cytogenetic response its primary efficacy endpoint and reports it, while the paper gives the phase 1 primary as the recommended dose; the pivotal phase 2 primaries were first public at ASH 2020. Kept 2020, as for efficacy 17."
  ]
 }

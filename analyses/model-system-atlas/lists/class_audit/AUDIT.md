@@ -237,6 +237,59 @@ SUNPG1622 and SUNPG1623 are tildrakizumab (`same_entity_as`). Pathogen and non-p
 written as free-text labels (`bacterial FabI`, `M. tuberculosis DprE1`, `influenza HA stem`), one label
 per target. A drug with several unrelated targets carries `selectivity = no target` and forms no mechanism.
 
+## 6. Blocking actions pooled, and a completeness check of the programs
+
+Two changes to how the register is drawn, then a redraw.
+
+**One mechanism per blocked target.** Within a disease, every drug that blocks a target counts toward one
+mechanism, whatever it is made of. An antibody that neutralises a receptor or its ligand and a small molecule
+that inhibits the same receptor are members of the same mechanism (`BLOCKING` in `class_audit.py`). Drugs that
+deplete the cells carrying a target, drugs that lower its expression, and agonists stay separate mechanisms.
+A tile that pooling absorbed is folded into the tile that absorbed it, and a drafted tile keeps its slug when
+its mechanism's name changes.
+
+**Programs the database does not link.** Every disease's programs were screened by two models for drugs that
+entered Phase 2 in the window and are missing from the register or sit in the wrong mechanism. 141 moieties
+were then checked against sources and added to or corrected in `reviews.csv`. A second pass asked which
+industry Phase 2 entrants of 2008 to 2019 each tracked mechanism lacks, and was repeated for the 13 diseases
+whose first reply was incomplete. A third pass put the same question for every disease, tracked or not, on the
+redrawn register: of 5,883 drugs named, 247 would have changed whether a mechanism has one, two or three
+programs, each was checked against the trial registry, and 13 met the cohort's rules. Forty-four entries in all
+were confirmed in the trial registry and are listed, with the registry number and start date, in `added_programs.csv`. These are
+programs whose trial the database does not link to the drug and disease. `lists.py` reads that file alongside
+the database's programs, so the register counts them without a change to the shared trial links. A Phase 2/3
+trial is a Phase 3 entry and does not qualify. Ovarian carcinoma is merged into ovarian cancer.
+
+**Result: 3,431 register rows; 219 tracked tiles in 101 diseases; a second tier of 255 two-program mechanisms.**
+Thirty-six mechanisms are new among the tracked tiles. Twenty-six had two programs before and ten are
+new to the atlas. Three tracked tiles left the set. Atopic eczema HRH4 antagonists and primary erythermalgia
+SCN9A blockers now have two programs, and the anti-RSV F protein antibodies are members of the pooled RSV F
+protein blockers. Fifty-five mechanisms across both tiers were compiled from nothing, and 38 existing tiles
+gained one or more member drugs, each searched for its model systems and patient results by the same passes
+as every other tile.
+
+A second run of the screen on the redrawn register proposed no mechanism that the rules above do not already
+settle: its candidates fell from 68 to 37, and those both models named are T-cell engagers filed under their
+tumour target, off-class tubulin binders, and antibiotic binding-site subclasses kept apart.
+
+Drugs the recall pass named whose trial has an industry collaborator but another lead sponsor, or is a trial across
+several tumour types, or follows a Phase 3 entry in the same disease, are not added. The database's own cohort
+definition excludes each of them (lead sponsor class, a trial attached as a basket, a Phase 2 entry only where no
+Phase 3 came first), and an added entry is held to the same definition. A Phase 3 by any sponsor that started
+before the Phase 2 cancels the entry. A trial the database counts under a neighbouring disease term is not
+counted again under the term the recall pass named, unless the trial registers both diseases.
+
+Four added entries rest on a reading of the trial's population. Serlopitant's trial registers pruritus and
+enrols only atopic dermatitis; linerixibat's registers intrahepatic cholestasis and enrols only primary biliary
+cholangitis. Bleselumab's and milvexian's register the procedure (kidney transplantation, knee arthroplasty)
+with the disease as the primary outcome, as the trials of drugs already in those tiles do.
+
+Small cell lung carcinoma anti-PDCD1 antibodies is a two-program mechanism (camrelizumab, toripalimab). Its draft
+no longer carries nivolumab's tracks, since nivolumab is not a member.
+
+The paper's figures do not read this redraw. They read the atlas as the manuscript reports it, held fixed
+under `paper_freeze/`.
+
 ## Not verified
 
 - 42 moieties (44 programs) have an undisclosed mechanism (e.g. AL-53817, BLI1100-x, SPARC codes) and are

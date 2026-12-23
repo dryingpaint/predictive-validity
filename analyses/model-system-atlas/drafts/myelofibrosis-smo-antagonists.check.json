@@ -1,0 +1,247 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/myelofibrosis-smo-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bhagwat ASH 2013 abstract read in full via Crossref (issued 2013-11-15); the abstract is the whole source. Quote verbatim; no drug effect on Gli reported, so untested opener holds. Tier 1 for an abstract is the drafter's flagged call."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gupta 2020 full text read (PMC7362360). Quote verbatim; whole-blood Gli1 change minimal and called inconclusive. NCT01787552 results posted 2020-04-15. Untested, no_prediction holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Olive 2009 full text read (PMC2998180, author manuscript). Quote verbatim. Opener for the patidegib track; untested holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended at adjudication from `missing`. Jimeno 2013 full text read (PMC3694426): quote verbatim, data not shown. ASCO 2011 abstract 3014 (read via OpenAlex) sets the year: 72% of patients with a PD effect in normal skin. Other-disease patients; low confidence."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2014,
+   "rule": "Evidence rule 6 / checker step 3: a year later than the earliest public date (congress abstract). Keep src as the paper and name the abstract in confidence_note.",
+   "note": "Sasaki 2015 quote verbatim (PMC4919663; epub 2015-02-17). ASCO 2014 abstract 7111 (read via OpenAlex, dated 2014-05-20) already gave GLI1 mRNA down in 2/8 and protein in 3/10. Year 2014; status stays contra.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Evidence rule 6 (first public date): ASCO 2014 abstract 7111, re-read, gives GLI1 mRNA down in 2/8 and protein in 3/10. Year 2014 applied; src stays Sasaki 2015, abstract named in confidence_note."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bhagwat abstract quote verbatim; mg/kg doses only, no human exposure target or margin. Untested, no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sasaki 2015 quote verbatim: dose taken from the solid-tumour phase 1 MTD, not from a model. Untested, no_prediction holds. Opener dated 2009 on a 2015 source; subjects 'patients' is odd on an opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bhagwat abstract quote verbatim. Untested opener holds. The abstract (Nov 2013) post-dates the IPI-926 myelofibrosis stop (Jun 2012); the combination claim is its first prospective prediction, as the drafter treats it."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gupta 2020 quote and patient_trials quote verbatim; abstract says no further development versus historical ruxolitinib. Registry 2020-04-15 confirmed. ASH 2015 abstract (read) gave 44.4% at week 24 read favourably: see rule question on a 2015 entry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sasaki quote verbatim; 18 Jun 2012 press release read on EDGAR. Bhagwat abstract states only allele burden unchanged with LDE225 alone; 'fibrosis' is Sasaki's paraphrase. At year 2013 this is a pairing (comparison_stated false)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Olive 2009: PMC manuscript reads 'co-administration ... by inhibiting the Hedgehog'; draft wording differs by two words (likely the journal abstract). Untested opener holds. Lung-fibrosis half of the model is unpublished, known from Sasaki only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sasaki quotes verbatim; Infinity press release of 18 Jun 2012 read on EDGAR and says the cohort missed the pre-specified expansion criteria. NCT01371617 has no results. Contra, 2012, src kept as the paper: per house rule."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "rule": "Checker step 3: efficacy scored on a secondary endpoint without endpoint_role poc_gate. Evidence rule 2: tier 1 is a peer-reviewed paper.",
+   "note": "Merchant 2025 preprint (PMC12083679) and Gerds 2019 (PMC8148985) read; quotes verbatim; spleen 343.5 vs 176.8 mg. Gerds primary endpoint was safety; the secondary SVR/TSS gated the randomised phase, so endpoint_role is poc_gate. Preprint is not tier 1: rule question.",
+   "adjudicated_status": "drop",
+   "adjudication_note": "Evidence rule 2: tier 1 is a peer-reviewed paper and no tier admits a preprint, so the only model source is inadmissible and the track is not scored. endpoint_role set to poc_gate (Gerds: safety primary)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA NDA 205266 pharmacology review text in the bundle: quote verbatim. Untested opener at a proxy year (trial start May 2013, confirmed on the registry)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gupta 2020 quote verbatim. ASH 2014 abstract (read via Crossref, 2014-12-06) reports the grade 3 and 4 CK dose-limiting toxicities; FDA review public in 2015. Retro under the house rule (model public after the drug's own patient result)."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "EMA report (Wayback PDF, 30 Apr 2020) read: quote verbatim. Untested opener at a proxy year holds. The tumour Gli1 fall became public in Apr 2011 (AACR abstract 4504); Munchhof 2012 full text (PMC4025788) has no mouse Gli1 data."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2014,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF retrodiction: a model result public before the patient result it is scored against is prospective; checker step 3: a prospective model marked retrodiction, and a year later than the earliest public date.",
+   "note": "Wagner abstract quote verbatim (epub 2014-11-11). AACR 2011 abstract 4504 (https://doi.org/10.1158/1538-7445.AM2011-4504, read) already showed reduced Gli1 in Ptch1+/-p53 medulloblastoma allografts on PF-04449913. Mouse skin Gli1 is public only in EMA 2020. See rule question.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Retrodiction rule: mouse tumour Gli1 fall public April 2011 (AACR 4504, re-read), before this drug's patient skin readout (Nov 2014), so prospective. Year 2014, model_src the abstract. Tumour vs skin: low confidence."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "EMA report read: quote verbatim. FDA nonclinical review (NDA 210656, Wayback) dates the dog cardiovascular study to Sep 2008 and says the 1-month rat and dog studies supported the first human dose. Untested, unpublished at the 2010 proxy holds."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "Evidence dating by first public date / checker step 3: a year later than the earliest public date.",
+   "note": "Gerds quote verbatim (PMC8148985); QT 3/21 and registry 2018-04-02 confirmed. FDA nonclinical review (210656Orig1s000PharmR.pdf, Wayback; package created 17 Dec 2018) reports alopecia, tremors/twitching, dog QT rise. Year 2018, model_src the FDA review; retro stays.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Evidence rule 6: FDA nonclinical review of NDA 210656 (Dec 2018, read) reports the alopecia, tremors and dog QT rise. Year 2018, model_src the review; patient safety public since 2011, so retro stays."
+  }
+ ],
+ "missing": [
+  "Engagement, patidegib, KPC/IPI-926 track: the IPI-926 first-in-human study (Jimeno 2013, https://doi.org/10.1158/1078-0432.CCR-12-3654, epub 2013-04-10, full text read PMC3694426) reports 'Normal skin biopsies in 48 of 65 patients (74%) showed a decrease in Gli-1 transcript level after 21 days of treatment with IPI-926 (data not shown)'. Solid-tumour patients, so population_group other_disease; if engagement admits them, a `same` entry (2013, low confidence, data not shown) sits between the 2009 opener and the 2014 contra. Latest status unchanged.",
+  "Efficacy, sonidegib, Bhagwat track: the ASH 2015 abstract (https://doi.org/10.1182/blood.V126.23.825.825, 2015-12-03, read) reported the week-24 primary endpoint (12/27, 44.4% with >=35% spleen volume reduction), cited the mouse model and concluded the combination 'may provide improved benefit over ruxolitinib monotherapy'. The draft carries it only in a confidence_note; whether it is owed as its own 2015 entry is a rule question.",
+  "Safety, glasdegib: no track. Gerds 2019 reports dysgeusia 61.9%, muscle spasms 57.1%, alopecia 38.1% in myelofibrosis patients; glasdegib animal toxicology (FDA NDA 210656 review, 2018) is not in the source bundle and was not read by me either.",
+  "No other member-drug model compared with myelofibrosis patients was found. Schneider 2017 (Cell Stem Cell, Gli1+ stromal cells) and Pritchard 2024 (Cell Rep, hematopoietic Smo deletion does not reduce fibrosis; abstract read) are genetic or GLI-inhibitor work with no member drug, so they open no track.",
+  "Engagement, glasdegib, mouse Gli1 track: the model result was public before the patient readout. AACR 2011 abstract 4504 (https://doi.org/10.1158/1538-7445.AM2011-4504, Apr 2011, read via Crossref): 'PF-04449913 treated medulloblastoma allografts had reduced levels of Gli1 gene expression and down regulation of genes linked to the Hh signaling pathway.' It should be the model_src of the comparison with Wagner 2015, and under the retrodiction rule a 2011 entry may be owed (see rule question). The solid-tumour phase 1 was also presented at EORTC-NCI-AACR 2012 (abstract 587, https://doi.org/10.1016/S0959-8049(12)72384-5; text not readable): if it gave the skin GLI1 fall, the comparison dates to 2012.",
+  "Safety, glasdegib, toxicology track: the FDA nonclinical review of NDA 210656 is readable on the Wayback Machine as a separate file (https://web.archive.org/web/20200325223936/https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210656Orig1s000PharmR.pdf; approval package page 'Date created: December 17, 2018'). It is the earlier public source for the animal findings ('Additional findings included alopecia and muscle tremors/twitching'; dog cardiovascular study 08SN238: dose-dependent increase in QT and QTc at 30 mg/kg). It contains no mouse medulloblastoma or skin Gli1 data. Glasdegib's own patient safety results were public from the ASH 2011 abstract (https://doi.org/10.1182/blood.V118.21.424.424: dysgeusia 16%, alopecia 6%; 6 myelofibrosis patients among 32), so the track is a retrodiction on either date."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy 6: a non-peer-reviewed preprint (Research Square, has DOI and PMID) is the only model source for the glasdegib retrodiction. No tier fits it. Is it admissible at tier 1/low confidence, or does the track drop until a journal version exists? (No journal version found on PubMed or Crossref as of this check.)",
+  "Efficacy 2: a single-arm combination trial whose week-24 primary endpoint was public and read favourably in 2015, then called a failure against historical ruxolitinib in 2020. Is a 2015 entry owed (and with what status), or does the track go straight from the 2013 opener to the 2020 contra?",
+  "Engagement: do patients of another disease (IPI-926 solid-tumour phase 1, skin Gli1) count for the engagement question the way healthy volunteers do?",
+  "Model id ipi926-nonmarrow-fibrosis-mice joins two systems (KPC pancreatic tumour mouse, published; lung-fibrosis mouse, unpublished and known only from the trial paper). Should the id cover only the published KPC mouse?",
+  "Efficacy 3: a retrodiction track for patidegib on a mouse dosed only with sonidegib, matching on allele burden rather than the trial's response endpoint. Scored retro/partial; could equally be left out.",
+  "Bhagwat ASH 2013 is a congress abstract with no full paper, entered as tier 1 on three cells.",
+  "Engagement 6 (glasdegib mouse Gli1): the mouse tumour Gli1 fall was first public in Apr 2011 (AACR abstract 4504), after vismodegib's patient skin GLI1 fall (LoRusso 2011, epub 2011-02-07, abstract read) and before glasdegib's own (Wagner, epub 2014-11-11). Read literally, the retrodiction rule gives a 2011 `retro` entry against the vismodegib result and then a fresh prospective `same` in 2014; the checker proposes `same`/2014 for the existing entry. Does the other-drug rule apply to an own-drug pharmacodynamic model, and is the 2011 entry owed? Also: the abstract shows Gli1 in tumour only; mouse skin Gli1 is public only in the EMA report (2020), while the patient readout is skin."
+ ],
+ "lint_after_models": [],
+ "adjudication": {
+  "checked_by": "adjudicator",
+  "reindexed": "Engagement 4 was appended at adjudication; the checker's engagement 4, 5 and 6 are now 5, 6 and 7. The checker's notes, `missing` and `rule_questions` use the old numbers.",
+  "missing_settled": [
+   "Engagement, patidegib, Jimeno 2013: owed and appended as engagement 4 (`same`, low confidence), dated 2011 by ASCO 2011 abstract 3014.",
+   "RULE QUESTION: Efficacy, sonidegib, ASH 2015 abstract (read): no 2015 entry appended. The single arm cannot show the benefit over ruxolitinib alone that the mouse predicted, and the stage-1 gate was not reported until 2020; whether the authors' favourable reading of 44.4% is a `same` in 2015 is not decided by the rules.",
+   "Safety, glasdegib: covered by safety 3 and 4; nothing further owed.",
+   "Engagement, glasdegib: AACR 2011 abstract 4504 is now the model_src of engagement 7. No 2011 entry appended (see rule_questions_settled).",
+   "Bhagwat mouse on a glasdegib track (models step, left to the adjudicator): not added. Glasdegib was never dosed in that mouse and its combination with ruxolitinib was not tested in patients."
+  ],
+  "rule_questions_settled": [
+   "Preprint (efficacy 6): not admissible under evidence rule 2; the track is dropped until a peer-reviewed version exists.",
+   "Other-disease patients for engagement: counted, coded other_disease, at low confidence. The engagement question asks about dosed humans and admits healthy volunteers; only efficacy and safety are limited to the tile's disease.",
+   "RULE QUESTION: vismodegib's patient skin GLI1 fall was public in May 2008 (ASCO 2008 abstract 3516, read), before both own-drug mouse Gli1 results (Olive 2009; AACR 2011). Read literally, the retrodiction rule would add a `retro` entry in 2009 (patidegib) and 2011 (glasdegib) scored against a non-member drug. None was appended, because only member drugs score; the later own-drug comparisons are scored as prospective.",
+   "RULE QUESTION: model id ipi926-nonmarrow-fibrosis-mice covers the published KPC mouse and an unpublished lung-fibrosis mouse that the trial paper names together as its rationale. Left as one id; no status depends on it.",
+   "Efficacy 3 (patidegib on the sonidegib-dosed mouse): stays `retro`/partial. A sibling-drug model is allowed (product_in_model false) and a retrodiction that reproduces part of the patient result is `retro` with partial.",
+   "RULE QUESTION: Bhagwat ASH 2013 is a congress abstract with no full paper, entered as tier 1 on three cells. Kept; the tiers name no slot for a congress abstract as a model source.",
+   "Efficacy 3 comparison_stated: stays true. Sasaki 2015 sets its own single-agent failure beside the mouse result. The note now follows the abstract (allele burden only).",
+   "Efficacy 4 quote: replaced with the PMC author-manuscript wording, verbatim."
+  ],
+  "not_read": [
+   "EORTC-NCI-AACR 2012 abstract 587 (no abstract text in Crossref or OpenAlex).",
+   "Wagner 2015, Gupta 2020 and Gerds 2019 full texts were not re-read (Europe PMC returned HTTP 500); the checker's reads stand.",
+   "Merchant 2025 preprint and the ASH 2011 glasdegib abstract were not re-read."
+  ]
+ }
+}

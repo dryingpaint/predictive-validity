@@ -12,6 +12,9 @@ Diseases: every disease with a Phase 2 entry, after the cleaning rules, applied 
   DROP    mapping errors and supportive-care conditions.
 A disease's rank is its place in its area by programs.
 
+Entries the database's trial links miss are added from lists/class_audit/added_programs.csv, each checked against
+the registry under the same definition.
+
 Writes lists/named_indications.csv and lists/provenance.json. Read-only. Each disease's tracked
 mechanisms (its tiles) are drawn by class_audit.py into lists/named_contexts.csv.
 """
@@ -52,6 +55,7 @@ MERGE = {
     "MONDO:0005344": "MONDO:0005366",  # hepatitis B virus infection -> chronic hepatitis B virus infection
     "MONDO:0005041": "MONDO:0005338",  # glaucoma -> open-angle glaucoma
     "MONDO:0005354": "MONDO:0005231",  # chronic hepatitis C virus infection -> hepatitis C virus infection
+    "MONDO:0005140": "MONDO:0008170",  # ovarian carcinoma -> ovarian cancer
 }
 # dropped outright (issue #76): a mapping error and supportive-care conditions
 DROP = {
@@ -67,16 +71,46 @@ def labels(mondo_ids: list[str]) -> dict[str, str]:
     return dict(zip(df.term_id, df.label)) if df is not None else {}
 
 
-def main() -> None:
-    os.makedirs(OUT, exist_ok=True)
-    snap = frame.snapshot()
-    progs, trials = frame.programs(), frame.program_trials()
+ADDED = os.path.join(OUT, "class_audit", "added_programs.csv")
+
+
+def entries(progs: pd.DataFrame, trials: pd.DataFrame, snap) -> pd.DataFrame:
+    """The atlas cohort: one row per program with a Phase 2 entry in the window, under its named disease, plus the
+    registry-verified entries of class_audit/added_programs.csv that the database's trial links do not give (a trial
+    linked to no program or to another disease term). An added entry takes the drug's program in the disease where
+    the database has one and a negative program_id where it has none."""
     rows = section1.phase_rows(progs, trials, snap, window=WINDOW)
-    ent = rows[(rows.phase == PHASE) & ~rows.credited][["program_id", "moiety_id", "bio_area", "novel", "modality", "entry_year"]].copy()
+    ent = rows[(rows.phase == PHASE) & ~rows.credited][
+        ["program_id", "moiety_id", "bio_area", "novel", "modality", "entry", "entry_year"]].copy()
     ent["mondo_id"] = ent.program_id.map(progs.set_index("program_id").mondo_id)
     ent = ent[ent.mondo_id.notna()]
     ent["disease"] = ent.mondo_id.map(lambda m: MERGE.get(m, m))
     ent = ent[~ent.disease.isin(DROP)]
+    add = pd.read_csv(ADDED)
+    own = progs.assign(disease=progs.mondo_id.map(lambda m: MERGE.get(m, m))).drop_duplicates(["moiety_id", "disease"]) \
+               .set_index(["moiety_id", "disease"])
+    area = ent.groupby("disease").bio_area.agg(lambda a: a.mode().iat[0])
+    modality = progs.drop_duplicates("moiety_id").set_index("moiety_id").modality
+    have = set(zip(ent.moiety_id, ent.disease))
+    extra = []
+    for i, r in enumerate(add.itertuples(), 1):
+        key = (r.moiety_id, r.mondo_id)
+        if key in have:
+            continue
+        start = pd.Timestamp(r.start_date)
+        approval = pd.to_datetime(r.first_fda_approval, errors="coerce")
+        extra.append({"program_id": int(own.at[key, "program_id"]) if key in own.index else -i, "moiety_id": r.moiety_id,
+                      "bio_area": own.at[key, "bio_area"] if key in own.index else area.get(r.mondo_id),
+                      "novel": bool(pd.isna(approval) or approval > start), "modality": modality.get(r.moiety_id),
+                      "entry": start.date(), "entry_year": start.year, "mondo_id": r.mondo_id, "disease": r.mondo_id})
+    return pd.concat([ent, pd.DataFrame(extra)], ignore_index=True) if extra else ent
+
+
+def main() -> None:
+    os.makedirs(OUT, exist_ok=True)
+    snap = frame.snapshot()
+    progs, trials = frame.programs(), frame.program_trials()
+    ent = entries(progs, trials, snap)
     name = labels(sorted(ent.disease.unique()))
 
     counts = ent.groupby(["bio_area", "disease"]).program_id.nunique().reset_index(name="n")

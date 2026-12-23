@@ -1,0 +1,391 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/hemophilia-a-anti-tfpi-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hilden 2012 (PMID 22563084, epub 2012-05-04) resolves; quote verbatim in abstract. Opener, untested at 2012."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Waters 2017 (epub 2017-06-08) resolves; quote verbatim in abstract. Paper sets spiked hemophilia plasma beside dosed healthy men; explorer1 (2015) reported D-dimer/F1+2, not thrombin generation, so prospective same holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Eichler 2018 explorer3 (epub 2018-09-30); quote verbatim in abstract. Strengthening same on peak thrombin in hemophilia A patients. An earlier congress report of explorer3 (2017) was not searched."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cardinal 2018 (epub 2018-07-20) quote verbatim in abstract. Rakhe ASH 2016 read in full via Crossref: PF-06741086 alone raised thrombin generation in hemophilia plasma. Retro correct: after concizumab human pharmacology (2015)."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Quote found in Mancuso 2022 full text (Europe PMC; hyphen characters differ). Chowdary ASH 2018 abstract (2018-11-29) reports improved TGA and ROTEM, so 2018 holds. Xu 2015 in-vitro sentence confirmed. Retro correct."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Agersø 2014 (epub 2014-02-22); quote verbatim in abstract. PK only, no PD readout: untested, no_prediction."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chowdary 2015 (epub 2015-04-06) quote verbatim; Lauritzen 2019 (epub 2019-02-20) monkey TAT/D-dimer sentence confirmed. Retro, 2019. The monkey markers come from the rFVIIa safety study that also opens cyno-toxicology."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Mancuso 2022 quote in full text; Gu 2017 (epub 2017-05-17) free-TFPI sentence verbatim in abstract; ASH 2018 abstract reports dose-dependent free TFPI effects. Retro under the target-level rule."
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cardinal 2018 quote verbatim; Parng 2018 (epub 2018-03-20) monkey-marker sentence verbatim in abstract. Retro correct."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hilden 2012 quote verbatim in abstract; no human exposure or regimen target stated. FDA review of BLA 761315 (rabbit ED50) was not opened by me."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Agersø 2014 quote verbatim; abstract states no exposure target. Untested, no_prediction holds."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Gu 2017 quote verbatim in abstract. ASH 2018 abstract confirms the multiple-dose regimen came from a PBPK/PD model built on the study's own human data. Untested holds."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Parng 2018 quote verbatim in abstract; the paper itself calls the comparison retrospective, so retro not same. Exposure metric and doses compared not read (paywalled).",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Settled: retro. Parng 2018 itself calls the comparison retrospective, so the model comparison was run after the human exposure was known (house rule: run after the patient result is retro, never same)."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review 761369 downloaded and read as text: 219X sentence verbatim (monkey study, 500 mg/kg/wk IV NOAEL). Margin first public 2024, after the drug's own patient results: retro. Review posting date not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Hilden 2012 quote verbatim in abstract. Opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shapiro 2019 quote and patient_trials quote verbatim in abstract. First public at ISTH, July 2019 (web search), so 2019 holds; no 2018 sponsor disclosure found. Registry dates 2021-05-10 and 2021-10-22 confirmed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chowdary 2024 (epub 2024-11-06) quote verbatim in abstract; hemophilia A is its own primary endpoint. ISTH 2023 OC 59.1 title confirmed in Crossref. Registry 2025-10-31 confirmed. explorer7 randomised arms are 27 of 52 hemophilia A (label), rightly unscored."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Xu ASH 2015 abstract read in full via Crossref (issued 2015-12-03); quote verbatim; ED50 18 mg/kg confirmed. Prospective opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mancuso 2022 full text: quote verbatim. Registry: terminated 'Due to thrombosis', results posted 2020-11-30. A BioWorld headline of 2020-02-10 reports the termination, so 2020 holds; registry history could not be read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Barakat ASH 2018 abstract read in full via Crossref (issued 2018-11-29); quote and 49%/78% verbatim. No earlier marstacimab mouse report found in Crossref or PubMed. Concizumab phase 2 was first public July 2019, so prospective opener holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mahlangu 2023: quote verbatim in abstract; full text confirms the pre-specified rule (ratio 0.3 or less, 80% CI upper bound below 1) and 23 of 26 hemophilia A. Registry results posted 2019-12-04. poc_gate reasonable."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "rule": "Efficacy: patients of the context's disease only; a mixed trial counts when the context's patients are at least 80% of the trial population.",
+   "note": "Quote verbatim in Matino 2025 full text; ASH 2023 abstract (doi:10.1182/blood-2023-181263) confirms 2023. Hemophilia A is 78.9%, under the 80% bar; needs a hemophilia A subgroup source (FDA review 761369 Figure 8, not read) or moves to patient_trials.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Efficacy rule (context's patients only): FDA review 761369 Figure 8 gives hemophilia A alone, ABR ratio 0.089 (0.062-0.130), n=26. Scored on that subgroup; same, strengthens. Year 2023 confirmed by ASH abstract."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lauritzen 2019 quote verbatim in abstract. Opener, untested at 2019."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Chowdary 2024 quote verbatim in abstract. Novo Nordisk announced the pause on 2020-03-16 (web search, company news page not opened), so 2020 holds. Contra defensible: normal monkeys carry full FVIII. FDA review Table 51 not opened.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Settled: contra. A stated 'no thrombi' is a scored safety prediction; normal monkeys carry full FVIII and were at high steady-state exposure, so the regimen rule (untested) does not apply."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2023,
+   "rule": "Dating: year is the earliest public date. Dose and safety: a model result first public after the same drug's own patient result is a retrodiction; retro when it reproduced them (source_calls_it partial), never marked prospective.",
+   "note": "Label quotes verbatim. Monkey thrombi were public earlier: Health Canada Alhemo monograph (revised 2023-07-26) gives them at 310-fold or more, 'consistent with' the patient events. First public after the 2020 events: a retrodiction that reproduced the harm.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: retrodiction showed thrombi only at 310-fold; retro (reproduced) or contra (margin misplaced), and may retro follow a contra without patient_signal_reversed? Year 2023, retrodiction true and Health Canada source accepted (dating rule 6)."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Mancuso 2022 quote verbatim. Its introduction names the preclinical basis as in-vitro plasma and the Gu 2017 monkey PK/PD study, not toxicology; Gu's abstract makes no safety statement. Contra with retrodiction stands; model_id is arguably cyno-pkpd.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: post-hoc 'favourable preclinical safety' statement with toxicology unpublished: failed retrodiction (contra) or untested/unpublished? Drafter's contra kept. model_id moved to cyno-pkpd: Mancuso cites the Gu 2017 monkey PK/PD study."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review 761369 read as text: patient quote, microscopic-emboli sentence and the related healthy-volunteer pulmonary embolism all confirmed. Retro, partial. The note pools rat toxicology under a monkey model_id."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Eichler 2019 full text (PMC7379180, online 2018-11-08): quote verbatim; typical troughs 140, 250, 440 ng/mL confirmed. Opener, untested at 2018. Andersen 2018 congress abstract not read; same year.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Settled: one model_id for both sponsors' human PK/PD models, as the tile's other ids name a kind of system; tracks are per drug, so no status depends on it."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Shapiro 2019 full text read (PMC page): quote verbatim; Table 3 means 195, 374, 2641 ng/mL (0.15, 0.20, 0.25 mg/kg; minima below 100). Target reached, prospective: same holds. Paper cites the model (ref 21), contrary to the judgement text."
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Chowdary ASH 2018 abstract read in full (Crossref, issued 2018-11-29): quote verbatim; model built on single-dose data set the 150 mg weekly cohort (n=4, 3 HA). Retro kept as the draft scores dose 4; see rule question.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: model run before the multiple-dose cohort, but prediction and result first public in one abstract; the rules name only a model run or public AFTER the patient result. Drafter's retro kept."
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "FDA review 761369 downloaded, read as text: NOAEL sentence verbatim (6-month rat, 1000 mg/kg/week IV, about 200X). No earlier rat toxicology found in PubMed, so first public 2024, after patient results: retro. Posting date not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Maroney 2012 (PMID 22355108, epub 2012-02-21): quote verbatim in abstract. Target knockout tied to no drug, so drug 'class' is what DRAFTER_BRIEF allows. Public before any anti-TFPI patient bleeding result: prospective opener.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Settled: drug 'class' stands. DRAFTER_BRIEF allows it for a target knockout tied to no drug, and lint accepts it; the member-drug rule governs whose patient results score."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Shapiro 2019 full text: quote verbatim. explorer5 had a prespecified bar (95% CI of ABR below 12; observed upper bound 10.7), met, so same holds; the confidence note says no bar was read. Year 2019 as efficacy 2.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Settled: same. A patient result may score on each model system's track; explorer5 met its prespecified bar (upper 95% CI of ABR below 12; observed 10.7)."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Lauritzen 2019 (PMID 30614620, epub 2019-02-20, in PubMed 2019-01-08): quote verbatim in abstract. Only rFVIIa tested, before the 2020 events on concomitant FVIII. Untested opener holds."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Kjalke 2021 full text (PMC8360123; received 2020-12-09, online April 2021): patient quote verbatim in introduction; 'mainly additive' model sentence confirmed. After the March 2020 pause: retro, partial. A 2020 congress showing was not searched."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "FDA review 761369 read as text: patient quote verbatim; rat emboli sentence confirmed. The preceding sentences report a related pulmonary embolism in a healthy participant, which the entry does not mention. Retro, partial holds."
+  }
+ ],
+ "missing": [
+  "Earlier regulator source for the concizumab monkey thrombi: Health Canada Alhemo product monograph, section 16 (initial authorization 2023-03-10, revised 2023-07-26; https://pdf.hres.ca/dpd_pm/00071786.PDF): thrombi in lung, heart and other organs at 1 mg/kg/day or more, 52-week NOAEL 0.5 mg/kg/day (85-fold), 'consistent with the risk of thromboembolic events reported in patients'. Read as text. It dates safety 3 to 2023.",
+  "No safety track for the ex-vivo spiking system on concomitant factor or bypassing-agent use. Lauritzen 2019 (doi:10.1111/jth.14380, abstract) reports concizumab plus rFVIIa in human blood 'had more pronounced procoagulant effects under hemophilic conditions than the sum of individual responses', public before the 2020 thromboembolic events in patients on concomitant factor; Kjalke 2021 (PMID 33819375, J Thromb Haemost, title only) repeats it with rFVIIa, aPCC, rFVIII and rFIX after the pause, and the Alhemo label (sections 7 and 12.2) carries the additive-to-synergistic thrombin peak finding into dosing guidance.",
+  "In-silico PK/PD models built on human data have no dose track: Eichler 2019 (doi:10.1111/hae.13627, online 2018-11-08, title only) modelled concizumab phase 1/1b data to set the phase 2 exposure target, and Shapiro 2019 reports PK/PD 'as expected'; the befovacimab PBPK/PD model (Chowdary ASH 2018 abstract: multiple-dose PK and PD 'were as predicted by the model'); Yuan 2019 systems PK/PD model for concizumab (doi:10.1016/j.ejps.2019.105032, title only).",
+  "Later rabbit study on the concizumab efficacy track: Lauritzen 2019, Haemophilia (doi:10.1111/hae.13861, online 2019-10-14, title only), public after the phase 2 result of July 2019, so a retrodiction on rabbit-induced-hemophilia-cuticle-bleed that the draft does not enter. Lauritzen 2019 JTH also reports the rabbit with concizumab plus rFVIIa (no additive effect on blood loss).",
+  "Marstacimab models in the FDA review of BLA 761369 with no track of their own: hemophilia B mouse bleeding model (blood loss reduced 76% in hemophilia A and 65% in hemophilia B mice) and the 6-month rat toxicology (minimal lung emboli), which safety 5 folds into the monkey model_id.",
+  "Hemophilia A subgroup of BASIS: FDA review 761369 Figure 8 (primary endpoint by hemophilia type, on-demand cohort) and Male 2026 (doi:10.1055/s-0045-1814575), neither read; either would let efficacy 8 score on hemophilia A patients alone."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Safety 3: chronic monkey toxicology first public (2023) after the drug's own patient thromboembolism (2020) showed the harm, but only at 308-fold or more of human exposure. Is that a retro (harm reproduced, source_calls_it partial) or a contra (margin misplaced), and may a retro entry follow a prospective contra on the same track without patient_signal_reversed?",
+  "Safety 4: a sponsor paper says after the trial that preclinical safety was favourable, citing a monkey PK/PD study whose own publication makes no safety statement and with the toxicology unpublished. Is that a failed retrodiction (contra) or untested with untested_reason unpublished?",
+  "Efficacy 8: does the 80% bar written for biomarker contexts apply to a mixed hemophilia A and B trial at 78.9% hemophilia A when the entry only strengthens an existing same?",
+  "Safety 2: the monkey study gave concizumab with rFVIIa to normal animals; the hemophilia A patients with events had concomitant FVIII. Does the 'never run under the regimen the trial used' rule make this untested rather than contra?",
+  "Dose 4: prediction and observed human exposure first public in the same paper, compared retrospectively by the authors. Confirmed as retro under the house rule; flagged because the dose rule names only an earlier public patient result.",
+  "Dose 8: the befovacimab PBPK/PD model was run before the multiple-dose cohort, but prediction and result were first public in the same abstract. Confirmed as retro on the precedent of dose 4; the house rule names only a model run or made public AFTER the patient result, under which it would be same.",
+  "Efficacy 9-10: drug is 'class' for a target knockout, which DRAFTER_BRIEF allows ('class' only for a system tied to no drug); the house rule says only member drugs score under the spec's names. Confirmed under the brief; efficacy 10 scores concizumab's explorer5 result, already on the rabbit track, a second time.",
+  "Dose 6-8: human-pkpd-exposure-model holds two different models (Novo Nordisk Emax and population PK for concizumab; Bayer mechanistic PBPK/PD for befovacimab) under one model_id. Tracks are per drug so no status changes; is that two systems sharing one id?"
+ ],
+ "lint_after_models": [],
+ "adjudicated_by": "adjudicator",
+ "missing_resolution": [
+  "1 Health Canada monograph: read; applied to safety 3 as its source and year (2023).",
+  "2 Ex-vivo spiking safety track: satisfied by safety 6 and 7 (added at the MODELS stage, confirmed).",
+  "3 In-silico PK/PD dose track: satisfied by dose 6, 7 and 8 (added at the MODELS stage, confirmed); Yuan 2019 not read, left as a fit with no forward prediction.",
+  "4 Lauritzen 2019 rabbit study (doi:10.1111/hae.13861, online 2019-10-14): NOT appended. It has no abstract in PubMed or Europe PMC and the publisher page refused the fetch, so no source was read.",
+  "5 Marstacimab rat toxicology: satisfied by dose 9 and safety 8; safety 5 text now describes the monkey study only. The hemophilia B mouse is another disease's model and is not entered.",
+  "6 Hemophilia A subgroup of BASIS: FDA review 761369 Figure 8 read (ABR ratio 0.089, n=26); applied to efficacy 8. Male 2026 not found in Europe PMC, not read."
+ ]
+}

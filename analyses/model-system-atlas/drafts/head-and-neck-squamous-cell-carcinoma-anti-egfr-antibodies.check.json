@@ -1,0 +1,350 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/head-and-neck-squamous-cell-carcinoma-anti-egfr-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Pedersen 2010 (PMID 20068188, epub 2010-01-12) resolves; quote verbatim in abstract. Full text blocked (AACR 403), so whether degradation was shown in xenografts or only cells is unverified."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Pedersen 2010 (PMID 20068188, epub 2010-01-12) resolves; quote verbatim in abstract. Full text blocked (AACR 403), so whether degradation was shown in xenografts or only cells is unverified."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Machiels 2015 abstract quote verbatim. ASCO 2013 abstract 6002 (2013-05-20) read: 'marked down regulation of EGFR in centrally reviewed biopsies from skin and tumors', and names the preclinical degradation. Year 2013 holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Machiels 2015 abstract quote verbatim. ASCO 2013 abstract 6002 (2013-05-20) read: 'marked down regulation of EGFR in centrally reviewed biopsies from skin and tumors', and names the preclinical degradation. Year 2013 holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Klinghammer 2021 full text (PMC8424211): quote verbatim in Introduction. NCT01222637 start 2010-08, first posted 2010-10-18; 2010 is a proxy. Assay data are 'data on file'."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Fiedler 2018 quote verbatim (Discussion, hedged 'may be'). ASCO 2013 abstract 3008 confirms cytokine-linked infusion reactions and NK-cell redistribution. ADCC itself never measured in patients; see rule question 1."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Skartved 2011 abstract quote verbatim; no human dose, exposure target or margin in it or in AACR 2011 abstract 1752 (which adds a dose-limiting toxicity in range-finding). Full text blocked (403): margin unverified."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Skartved 2011 abstract quote verbatim; no human dose, exposure target or margin in it or in AACR 2011 abstract 1752 (which adds a dose-limiting toxicity in range-finding). Full text blocked (403): margin unverified."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Fiedler 2018 full text: quote verbatim (Methods). Target set from cetuximab data plus non-clinical ADCC/Fab studies, 'data on file' (suppl. fig. S1, not read). Opener year 2010 is a proxy."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 6 (year is the earliest date the comparison was public); house rule: a model first made public after the same drug's patient result was known is retro, never same",
+   "note": "Quote verbatim. ASCO 2013 abstract 3008 states neither the 40-50 µg/mL target nor troughs ('PK supports q1w and q2w dosing'). Target and attainment first public 2018-02-01, after the drug's own patient PK (2013).",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retro, 2018. House rule: a model first made public after the same drug's patient result is retro, never same; rule 6 dates it at Fiedler 2018, after ASCO 2013 PK. Opener gets untested_reason unpublished. Sponsor-trough question left for a ruling."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Pedersen 2010 abstract quote verbatim. ASCO 2013 abstract 6002 restates the preclinical claim against cetuximab. Model lines unread (full text 403). Retro-versus-cetuximab question: see rule question 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Pedersen 2010 abstract quote verbatim. ASCO 2013 abstract 6002 restates the preclinical claim against cetuximab. Model lines unread (full text 403). Retro-versus-cetuximab question: see rule question 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Machiels abstract quote verbatim; ASCO 2013 6002 gives the same PFS (82 days; 12% at 24 weeks). NCT01417936 results: 0 CR, 0 PR, SD 50%. Pre-set success bar unread (paywalled); no-bar single-arm rule gives contra."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Machiels abstract quote verbatim; ASCO 2013 6002 gives the same PFS (82 days; 12% at 24 weeks). NCT01417936 results: 0 CR, 0 PR, SD 50%. Pre-set success bar unread (paywalled); no-bar single-arm rule gives contra."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Iida 2013 abstract quote verbatim (NCI-H226 lung line). PMC record: received 2013-09-05, accepted 2013-09-25, published 2013-10; no earlier congress abstract found in Crossref. Post-dates ASCO 2013-05-20."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Iida 2013 abstract quote verbatim (NCI-H226 lung line). PMC record: received 2013-09-05, accepted 2013-09-25, published 2013-10; no earlier congress abstract found in Crossref. Post-dates ASCO 2013-05-20."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Retrodiction by date confirmed (manuscript received 2013-09-05, after ASCO 2013-05-20). Machiels quote verbatim in abstract. Contra is consistent with efficacy 2/8; retro-partial alternative is rule question 4."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Retrodiction by date confirmed (manuscript received 2013-09-05, after ASCO 2013-05-20). Machiels quote verbatim in abstract. Contra is consistent with efficacy 2/8; retro-partial alternative is rule question 4."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6: year is the earliest public date, a congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Huang 2013 full text (PMC3960925): quote verbatim. The same xenograft-plus-radiation result was public at AACR 2012, abstract 2720 (doi:10.1158/1538-7445.AM2012-2720, April 2012). Track opens 2012; model_first_use_year 2012. Status unchanged.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Year 2013 → 2012 accepted (rule 6: a congress abstract sets the earliest public date; AACR 2012 abstract 2720 read). Track and model_first_use_year open at 2012. Status untested (not_measured) unchanged."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6: year is the earliest public date, a congress abstract included; a track opens at its own drug's first use in the model",
+   "note": "Huang 2013 full text (PMC3960925): quote verbatim. The same xenograft-plus-radiation result was public at AACR 2012, abstract 2720 (doi:10.1158/1538-7445.AM2012-2720, April 2012). Track opens 2012; model_first_use_year 2012. Status unchanged.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Year 2013 → 2012 accepted (rule 6: a congress abstract sets the earliest public date; AACR 2012 abstract 2720 read). Track and model_first_use_year open at 2012. Status untested (not_measured) unchanged."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6: year is the earliest public date, a congress abstract included",
+   "note": "Quote verbatim. Huang sets the result beside 'cetuximab with radiation' trial data (ref 7, Bonner 2006; abstract verified). Still post-dates 2006, so retro holds; year moves to 2012 with AACR 2012 abstract 2720.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Year 2013 → 2012 accepted (rule 6: earliest public date, AACR 2012 abstract 2720, read). Still post-dates Bonner 2006, so retro stands. Scoring against a non-member drug stays as drafted; see rule question 5."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2012,
+   "rule": "Evidence rule 6: year is the earliest public date, a congress abstract included",
+   "note": "Quote verbatim. Huang sets the result beside 'cetuximab with radiation' trial data (ref 7, Bonner 2006; abstract verified). Still post-dates 2006, so retro holds; year moves to 2012 with AACR 2012 abstract 2720.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Year 2013 → 2012 accepted (rule 6: earliest public date, AACR 2012 abstract 2720, read). Still post-dates Bonner 2006, so retro stands. Scoring against a non-member drug stays as drafted; see rule question 5."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Klinghammer 2021 quote verbatim. ASCO 2013 abstract 3008 states the 10- to 250-fold ADCC gain over cetuximab. Opener year 2010 is a proxy from first-in-human start."
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Klinghammer 2021 quote verbatim (abstract conclusions); PFS 6.5 vs 6.2 months, P=0.86. ASCO-SITC 2018 abstract 59 (2018-02-10) read: 'failed to show superior efficacy'. Registry results 2021-11-02. No earlier press release found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Klinghammer 2021 quote verbatim (Results). Fiedler 2018 also states ADCC by FcγRIIIa allotype in vitro. Separate model_id is forced by prediction_level patient. Opener year a proxy."
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; result is 'data not shown', so low confidence is right. Abstract 59 (2018): no advantage in 'subgroup analyses by stratification factors', FcγRIIIa status among them. Year 2018 holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Braig 2017 abstract quote verbatim (epub 2016-12-28). Abstract says 'several EGFR-mediated cancer models'; cells versus animals not stated, model_kind unverified. Klinghammer 2021 text has no K521 analysis. See rule question 5."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Skartved abstract quote verbatim. Monkey safety was already public at AACR 2011, abstract 1752 (April 2011), before the ASCO May 2011 phase 1 abstract, so no retro entry is owed; the entry's judgement text should say so."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Skartved abstract quote verbatim. Monkey safety was already public at AACR 2011, abstract 1752 (April 2011), before the ASCO May 2011 phase 1 abstract, so no retro entry is owed; the entry's judgement text should say so."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "note": "Machiels quote verbatim; ASCO 2013 gives rash 96% and 'No unexpected toxicities'. Neither monkey abstract (AACR 2011, Skartved) names hypomagnesaemia; full text blocked. If monkeys were silent on magnesium, the silence rule gives contra.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Drafter's same (partial) kept: the monkeys' stated prediction (anticipated anti-EGFR effects, nothing unexpected) held. Silence on magnesium is unproven: the abstracts list effects with 'such as' and Skartved full text stayed blocked (AACR 403)."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "note": "Machiels quote verbatim; ASCO 2013 gives rash 96% and 'No unexpected toxicities'. Neither monkey abstract (AACR 2011, Skartved) names hypomagnesaemia; full text blocked. If monkeys were silent on magnesium, the silence rule gives contra.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Drafter's same (partial) kept: the monkeys' stated prediction (anticipated anti-EGFR effects, nothing unexpected) held. Silence on magnesium is unproven: the abstracts list effects with 'such as' and Skartved full text stayed blocked (AACR 403)."
+  }
+ ],
+ "missing": [
+  "Earlier public date for the Sym004-plus-radiation xenografts: AACR 2012 abstract 2720 (doi:10.1158/1538-7445.AM2012-2720), 'Sym004 ... augments radiation response in human lung and head and neck cancer models'. Moves the hnscc-xenograft-radiation-sym004 track to 2012.",
+  "Earlier public date for the Sym004 monkey safety data: AACR 2011 abstract 1752 (doi:10.1158/1538-7445.AM2011-1752, April 2011). It predates the ASCO May 2011 phase 1 abstract, so the monkey safety track is prospective and no retro entry is owed. It adds: 'well tolerated although dose limiting toxicity was observed in a dose-range-finding toxicology study'.",
+  "Possible tomuzotuximab safety track (not drafted): Fiedler 2018 (doi:10.1136/esmoopen-2017-000303) says removal of the alpha-gal epitope 'will improve its tolerability (data on file; Glycotope GmbH)'. In head and neck patients infusion reactions were 38.8% with tomuzotuximab vs 5.7% with cetuximab (ASCO-SITC 2018 abstract 59, doi:10.1200/jco.2018.36.5_suppl.59; Klinghammer 2021: 'a marked disparity in the incidence of IRRs'). Whether a glycan-profile claim is a model system is rule question 6.",
+  "RESGEX PK/PD abstract (ASCO-SITC 2018 abstract 61, doi:10.1200/jco.2018.36.5_suppl.61): serum tomuzotuximab and cellular immune status were measured in head and neck patients, but the abstract reports no troughs and no ADCC or NK-cell result. No entry owed; it shows this disease's PK and PD were collected and not reported.",
+  "Braig 2017 (doi:10.1158/0008-5472.CAN-16-0754) reports, in the same paper, shorter PFS on cetuximab for K-allele patients and cetuximab failing in K521 models: by the reasoning used for Huang 2013 against Bonner 2006, a retro entry against cetuximab may be owed on the egfr-k521-hnscc-models track (rule question 5).",
+  "First CetuGEX phase 1 report: Annals of Oncology March 2013 (doi:10.1093/annonc/mdt042.10), two months before ASCO 2013; no abstract text in Crossref. Same year, so no change."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "1. Engagement 6 (tomuzotuximab): the model's readout was FcγRIIIa binding and ADCC, which no trial measured; patients showed first-infusion cytokine release and blood NK-cell redistribution, which the authors tie to Fc binding ('may be related'). Is that `same` at readout_tier downstream, or `untested` (not_measured)?",
+  "2. Dose 4 (tomuzotuximab): the 40-50 µg/mL trough was set by the sponsor from published cetuximab troughs plus unpublished in-vitro ADCC/Fab comparisons. Does that count as a target the model system stated, or as a sponsor trough (then `untested`, no_prediction)? And when the target is first published in the same paper as its attainment, five years after the drug's first patient PK report, is the entry `retro`?",
+  "3. Efficacy 1/7 and 13: Pedersen 2010 and the tomuzotuximab ADCC assay both post-date cetuximab's patient results in head and neck cancer (2006-2008). The drafter kept prospective openers because each model's claim was superiority over cetuximab. Is a `retro` entry against cetuximab owed first on these tracks, as on the Huang 2013 track?",
+  "4. Efficacy 4/10 (Iida 2013 retrodiction): the model showed growth delay, not regression, and the patients had stable disease in 50% with no objective response. Is that 'did not reproduce' (`contra`, as drafted and consistent with efficacy 2/8) or `retro` with source_calls_it partial?",
+  "5. Efficacy 6/12 and 17: a retrodiction scored against a non-member drug (cetuximab plus radiotherapy, Bonner 2006) carries the member drug's name in `drug` while the patients compared received cetuximab. Is that the intended coding, and does the same apply to Braig 2017's K521 models against cetuximab-treated K-allele patients? RTOG 0522 and the panitumumab CONCERT trials (negative anti-EGFR antibody plus chemoradiation results public by 2011-2013) were not weighed against the Huang model.",
+  "6. Is a claim from a product's glycan profile ('elimination of the α-gal epitope ... will improve its tolerability') a model system's safety prediction, to be scored against the higher infusion-reaction rate seen in RESGEX?",
+  "7. Efficacy 2/8: Machiels 2015 full text is paywalled, so the pre-set success bar behind 'Based on the statistical hypothesis, 26 pts were included' is unread. If a bar was set and met, the single-arm rule would not give `contra`; the authors' 'modest anti-tumor activity' suggests it was not met."
+ ],
+ "adjudication": {
+  "checked_by": "adjudicator",
+  "appended_entries": [],
+  "missing_settled": [
+   "AACR 2012 abstract 2720: read (Crossref). Applied as the year of efficacy 5, 6, 11, 12 and as model_first_use_year 2012 of hnscc-xenograft-radiation-sym004; no new entry.",
+   "AACR 2011 abstract 1752: read (Crossref). Safety 1 and 3 judgement now says monkey safety was public in April 2011, so no ASCO 2011 retro entry is owed; no new entry.",
+   "Tomuzotuximab safety track: not appended. RULE QUESTION 6: Fiedler 2018 and Klinghammer 2021 full texts read; the alpha-gal claim ('will improve its tolerability', data on file) is a product attribute first public in 2018, after the drug's infusion reactions were public (ASCO 2013), and the ADCC assay named no harm before patients; 'an expected increase in the incidence of IRRs' is said only in 2021. The rules do not say whether either is a model system's safety prediction, and no trial reported IgE-mediated reactions separately.",
+   "Braig 2017 retro on egfr-k521-hnscc-models: not appended. Abstract-level read only (full text blocked, AACR 403). The model result that matches cetuximab-treated K-allele patients is cetuximab's failure in the K521 models, a non-member drug on both sides, and it was public in the same paper as the patient result, not after it; the member drug's result (CetuGEX restores killing) has no patient result to reproduce, which efficacy 17 already records as untested (not_measured). Whether the Huang-style coding extends here is rule question 5.",
+   "ASCO-SITC 2018 abstract 61 and the Annals of Oncology March 2013 CetuGEX report: no entry owed and no year change, as the checker found; neither re-read."
+  ],
+  "rule_questions_kept": "All 7 checker rule questions stand for a human ruling; the drafter's status was kept on each entry they touch (engagement 6; dose 4 sponsor-trough half; efficacy 1/7/13, 4/10, 6/12, 17, 2/8).",
+  "not_read": [
+   "Skartved 2011 full text",
+   "Pedersen 2010 full text",
+   "Machiels 2015 full text",
+   "Braig 2017 full text",
+   "Iida 2013 full text",
+   "ASCO 2011 abstract 3089",
+   "Fiedler 2018 supplementary figure S1"
+  ]
+ }
+}

@@ -189,6 +189,84 @@
    "status_supported": true,
    "checked_by": "ADJ_TASK",
    "note": "Added on adjudication of dose entry 2. ASH 2015 abstract read in Crossref (published 2015-12-03): quote verbatim. AACR 2015 abstract states rats tolerated 250 mg/kg/day, MTD not reached. Same, margin_stated true."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "ASH 2019 preclinical abstract read in full in Crossref (published 2019-11-13): quote verbatim. Opener untested at 2019. SOHO 2018 abstract text unreadable (Elsevier 403), so an earlier 2018 statement of the PK prediction is not excluded."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Mato 2021 (PMC11758240): quote found; source prints 'IC 96' with a subscript. ASH 2019 patient abstract verbatim on IC90 at 50 mg and above. Both abstracts dated 2019-11-13, so no earlier patient result: same, not retro. Target is qualitative coverage."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Gomez 2023 (PMC10651869): quote verbatim. SOHO 2018 abstract resolves (Crossref: published 2018-09, title only); its text was not readable. The ASH 2019 abstract credits it with regression of lymphoma mouse xenografts, which supports 2018. Untested opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6, dating: the year is the earliest date the comparison was public, a congress abstract included, even when a later paper is the source of the status",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Mato 2021 quote verbatim; retro stands. ASH 2020 BRUIN abstract (doi:10.1182/blood-2020-134314, published 2020-11-05, read in Crossref) already gave 'MZL (2 PRs, 1 SD)' among 5 treated. Year 2020; keep Mato as src, name the abstract.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Evidence rule 6 and the dating house rule: ASH 2020 abstract (read in Crossref, 2020-11-05) gives 'MZL (2 PRs, 1 SD)'. Year corrected to 2020; Mato 2021 stays src, abstract named in confidence_note. Retro stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Patel 2026 (PMC13083716): quote verbatim; ASH 2023 abstract (published 2023-11-02) gives ORR 50% in the same 36 patients. Retro, strengthens. Paper names no primary endpoint for the cohort; registry phase 2 primary is ORR by independent review; investigator ORR reported."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Gomez 2023: quote verbatim. Track opens 2018 on the SOHO abstract, whose text I could not read; the tolerability sentence is first readable in February 2023. Untested opener stands either way."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "rule": "Retrodiction for safety: only the same drug's own patient result, public before the model's statement, makes it one",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Patel 2026 quote verbatim; discontinuations, 63.9% grade 3+ and ASH 2023 date confirmed. Retro holds only if the SOHO 2018 abstract (text unreadable) carried no tolerability statement; patient safety was public from ASH 2019. If it did, same.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: SOHO 2018 abstract text unreadable; earliest mouse tolerability statement read is ASH 2020 (doi:10.1182/blood-2020-140581), after patient safety (ASH 2019). Xenografts were public in 2018: is the tolerability finding dated alone?"
   }
  ],
  "missing": [

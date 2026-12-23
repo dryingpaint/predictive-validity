@@ -1,0 +1,269 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/breast-cancer-esr1-antagonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Furman 2022 full text (PMC9381127) read; quote found. Crossref: online 2022-03-31. Opener at 2017 from AACR DDT01-04, which reports efficacy only. Untested stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASCO 2019 abstract 1059 read via Crossref; quote found. Hamilton 2025 full text has no Ki67 or gene-expression result. Retro holds: xenograft PD public 2022, and non-member ER antagonists had patient PD far earlier."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 6: year is the earliest public date; a track opens at its own drug's first use in the model (congress abstract counts).",
+   "note": "Lainé 2021 full text read; quote found, untested stands. The ESR1-mutant MIND result was public at SABCS Dec 2018 (PD7-09, abstract read) and ASCO May 2018 (e13054, title only), not first at ASCO 2019.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6 (earliest public date; a track opens at its own drug's first use): SABCS December 2018 PD7-09 abstract re-read. Untested stands; year and model_first_use_year moved 2019 to 2018 in the draft."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AACR 2017 abstract read via Crossref ('&gt;10x' in the record). Majid SABCS 2020 PS12-15 read: population PK only, no comparison with mouse efficacious exposure; Hamilton 2025 PK section likewise. Untested stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AACR 2017 abstract quote found. Rat and monkey toxicology not public (Rioux 2018 is PK only, title and record seen). No source sets patient exposure against the animal margin; DLTs at 600 mg do not decide it."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 6: year is the earliest public date; a track opens at its own drug's first use in the model.",
+   "note": "Lainé 2021 quote found; Lainé 2024 'difficult to extrapolate' sentence found. No human dose stated, untested stands. Opener year should be 2018 (SABCS 2018 PD7-09 gives the 1, 5, 10 mg/kg SQ doses).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6 (earliest public date; a track opens at its own drug's first use): SABCS December 2018 PD7-09 abstract re-read. Untested stands; year and model_first_use_year moved 2019 to 2018 in the draft."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "EMA Fablyn report fetched and read as pdftotext; quote found apart from watermark letters in the extraction. Margins are for the 0.5 mg MRHD; ELAINE used 5 mg (Goetz abstract). An earlier public source (FDA 2008 advisory committee papers) was not checked."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AACR 2017 abstract read via Crossref; quote found (the source sentence has no closing full stop). Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hamilton 2025 full text read; quote found. SABCS 2020 PD8-06 read: 11 PRs at 450 mg, primary objective achieved, so 2020 holds. Furman 2022 states the comparison itself, so comparison_stated could be true. Retrodiction: see rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2018,
+   "rule": "Evidence rule 6: year is the earliest public date; a track opens at its own drug's first use in the model.",
+   "note": "Lainé 2021 quote found. SABCS 2018 PD7-09 (abstract read) already reports lasofoxifene significantly more effective than fulvestrant in Y537S and D538G MIND tumours, so the opener year is 2018.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6 (earliest public date; a track opens at its own drug's first use): SABCS December 2018 PD7-09 abstract re-read. Untested stands; year and model_first_use_year moved 2019 to 2018 in the draft. Note's 'ELAINE 1 was under way' reworded."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Goetz 2023 PubMed abstract read; quote verbatim there. Full text blocked (HTTP 403). ESMO 2022 LBA20 record confirms September 2022 (title only). Primary PFS not significantly longer than fulvestrant against a predicted superiority: contra under the primary-endpoint rule."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lainé 2024 full text read; quote found. SABCS 2021 P4-02-07 abstract read via Crossref (December 2021): same LTLT MIND model, so 2021 holds. No trial in ESR1 wild-type patients; untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2001,
+   "rule": "Evidence rule 6: year is the earliest public date, even when a later document is the source; model_first_use_year follows.",
+   "note": "EMA report quote found (watermark letters aside). The NMU rat result was public in Cohen, Cancer Res 2001;61:8683 (PMID 11751385, abstract read): prevention and treatment, comparable with tamoxifen. First-use year is 2001, not 2009.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: Cohen 2001 (PMID 11751385, abstract re-read) dates the NMU rat result; year and model_first_use_year moved 2009 to 2001, src stays the EPAR. Efficacy counts the disease's patients only, so PEARL prevention stays unscored (rule question 3)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AACR 2017 abstract quote found. Opener stands; the studies themselves are not public."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Hamilton 2025 full text read; quote found; bradycardia 44.4%, QT 9.9%, rash 15.2% confirmed. ASCO 2019 says well tolerated to 450 mg. Same/partial at low confidence is defensible; see rule question 2. Yonemori full text read: bradycardia 93.9%, one QT DLT."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AACR 2017 abstract quote found. The MTD sentence is a dose margin and names no harm; untested opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Furman 2022 full text read; quote found (also 'no clinical signs observed'). Online 2022-03-31, after the drug's 2019 and 2020 patient safety reports, so retro, partial."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "EMA report quote found. Untested holds on the regimen rule: the cardiac statement and margins are for 0.5 mg. ELAINE 1 and 2 read at abstract level only (full text HTTP 403); untested_reason no_prediction would match the dose entry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "AACR 2017 abstract DDT01-04 re-read through Crossref (meeting April 2017): quote verbatim, no cell-line numbers. Untested opener at 2017 holds; no genotype-level patient result existed. Genotype claim, so prediction_level patient."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2019,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "A `year` later than the earliest public date (congress abstract); partial agreement is `same` + `source_calls_it: \"partial\"`.",
+   "note": "Hamilton 2025 and its Additional file 1 Table A2 read. ASCO 2019 abstract 1059 (May 2019) reports PRs in 2 mutant and 1 wild-type patient: year 2019. ORR: clonal Y537S 32.1% (n=28), Y537S/D538G-negative 22.7% (n=44), clonal D538G 0% (n=17): same, partial.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is a single-arm phase 1/2 `same` dated at the phase 1 responses (ASCO 2019) or the phase 2 primary objective (2020)? Year kept 2020, as efficacy 2. Table A2 re-read: source_calls_it partial applied, D538G named."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2019,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "A `year` later than the earliest public date (congress abstract); src stays the published paper.",
+   "note": "Andreano 2020 full text read (PMC7335351, epub 2020-05-07); quote verbatim. Same cell data shown at Experimental Biology 2019 (FASEB J April 2019, doi:10.1096/fasebj.2019.33.1_supplement.815.4): year 2019. Untested, not_measured holds; ELAINE 1 full text not open.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6 and house dating rule: Experimental Biology April 2019 abstract re-read, same lasofoxifene cell result. Year moved 2020 to 2019; src stays Andreano 2020, abstract named in confidence_note. Untested, not_measured stands."
+  }
+ ],
+ "missing": [
+  "Year: lasofoxifene MIND ESR1-mutant xenograft first public in 2018, not 2019: ASCO 2018 abstract e13054 (doi:10.1200/jco.2018.36.15_suppl.e13054, title only) and SABCS 2018 PD7-09 (doi:10.1158/1538-7445.sabcs18-pd7-09, presented December 2018, abstract read). model_first_use_year and the three openers on mcf7-esr1-mutant-mind-xenograft move to 2018.",
+  "Year: NMU rat mammary model with lasofoxifene was published in Cohen et al., Cancer Res 2001;61(24):8683-8 (PMID 11751385, abstract read). model_first_use_year of mcf7-xenograft-nmu-rat-mammary is 2001; the MCF-7 xenograft half was found only in the 2009 EMA report.",
+  "Trial not in the draft: NCT04288089, H3B-6545 plus palbociclib phase 1b. Registry results posted 2024-03-22 (the draft says only NCT03250676 has results). SABCS 2021 P1-17-03 (doi:10.1158/1538-7445.sabcs21-p1-17-03) and ASCO 2024 abstract 1051 (doi:10.1200/jco.2024.42.16_suppl.1051, read): MTD H3B-6545 300 mg + palbociclib 125 mg; at 450 mg a grade 3 QTcF DLT; ORR 23.1%. Primary endpoint is MTD, so it belongs in patient_trials (combination_with palbociclib) and in the h3b-6545 safety confidence_note. No H3B-6545 plus palbociclib model result was found in Furman 2022 (single-agent activity in palbociclib-resistant PDX only), so no combination track is owed on what was read.",
+  "Model without a track, not verified beyond the title: H3B-6545 in ovariectomized rats (bone loss), J Pharmacol Toxicol Methods 2019, doi:10.1016/j.vascn.2019.05.133; Furman 2022 adds uterine data and says bone health and endometrial thickness are 'being monitored in the phase I/II trial'. Hamilton 2025 reports no bone or endometrial result, so a track would be untested (not_measured).",
+  "Patient-side dates the draft could use: Japanese phase 1 first public at ESMO Asia 2023 (abstract 55O, doi:10.1016/j.annonc.2023.10.190, title only); final phase 1/2 data at ASCO 2024 (abstract 1015, title only); ctDNA monitoring at ASCO 2019 (abstract 1052, title only).",
+  "Possible comparison the draft set aside (rule question 3): the EMA report puts the NMU rat prevention result and the PEARL trial's lower ER+ breast cancer incidence (81% lower through 5 years at 0.5 mg) in one document.",
+  "Not checked: NCT01042379 (I-SPY) is returned by the registry for lasofoxifene in breast cancer; no lasofoxifene result from it was looked for.",
+  "Year (models track, efficacy 8): ASCO 2019 abstract 1059 (doi:10.1200/JCO.2019.37.15_suppl.1059, published May 2019, abstract read through Crossref) is the first genotype-level patient report for h3b-6545: 'Partial responses (PRs) were observed in 3 pts: 1 pt (mutant) received 2 prior lines of therapy and 2 pts (1 mutant and 1 wild-type) received >5 prior lines'. This is phase 1 dose escalation, so the move to 2019 depends on rule question 5 as efficacy 2 does.",
+  "Patient subgroup data the models track did not read (efficacy 8): Hamilton 2025 Additional file 1 Table A2 (supplementary docx, read), 450 mg response-evaluable patients: ESR1 clonal Y537S ORR 32.1% (n=28); clonal D538G ORR 0.0% (95% CI 0.0-19.5, n=17), CBR 29.4%; clonal Y537S or D538G 20.0% (n=45); 'ESR1 clonal Y537S and D538G negatives' ORR 22.7% (95% CI 11.5-37.8, n=44). The table has no row for ESR1 wild-type as Table 1 defines it. No D538G patient responded, so the genotype-independent claim held for Y537S only: `source_calls_it` partial, and the note's 'mutant and wild-type patients both responded' should name D538G.",
+  "Year (models track, efficacy 9): the Andreano cell data were first public at Experimental Biology 2019, FASEB J 2019;33(S1):815.4 (doi:10.1096/fasebj.2019.33.1_supplement.815.4, April 2019, abstract read through Crossref): 'the potency and efficacy of lasofoxifene, a very high affinity SERM, did not differ significantly in any of the model systems studied'. The opener moves from 2020 to 2019; `src` stays Andreano 2020."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "1. Efficacy retrodiction against non-member drugs: tamoxifen and fulvestrant (same target and action, not members) had patient efficacy in breast cancer long before any xenograft result for h3b-6545 (2017) or lasofoxifene (2018). Read literally, 'a model first public after a patient result on the same target (member or not) is a retrodiction' makes every efficacy track in this tile a retrodiction. The draft scores h3b-6545 `same` and ELAINE 1 `contra` as prospective because the models' claim was activity in endocrine-resistant and ESR1-mutant disease, and superiority over fulvestrant. Does a first-generation drug's patient result make a later drug's own xenograft a retrodiction?",
+  "2. Safety from a one-sentence toxicology summary: the only public statement of the h3b-6545 rat and monkey studies is 'well tolerated across a broad dose range'. Patients had sinus bradycardia (44%, 94% in the Japanese phase 1), QT prolongation (a DLT at 450 mg in Japan and with palbociclib) and rash. Is that `same` partial (the stated prediction held at the recommended dose), `contra` (silence on harms a monkey can show), or `untested` with reason `unpublished` (the toxicology data are not public)?",
+  "3. Prevention against treatment: does a pre-specified breast cancer incidence endpoint in a prevention population (PEARL, osteoporosis patients) count as a patient result for the breast cancer tile when the model (NMU rat) made a prevention prediction, or is the tile limited to patients who have the disease?",
+  "4. Tier of a congress abstract with a DOI and no later paper carrying the same result (ASCO 2019 abstract 1059 as engagement `src`; AACR 2017 DDT01-04 as `model_src`): the draft codes tier 1; the tiers do not name abstracts.",
+  "5. Single-arm phase 1/2 dating: three partial responses in phase 1 were public at ASCO 2019, while the phase 2 primary objective (ORR, lower bound above 5%) was first public in December 2020. The draft dates the `same` to 2020; the registry lists ORR as a primary outcome for both phases."
+ ],
+ "lint_after_models": [],
+ "adjudication": {
+  "adjudicated_by": "adjudicator",
+  "entries_appended": [],
+  "draft_changes": [
+   "mcf7-esr1-mutant-mind-xenograft: model_first_use_year 2019 -> 2018 on all four entries; openers (engagement 3, dose 3, efficacy 3) year 2019 -> 2018; confidence notes, efficacy 3 note and efficacy 4 judgement reworded.",
+   "mcf7-xenograft-nmu-rat-mammary (efficacy 6): year and model_first_use_year 2009 -> 2001; confidence_note names Cohen 2001.",
+   "efficacy 8: source_calls_it partial; note, short, reason, magnitude_basis, judgement and confidence_note name the D538G result (Table A2) and the ASCO 2019 abstract; year kept 2020 pending rule question 5.",
+   "efficacy 9: year 2020 -> 2019; confidence_note names the Experimental Biology 2019 abstract.",
+   "efficacy 2: NCT04288089 added to patient_trials (registry results 2024-03-22; ASCO 2024 abstract 1051); confidence_note says so and names the two patient-side abstracts seen by title only.",
+   "safety 2: confidence_note adds the palbociclib phase 1b QTcF dose-limiting toxicity."
+  ],
+  "not_owed": [
+   "H3B-6545 in ovariectomized rats (bone loss, uterus): no track. The 2019 abstract (doi:10.1016/j.vascn.2019.05.133) has no abstract text in Crossref and is not in PubMed, so no source was read for a quote; Hamilton 2025 reports no bone or endometrial result, so nothing was compared with patients, and a model system is listed only when it has been compared.",
+   "NCT04288089 (H3B-6545 plus palbociclib): no new track. Its primary endpoint is MTD, it has no full paper, and no combination model result was found; recorded in patient_trials.",
+   "NMU rat prevention against PEARL breast cancer incidence: not scored. PEARL enrolled osteoporosis patients without breast cancer, and efficacy takes patients of the context's disease only; left as rule question 3.",
+   "NCT01042379 (I-SPY 2): the registry lists a lasofoxifene arm (neoadjuvant); no results are posted and PubMed returns no lasofoxifene I-SPY paper, so there is no patient result to add."
+  ],
+  "left_as_drafted": [
+   "safety 5 (lasofoxifene toxicology): untested_reason stays `unsettled`. The checker's `no_prediction` fits the regimen rule, but the animals did name harms (heart rate, QT, transaminases); the verdict is confirmed and the choice is left to a human."
+  ]
+ }
+}

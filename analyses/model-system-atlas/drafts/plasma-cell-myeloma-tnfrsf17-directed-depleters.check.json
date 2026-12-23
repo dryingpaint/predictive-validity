@@ -278,6 +278,134 @@
    "rule": "retrodiction dating (safety: same drug's own earlier patient result); retro with source_calls_it partial when part reproduced",
    "note": "Quote verbatim; EPAR sets it beside MMY2001. Public 2022, after CARTITUDE-1: retro. Parkinsonism 5 of 97 (SBRA) not shown on-target (Van Oekelen 'might be'; Marella disputes; EPAR 'not yet sufficient'), so partial holds, not contra.",
    "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "dose table row 1: no stated exposure, occupancy or regimen target nor margin = untested; rule 5 no_prediction; rule 6 opener at drug's first use",
+   "note": "Quote verbatim in bundled FDA review 761400. Review sets 5/25 mg step-up from phase 1 CRS and 200 mg from patient exposure-response; no MABEL or model-based human dose found. 2018 from ASH abstract, read in full.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "rule 6: track opens untested at its own drug's first use in the model",
+   "note": "ASH 2018 abstract (published 2018-11-29) read in full via doi.org metadata; quote verbatim. NSG+PBMC xenografts with REGN5458, before any linvoseltamab patient data (ASH 2019). Abstract-level read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "retrodiction: post-dating alone makes it one; efficacy counts any drug's patient result on the target",
+   "note": "Quote verbatim but generic: it names T-cell redirection, not BCMA. Retro rests on dating: BCMA CAR-T and ADC patient responses were public 2015-2017, before Nov 2018. Status and year hold; quote is weak support.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2022,
+   "rule": "Retrodiction (efficacy is a claim about the target): a model result first public after a patient result for the same target is a retrodiction, scored retro, never same; CHECKER_BRIEF 3 'a retrodiction scored same (should be retro)'",
+   "note": "Quote verbatim (Bumma 2024 abstract). The paired model result is the 2018 retrodiction, not a new prediction; propose track stays retro (drop entry). If kept, year 2022: ASH 2022 and Regeneron release 2022-12-12 gave ORR 64% at 200 mg.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "drop",
+   "adjudication_note": "Retrodiction rule: efficacy is a claim about the target, so the 2018 xenograft result post-dates BCMA patient responses and is never same. No new model result is paired; track stays retro at entry 10. Year 2022 accepted."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "rule 6: track opens untested at its own drug's first use in the model; non-animal system allowed with model_kind",
+   "note": "ASH 2018 abstract (2018-11-29) read in full via Crossref; quote verbatim. Seven relapsed patients' marrow cultures; trial 'expected in early 2019', so before any etentamig patient data. Abstract-level read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "retrodiction: post-dating alone makes it one; efficacy counts any drug's patient result on the target",
+   "note": "Quote verbatim in Foureau 2020 full text (PMC9175895; hyphen glyph differs) and names BCMA-directed therapies' patient efficacy. Assay first public Nov 2018, after those results: retro, 2018 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "Retrodiction (efficacy is a claim about the target): a model result first public after a patient result for the same target is a retrodiction, scored retro, never same; CHECKER_BRIEF 3 'a retrodiction scored same (should be retro)'",
+   "note": "Quote verbatim (Kumar 2026 PubMed abstract). Same 2018 assay result already scored retro, no new prediction; propose track stays retro (drop entry). If kept, 2026 holds: AbbVie top-line release 2026-09-03 precedes the Lancet paper.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "drop",
+   "adjudication_note": "Retrodiction rule: efficacy is a claim about the target, so the 2018 assay result post-dates BCMA patient responses and is never same. No new model result is paired; track stays retro at entry 13. Year 2026 holds."
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "rule 6 opener; safety: a statement that the drug was well tolerated is a safety prediction of that model",
+   "note": "Quote verbatim in ASH 2018 abstract (read in full). Monkey binds REGN5458 at CD3 and BCMA per abstract and FDA review. Untested opener a year before first patient safety data (ASH 2019) holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "safety: predicted harm seen in this disease's patients = same; dose and safety retrodiction only on the same drug's own earlier patient result; rule 6 year = earliest public comparison",
+   "note": "Quote verbatim (Bumma abstract). Cooper ASH 2019 read in full: grade 1 CRS with transient IFN-gamma, IL-6, IL-10 in 1 of 3, so 2019 holds; not retro. Mild transient cytokines vs CRS 46%, mostly grade 1: same, direction_only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "rule 6: each cell opens at model_first_use_year with status untested, proxy allowed",
+   "note": "Quote verbatim in Foureau 2020 full text. ASH 2018 abstract read in full: no cytokine data, so 2018 is a proxy opener the rule allows; cytokine readout first public July 2020, before patient data (Nov 2020).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "safety: predicted harm seen in this disease's patients = same, magnitude recorded apart; rule 6 year = later of the two sides",
+   "note": "Quote verbatim (D'Souza full text, PMC); grade 3+ CRS 3%, serious 18% confirmed. Rodriguez ASH 2020 read: CRS 8/38, grade 1-2, so 2020 holds; not retro. 'Attenuated' has no comparator; same in direction only, low confidence.",
+   "checked_by": "CHECKER_BRIEF / models"
   }
  ],
  "missing": [
@@ -295,6 +423,7 @@
   "Dating when the patient result (ASH 2017 abstract) is public before the model's first publication (Friedman 2018) but the model data were filed pre-trial: may the opening untested entry be dated earlier than its publication to keep the strip ordered?",
   "Track openers: model_first_use_year is set per model_id, but a track is model_id x drug x route. When a later member drug enters an existing system (ide-cel in the 2013 CAR-T xenograft), does its track open at the system's first use or at the drug's own first use?",
   "Cilta-cel integration-site / IL-2-independent growth track (safety 8): the assays predicted minimal risk of oncogenic transformation from insertion; CAR+ T-cell lymphomas with the transgene in the malignant clone then occurred, and the examining source calls insertion's contribution unclear. Is that 'unsettled' (as drafted and confirmed here) or 'contra' because the harm the model was run to rule out occurred in CAR-bearing cells?",
-  "Safety 9-10 (cilta-cel-bcma-human-tissue-expression-survey): the brief admits non-animal systems but does not say whether a sponsor's literature survey of human tissue expression, with no experiment of its own and the surveyed papers unnamed, is a model system. Admitted here as ex_vivo human-tissue data with product_in_model false; if ruled out, both entries leave the cell. Also undecided: whether 'expected only on normal B cells' turns contra on a harm whose on-target cause is contested."
+  "Safety 9-10 (cilta-cel-bcma-human-tissue-expression-survey): the brief admits non-animal systems but does not say whether a sponsor's literature survey of human tissue expression, with no experiment of its own and the surveyed papers unnamed, is a model system. Admitted here as ex_vivo human-tissue data with product_in_model false; if ruled out, both entries leave the cell. Also undecided: whether 'expected only on normal B cells' turns contra on a harm whose on-target cause is contested.",
+  "Efficacy 11 and 14 (linvoseltamab NSG+PBMC xenograft; etentamig patient-marrow assay): a model result first public after other drugs' patient responses on the target is scored retro, and the drafter then pairs the SAME model result with the drug's own later trial as a fresh `same` (retrodiction false), reading 'Its first prospective prediction afterwards is a fresh entry scored as usual'. Does that sentence cover the same model run tested later on its own drug, or only a new prediction (new run, population or question)? Checked here as the latter (track stays retro), since otherwise every later drug on a validated target scores same and the target-level retrodiction rule has no effect."
  ]
 }

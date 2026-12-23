@@ -1,0 +1,291 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/gastric-cancer-erbb2-directed-depleters.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 27026201 abstract read; quote verbatim. Shitara 2024 Nat Med abstract reports HER2/ctDNA biomarkers only, no DNA-damage PD. Untested (not_measured) stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC8769204 full text read; quote verbatim. No patient tumour pHER2 or cell-cycle PD found for disitamab vedotin; untested (not_measured) stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim. FDA BLA 761139 review confirms first human dose was one-twelfth of the monkey HNSTD human-equivalent dose, so model_filed true holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Doi 2017 abstract: no DLT to 8.0 mg/kg, MTD not reached; quote verbatim. A 2016-10 ESMO abstract of this escalation exists (doi:10.1093/annonc/mdw435.07), text not readable, so year may be 2016."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Xu 2021 full text read; quote verbatim. Fix confidence_note: the same paragraph gives a macaque Q2W MTD of 10 mg/kg, and Jiang 2019 published monkey toxicology. The 3.0 mg/kg cohort was stopped for toxicity."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction",
+   "note": "Source and quote confirmed at abstract level. Status depends on a rule question: GATSBY (T-DM1, same target and action) was presented at ASCO GI in January 2016, before this March 2016 epub.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: GATSBY (T-DM1, not a member; ASCO GI January 2016) pre-dates this March 2016 epub. The brief counts any drug's patient result; house rules score member drugs only. Is the opener a retrodiction? Drafter's untested kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date, including a congress abstract",
+   "note": "Status same holds; quote verbatim in abstract. Gastric cohort (confirmed ORR 44%, 16/36) was public at ASCO GI 2018, Iwasa, doi:10.1200/jco.2018.36.4_suppl.118; keep Shitara 2019 as src, year 2018.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6, earliest public date: Iwasa, ASCO GI 2018 abstract read (confirmed response 44%, 16 of 36). Year set to 2018, Shitara 2019 stays src. The abstract lists no pneumonitis, so safety 2 stays 2019."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "NEJM abstract quote verbatim; primary ORR 51% vs 14%, OS secondary positive. NCT03329690 results 2020-11-27, NCT04014075 2022-01-12, NCT04704934 none: all confirmed. Gastric04 and Gastric02 abstract quotes verbatim."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction",
+   "note": "Li 2016 full text read (PMC4910924); quote verbatim; T-DM1 run in vitro only. Status depends on the same rule question: GATSBY was public in January 2016, this paper's epub is 2016-02-06.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: same GATSBY question as efficacy 1; Li 2016 (epub February 2016) ran T-DM1 in vitro only and describes its gastric trials as under way. Is the opener a retrodiction against a non-member's failure? Drafter's untested kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Year 2020 confirmed: ASCO 2020 abstract 4560 read (investigator ORR 18.1%, n=127). Fix note and judgement: Peng 2021 pre-set a bar (null ORR 10% or less), which 24.8% (CI from 17.5%) cleared."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Chen 2022 full text read; quote verbatim; three-patient case series set beside PDX. Public 2022-01-05, after Peng 2020/2021, so retro stands."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim. Ogitani full text blocked (403). Nakada 2019 Table 3 (full text read) lists monkey lungs at 30 mg/kg and cites Ogitani 2016 for it; direct read still missing."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "rule": "DRAFTER_BRIEF: for dose and safety the same drug's own earlier patient result makes a later model result a retrodiction",
+   "note": "Shitara 2019 abstract quote verbatim. Same rests on Ogitani 2016 itself reporting monkey lung toxicity, which I could not read; if first public in Nakada 2019, after patient ILD reports, status is retro.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Ogitani 2016 full text still blocked (403). Kumagai 2020 (full text) and Nakada 2019 both cite Ogitani 2016 for monkey lung toxicity at 30 mg/kg or more, so the finding is taken as public in 2016: same, low confidence."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "rule": "DRAFTER_BRIEF: for dose and safety the same drug's own earlier patient result makes a later model result a retrodiction",
+   "note": "NEJM abstract quote verbatim; Kumagai 2020 sentence on twice the dose and seven times the exposure verbatim in PMC7734153. Same dependency on Ogitani 2016's unread toxicology table as safety 2.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Same basis as safety 2: two later sponsor papers cite Ogitani 2016 for the monkey lung finding; direct read still blocked. Not a retrodiction on that evidence; same stands, strengthening the 2019 entry."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2019,
+   "rule": "CHECKER_BRIEF step 4 (the system the class relied on) and evidence rule 5: 'unpublished' needs the model's data not to be public; a model public after the same drug's patient result is a retrodiction",
+   "note": "Quote verbatim, but animal toxicology is published: Jiang 2019 (doi:10.1016/j.toxlet.2019.12.027, abstract read) reports monkey marrow and lymphoid toxicity and calls it consistent with phase I/II patients. Public after patient data, so retro on a monkey track.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5: the rat study itself is unpublished, so untested (unpublished) holds on the rat track. Jiang 2019 is monkeys only and is scored retro on its own track (safety 5). Entry note corrected."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMID 31877330 abstract: quote verbatim, no human dose target or margin. Xu 2021 (full text) gives macaque MTD 10 mg/kg, human equivalent 3.2, for the starting dose only. Untested (no_prediction) stands; see rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Abstract quote verbatim; epub 2019-12-23. Phase 1 patient safety was public at ASCO 2018 (Gong, Crossref 2018-05-20, title only), so retro stands. Partial holds: abstract names marrow and lymphoid toxicity, not neuropathy."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMC13820157 full text read, first public 2026-11-17; quote verbatim. Text names DESTINY-Breast03 as the one study outside, gastric 51% vs 51.2-68.2 predicted. Authors call it a consistency check. Retro stands. Figure 4, Table S4 unseen."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": null,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "DRAFTER_BRIEF 'What the model is': for engagement and efficacy a model result first public after a patient result for the same target and action, from a member drug or any other drug, is a retrodiction",
+   "note": "PMID 27026201 abstract: quote verbatim. Same paper and date as efficacy 1, so the same pending question decides it: GATSBY (T-DM1, HER2-positive gastric) was public January 2016, before this March 2016 epub.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: same GATSBY question as efficacy 1. GATSBY enrolled HER2-positive patients only, so no patient result existed for the low-HER2 claim in 2016. Drafter's untested kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Full text open (PMC9901967); quote verbatim; ESMO 2020 presentation stated, year 2020 holds. Fix text: a bar was pre-set (more than four responders of 20); cohort 1 met it (5/19), cohort 2 did not (2/21). Authors cite Ogitani."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "Owed opener appended. Li 2016 full text read on PMC (PMC4910924); quote verbatim. Mouse body weight was the only tolerability readout."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "Owed comparison appended. Peng 2021 full text read (PMC8626607); quote verbatim but for hyphen characters. Year 2020 from ASCO 2020 abstract 4560 (read). Contra is a call: authors call safety manageable."
+  }
+ ],
+ "missing": [
+  "Disitamab vedotin cynomolgus monkey toxicology, safety (and dose) track: Jiang 2019, Toxicol Lett, doi:10.1016/j.toxlet.2019.12.027, PMID 31877330, epub 2019-12-23 (abstract-level read; full text paywalled). Monkeys tolerated 6 mg/kg; bone marrow/haematology and lymphoid organ toxicity; the abstract states 'These side effects were found to be consistent with data acquired from clinical phase I/II patients treated with Disitamab vedotin.' comparison_stated true. Patient safety was public earlier (phase 1, Gong ASCO 2018, doi:10.1200/jco.2018.36.15_suppl.e16059, title confirmed on Crossref, text not read; Sheng ASCO 2019 abstract 4509), so the entry is a retrodiction: retro, 2019, source_calls_it partial if hypoaesthesia is held not reproduced (not named in the abstract). Xu 2021 itself also names a macaque Q2W x 7 MTD of 10 mg/kg (human equivalent 3.2 mg/kg), while the human 3.0 mg/kg cohort was terminated for toxicity.",
+  "Disitamab vedotin NCI-N87 xenograft tolerability statement, safety track nci-n87-gastric-xenograft: Li 2016 full text (PMC4910924) says 'Body weight was not significantly different between experimental and control groups, suggesting that the different dosing of hertuzumab-vcMMAE, hertuzumab, trastuzumab, MMAE and Lapatinib were all well tolerated.' By the brief a well-tolerated statement in an efficacy paper is a scored safety prediction. Owed: opener 2016, then a comparison with phase 1 patients (Xu 2021: grade 3 or worse neutropenia 19.3%, hypoesthesia 14.0%, three deaths judged related).",
+  "Earlier public date for the trastuzumab deruxtecan gastric cohort: Iwasa, ASCO GI 2018, doi:10.1200/jco.2018.36.4_suppl.118 (abstract read through Crossref): part 2 confirmed ORR 44% (16/36), gastric adverse events listed without pneumonitis. Sets efficacy 2 to 2018; the gastric pneumonitis count was not found before Shitara 2019.",
+  "Trastuzumab deruxtecan in a T-DM1-resistant NCI-N87 gastric xenograft (N87-TDMR): Takegawa 2017, doi:10.1002/ijc.30870 (abstract read). No gastric patient comparison exists (T-DM1 is not used in gastric cancer), so at most an untested track.",
+  "HER2-low prediction (Ogitani 2016 low-HER2 PDX, breast models) against the DESTINY-Gastric01 HER2-low exploratory cohorts: Yamaguchi 2023, doi:10.1200/JCO.22.00575 (abstract read): confirmed ORR 26.3% in IHC 2+/ISH-negative and 9.5% in IHC 1+. A patient-level comparison partly outside the tile's population; listed for the adjudicator to rule in or out.",
+  "Checked and not missing: disitamab vedotin phase 3 RC48-C007 in gastric cancer (NCT04714190) has status UNKNOWN and no posted results; no press release on it was searched.",
+  "models check, not verified beyond the citing text: Takegawa 2019, Int J Cancer, doi:10.1002/ijc.32408 (title read in Yamaguchi 2023's reference list only): trastuzumab deruxtecan activity in HER2-low cells and xenografts, cited by Yamaguchi 2023 with Ogitani 2016 as the preclinical basis for the HER2-low gastric cohorts. If its models are gastric it is a closer system for the HER2-low claim than the breast xenografts of her2-low-breast-pdx; whether it post-dates patient HER2-low results was not checked.",
+  "models check, not verified beyond the citing text: disitamab vedotin bystander-killing co-culture experiments, which Xu 2021 (PMC8205919, full text read) gives as the reason the phase 1 enrolled HER2 IHC 2+/FISH-negative gastric patients ('based on the greater antitumor activity and bystander effect observed in preclinical models'). The preclinical source (Xu's refs 15-16) was not opened; an engagement or efficacy track for it may be owed."
+ ],
+ "text_fixes": [
+  "efficacy 5 note and judgement: RC48-C008 was not without a success bar. Peng 2021 (PMC8626607): the study was powered 'to reject the null hypothesis of a proportion of patients with an ORR of 10% or less'; the ORR 24.8% (95% CI 17.5%-33.3%) cleared it. Status same is unchanged.",
+  "dose 3 and safety 4 confidence_note: 'No monkey toxicology publication for RC48 was found' / 'No published animal toxicology for disitamab vedotin was found' are untrue (Jiang 2019; Xu 2021's own macaque MTD sentence).",
+  "safety 4 confidence_note: Li 2016 was read in full here and does carry a mouse tolerability statement (body weight).",
+  "efficacy 2 confidence_note: the 2018 congress showing is verified (ASCO GI 2018, Iwasa).",
+  "efficacy 9 note, judgement and confidence_note (models check): 'no success bar' is untrue. Yamaguchi 2023 full text (PMC9901967, open): 'If more than four responders were observed of 20 patients (ORR > 20%), T-DXd would be supported as having promising activity', against a null ORR of 15%. Cohort 1 (IHC 2+/ISH-negative) had five responders of 19 and met it; cohort 2 (IHC 1+) had two of 21 and did not. The paper also states the comparison itself ('This study supports preclinical studies and early-phase clinical investigation that indicated an antitumor effect of T-DXd in HER2-low tumors', citing Ogitani 2016 and Doi 2017), so comparison_stated can be true, and the read need not be abstract-level. Status same with partial is unchanged.",
+  "dose 4 confidence_note (models check): Xu 2021 says the 3.0 mg/kg cohort was closed by the investigators because efficacy did not improve over 2.0-2.5 mg/kg while risk would rise; no MTD was established in patients."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "GATSBY and the 2016 xenograft openers (efficacy 1 and 4). T-DM1 is an ERBB2 ADC, so the same target and action, and GATSBY ('T-DM1 2.4 mg/kg qw did not show an efficacy benefit over TAX', ASCO GI 2016, doi:10.1200/jco.2016.34.4_suppl.5, abstract read) was public in January 2016, before Li 2016 (epub 2016-02-06) and Ogitani 2016 (epub 2016-03-29). Read literally, both model results are retrodictions and cannot be untested openers; they would be retro or contra ('including a failure of another drug it did not reproduce'). The rules do not say whether a model run with a member drug reproduces or fails to reproduce a non-member's failure against an active comparator (T-DM1 was not run in vivo in Li 2016; Ogitani's NCI-N87 T-DM1 arm, if any, was not readable), nor whether a contra opener would then hold the track against the later prospective same entries. Drafter kept untested.",
+  "Interstitial lung disease, dose or safety. The monkey named the lung as a target organ at 30 mg/kg (about twice the human dose, seven times the exposure) while the abstract called this support for good tolerability; patients had ILD at 5.4-6.4 mg/kg with deaths, but dosing was never blocked. 'Count the harm once: here [dose] when the model predicted it but misplaced the margin' points to dose (contra, blocked_by toxicity); the dose table's contra rows require the target never to have been reached. Drafter scored dose same and safety same with partial, off_by_>5x; I left that standing.",
+  "Safety 3 pairs the monkey toxicology with DESTINY-Gastric01 gastric patients, although Kumagai 2020's own stated comparison is with breast-cancer and general drug-induced ILD patients; comparison_stated is left false. Kumagai's pathology detail post-dates patient ILD; the drafter treats it as the already-public 2016 studies rather than a new run.",
+  "Where a published toxicology study exists for a drug on a different species than the draft's toxicology track (monkey, Jiang 2019, against the rat track from Xu 2021), is the draft's rat entry corrected or left untested with a new monkey track appended? I proposed the correction on safety 4 and listed the track under missing.",
+  "models check, dose 4 (rc48-cyno-tox): Jiang 2019's abstract states only that monkeys tolerated 6 mg/kg. The macaque MTD of 10 mg/kg and its human equivalent of 3.2 mg/kg are stated in the trial paper (Xu 2021), where they set the starting dose; patients stopped at 3.0 mg/kg and 2.5 mg/kg became the phase 2 dose. The dose rule says an MTD is not a target, while Decision 16 lists an MTD as a stated tolerability margin that can hold. Is a margin stated by the trial paper and not by the model source a scored margin (same, margin_stated true), or does the entry stay untested (no_prediction)? Kept untested.",
+  "models check, efficacy 8 and 9 (her2-low-breast-pdx): (a) the GATSBY question above applies to this opener too, though GATSBY enrolled HER2-positive patients and the model claim is about low HER2; (b) the model tumours were breast, scored here against gastric patients; (c) the tile population is 'IHC 3+ or IHC 2+', which read literally takes in cohort 1 (IHC 2+/ISH-negative, bar met) and leaves out cohort 2 (IHC 1+, bar missed). If only cohort 1 counts the entry is same without the IHC 1+ shortfall; if both count, one bar met and one missed is still same with partial. Drafter's same (partial) left standing.",
+  "models check, efficacy 7 (tdxd-pdx-qsp-virtual-population): the virtual population pools xenografts of six tumour types (4 of 16 gastric) and is not matched to any trial; the efficacy rule says patients of the context's disease only, which the patient side meets (DESTINY-Gastric01) and the model side meets only in part. Left as retro, low confidence."
+ ],
+ "could_not_read": [
+  "Ogitani 2016 full text (AACR, HTTP 403; no open copy): the toxicology table and any T-DM1 arm in NCI-N87",
+  "Doi 2017, Shitara 2019, Shitara 2020, Shitara 2025, Van Cutsem 2023 full texts (abstracts only); whether Doi 2017 says the nonclinical trough target was reached",
+  "Jiang 2019 full text; Gong ASCO 2018 and Tamura ESMO 2016 abstract texts (titles and dates only)",
+  "Chen 2022 Supplementary Fig. S1 (mouse body weights)",
+  "GATSBY October 2015 topline release and the DESTINY-Gastric01 January 2020 topline release (congress abstract and paper used instead)",
+  "FDA gastric supplement review for trastuzumab deruxtecan (not in the bundle, not fetched)",
+  "PubMed E-utilities were rate-limited part-way; Europe PMC and Crossref were used instead",
+  "models check: Jiang 2019 full text (paywalled; abstract only), so which phase I/II patient data it compared and whether nerve toxicity was examined are unknown",
+  "models check: Ogitani 2016 full text (not retried; abstract only), so the low-HER2 xenograft data and the model_filed claim on efficacy 8 and 9 are unchecked; no FDA review rows for either drug were opened",
+  "models check: ESMO 2020 abstract 1422MO text (Crossref title and date only), Gong ASCO 2018 abstract text (title and date only), Zheng 2026 Figure 4 and Supplementary Table S4",
+  "adjudication: Ogitani 2016 full text (AACR article page, PDF and legacy URL all HTTP 403 by curl and WebFetch; no open-access copy on Unpaywall, Semantic Scholar or Europe PMC), so the toxicology table and any T-DM1 arm in NCI-N87 remain unread",
+  "adjudication: Gong ASCO 2018 and Tamura ESMO 2016 abstract texts (Crossref holds titles and dates only); Jiang 2019 full text"
+ ],
+ "lint_after_models": "0 findings",
+ "adjudication": [
+  "Takegawa 2017 (T-DM1-resistant NCI-N87 xenograft): ruled out. No gastric patients are treated with T-DM1, so the model's claim has no patient population to be compared with; no track.",
+  "Takegawa 2019 (doi:10.1002/ijc.32408, abstract read): ruled out for this tile. The models are colorectal cancer cell lines and xenografts without HER2 amplification and the authors' claim is about colorectal cancer; the HER2-low claim for gastric patients already has a track (her2-low-breast-pdx).",
+  "Disitamab vedotin bystander co-culture experiments: ruled out. Xu 2021's references 15 and 16 for the bystander effect are general antibody-drug conjugate papers (Singh 2016; Staudacher 2017), not experiments with disitamab vedotin, so no model source is named to score. A primary bystander paper for the drug was not searched for.",
+  "Monkey toxicology for disitamab vedotin: delivered as rc48-cyno-tox (dose 4, safety 5); nothing more owed. Jiang 2019 covers monkeys only by its abstract, so the rat track stays untested.",
+  "HER2-low prediction against DESTINY-Gastric01 HER2-low cohorts: ruled in, delivered as her2-low-breast-pdx (efficacy 8 and 9).",
+  "NCI-N87 xenograft tolerability statement for disitamab vedotin: appended as safety 6 (opener, 2016) and safety 7 (contra, 2020).",
+  "Dose 2 year: the Tamura ESMO 2016 abstract (doi:10.1093/annonc/mdw435.07) has no text on Crossref and its title names breast patients; year 2017 left.",
+  "Open rule questions left for a human: GATSBY and the 2016 openers (efficacy 1, 4, 8); ILD in dose or safety; dose 4 macaque MTD stated only in the trial paper; breast model tumours and the IHC 1+ cohort on efficacy 8 and 9; the pooled virtual population on efficacy 7."
+ ]
+}

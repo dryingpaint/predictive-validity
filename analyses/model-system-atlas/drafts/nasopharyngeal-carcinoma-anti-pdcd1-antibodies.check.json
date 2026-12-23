@@ -231,6 +231,209 @@
    "status_supported": true,
    "note": "Chen 2024 full text: quote verbatim; immune-related events 48.5%, grade 3 or higher 7.6%. Huang 2022 shows the macrophage data, public after penpulimab's own patient safety (2021): retro. Partial holds: FDA reports no cytokine release syndrome, infusion reactions 3.8%, profile like the class's.",
    "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Fu 2017 (PMID 28317872, online 2017-03-20): quote verbatim in the PubMed abstract; PMC full text is not served. Opener; 2015 is a proxy for an undated study (first-in-human March 2016, Wei 2020).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "Consistency pass 2026-12-22: opener year 2015 → 2016 (paper submitted 20 July 2016; first-in-human March 2016), the year the bladder and gastric tiles use."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tang 2019 full text (online 2019-01-14): quote verbatim. Monkey occupancy public 2017, after other PD-1 antibodies' patient occupancy, so retro. ESMO 2017 phase Ia abstract (doi:10.1093/annonc/mdx376.051) not readable; could date patient occupancy to 2017.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Consistency pass 2026-12-22: the bladder and gastric tiles score this same Tang 2019 occupancy result same, with the retrodiction against nivolumab's patient occupancy dated 2017 (Fu 2017 online). Brief: a retrodiction is scored against the patient results public before it, and its first prospective prediction afterwards is a fresh entry. Draft changed to same; the 2017 retro is engagement 7. ESMO 2017 abstract (doi:10.1093/annonc/mdx376.051) read: no occupancy."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lickliter 2020 full text (online 2020-03-18): quote verbatim, an unreferenced introduction sentence. Trial enrolled from October 2015. Patients' proliferation or IFN-γ not measured; untested as for spartalizumab's assays. Same paper reports patient occupancy over 50%.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Fu 2017 abstract: IC50 3.0 and 3.1 nmol/L quote verbatim. Opener; 2015 proxy. The abstract states blocking concentrations, not an exposure target.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "Consistency pass 2026-12-22: opener year 2015 → 2016; the ligand-blockade assay now has its own model_id, apart from the T-cell saturation assay (dose 10, 13)."
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tang 2019 full text: quote verbatim; the paper itself sets troughs (8.9–174.3 µg/mL) against Fu 2017's blocking IC50 (~0.5 µg/mL), cited as ref 20. Model public before this drug's patient PK, so same. IC50-as-target is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "A model run or first made public after the same drug's patient result was known is retro, never same (dose: the drug's own earlier patient result); two systems sharing one model_id.",
+   "note": "FDA review BLA 761240: quote verbatim. The 20 µg/mL target rests on T-cell saturation above 3 µg/mL, measured on cells from phase 1 patients and first public here, after 3 mg/kg troughs were published (Tang 2019). Not Fu 2017's assay.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (dose: the drug's own earlier patient result): the >3 µg/mL saturation figure and 20 µg/mL target were first public in the 2023 review, after Tang 2019's troughs. Draft fixed. One track or two stays a rule question. Consistency pass 2026-12-22: moved to its own track (tcell-pd1-saturation-in-vitro), the id the bladder tile uses for this assay; status and year unchanged. Opener appended as dose 13."
+  },
+  {
+   "cell": "dose",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review BLA 761240: quote verbatim, from the 4-week GLP study (10, 30, 100 mg/kg); the 26-week study also gave NOAEL 100 mg/kg. Opener; 2015 proxy; first public in the review.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review: 13- to 23-fold sentence verbatim (26-week study, Day 92). Margin first public 2023, after toripalimab's own patient tolerability, so retro. Tolerability was public earlier than the note says: ASCO 2017 abstract e14581 (no DLT at 1–10 mg/kg).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review, Study TR003: quote verbatim. Opener; 2015 proxy. Doubt on the separate model_id: penpulimab's review also describes a human PD-1 knock-in mouse (HuGEMM) bearing MC38; this may be one system split across two ids.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudication_note": "Consistency pass 2026-12-22: opener year 2015 → 2016 (control antibody lot dated 2016-09-29, Liu 2019). Liu 2019 and ASCO 2017 abstract 3067 report this mouse result before the 2023 review; efficacy 10's retro year was not re-scored."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review: HR 0.52 sentence verbatim (four copies). Mouse data first public in the 2023 review, after JUPITER-02 and POLARIS-02 results, so retro; combination_with set. Junshi listing prospectus and NMPA documents not searched for an earlier disclosure.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review: quote verbatim (26-week study; one death at 100 mg/kg called not drug-related; minimal infiltrates in all groups including controls). Opener; 2015 proxy.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review (label section): POLARIS-02 sentence verbatim. Same call as penpulimab safety 2 on this model: a retrodiction that did not reproduce patient immune harms is contra by the letter; whether healthy monkeys could show them is the standing rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Finlay 2019 full text (online 2018-12-12): quote verbatim. Screen used SHR-1210 v-domains re-expressed as effector-null IgG1 (clinical drug is IgG4), not sponsor material. Opener shares 2018 with the retro; untested_reason no_prediction is a loose fit.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Finlay 2019: quote verbatim; the paper says the screen was run because SHR-1210 causes capillary hemangioma in patients. Mo 2018 full text (online 2018-05-14) confirms reactive capillary hemangiomas in 30 of 36 (83.3%). Retro.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2020,
+   "rule": "A year later than the earliest public date (congress abstract); src stays the published paper, the earlier source named in confidence_note.",
+   "note": "Yang 2021 full text: quote verbatim; Table 3 gives RCEP 140 (89.7%), grade 3 or higher 3 (1.9%). The paper says CAPTAIN was presented at ESMO 2020 (abstract 912MO, doi:10.1016/j.annonc.2020.08.1027, not readable). Status retro stands; year 2020.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "First-public-date rule: ESMO 2020 abstract 912MO, read in an archived copy, reports treatment-related events in 96.8% but no capillary-lesion rate, so year 2021 (Yang 2021) stands. Retro either way. Slides not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Independent check of the entry the adjudicator appended. FDA review BLA 761240 (bundle text, Study TR003, Figure 8 passage): quote verbatim, dose printed as 10 mg. Not in Liu 2019, the Fu 2017 abstract or the ASCO/ESMO 2017 abstracts, so first public 2023. Opener set to 2016.",
+   "checked_by": "consistency pass 2026-12-22"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Independent check. FDA review: HR 0.52 sentence verbatim; JUPITER-02 and POLARIS-02 quotes verbatim in PubMed abstracts (PMID 34341578, 33492986); NCT03581786 results posted 2022-04-18. Mouse data first public 2023, after both trials: retro. Minor activity read as partial, as in the bladder tile (open rule question).",
+   "checked_by": "consistency pass 2026-12-22"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Entry added by this pass to match the bladder and gastric tiles. Fu 2017 abstract (PubMed; online 2017-03-20): quote verbatim. Brahmer 2010 abstract (online 2010-06-01): sustained >70% PD-1 occupancy in nivolumab patients, so the monkey result is a retrodiction dated 2017.",
+   "checked_by": "consistency pass 2026-12-22"
+  },
+  {
+   "cell": "dose",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Entry added by this pass, mirroring bladder dose 7. FDA review BLA 761240 (bundle text): quote verbatim. Cells came from phase 1 patients, so 2016 at the earliest; first public 2023, so unpublished. Model track or patient occupancy stays a rule question.",
+   "checked_by": "consistency pass 2026-12-22"
   }
  ],
  "missing": [
@@ -238,13 +441,19 @@
   "Penpulimab, safety prediction with no track: Fc-silenced IgG1 with no Fc-receptor binding, said to lower immune-related harms, and an in-vitro PBMC cytokine-release assay (IL-1β, IL-6, TNF-α) read by the applicant as low cytokine-release risk (FDA review BLA 761258, secondary pharmacology; Huang 2022 doi:10.3389/fimmu.2022.924542 sets the Fc design beside patient immune-related event rates; Chen 2024 doi:10.1038/s41392-024-01865-6).",
   "Penpulimab, functional engagement assays with no track: IL-2 and IFN-γ secretion in mixed PBMC/dendritic-cell cultures and CMV-recall PBMCs (FDA review BLA 761258, Studies NCS105-00010, -00021, -00024).",
   "Tier 1 report of AK105-304 missing from patient_trials: Huang S et al. 2026, doi:10.1038/s41392-026-02645-0 (interim PFS HR 0.45, data cutoff 2024-04-29; grade 3 or higher immune-related events 4.1%).",
-  "Not searched (web search budget exhausted, Europe PMC refused): a press release or filing reporting AK105-304 before 2025, a congress report of the spartalizumab NPC trial before August 2021, and any nasopharyngeal patient-derived or humanised-mouse model compared with patients for this class."
+  "Not searched (web search budget exhausted, Europe PMC refused): a press release or filing reporting AK105-304 before 2025, a congress report of the spartalizumab NPC trial before August 2021, and any nasopharyngeal patient-derived or humanised-mouse model compared with patients for this class.",
+  "Toripalimab, second in-vivo efficacy model with no track: immunodeficient mice engrafted with human T cells bearing MC38 tumours (FDA review BLA 761240, Figure 8; the drafter reports minor activity and left it untracked).",
+  "Not read by the models checker: ESMO 2017 abstract of toripalimab's phase Ia (doi:10.1093/annonc/mdx376.051), which may date patient pharmacokinetics or occupancy to 2017; ESMO 2020 abstract 912MO of CAPTAIN (doi:10.1016/j.annonc.2020.08.1027); Fu 2017 full text; Junshi's and Hengrui's listing or NMPA documents for an earlier disclosure of the toripalimab mouse and monkey studies or any camrelizumab animal study."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
   "A model first public (2022) after other drugs of the class had already reported the same trial design in this disease (anti-PD-1 plus gemcitabine-platinum, first-line NPC, 2021): is the member drug's own later phase 3 (2024–25) a fresh prospective `same`, or still a retrodiction because the target-level answer was known before the model was public?",
   "A drug with no disease model, taken into the disease on the class's results elsewhere: the brief says the cell is an empty list, yet `cross_indication` is a model_kind. When another member has a model in the same cell, is a cross-indication track (here scored contra) right, or should that drug contribute no track?",
   "Healthy cynomolgus monkeys showing no adverse findings under PD-1 blockade, against immune-related harms in patients: is that silence a harm 'the species could have shown' (contra), given another antibody's monkeys showed mild mononuclear infiltrates, or a harm the model cannot show (untested)? The answer applies to every PD-1 tile.",
-  "When a retrodicting model's own-drug patient result and its own-disease patient result fall on either side of the model's publication date (spartalizumab safety: phase 1 2016, monkey data 2020, NPC 2021), should the track carry a `retro` entry against the earlier, other-disease result and then a fresh `same`, or one entry only?"
- ]
+  "When a retrodicting model's own-drug patient result and its own-disease patient result fall on either side of the model's publication date (spartalizumab safety: phase 1 2016, monkey data 2020, NPC 2021), should the track carry a `retro` entry against the earlier, other-disease result and then a fresh `same`, or one entry only?",
+  "Toripalimab's human PD-1 knock-in mouse with MC38 (exon-2 swap, FDA review BLA 761240) is tracked as hpd1-exon2-knockin-mouse-mc38, apart from penpulimab's hpd1-knockin-mouse-mc38 (HuGEMM, FDA review BLA 761258). Are two sponsors' human PD-1 knock-in strains carrying the same tumour one model system or two?",
+  "Is a ligand-blocking IC50 from the model paper, which the trial paper itself uses as the benchmark for troughs, a stated exposure target for a dose `same` (toripalimab dose 9)?",
+  "An in-vitro target first public after the drug's patient pharmacokinetics, and measured on patients' own cells (toripalimab's T-cell saturation above 3 µg/mL and the 20 µg/mL target): is it a retro on the earlier in-vitro track, or a separate system?"
+ ],
+ "lint_after_models": "0 findings (lint.py run by the models checker on the draft with the 15 toripalimab and camrelizumab entries)"
 }

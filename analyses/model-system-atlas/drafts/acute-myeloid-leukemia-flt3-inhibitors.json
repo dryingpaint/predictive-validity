@@ -1,6 +1,6 @@
 {
  "mechanism_key": "FLT3|inhibitor",
- "order": 17,
+ "order": 122,
  "area": "Oncology",
  "disease": "acute myeloid leukemia",
  "mondo_id": "MONDO:0018874",
@@ -14,7 +14,7 @@
  "modality_groups": [
   "small molecule"
  ],
- "class_share": 0.051,
+ "class_share": 0.047,
  "cells": {
   "engagement": [
    {

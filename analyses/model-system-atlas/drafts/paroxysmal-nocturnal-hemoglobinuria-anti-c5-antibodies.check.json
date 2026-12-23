@@ -198,6 +198,96 @@
    "status_supported": true,
    "checked_by": "CHECKER_BRIEF / fields",
    "note": "Same verbatim 761108 pharmacology sentence as engagement 6. Opener of the ravulizumab efficacy track, untested before Study 301/302; year 2018 proxy. Ravulizumab, iv, unselected correct."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "ASH 2015 abstract (Crossref record, issued 3 Dec 2015) read whole: quote verbatim, single and multi-dose SC in cynomolgus. Untested opener at 2015 is right; no zilucoplan human data were public then."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PMC10905099 quote verbatim; 8-K exhibit of 4 Dec 2017 read, so 2017 holds for patients. Retro right (eculizumab predates model). Owed earlier entry: S-1 of 30 Sep 2016 reports healthy-volunteer ex-vivo hemolysis suppression; judgement's 'no citable text' is untrue."
+  },
+  {
+   "cell": "dose",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in the ASH 2015 abstract. Untested opener, peptide, margin stated: right. The abstract says 'repeat dosing' and 'multi-dose', never 'daily'; note and short should say repeat. No mg/kg or exposure target given."
+  },
+  {
+   "cell": "dose",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim. Same holds: escalation of 26/29 was LDH-triggered, complement stayed blocked, no treatment-related serious events, so the abstract's margin held. S-1 (Sep 2016) already printed the 2.5 ug/mL monkey threshold and healthy-volunteer daily dosing; judgement wrong there."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in the ASH 2015 abstract. Untested opener at 2015 right. 'Acidified serum' is not in this abstract, which says only 'activation of the alternative pathway'; that detail comes from the 2023 paper."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim; registry -695.2 U/L and release (p=0.002; breakthrough in 7 of 11) confirmed, so 2017 holds. Retro/partial fits the retrodiction rule. Paper text says eight of 19 discontinued, legend N=11: note's '11 stopped' needs checking. Add NCT03078582 to patient_trials."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in main text; supplement figures not opened. Online 3 Aug 2023 (PubMed). Retro, partial, strengthens right. The assay showed partial protection and C3b loading; breakthrough lysis is the authors' hypothesis, so short 'reproduces switch failure' overstates."
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "consistency pass 2026-12-22",
+   "note": "S-1 of 30 Sep 2016 (EDGAR) read: quote verbatim. Healthy-volunteer ex-vivo hemolysis held at 95% or more on daily dosing, as in monkeys. Retro: eculizumab's C5 blockade (2004) predates the model. Tier 5, model side ASH 2015."
+  },
+  {
+   "cell": "dose",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "consistency pass 2026-12-22",
+   "note": "S-1 of 30 Sep 2016 read: quote verbatim. Repeat daily SC dosing held inhibition for seven days and was tolerated, as the ASH 2015 abstract stated; same, margin stated. Human plasma levels are in a figure only, not compared."
   }
  ],
  "missing": [

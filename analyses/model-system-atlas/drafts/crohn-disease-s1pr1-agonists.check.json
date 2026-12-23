@@ -1,0 +1,301 @@
+{
+ "draft": "/Users/melissadu/Documents/projects/capable/predictive-validity-register/analyses/model-system-atlas/drafts/crohn-disease-s1pr1-agonists.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Scott 2016 full text read on PMC (PMC4867749); quote is the abstract's Key Results sentence. Untested opener at 2016 stands; paper itself says human lymphocyte data preceded it."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2020,
+   "rule": "Checker 3: a year later than the earliest public date (registry posting); DRAFTER evidence rule 6",
+   "note": "Harris 2024 quote found (source uses an en dash). Retro stands, but Crohn-patient lymphocyte fall was public earlier: NCT02531113 results posted 2020-10-08 report ALC change -1.09 x10^9/L at week 12. Year 2020; keep src.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: a registry posting is a first public date. NCT02531113 posted the Crohn absolute lymphocyte count fall on 2020-10-08 (read: -1.092 x10^9/L at week 12), this track's readout. Year 2020; Harris 2024 stays src."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shimano 2019 full text read (PMC6894856, epub 2019-12-05); quote is in the abstract. Opener untested stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sugahara 2017 full text read; quote verbatim. Retro stands. Crohn-patient counts also predate the mouse paper: ECCO abstract (online 2019-01-25) reports lymphocytes at 47.7% of baseline by week 4; note should say so.",
+   "adjudication_note": "Adjudicator: note and confidence_note now name the Crohn-patient counts in ECCO DOP48 (47.7% of baseline by week 4). Status and year unchanged."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Scott 2016 abstract sentence verbatim; full text states no human exposure, lymphocyte or margin target. Untested, no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shimano 2019 abstract sentence verbatim; mg/kg doses only, no human target or margin. Untested, no_prediction stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Scott 2016 full text: quote verbatim in the Introduction; SCID transfer model confirmed in Methods. No Crohn patient result for the target before 2016 found. Earlier congress disclosure of the colitis data not searched."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Feagan 2020 abstract (PMID 32553149) carries the quote; primary endpoint is SES-CD change, single arm, so same/direction_only fits. Crossref confirms the Oct 2017 AJG congress abstract title; its text not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NCT03440385 record read: primary outcome title verbatim, 29.8% vs 30.5%, OR 0.96, p=0.8125, results posted 2024-12-05, n=606. Sponsor announcement dated 2024-03-27 found in search results; same year. patient_trials figures match the registry."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same source and quote as efficacy 1; Sprague Dawley rat TNBS colitis confirmed in Scott 2016 Methods and Results."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "As efficacy 2: Feagan 2020 abstract quote found, single-arm rule applied correctly, 2017 from the congress abstract whose title Crossref confirms."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "As efficacy 3: registry record NCT03440385 read, numbers and dates match; contra kept under the failed-track rule."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shimano 2019 Discussion sentence verbatim. Untested opener stands, but the judgement is wrong: amiselimod's Crohn result was public before the mouse paper (ECCO abstract DOP48, online 2019-01-25, doi 10.1093/ecco-jcc/jjy222.082).",
+   "adjudication_note": "Adjudicator: judgement rewritten (the amiselimod result was public 2019-01-25) and untested_reason no_prediction set, since the track's only comparison is now a retrodiction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2019,
+   "rule": "DRAFTER 'What the model is': a retrodiction is scored against the patient results public before it; contra when it did not reproduce them, including a failure",
+   "note": "Feagan quote found, but before the mouse paper (2019-12-05) amiselimod's own placebo-controlled Crohn failure was public (ECCO DOP48, 2019-01-25; DDW May 2019). The retrodiction did not reproduce it: contra, merged with entry 9.",
+   "adjudicated_status": "drop",
+   "adjudication_note": "Retrodiction rule: scored against the patient results public before the model, and a failure not reproduced is contra. One model publication gives one retrodiction entry, so this merges into efficacy 9 (contra, 2019)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2019,
+   "rule": "Checker 3: a year later than the earliest public date (congress abstract); a model first public after a patient result on the same target is a retrodiction",
+   "note": "D'Haens 2022 abstract quote verbatim; contra stands. Result first public 2019-01-25 (ECCO DOP48: CDAI-100 48.7% vs 54.1%), before the model, so year 2019 and retrodiction true, not prospective. Keep src, name the abstract.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6 and retrodiction rule: result public 2019-01-25 (ECCO DOP48, read), before the mouse paper (2019-12-05). Year 2019, retrodiction true; the model did not reproduce its own drug's controlled failure. D'Haens 2022 stays src."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Sugahara 2017 full text read (PMC5221453); quote in the abstract, five-fold weaker GIRK activation confirmed. Opener untested at 2016 stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kappos 2016 abstract (epub 2016-08-16) carries the quote; model paper online Oct-Nov 2016, so retro. Import from MS allowed in 2016. Sugahara itself cites this result against its model, so comparison_stated could be true.",
+   "adjudication_note": "Adjudicator, evidence rule 1: Sugahara 2017's Discussion sets the Kappos 2016 result beside its cardiac findings, so comparison_stated true with Sugahara 2017 as src; quote read in PMC5221453. Status and year unchanged."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Checker 3: a year later than the earliest public date (congress abstract); DRAFTER evidence rule 6",
+   "note": "D'Haens 2022 abstract quote verbatim. ECCO DOP48 abstract (online 2019-01-25, read as a fetched summary) reports the cardiac data: no clinically significant bradycardia, hourly heart rate unchanged, three mild cardiac events vs one. Same stands; year 2019.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: ECCO DOP48 (2019-01-25, read) carries the cardiac data; year 2019. Model public November 2016, before this result, so prospective: same, not retro. D'Haens 2022 stays src."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA pharmacology review PDF downloaded; quote verbatim (single-dose telemetered cynomolgus study 026002, NOAEL 0.15 mg/kg). Crohn cardiac results not readable by me either (Feagan full text blocked); registry tables list no bradycardia. Untested stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Harris 2020 full text read (PMC7413711, epub 2020-07-31); quote is the abstract's conclusion, N=24 confirmed. Opener untested at 2020 stands. Crossref and Europe PMC searches found no earlier congress report; not exhaustive."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Harris 2024 full text read (PMC11162376, online 2024-04-03); Discussion quote verbatim, ref 11 is Harris 2020; 45.4-76.8% T-cell falls confirmed. Retro stands: Harris 2020 itself says fingolimod showed the pattern in MS patients. Registry reports total count only, so 2024."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Sandborn 2016 abstract (PMID 27144850) carries the quote. Receptos 8-K exhibit 99.1 of 2014-10-27 read on EDGAR: primary met at 1 mg (16.4% vs 6.2%), Crohn read-across sentence verbatim. Opener untested at 2014 stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Feagan 2020 abstract (PMID 32553149) carries the quote; uncontrolled, primary SES-CD change, so same/direction_only under the single-arm rule. Crossref confirms the October 2017 AJG abstract title; text not read. Registry posts -2.3 (SD 6.20), posted 2020-10-08."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "NCT03440385 record read: outcome title verbatim, 29.8% vs 30.5%, OR 0.96, p=0.8125, posted 2024-12-05. patient_trials titles, dates and the judgement's study 1 and maintenance numbers match their records. Contra stands under the failed-track rule; sponsor announcement not read."
+  }
+ ],
+ "missing": [
+  "Earlier public report of the amiselimod Crohn trial, missed by the draft: D'Haens et al., ECCO 2019 abstract DOP48, J Crohns Colitis 13(Suppl 1):S055-S056, doi 10.1093/ecco-jcc/jjy222.082, online 2019-01-25 (primary endpoint not met, 48.7% vs 54.1%; lymphocytes to 47.7% of baseline; no clinically significant bradycardia). Also DDW 2019 abstract 1005, Gastroenterology 156(6):S-217, doi 10.1016/s0016-5085(19)37337-8. It moves efficacy 9 and safety 3 to 2019 and makes the 2019 mouse paper a failed retrodiction for amiselimod.",
+  "Crohn-patient lymphocyte counts for amiselimod exist (same ECCO 2019 abstract): the amiselimod engagement retro can cite Crohn patients, not only healthy volunteers. No new entry owed; status and year unchanged.",
+  "Ozanimod lymphocyte fall in Crohn patients in the NCT02531113 results record (posted 2020-10-08; outcome 'Change From Baseline in Absolute Lymphocyte Count (ALC)...', week 12 mean -1.092 x10^9/L), four years before Harris 2024.",
+  "Sponsor announcement of the YELLOWSTONE induction miss: Bristol Myers Squibb, Business Wire, 2024-03-27 (https://www.businesswire.com/news/home/20240327817166/en), seen in search results only; same year as the registry posting, to be named in confidence_note.",
+  "No model system without a track was found. Not searched: Receptos congress abstracts or filings on RPC1063 colitis models before 2016 (could move the ozanimod openers earlier), and the FDA ulcerative colitis supplement review (model_filed for the colitis models).",
+  "Models check: no further model system found. The Bristol Myers Squibb announcement of the YELLOWSTONE induction result (2024-03-27, already listed above) was not read by this check either; it gives efficacy 12 the same year. Not found, in Crossref and Europe PMC title searches only: a congress report of the multiple sclerosis subset data before 2020-07-31, or of the Crohn subset data before 2024-04-03."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Amiselimod efficacy retrodiction with mixed prior patient results: before the 2019 mouse paper the target had ozanimod's uncontrolled improvement (2017) and amiselimod's own placebo-controlled failure (Jan 2019). I read the rule as contra (it did not reproduce a failure, and it is the model's own drug); the alternative is retro with source_calls_it partial.",
+  "With entries 8 and 9 of efficacy both contra at 2019, should they merge into one retrodiction entry, or stay as two with strengthens: true on the later? The amiselimod track then has no prospective test.",
+  "Ozanimod phase 3: study 2 missed (public 2024), replicate study 1 met the same endpoint (posted 2025-11-04, p=0.0049), maintenance missed. The rules keep a failed track contra; they do not say whether the 2025 postings need an appended entry or only patient_trials.",
+  "Is a registry total lymphocyte count (ALC) the same engagement comparison as the paper's flow-cytometry subsets, so that it dates the entry (2020), or does the entry date from the subset paper (2024)?",
+  "Ozanimod monkey telemetry became public (2020) after ozanimod's own human heart-rate data: any later score is a retrodiction. May it be scored from MS or UC heart-rate results while Crohn cardiac results exist but were not read, or does it stay untested (unsettled)?",
+  "The amiselimod safety retro pairs the model with Kappos 2016, but the model paper itself cites that result against its telemetry: comparison_stated true with Sugahara 2017 as src, or a pairing?",
+  "Models check, engagement 6: the cross-indication model is itself a patient result (ozanimod in multiple sclerosis). Read literally, the engagement rule makes it a retrodiction, because fingolimod had shown the same subset pattern in patients before 2020 (Harris 2020 says so). If patient data from another disease on the same drug are not held to that rule, the entry is same. Drafter's retro kept.",
+  "Models check, engagement 6 year: this track's readout is the flow-cytometry subset pattern, which the NCT02531113 record does not report (total lymphocyte count only). I kept 2024. If the adjudicator rules on engagement 2 that the registry total count dates the comparison, the same ruling would move this entry to 2020 (later of Harris 2020 and the 2020-10-08 posting) and make it a pairing, not a stated comparison.",
+  "Models check, efficacy 10-12: the brief says a class that went to patients on another indication's data alone has an empty cell, while model_kind allows cross_indication. Here colitis animal models exist beside the ulcerative colitis result and the sponsor's 2014 release reads it across to Crohn disease, so I accepted the track.",
+  "Models check, efficacy 12: same open question as the colitis-model tracks. Induction study 1 (NCT03440372, posted 2025-11-04) met the same endpoint (31.3% vs 20.8%, p=0.0049) and maintenance (NCT03464097, posted 2025-10-09) missed both co-primaries; whether the 2025 postings need an appended entry is undecided."
+ ],
+ "lint_after_models": [],
+ "models_check": {
+  "checked_by": "CHECKER_BRIEF / models",
+  "tracks": [
+   "ozanimod-uc-patients-phase2",
+   "ozanimod-ms-patients-lymphocyte-subsets"
+  ],
+  "index_shift": "none: the merge appended the added entries after the existing ones (engagement 5-6, efficacy 10-12), so every earlier verdict still points at its entry",
+  "lint": "0 findings"
+ },
+ "adjudication": {
+  "adjudicated_by": "adjudicator",
+  "rule_answers": [
+   "1. Amiselimod efficacy retrodiction: contra. The rule scores a retrodiction against the patient results public before it and names an unreproduced failure as contra; the failure is the track's own drug in a controlled trial.",
+   "2. Efficacy 8 and 9: merged (8 adjudicated drop). One model publication against the results public before it is one retrodiction entry, not two.",
+   "3. Ozanimod 2025 postings (induction study 1 met, maintenance missed): patient_trials only. They change no status, and a failed track turns back only on patient_signal_reversed.",
+   "4. Registry total lymphocyte count dates the rodent lymphocyte-count track (2020), whose readout it is. It does not date the subset track (engagement 6 stays 2024).",
+   "5. Ozanimod monkey telemetry: stays untested (unsettled). Crohn patients have their own cardiac data, so no import; once those are read the appended entry is a retrodiction (retro or contra).",
+   "6. Sugahara 2017 citing Kappos 2016 against its model is a stated comparison (rule 1); applied to safety 2 with Sugahara 2017 as src.",
+   "7. RULE QUESTION left for a human: engagement 6 kept retro on the letter of the engagement rule (fingolimod's subset pattern in patients preceded the 2020 multiple sclerosis data). Whether a same-drug patient result in another disease is held to that rule is not written.",
+   "8. Efficacy 10-12: admissible. cross_indication is a listed model_kind, the empty-cell rule covers only tiles where no model was relied on, and the sponsor's 2014 release states the read-across."
+  ],
+  "not_read": [
+   "ECCO 2019 DOP48: read through a page fetch that returned its sentences and numbers, not the verbatim whole text.",
+   "DDW 2019 abstract 1005: title and date from Crossref only.",
+   "Bristol Myers Squibb release of 2024-03-27: HTTP 403; read through a search summary and pharmaphorum (2024-03-29).",
+   "Crohn-patient cardiac results for ozanimod (Feagan 2020 full text): not read; safety 4 stays untested."
+  ]
+ }
+}

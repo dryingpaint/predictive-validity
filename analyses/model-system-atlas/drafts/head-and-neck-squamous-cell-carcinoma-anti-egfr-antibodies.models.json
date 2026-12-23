@@ -1,0 +1,32 @@
+{
+ "tile": "head-and-neck-squamous-cell-carcinoma-anti-egfr-antibodies",
+ "searched": [
+  "sources/manifest.csv grep for futuximab, modotuximab, tomuzotuximab, Sym004, CetuGEX: no rows (no member is FDA-approved, so no regulator review to read)",
+  "PubMed esearch Sym004[tiab]: 22 records, titles screened; abstracts read for PMIDs 31679083, 31959764, 25962717, 30099818, 21825041, 25952795, 28031227",
+  "PubMed esearch tomuzotuximab[tiab] OR CetuGEX[tiab]: 5 records",
+  "PubMed esearch futuximab OR modotuximab: 14 records, all inside the Sym004 set",
+  "Europe PMC: TITLE_ABS Sym004 AND (head and neck OR HNSCC OR SCCHN): 4 records",
+  "Europe PMC full-text: (Sym004 OR futuximab) AND head and neck AND (patient-derived OR organoid OR ex vivo): 4 records, none a patient-level use of a member drug",
+  "Europe PMC full-text: (Sym004 OR futuximab) AND (head and neck OR HNSCC) AND (xenograft OR PDX), 2014-2026: 1 record (oesophageal cell lines)",
+  "Europe PMC: TITLE_ABS CetuGEX OR tomuzotuximab OR GT-MAB 5.2: 5 records",
+  "Europe PMC full-text: (CetuGEX OR tomuzotuximab) AND (xenograft OR organoid OR ex vivo OR NK cells OR cynomolgus): 9 records, none a tomuzotuximab model beyond Braig 2017",
+  "Crossref query.bibliographic CetuGEX; tomuzotuximab; Sym004 head neck; Glycotope glycooptimized anti-EGFR antibody ADCC GT-MAB 5.2-GEX (congress abstracts)",
+  "Full text read (Europe PMC open access): Fiedler 2018 (PMC5812399), Klinghammer 2021 (PMC8424211), GATTO 2022 (PMC9058922), Jones 2020 (PMC6970994), searched for preclinical, in vitro, xenograft, cynomolgus, data on file, alpha-gal, predict, infusion-related reaction, hypersensitivity",
+  "In-silico / dose-setting models: Sym004 population PK (Alifrangis 2020, PMID 31679083), abstract read",
+  "Human challenge or human genetic systems for the member drugs: none found beyond the FcγRIIIa allotype and EGFR-K521 work the draft already tracks"
+ ],
+ "added_models": [],
+ "considered_not_added": [
+  "Head and neck cancer cell lines ranked by surface EGFR (UM-SCC47, PCI30, HN5; Jones 2020, doi:10.1038/s41598-019-57153-9, full text read): Sym004 was more potent, and potentiated cisplatin, in cells with more surface EGFR. No patient comparison: the paper compares with no patient data, the Machiels 2015 abstract reports no outcome by EGFR level, and no trial gave Sym004 with cisplatin.",
+  "Tomuzotuximab glycan profile without the alpha-gal epitope (Fiedler 2018, doi:10.1136/esmoopen-2017-000303: removal 'will improve its tolerability (data on file; Glycotope GmbH)'): a product attribute, not a model system that was run; the supporting evidence is cetuximab patients' anti-alpha-gal IgE (Chung 2008), a non-member drug. Neither trial paper reports IgE-mediated hypersensitivity or anaphylaxis separately, so the narrow prediction was not measured; infusion reactions overall were more frequent than with cetuximab in RESGEX. Left for the checker's open rule question 6.",
+  "In-vitro ADCC and FcγRIIIa-binding assay as a safety predictor for tomuzotuximab: already tracked (adcc-assay-glycoengineered-egfr-mab), so not added, but the draft has no safety entry for it. Klinghammer 2021 calls the infusion-reaction excess over cetuximab 'an expected increase in the incidence of IRRs' and ties it to immune activation.",
+  "Corticosteroids inhibit CetuGEX-mediated ADCC in vitro (AACR-CIMT 2016 abstract B068, doi:10.1158/2326-6066.imm2016-b068; title only, abstract text not read): the same ADCC assay the draft tracks, and no trial measured ADCC in patients with or without steroid premedication.",
+  "Sym004 population PK model (Alifrangis 2020, doi:10.1007/s10928-019-09663-2, abstract read): fitted to 330 patients from four trials after the fact; it states no dose or exposure prediction that a head and neck trial then tested.",
+  "EGFR extracellular-domain mutant models for Sym004 (Sanchez-Martin 2016, doi:10.1158/1078-0432.CCR-15-2400, title only): a patient-level prediction compared only in colorectal cancer patients (Dienstmann 2015, Montagut 2018); no head and neck patient was analysed by these mutations.",
+  "Colorectal, oesophageal and glioblastoma Sym004 models (Oncotarget 2017 PMIDs 28978055 and 28038457; J Neurooncol 2018 PMID 29564747): other diseases, compared with no head and neck patient result.",
+  "Antibody-mixture selection screen and A431NS xenograft (Koefoed 2011, doi:10.4161/mabs.3.6.17955): the same cell-line and nude-mouse xenograft system as Pedersen 2010, already tracked as egfr-xenograft-sym004.",
+  "Tomuzotuximab animal efficacy or toxicology models: none public. Klinghammer 2021 cites 'improved antitumor potency of tomuzotuximab in preclinical evaluation' without a source, and Fiedler 2018 cites only data on file; no xenograft or cynomolgus report was found.",
+  "Patient-derived organoids, PDX co-clinical trials or ex-vivo drug-sensitivity tests with a member drug in head and neck cancer: none found.",
+  "GATTO phase 1b (tomuzotuximab plus gatipotuzumab, doi:10.1016/j.esmoop.2022.100447, full text read): mixed solid tumours with 7 head and neck or salivary patients; cites MUC1-EGFR cross-talk models for the combination, with no head and neck result to compare and a partner outside the class."
+ ]
+}

@@ -1,0 +1,429 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/reactive-cutaneous-fibrous-lesion-ccn2-antisense-sirna.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "DOI resolves to Sisco 2008 (PMID 19128261); quote verbatim in abstract. Abstract-only; oligonucleotide not named, though N.M. Dean (Excaliard founder) is an author."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "BioSpace copy of the 2011-01-10 PRNewswire release read; quote verbatim (Study 201, 28 subjects). The 2010-08-03 release covers Study 202 only, no biomarker, so 2011 stands. No numbers; tier 5 only."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Sisco abstract. Opener sits at the system's first use with another oligonucleotide; RXI-109 was never in rabbits. See rule question on the opener year."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FY2013 10-K read; quote verbatim. Filing dates Study 1201 CTGF protein result to June 2013 and Study 1202 mRNA result to July 2013. Sibling-drug model allowed; registry has no results for either trial."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "S-1 read; quote verbatim, dated March 2011 there. Rat dermal model named in a separate passage. PubMed 'RXI-109' returns nothing; no peer-reviewed dermal data found, so unpublished holds."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Sisco abstract; no dose target there. Gale 2018 full text confirms dose 'based on the parameters employed in the previous pilot study'. Sisco full text not read."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "S-1 read; quote matches apart from the filing's 'sd -rxRNA' spacing. No human dose, exposure target or margin stated; toxicology not public."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Sisco abstract. Effect size not readable (paywalled)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jensen 2018 abstract: quote verbatim. Press release 2011-01-10 reports Study 203 (21 subjects, p<0.001 at 24 weeks); registry primary difference -14.7, p<0.001, posted 2021-08-02. The 2010 release covers Study 202 only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Gale 2018 full text (PMC6191237): quote matches the abstract. Registry results posted 2015-11-20 with P 0.0219 and 0.4038. One-sided 5%, no multiplicity adjustment; authors call the 4-dose result significant. Partial is fair."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Gale quote verbatim. Registry NCT01346969 (EXC 001-204, 68 enrolled) primary: LS mean 0.0, p=1.000 and -0.3, p=0.556 at 5 mg/cm; no dose significant. NCT01038297 is Study 201. Contra follows the letter of the rules; see rule question.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: does a late-disclosed, earlier-run null trial (Study 204, first public in Gale 2018) end the track contra after the larger Phase 2b scored same in 2015? Rules date by disclosure; drafter's contra kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Sisco abstract. Same opener-year question as engagement 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest date the comparison was public, sponsor press release included",
+   "note": "10-K quote verbatim, status same holds: the 2017-12-18 release says the primary effectiveness objective was met. But Study 1402's three-month result (significantly better, four evaluations) was released 2015-10-15, so 2017 is late.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 (dating): first public date, sponsor release included. 2015-10-15 release read; entry redated and re-sourced to it, December 2017 final appended as efficacy 15. Interim-versus-final dating stays rule question 4."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Sisco abstract."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2011,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest date the comparison was public, sponsor press release included",
+   "note": "Gale quote verbatim; registry shows 0 serious events, 4 dehiscences. But the 2011-01-10 release already said EXC 001 was well tolerated in Study 203 patients, the kind of statement the draft scores for RXI-109 in 2013.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 (dating): first public date, sponsor release included. 2011-01-10 release read; entry redated 2011 on Study 203 and re-sourced to it; the Phase 2b (Gale 2018, registry 2015) appended as safety 6 with strengthens."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Sisco abstract. Same opener-year question as engagement 3."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FY2013 10-K: quote verbatim (Study 1202); Study 1201 'well tolerated', no serious local or systemic effects. Healthy volunteers with incisions, not patients; see rule question."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest date the comparison was public, sponsor press release included",
+   "note": "10-K quote verbatim. Patient tolerability in Study 1402 was public earlier: the 2015-10-15 release says both doses were well tolerated with occasional transient redness and itching.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 (dating): first public date, sponsor release included. 2015-10-15 release read (both doses well tolerated); entry redated and re-sourced to it; the December 2017 final appended as safety 7 with strengthens."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 15312464 is Liu 2004; quote verbatim in the English abstract (article in Chinese, not read). Authors' own antisense, not a member. Opener at the system's first use: same opener-year rule question as engagement 3.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "BioSpace copy of the 2011-01-10 release re-read; quote verbatim (Study 201, 28 subjects). Model side Liu 2004 abstract. Model predates any patient result, so not a retrodiction. Drafter's own pairing, sibling antisense.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liu 2004 abstract; quote verbatim. RXI-109 was never in these cells and is another modality; opener year follows the system, the open rule question on the rabbit track.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FY2013 10-K re-read; quote verbatim (Study 1202). 76% in cells vs 43-50% in skin is within 2x. Antisense in cells, siRNA in people; 'trend' is the sponsor's word. Same call as engagement 4.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liu 2004 abstract; quote verbatim (conclusion sentence). Collagen synthesis by 3H-proline fell, P<0.01. Untested opener is right; see added rule question on collagen in culture as an efficacy readout.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jensen 2018 abstract; quote verbatim. 2011-01-10 release re-read: Study 203, 21 subjects, significant reduction. Year 2011 with the paper as src follows the dating rule. Direction-only pairing with a culture readout.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Gale 2018 full text (PMC6191237); quote matches bar spacing around P. Strengthens flag correct. magnitude_basis still says 'rabbit effect size not read', copied from the rabbit track; should name the cell readout.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Gale full text; quote matches bar spacing around NCT01038297. Contra copies the rabbit track's contested Study 204 entry (efficacy 4) and should follow whatever is ruled there; rules as written allow it.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: as efficacy 4, its twin: does late-disclosed, earlier-run null Study 204 end the track contra after the Phase 2b scored same? Drafter's contra kept; the two follow one ruling."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liu 2004 abstract; quote verbatim. Sibling-only opener for RXI-109, same opener-year question as engagement 8.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (dating): year is the earliest date the comparison was public, sponsor press release included",
+   "note": "10-K FY2017 quote verbatim; same holds. I read the 2015-10-15 release: treated sites 'scored statistically significantly better' at 3 months. The 2017-12-18 release says the primary effectiveness objective was met; confidence_note says otherwise.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Settled with efficacy 6 under rule 6: redated 2015 on the 2015-10-15 release; December 2017 final appended as efficacy 16. confidence_note corrected: the 2017-12-18 release says the primary objective was met."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2025 full text (PMC12408595); quote verbatim, 3 mice per group, published 2025-08-21. Paper names no member drug or trial. Post-dates 2011-2018 patient results, so retro with partial is right.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kang 2020 abstract (PMID 32134425, epub 2020-03-05; not open access, full text not read); quote verbatim. LEM-S401 is not a member. Post-dates patient results, so retro; partial is fair given Study 204.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "RXi release of 2017-12-18 read; quote verbatim. Significance reported for one treatment arm (ISAS 7.53 points at 9 months, p=0.013). Later same-status entry of efficacy 6's track, strengthens true. Sponsor-only, open-label.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Twin of efficacy 15 on the keloid fibroblast culture track; same release and quote, read. Carries the open question on culture readouts in the efficacy cell.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2025 full text (PMC12408595) read; quote verbatim in section 3.4, 5 mice per group. Post-dates the 2011-2018 patient results, so retro, partial as efficacy 13. Paper names no member drug or trial.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 18,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Castleberry 2016 full text (PMC5518795) read; quote verbatim in the abstract. Non-member siRNA, rat burn model, online 2016-04-14, after the 2011 and 2015 patient results, so retro. Paper names no member drug or trial.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "The drafter's Phase 2b entry (Gale 2018, registry 2015-11-20), quote confirmed verbatim by the checker; now the later same-status entry after the 2011 Study 203 entry, strengthens true.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "RXi release of 2017-12-18 read; quote verbatim (no drug-related serious events; injection site pain 17.4%, erythema 11.8%). Later same-status entry after safety 5, strengthens true. Sponsor-only.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Li 2025 full text (PMC12408595) read; quote verbatim in section 3.3, 2 rabbits per group. Post-dates the 2011 and 2013 human CTGF knockdown reports, so retro. Human side is sponsor-only.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "RXI-109 Study 1402 interim results, RXi press release 2015-10-15 (https://www.biospace.com/rxi-pharma-announces-positive-interim-results-in-phase-2a-dermatology-program-with-rxi-109): 15 evaluable patients, treated revision sites 'scored statistically significantly better than the untreated revision sites in all four evaluations' at 3 months; both doses well tolerated. An efficacy and a safety entry for RXI-109 are owed at 2015, with the 2017 entries as strengthens.",
+  "RXI-109 Study 1301 (NCT02030275), FY2014 10-K filed 2015-03-30 (https://www.sec.gov/Archives/edgar/data/1533040/000119312515110334/d856407d10k.htm): 'The 3-month observations support a clinical effect of RXI-109 in hypertrophic scars'. No final result found in any later filing or the registry.",
+  "RXI-109 Study 1402 nine-month data from the first two cohorts, announced December 2016, in the FY2016 10-K filed 2017-03-30 (https://www.sec.gov/Archives/edgar/data/1533040/000119312517102730/d325199d10k.htm): the difference held for 'a subset of subjects treated with five mg/cm'; 'RXI-109 was safe and well tolerated'.",
+  "RXi press release 2017-12-18 (https://www.prnewswire.com/news-releases/rxi-pharmaceuticals-announces-positive-results-from-phase-2-trial-with-rxi-109-for-dermal-scarring-300572307.html): 'The primary effectiveness objective was met'. This answers the draft's open point on whether Study 1402 met its primary endpoint (sponsor statement only; registry has no results, status unknown).",
+  "Study 202 (NCT01037985, abdominoplasty) missed its registry primary endpoint: expert panel score at week 12, mean difference -4.3, p=0.168 (results posted 2021-08-02). The draft's patient_trials row quotes only the press release's p=0.003. Out of scoring (not hypertrophic scars), but the row should say so.",
+  "Excaliard press release 2010-08-03 (https://www.biospace.com/excaliard-announces-positive-data-from-phase-2-clinical-trial-of-its-anti-scarring-drug-exc-001): first public patient data for EXC 001 (Study 202 at 12 weeks, well tolerated) and a sponsor statement that 'In a variety of animal models of scarring, EXC 001 has demonstrated significant and reproducible reductions in scar formation', which bears on product_in_model (null in the draft) but names no model.",
+  "No further model system with a public comparison was found: PubMed returns nothing for 'RXI-109' or 'sd-rxRNA CTGF', and the Europe PMC hits for RXI-109, EXC 001 and PF-06473871 are reviews apart from Jensen 2018 and Gale 2018.",
+  "models check: Li 2025 (doi 10.3389/fphar.2025.1623640, full text PMC12408595) also re-ran the rabbit ear hypertrophic scar model with new CTGF antisense oligonucleotides (2 rabbits per group). The draft's rabbit-ear-hypertrophic-scar track for PF-06473871 has no 2025 retrodiction entry for it.",
+  "models check: mouse tension-ring hypertrophic scar model with CTGF antisense (Li 2025, same paper; C57BL/6, silicone ring, 5 mice per group) has no track. A retrodiction by a sibling oligonucleotide; the paper states no patient comparison. The MODELS stage declined it to avoid three tracks from one paper.",
+  "models check: rat third-degree burn scar model with CTGF siRNA delivered from sutures or dressings (Castleberry 2016, PMID 27108403, PMC5518795) has no track. Full text fetched through NCBI efetch names no member drug or clinical trial; it would be a retrodiction (2016) by a non-member siRNA with a scar-contraction readout.",
+  "models check: PubMed search (CCN2 or CTGF) AND (keloid or hypertrophic scar) AND (knockdown, shRNA, silencing, siRNA or antisense) returned 16 records; none beyond Liu 2004 (two papers), Jensen 2018, Gale 2018, Li 2025 and the LEM-S401 Phase 1 concerns a CTGF oligonucleotide in a scar model."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "PF-06473871 efficacy ends contra in 2018 on Study 204, a 68-subject trial that ran in 2011-12 and was first disclosed in Gale 2018, after the 100-subject Phase 2b met its primary endpoint for one regimen (2015). The rules date by first disclosure and let a contra stand, so I confirmed it; they do not say whether a late-disclosed earlier trial outranks a later, larger one.",
+  "The RXI-109 tracks on the rabbit ear model open in 2008, the system's first use with another oligonucleotide. Rule 6 says a track opens at its own drug's first use in the model, but RXI-109 was never run in it (and did not exist in 2008). Should a sibling-only track open at the system's first use, or at the drug's first public appearance (2011)?",
+  "Safety scored same for RXI-109 in 2013 on healthy volunteers with test incisions. The brief says healthy volunteers count for engagement and dose and that the tile's own patients decide safety; it does not say whether incision healing in healthy volunteers can score a wound-healing prediction.",
+  "Does an interim, open-label, sponsor-only readout (RXI-109 Study 1402 at 3 months, October 2015) date an efficacy comparison, or only the final readout at the registry's 9-month primary timepoint (first two cohorts December 2016, all cohorts December 2017)? I proposed 2015 under rule 6.",
+  "readout_tier for an antisense or siRNA drug: the draft calls CTGF mRNA and protein in treated skin 'direct' (the transcript is the drug's target). The brief's examples would also allow 'proximal' (the target's own product) for the protein. I left it.",
+  "models check: the keloid fibroblast culture tracks score efficacy from collagen synthesis in a dish (3H-proline incorporation) against clinical scar scores, direction only, in a pairing no source makes, with a model that no sponsor of a member drug is known to have relied on. The brief allows patient ex-vivo cells and sibling drugs; it does not say whether an academic cell-culture readout with no clinical counterpart can carry same/contra in the efficacy cell, or should stay untested (no_prediction).",
+  "models check: efficacy 12 copies the rabbit track's RXI-109 2017 entry (efficacy 6), for which the first checker proposed 2015. I gave efficacy 12 the same year correction; the two entries should be settled together, as should efficacy 10 with efficacy 4."
+ ],
+ "lint_after_models": [],
+ "adjudication": {
+  "adjudicated_by": "adjudicator",
+  "rule_questions": [
+   "RULE QUESTION: 1. Does a late-disclosed, earlier-run null trial (Study 204, first public in Gale 2018) end the PF-06473871 efficacy track contra after the larger Phase 2b scored same in 2015? Kept contra on efficacy 4 and its twin efficacy 10 (noted on both verdicts). If ruled same, a 2025 retro entry for the Li 2025 rabbit re-run becomes owed on the rabbit efficacy track.",
+   "RULE QUESTION: 2. Should RXI-109 tracks on a model the drug was never run in (rabbit antisense, keloid fibroblast culture) score at all, and should they open at the system's first use (2008, 2004) or at the drug's first public appearance (2011)? Kept as drafted: engagement 3, 4, 8, 9; efficacy 5, 6, 11, 12, 15, 16; safety 3, 4, 5, 7.",
+   "RULE QUESTION: 3. Can healthy volunteers with test incisions score a wound-healing safety prediction? Kept same on safety 4 (RXI-109 Phase 1, 2013).",
+   "RULE QUESTION: 4. Does an interim, open-label, sponsor-only readout (RXI-109 Study 1402 at three months, October 2015) date an efficacy comparison, or only the final one? Rule 6 was applied as written: efficacy 6 and 12 sit at 2015, the December 2017 final result at efficacy 15 and 16. If only the final readout dates it, drop the 2015 entries and the 2017 ones lose strengthens.",
+   "RULE QUESTION: 5. Is CTGF mRNA/protein knockdown by an antisense or siRNA drug readout_tier direct or proximal? Kept direct on engagement 2, 4, 7, 9 and the appended 10.",
+   "RULE QUESTION: 6. Can collagen synthesis in keloid fibroblast culture, an academic readout with no clinical counterpart, carry same/contra in the efficacy cell, or should those tracks stay untested (no_prediction)? Kept as drafted on efficacy 7-12 and 16."
+  ],
+  "missing_settled": [
+   "RXi release 2015-10-15 (read): satisfied by redating efficacy 6, efficacy 12 and safety 5 to 2015 on that release; the December 2017 final result appended as efficacy 15, efficacy 16 and safety 7 with strengthens.",
+   "FY2014 10-K, Study 1301 (read): no separate entry. Same status and same year (2015) as the Study 1402 interim, and a vaguer statement with no final result; cited in the confidence_note of efficacy 6 and 12.",
+   "FY2016 10-K, December 2016 nine-month data (read): no separate entry. An intermediate same-status readout of Study 1402 between the 2015 and 2017 entries; cited in the confidence_note of efficacy 15, efficacy 16 and safety 7.",
+   "RXi release 2017-12-18 (read): source of the appended efficacy 15, efficacy 16 and safety 7; the notes that said the primary result was unstated are corrected.",
+   "Study 202 registry result (read, NCT01037985): primary missed (p=0.168). Written into the patient_trials row and confidence_note of efficacy 4 and 10; outside scoring (abdominoplasty).",
+   "Excaliard release 2010-08-03 (read): not an entry. Study 202 is outside the tile's disease, so it dates neither efficacy nor safety; the animal-model statement names no model, so product_in_model stays null, recorded in the confidence_note of the four PF-06473871 rabbit openers.",
+   "Li 2025 rabbit re-run (read): appended as engagement 10 (retro). No efficacy entry: the PF-06473871 rabbit efficacy track ends contra, a failed model stays failed on its track, and lint rejects contra followed by retro without patient_signal_reversed. Depends on rule question 1.",
+   "Li 2025 mouse tension-ring model (read): appended as efficacy 17 (retro, partial, 2025) on its own track.",
+   "Castleberry 2016 rat burn model (read): appended as efficacy 18 (retro, 2016) on its own RXI-109 track."
+  ]
+ }
+}

@@ -1,0 +1,283 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/tenosynovial-giant-cell-tumor-csf1r-blockers.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Smith 2021 full text (PMC9398179): quote verbatim. Crossref abstract A53 (issued 2015-01) read: 'potent and durable inhibition of FMS in vivo in a pharmacokinetic/pharmacodynamic model'. 2015 opener and no_prediction hold."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6: year is the earliest public date; a paired comparison dates to the later side. House rule: keep the published paper as src, name the earlier source in confidence_note.",
+   "note": "Retro holds. Both sides were public before 2021: AACR 2016 abstract 4889 (read) reports TAM inhibition and CD16+ monocyte depletion in MC38; CTOS poster Nov 2019 (read) shows CSF1/IL-34 rise and CD16+ monocyte fall in TGCT patients.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retro kept; year 2019 applied. Evidence rule 6: a paired comparison dates to its later side (AACR 2016 abstract, CTOS November 2019 poster, both read). Smith 2021 stays src. Shared readout is CD16+ monocytes; tier stays downstream."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Smith 2021; EC50 430 and EC80 1,700 ng/mL in both Smith and the FDA review (study DCC-3014-02-0013). No human target stated; untested opener holds."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim ('IC 90' subscript). FDA review line confirms the dose 'was selected based on the manageable safety profile, PK, pharmacodynamic, and the objective responses observed'. No model-stated target found; untested, no_prediction holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PubMed abstract of West 2006 (PMID 16407111, epub 2006-01-06) read; quote verbatim in the abstract. Abstract-level read. Untested opener holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6: year is the earliest public date (congress abstract) even when a later record is the source of the status.",
+   "note": "Registry record read: primary outcome text verbatim, 8/32 and 8/24, results posted 2021-08-31. ASCO 2017 abstract 11078 (Crossref text read, issued 2017-05-20): '4 PRs in 7 evaluable pts' in phase 2 at 4 mg/kg. Status same holds; year 2017.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Same kept; year 2017 applied. Evidence rule 6: the ASCO 2017 abstract (read) dates the comparison; the tier 3 registry record stays src and sets the status."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC author manuscript of Gelderblom 2024 read; quote verbatim. NCT05059262 results posted 2025-02-24. EDGAR full-text index lists a Deciphera 8-K with EX-99.1 filed 2023-10-30 matching vimseltinib/MOTION/top-line; exhibit text blocked, not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "DRAFTER_BRIEF retrodiction rule: for efficacy, a model first public after a patient result for the same target and action, 'from a member drug or any other drug', is a retrodiction. See rule question 1.",
+   "note": "Cheng 2010 full text read; quote verbatim; 2.7-fold and the null imatinib arm confirmed. The paper cites the 2008 imatinib complete response as a CSF1R result in a PVNS patient, so by the letter the model post-dates a patient result.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does one imatinib case response (2008), a non-selective drug outside the class, make the 2010 graft model a retrodiction? Kept untested: an opener never carries retrodiction, and imatinib was null in the model."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2017,
+   "rule": "Evidence rule 6: year is the earliest public date (congress abstract).",
+   "note": "Same trial as efficacy 2: registry numbers confirmed, status same holds; ASCO 2017 abstract 11078 (read via Crossref) reported phase 2 partial responses on 2017-05-20, so the year is 2017.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Same kept; year 2017 applied. Evidence rule 6: the ASCO 2017 abstract (read) dates the comparison; the tier 3 registry record stays src."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Cheng 2010. NCT03069469 first posted 2017-03-03, so the proxy year holds. FDA review pharmacology lists cFOS, PC3 and MC38 only; no TGCT model."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2021,
+   "rule": "Efficacy rule: a single-arm trial with no success bar is scored on its primary endpoint; rule 6 dates it at the earliest public report. An earlier 2021 entry is owed (see missing); MOTION 2023 then strengthens.",
+   "note": "MOTION quote confirmed. But NCT03069469's expansion phase registers week-25 ORR as primary, and a 2021-09-17 Deciphera release (search-snippet read) gave Cohort A 8/19; published Cancer 2026. First 'same' is 2021. Phase 1 responses were public Nov 2019.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Same kept at 2023, MOTION's own first public date, now strengthens. The 2021 single-arm phase 2 result is appended as efficacy 10 (rule 6, single-arm rule). Note corrected: phase 1 responses were public November 2019."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PubMed abstracts of Tang 2021 (epub 2021-03-21) and ENLIVEN (epub 2019-06-19) read; quote verbatim in Tang's abstract. Abstract-level read. Model post-dates patient responses to CSF1R inhibitors; retro holds."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review text in the bundle: quote verbatim. No vimseltinib toxicology found in Smith 2021 beyond 'well tolerated' in MC38 mice; unpublished opener holds."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review: dog quote verbatim; CK and AST rises listed. Gelderblom Table 3 confirms periorbital edema 45%, CPK 24%, AST 23%, hypertension 17% vs 10%. Patient safety was public from 2019, so retro partial holds. Note is 26 words."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Smith 2021 full text (PMC9398179): quote verbatim. AACR 2016 abstract 4889 (Crossref, 2016-07-15) names the assay, IC50 260 nM; FDA review lists it (310 nM). CTOS 2019 poster read: no patient monocyte pERK. Untested, not_measured holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Smith 2021. AACR 2016 abstract gives only the whole-blood IC50 and no human exposure target. Untested opener at 2016 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (37 words; epub 2021-08-25). CTOS 2019 poster (deciphera.com PDF, read) reports exposure but no IC90 or whole-blood benchmark, so 2021 holds. No source states the IC90 as a target beforehand; untested, no_prediction holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract of Radi 2011 (PMID 21703406, epub 2011-05-13): quote verbatim. Full text not obtained (Europe PMC XML returned 500; PMC efetch gives abstract only). Anti-CSF1 ligand antibody stands in; untested opener holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Status table: partial agreement is `same` + source_calls_it: \"partial\". Evidence rule 3: the quote is the sentence that supports the status.",
+   "note": "Registry read: CK 41/66, AST 15/66 confirmed. Draft undercounts injury: 2 serious myocarditis (not one), 1 rhabdomyolysis, 1 drug-induced liver injury, 1 hepatocellular injury. Same on direction holds; add source_calls_it partial and fix note. Year 2017 confirmed (ASCO abstract read).",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Same kept with source_calls_it partial (status table: partial agreement). Registry re-read: 2 myocarditis, 1 rhabdomyolysis, 1 drug-induced liver injury, 1 hepatocellular injury, no causality; note and judgement corrected. Year 2017 holds."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Radi 2011 abstract: quote verbatim; abstract-level read. NCT03069469 first posted 2017-03-03 (API read), so the proxy year holds. Vimseltinib never dosed in this system; untested opener holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2019,
+   "rule": "Evidence rule 6: year is the earliest public date; a paired comparison dates to the later side. House rule: keep the published paper as src, name the earlier source in confidence_note.",
+   "note": "Gelderblom 2024 quote verbatim (refs Radi 2011 and Wang 2011). CTOS 2019 poster (Nov 2019, read): AST increased in 3 of 3 TGCT patients, CPK in 2, none grade 3, no bilirubin rises, called on-target. Same holds; year 2019.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Same kept; year 2019 applied. Evidence rule 6: CTOS November 2019 poster (read) first showed AST and CPK rises without bilirubin rises in TGCT patients; Gelderblom 2024 stays src. Wang 2011 named in confidence_note."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended from missing 1. Stacchiotti 2026 full text (PMC13507761) read: quote verbatim, week-25 response 17 of 45 in cohort A. Deciphera 8-K exhibit 99.1 of 2021-09-17 read: cohort A 8 of 19 responses, so year 2021. Genetics track; strengthens the 2017 same.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended from missing 1. Stacchiotti 2026 full text read: quote verbatim. Press release of 2021-09-17 (8-K exhibit read) sets year 2021. First same on the vimseltinib graft track; MOTION 2023 (efficacy 7) then strengthens.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Vimseltinib phase 2 expansion of NCT03069469 (single arm; week-25 ORR by central read is a registered primary outcome, expansion phase only). Cohort A 8 of 19 responses first public in Deciphera's press release of 2021-09-17 (8-K of that date is in the EDGAR index; read at search-snippet level only). Published as Stacchiotti et al., Cancer 2026, doi 10.1002/cncr.70564 (abstract read: best overall response 64% and 37% in cohorts A and B). Owed as a 'same' entry dated 2021 on the vimseltinib graft track and the genetics track, ahead of MOTION.",
+  "CTOS 2019 poster (Wilky et al., 13-16 Nov 2019, deciphera.com publication file, read): first three TGCT patients on vimseltinib with tumor shrinkage, plasma CSF1 and IL-34 rises and CD16+ monocyte falls. Sets the first public date of vimseltinib patient pharmacodynamics, pharmacokinetics and safety to 2019, ahead of Smith 2021.",
+  "AACR 2016 abstract 4889 (doi 10.1158/1538-7445.am2016-4889, read via Crossref): vimseltinib 'depleted circulating CD16+ monocyte populations' in MC38 mice, the same readout later measured in patients, and a human whole-blood monocyte pERK assay (IC50 260 nM). The engagement pairing could be proximal on monocytes rather than downstream; the whole-blood assay has no track of its own.",
+  "Cabiralizumab cynomolgus work: the protocol posted with the NCT02471716 results (Prot_000.pdf, dated 2016-08-24, uploaded 2021-08-04) has nonclinical toxicology headings 'Periorbital Edema', 'Monocyte Depletion', 'Enzyme Elevations', but the section text is redacted. Patent US 10,040,858 is reported to describe CD16+ monocyte loss in monkeys (search-snippet only, not an admissible tier). No scoreable source found, so the absence of antibody engagement, dose and safety tracks stands.",
+  "Wang et al. 2011 (Int J Toxicol 30:300-12, doi 10.1177/1091581811401920, PMID 21653914, abstract read): the CSF1R inhibitor BLZ945 raised ALT and AST in rats and monkeys with no hepatocyte necrosis. Gelderblom 2024 cites it with Radi 2011 for the sentence quoted in safety 6 ('rats and monkeys treated with CSF1R inhibitors'); it is a small-molecule CSF1R inhibitor, a closer sibling for vimseltinib than the anti-CSF1 antibody. Not named in the kupffer-cell track's model text or model_src (added by CHECKER_BRIEF / models).",
+  "CTOS 2019 poster (Wilky et al., https://www.deciphera.com/sites/default/files/publication-files/CTOS-2019-DCC3014-TGCT-Poster-Wilky-B-et-al-FINAL1.pdf, re-read): adverse-event table has AST increased in 3 of 3 and blood CPK increase in 2 of 3 diffuse-type TGCT patients, no grade 3 or higher, 'No bilirubin elevations were observed'. First public vimseltinib enzyme rises in TGCT patients, so safety 6 dates to 2019. ESMO 2021 poster 1821P (read) repeats this for 32 phase 1 patients (added by CHECKER_BRIEF / models)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does a single case response to a weak, non-selective inhibitor outside the class (imatinib, Blay 2008), which the model paper itself cites as a CSF1R result, make the 2010 graft model a retrodiction? The brief says 'a member drug or any other drug'; the drafter read that as selective drugs only. The track's latest status is 'same' either way.",
+  "When a single-arm expansion cohort with a registered primary response endpoint is first reported in a press release (2021) and published years later (2026), does the track turn 'same' at the press-release year with the paper as src, or wait for the randomized phase 3?",
+  "A congress abstract with a DOI (ASCO 2017 abstract 11078) reports interim phase 2 responses for a trial with no journal paper. Is it a tier 1 src in its own right, or only a dating source for the tier 3 registry record?",
+  "Models check, safety 4: the model paper says enzyme rises come with no hepatic or skeletal muscle injury. The cabiralizumab registry record shows the rises in most patients plus single reports of drug-induced liver injury, hepatocellular injury and rhabdomyolysis and two of serious myocarditis, with no causality given. Is that `same` (partial) on direction, or `contra` on the no-injury half? And does a registry adverse-event term satisfy the quote rule, when ASCO 2017 abstract 11078 has a full sentence ('AEs of CK elevation were asymptomatic ... a known on-target effect of CSF1R inhibition')?"
+ ],
+ "lint_after_models": [],
+ "adjudication": {
+  "adjudicated_by": "adjudicator",
+  "missing": [
+   "1: appended as efficacy 9 (genetics track) and efficacy 10 (vimseltinib graft track), same, 2021; Stacchiotti 2026 full text and the 2021-09-17 8-K exhibit read.",
+   "2: poster read; applied as the year of engagement 2 and safety 6 (2019). Dose 2 and 4 stay 2021: the poster sets exposure beside no IC90.",
+   "3: abstract read; engagement 2 text now names circulating CD16+ monocytes as the shared readout. Tier stays downstream: a cell count is not the target's own product. No entry added.",
+   "4: Europe PMC searched for cabiralizumab or FPA008 monkey work; no scoreable source found. No antibody engagement, dose or own-drug safety track added.",
+   "5: Wang 2011 abstract read; named in the confidence_note of safety 6. No separate track: Gelderblom 2024 cites it together with Radi 2011 in one sentence.",
+   "6: poster adverse-event table read; applied as year 2019 on safety 6. ESMO 2021 poster 1821P not read; the 2021-09-17 press release for it (read) repeats the enzyme finding."
+  ],
+  "rule_questions": [
+   "1: OPEN, left for a human (efficacy 4 kept untested). The track's latest status is same either way.",
+   "2: settled by the house dating rule and the single-arm rule: same at the press-release year (2021) with the 2026 paper as src; phase 3 (2023) strengthens.",
+   "3: settled for this tile: the registry record (tier 3) stays src and the abstract only dates it (rule 6). Whether a congress abstract with a DOI can itself be a tier 1 src is OPEN for a human.",
+   "4: status settled as same with source_calls_it partial (status table). OPEN for a human: whether single uncaused injury reports should turn the no-injury half contra, and whether a registry adverse-event term satisfies the quote rule (kept, since the quote must come from the cited source)."
+  ]
+ }
+}

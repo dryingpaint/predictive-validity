@@ -310,6 +310,120 @@
    "status_supported": true,
    "note": "Quote verbatim in abstract; assay was prompted by idelalisib's autoimmune adverse effects, so retro holds. Patients are CLL; number not in abstract.",
    "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AACR 2015 abstract 2671 read in full through Crossref (published 2015-08-01, meeting April 2015); quote verbatim. Untested opener at 2015 holds. Pfeiffer is a diffuse large B-cell line; no MZL model.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Model first public 2015, after idelalisib's MZL responses (2013), so retro by date holds. The abstract says single-agent activity in DLBCL, the model's own disease, was not demonstrated (existing rule question). Idelalisib side not re-read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Phillips full text (PMC10875254). ASH 2020 abstract (2020-11-05): daily-group response 57.6% (44.8-69.7), so 2020 holds. CITADEL-101's registered primary outcome is adverse events, so its earlier MZL responses set no status. Same holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "CT056 read in full through Crossref (2016-07-15); quote verbatim. Untested opener holds. 2016 is the first public statement; patients were dosed by 2015, so an earlier proxy is allowed, not required. Assay format of the 10 nM figure unstated.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Forero-Torres full text unreadable (PMC captcha, Europe PMC 500); quote matched by full-text phrase search only. CT056 confirms pathway inhibition at all doses, so 2016 holds. Same follows the tile's basophil ruling; potency figure and patient result first public together.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in CT056. Untested opener holds. The 77 nM IC90 is in Forero-Torres 2019 (phrase search hit only); the ASH 2016 abstract names the 'whole blood IC90' as the exposure reference.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 13,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_year": 2016,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date (congress abstract); DRAFTER_BRIEF evidence rule 6",
+   "note": "ASH 2016 abstract (doi:10.1182/blood.V128.22.4195.4195, 2016-12-02, read through Crossref): 'steady-state Cavg was 15-fold greater than the whole blood IC90 at the 30-mg dose'. Year 2016; same holds. Forero-Torres quote matched by phrase search only.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Accepted, DRAFTER_BRIEF dating rule 6 (earliest public date). ASH 2016 abstract (2016-12-02, re-read) states Cavg 15-fold above the whole-blood IC90 at 30 mg. Year 2016; same holds; it follows the April 2016 opener, so not retro.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in CT056. Untested opener holds; the margin was first public with the first patient data, not after it. Yue 2019's '28-day' and 'demonstrated no liver toxicities' matched by phrase search only, not read in context.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "CT056 read: no DLTs at 5-30 mg, only grade 1 transaminase rises; 2016 and same with margin hold. Margin and patient data first public together, not after (compare dose 9). Forero-Torres quote by phrase search only; Hy's Law sentence unfound.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in CT056. Untested opener holds: its 15 patients included 2 with MZL, a mixed cohort. ASH 2016 and ASCO 2017 abstracts (read) add grade 3 colitis and serious colitis or diarrhoea, also in mixed cohorts.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Phillips full text; ASH 2020 gives grade 3+ ALT/AST rises 2.0%/1.0%, so 2020 holds. Same/partial fits the liver statement; Phillips links normal ALT/AST to drug design, citing Yue. Grade 3+ colitis (7%) is scored nowhere: rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
   }
  ],
  "missing": [

@@ -98,6 +98,29 @@
       "status_supported": true,
       "checked_by": "CHECKER_BRIEF / fields",
       "note": "Protocol IB sentence verbatim. Registry: AGN-242428 oral capsules, plaque psoriasis, whyStopped 'safety reason'. Drug, route, population right; tox unpublished, so untested/unpublished stands."
+    },
+    {
+      "cell": "efficacy",
+      "index": 4,
+      "verdict": "unverified",
+      "source_resolves": true,
+      "quote_found": "verbatim",
+      "status_supported": true,
+      "rule": "DRAFTER_BRIEF 'What the model is' (no disease model relied on = empty list; untested = a model existed and nobody compared it) and rule 5 (untested_reason unpublished)",
+      "checked_by": "CHECKER_BRIEF / models",
+      "note": "Protocol v3.0 and registry read in full: quote verbatim, section 1.2.1 redacted; PASI-75 22.0/11.8/7.8%, p=0.035/0.558 correct. Unverified: no public text shows a disease-efficacy model existed, or that it was animal. Keep untested/unpublished or drop track.",
+      "adjudicated_status": "untested",
+      "adjudication_note": "RULE QUESTION: protocol (1.2.1 redacted) shows only that nonclinical findings exist; no public text names a JTE-451 disease model or its kind. 'What the model is' leaves open: untested/unpublished opener, or empty track as for ESR-114? Drafter's status kept."
+    },
+    {
+      "cell": "dose",
+      "index": 3,
+      "verdict": "confirmed",
+      "source_resolves": true,
+      "quote_found": "verbatim",
+      "status_supported": true,
+      "checked_by": "CHECKER_BRIEF / models",
+      "note": "Protocol section 1.3.3 read in full text: quote verbatim, then redacted. Nonclinical studies stated as a dose basis, target and margin not public: untested/unpublished stands. 2017 is a proxy (NCT03018509 posted 2017-01-12); model_kind animal assumed."
     }
   ],
   "missing": [
@@ -108,6 +131,7 @@
   "overall": "accept_with_corrections",
   "rule_questions": [
     "When the topical drug fails the engagement readout in the same biopsied field, does the efficacy cell become untested (target not reached, decision 4 row 1) even though the engagement model, not a PK model, set the target? The dose table is written for exposure. The draft scored engagement and efficacy both contra, so one failure counted twice.",
-    "Engagement entry 3: the 'model' (human whole-blood ex vivo IL-17 assay) and the human readout (the same assay on dosed subjects' blood) are the same measurement. Does a human ex-vivo assay whose own readout is repeated in dosed humans count as a model prediction that can turn back a contra, or is it close to tautological?"
+    "Engagement entry 3: the 'model' (human whole-blood ex vivo IL-17 assay) and the human readout (the same assay on dosed subjects' blood) are the same measurement. Does a human ex-vivo assay whose own readout is repeated in dosed humans count as a model prediction that can turn back a contra, or is it close to tautological?",
+    "JTE-451 (jte451-nonclinical-undisclosed): when the only public trace of a member's models is a redacted protocol saying nonclinical findings exist, does the efficacy cell get an untested/unpublished opener (as drafted, and as rorc-tox-undisclosed does for safety), or no track, as for ESR-114? The dose sentence names nonclinical studies as a dose basis; nothing public says a disease-efficacy model was run or of what kind."
   ]
 }

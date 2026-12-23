@@ -1,0 +1,76 @@
+{
+ "tile": "parkinson-disease-adora2a-blockers",
+ "searched": [
+  "sources/manifest.csv grep tozadenant|sipagladenant|istradefylline: no rows (neither member is FDA-approved)",
+  "PubMed esearch 'tozadenant OR SYN115 OR SYN-115': 33 records, titles screened",
+  "PubMed esearch 'sipagladenant OR KW-6356 OR KW6356': 6 records, titles screened; abstracts of 36683291, 36894319, 38178727 read",
+  "Europe PMC: (tozadenant OR SYN115) AND (haloperidol OR catalepsy OR reserpine OR MPTP), member named in title/abstract: 4 hits, none a new system",
+  "Europe PMC: (tozadenant OR SYN115 OR KW-6356 OR sipagladenant) AND occupancy AND (human OR patients): 4 hits, no human occupancy study of a member",
+  "Europe PMC: (tozadenant OR KW-6356 OR sipagladenant) AND (PBPK OR 'physiologically based' OR 'quantitative systems pharmacology' OR allometric): Lee 2019 only",
+  "Europe PMC: (tozadenant OR KW-6356 OR sipagladenant) AND (agranulocytosis OR neutropenia) AND (rat OR dog OR monkey OR toxicology OR 'reactive metabolite' OR bioactivation): 14 hits, all reviews by title, no nonclinical finding",
+  "Europe PMC: (tozadenant OR KW-6356) AND ADORA2A AND (polymorphism OR mendelian OR genetic) AND Parkinson: reviews only, no genetic comparison with a member drug",
+  "Europe PMC: (tozadenant OR SYN115) AND (iPSC OR organoid OR 'patient-derived' OR 'ex vivo') AND Parkinson: 1 hit, a mouse/pig PET tracer paper; no patient-level system",
+  "Lee 2019 full text (publisher PDF, pdftotext); Michel 2015 full text (Europe PMC XML, PMC4555651); Mancel 2016 abstract; ClinicalTrials.gov v2 NCT02240290"
+ ],
+ "added_models": [
+  {
+   "model_id": "rat-pbpk-tozadenant-gastroplus",
+   "model": "Rat-based PBPK model of tozadenant human pharmacokinetics (GastroPlus)",
+   "model_kind": "in_silico",
+   "model_first_use_year": 2019,
+   "prediction_level": "class",
+   "cells": {
+    "dose": [
+     {
+      "drug": "tozadenant",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "year": 2019,
+      "status": "retro",
+      "subjects": "healthy_volunteers",
+      "comparison_stated": true,
+      "source_tier": 1,
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "epub_year": 2019,
+      "print_year": 2019,
+      "registry_date": null,
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": true,
+      "imported_from": null,
+      "magnitude": "within_2x",
+      "magnitude_basis": "predicted against observed AUClast after one 240 mg oral dose (49.6 against 35.0 µg·h/mL, 1.4-fold); Cmax 1.8 against 1.74 µg/mL",
+      "source_calls_it": "match",
+      "population": "Six healthy men given one 240 mg oral dose of 14C-tozadenant (NCT02240290)",
+      "confidence": "medium",
+      "confidence_note": "Full text read (Molecules 24:1295, PMID 30987056, published 2019-04-02; PDF from the publisher). Table 7: observed AUClast 35.0 µg·h/mL, Cmax 1.74 µg/mL, Tmax 4 h, half-life 15 h; predicted 49.6, 1.8, 2.8 h, 17.4 h; fold errors 1.4, 1.0, 0.7, 1.2. The observed values are those of Mancel 2016 (Xenobiotica, PMID 27489076, epub 2016-09-02; abstract-level read, same numbers), which the paper cites as its clinical reference. NCT02240290 was first posted 2014-09-15 and has no results posted, so registry_date is null. The model was optimized on rat intravenous data (renal clearance adjusted to fit the rat) and scaled to human physiology; the text does not say any human data were used to fit it.",
+      "judgement": "Retro, not same: the human PK it reproduces was public in 2016, three years before the model. RULE QUESTION carried from the first check: the model forecasts human exposure at a dose already given, and states no exposure, occupancy or regimen target to dose to, nor a margin; a stricter reading of the dose rule makes this untested (no_prediction). Scored because the source itself sets predicted beside observed human exposure. Single 240 mg dose in healthy men; Phase 2b and Phase 3 gave 60 to 240 mg twice daily, and no steady-state or patient comparison was made. No separate opener: the model's first use and the comparison are the same paper.",
+      "blocked_by": null,
+      "margin_stated": false,
+      "src": "https://doi.org/10.3390/molecules24071295",
+      "srcLabel": "Lee 2019",
+      "quote": "The results of the human PK prediction showed that prediction fold error value was within two folds between the predicted and the reference clinical data",
+      "note": "A PBPK model built on rat and in-vitro data reproduced tozadenant's known human single-dose exposure at 240 mg within 1.4-fold, three years after the human study.",
+      "short": "Rat-based PBPK reproduces human PK",
+      "reason": "PBPK model followed the human PK study"
+     }
+    ]
+   }
+  }
+ ],
+ "considered_not_added": [
+  "Unilateral 6-OHDA rat, tozadenant alone without L-Dopa (Michel 2015, PLoS One, PMID 26322641, published 2015-08-31; full text read): same system as the draft's `6ohda-rat-unilateral` track, so not a missing system. It is a later result on that track: tozadenant 30 mg/kg alone raised distance travelled (p<0.001) and ipsilateral turns (p<0.01) over vehicle with no L-Dopa; no member drug was tried in patients as monotherapy except sipagladenant, and this is tozadenant's track, so it would be untested (not_measured). Left for the adjudicator to append.",
+  "Rhesus PET occupancy, MPTP marmoset, rodent indirect-pathway studies, sponsor's unpublished animal efficacy and toxicology: already tracked in the draft.",
+  "KW-6356 in-vitro receptor pharmacology and co-crystal structure (Ohno 2023, Mol Pharmacol, PMID 36894319; abstract): says its profile 'may ... help predict better clinical performance' against istradefylline; no head-to-head patient result exists and istradefylline is not a member, so no comparison.",
+  "KW-6356 population PK model (Tayama 2024, PMID 38178727; abstract) and Phase 1 PK (Tayama 2023, PMID 36683291; abstract): fitted to human data, not a preclinical model; neither abstract names an animal-derived exposure prediction.",
+  "Human A2A PET occupancy for a member drug: none found; human occupancy data exist only for non-members (istradefylline, preladenant, vipadenant).",
+  "Human genetics (ADORA2A variants, caffeine intake and Parkinson risk): no source compares it with a member drug's patient result; search returned reviews only.",
+  "Patient-derived cells, organoids, ex-vivo sensitivity, human challenge models, QSP dose-selection models: none found for either member.",
+  "Haloperidol-catalepsy and reserpine rodent models: Lee 2019 lists them for the class from a review; no published tozadenant or KW-6356 data in them found.",
+  "Black 2010 AAN abstract (Neurology 74(9):A317) and Biotie release of 2012-12-11 from the first check's `missing` list: patient-side sources, not model systems; not read here."
+ ]
+}

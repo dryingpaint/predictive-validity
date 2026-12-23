@@ -1,0 +1,394 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/esophageal-cancer-anti-pdcd1-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wang 2019 full text (NCBI PMC XML): quote verbatim. NCT02937116 first posted 2016-10-18. Opener year is a proxy; untested stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wang 2019 full text: quote verbatim; nine solid-tumour patients, types in a supplement not read. Retro stands: mouse and patient occupancy public together in 2019, after other anti-PD-1 occupancy. Results posted 2021-02-21."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhang 2018 full text: quote verbatim. No 'occupancy' text in the FDA bundle or EMA report. Model was public at AACR 2016 (abstract 5002), not first in 2018; note wording only."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wang 2019 full text: quote verbatim. The paper gives no human dose, exposure or occupancy target and no margin; untested, no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Own OCR of review p.36: quote matches except OCR 'anA431'. Mouse exposures only, no human target; untested stands. AACR 2016 abstract 5002 already reported these mice with pharmacokinetics."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Own OCR of review p.35: quote verbatim. Opener stands; 'no earlier public source found' is no longer true (EMA assessment report, 2023, describes study P14-057-CD)."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2023,
+   "rule": "DRAFTER_BRIEF rule 6 (dating): year is the earliest date the comparison was public; CHECKER_BRIEF step 3, 'a year later than the earliest public date'",
+   "note": "Quote verbatim in own OCR (p.43). EMA assessment report for Tevimbra (EMA/CHMP/359838/2023, PDF dated 2023-10-02) already gives NOAEL 30 mg/kg and '4.3 to 6.6 times the exposure in humans'. Retro stays; year 2023.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6 dating: the EMA report (2023, read) already gives NOAEL 30 mg/kg and the 4.3 to 6.6-fold margin. Year 2023 and source applied; retro stands. margin_stated on a retro entry remains rule question 3."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wang 2019 full text: quote verbatim; NCI-H292 in PBMC-humanised NOG mice. Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Xu 2022 abstract: quote verbatim; OS primary. ASCO 2020 abstract 4511 confirmed by Crossref title and date (2020-05-20); results posted 2021-01-19. Retro follows the house rule; see rule question 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lu 2022 abstract: quote verbatim. ESMO 2021 LBA52 confirmed by Crossref (2021-09). NCT03748134 has no results posted, so registry_date 2018-11-20 is a first-posted date, not a results date."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhang 2018 full text: quote verbatim. Note 'Public from 2018' is wrong: AACR 2016 abstract 5002 reported A431, BCCO-028 and BCLU-054 PBMC co-implant results (Crossref abstract read). Status and proxy year unaffected."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Shen 2022 abstract: quote verbatim. ASCO 2021 abstract 4012 confirmed by Crossref (2021-05-20); results posted 2023-12-29. Model public 2016, not 2018; retro still holds, pembrolizumab oesophageal responses were at ASCO 2015 (title-level)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Xu 2023 abstract: quote verbatim. ESMO World GI 2022 LBA-1 confirmed by Crossref title (2022-06); results posted 2023-11-07. Full text paywalled, not read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lin 2022 full text (PMC HTML): quote verbatim. NSG mice, TE-1 plus human PBMC, sintilimab 1 mg/kg with cisplatin. Patients: 6 tislelizumab, 5 sintilimab (4 of 5 responded). Received 2021-08-31, after class chemo-immunotherapy results; retro stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Lu 2025 abstract: quote verbatim; HR 0.35 confirmed. Mouse antibody not stated in the abstract. Epub 2025-04-03; no earlier congress record found in Crossref."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Own OCR of review p.43: quote verbatim (applicant's position). Opener stands; EMA report (2023) is an earlier public source than the confidence note says."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2023,
+   "rule": "DRAFTER_BRIEF: a retrodiction that did not reproduce the earlier patient results is contra; a 'no toxicity' statement is a scored safety prediction; a failed model stays failed on its track; rule 6 dating",
+   "note": "Patient quote verbatim in bundle; FDA text on heart and skin infiltrates confirmed by OCR. The study was first public in the EMA report (2023): 'No sign of toxicity', NOAEL 30 mg/kg, against known immune events. Proposes contra, 2023.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rules 6 and 7: the first public reading (EMA 2023, read) states no toxicity against known immune-mediated events, a failed retrodiction. FDA's 2024 infiltrates cannot turn a failed track back. Contra, 2023, applied."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wang 2019 full text: quote verbatim; no body-weight, tolerability or monkey text found. PubMed search found no sintilimab monkey toxicology. Untested, no_prediction stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wang 2019 full text (Europe PMC XML): quote verbatim. Supplementary Figure 1 not read. Zhang 2018 reports knock-in efficacy only, so the 2018 opener with the occupancy first public in 2019 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wang 2019 full text: quote verbatim; occupancy above 95% in all dose cohorts. 'Preclinical data' are mainly the NOG mice; knock-in values sit in an unread supplement. Retro, direction_only stands. Patients' tumour types not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wang 2019 full text: quote verbatim (Cmax subscript); half-life 35.6 h after 10 mg/kg IV in knock-in mice. No human dose, exposure or occupancy target stated; untested, no_prediction stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhang 2018 full text (NCBI PMC XML): quote verbatim, under 'Preclinical testing in cynomolgus monkeys'; route and species of the 26-week study not restated, Supplementary Table 4 not read. No human dose or exposure multiple stated. Opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Xu 2022 full text: quote verbatim; 200 mg every 3 weeks confirmed. Zhang 2018 states a tolerated dose only, no effective exposure or human multiple; retro with margin_stated kept pending rule question 3. ASCO 2018/2020 dates confirmed by Crossref, texts not read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Own OCR of the review (PDF page 37): quote verbatim but for OCR 'RO1'. Status and proxy year stand. Note 'not public until the regulator reviews' is untrue: Hong 2021 (doi:10.1002/2211-5463.13102, online 2021-02-16) reports this experiment (86.7% TGI, n=8).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2021,
+   "rule": "DRAFTER_BRIEF rule 6 (dating): a paired comparison's year is the later of its two sides' first public dates; CHECKER_BRIEF step 3, 'a year later than the earliest public date'",
+   "note": "Shen 2022 abstract (PubMed): quote verbatim. Model side was public in Hong 2021 (FEBS Open Bio, online 2021-02-16; full text read: hPD-1 transgenic mice, B16F10/GM-CSF, 10 mg/kg weekly i.p., 86.7% TGI, n=8), before ASCO 2021. Retro stays; year 2021; model_src Hong 2021.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6 dating: Hong 2021 (online 2021-02-16, read) made the mouse result public, so the pairing's later side is RATIONALE-302 in 2021. Retro stands; year 2021 and model_src applied."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhang 2018 full text: quote verbatim; TGI 84% and 100% at 1 and 5 mg/kg, MC38 in hPD-1 knock-in mice. Online 2018-09-05 (Crossref). Opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Xu 2022 full text: quote verbatim (abstract); OS primary, randomised phase 2. ASCO 2020 abstract 4511 dated 2020-05-20 by Crossref, text not read. Retro stands: mouse result public 2018, after class responses in oesophageal patients.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhang 2018 full text: quote verbatim, directly after the MC38 efficacy result. Opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Xu 2022 full text: quote verbatim; grade 3 or worse 8.5% confirmed. Contra follows the 'no toxicity statement is scored' rule; whether a short tumour study could show immune events is a rule question. ASCO 2018 abstracts confirmed by Crossref date only.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhang 2018 full text: quote verbatim; 'No drug-related clinical or pathology signals were observed (Supplementary Table 4)' follows it. Supplementary table not read. Opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Xu 2022 full text: quote verbatim; three treatment-related deaths in the sintilimab arm confirmed. Contra mirrors the first check's proposal for tislelizumab's monkey study (safety 2) and should follow its adjudication. Retrodiction rests on Crossref-dated ASCO 2018 abstracts.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Own OCR of the review (PDF page 48, applicant's position): quote verbatim, followed by 'low risk of causing acute cytokine release syndrome'. FDA's own text agrees (page 44). Europe PMC search found no earlier publication of the assay. Opener stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "EMA report read (pdftotext): Table 37 row matches with spacing collapsed; grade 3 or worse 0 in Study 302. Model side there: cytokine-release tests, 'no other toxicities were detected'. Retro kept; infusion reactions as counterpart is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhang 2018 full text: quote verbatim. Xu 2022 and Lu 2022 (ORIENT-15, full text) report no infusion reaction or cytokine release event. Untested stands; not_measured would fit as well as unsettled.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator. Desai 2020 full text (PMC7295442): quote verbatim; oesophageal cohort n=54, response rate 11.1% (Table 5). Year 2017 from the ESMO 2017 abstract (Crossref title and date only). Retro: model public 2016, after KEYNOTE-028.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator. Shen 2020 full text (PMC7304812): quote verbatim; ESCC cohort 2 of 26 responded, phase 2 primary endpoint. Xu 2020 (abstract) under patient_trials: primary endpoint safety. Retro, strengthens.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator. EMA report (pdftotext): quote verbatim; second 13-week monkey study, NOAEL 30 mg/kg, one early euthanasia at 60 mg/kg. Contra with strengthens, as the first study on this track (safety 2).",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Earlier public date for the tislelizumab mouse model: AACR 2016 abstract 5002, 'Anti-tumor activity of a novel anti-human PD-1 antibody BGB-A317 in mouse models' (doi:10.1158/1538-7445.am2016-5002, published 2016-07-15; abstract read via Crossref). It reports the same PBMC co-implant NOD/SCID models (A431, BCCO-028, BCLU-054) with tumour growth inhibition and pharmacokinetics. The draft's notes and judgements say the model was first public in April 2018.",
+  "Earlier public source for the tislelizumab monkey toxicology: EMA assessment report for Tevimbra, EMA/CHMP/359838/2023, adopted 2023-07-20, PDF created 2023-10-02 (https://www.ema.europa.eu/en/documents/assessment-report/tevimbra-epar-public-assessment-report_en.pdf; full text read). It describes study P14-057-CD (0/3/10/30 mg/kg every two weeks, 13 weeks, NOAEL 30 mg/kg, 4.3 to 6.6 times human exposure) and a second 13-week monkey study at 0/30/60 mg/kg (one female at 60 mg/kg euthanised early, 'possibly attributed to immunogenicity') that the draft does not mention. It also quotes that primate toxicity studies 'have been poor in predicting clinical toxicities for antibodies mediating immune checkpoint blockade'.",
+  "Earlier tislelizumab oesophageal patient results, none entered: Shen 2020 (doi:10.1136/jitc-2019-000437, phase 1/2 in Chinese patients, CTR20160872; phase 2 primary endpoint was objective response by tumour cohort, abstract read, ESCC cohort figures not read); Desai 2020 (doi:10.1136/jitc-2019-000453, phase 1A/1B, title only); Xu 2020 (doi:10.1158/1078-0432.CCR-19-3561, NCT03469557, epub 2020-06-19; tislelizumab plus cisplatin and fluorouracil, ESCC n=15, confirmed response rate 46.7%, primary endpoint safety; abstract read). These predate the 2021 RATIONALE-302 entry on the tislelizumab efficacy track; Desai 2020 is also the source for the maximum tolerated dose the drafter could not quote.",
+  "Tislelizumab's human PD-1 transgenic mouse with B16/F10 melanoma (FDA review BLA 761232 section 5, Study RO1-VIVO-135) is a different system from the PBMC co-implant NOD/SCID mice and is folded into that track's description; under 'two systems sharing one model_id' it would be its own untested track.",
+  "Sintilimab human PD-1 knock-in mice (Wang 2019, Supplementary Figure 1 occupancy and the pharmacokinetic study) are a second system in the same paper with no track.",
+  "Earliest patient result for the target in oesophageal cancer is earlier than Kudo 2017: pembrolizumab KEYNOTE-028 oesophageal cohort, ASCO 2015 abstract 4010 (doi:10.1200/jco.2015.33.15_suppl.4010, 2015-05-20; Crossref title only). This is what keeps the tislelizumab tracks retro once the model date moves to 2016.",
+  "Earlier public source for tislelizumab's human PD-1 transgenic mouse study (track hpd1-transgenic-b16f10-gmcsf): Hong 2021, 'Tislelizumab uniquely binds to the CC' loop of PD-1 with slow-dissociated rate and complete PD-L1 blockage', FEBS Open Bio, doi:10.1002/2211-5463.13102, PMID 33527708, online 2021-02-16 (full text read, PMC7931243). It reports B16F10/GM-CSF tumours in hPD-1 C57BL/6 transgenic mice (Biocytogen), tislelizumab 10 mg/kg i.p. weekly for 4 weeks, n=8 per group, 'approximate 86.7% tumor growth inhibition', five of eight mice responding: the same figures as FDA Table 6 for Study 135. The track's entries say the system was not public before the regulator reviews (2023-24) and give the route as iv."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Retro or same for member trials reported after the model was public? Both mouse models were first public after anti-PD-1 responses were known in oesophageal patients, so the draft scores every later member trial (ORIENT-2, ORIENT-15, RATIONALE-302, RATIONALE-306) retro. The house rule ('first made public after the patient result was known is retro, never same') supports that; DRAFTER_BRIEF's 'its first prospective prediction afterwards is a fresh entry scored as usual' would make them same. Confirmed as drafted.",
+  "Safety, tislelizumab monkey study: the applicant and EMA state no toxicity and a NOAEL of 30 mg/kg; FDA, on the same study, records immune-cell infiltrates in heart and skin. Does the stated conclusion score (contra against 21% immune-mediated events) or the findings as FDA read them (retro, partial)? And does the 2023 EMA reading fix the track as contra before the 2024 FDA reading?",
+  "Dose, margin_stated on a retro entry: the 5- to 8-fold (EMA 4.3 to 6.6-fold) margin is computed from patient exposure after the clinical dose was fixed. CHECKER_BRIEF flags 'a dose ceiling (margin_stated) where no model source stated the margin before the trial'; does that bar margin_stated on a retro entry, or make the entry untested?",
+  "Lin 2022 pools patients on both members (6 tislelizumab, 5 sintilimab) while the mice got sintilimab only. Kept on the sintilimab track; the sintilimab subset alone is 4 responders of 5. Should the entry be scored on that subset?",
+  "Models check, safety 5 (sintilimab knock-in mice): the paper says 'No abnormal body weight changes or signs of toxicity' in a 31-day tumour study at 1-5 mg/kg. The brief scores any no-toxicity statement, which gives contra against 31% immune-related events; it also says silence is a miss only on a harm the species could have shown. Is a short tumour-efficacy study able to show immune-related events, or is this untested (no_prediction)? Confirmed as drafted.",
+  "Models check, dose 7 (sintilimab monkey study): Zhang 2018 states a tolerated dose (200 mg/kg every two weeks, 26 weeks) but no effective exposure and no multiple of a human dose. Does a bare tolerated dose count as a stated margin under Decision 16 (retro, margin_stated), or is the entry untested (no_prediction)? Same question as rule question 3; confirmed as drafted.",
+  "Models check, safety 9 (cytokine-release assay): the assay predicts low risk of acute cytokine release syndrome; the EMA report tabulates infusion-related reactions (3.1%, none grade 3 or worse) and no cytokine release syndrome as such. Are infusion-related reactions the patient counterpart (retro), or is the readout not measured (untested, not_measured)? Confirmed as drafted."
+ ],
+ "lint_after_models": []
+}

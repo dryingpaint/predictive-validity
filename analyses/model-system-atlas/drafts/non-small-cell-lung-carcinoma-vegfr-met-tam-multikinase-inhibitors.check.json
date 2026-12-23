@@ -1,0 +1,246 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-vegfr-met-tam-multikinase-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text read free at insight.jci.org/articles/view/124184 (published 2 Nov 2018). It names the readout: 'significantly reduced ... monocytic MDSCs and M2 macrophages' in KLN205 tumours. No earlier sitravatinib patient immune readout found."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC10330304 full text: quote verbatim; preceding sentence cites ref 17 = Du 2018, so stated. Blood flow cytometry, n=95, supplement unread. No earlier congress biomarker report found (ESMO 2021 coverage shows none)."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2020,
+   "rule": "DRAFTER_BRIEF rule 6: year is the earliest public date; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim in PMC9890135. Same authors showed XL092 xenograft pharmacodynamics at ENA 2020 (Eur J Cancer 138:S16, doi:10.1016/S0959-8049(20)31107-2, Oct 2020); abstract text unread, so whether it names NCI-H441 is unconfirmed.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 (earliest public date; a track opens at its own drug's first use): year and model_first_use_year 2020, the ENA abstract of Oct 2020. Abstract text unread, so its naming NCI-H441 is unconfirmed; untested, not_measured."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bauer 2022 full text, verbatim. A starting-dose derivation is not an exposure target or margin. NCT02219711 first posted 2014-08-19, no results posted."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2020,
+   "rule": "DRAFTER_BRIEF rule 6: year is the earliest public date; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim (Hsu full text); no human target stated. Track opening should follow the model's first public showing, ENA 2020 abstract (Oct 2020, text unread), with the track's other entries.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 (earliest public date; a track opens at its own drug's first use): year and model_first_use_year 2020, the ENA abstract of Oct 2020. Abstract text unread, so its naming NCI-H441 is unconfirmed; untested, no_prediction."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF: a model result first public after a patient result for the same target and action is a retrodiction; reproduced = retro. House rule: never left untested or same",
+   "note": "Du 2018 itself cites Leal WCLC 2017 as showing sitravatinib 'can restore response to anti-PD-1'; Healio 19 Sep 2017 reports partial responses (IASLC PS02.08). Model public Nov 2018, after that patient result, and reproduces it.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: Du 2018 (full text read) cites the 2017 MRTX-500 responses and reproduces them, so retro at 2018, never untested. The later final ORR and phase 3 stay separate contra entries, as the brief's fresh-entry rule intends."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "He 2023 full text: target ORR 30%, 5% uninteresting; quote verbatim. Year 2021 holds: OncLive 21 Sep 2021 reports ESMO 1191O ORR 18% in 68 patients (called post hoc). Abstract itself unread."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract 37866811: quote verbatim; online 20 Oct 2023. Press release not retrieved; 2023 either way. NCT03906071 results posted 2024-06-25. Both patient_trials quotes verbatim in PMC12927297 and PMC9944269."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF rule 6: year is the earliest public date (epub before print)",
+   "note": "Quote verbatim (PMC4826192 abstract). Online 10 Dec 2015 per Crossref; PubMed entrez 18 Dec 2015; issue 26 Jan 2016. Year and model_first_use_year should be 2015. Xenografts are sarcoma lines only.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 (epub before print): online 10 Dec 2015 per Crossref, so year, epub_year and the track's model_first_use_year are 2015. Opener stays untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Bazhenova full text read (PMC11654803), quote verbatim; Bauer 13.2% (7/53) confirmed, year 2022 holds. Model side unverified: Patwardhan has no lung, RET or CBL xenograft; study closed short of planned enrolment. See rule question.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: is an under-enrolled basket cohort, numerically above its 15% null but not significant, contra or untested/unsettled, and can sarcoma xenografts carry an NSCLC patient-level track? Drafter's contra kept; patient side verified in full text."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2020,
+   "rule": "DRAFTER_BRIEF rule 6: year is the earliest public date; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim. No NSCLC patient result found for zanzalintinib (search of STELLAR-001/002, Morpheus-Lung; NCT03337698 results posted 2026-05-12). Year: xenograft tumour growth inhibition public at ENA Oct 2020 (abstract text unread).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: is a member's xenograft, public after another member's NSCLC results, a retrodiction when its own drug has no patient result? Kept untested (unsettled). Year 2020 accepted under rule 6 (ENA Oct 2020; abstract text unread)."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Bauer 2022 full text, verbatim. No source read names the organ toxicities in rats or dogs. But Du 2018 does state mouse tolerability (see missing)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Dickinson full text (PMC11067505), verbatim; 187 patients, 147 from 516-001 and 40 from 516-010, advanced solid tumours. Source states the match; mixed-cohort rule keeps it untested/unsettled. comparison_stated could be true."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2020,
+   "rule": "DRAFTER_BRIEF rule 6: year is the earliest public date; a track opens at its own drug's first use in the model",
+   "note": "Quote verbatim. No NSCLC safety result for zanzalintinib found. Year follows the track opening, ENA Oct 2020 (abstract text unread; tolerability statement in it unconfirmed).",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 (earliest public date; a track opens at its own drug's first use): year and model_first_use_year 2020, the ENA abstract of Oct 2020. Abstract text unread, so its naming NCI-H441 is unconfirmed; untested, unsettled."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Wang 2018 full text (PMC6301806; online 12 Oct 2018): quote verbatim, H1993 xenograft, 20 mg/kg, 25 days. FASEB abstract Apr 2018 keeps year 2018. No patient tumour phospho-MET in Bauer 2022 or Bazhenova 2024; untested, not_measured holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Protocol amendment 3.0 (9 Aug 2022) read: quote verbatim but general; it never calls the TGI model a xenograft. 2022 is a proxy opener (rule 6 allows); document public 2025-06-29. Bauer's 30.9 ng/mL (2022) is labelled a VEGF-R2 EC50.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; sponsor calls the two values similar. Retro holds: patient PK and biomarker data public in Bauer 2022, comparison public 2025-06-29 (uploaded 2024-11-25). Twelve other posted sitravatinib protocols searched: none carries 30.9, 36.8 or the TGI model.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (abstract sentence, full text read). Untested opener at 2018 holds; an untested entry cannot carry retrodiction. Wang itself says MET-targeting inhibitors 'are quite effective in patients with NSCLC' (non-member drugs), which bears on the open same-target rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2024,
+   "rule": "DRAFTER_BRIEF rule 5: unsettled (patients were measured, but the result is inconclusive); CHECKER_BRIEF 3: a result under conditions the model never tested is untested",
+   "note": "Quote verbatim (PMC11654803; online 8 Nov 2024). Simon design needed 24 patients; 13 evaluable, closed for feasibility, 15.4% not below the null. Only 4-5 patients had amplification, the xenograft's genotype. Inconclusive: untested, unsettled. No earlier cohort report found.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Efficacy rule (a population counts when it is the model's, 80%) and rule 5: 4 of 17 had MET amplification, the xenograft's genotype, and the cohort closed short. Untested, unsettled, whichever way the under-enrolment rule question on efficacy 5 falls."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended from missing. Du 2018 full text read: 'We observed no adverse effects of the compounds'. Sitravatinib's patient safety was public in Sept 2017 (Healio report read), so retro, partial. Later MRTX-500 harms not scored: mouse dosing too short."
+  }
+ ],
+ "missing": [
+  "Safety track for syngeneic-mouse-antipd1-tme (sitravatinib, oral): Du 2018 full text (https://doi.org/10.1172/jci.insight.124184, free at insight.jci.org) states 'We observed no adverse effects of the compounds' in KLN205, CT1B-A5 and E0771 mice at 20 mg/kg. The brief scores such a statement as a safety prediction. Sitravatinib's own patient safety was public first (Healio 19 Sep 2017: 'acceptable toxicity profile with manageable adverse events'; Du cites Leal 2017 for the same), so it is a retrodiction; MRTX-500 later had grade 3/4 treatment-related events with hypertension and diarrhoea (He 2023, doi:10.1016/j.jtho.2023.02.016).",
+  "Earlier patient result not named in the draft: IASLC Multidisciplinary Symposium in Thoracic Oncology, Chicago, abstract PS02.08 (Leal, Sept 2017; Healio 19 Sep 2017, https://www.healio.com/news/hematology-oncology/20171117/sitravatinib-plus-nivolumab-demonstrates-early-efficacy-in-advanced-nsclc): 11 patients enrolled, confirmed partial responses with sitravatinib plus nivolumab after checkpoint inhibitor. It predates WCLC MA 02.01 (Oct 2017) and the mouse paper.",
+  "Earlier public showing of the zanzalintinib xenograft work: Hsu et al., ENA 2020, 'XL092, a multi-targeted inhibitor of MET, VEGFR2, AXL and MER with an optimized pharmacokinetic profile', Eur J Cancer 2020;138 Suppl 2:S16, doi:10.1016/S0959-8049(20)31107-2; Exelixis release 9 Oct 2020. Abstract text not read.",
+  "Du 2018 notes to fix once read in full: the draft's confidence_note says full text was not retrievable and that the abstract does not name MDSCs; the full text names monocytic MDSCs and M2 macrophages, the models (KLN205 lung, CT1B-A5 pancreatic, E0771 breast) and single-agent regression."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does a non-member drug with the same kinase targets count as 'the same target and action' for retrodiction? Cabozantinib (VEGFR2/MET/AXL) had NSCLC patient efficacy and patient immune-cell readouts public before Du 2018 and Hsu 2020/2022. If yes, engagement 1-2 and every zanzalintinib efficacy and engagement entry are retrodictions.",
+  "The zanzalintinib xenograft work (public Oct 2020, paper Nov 2022) post-dates sitravatinib's NSCLC patient results (member drug: responses 2017, ORR 18% at ESMO 2021, monotherapy ORR 13.2% in Bauer June 2022). The efficacy rule makes it a retrodiction, yet house rules bar retrodiction on an untested entry. Is efficacy 6 retro, contra or untested?",
+  "Efficacy 5: can sarcoma xenografts (Patwardhan) carry a patient-level NSCLC track when the cited lung xenograft data are unpublished and the model never tested RET-, CBL- or MET-altered lung tumours? If not, the entry is untested (no_prediction) or the track is dropped; if so, is model_kind cross_indication?",
+  "Efficacy 5: the basket closed before planned enrolment and the best NSCLC cohort (RET, 21.1%, n=19) was above the 15% null numerically but not significantly. Is that contra (bar not beaten) or untested/unsettled (inconclusive)?",
+  "Efficacy 1 as retro: the patient result it post-dates was an interim positive signal (partial responses, Sept-Oct 2017), later overturned by the final ORR and SAPPHIRE. Is retro at 2018 followed by contra at 2021 the intended reading?"
+ ],
+ "lint_after_models": "0 findings"
+}

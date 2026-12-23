@@ -142,12 +142,16 @@
   {
    "cell": "safety",
    "index": 7,
-   "verdict": "confirmed",
+   "verdict": "corrected",
    "source_resolves": true,
    "quote_found": "verbatim",
-   "status_supported": true,
-   "checked_by": "CHECKER_BRIEF / fields",
-   "note": "Label quote verbatim (7.2 bpm first-dose fall in UC). Stated 'no cardiovascular effects' is a scored prediction, contradicted in UC patients: contra. Species-capability question stands as prior rule question. Etrasimod, oral."
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Safety: a silence is a miss only on a harm the species could have shown; evidence rule 5 (no_prediction)",
+   "checked_by": "consistency pass 2026-12-22",
+   "note": "Label quote verbatim (7.2 bpm first-dose fall in UC). Drafted contra. Rey 2013 (PMID 24069292, abstract): S1P1 heart-rate and AV effects are not observed in dogs, so clean dog telemetry is no checkable prediction. Etrasimod, oral.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Safety species clause and rule 5 no_prediction: dogs do not show S1P1 first-dose bradycardia (Rey 2013), so the dog's silence is not a miss. Draft status set to untested, untested_reason no_prediction. Matches the models.json record."
   },
   {
    "cell": "safety",
@@ -218,6 +222,56 @@
    "status_supported": true,
    "checked_by": "CHECKER_BRIEF / dates",
    "note": "Arena 8-K/press release 2018-03-19: OASIS 2 mg met primary and all secondary endpoints. Model side Feb 2017, so pairing year 2018. Retro stands: ozanimod UC result public 2014-10, before etrasimod's model data."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Full text (PMC11216006): quote verbatim. Opener untested at proxy 2014 stands. But confidence_note is untrue: a primary report exists, patent WO 2015/039587 Example 8 (SD rats, >50% fall at 0.01 mg/kg; priority 2013-09-22).",
+   "adjudication_note": "Opener stays untested. Year 2014 proxy becomes 2013, not 2015: rule 6 opens a track at first use in the model, and the rat study is in the priority application filed 2013-09-22. Untrue confidence_note and judgement rewritten."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2015,
+   "rule": "DRAFTER_BRIEF dating: first public date (patent, press release); a paired comparison's year is the later of the two sides.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim; retro stands. Year 2015, not 2021: rat data public 2015-03-26 (WO 2015/039587), human lymphocyte fall by press release 2015-07-30 (BioSpace item read; ~75% at 2.5 mg seen only as search snippet). F-1 of 2021-02-26 read: later.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6 dating: year 2015, the later side, set by the 2015-07-30 press release (read: about 75% lymphocyte fall at 2.5 mg); rat data public 2013-12-18. Retro stands: target-level claim, after fingolimod's human lymphocyte fall."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim. Opener untested at proxy 2014 stands. confidence_note is untrue: the rat figure (0.01 mg/kg, >50% lymphocyte fall, SD rats) is in patent WO 2015/039587, public 2015-03-26; only the 0.12 mg human scaling is new in 2024.",
+   "adjudication_note": "Opener stays untested. Year 2014 proxy becomes 2013, as on the engagement opener (rule 6, first use; priority application 2013-09-22). Confidence_note corrected: the rat figure is in the patent; only the 0.12 mg scaling is new in 2024."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "rule": "DRAFTER_BRIEF retrodiction: for dose only the same drug's own patient result, public earlier, makes a model a retrodiction.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim. Retro ground fails: rat 0.01 mg/kg public 2015-03-26 (patent), before any human result (first 2015-07-30 press release; F-1 2021-02-26 lacks the rat dose). Propose same, retrodiction false. RULE QUESTION: 0.12 mg scaling first stated 2024.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: rat 0.01 mg/kg was public in 2013, before any human result, but the 0.12 mg human scaling was first stated in 2024. Does a sponsor's later conversion count as the model stating the target? Retro kept; year 2024."
   }
  ],
  "missing": [
@@ -225,7 +279,8 @@
   "Safety, contra for etrasimod, 2023: dog CV safety pharmacology was silent (NOEL 350 mg/kg/day, FDA 216956 review) but patients' heart rate fell up to 19.4 bpm. The drafter mentions this only in a judgement. It is a different model (dog telemetry) and should be its own entry.",
   "Efficacy patient_trials: NCT02447302 (etrasimod OASIS) has no DOI; Sandborn 2020 Gastroenterology doi 10.1053/j.gastro.2019.10.035. No change to status.",
   "Searched for unreported UC failures of a member drug: none found. Ozanimod and etrasimod met their UC primary endpoints; mocravimod's UC phase 2 was terminated with no reason or results.",
-  "Safety, parallel track for the dog-silence gap: conscious guinea-pig telemetry (ponesimod, product_in_model false, non-member proxy) reproduced S1P1 first-dose HR fall and AV delay that rats and dogs did not; Bolli et al. 2013 PLoS One doi 10.1371/journal.pone.0074285 (PMID 24069292), compared with healthy-volunteer ponesimod data. No UC-patient comparison found, so at most an untested/retro note."
+  "Safety, parallel track for the dog-silence gap: conscious guinea-pig telemetry (ponesimod, product_in_model false, non-member proxy) reproduced S1P1 first-dose HR fall and AV delay that rats and dogs did not; Rey et al. 2013 PLoS One doi 10.1371/journal.pone.0074285 (PMID 24069292), compared with healthy-volunteer ponesimod data. No UC-patient comparison found, so at most an untested/retro note.",
+  "Safety, CBP-307 (added-models check): conscious beagle-dog telemetry, patent WO 2015/039587 Example 11 (public 2015-03-26; read as EP 3048103 B1, https://data.epo.org/publication-server/rest/v1.2/patents/EP3048103NWB1/document.html): 'Comparing heart rate, QT interval and QTcF interval of animals administrated with doses of sample to indexes of electrocardiogram of animals administrated with vehicle, no significant difference (P>0.05) or change trend was found'. In healthy men three had transient bradycardia, one serious with asystole at 2.5 mg (Lickliter 2024, doi 10.3389/fimmu.2024.1380975; also Connect Biopharma F-1, 2021-02-26). Candidate safety contra on its own track; no entry. The same patent is the primary source for the rat-blood-lymphocytes-cbp307 track (Example 8, SD rats). ADJUDICATED: no entry owed. A contra would contradict this tile's ruling on dog-cv-telemetry-etrasimod: dogs do not show S1P1 first-dose heart-rate or AV effects (PMID 24069292, abstract: effects 'not observed in mice, rats, and dogs with selective S1P1 receptor modulators'), so a dog's clean telemetry is not a checkable prediction of the bradycardia seen in healthy men. An untested entry was not added either: the telemetry study is public only in the patent (Example 11, read in EP 3048103 B1 and WO 2015/039587; absent from the 2013 priority application), which is outside source tiers 1-5; Lickliter 2024 mentions dogs only for the 28-day toxicology NOAEL. The stated-negative question stays with the tile's open rule question."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -235,6 +290,8 @@
   "When the drafter's chosen model (S1P3-KO mouse, a design rationale in the literature) differs from the filed safety system (cynomolgus CV study), which one is 'the model the class relied on' for the safety cell, and do both get entries?",
   "Scott 2016 was received Aug 2015, after the TOUCHSTONE topline (Oct 2014 press release), but the mouse colitis experiments probably predate the trial. Is a model paper published after the patient result a retrodiction when the experiments were run earlier?",
   "Prediction_level class: ozanimod's monkey CV study (c.2012) and etrasimod's hERG/tox ran before their own patients but after fingolimod's class bradycardia was known (2006+). Is a filed product-specific study run after the class result a retrodiction at prediction_level class? Scored here as prospective (same) because it was not motivated by the patient result.",
-  "Safety, stated negatives in a species that cannot show the harm: dog CV NOEL (safety 7) and S1P3-KO mouse (safety 2) stated no heart-rate effect, but Bolli 2013 (PMID 24069292) says mice, rats and dogs do not show S1P1 HR/AV effects. The brief scores stated 'no toxicity' as a prediction and exempts only silence; a prior adjudication made safety 7 untested. Which governs?"
- ]
+  "Safety, stated negatives in a species that cannot show the harm: dog CV NOEL (safety 7) and S1P3-KO mouse (safety 2) stated no heart-rate effect, but Rey 2013 (PMID 24069292) says mice, rats and dogs do not show S1P1 HR/AV effects. The brief scores stated 'no toxicity' as a prediction and exempts only silence; a prior adjudication made safety 7 untested. Which governs?",
+  "Dose 5 (CBP-307 rat lymphocyte track): the rat minimal active dose (0.01 mg/kg) was public in 2013, before any human result, but its scaling to a 0.12 mg human dose was first stated in the 2024 first-in-human paper. Is the model's dose target public when the animal figure is, or only when a human-equivalent dose is stated? Kept retro (drafter); the checker proposed same."
+ ],
+ "lint_after_models": "0 findings"
 }

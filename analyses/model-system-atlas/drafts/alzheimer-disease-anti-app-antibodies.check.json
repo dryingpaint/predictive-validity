@@ -218,11 +218,132 @@
    "status_supported": true,
    "note": "Quote verbatim in PubMed abstract. Crenezumab trials preceded it: retro. CREAD reported near-zero ARIA-E without excess over placebo, so 'no reported cases' slightly overstates; status holds. Split from lecanemab correct.",
    "checked_by": "CHECKER_BRIEF / fields"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "DeMattos 2012 (PMID 23217740, Neuron 6 Dec 2012) abstract carries the quote verbatim. Untested opener at first publication; PharmR confirms mE8/mE8c plaque lowering in aged PDAPP mice. Class level fits.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2016,
+   "rule": "DRAFTER_BRIEF rule 6: year is the earliest public date of the comparison (congress abstract); src is the published paper of that trial",
+   "note": "Quote verbatim in Lowe 2021b abstract; same holds as a prospective comparison. Year: first-in-human PET fall (10 mg/kg, 40-50%, P<0.0002 vs placebo) was at AAIC July 2016; published Lowe 2021a (doi 10.1002/trc2.12112, full text). AAIC abstract body unread; Alzforum confirms.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6, earliest public date: the first-in-human PET fall was presented at AAIC July 2016 (Alzforum, 24 Aug 2016). Entry moved to 2016 on Lowe 2021a, full text read; phase 1b appended as engagement 9."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Mintun 2021 abstract (PMID 33720637, epub 13 Mar 2021) carries the quote verbatim. Same after same: strengthens. Topline release January 2021, same year. Amyloid PET was a secondary outcome; engagement cell, so admissible.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in DeMattos 2012 abstract. Untested opener, proxy readout (plaque, no cognition). Model post-dates bapineuzumab's failed trials, so it is a retrodiction for this cell; the owed 2012 entry is listed under missing.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Mintun 2021 abstract; iADRS primary met (P=0.04). Topline release January 2021, same year. Donanemab's own trial post-dates the mouse paper, so a fresh prospective entry: same, not retro. See rule question on the 2012 retrodiction.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Sims 2023 abstract (PMID 37459141) carries the conclusion sentence verbatim; iADRS differences 3.25 and 2.92, both P<.001. Topline release May 2023, same year. Same after same: strengthens. NCT04437511 registry posting 2024 is later.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in DeMattos 2012 abstract. PharmR (bundle) confirms: hemosiderin-positive cells rose with 3D6, not with mE8 or mE8c, at 12.5 mg/kg weekly for 13 weeks. Species could show the harm. No earlier donanemab patient data: prospective.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 12,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2021,
+   "rule": "DRAFTER_BRIEF rule 6: year is the earliest public date of the comparison; the same drug's earlier placebo-controlled trial showed the excess first",
+   "note": "Label quote verbatim (bundle); contra holds. Year: TRAILBLAZER-ALZ already showed the excess (ARIA-H 30% vs 7%, FDA MedR; siderosis 18/131 vs 4/125, registry 15 Feb 2022). Published March 2021; NEJM safety table unread, Alzforum reports more ARIA-H.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6, earliest public date: TRAILBLAZER-ALZ's ARIA-H excess was public in March 2021 (Mintun 2021; Alzforum, 19 Mar 2021). Entry moved to 2021, quoted from the FDA medical review; NEJM table unread. Phase 3 appended as safety 13."
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Owed entry from missing. Lowe 2021b full text (PMC12280776) carries the quote in its abstract; AAIC July 2018 abstract title and Alzforum give the 2018 date. Same after the 2016 same: strengthens.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Owed entry from missing. Retrodiction rule: DeMattos (6 Dec 2012) post-dates Rinne 2010 (epub 26 Feb 2010), same target and action. mE8 reproduced the plaque fall: retro; partial because the 3D6 arm did not. Quote matches the PubMed abstract, isotope superscript aside.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Owed entry from missing. Label quote verbatim (bundle, section 5.1). Contra after the 2021 contra: strengthens. ARIA-H in Sims 2023 itself not verified; full text not open.",
+   "checked_by": "adjudicator"
   }
  ],
  "missing": [
   "safety, lecanemab, contra (model_id tg-arcswe-mab158, plus Tg2576 with mAb158), year 2023. FDA SumR, BLA 761269 (sources/761269/761269Orig1s000SumR.txt, line 346): 'In studies specifically conducted with mAb158 to microhemorrhage in Tg2576 and APPArcSwe transgenic mice, no mAb158-related microhemorrhage was seen.' PharmR studies AD-TR-009 (3 months) and the 4-month Tg2576 study are consistent. Patients: Clarity AD (van Dyck 2022, doi 10.1056/NEJMoa2212948) had ARIA-E 12.6% (abstract) and excess ARIA-H in the full text; Study 201 had ARIA-E 10% vs 1% in the Jan 2023 label (ARIA-H 6% vs 5%, no excess). The model-side numbers were first public in the Jan 2023 FDA review. Under rule 6 this contra likely sets the safety cell's latest status.",
-  "efficacy, lecanemab (only if the protofibril model is scored as predicting benefit): Study 201 missed its 12-month Bayesian ADCOMS primary (64% vs the 80% bar; Eisai release Dec 2017; Swanson 2021, doi 10.1186/s13195-021-00813-8), before Clarity AD met its primary in 2022."
+  "efficacy, lecanemab (only if the protofibril model is scored as predicting benefit): Study 201 missed its 12-month Bayesian ADCOMS primary (64% vs the 80% bar; Eisai release Dec 2017; Swanson 2021, doi 10.1186/s13195-021-00813-8), before Clarity AD met its primary in 2022.",
+  "efficacy, donanemab, model_id pdapp-me8, year 2012, retrodiction entry owed after the untested opener: the mouse paper post-dates bapineuzumab's failed phase 2 (Salloway 2009) and phase 3 toplines (2012). The tile's crenezumab track (efficacy 2, also a 2012 mouse paper) scored the same situation as a retrodiction that did not reproduce the failure (contra). The drafter instead treats the 3D6 arm as consistent with that failure and writes no retrodiction entry; see rule question. ADJUDICATOR: not appended; the drafter's treatment stands. RULE QUESTION: read literally, the retrodiction rule scores mE8's plaque clearance against bapineuzumab's failed trials (Salloway 2009, primary efficacy not significant; phase 3 toplines 2012) as contra in 2012, as on the crenezumab track. The same rule then scores donanemab's own trials as fresh entries (same, 2021 and 2023), but the status table says a failed model stays failed on its track and lint rejects contra followed by same without patient_signal_reversed. Which governs? And does the paper's 3D6 arm, which did not lower plaque, count as reproducing bapineuzumab's failure (retro instead of contra) when 3D6 is not the track's antibody and bapineuzumab is not a member?"
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -232,6 +353,9 @@
   "Safety: ARIA-E (edema) cannot be seen with histology in mice. Does a mouse study that reported only microhemorrhage count as silent on ARIA-E (not a miss), leaving only excess ARIA-H in Clarity AD to score?",
   "Efficacy: Study 201 favoured drug in direction (64% probability of a 25% effect) but missed its Bayesian gate. Against a model predicting benefit, is that a primary-endpoint miss (contra) or a directional match?",
   "Safety, retrodiction: when a paper reports its model result and the same drug's phase 1 result together (Adolfsson 2012, crenezumab), is the model prospective or a retrodiction?",
-  "Safety, retrodiction: when a model first public in Jan 2023 reproduces one earlier trial of the same drug (Study 201, no ARIA-H excess) and fails another (Clarity AD, excess), should both a retro and a contra entry stand in the same year, or only contra?"
- ]
+  "Safety, retrodiction: when a model first public in Jan 2023 reproduces one earlier trial of the same drug (Study 201, no ARIA-H excess) and fails another (Clarity AD, excess), should both a retro and a contra entry stand in the same year, or only contra?",
+  "Engagement and efficacy, retrodiction (pdapp-me8, donanemab): a model paper first public after another drug's patient results on the same target (DeMattos, Dec 2012, after bapineuzumab) is a retrodiction. When the member drug's own trials all come later, are those entries prospective (`same`, as drafted, with a separate 2012 retro/contra entry against the earlier results), or does `retrodiction: true` carry onto them as on this tile's crenezumab efficacy entry? And does a comparator arm in the same paper that matches the earlier drug's failure (3D6 did not lower plaque) count as reproducing it?",
+  "Efficacy, retrodiction (pdapp-me8, donanemab; adjudicator): a model first public after another drug's failed trials on the same target, whose result predicted benefit, is a 2012 retrodiction contra by the letter of the rule. The member drug's own later trials then succeeded and the rule says to score them as fresh entries. Does the 2012 contra stand on the same track (so the track reads contra then same, which the status table and lint forbid), sit on no track, or is no retrodiction entry written when the only earlier patient results are a non-member's? Left as drafted: untested 2012, same 2021, same 2023."
+ ],
+ "lint_after_models": "0 findings"
 }

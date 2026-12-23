@@ -468,6 +468,42 @@
    "rule": null,
    "note": "Hershberger 2019 full text: quote verbatim. Model (2016) precedes VIS410's patient result, so prospective same, paired by drafter. 2018-11-15 press release says only 'safe and well tolerated'; the enhancement statement is first in the 2019 paper.",
    "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 14,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2008,
+   "rule": "Rule 6 (dating): the year is the earliest public date, and a track opens at its own drug's first use in the model",
+   "note": "PMC7094693 full text: quote verbatim (non-breaking spaces; sentence cut before 'in vivo with IC50'). Untested, not_measured right. The plaque data are in the paper's reference 92, published as WO2009002516 on 2008-12-31 (read). 2011 abstract unread.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does a patent publication set a first public date? Rule 6 lists none, and 2008 precedes the system's model_first_use_year (2011). Patent read: F3 plaque data, published 2008-12-31. Kept 2014, untested."
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "NCT02423577 (API): summary quote verbatim; first posted 2015-04-22, results 2017-08-14; shedding 51/53 vs 22/26, RR 1.14, p=0.14; prevention design. Single untested entry matches the tile's CT-P27 and CR8020 registry-only challenge entries; not_measured fits.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Owed entry appended. NCT02423577 (API) read: outcome description verbatim; shedding 51/53 vs 22/26, RR 1.14, p=0.1436; first posted 2015-04-22, results 2017-08-14. No patient trial, so untested, not_measured, dated as efficacy 16.",
+   "checked_by": "adjudicator"
   }
  ],
  "missing": [
@@ -477,7 +513,9 @@
   "CT-P27 has no dose or safety track; the challenge study NCT02071914 and the patient trial NCT03511066 both posted results.",
   "VIS410 challenge study was presented at the American Thoracic Society conference in 2016 (Trevejo et al., reference 9 of Hershberger 2019), an earlier public source for its gastrointestinal events than the 2020 paper.",
   "Gedivumab outpatient monotherapy registry record NCT02623322 (posted 2019-01-08): time to total symptom score <=7 was longer on 3,600 mg than placebo (74.2 vs 44.5 h, HR 0.63, p=0.03), a patient result against the drug that the draft does not show.",
-  "Not found, because the search tool was rate-limited: any 2017 Roche pipeline or congress disclosure of the CRANE failure (trial completed 2017-05-23), which would move three 2018 entries to 2017, and any 2014 congress report of the gedivumab challenge or phase 1 results."
+  "Not found, because the search tool was rate-limited: any 2017 Roche pipeline or congress disclosure of the CRANE failure (trial completed 2017-05-23), which would move three 2018 entries to 2017, and any 2014 congress report of the gedivumab challenge or phase 1 results.",
+  "Flufirvitide has no engagement entry on the human challenge track (human-influenza-challenge-volunteers), though the only posted outcome of NCT02423577 is virologic (share shedding virus, days 2 to 10), the readout the other members' challenge tracks carry in engagement. Adjudicator: appended as engagement 15 (2015, untested, not_measured) from the registry record.",
+  "Flufirvitide (F3) in ferrets: intranasal dosing around H3N2 challenge is described only in the patent family (WO2009002516, published 2008-12-31; US8222204), not in an admissible tier 1-3 source, so the mouse-ferret challenge system has no flufirvitide track. Adjudicator: not appended. WO2009002516 was read (F3 lowered ferret nasal-wash titres by more than 2 log10), but rule 2 admits no patent at any tier and rule 3 needs a quote from an admissible source. A 2014 Biophysical Society abstract (doi 10.1016/j.bpj.2013.11.3923, read on the first author's institution page) says only 'animal studies', naming no species."
  ],
  "overall": "accept",
  "rule_questions": [
@@ -489,6 +527,11 @@
   "A dose projection first published in the same paper that says it was verified, after the human PK existed (Gupta 2016): prospective `same` or `retro`?",
   "Is the lowest active dose in a dose-ranging challenge study a regimen target for the dose cell when the source names no concentration (gedivumab 3,600 mg)?",
   "The challenge study's primary readout (qRT-PCR load) did not move in patients while its secondary (culture) did (VIS410): `same` with partial, or `contra`?",
-  "A safety study whose stated conclusion covers subtherapeutic concentrations only, compared with patients dosed at therapeutic levels (gedivumab antibody-dependent enhancement, 2026): `retro` or `untested`?"
+  "A safety study whose stated conclusion covers subtherapeutic concentrations only, compared with patients dosed at therapeutic levels (gedivumab antibody-dependent enhancement, 2026): `retro` or `untested`?",
+  "Does a patent application publication set a first public date? Flufirvitide's plaque-assay data were public in WO2009002516 (2008-12-31), before the 2014 paper; rule 6 lists no patents, and 2008 would precede the cell-culture system's model_first_use_year of 2011.",
+  "Badani 2014 is a review by the peptide's developers whose citation for the plaque data is their own patent. Does it count as a tier 1 source, given that reviews are not a source?",
+  "Engagement counts healthy volunteers. FF-3 given to challenge volunteers did not lower the share shedding virus (results posted 2017-08-14). The tile treats inoculated volunteers as a model, so the cell-culture track stays untested; if they count as dosed humans it is contra at 2017.",
+  "A registry-only challenge study with no patient counterpart: one untested entry at the registration year carrying the result posted in 2017 (as drafted, and as for CT-P27), or an opener at 2015 plus a second untested entry at the 2017 posting?",
+  "Can a patent application be the source of a model-side opener when it is the only place a member drug's animal data appear (flufirvitide in ferrets, WO2009002516)? Rule 2 lists no tier for patents, so no ferret track was opened."
  ]
 }

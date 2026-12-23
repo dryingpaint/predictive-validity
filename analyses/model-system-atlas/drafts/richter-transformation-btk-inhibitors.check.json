@@ -348,6 +348,29 @@
    "adjudicated_status": "retro",
    "adjudication_note": "Retrodiction rule: the 2019 xenograft result follows patient responses of 2012-2015 and reproduces a partial, variable effect, so retro with partial. Chakraborty 2021 Figure 7A is named in its confidence_note.",
    "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 20,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Reiff 2018 full text read (PMC6261467); quote verbatim. Online 9 Aug 2018. ASH 2016 abstract has only the E\u03bc-TCL1 CLL mice; no earlier public Richter-model result found (Crossref, WebSearch; ASH 2017 programme not searched). Untested opener at 2018 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 21,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "rule": "Evidence rule 2: a higher-tier record of the same trial sets the status; house dating rule: src is the published paper; retrodiction rule (target rule; first prospective prediction afterwards)",
+   "note": "ASH 2019 abstract read: quote verbatim, 2019 holds (ASH 2018, EHA 2019: no Richter patients). Woyach 2024, which must be src, unreadable (403), so Richter result unconfirmed there. Retro follows efficacy 10; rules could read same/partial.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: does a 6-patient secondary-endpoint subset score, and may an abstract stay src (tier 1) when the published paper (Woyach 2024) is unreadable? Drafter's retro kept. Target rule and house rule exclude same; abstract quote re-read verbatim."
   }
  ],
  "missing": [

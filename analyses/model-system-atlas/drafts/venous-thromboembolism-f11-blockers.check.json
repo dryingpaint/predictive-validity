@@ -1,0 +1,419 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/venous-thromboembolism-f11-blockers.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Thomas 2019 full text (PMC6462747): quote verbatim, cites ref 27 (Buchmueller, RPTH 2017 suppl). The 2017 abstract itself could not be opened; year rests on that reference."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in full text; epub 2019-02-14. Prospective holds: earliest other FXIa-inhibitor human aPTT found is BMS-962212 (Perera 2018, PMID 29346838, online Jan 2018), after the 2017 abstract. Antisense is another action."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Evidence rule 6: year is the earliest public date",
+   "note": "Quote verbatim (Wong abstract/full text). PB0121's title, as Perera 2022 ref 30 gives it, names rabbit thrombosis and hemostasis only; whether it held plasma aPTT is unknown, so 2020 vs 2021 (Dilger epub 2021-09-08) is open.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 allows a proxy year for an opener. PB0121 could not be opened and its title names no plasma aPTT, so 2020 stays as a proxy at low confidence; the 2021 retro does not depend on it."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Perera full text (PMC8841437): quote verbatim; epub 2021-09-24. Retro holds on either model date: BMS-962212 (2018) and osocimab (Feb 2019) human aPTT results came first."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; Thomas 2019 states no dose, exposure target or margin taken from the rabbit work. Untested, no_prediction stands. Abstract itself not opened."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Perera full text. NCT02608970 start 2015-12-31 confirmed in the registry; 2015 is an allowed proxy. Target value and models unpublished."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Dose: same on a target the model system never stated (a sponsor trough) is not allowed; evidence rule 5 unpublished",
+   "note": "Quote verbatim, but it names no trough value and does not say the trough was reached; it hedges a minimum active dose. Target comes from unpublished sponsor models: untested, unpublished.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose rule: same needs a target the model system stated and a source saying it was reached. The trough is unpublished and the sentence hedges: untested, unpublished (rule 5). Draft status field left as drafted; text reworded."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; ref 27's title in Thomas 2019 reads 'strong antithrombotic efficacy without an increased risk of bleeding in rabbit models', RPTH 2017. Abstract text not opened: model type and doses unknown."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 2: model_src tier 1-3; rule 3: a status needs a quotable source",
+   "note": "JAMA abstract: quote verbatim, primary outcome, noninferiority design as noted. Model side is an unread congress abstract known by title, not a tier 1-3 source. No earlier FOXTROT presentation found; search not conclusive.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is an unread congress abstract, known by its title in a tier 1 paper's reference list, enough for the model side of a paired same (rules 2 and 3)? ISTH 2017 abstract still unopened; drafter's same kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Wong full text. Perera 2022 ref 30 gives PB0121's title (prevents and treats arterial thrombosis in rabbits, ISTH July 2020), so 2020 holds for the efficacy content at title level."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6: year is the earliest date the comparison was public (congress abstract)",
+   "note": "Retro stands, but both sides were public in 2020: FOXTROT Jan 2020, PB0121 July 2020 (title per Perera ref 30). Year 2021 is later than the earliest public date. Arterial-vs-venous is a rule question.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: does an arterial rabbit model predict for venous-thrombosis patients (retro, direction only) or make no prediction (untested)? Drafter's retro kept. Year set to 2020 under rule 6: PB0121 (July 2020, title only) follows FOXTROT."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6: a track opens at its drug's first public use in the model (congress abstract)",
+   "note": "Quote verbatim, but its ref 29 is Wang et al., rabbit AV-shunt model, ISTH 2020 poster PB0179. The shunt data were public in July 2020, not unpublished in 2021; opener year 2020 and the note needs rewording.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: a track opens at first public use. Perera 2022 ref 29 is poster PB0179, ISTH July 2020: year and model_first_use_year set to 2020, note reworded, reason unsettled. Poster text not opened (title only)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2020,
+   "rule": "Evidence rule 6: year is the earliest public date even when a later paper is the source",
+   "note": "Quote verbatim (Wang 2023, epub 2023-04-24); retro stands. With PB0179 public July 2020, after FOXTROT, the retrodiction dates from 2020; 2023 is the tier-1 source and the stated comparison with milvexian's trial.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6 and the house dating rule: the retro dates from PB0179 (July 2020, after FOXTROT), Wang 2023 kept as src. Entry now pairs with FOXTROT; the paper's stated comparison with milvexian's trial is appended as efficacy 16."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Salomon 2011 abstract (PMID 21057700): quote verbatim; epub 2010-11-05. Preis 2017 not re-read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "JAMA abstract: quote verbatim; paired with Salomon. Direction only. Antisense trial (epub 2014-12-07) reduces FXI synthesis, a different action; left uncounted as drafted, raised as a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NEJM full text (PMC9540352): quote verbatim; epub 2021-11-15; registry results 2022-07-15 confirmed. Strengthens is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Wang 2006 abstract (PMID 16961605): quote verbatim within the conclusion sentence."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "JAMA abstract: quote verbatim. Pairing with the knockout mouse is direction only, as drafted."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NEJM full text: quote verbatim. Strengthens is right."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Thomas 2019; ref 27's title states no increased bleeding risk in rabbit models. Abstract text not opened."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; the paper itself sets human bleeding time beside the rabbit observations, so the comparison is stated in a tier 1 source. Healthy volunteers."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "JAMA abstract: quote verbatim. Thomas 2019 would serve as a tier 1 model_src for the rabbit no-bleeding finding in place of the unread abstract. Trial not sized for bleeding, as the draft says."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Wong. PB0121's title (Perera ref 30) ends 'at doses that preserve hemostasis', so a hemostasis result was public in July 2020 at title level. Abstract text not opened."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NEJM full text: quote verbatim; 38/923 (4%) vs 12/296 (4%) any bleeding confirmed. Prospective is supported by PB0121's title; no milvexian human result public before July 2020 was found (search not exhaustive)."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Evidence rule 3: the quote must support the entry; rule 4",
+   "note": "Quote is verbatim but is about DVT; the abstract says nothing on bleeding, so the cited source does not hold the safety prediction. Salomon 2006 (PMID 16919078) reports site-dependent surgical bleeding in severe deficiency.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 3: the quote must support the entry. Source changed to Salomon 2006 (abstract read), which reports surgical bleeding in severe FXI deficiency; quote verbatim, note reworded. Untested opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NEJM full text: quote verbatim; the paper itself sets the bleeding finding beside congenital FXI deficiency."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Wang 2006 abstract: quote verbatim."
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "JAMA abstract: quote verbatim; direction-only pairing with the knockout mouse."
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NEJM full text: quote verbatim. Strengthens is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PubMed abstract (PMID 18349091): quote verbatim. Untested opener at 2008 stands. Li 2009 abstract (epub 2009-07-06) confirms two independent F11 SNPs tied to DVT and FXI level. Full text not opened.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the JAMA abstract (PMC6990695 gave abstract only; epub 2020-01-14). Georgi full text read: venous thrombosis OR 0.1. Model dates from 2008, so prospective whether or not the 2014 antisense trial counts. No earlier congress report found.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NEJM author manuscript (PMC9540352): quote verbatim, epub 2021-11-15, benchmark prespecified, dose-response significant. Strengthens is right. Direction-only pairing by the models agent, as stated.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Georgi full text (PMC6824502, epub 2019-09-27): quote verbatim; major bleeding OR 0.69 (0.45-1.04). Bezemer and Li abstracts hold no bleeding analysis, so no 2008 prediction exists; opening at 2019 versus first-use year is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: rule 6 opens each cell at model_first_use_year (2008), but the variant studies held no bleeding analysis before Georgi 2019. Is a 2008 untested opener owed? Opener left at 2019."
+  },
+  {
+   "cell": "safety",
+   "index": 12,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Retrodiction, dose and safety: only the same drug's own patient result, public earlier, makes a model a retrodiction",
+   "note": "Quote verbatim (JAMA abstract). Georgi (2019-09-27) precedes the trial (2020-01-14) but follows osocimab's volunteer study (2019-02-14, no bleeding signal). If volunteer results count as the drug's own earlier result, this is retro. Georgi is Bayer-authored.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: for safety, does the drug's healthy-volunteer study (Thomas 2019, February 2019, no bleeding) count as its own earlier patient result? If so Georgi 2019 is a retrodiction and this is retro. Drafter's same kept."
+  },
+  {
+   "cell": "safety",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "NEJM full text: quote verbatim. Milvexian's own first human data (Perera, epub 2021-09-24) follow Georgi 2019, so prospective. Strengthens follows entry 12; if 12 becomes retro this is the track's first same.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended from missing item 4 (patient aPTT). Weitz 2021 full text read (PMC9540352): quote verbatim; dose-dependent rise in aPTT ratio. Retro by the target rule, as engagement 4; strengthens."
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "RULE QUESTION: is milvexian's own trial a fresh prospective test of a model public since 2020 (same) or still a retrodiction after FOXTROT? Scored retro, strengthens. Wang 2023 full text read: quote verbatim. Year 2021, both sides public."
+  },
+  {
+   "cell": "safety",
+   "index": 14,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended from missing item 5 (osocimab on the FXI-deficiency track). Weitz 2020 and Salomon 2006 abstracts read; quotes verbatim. Paired, direction only, low confidence; same. Safety 7 now carries strengthens."
+  }
+ ],
+ "missing": [
+  "Milvexian rabbit arteriovenous-shunt data were public at ISTH 2020 (Wang et al., poster PB0179, July 12-14 2020; cited as ref 29 in Perera 2022, https://doi.org/10.1111/cts.13148): the rabbit-av-shunt-bms track opens in 2020, not 2021 as unpublished.",
+  "Earlier human engagement result for the same target and action from a non-member: BMS-962212, an intravenous small-molecule FXIa inhibitor, prolonged aPTT and lowered FXI clotting activity in healthy subjects (Perera 2018, https://doi.org/10.1111/bcp.13520, PMID 29346838, online January 2018). It predates osocimab's 2019 human result and is the earliest basis for scoring milvexian engagement retro; whether it was presented before July 2017 was not found.",
+  "Peer-reviewed osocimab preclinical paper not used: Schaefer 2019, J Mol Biol, https://doi.org/10.1016/j.jmb.2019.09.008 (epub 2019-10-24; abstract read: concentration-dependent aPTT prolongation and thrombin-generation inhibition in human plasma). A tier 1 model source for the osocimab plasma track; its abstract shows no rabbit data.",
+  "Patient-level engagement for milvexian: the knee-replacement trial reports a dose-dependent rise in aPTT ratio (Weitz 2021, https://doi.org/10.1056/NEJMoa2113194, full text read); the draft names it only in a confidence note. An appended retro entry (strengthens) on the milvexian plasma track is owed.",
+  "FXI-deficiency safety track: osocimab's 2020 bleeding result (Weitz 2020) is not entered because no genetics bleeding source was read. Salomon 2006 (https://doi.org/10.1111/j.1365-2516.2006.01304.x, abstract read) gives surgical bleeding in severe FXI deficiency: 49-67% at fibrinolytic sites, 1.5-40% elsewhere, without replacement.",
+  "Non-member patient result on the same target, for context only: abelacimab after knee replacement (cited as ref 8 in Weitz 2021; not opened here) preceded milvexian's trial.",
+  "Osocimab baboon study (left out by the drafter): not searched and no source read."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does the 2015 FXI antisense knee-replacement trial (Bueller, NEJM, epub 2014-12-07) count as an earlier patient result 'for the same target and action'? The tile key is F11|binder_neutralizer and antisense lowers synthesis, so the checker left it uncounted as drafted; if it counts, osocimab's engagement and efficacy entries and the class-track 2020 entries need re-reading as retrodictions where the model post-dates December 2014 (the 2017 osocimab models do; the 2006 mouse and 2010 genetics do not).",
+  "Milvexian's rabbit carotid model is arterial; the patients had venous thrombosis. Is reproducing a venous patient result a retro (direction only) on this track, or did the arterial model make no prediction for this disease (untested)? The sponsor's own venous model is the separate AV-shunt track.",
+  "A retrodiction first public only as a congress abstract known by its title (ISTH 2020 PB0121, PB0179), with the full paper later: is the retro entry dated at the abstract (2020) with the later paper as src, as the checker proposes, or at the paper?",
+  "Osocimab rabbit efficacy and the 2020 safety pairing rest on a congress abstract (ISTH 2017) that neither drafter nor checker could open, known through its title and Thomas 2019's sentence. Is a title in a tier 1 paper's reference list enough for the model side of a paired same?",
+  "A class-level track (drug 'class') paired with one intravenous and one oral member: is route 'mixed' right on every entry, or should each entry carry the route of the drug whose patients it compares?",
+  "Is aPTT readout_tier direct (ex-vivo blockade of a stimulus) or downstream? Left as drafted.",
+  "The tile spec gives area 'cardiovascular'; the draft writes 'Cardiovascular' (the brief's output shape says '<Area>'). Lint passes.",
+  "Models check: for a safety prediction, does the same drug's healthy-volunteer study count as its 'own patient result, public earlier'? Osocimab's volunteer study (Thomas 2019, epub 2019-02-14: no bleeding events, bleeding time unchanged) precedes Georgi 2019 (epub 2019-09-27), the first genetic bleeding analysis. If it counts, safety 12 on f11-common-variants-population-genetics is retro, not same.",
+  "Models check: the f11-common-variants safety cell opens at 2019 (Georgi 2019), not at model_first_use_year 2008 as evidence rule 6 says each cell does. Bezemer 2008 and Li 2009 (abstracts) carry no bleeding analysis. Is a 2008 untested (no_prediction) opener owed, or does the cell open at the first safety statement?",
+  "Models check: Georgi 2019 is authored by Bayer staff, and the osocimab trial (Bayer) finished follow-up in January 2019. The rules date by public release, so the entries were left prospective."
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/venous-thromboembolism-f11-blockers.json",
+  "unknown_keys": {},
+  "findings": [
+   "venous-thromboembolism-f11-blockers | dose | entry 3: latest entry of its track is untested without untested_reason"
+  ],
+  "count": 1,
+  "note": "Re-run by the models checker; output identical. The one finding is on a first-check entry (dose 3, pending correction), not on the added track."
+ }
+}

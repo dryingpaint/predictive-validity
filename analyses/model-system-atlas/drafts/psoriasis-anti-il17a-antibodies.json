@@ -1,6 +1,6 @@
 {
  "mechanism_key": "IL17A|binder_neutralizer",
- "order": 2,
+ "order": 182,
  "area": "Autoimmune",
  "disease": "Psoriasis",
  "mondo_id": "MONDO:0005083",
@@ -15,7 +15,7 @@
   "antibody",
   "protein"
  ],
- "class_share": 0.05,
+ "class_share": 0.048,
  "cells": {
   "engagement": [
    {

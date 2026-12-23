@@ -1,0 +1,143 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/hepatocellular-carcinoma-anti-igf1r-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Tovar 2010 full text (PMC3662876) re-read; quote verbatim. Abou-Alfa stained pre-treatment biopsies only; El-Khoueiry measured circulating IGF markers. No on-treatment tumour pIGF-1R in HCC patients, so untested/not_measured stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Tovar states no human dose, exposure or margin. The 60-158 ug/mL trough target in the 2007 phase 1 abstract came from other xenografts, not this system, so no_prediction stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; epub 2010-02-13. Opener untested is right. See rule question: a cixutumumab phase 1 HCC patient (stable disease >9 months) was public in June 2007, before this xenograft.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does one HCC patient stable over 9 months in the 2007 phase 1 (abstract 3505) make the 2010 xenograft a retrodiction for efficacy and engagement? Read as no, an anecdote not an endpoint result; kept prospective."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Year 2011 now verified: ASCO 2011 abstr 4043 text (read via OpenAlex) reports stage-1 futility, 4-month PFS 30%, no responses. Paper quote verbatim; authors do not blame unselected enrolment. NCT00906373 PFS 2.9 months confirmed in registry.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: is source_calls_it 'miss' allowed when the quoted sentence sets the trial against other HCC models (refs 10-12), not this xenograft (ref 9), with comparison_stated false? Field left as drafted; contra does not depend on it."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim, with the preceding 'well tolerated ... did not display significant toxicity' sentence. Three of 22 A12 mice were killed for >15% weight loss. Supplementary Figure 3 not opened. Opener stays untested.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: should the contra open at 2010 as an imported failed retrodiction (2007 hyperglycaemia from a mixed solid-tumour phase 1; HCC then had no patient safety data)? Opener kept untested; untested_reason unsettled set because later entries are retrodictions."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2011,
+   "rule": "DRAFTER_BRIEF 'What the model is': for dose and safety the same drug's own patient result, public earlier, makes a model a retrodiction; one that fails to reproduce it is contra with retrodiction true",
+   "note": "Contra and 2011 hold (abstract 4043 gives grade 3-4 hyperglycaemia 46%). Set retrodiction true: cixutumumab hyperglycaemia, grade 3 included, was public June 2007 (ASCO abstr 3505). A12 binds mouse IGF-1R (Riesterer 2011).",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: contra kept; retrodiction true applied (same drug's hyperglycaemia public June 2007, retrodiction rule). Should non-diabetic, non-cirrhotic mice against 46%-diabetic cirrhotic patients make this untested under the safety population rule instead?"
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2014,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date, congress abstract included; src stays the published paper. Retrodiction as for safety 2",
+   "note": "Year 2018 is late: ASCO GI 2014 abstr 293 (2014-01-20) gave the same DLT, MTD and grade 3 hyperglycaemia 10%. Keep src El-Khoueiry 2018. Retrodiction true as on entry 2. Registry 13/41 confirmed.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Rule 6: year 2014 accepted (ASCO GI abstract 293, 2014-01-20, read: same DLTs, MTD, grade 3 hyperglycaemia 10%); src stays El-Khoueiry 2018. Retrodiction true as on entry 2 (retrodiction rule); contra, strengthens kept."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "PubMed abstract of PMID 14695208 re-read; quote verbatim, print 2003-12-15. Abstract states no trough or human dose target and no patient was dosed until October 2005, so the untested opener stands. Full text unread."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Houghton full text (PMC3003867): quote verbatim, cites ref 22 Rowinsky 2007. ASCO 2007 abstr 3505 (2007-06-20) supports 2007. Xenografts and target predate first dosing, so not retro. model_src full text unreadable (403). Note is 26 words.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: (1) the target's earliest public mention is the June 2007 patient abstract itself: prospective stated target (same) or untested (no_prediction)? (2) same rests on other-disease adult phase 1 PK: allowed, or untested (not_measured) for HCC? Kept same."
+  }
+ ],
+ "missing": [
+  "Earlier date, not a new model: ASCO GI 2014 abstr 293, doi:10.1200/jco.2014.32.3_suppl.293 (2014-01-20), and ASCO 2014 abstr 4105, doi:10.1200/jco.2014.32.15_suppl.4105, report the NCT01008566 phase 1 results (3 DLTs incl. grade 3 hyperglycaemia, MTD 4 mg/kg, grade 3 hyperglycaemia 2/21) four years before El-Khoueiry 2018. Applies to safety 3 and to the patient_trials line of efficacy 2.",
+  "Earlier cixutumumab patient safety, sets retrodiction on the safety track: Higano et al., ASCO 2007 abstr 3505, doi:10.1200/jco.2007.25.18_suppl.3505 (2007-06-20): treatment-related grade 2 and grade 3 hyperglycaemia in the first 11 patients on weekly IMC-A12. A November 2007 AACR-NCI-EORTC abstract (B19, no DOI found) gives hyperglycaemia in 4/24, grade >=3 in two, two discontinuations.",
+  "Confidence-note fixes: ASCO 2011 abstr 4043 text is readable through the OpenAlex record of doi:10.1200/jco.2011.29.15_suppl.4043 and carries both the futility result and the 46% hyperglycaemia, so the 2011 year is no longer an assumption. Mouse cross-reactivity source: Riesterer et al. 2011 (PMID 21129859, PMC3046226), 'A12 readily cross-reacts with the mouse IGF-1R'.",
+  "No missed model system found: PubMed for cixutumumab / IMC-A12 / A12 / veligrotug / VRDN-001 with hepatocellular or liver returns only Tovar 2010, the two trial papers and a 2022 diet-obesity mouse study (PMID 35734881, not an HCC model). ClinicalTrials.gov lists no veligrotug liver-cancer trial and no cixutumumab HCC trial beyond the three in the draft.",
+  "Models check, confidence-note fix for dose 3, not a new model: the NCT00785538 registry results (posted 2018-10-22, read through the ClinicalTrials.gov v2 API) give the weekly-arm serum concentration 168 h after infusion following multiple doses: 74.8 ug/mL at 3 mg/kg (n=3), 154 ug/mL at 6 mg/kg (n=2), 226 ug/mL at 10 mg/kg (n=1), 122 ug/mL at 15 mg/kg (n=1), and state that the MTD was not reached at 15 mg/kg 'because of early stopping based on PK results'. Against the 60 ug/mL xenograft trough in Malempati 2012 (abstract only) these support `same`; a magnitude could be recorded only if an adult source giving the numeric target is read.",
+  "Models check, unread model source for dose 3: Rowinsky 2007 (PMID 17875788, doi:10.1158/1078-0432.CCR-07-1109, Clin Cancer Res 13(18 Pt 2):5549s, print 2007-09-15) is Houghton's ref 22 and the entry's model_src; aacrjournals.org returned 403 and it is not in PMC, so whether it states the xenograft trough target, and its value, is unconfirmed. Its abstract names xenograft growth inhibition and no trough. No source dated before June 2007 stating the xenograft trough target was found or read (Burtrum 2003 full text unread).",
+  "Models check: no further model-system search was run beyond re-opening the added track's sources; the models drafter's search list in the .models.json was not repeated."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Safety retrodiction with other-tumour patients: the same drug's hyperglycaemia was public in 2007 from a mixed solid-tumour phase 1 (one HCC patient among them), before the 2010 mouse result. The brief's retrodiction rule names 'the same drug's own patient result' without restricting disease, so retrodiction true is proposed on the 2011 and later contra entries. Should the contra instead open at 2010 as an imported failed retrodiction (imported_from, population_group other_disease), given HCC had no patient safety data for the class in 2010? The opener must stay untested for lint, so the draft's years are kept.",
+  "Engagement and efficacy retrodiction: does one HCC patient in a phase 1 (stable disease >9 months, ASCO 2007 abstr 3505; the 2011 abstract calls a phase 1 HCC outcome a partial response, for which no pre-2010 public source was found) count as 'a patient result for the same target' that would make the February 2010 xenograft a retrodiction? Read here as no: an anecdotal single-patient observation is not a trial result on the endpoint, so the opener stays untested and the 2011 contra stays prospective.",
+  "source_calls_it 'miss' on efficacy 2 with comparison_stated false: the quoted sentence sets the trial against 'preclinical data in HCC [10-12]', which are other models (a TKI, antisense, a different antibody); Tovar is ref 9, cited for biology. Is 'miss' allowed when the source's stated comparison is with other models?",
+  "Safety contra vs untested: the mice were non-diabetic and non-cirrhotic, the patients 46% diabetic with cirrhosis, and the brief says a model never run in the trial's patient population made no prediction. Kept contra because the paper measured glucose and HbA1c and stated no toxicity, the species binds the antibody, and 6 non-diabetic patients (25%) became diabetic on study.",
+  "Dose 3, stated target with no pre-trial public source: the xenograft trough target is attributed to the xenograft models by the trial-side sources (Houghton 2010; Malempati 2012), but the earliest public mention found is the patient abstract itself (ASCO 2007 abstr 3505, 'Target trough levels have been achieved'), and the model_src (Rowinsky 2007, print 2007-09-15) postdates it and was not readable. The xenograft work (2003 on) and the target predate first dosing (October 2005; the registry says escalation stopped on PK results), so it was read as a prospective stated target and `same` confirmed. Should a model target first made public together with the patient result count as stated by the model system, or stay untested (no_prediction) until a pre-result model source is read?",
+  "Dose 3, population: `same` rests on adult mixed solid-tumour phase 1 patients (one HCC patient among the first 11), because neither HCC trial measured serum cixutumumab. Read as allowed, since the dose rules let healthy-volunteer PK answer and dose is a claim about the drug; the alternative is untested (not_measured) for HCC, where cirrhotic patients' exposure was never checked. lint offers no imported_from for dose, so only population_group other_disease records it."
+ ],
+ "lint_after_models": {
+  "findings": 0,
+  "output": "0 findings",
+  "checked_by": "CHECKER_BRIEF / models",
+  "not_flagged_by_lint": [
+   "dose 3 `note` is 26 words against the 25-word limit"
+  ]
+ },
+ "adjudication_missing": [
+  "2014 congress abstracts (293, 4105): read; year of safety 3 set to 2014 and named in the confidence notes of safety 3 and efficacy 2. No entry owed.",
+  "ASCO 2007 abstr 3505: read; retrodiction true on safety 2 and 3. AACR-NCI-EORTC 2007 abstract B19 not read, named as unread. No entry appended: opening a 2010 imported contra is a rule question.",
+  "Confidence-note fixes applied: abstract 4043 read; Riesterer 2011 (PMC3046226) read for mouse cross-reactivity.",
+  "No other model found: stated in the tile note.",
+  "NCT00785538 registry troughs read and written into dose 3's confidence note; adult numeric target still unread, magnitude left null.",
+  "Rowinsky 2007 full text remains unread (closed access); said so in dose 3's confidence note.",
+  "No further model-system search was run by the adjudicator."
+ ]
+}

@@ -212,6 +212,80 @@
    "status_supported": true,
    "note": "Quote verbatim in Baliga 2019. Patient safety is the mixed cohort only (3 MCL of 29; CRS 5/12 fixed, 1/17 titration, one Gr3 SAE): untested/unsettled under the mixed-cohort rule.",
    "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Crossref record of ASH 2011 abstract 1660 (public 2011-11-18), abstract read in full: quote verbatim, NCEB mantle-cell line named. Opener at the drug's first public use in the model; no earlier disclosure found.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Efficacy is a claim about the target: a model first public after a patient result from any drug on the target is a retrodiction; reproduced is retro.",
+   "note": "Quote verbatim (abstract). Foran 2000 quote verbatim in the PubMed abstract (MCL response 38% and 37%). Rituximab was dosed in the same mice and shrank the tumours, so the model reproduced its known patient activity. drug field: existing rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "rule": "Single-arm trial with no success bar: a response where the model predicted one is same, none is contra. A failed model stays failed on its track.",
+   "note": "Kolibaba quote verbatim; 2015 holds. But single-agent ublituximab was public first: O'Connor ASCO 2014 abstract 8524 (10.1200/jco.2014.32.15_suppl.8524, 2014-05-20) tabulates MCL 5 patients, no CR, no PR, 2 PD. Owed 2014 contra precedes; same cannot follow. See rule question.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is 0 of 5 responses in the mantle-cell subgroup of a mixed, rituximab-pretreated phase 1/2 (efficacy secondary; ASCO 2014, read) an admissible contra barring this same, or unsettled? Drafter's status kept; 2014 result appended as efficacy 9."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2012,
+   "rule": "Dating is by first public date; an SEC filing sets the year while src stays the higher-tier document.",
+   "note": "Quote verbatim in the bundle PharmR text. Monkey depletion was public earlier: TG Therapeutics (Manhattan Pharmaceuticals) 10-K filed 2012-03-14 reports single IV dose cynomolgus B-cell depletion from 0.3 mg/kg, the review's lowest single dose. Year and model_first_use_year 2012; untested stays.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Accepted. Dating is by first public date: the 10-K filed 2012-03-14 (read) reports single-dose monkey B-cell depletion from 0.3 mg/kg. Year and model_first_use_year set to 2012; src stays the FDA review, 10-K named in confidence_note."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2012,
+   "rule": "A retrodiction is scored against the patient results public before it; a paired comparison is dated at the later of its two sides.",
+   "note": "Quote verbatim. retro holds: ublituximab lymphocyte depletion in CLL patients was public at ASH 2010 (abstract 2447, 10.1182/blood.v116.21.2447.2447), before the monkey data (10-K 2012-03-14). Year 2012; patient side should be the 2010 abstract, not Sawas 2017. Any dosed human counts.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Accepted. Paired comparison dated at the later side, the 2012 10-K; patient depletion was public at ASH 2010 abstract 2447 (read), so retro holds. Year 2012; patient side changed from Sawas 2017 to the 2010 abstract."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "Rule 5: patients were measured but the result is inconclusive is untested, unsettled. Where the rules do not decide, the drafter's status is kept.",
+   "note": "Appended by the adjudicator from missing. ASCO 2014 abstract 8524 read through OpenAlex (public 2014-05-20): table row 'MCL 5 - - - 2 60%' verbatim. Held untested/unsettled under the rule question on efficacy 8; contra if a ruling admits it.",
+   "checked_by": "adjudicator"
   }
  ],
  "missing": [
@@ -222,7 +296,9 @@
   "Epcoritamab PK-model exposure threshold before the PBPK/PD model: Hutchings ASCO 2020 (10.1200/jco.2020.38.15_suppl.8009, abstract read, 2020-05-20): 'Anti-tumor activity was observed at minimal efficacy threshold (based on PK modelling)'. A model-stated exposure target with no dose track; it may also move the in-silico opener to May 2020.",
   "Not found, searched: any epcoritamab MCL response rate (PubMed 'epcoritamab AND mantle cell' returns three papers, none with it; ClinicalTrials.gov NCT03625037 hasResults false; FDA review has MCL safety only). Web search was unavailable, so congress abstracts after 2023 were not searched.",
   "Top-level note says no imvotamab model source was retrieved; the items above exist and the note should change.",
-  "Models pass, still unread: imvotamab patient PD (ASH 2022, 10.1182/blood-2022-163235) and Li ESMO 2021 841P (10.1016/j.annonc.2021.08.134) have no abstract text in Crossref, OpenAlex, Semantic Scholar or Europe PMC; the ASH 2022 blood and tumour B-cell depletion data could add a later engagement entry on the monkey track. Whether the 2019 monkeys received imvotamab or surrogate IGM-2324 is not stated in any abstract read."
+  "Models pass, still unread: imvotamab patient PD (ASH 2022, 10.1182/blood-2022-163235) and Li ESMO 2021 841P (10.1016/j.annonc.2021.08.134) have no abstract text in Crossref, OpenAlex, Semantic Scholar or Europe PMC; the ASH 2022 blood and tumour B-cell depletion data could add a later engagement entry on the monkey track. Whether the 2019 monkeys received imvotamab or surrogate IGM-2324 is not stated in any abstract read.",
+  "Ublituximab single agent in mantle cell lymphoma, owed on the NCEB xenograft efficacy track before the 2015 entry: O'Connor ASCO 2014 abstract 8524 (10.1200/jco.2014.32.15_suppl.8524, public 2014-05-20, abstract read through OpenAlex) tabulates 'MCL 5 - - - 2 60%' (5 patients, no CR, no PR, 2 PD, 60% at least stable for 12 weeks); earlier ASCO 2013 abstract 8575 (10.1200/jco.2013.31.15_suppl.8575) has 1 MCL patient, PD. Published as Sawas 2017 (10.1111/bjh.14534), whose text gives the two phase 1 MCL patients (PD, SD) and the rest in Fig 2A, not readable as text. The draft's confidence_note says only two of the five are given; the 2014 abstract gives all five.",
+  "Ublituximab cynomolgus B-cell depletion, earlier public date: TG Therapeutics (filed as Manhattan Pharmaceuticals, CIK 1001316) 10-K filed 2012-03-14, https://www.sec.gov/Archives/edgar/data/1001316/000114420412014947/v305275_10k.htm, read in full text for the preclinical section: 'At the lowest dosage point of 0.3 mg/kg, depletion of B-cell lymphocytes was sustained for 77 days and recovered to only 16% of basal level at day 130'. Only the single-dose study is described there; the 4-, 13- and 26-week studies are public only in the 2023 review (26-week study initiated 2018-01-27). The same filing shows the mantle-cell xenograft figure. Ublituximab patient depletion public before it: Cazin ASH 2010 abstract 2447 (10.1182/blood.v116.21.2447.2447, 2010-11-19, abstract read through Crossref): 'At month 4, lymphocyte depletions were 80% and 78% in cohorts C and E, respectively.'"
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -230,6 +306,8 @@
   "A retrodiction scored against a non-member's patients (rituximab iv): do drug, route and src hold the track's member drug and route (epcoritamab sc, model source) or the patients compared (rituximab iv, the patient paper)?",
   "Dose 'target reached' for an in-silico model fitted to the same trial's escalation data: is giving the dose it named enough for same when no exposure or trimer measure exists in this disease, and the sponsor chose that dose from the model?",
   "Safety retrodiction by public date: a monkey study run before first dosing but first public (2020-01) after the first patient safety abstract (2019-11). Does post-dating by publication alone make it a retrodiction?",
-  "Second member with no disease-specific result: imvotamab's trial enrolled MCL but reported mixed-NHL data only and its monkey work partly used a surrogate (IGM-2324). Do its tracks open as untested/unsettled with product_in_model false, or stay out of this tile?"
- ]
+  "Second member with no disease-specific result: imvotamab's trial enrolled MCL but reported mixed-NHL data only and its monkey work partly used a surrogate (IGM-2324). Do its tracks open as untested/unsettled with product_in_model false, or stay out of this tile?",
+  "Efficacy, disease subgroup of a mixed single-arm trial: single-agent ublituximab gave no response in 5 mantle-cell patients of a 29-patient phase 1/2 (ASCO 2014; primary endpoints MTD and DLT in phase 1, overall response in phase 2, efficacy a secondary endpoint in the 2014 abstract), all previously treated with rituximab. Is that an admissible 'none is contra' on the xenograft track, which would bar the 2015 same from the ibrutinib combination, or is it unsettled so that the combination's same stands?"
+ ],
+ "lint_after_models": "0 findings (lint.py run on the draft 2026-12-22, after the ublituximab entries were appended; none for efficacy 6-8 or engagement 7-8)"
 }

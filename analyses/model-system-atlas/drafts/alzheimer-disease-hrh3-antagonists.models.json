@@ -15,7 +15,11 @@
   "curl + pdftotext: Sanofi DRI10734 results summary (issue date 11-Nov-2014), safety and efficacy paragraphs",
   "fc.py scrape: EU CTR results record 2010-022596-64 (first version publication date 10 May 2016; adverse-event tables not returned by the scrape)",
   "doi.org HEAD 10.1016/j.bbr.2012.04.033 resolves to Elsevier S016643281200294X (Griebel 2012 Behav Brain Res)",
-  "fc.py search: Stemmelin SAR110894 CTAD 2013 phase 2 cognition daily function apathy sleep (only citations of the abstract title returned; abstract text not retrievable)"
+  "fc.py search: Stemmelin SAR110894 CTAD 2013 phase 2 cognition daily function apathy sleep (only citations of the abstract title returned; abstract text not retrievable)",
+  "GAP azd-5213: PubMed esearch 'AZD5213 OR AZD-5213' (4 hits: PMID 23217964, 33086238, 29359917, 39303145, abstracts read); Europe PMC \"AZD5213\" (28 hits, titles screened)",
+  "GAP azd-5213: ClinicalTrials.gov v2 query.intr=AZD5213 (7 trials; NCT01548287 mild AD/MCI results posted 2016-12-05 read in full; NCT01194986 PET record)",
+  "GAP azd-5213: curl + pdftotext of AstraZeneca CSR synopsis D3030C00005 (linked from NCT01548287), read in full",
+  "GAP azd-5213: doi.org 10.1017/S1461145712001411 resolves to academic.oup.com/ijnp/article/16/6/1231 (HTTP 403, full text not read)"
  ],
  "added_models": [
   {
@@ -102,6 +106,153 @@
     ]
    },
    "note": "Merged into the draft's rat-safety-pharm-eeg track (same assay, different sponsor) after the models check."
+  },
+  {
+   "model_id": "rodent-cognition-battery",
+   "model": "Rodent procognitive battery with exposure-response and ex-vivo H3 occupancy (rat inhibitory avoidance, social recognition, water maze; rat/mouse object recognition with scopolamine or Abeta25-35 deficits)",
+   "model_kind": "animal",
+   "model_first_use_year": 2012,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "comparison_stated": false,
+      "patient_signal_reversed": false,
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": false,
+      "imported_from": null,
+      "population": "Unselected mild-to-moderate AD (clinical diagnosis, no biomarker selection)",
+      "model_first_use_year": 2012,
+      "prediction_level": "class",
+      "drug": "azd-5213",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "year": 2012,
+      "status": "untested",
+      "model": "Rodent procognitive battery with exposure-response and ex-vivo H3 occupancy (rat inhibitory avoidance, social recognition, water maze; rat/mouse object recognition with scopolamine or Abeta25-35 deficits)",
+      "note": "AZD5213 was active in rodent cognition tests; its only AD trial was a 4-week sleep-safety study with no cognitive primary endpoint.",
+      "short": "Rodent-procognitive; no AD efficacy trial run",
+      "src": "https://doi.org/10.1017/S1461145712001411",
+      "srcLabel": "Jucaite 2013",
+      "quote": "Its efficacy has been demonstrated in rodent behavioural models of cognition.",
+      "confidence": "medium",
+      "confidence_note": "Abstract-level (PMID 23217964, epub 2012-12-10; publisher full text returned HTTP 403). The abstract does not name the rodent tests, and no primary preclinical paper on AZD5213 was found in PubMed or Europe PMC. NCT01548287 (mild AD or MCI, n=81, 0.5/2/6 mg for 4 weeks; results posted 2016-12-05) had PSG total sleep time as primary; CogState was exploratory, with only minor changes per the sponsor's CSR synopsis (read in full).",
+      "reason": "No AD trial with a cognitive primary",
+      "judgement": "Opens azd-5213's own track on the rodent battery at the first public statement of its rodent efficacy (2012 epub). The one trial in this disease measured sleep as a safety primary, and the sponsor named no cognitive proof-of-concept gate, so the efficacy prediction was never measured: untested, not_measured. The other AZD5213 phase 2 trials (Tourette syndrome, painful diabetic neuropathy) are other diseases.",
+      "subjects": null,
+      "source_tier": 1,
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "epub_year": 2012,
+      "print_year": 2013,
+      "registry_date": null,
+      "model_kind": "animal",
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "endpoint_role": null,
+      "outcome_tested": null,
+      "patient_trials": null,
+      "model_id": "rodent-cognition-battery",
+      "untested_reason": "not_measured"
+     }
+    ]
+   },
+   "note": "The draft's rodent-cognition-battery system; this item only opens the azd-5213 track on it."
+  },
+  {
+   "model_id": "azd5213-occupancy-timecourse",
+   "model": "Human PET H3 occupancy with a plasma-concentration occupancy time-course projection (AZD5213: high daytime, low night-time occupancy on once-daily dosing)",
+   "model_kind": "in_silico",
+   "model_first_use_year": 2012,
+   "prediction_level": "class",
+   "cells": {
+    "safety": [
+     {
+      "comparison_stated": false,
+      "patient_signal_reversed": false,
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": false,
+      "imported_from": null,
+      "population": "Unselected mild-to-moderate AD (clinical diagnosis, no biomarker selection)",
+      "model_first_use_year": 2012,
+      "prediction_level": "class",
+      "drug": "azd-5213",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "model": "Human PET H3 occupancy with a plasma-concentration occupancy time-course projection (AZD5213: high daytime, low night-time occupancy on once-daily dosing)",
+      "model_kind": "in_silico",
+      "model_id": "azd5213-occupancy-timecourse",
+      "year": 2012,
+      "status": "untested",
+      "note": "From PET occupancy in seven volunteers and a ~5 h half-life, once-daily AZD5213 was projected to leave night-time occupancy low and so spare sleep.",
+      "short": "Occupancy projection: once-daily dosing spares sleep",
+      "src": "https://doi.org/10.1017/S1461145712001411",
+      "srcLabel": "Jucaite 2013",
+      "quote": "Fluctuations of H3RO following circadian rhythm of the histamine system may be expected to reduce the risk of sleep disruption while maintaining daytime efficacy.",
+      "confidence": "medium",
+      "confidence_note": "Abstract-level (PMID 23217964, epub 2012-12-10; publisher full text returned HTTP 403), so the doses at which the projection expected low night-time occupancy are not known to this entry. PET study is NCT01194986.",
+      "reason": null,
+      "judgement": "The system is the occupancy time-course projected from human PET (Ki,pl 1.14 nmol/l) and plasma kinetics, not an animal: it states a named, checkable safety prediction (less sleep disruption) for this drug, so it opens untested at its first public date.",
+      "subjects": null,
+      "source_tier": 1,
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "epub_year": 2012,
+      "print_year": 2013,
+      "registry_date": null,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null
+     },
+     {
+      "comparison_stated": false,
+      "patient_signal_reversed": false,
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": false,
+      "imported_from": null,
+      "population": "Unselected mild-to-moderate AD (clinical diagnosis, no biomarker selection)",
+      "model_first_use_year": 2012,
+      "prediction_level": "class",
+      "drug": "azd-5213",
+      "route": "oral",
+      "population_group": "unselected",
+      "combination_with": null,
+      "model": "Human PET H3 occupancy with a plasma-concentration occupancy time-course projection (AZD5213: high daytime, low night-time occupancy on once-daily dosing)",
+      "model_kind": "in_silico",
+      "model_id": "azd5213-occupancy-timecourse",
+      "year": 2016,
+      "status": "same",
+      "note": "In 81 mild AD or MCI patients, 0.5 mg caused no insomnia; insomnia rose with dose at 2 and 6 mg.",
+      "short": "Sleep spared at 0.5 mg only",
+      "src": "http://filehosting.pharmacm.com/DownloadService.ashx?client=CTR_MED_7111&studyid=1316&filename=D3030C00005_Clinical_Study_Report_Synopsis.pdf",
+      "srcLabel": "AstraZeneca D3030C00005 synopsis",
+      "quote": "The most frequently reported treatment-emergent AEs (TEAEs) were insomnia (19.7% of patients) and headache (16.4% of patients), both which showed an increase in the number of patients reporting with increasing AZD5213 dose.",
+      "confidence": "low",
+      "confidence_note": "Sponsor CSR synopsis (tier 5, undated, linked from the NCT01548287 record) read in full via pdftotext; the trial has no peer-reviewed report. The registry results (tier 3, posted 2016-12-05) agree and set the year: insomnia 0/19, 4/22, 8/20 on 0.5, 2 and 6 mg vs 0/20 on placebo; PSG total sleep time change +6.4, -12.5, -19.4 vs +14.5 min. Synopsis: 6 mg vs placebo -33.9 min (p=0.038), three severe insomnia cases and 5 of 20 discontinuations at 6 mg. Model side read at abstract level only. Cohort is mild AD or MCI (MMSE 24-30), milder than the tile's population.",
+      "reason": "Low dose spared sleep; higher doses did not",
+      "judgement": "RULE QUESTION for a human: paired comparison (comparison_stated false) scored same with source_calls_it partial. The projection said once-daily dosing would reduce sleep disruption; the sponsor's own criterion (under 30 min loss of total sleep time) held in every arm and 0.5 mg matched placebo on insomnia, but insomnia was dose-ordered, severe in three patients at 6 mg and the main cause of discontinuation. Whether 2 and 6 mg lay inside the doses the projection covered needs the Jucaite full text; if they did, this entry is contra (magnitude opposite). Year 2016 is the registry results posting, the earliest dated public record.",
+      "subjects": "patients",
+      "source_tier": 5,
+      "model_src": "https://doi.org/10.1017/S1461145712001411",
+      "model_src_tier": 1,
+      "trial_unreported": true,
+      "epub_year": null,
+      "print_year": null,
+      "registry_date": "2016-12-05",
+      "magnitude": "direction_only",
+      "magnitude_basis": "projection: lower risk of sleep disruption on once-daily dosing (no number stated in the abstract); patients: insomnia 0 %, 18 %, 40 % at 0.5, 2, 6 mg vs 0 % placebo, total sleep time loss under 30 min in every arm",
+      "source_calls_it": "partial"
+     }
+    ]
+   }
   }
  ],
  "considered_not_added": [
@@ -118,7 +269,11 @@
   "In-silico Ki-based occupancy projection for ABT-288 (Othman 2013, 25-70 % at phase 2 doses): never measured in humans, already recorded as untested on the rodent-cognition-battery engagement opener",
   "Nathan 2013 GSK239512 phase 1b bridging study in AD (NCT00675090): patient-side data with no model side",
   "Delay-Goyet 2016 THY-Tau22 chronic-dosing model: already tracked as thy-tau22-mouse",
-  "Alhusaini 2022 Front Pharmacol review of preclinical H3 antagonist observations: a review, not a source; it names no model system beyond those tracked"
+  "Alhusaini 2022 Front Pharmacol review of preclinical H3 antagonist observations: a review, not a source; it names no model system beyond those tracked",
+  "AZD5213 engagement (human PET occupancy 16-90 % at 0.05-30 mg, Jucaite 2013): patient-side data only; the abstract names no animal or in-vitro occupancy prediction to compare it with, and the full text could not be read",
+  "AZD5213 dose: no model-stated exposure or occupancy target for AD found at abstract level",
+  "AZD5213 in Tourette syndrome (NCT01904773) and painful diabetic neuropathy with pregabalin (NCT01928381, Alexander 2021 Clin J Pain): other diseases; AD patients have their own safety data, so no import",
+  "AZD5213 carbonyl-11C and 18F radioligand work (Dahl 2018, Song 2025): tracer development, no drug prediction"
  ],
  "gaps": [
   {
@@ -145,6 +300,11 @@
    "lead": "Stemmelin 2013 CTAD oral OC42 (J Nutr Health Aging 17(9), 10.1007/s12603-013-0399-7)",
    "outcome": "covered",
    "detail": "Covered (no supportable change). Re-searched via fc.py (Stemmelin SAR110894 CTAD 2013; CTAD 2013 oral communications): the OC42 abstract text is still not retrievable, so whether it reports the sleep adverse events is unverified and no earlier year can be quoted; safety 3 (rat-safety-pharm-eeg) stays 2014. The supplement-DOI admissibility is already lodged in check.json rule_questions (Rule 7 dating)."
+  },
+  {
+   "lead": "azd-5213 (AZD5213, AstraZeneca H3 antagonist/inverse agonist; never mentioned in the draft or models file under any name)",
+   "outcome": "added",
+   "detail": "rodent-cognition-battery efficacy opener for azd-5213 (2012 untested, not_measured) and new system azd5213-occupancy-timecourse in safety (2012 untested; 2016 same/partial against NCT01548287, flagged as a rule question)"
   }
  ]
 }

@@ -1,0 +1,382 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/breast-cancer-erbb2-directed-depleters.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 27026201 abstract holds the quote. DAISY full text (PMC10427426) has no pChk1 or \u03b3H2AX readout, only T-DXd staining (r=0.75, P=0.053). Whether the markers were read in cells or tumours was not checked: AACR 403."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 26253944 abstract holds the quote (epub 2015-08-08). No patient pharmacodynamic readout for disitamab vedotin in breast cancer found; untested, no_prediction stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in the abstract (epub 2016-03-29). FDA review text read: first-in-human 0.8 mg/kg was one-twelfth of the human-equivalent HNSTD. Opener stands."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Doi 2017 abstract (epub 2017-10-13): 0.8\u20138.0 mg/kg, no dose-limiting toxicity, MTD not reached. ESMO 2016 LBA17 (Crossref, Oct 2016) may set 2016, but its MTD wording could not be read."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2018,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date: congress abstract, epub, registry, press release)",
+   "note": "Quote verbatim in Kumagai full text. Contra stands, but fatal ILD at 5.4/6.4 mg/kg was public at SABCS Dec 2018 (P6-17-02, read: 4 fatal cases in breast subjects); margin stated 2016. FDA review posted 2020-01-17.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: does blocked_by toxicity apply when the dose stayed in use? Drafter's contra kept (decision 16). Rule 6: year 2018 accepted; fatal ILD at 5.4/6.4 mg/kg read in SABCS 2018 P6-17-02; margin stated 2016."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 31877330 abstract holds the quote; online 2019-12-23. Schedule of the 6 mg/kg dose is not in the abstract. Opener stands."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Wang 2024 full text (PMC11260767). ASCO 2018 abstracts 1028 and 1030 exist in Crossref (2018-05-20), so patient dosing predates Jiang; their text (no MTD) could not be read. Retro stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in the abstract. FDA review text read: JIMT-1 and breast xenograft studies against T-DM1 are filed. Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2016,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date: congress abstract, epub, registry, press release)",
+   "note": "Retro stands. Patient side was public earlier than DESTINY-Breast01: phase 1 (registry primary ORR) at ESMO Oct 2016 (LBA17, title in Crossref; 42% ORR after T-DM1 seen only in a news summary); Tamura 2019 read (59.5%).",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: may a phase 1 with registry-primary ORR date efficacy, and is a retro against T-DM1 dated at the member's first result? Retro kept; year stays 2019 (Tamura 2019 read); ESMO 2016 LBA17 text unreadable."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in the abstract. FDA review text read: JIMT-1 described as trastuzumab-resistant and refractory to T-DM1. Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2016,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest public date: congress abstract, epub, registry, press release)",
+   "note": "Same stands. NCT02564900 registry primary is ORR; its T-DM1-pretreated breast result was public at ESMO Oct 2016 (LBA17; abstract text unread, 42% ORR from a news summary) and in Tamura 2019 (read, epub 2019-04-29).",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: new-claim track after a same-target patient result, same or retro? Drafter's same kept. Rule 6: year stays 2019; Tamura 2019 (read, primary ORR, April 2019) added as patient trial; ESMO 2016 LBA17 text unreadable."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in the NEJM abstract. Year 2021 confirmed: ESMO 2021 LBA1 is in Crossref (Annals of Oncology, Sept 2021, 10.1016/j.annonc.2021.08.2087). Patients were T-DM1-naive, so it tests superiority, not activity after T-DM1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in the abstract. Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "rule": "DRAFTER_BRIEF: one entry per change of status on a track; single-arm trial scored on its primary endpoint; evidence rule 6",
+   "note": "DESTINY-Breast04 entry is right, but the track's first same is owed earlier: phase 1 (registry primary ORR) HER2-low breast ORR 50% (17/34) at SABCS Dec 2018 (read); Modi 2020 JCO 37%. This entry then needs strengthens: true.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: new-claim track, same or retro? Drafter's same kept at 2022. Owed first same appended at 2018 (efficacy 18; SABCS 2018 abstract and Modi 2020 JCO read); this entry now carries strengthens: true."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in the PubMed abstract. Year 2021 confirmed: SABCS 2021 abstract PD4-05 (read via Crossref, meeting 7\u201310 Dec 2021) reports the HER2-positive, HER2-low and T-DM1-resistant PDX and a 16-patient cohort."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in the abstract; the paper sets PDX beside its retrospective series. TUXEDO-1 stage 1 (ESMO Sept 2021, 280P) also predates the model, so retro holds. The 2021 abstract had 16 patients (10 CNS partial responses)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "CHECKER_BRIEF 3: a retrodiction scored same should be retro; DRAFTER_BRIEF: a model first public after a patient result on the same target is a retrodiction",
+   "note": "Quote verbatim in Harbeck full text; no formal hypothesis test. CNS activity in HER2-positive brain metastases was already shown in patients (case series, TUXEDO-1) when the PDX became public, so DESTINY-Breast12 re-tests a known result: retro, strengthens.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: after a retro, does a later trial re-testing a result known when the model appeared count as its first prospective test? Drafter's same kept at 2024; TUXEDO-1 (first stage public before the model) listed under entry 9."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in the abstract (epub 2015-08-08). No patient comparison of disitamab vedotin with T-DM1 found. Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in the abstract and full text (PMC13616963); registry primary is IRC-assessed PFS. Year 2024 rests on the sponsor's SABCS release (12 Dec 2024), seen as a search result, not opened. C003 primary is RP2D, as drafted."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in the abstract. Ogitani full text unreadable (AACR 403); Nakada 2019 (Chem Pharm Bull, open) tabulates monkey target organs: intestines, lungs, skin, testes, bone marrow, kidney. Opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "DRAFTER_BRIEF evidence rule 6: a paired comparison is dated when both sides are public",
+   "note": "Same and 2019 stand, but not on this model_src: the FDA review was posted 2020-01-17 (quote found in it). Monkey gut and marrow target organs were public in Nakada 2019 (March 2019, read); cite Ogitani 2016 as model_src.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6: same at 2019 stands. model_src changed to Nakada 2019 (Table 3 read: monkey intestines, lungs, skin, testes, bone marrow, kidney), public March 2019; the FDA review was posted in 2020."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in the abstract; online 2019-12-23. Opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in the abstract. Breast patients had grade 3 or higher neutropenia 16.9% at ASCO 2021 (abstract 1022, read) and 17.6% in Wang 2024. Tumour types of Jiang's patients unknown; partial fits better than match."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zheng 2026 full text read (PMC13820157; Crossref and Europe PMC give 2026-11-17). Quote is in the abstract. Opener stands; its untested_reason is not needed because the retro entry follows it.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the introduction. Simulated dose-response flattens across 5.4 and 6.4 mg/kg; 80% of maximum at 4.0 mg/kg. Model built after approval and uses clinical PK parameters, so retro, not same. No toxicity term.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ogitani 2016 Cancer Sci full text read (PMC4946713); quote verbatim in the Discussion, with the paper's 'DS-8021a' spelling. Mixed-tumour xenograft and distant-tumour experiment are there. Opener at 2016 stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in the NEJM abstract (PMID 35320644). Registry primary is PFS, results posted 2022-04-29; DAISY quote verbatim (PMC10427426). The trial tests the stated claim (higher ORR than T-DM1), not heterogeneity; see rule questions.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote in the abstract and full text of Zheng 2026. Sixteen PDX, 1,280 virtual patients confirmed. Opener stands; the retro entry of the same year follows it.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Results. Predicted 58.5% (47.9\u201364.4%) at 5.4 mg/kg; DESTINY-Breast01 60.9% and -Breast04 52.3% inside, -Breast03 79.7% above. Authors call it a consistency check. Retro with partial stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Pourjamal 2025 full text read (PMC11788861); quote in abstract and Results. Series numbers confirmed (PMC12408859). Registry: trials after T-DXd failure (NCT07065435, NCT07446452, NCT07366840, NCT06649331) have no results. Untested, unsettled stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Discussion; next sentences except tumour-adjacent tissue and bone marrow. Opener at 2016 stands. Whether patient ILD and neutropenia contradict 'systemic toxicity would be low' is a rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the Cancer Sci introduction. Nakada 2019 (read) repeats 'well tolerated in rats as the non-cross reactive species'. Ogitani 2016 Clin Cancer Res full text still not read (AACR returns HTML, not the PDF).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2019,
+   "rule": "DRAFTER_BRIEF evidence rule 6 (year is the earliest date the comparison was public; a paired comparison is dated by the later of its two sides)",
+   "note": "Quote verbatim in Kumagai (PMC7734153). Rat target organs with no lung were tabulated in Nakada 2019 Table 3 (March 2019, read); DESTINY-Breast01 ILD 13.6% was online 2019-12-11. Both sides public in 2019; cite Nakada as model_src.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: could a rat that does not bind the antibody have shown ILD? Drafter's contra kept. Rule 6: year 2019 accepted; Nakada 2019 Table 3 (read) lists rat organs without lung and is now model_src."
+  },
+  {
+   "cell": "efficacy",
+   "index": 18,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Owed first same on the HER2-low PDX track, appended at adjudication. Quote in the Modi 2020 JCO abstract (PMID 32058843). Year 2018 from SABCS 2018 P6-17-02 (read via Crossref): confirmed ORR 50.0% (17/34). Registry primary outcome is ORR.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Owed entry, her2-low-breast-pdx / trastuzumab deruxtecan: same at 2018. Phase 1 NCT02564900 (registry primary outcome: ORR) reported confirmed ORR 50.0% (17/34) in HER2-low breast cancer at SABCS 2018 (abstract P6-17-02, doi 10.1158/1538-7445.SABCS18-P6-17-02, meeting 4-8 Dec 2018); published paper Modi 2020 J Clin Oncol, doi 10.1200/JCO.19.02318 (epub 2020-02-14, ORR 37.0%, 20/54). DESTINY-Breast04 (2022) then strengthens.",
+  "Owed entry or patient_trial, tdm1-insensitive-her2-xenograft / trastuzumab deruxtecan: phase 1 expansion in T-DM1-pretreated HER2-positive breast cancer, primary endpoints safety and ORR, ORR 59.5% (66/111): Tamura 2019 Lancet Oncol, doi 10.1016/S1470-2045(19)30097-X (epub 2019-04-29). Earliest congress report ESMO 2016 LBA17, doi 10.1093/annonc/mdw435.07 (abstract text not read).",
+  "Patient trial missing from the bcbm-orthotopic-pdx track: TUXEDO-1, prospective single-arm phase 2 in active HER2-positive brain metastases, Bartsch 2022 Nat Med, doi 10.1038/s41591-022-01935-8 (epub 2022-08-08); stage 1 at ESMO 2021 (280P, doi 10.1016/j.annonc.2021.08.563, Sept 2021), before the PDX work was public (Dec 2021). It, not DESTINY-Breast12, is the first prospective trial after the model if a prospective entry is kept.",
+  "Patient trial missing from the tdm1-insensitive-her2-xenograft track: DESTINY-Breast02, randomised phase 3 of trastuzumab deruxtecan against physician's choice after T-DM1 (Andr\u00e9 2023 Lancet, doi 10.1016/S0140-6736(23)00725-2). Named from memory, not opened; it is the controlled test of activity after T-DM1 and changes no status.",
+  "Model system with no track: bystander-killing co-culture and mixed HER2-positive/HER2-negative xenograft (Ogitani 2016 Cancer Sci, doi 10.1111/cas.12966, epub 2016-06-22), the stated basis for activity in HER2-heterogeneous and HER2-low tumours. Patient side to weigh: DAISY (Mosele 2023 Nat Med, doi 10.1038/s41591-023-02478-2), which reports responses in HER2 IHC 0 tumours with little T-DXd staining. No source states the comparison; likely untested.",
+  "Model with no track and no patient comparison found (untested at most): disitamab vedotin in T-DM1- and trastuzumab deruxtecan-resistant HER2-positive breast and gastric models, Transl Oncol 2025, PMID 39837059 (title only read).",
+  "Source for the dose contra and the safety same: the monkey lung, gut and marrow target organs are tabulated in Nakada 2019 Chem Pharm Bull 67:173, doi 10.1248/cpb.c18-00744 (open access, March 2019; a developer review reproducing the Ogitani 2016 toxicology table), which makes them public before DESTINY-Breast01 without the FDA review (posted 2020-01-17).",
+  "Earlier model for the adc-resistant-her2-xenograft track (disitamab vedotin): Pourjamal 2024 Clin Exp Metastasis, doi 10.1007/s10585-024-10278-2 (PMID 38367127, online 2024-02-17; abstract read). L-JIMT-1 breast cancer cells resistant in vitro to T-DM1 and trastuzumab deruxtecan were moderately sensitive to disitamab vedotin, and it gave the smallest lung-metastasis burden in mice. If this counts as the same system, the track opens in 2024, not 2025; in mice trastuzumab deruxtecan also worked there, so the cells had not progressed on it."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "A model that is a retrodiction for the class-level claim (HER2 ADC works; T-DM1 2012) also makes a new claim no patient result had answered (activity after T-DM1, activity in HER2-low). The drafter scored the new claims same on their own tracks and the generic claim retro. The brief says the first prospective prediction after a retrodiction is a fresh entry scored as usual, but also that any model first public after a same-target patient result is a retrodiction. Which governs for efficacy 4, 5 and 7?",
+  "After a retro entry, does a later trial that re-tests the claim already known when the model was published (DESTINY-Breast12 after the case series and TUXEDO-1) count as the model's first prospective prediction (same), or stay retro? I proposed retro for efficacy 10.",
+  "When a retrodiction reproduces another drug's result (T-DM1), is the retro entry dated at the model's own first public year against that result, or at the member drug's first patient result (efficacy 2 and 12 use the latter)?",
+  "Dose contra with blocked_by toxicity where the dose was not abandoned: ILD, some fatal, occurred at the effective dose (5.4 mg/kg, later approved) below the monkey margin. Decision 16 reads as contra; the dose table's toxicity row says 'never reached'. Kept the drafter's contra.",
+  "Is efficacy scored on a phase 1 whose registry record lists ORR as a primary outcome for both escalation and expansion (NCT02564900), when the escalation paper (Doi 2017) names only safety and MTD as primary endpoints? This decides whether efficacy 2 and 4 date to 2016 or to 2019 (Tamura 2019).",
+  "Safety same for trastuzumab deruxtecan rests on gut and marrow; the monkeys also flagged skin, testes and kidney, which the trial abstract does not report. Should the entry carry source_calls_it partial?",
+  "Safety, rat-repeat-dose-tox (models check): the rat does not bind the antibody. Is interstitial lung disease 'a harm the species could have shown'? Kumagai 2020 proposes target-independent uptake into alveolar macrophages (so the rat could have shown it), but calls this a hypothesis. If not, the rat's silence is no miss and the entry is same on the matched gut and marrow harms.",
+  "Safety, her2-mixed-tumour-bystander (models check): the paper says systemic toxicity 'would be low' as a consequence of local bystander killing. Is that a general tolerability statement scored against patient ILD and neutropenia (contra, 2018 or 2019), or a claim about tumour-released payload that no trial measured (untested, not_measured, as drafted)?",
+  "Efficacy, her2-mixed-tumour-bystander (models check): DESTINY-Breast03 already scores the T-DM1-insensitive track. May one trial score a second track whose stated claim it tests (higher response rate than T-DM1) when it did not select for the mechanism (HER2 heterogeneity)?"
+ ],
+ "lint_after_models": [
+  "breast-cancer-erbb2-directed-depleters | efficacy | entry 8: latest entry of its track is untested without untested_reason"
+ ]
+}

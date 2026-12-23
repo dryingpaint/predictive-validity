@@ -1,0 +1,421 @@
+{
+ "draft": "/Users/melissadu/Documents/projects/capable/predictive-validity-register/analyses/model-system-atlas/drafts/age-related-macular-degeneration-vegfr-multikinase-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2011,
+   "rule": "DRAFTER_BRIEF \"What the model is\": for engagement and efficacy a model result first public after a patient result for the same target and action is a retrodiction, scored against the patient results public before it; house rule: retrodiction is never set on an untested entry",
+   "note": "Quote verbatim (abstract). Not prospective: phase 2a pazopanib-drop results (70 patients, CRT change ~20 um, n.s.) were reported 1 Mar 2010 (Ophthalmology Times), before Yafai (May 2011). Rat leakage fall did not reproduce them.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: does the uncontrolled phase 2a (public 1 Mar 2010; registry primary, retinal thickness, null; vision gain in one arm) count as the patient result that makes Yafai a retrodiction? Rules do not say; untested kept, note corrected."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Csaky quote verbatim in Europe PMC abstract; DOI, epub 2014-11-26 and NCT01134055 results date 2018-01-08 check. Contra supported; it becomes a strengthening entry if entry 1 is rescored."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jackson quote verbatim as Europe PMC shows it (minus sign and brackets included). Ren is Oct 2017, after Jackson (PubMed June 2017) and Tyrogenex's AAO Nov 2015 phase 1 release, so retro/partial holds; name the 2015 release in confidence_note."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yafai quote verbatim; abstract states no exposure target. Full text not read (paywalled)."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Horita full text (PMC6864407) read; quote verbatim. Human posterior-eye pazopanib never measured, so untested/not_measured stands."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Horita full text; quote verbatim. Cynomolgus monkeys. No human ocular PK exists to reproduce, so untested rather than retro is right."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF evidence rule 5: not_measured (the model made a prediction, but no trial measured its readout), not no_prediction",
+   "note": "Quote verbatim, status untested stands, but reason is wrong. Takahashi full text (PMC2987590): retina/choroid levels of 28.8 to 38.0 ug/g \"provides a target tissue concentration range\". A target was stated; no trial measured it. untested_reason not_measured; fix note, short, reason.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5: Takahashi's full text states a target tissue concentration range (28.8 to 38.0 ug/g retina/choroid) and no trial measured it, so untested_reason is not_measured. Note, short, reason and confidence_note corrected."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ren full text (PMC5671735); quote verbatim. No human dose or exposure target derived; untested/no_prediction stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2011,
+   "rule": "DRAFTER_BRIEF \"What the model is\": for engagement and efficacy a model result first public after a patient result for the same target and action is a retrodiction, scored against the patient results public before it; house rule: retrodiction is never set on an untested entry",
+   "note": "Quote verbatim (abstract). Not prospective: phase 2a pazopanib drops (+4.3 letters at 5 mg/mL TID, CRT n.s.) was reported 1 Mar 2010, before Yafai. Rat benefit reproduces the vision gain only; propose retro, source_calls_it partial.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: same question as engagement 1. The phase 2a's primary (retinal thickness) was null and its vision gain uncontrolled, so retro or contra turns on which endpoint governs. Untested kept; note no longer says patient trials were unreported."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Csaky quote and \"prespecified efficacy criterion\" verbatim in abstract. poc_gate reading is the authors' own; registry primary (BCVA) is as the draft says. No disclosure earlier than epub 2014-11-26 found in one search."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Horita full text; quote verbatim and the paper sets rat efficacy against clinical failure itself. Its own rat CNV run used regorafenib, as the draft says."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2012,
+   "rule": "DRAFTER_BRIEF \"What the model is\": for engagement and efficacy a model result first public after a patient result for the same target and action is a retrodiction, scored against the patient results public before it; house rule: retrodiction is never set on an untested entry; DRAFTER_BRIEF evidence rule 6: year is the earliest public date",
+   "note": "Quote verbatim (abstract). Year: PubMed entered it 2012-11-22 (IOVS online Nov 2012; issue 21 Jan 2013), so 2012, also model_first_use_year. Post-dates the March 2010 phase 2a report: retrodiction, partial.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: as efficacy 1, the rules do not say whether the uncontrolled phase 2a makes Iwase a retrodiction; untested kept. Rule 6 applied: first public Nov 2012 (PubMed 2012-11-22), so year and model_first_use_year are 2012."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Csaky quote verbatim (abstract); pairing with Iwase mouse result is sound. Contra supported."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "contra",
+   "proposed_year": 2012,
+   "rule": "DRAFTER_BRIEF \"What the model is\": for engagement and efficacy a model result first public after a patient result for the same target and action is a retrodiction, scored against the patient results public before it; house rule: retrodiction is never set on an untested entry; DRAFTER_BRIEF evidence rule 6: year is the earliest public date",
+   "note": "Quote verbatim (abstract). Year 2012, as entry 4. Rabbit result post-dates the March 2010 phase 2a vision gain and did not reproduce it: contra with retrodiction by the rule text. If phase 2a is held inconclusive, untested at 2012.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: as efficacy 1; the rabbit would be contra against the vision gain but retro against the null primary. Untested kept, so entry 7 needs no patient_signal_reversed. Rule 6 applied: year and model_first_use_year 2012."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Csaky quote verbatim; same/direction_only supported (no topical class bar in rabbit). If entry 6 is rescored contra, this needs patient_signal_reversed: true, which Csaky supports (phase 2a gain absent under control)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Horita full text; quote is a verbatim clause of the concluding sentence and names rabbits and patients together. Horita cites Iwase 2013 (ref 38) for the rabbit result."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Horita full text; quote verbatim. Cynomolgus, 6 eyes per group, pazopanib 5 mg/mL four times daily for 35 days: grade 4 lesions 50.0% to 43.8%, n.s.; aflibercept positive control. Retro supported."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Takahashi abstract and full text (PMC2987590) read; quote verbatim; 93% suppression and regression figures check. Opener 2009 predates any patient report found."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "McLaughlin quote verbatim; 6 of 15 rescued, 9 improved. Single-arm, registry primary is safety (NCT01154062, no results): untested/unsettled is defensible. Online Oct 2013."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jackson quote verbatim (abstract); 17% stopped for AEs, 60% needed no injections. Ren post-dates it: retro/partial holds. NCT01674569 results 2018-06-27 check; its registry primary is visual acuity, the paper's is adverse events."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cohen quote verbatim (abstract); injections 6.7/6.0/4.7 vs 8.1 check; NCT02348359 results posted 2018-06-27, primary completion 2017-12-12. No earlier sponsor announcement found. Gao 2023 patient_trials quote verbatim."
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Ren full text; quote verbatim. Opener for the insert at the drug's only published CNV model result; rats dosed orally, as noted."
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Registry record read: quote is the primary outcome title; LS mean differences -0.12 (95% CI -2.48 to 2.24) and -0.31 (-2.63 to 2.02) check; results posted 2025-10-02. Topline release dated 4 Dec 2023 seen in search listings only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "LUGANO release read on the finviz mirror (17 Aug 2026); quote verbatim. LUCIA miss confirmed from Ophthalmology Times (19 Oct 2026): 2.5 vs 6.1 letters, margin -4.5. LUCIA arm values are public; fix confidence_note. LUCIA patient_trials quote not seen verbatim."
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": null,
+   "note": "Registry quote verbatim; NCT00992563 completed, 35 patients, no results. Model side unreadable: BioWorld item (8 May 2007) is paywalled, title only; no AL-39324 paper or abstract in Europe PMC. Untested/unpublished is consistent with what can be seen.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5: registry record verified and the trial unreported; the model side is a paywalled 2007 BioWorld headline nobody could read, and no AL-39324 paper or abstract was found. Stays untested (unpublished) at low confidence."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Jackson quote verbatim (abstract); Ren's tolerability sentences verbatim in full text. Contra with retrodiction follows the brief's wording on tolerability remarks; see rule question on a 21-day rat study without liver chemistry."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cohen quote verbatim (abstract); stop for gastrointestinal and hepatobiliary events checks; NCT02348359 results 2018-06-27. Contra, strengthening, supported on the same footing as entry 1."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Thiele English abstract read; quote verbatim; the abstract gives 7.5 mg/mL once and 7.5 ug/mL twice. Epub 2013-03-18. Untested/no_prediction supported."
+  },
+  {
+   "cell": "efficacy",
+   "index": 18,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2010,
+   "rule": "DRAFTER_BRIEF evidence rule 6: year is the earliest public date; house rule: an earlier report of a published trial sets the year, src stays the paper and the earlier source goes in confidence_note",
+   "note": "Danis quote verbatim (abstract; epub 2013-11-13). Ophthalmology Times, 1 Mar 2010, already reported the CFH TT subgroup (\"significantly decreased OCT central retinal thickness in the high-dose patients with the TT genotype\"). Year and model_first_use_year 2010; untested stands.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 and the house dating rule: the CFH TT subgroup finding was public on 1 Mar 2010 (Ophthalmology Times, read). Year and model_first_use_year 2010 on entries 18 and 19; src stays Danis 2014. Untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 19,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Csaky quote verbatim (abstract; epub 2014-11-26); Singh quote verbatim (abstract; Retina Sept 2014). Registry results 2018-01-08 and 2017-08-21 check. Contra at 2014 holds. model_first_use_year follows entry 18 (2010 proposed).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 20,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cohen quote verbatim (abstract; epub 2020-06-25); Dan 2021 abstract read, first public 2021-02-19, intraperitoneal dosing; NCT02348359 results 2018-06-27. Retro/partial at 2021 holds. No earlier member-drug use of mouse OIR found in one Europe PMC search.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 21,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhang full text read (PMC11317304, first public 2024-07-29); quote verbatim, citing Jackson 2017 only. NCT01674569 results 2018-06-27 check. Retro at 2024 holds. Immersion dosing not located in the text I searched.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 22,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2024,
+   "rule": "DRAFTER_BRIEF efficacy: scored on the trial's primary endpoint (CHECKER_BRIEF 3: efficacy scored on a secondary endpoint without endpoint_role poc_gate); a single-arm trial is scored on its primary endpoint",
+   "note": "Both quotes verbatim (full texts). DAVIO's primary was safety; the 74% figure is post hoc exploratory. Rest the retro on DAVIO 2's primary (NCT05381948: BCVA difference -0.12 and -0.31 letters vs aflibercept; topline Dec 2023), Patel into patient_trials. Status and year stand.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Efficacy rule: scored on the trial's primary endpoint. DAVIO's primary was safety, so the retro now rests on DAVIO 2's primary (NCT05381948 registry record, read); Patel 2024 moved to patient_trials. Retro and 2024 stand."
+  },
+  {
+   "cell": "efficacy",
+   "index": 23,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "LUGANO release (17 Aug 2026) read on the finviz mirror only; quote verbatim. Bakri full text: TKIs beat bevacizumab on the membrane. Prospective contra matches efficacy 16. NCT06668064 has no results. LUCIA release not read by me.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended at adjudication. Kernt 2012 abstract read (Europe PMC; PMID 22466477, in PubMed April 2012); quote verbatim. Culture secretion readout has no patient counterpart: untested/no_prediction.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended at adjudication. Robbie 2013 abstract read (Europe PMC; PMID 23385800, PubMed 2013-02-07); quote verbatim. Loading-dose regimen never tested in patients: untested/not_measured.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 24,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended at adjudication. Robbie 2013 abstract read; quote verbatim. New track rat-laser-cnv x pazopanib x oral; untested/unsettled as on the mouse oral track (McLaughlin 2013 not re-read).",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 25,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended at adjudication. FDA non-clinical review of NDA 022465 read in the bundle text; quote verbatim. Oncology-package angiogenesis assays with oral pazopanib; untested/unsettled. Year 2009 may be late if Kumar 2007 reported them (abstract only read).",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "Patient side, sets retrodiction: phase 2a pazopanib eye-drop results (70 patients, 29 days, +4.3 letters at 5 mg/mL TID, CRT change about 20 um n.s.) were reported on 1 Mar 2010, https://www.ophthalmologytimes.com/view/pazopanib-explored-neovascular-age-related-macular-degeneration; published as Danis 2014 (doi:10.1136/bjophthalmol-2013-303117). This predates Yafai 2011 and Iwase (online Nov 2012).",
+  "Model with no track: pigmented-rat laser CNV with a single oral loading dose of pazopanib (uveal melanin depot) reduced CNV as well as twice-daily dosing; Robbie 2013, doi:10.1167/iovs.12-10169, first public 2013-02-27 (abstract-level read). Would be rat-laser-cnv x pazopanib x oral, beside the mouse oral track and McLaughlin 2013.",
+  "Model with no track: CM082 (vorolanib) in oxygen-induced retinopathy mice and VEGF-stimulated HUVECs; Dan 2021, doi:10.1016/j.mvr.2021.104146 (abstract-level read). First public 2021-02-19, after the oral phase 1 and APEX, so a retrodiction on the oral track.",
+  "Models with no track, both after DAVIO 2: vorolanib in HUVEC sprouting and chorioallantoic membrane assays (Bakri 2024, doi:10.1371/journal.pone.0304782) and CM082 in hypoxia-induced retinal neovascularization in zebrafish larvae (Zhang 2024, doi:10.3389/fphar.2024.1336249); abstract-level reads.",
+  "Model with no track (ex vivo): primary human RPE cells, pazopanib 1 ug/mL reduced light-induced VEGF and PDGF secretion; Kernt 2012, doi:10.1097/iae.0b013e318240a558 (abstract-level read). Readout has no patient counterpart; would sit as untested/no_prediction in engagement.",
+  "Patient side, changes no status: DAVIO phase 1 of the vorolanib insert (17 patients, safety primary), Patel 2024, doi:10.1016/j.xops.2024.100527, is not in patient_trials for the intravitreal track.",
+  "Patient side, changes no year: Tyrogenex reported final phase 1 X-82 results at AAO, Nov 2015 (https://www.prnewswire.com/news-releases/tyrogenex-presents-final-results-from-phase-1-study-of-x-82-for-wet-amd-at-the-2015-annual-american-academy-of-ophthalmology-meeting-300178524.html, seen in search listing only); name it in confidence_note of the three Jackson 2017 entries.",
+  "Not found, as the draft says: any model source for DE-120 (NCT02022501 and NCT02401945 completed 2016, no results; a 2016 Retina Today listing calls it a dual VEGF/PDGF receptor tyrosine kinase inhibitor), any readable AL-39324 model source, any published safety model for the vorolanib insert, any pazopanib phase 2b disclosure before Csaky's epub.",
+  "Models pass. Dates the CFH marker (efficacy 18-19): the CFH Y402H TT subgroup finding of the phase 2a eye-drop trial was already in the 1 Mar 2010 Ophthalmology Times report (https://www.ophthalmologytimes.com/view/pazopanib-explored-neovascular-age-related-macular-degeneration), so the track opens in 2010, not 2013. A congress presentation before March 2010 and GSK patent WO2011039648 were not read.",
+  "Models pass. Candidate with no track, on the same footing as the chick membrane: mouse bFGF/Matrigel plug and corneal micropocket angiogenesis assays with oral pazopanib, in the FDA non-clinical review of NDA 022465 (2009; https://www.accessdata.fda.gov/drugsatfda_docs/nda/2009/022465s000_PharmR.pdf, bundle text read at the hit lines only). General angiogenesis assays from the oncology package, not eye disease models; no source found comparing them with wet AMD patients, so they would sit as untested on the oral pazopanib track.",
+  "Models pass. Not found in aimed Europe PMC searches (titles of the first 12 hits read, by date): any in-silico, PBPK or QSP dose model, any patient-derived cell or organoid use, or any earlier chick membrane or oxygen-induced retinopathy study for a member drug. Human challenge models and regulator reliance were not searched separately."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does an uncontrolled dose-comparison phase 2a (pazopanib drops, 29 days, vision gain in one arm, CRT not significant), first public in the trade press in March 2010, count as the patient result that makes later models (Yafai 2011, Iwase 2012) retrodictions? If so the four openers cannot stay untested; if it is held inconclusive they stay untested and only Iwase's year moves to 2012.",
+  "If the rabbit result (drops ineffective) is a retrodiction that disagreed with the phase 2a vision gain, is it contra at 2012 and then same in 2014 with patient_signal_reversed: true because the controlled phase 2b showed no benefit? The rules do not say how to score a retrodiction that contradicted an early signal the later controlled trial overturned.",
+  "Safety, oral vorolanib: is a 21-day rat efficacy study's remark that rats tolerated the drug (behaviour, death, body weight only; no liver chemistry) a scored safety prediction against 24-week patient transaminase rises (contra), or a model never run under the trial's regimen (untested)?",
+  "Efficacy, vorolanib insert: may a rat CNV result obtained with oral dosing open and score the intravitreal track, when the insert's own rationale cited the oral APEX trial rather than an animal model?",
+  "Two trials shared one design (member drug or placebo, as-needed anti-VEGF in every arm, non-inferiority in vision as registry primary). Csaky is scored contra on the authors' prespecified injection criterion, APEX same on the primary. Is the non-inferiority-against-placebo primary a valid efficacy test under the combination rule?",
+  "Adjudication, on the first question: the 1 Mar 2010 report and the registry (NCT00612456) give retinal thickness as the phase 2a's primary endpoint (null) and vision as secondary, while Danis 2014 calls the two co-primary and concludes vision improved. If the trial counts, the rat and mouse openers are contra and the rabbit retro on the primary endpoint, but retro and contra the other way round on the authors' reading; which governs? The same report also says in one line that a rat model showed CNV inhibited by pazopanib: does a model result first made public alongside the patient result count as prospective?"
+ ],
+ "lint_after_models": "0 findings (unknown keys: {})",
+ "models_checked_by": "CHECKER_BRIEF / models",
+ "adjudicated_by": "ADJ_TASK"
+}

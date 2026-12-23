@@ -1,0 +1,513 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/sickle-cell-disease-hba1-hba2-positive-modulators.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 27378309 abstract holds the quote; ASH 2014 abstract opened (its table labels the compound GBT440, so GTx011 = GBT440 is stated, not inferred). FDA review cites the Townes study (PRC-14-025-R): model_filed should be true."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Arya 1996 (PMID 8703810) abstract holds the quote. Retro follows the target-level rule: tucaresol patient left shift (1996) precedes the 2014 mouse result. Patient side is a non-member drug; see rule questions."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote in Hutchaleelaha abstract (PMID 30743314). ASH 2015 abstract opened: dose-dependent rise in Hb oxygen affinity in volunteers and SCD patients, so 2015 holds. 38% modification is not in that abstract."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abdulmalik 2005 (PMID 15686467) abstract holds the quote; Crossref gives online and print February 2005."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Arya 1996 sentence, verbatim in abstract. Retro by date against tucaresol; non-member patient side, see rule questions."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Stern 2012 ASH abstract read in full via Crossref; quote verbatim; 12.3% vs 8.7% SpO2 fall at 2000 mg. Right as of 2012, but a 2017 registry p50 result in patients is owed after it (see missing). Tier of a congress abstract: rule question."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2013,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date; DRAFTER_BRIEF rule 6: each cell opens at model_first_use_year",
+   "note": "Dufu 2014 quote verbatim (Crossref). GTx011 was already public at ASH 2013 (doi 10.1182/blood.v122.21.316.316: in-vitro sickling, PK in multiple species), so this composite system opens in 2013. Status unchanged.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 and CHECKER_BRIEF 3 (earliest public date): the package was public at ASH 2013 (abstract read: multi-species PK, p50 shift, sickling). Opener moved to 2013 with that abstract as src; status unchanged."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "rule": "CHECKER_BRIEF 3: a dose ceiling (margin_stated) where no model source stated the margin before the trial",
+   "note": "same holds: 10-30% target stated in 2014 (Patel), once-daily PK shown at ASH 2015. margin_stated should be false: the 'safe, not compromising oxygen delivery' sentence first appears in the ASH 2015 abstract that reports the trial.",
+   "adjudicated_status": "same",
+   "adjudication_note": "CHECKER_BRIEF 3 (margin_stated): the 'safe, not compromising oxygen delivery' sentence is in the ASH 2015 abstract reporting the trial (read). Target reached, so same holds; margin_stated set false."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Abdulmalik abstract; it states up to 90% HbS modification in mice and no human target. Stern 2012 confirms plasma half-life 0.38-0.76 h. no_prediction fits."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Oksenberg abstract; ASH 2014 abstract gives RBC half-life 2.4 to 3.8 days and reticulocytes 53% to 32% in Townes mice. Opener at 2014 holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Arya quote verbatim in abstract. Retro and partial are supported by the target-level rule. Tucaresol study: 9 patients, 10 days, no declared primary; see rule questions."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "NEJM quote verbatim in abstract. 2018 verified by the ASH 2018 abstract of HOPE Part A (doi 10.1182/blood-2018-99-118508, 2018-11-29); June 2018 release not opened. Registry dates of all three patient_trials verified."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim. Opener holds. By date this mouse work also post-dates tucaresol and it reports fewer sickled cells in vivo, so the absence of a retro entry is a rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "rule": "DRAFTER_BRIEF rule 5 (unsettled: patients measured, result inconclusive) and efficacy rule (primary endpoint governs); note must match the source",
+   "note": "Registry read: quote is the whyStopped text; results posted 2017-03-24; primary endpoints were safety. Untested/unsettled holds, but the note is untrue: secondary Hb, LDH, p50 and SpO2 results are posted (11 vs 3 participants), all flat.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5 (unsettled) and the efficacy rule: registry read, primary endpoints were adverse events and PK; flat secondary Hb and LDH (11 vs 3) do not govern. Note corrected to say they are posted."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Oksenberg abstract. Mice dosed 10-12 days per ASH 2014 abstract. model_filed should be true (FDA review, study PRC-14-025-R)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "CHECKER_BRIEF 3: contra from a pairing whose trial source attributes the result to conditions the model never tested is untested; DRAFTER_BRIEF safety: a model never run under the trial's regimen or population made no prediction",
+   "note": "Quote verbatim; registry deaths 8/120 vs 2/116; 2024 verified on EMA's 26 Sep 2024 notice. Paper calls deaths unrelated and points to regional risks; mice had 10-12 days' dosing. HOPE showed no imbalance. Untested, unsettled, strengthens true.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "DRAFTER_BRIEF safety (model never run under the trial's regimen or population) and CHECKER_BRIEF 3: mice dosed 10-12 days; trial 96 weeks in children; deaths called unrelated. Untested, unsettled, strengthens true. Draft status left as drafted."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Dufu 2017 (PMID 28526710, online 2017-05-19) abstract holds the quote; healthy mice, GBT1118 70 or 140 mg/kg. Opener holds; product_in_model false is right."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Hutchaleelaha abstract; ASH 2015 abstract states no adverse events related to tissue hypoxia, before the May 2017 mouse paper. Retro follows the same-drug rule for safety."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "DRAFTER_BRIEF rule 8 (read the FDA review) and safety rule (a stated harm is scored against this disease's patients)",
+   "note": "Label quote verbatim in bundle. FDA review is readable: 26-week rat and 39-week monkey studies show GI findings and compensatory erythropoiesis; label lists diarrhoea 20% vs 10%. not_measured does not hold; model omits monkey.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "House rule: an opener stays untested at its own year. Review read: its general toxicology became public after voxelotor's patient safety results, so it is appended as retro (partial), not same. Model now names the monkey."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Safo 2004 (PMID 15341482) abstract holds the quote verbatim. Opener at 2004, untested, holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Arya 1996 (PMID 8703810) abstract holds the quote. Retro follows CHECKER_BRIEF 3 (earlier patient result on the same target, member or not). Non-member patient side: the first check's open rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Stern 2012 ASH abstract read in full (Crossref): quote verbatim, SpO2 fall 12.3% vs 8.7% at 2000 mg. Mendelsohn 2012 read: P50 -2.16 torr per mM in patient blood. Congress-abstract tier is an open rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry read by API: quote is whyStopped; results posted 2017-03-24; p50/p20 change 0.0 both arms (n=10-11 vs 3); PK 'not determined', assay faulty. With exposure unmeasured, unsettled holds over contra.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Dufu 2013 ASH abstract read in full (Crossref): quote verbatim. It does not name the red cells' donor; the ASH 2014 abstract (blood.v124.21.217.217) says 'blood from sickle cell patients'. FDA review lines confirm PRC-14-027-R.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Arya 1996 sentence, verbatim in abstract. Retro by date against tucaresol under CHECKER_BRIEF 3; non-member patient side is the open rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Hutchaleelaha full text (PMC6533444). ASH 2015 abstract read: dose-dependent rise in Hb oxygen affinity in volunteers and SCD patients, so 2015 holds with the paper as src.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2017,
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date; DRAFTER_BRIEF rule 6: each cell opens at model_first_use_year",
+   "note": "Quote verbatim in full text. The sponsor stated this rationale earlier: Metcalf 2017 (doi 10.1021/acsmedchemlett.6b00491, online 2017-01-23, PMC5346980) derives the 20-30% modification target from S/HPFH. Opener moves to 2017; status unchanged. Oksenberg 2016 not read.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 (a track opens at its drug's first use in the model): Metcalf 2017 read in full, states the S/HPFH rationale on 2017-01-23. Opener moved to 2017 with Metcalf as src; status unchanged."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (abstract and full text). 38% at 900 mg in volunteers clears the 20-30% target the paper states; 2019 holds (Howard online 2019-01-17). If dose 4 moves to 2017, model_src becomes Metcalf 2017.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is a genetic dose model dated by its data or its first stated use (2017), and does a phase 1/2 presentation without occupancy figures (ASH 2015, 2016, both read) make it a retrodiction? Kept same."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Savic 2022 full text (PMC9197530) holds the quote verbatim; Table 3 covers 68 adults and 29 adolescents at 1500 mg. Model-estimated occupancy 26.5%/25.3% sits in the 20-30% target. strengthens true is right.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: as dose 5. The genetic data predate voxelotor and no occupancy figure read was public before Metcalf 2017, so same (strengthens) is kept; model_src is now Metcalf 2017."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same Safo 2004 abstract sentence, verbatim. Opener at 2004 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Arya quote verbatim in abstract. Retro by date under CHECKER_BRIEF 3 (member or not); partial is fair since only sickled-cell counts are an in-vitro readout. Answers the first check's rule question 2 one way; adjudicator to keep tracks consistent.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry read: whyStopped verbatim; primary outcomes are adverse events and PK; Hb change day 28 0 (SD 4) vs -2 (SD 5) g/L, n=10 vs 2 at that visit. Mendelsohn 2013 abstract read (hypoxia haemolysis 31.3 vs 21.3). Unsettled holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Dufu 2013 abstract read in full: quote verbatim; sickling 85% to 28-41% at 1-5 mM. FDA review confirms PRC-14-044-R and PRC-14-031-R in SS blood. Opener holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Arya quote verbatim in abstract. Retro by date against tucaresol, as efficacy 2 on the mouse track; non-member patient side is the open rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "NEJM quote verbatim in abstract (PMID 31199090). ASH 2018 HOPE Part A abstract read (2018-11-29), so 2018 holds. Howard 2019 patient_trials quote verbatim. Whether the 2015 phase 1/2 result is a poc_gate entry is the first check's open question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Henry 2021 (PMID 34197597) abstract holds the quote. Full text not open on Europe PMC. Opener holds; no_prediction is arguable (little gain in oxygen delivery implies no fewer crises) but no endpoint is named.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote and the pain-episodes clause are verbatim in the abstract. Published 2021, after HOPE (2018-2019), so retro and comparison_stated true hold.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review downloaded (browser user-agent): quote verbatim, one passage across a line break, citing PRC-14-029-R and PRC-18-046. ASH 2014 abstracts 217 and 1370 carry no Bohr or 2,3-DPG data. Oksenberg 2016 not read, so an earlier 2016 date is unexcluded.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Howard 2019 (PMID 30655275) abstract holds the quote. ASH 2015 abstract read: 'no AEs related to tissue hypoxia', before any public blood oxygen-release data read, so retro under the same-drug safety rule holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator. Registry read by API: whyStopped verbatim; results posted 2017-03-24; p50/p20 change 0.0 on drug; PK not determined. Unsettled, consistent with engagement 10 on the ex vivo track.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator. Savic 2022 full text read (PMC9197530): quote verbatim, Table 3 confirms 26.5%/25.3% at trough on 1500 mg. Target from ASH 2014 abstract 1370 (read). Same, strengthens true.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Appended by the adjudicator for consistency with efficacy 2, 7 and 10. Arya 1996 and Abdulmalik 2005 abstracts read on PubMed. Retro by date against tucaresol; partial (sickled cells only).",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended by the adjudicator. Label quote verbatim in the bundle; FDA review read (39-week monkey diarrhoea and deaths; erythroid stimulation). Patient diarrhoea public at ASH 2018, before the toxicology: retro, partial.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "5-HMF engagement in patients: NCT01987908 results (posted 2017-03-24, tier 3) report oxygen-binding p50/p20 change from baseline 0.0 (SD 0.1-0.2) on Aes-103 (n=10-11) vs 0.0-0.1 on placebo (n=3) at days 1-7, resting SpO2 change 0, and % Hb bound not determined (assay faulty). An appended 2017 entry is owed on the 5-HMF engagement track after the 2012 `same`: contra (direct readout did not move in patients) or untested/unsettled (terminated, unblinded, PK unevaluable).",
+  "5-HMF efficacy: the same registry record posts secondary haemoglobin (day 28: 0, SD 4 g/L on drug vs -2, SD 5 on placebo) and LDH changes; these do not govern (primary was safety) but the draft says no efficacy result was reported.",
+  "Voxelotor phase 1/2 patient proof of concept, public at ASH 2015 (doi 10.1182/blood.v126.23.542.542: Hb +0.8 vs -0.5 g/dL at day 28, haemolysis indices 'prespecified as endpoints') and published as Howard 2019 (doi 10.1182/blood-2018-08-868893, online 2019-01-17): a possible 2015 efficacy `same` with endpoint_role poc_gate ahead of HOPE in 2018.",
+  "FDA NDA 213137 multi-discipline review (https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/213137Orig1s000Multidiscipline.pdf, downloads with a browser user-agent): Townes study PRC-14-025-R is filed (single 100 mg/kg dose, calculated Hb occupancy 12%, ex vivo sickling 26% vs 59%), so model_filed is true on every townes-ss-mouse entry; general toxicology (26-week rat at about 5.8 times and 39-week monkey at about 2.1 times clinical exposure; deaths and GI findings in monkeys at mid and high dose; erythroid stimulation attributed to higher Hb oxygen affinity) and the reviewer's statement that no clinical concern over tissue oxygenation or compensatory erythropoiesis was found. An appended 2019 entry on voxelotor-nonclinical-tox is owed.",
+  "Patient ex vivo blood has no track of its own: voxelotor in SS patient blood (Dufu 2014; Patel 2014; FDA review ex vivo studies) is folded into the composite dose system, and 5-HMF in blood from sickle patients (ASH 2012 abstract 85, doi 10.1182/blood.v120.21.85.85: P50 falls 2.16 torr per mM; ASH 2013, doi 10.1182/blood.v122.21.940.940) is absent.",
+  "Voxelotor Hb occupancy in patients at 1500 mg (HOPE; FDA review exposure-response sections on % Hb occupancy) is a later dated dose entry the draft owes; not extracted by the checker either.",
+  "EMA notice of 26 Sep 2024 (https://www.ema.europa.eu/en/news/ema-recommends-suspension-sickle-cell-disease-medicine-oxbryta): two registry-based studies showed more vaso-occlusive crises on Oxbryta than before starting it, and the EMA review began in July 2024 on a trial death imbalance. Neither is named in the safety entry.",
+  "Kato 2013 (doi 10.1182/blood.v122.21.1009.1009): single doses of 5-HMF in 18 sickle patients, pharmacodynamic data 'currently under analysis'; NCT01597401 lists p50 and % Hb bound as outcomes and has no posted results. This supports `unpublished`/unsettled for that study and confirms the drafter's reading.",
+  "HbS/HPFH dose track: Metcalf 2017 (ACS Med Chem Lett, doi 10.1021/acsmedchemlett.6b00491, online 2017-01-23, PMC5346980, sponsor authors) states the genetic rationale two years before Hutchaleelaha 2019: 'This proposed modification target results from studies in individuals with compound heterozygosity for HbS and pancellular hereditary persistence of fetal hemoglobin (S/HPFH)'. It is the earlier model source for dose 4-6 (found by the models check).",
+  "Ex vivo dose target in patient blood: ASH 2014 abstract 1370 (doi 10.1182/blood.v124.21.1370.1370) reports 'HbS modification ranging from 10-30%, was sufficient to achieve an improvement in SS blood hyperviscosity'. ss-blood-ex-vivo has no dose entries; this target sits in the composite gbt440-nonclinical-pkpd track (first check's rule question 4) (found by the models check)."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Retro entries (engagement 2 and 5, efficacy 2) take their patient side from tucaresol, a non-member drug, while `drug` names the member whose mice were dosed. The retrodiction rule allows any drug on the same target; the house rule says only members score. Which governs the `drug` and `population` fields?",
+  "5-HMF efficacy: the 2005 mouse work post-dates tucaresol's patient result and reports fewer sickled cells in vivo, yet has no retro entry, while voxelotor's mouse efficacy is scored retro against the same study. Is a different readout (survival under hypoxia) enough to leave a post-dated model unscored?",
+  "Is a congress abstract with a DOI in a journal supplement tier 1 (Stern 2012 as engagement src; Dufu 2014 as dose src)? The tier list names no congress abstract.",
+  "gbt440-nonclinical-pkpd bundles patient blood in vitro, Townes mouse hemoximetry and multi-species PK under one model_id with model_kind animal, and overlaps townes-ss-mouse. One system, or an ex vivo track plus the mouse track?",
+  "Does a phase 1/2 trial whose abstract says haemolysis indices were 'prespecified as endpoints' and claims proof of concept count as a poc_gate efficacy entry (2015), or does efficacy open only at HOPE's primary endpoint (2018)?",
+  "Safety by silence: when a harm appears only in trials run in a population and for a duration the model never covered, and investigators call the deaths unrelated, is the model's silence contradicted or is the track unsettled? The checker reads the rules as untested.",
+  "Toxicology track: animals showed compensatory erythropoiesis that patients did not, and GI findings that patients did show. Is that one `same` with source_calls_it partial, or a contra on the predicted harm that never appeared?",
+  "Models check: on hbs-hpfh-compound-heterozygotes the genetic cohorts predate every voxelotor result, but the sponsor's use of them as an occupancy target is first public in 2017 (Metcalf), after the phase 1/2 results were presented (ASH 2015, ASH 2016). Is a dose entry dated by the model data or by its first stated use, and does a first use after the drug's own patient result make dose 5-6 retro? The ASH 2016 abstract (doi 10.1182/blood.v128.22.2488.2488) could not be read to see whether patient occupancy was public by then."
+ ],
+ "not_verified": [
+  "Pfizer release of 25 Sep 2024 (page returned no readable text); June 2018 HOPE top-line release; ClinicalTrials.gov history of NCT01987908 (date the stop reason first appeared); EMA EPAR; full texts of Oksenberg 2016, Abdulmalik 2005, Arya 1996, Vichinsky 2019, Howard 2021, Bello-Manga 2026, Ogutu 2026, Dufu 2017, Hutchaleelaha 2019 (abstracts only); FDA review read by grep of the nonclinical and summary sections, not in full"
+ ],
+ "lint_after_models": [
+  "sickle-cell-disease-hba1-hba2-positive-modulators | safety | entry 2: latest entry of its track is untested without untested_reason"
+ ],
+ "not_verified_models": [
+  "Oksenberg 2016 (doi 10.1111/bjh.14214) full text: not read, so an earlier statement of the HPFH target or of the Bohr / 2,3-DPG data is not excluded.",
+  "Henry 2021 full text (PMC8570057 not served by Europe PMC).",
+  "Safo 2004, Arya 1996, Howard 2019, Vichinsky 2019: abstracts only.",
+  "ASH 2016 abstract blood.v128.22.2488.2488 and Hematology Reports 2016 (doi 10.4081/hr.2016.6637): Crossref / Europe PMC did not return text.",
+  "SEC full-text search returned no hits for the HPFH rationale; filings not opened.",
+  "NDA 216157 review and June 2018 HOPE press release not opened."
+ ],
+ "adjudication": {
+  "adjudicated_by": "adjudicator (ADJ_TASK.md with house rules)",
+  "rule_rulings": [
+   "Tucaresol as the patient side of retro entries (engagement 2, 5, 8, 12; efficacy 2, 7, 10, 14): DRAFTER_BRIEF decides. For engagement and efficacy a patient result from any drug on the same target and action makes a later model result a retrodiction; `drug` names the member the model was run for and `population` describes the patients compared. Statuses kept.",
+   "5-HMF mouse efficacy had no retro while the ex vivo track did: post-dating alone makes a retrodiction, and the 2005 mouse paper reports fewer sickled cells, a readout tucaresol's patients showed. Efficacy 14 (retro, partial) appended.",
+   "Safety by silence (safety 2): DRAFTER_BRIEF safety decides; a model never run under the trial's regimen or population made no prediction. Untested, unsettled.",
+   "Toxicology that got the gut harm right and erythropoiesis wrong: decided by date, not by the mixed result. The toxicology was first public after the drug's own patient safety results, so it is a retrodiction that reproduced part of them (retro, partial)."
+  ],
+  "rule_questions_open": [
+   "RULE QUESTION: is a congress abstract with a DOI in a journal supplement tier 1 (Stern 2012, Dufu 2013, Dufu 2014, Patel 2014)? The tier list names no congress abstract. Entries kept at tier 1, low confidence.",
+   "RULE QUESTION: gbt440-nonclinical-pkpd bundles SS blood in vitro, Townes mouse hemoximetry and multi-species PK and overlaps townes-ss-mouse and ss-blood-ex-vivo. The drafter's single composite dose track is kept; no dose entry was added to ss-blood-ex-vivo for the 10-30% target of ASH 2014 abstract 1370, which would score one target twice.",
+   "RULE QUESTION: does the voxelotor phase 1/2 result (ASH 2015: Hb +0.8 vs -0.5 g/dL at day 28; abstract says haemolysis indices were 'prespecified as endpoints' and claims proof of concept) count as a poc_gate efficacy entry in 2015? The registry record NCT02285088 lists safety as primary and PK, % Hb occupancy and exercise oximetry as secondaries, no haemolysis measure. Not appended; efficacy stays first compared at HOPE's primary endpoint (2018).",
+   "RULE QUESTION: on hbs-hpfh-compound-heterozygotes, is a dose entry dated by the genetic data or by the sponsor's first stated use (Metcalf, January 2017), and does a first use after the phase 1/2 presentations (ASH 2015, ASH 2016; neither abstract gives an occupancy figure) make dose 5-6 retro? Kept same."
+  ],
+  "owed_not_appended": [
+   "Voxelotor phase 1/2 proof of concept as a 2015 efficacy entry: rule question above.",
+   "Dose entry on ss-blood-ex-vivo from ASH 2014 abstract 1370: rule question above (composite track kept).",
+   "EMA notice of 26 Sep 2024: read and named in safety 2's confidence_note; it reports the same signal, so no separate entry."
+  ],
+  "not_verified": [
+   "Howard 2019 and Vichinsky 2019 full texts (abstracts only; PMC6484388 not served)",
+   "Oksenberg 2016 full text (paywalled)",
+   "Sponsor SEC filings: full-text search finds 'hemoglobin modification' in the July 2015 S-1 and no 'hereditary persistence' in any filing, but sec.gov refused the document download",
+   "Pfizer release of 25 Sep 2024 and the June 2018 HOPE top-line release",
+   "FDA review read by grep of the nonclinical, safety and exposure-response sections, not in full"
+  ]
+ }
+}

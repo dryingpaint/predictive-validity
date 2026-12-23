@@ -254,6 +254,90 @@
    "checked_by": "CHECKER_BRIEF / fields",
    "adjudicated_status": "contra",
    "adjudication_note": "Efficacy rule (primary endpoint as predicted): full text PMC7109127, primary PFS at 24 weeks, 'stopped accrual for futility per the pre-specified statistical plan'; preset bar missed, so contra 2020, not unsettled."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_year": 2010,
+   "rule": "rule 6: a track opens at its own drug's first use in the model, each cell untested at that year, proxy allowed",
+   "note": "Bundle PharmR l.773 lists report 4260-08, printed 'DC1 01' (OCR spacing only); no readout given, so untested/unpublished right. DC101's first public use in a human HCC xenograft is Tang 2010 (the efficacy opener): open 2010, keep 2014 as strengthening entry.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6 (a track opens at its own drug's first use in the model): year 2010 accepted, entry re-sourced to Tang 2010; the 2014 FDA listing appended as engagement 6, untested, strengthens."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "proposed_year": 2010,
+   "rule": "dose: a target scores on the track of the model system that stated it; `same` on a target the model system never stated is not allowed",
+   "note": "Spratlin abstract verbatim; ClinPharmR l.215-223 says only 'the preclinical xenograft model'. PharmR's DC101 dose-response reports are HT-29 and BxPC-3 (2221-03, 2212-03), none liver. HCC xenograft stated no target: untested, no_prediction; troughs are non-HCC patients.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Dose rule (a target scores on the track of the system that stated it): FDA names no tumour, filed dose-response reports are HT-29 and BxPC-3; liver xenograft stated none. Untested 2010, no_prediction. Programme-wide target: rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "rule 6 (track opens at the drug's first use in the model); product_in_model false for a sibling drug",
+   "note": "Tang 2010 abstract verbatim (print March 2010; ASCO HCC abstract 2010-05-20). Untested 2010 stands. Full text (PMC2838774, via WebFetch summary) reports DC101 alone gave no survival benefit (median 48.5 days both arms): confidence_note should say so.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": "house rule: a model first made public after the patient result is retro, never same; single-arm trial scored on its primary, in direction",
+   "note": "PharmR l.1359-1360 verbatim but for an interleaved '(b) (4)' mark. Zhu 2013 full text: PFS primary 4.0 months (CI 2.6-5.7), design assumed 5 vs 3 months; ASCO abstract 2010-05-20. First public 2014, so retro on first-public date, whatever the 2007 run date.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "efficacy: randomised primary endpoint missed in the context's patients -> contra; a failed model stays failed on its track; dating rule 6 (congress abstract)",
+   "note": "Zhu 2015 abstract verbatim (OS HR 0.87, p=0.14); ESMO abstract Sept 2014; registry 2015-03-26. HuH-7 passage at PharmR l.1384-1391. REACH-2 (AFP >=400 only, abstract verbatim) is another population: contra stays; it belongs in the note, not as a compared trial.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "safety: silence contradicted on a harm the species could have shown -> contra; a retrodiction that did not reproduce the drug's own earlier patient result is contra",
+   "note": "PharmR l.516-518 verbatim; l.1399-1400: BP and ECG assessed within the monkey toxicity studies; monkey the only species (l.245, 496-497). Hypertension grade >=3 14% (Zhu 2013 full text), 12% vs 4% (REACH abstract). Contra 2014; pooled model_id is rule question 5.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "rule": "house rule: an untested opener stays at its own year and a later entry is appended; consecutive untested entries carry strengthens; rule 5 (unpublished)",
+   "note": "Bundle PharmR l.773 lists report 4260-08 (OCR prints 'DC1 01'); the review gives no readout from it. Former engagement 5 content, moved here when that entry became the 2010 opener. Untested 2014, unpublished, strengthens.",
+   "checked_by": "adjudicator"
   }
  ],
  "missing": [
@@ -264,7 +348,9 @@
   "Patient-level model, no comparison: Journal of Translational Medicine 2024 (doi:10.1186/s12967-024-05870-9, PMID 39558364) patient-derived liver-cancer stem-cell lines; a transcriptomic C2 subtype is predicted sensitive to axitinib, no patient was dosed. Untested entry on the patient-derived track (hcc-patient-derived-primary-cell-lines or its own model_id).",
   "No additional member-drug failure (press release, SEC filing, EMA/AdCom document) for HCC monotherapy was found in the sources reached; title/abstract-restricted Europe PMC searches found no HCC organoid or PDX study of apatinib, axitinib or tivozanib beyond the two above.",
   "Attribution note (models check, CHECKER_BRIEF_v3 / models): the 'Lu 2019' safety item above is Liang Q 2019, Exp Mol Med (doi:10.1038/s12276-019-0274-7, PMID 31285418), on the existing hcc-human-xenograft-immunodeficient-rodent track; the models merge added no safety entry for it, so safety entry 4 still carries product_in_model false.",
-  "Models check (safety entries 5-6): no further model system for member-drug HCC safety found; the retro call rests on Kang 2015 (doi:10.1093/annonc/mdv388, axitinib HCC hypertension 54%) and apatinib gastric-cancer phase 3 hypertension (Li 2016 J Clin Oncol, doi:10.1200/JCO.2015.63.5995, not re-opened here) predating Liang 2019."
+  "Models check (safety entries 5-6): no further model system for member-drug HCC safety found; the retro call rests on Kang 2015 (doi:10.1093/annonc/mdv388, axitinib HCC hypertension 54%) and apatinib gastric-cancer phase 3 hypertension (Li 2016 J Clin Oncol, doi:10.1200/JCO.2015.63.5995, not re-opened here) predating Liang 2019.",
+  "Efficacy, ramucirumab (models check): Tang 2010 full text (doi:10.1593/neo.91872, PMC2838774; read through a WebFetch summary, not seen verbatim) reports DC101 alone gave no survival benefit in orthotopic Hep3B SCID mice (median survival 48.5 days in both arms, P = .9089), public March 2010, before REACH (OS missed, 2014). The draft pairs REACH only with the sponsor's subcutaneous SK-Hep1/HuH-7 growth inhibition (first public 2014). If the orthotopic model is its own system, it owes a track: untested 2010, then same 2014 against REACH.",
+  "Adjudicator note on the Tang 2010 item above (ramucirumab efficacy): STILL OWED, no entry appended. The result is now read: Discussion sentence 'no single or doublet metronomic chemotherapy regimen tested, or DC101 alone, had any demonstrable benefit in prolonging survival, when treatment was initiated on advanced orthotopic human HCC' (WebFetch relay of PMC2838774, confirmed as an exact phrase in Europe PMC's full-text index; raw text not downloadable; Table 1 figures 48.5 days both arms, P = .9089 seen only through the relay). Whether it owes entries turns on the track-identity rule question (orthotopic vs subcutaneous xenograft: one model_id or two), which the rules do not decide. On the drafter's pooled track it changes no status (untested 2010, retro 2014, contra 2014) and is recorded in the confidence notes of efficacy 9 and 11; as its own track it would owe untested 2010, then same 2014 against REACH."
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -275,6 +361,11 @@
   "Decision 8 (track identity): is one safety model_id right for the GLP rodent-plus-non-rodent package when members used different species (mouse/rat/dog for axitinib, rat/monkey for tivozanib) and apatinib's own package is unpublished?",
   "Engagement readouts: is a class-standard circulating PD marker (plasma sVEGFR-2 fall, Fountzilas 2020) 'the PD readout the model used' when the model measured tumour-endothelial pVEGFR2 and MVD? The draft kept it untested per a sibling tile; decision 15 defines tiers but not substitutability.",
   "Decision 10 (models check): when a model manuscript was received before the trial's first public readout but revised and published after it (Yang 2020: received 2019-12-28, revised 2020-05-22, published 2020-06-12; AHELP ASCO abstract 2020-05-20), does the submission date or the publication date decide retrodiction? Scored prospective here by submission date, consistent with adjudicated efficacy 3.",
-  "Decision 8 (models check): does an in-silico drug-sensitivity imputation (oncoPredict trained on GDSC) that names a member drug among 198 screened compounds, with nothing dosed, count as 'a model used for the class' and open an untested track, or does an in-silico screen need a threshold before it enters the atlas?"
- ]
+  "Decision 8 (models check): does an in-silico drug-sensitivity imputation (oncoPredict trained on GDSC) that names a member drug among 198 screened compounds, with nothing dosed, count as 'a model used for the class' and open an untested track, or does an in-silico screen need a threshold before it enters the atlas?",
+  "Track identity (models check, ramucirumab): Tang 2010 separates its orthotopic Hep3B SCID model from subcutaneous transplants and its DC101-alone survival result is null, while the sponsor's subcutaneous SK-Hep1/HuH-7 studies showed growth inhibition. Are these one model_id (as drafted, scored contra on REACH) or two systems sharing one id, with the orthotopic track matching REACH?",
+  "Single-arm bar (models check, efficacy 10): Zhu 2013 sized the phase 2 on median PFS 5 months against 3 months for ineffective therapy and observed 4.0 (95% CI 2.6-5.7), with no stated decision rule. Is that a pre-set success bar (missed, so the 2014 retrodiction would be contra) or no bar (direction, retro as drafted)?",
+  "Dose target with no named model (models check, dose 5): FDA and Spratlin 2010 give a DC101 xenograft trough target (18-20 ug/mL) without naming the tumour; the filed dose-response studies are colon and pancreatic. Can a disease tile's xenograft track carry a programme-wide target set in other tumours' xenografts, or is the track untested (no_prediction) as proposed?"
+ ],
+ "lint_after_models": "1 finding, raised by the models-check verdict and not by the draft as written (0 findings before the verdicts): 'dose | entry 5: latest entry of its track is untested without untested_reason'. Lint reads the checker's proposed_status (untested) for dose 5; the draft entry has no untested_reason because it was drafted as same. If the adjudicator accepts the correction, it sets untested_reason: no_prediction on the draft entry; if it keeps same, adjudicated_status clears the finding.",
+ "adjudication_models": "Adjudicator, ramucirumab verdicts: engagement 5 untested 2010 (year accepted; 2014 listing appended as engagement 6); dose 5 untested 2010, no_prediction (draft entry updated); efficacy 9, 10, 11 and safety 7 unchanged. Lint 0 findings after adjudication."
 }

@@ -1,0 +1,377 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/type-2-diabetes-mellitus-anti-il1b-antibodies.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC3063393 full text read; SAA sentence verbatim (abstract). Surrogate antibody is Novartis's, given ip. XOMA's own June 2008 and June 2009 mouse releases list no acute-phase readout, so the proxy opener stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2008,
+   "rule": "Evidence rule 6 (year is the earliest public date: sponsor press release); checker step 3 (route must match the patients compared: iv or mixed, not sc; sc CRP data were first public 2009-07-14)",
+   "note": "Quote found (HbA1c subscripted). XOMA release of 2008-09-08 already reported usCRP down versus placebo in all single-dose iv groups; Osborn was online 2008-08-23. Paper pools 55 iv and 26 sc patients and cites only NCT00541983.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does canakinumab's arthritis CRP fall (online 2008-06-05, other disease) make Osborn a retrodiction? Kept same. Track rule: sc data first public 2009-07-14 (release read), so 2009 stands; the 2008 iv result is appended as an iv track."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "8-K exhibit read; quote verbatim; median 33-54% falls stated. NCT01066715 enrolment is 421 actual, monthly sc on metformin, no posted results. PubMed and Europe PMC show no phase 2b paper."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same Osborn passage, verbatim. GSRS (UNII FJZ68XPT4U) lists LY2189102, LY-2189102 and AVTX-009 as names of abdakibart, so the member identity is now sourced. No LY2189102 animal pharmacology found."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "PMC3714510 full text read; quote verbatim; hs-CRP ≥2 mg/L entry criterion confirmed in paper and registry. EASD 2011 poster of this trial gives no hs-CRP result, so 2013 stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "Evidence rule 6 (a track opens at its own drug's first use in the model; earliest public date, congress abstract or press release)",
+   "note": "Status stands, year does not. XOMA release of 2008-06-07 (ADA poster 2008-06-09) made the XOMA 052 mouse regimen public: 1 mg/kg twice weekly for 14 weeks. No human dose target stated there either. Owyang full text unreadable.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: a track opens at its own drug's first use in the model. XOMA's release of 2008-06-07 (read) gives the XOMA 052 mouse regimen and no human dose target. Untested, no_prediction, year 2008."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. NCT00380744 is the rheumatoid arthritis study (2005-2007, results posted 2019-02-06). The EASD 2011 poster already mentioned pooled iv rheumatoid arthritis PK, but not as a dose basis."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Checker step 3: a dose ceiling (margin_stated) where no model source stated the margin before the trial; same on a target the model system never stated (a sponsor's choice)",
+   "note": "Quote verbatim, but the margin is one qualitative sentence in the trial paper itself; no source stated it before the trial, no exposure number, and 180 mg is the sponsor's maximum feasible dose. Infections and neutrophils moved on drug.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Checker step 3: a margin counts only when a model source stated it before the trial. The sole statement is one qualitative sentence in the trial paper, with no exposure number. Untested, no_prediction, 2013."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "Evidence rule 6 (track opens at its own drug's first use in the model; earliest public date)",
+   "note": "Status stands, year does not. XOMA release of 2008-06-07 reported XOMA 052 in diet-induced obese mice (lower glucose, preserved insulin production), poster at ADA 2008-06-09. Track opens 2008.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: XOMA's release of 2008-06-07 (read) reported XOMA 052 lowering glucose and preserving insulin production in diet-induced obese mice. Track opens 2008; untested stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "proposed_status": "untested",
+   "rule": "Retrodiction rule (model must be first public after the patient result); checker step 3: efficacy scored on a secondary endpoint without endpoint_role poc_gate",
+   "note": "Not a retrodiction: the mouse result was public 2008-06-07, three months before the first patient data (2008-09-08). The phase 1 HbA1c fall is a secondary measure of a safety-primary trial, so it scores nothing; keep it in patient_trials.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Retrodiction rule: the mouse result (2008-06-07) preceded the first patient data (2008-09-08). Phase 1 HbA1c was a secondary of a safety-primary trial with no poc_gate, so it scores nothing. Untested, 2008."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "8-K exhibit read; both quotes verbatim; HbA1c primary at six months missed in 421 patients. No publication found. With entry 2 removed this is the track's first scored entry, prospective, contra."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Osborn full text read; quote verbatim in the discussion; glycated haemoglobin, proinsulin and insulin lower over 13 weeks. Online 2008-08-23, before any IL-1β antibody patient glycaemia result."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2011,
+   "rule": "Evidence rule 6 (earliest public date: congress abstract)",
+   "note": "Quotes found. Same/partial stands; registry posts no CI, so the pre-set 75% bound is unconfirmed. EASD 2011 poster (2011-09-12) showed this trial's HbA1c and fasting glucose falls by dose, modelled, without the primary analysis.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 (congress abstract): EASD 2011 poster 897 (read) shows the trial's observed dose-dependent HbA1c and glucose falls against placebo beside the fits. Same, partial, year 2011; the pre-set bound stays unconfirmed."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Patient quote verbatim. Untested/unpublished could not be verified: Owyang full text was unreadable, and XOMA's 2009-06-08 release says treated normal-diet mice showed no significant changes, which may be a scorable tolerability statement.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: is 'no significant changes' in normal-diet mice (release 2009-06-08, read; metabolic measures and weight) a tolerability statement to score? Kept untested, unpublished, 2007. Owyang 2010 full text still refused (HTTP 403)."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; infections 26.6% versus 18.5% and a dose-related mild neutrophil fall confirmed. No LY2189102 toxicology found. NCT00380744 started 2005-11, so the proxy year holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Owyang full text read (PMC3038011); quote verbatim. PubMed entry date 2010-11-05, electronic date 2011-01-01. Its `reason` is untrue: XOMA's release of 2009-06-06 already reported lower whole-blood IL-6 in dosed patients.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2010,
+   "rule": "Evidence rule 6 (earliest public date: sponsor press release; a paired comparison's year is the later of its two sides)",
+   "note": "Both papers read; quote verbatim; Swiss arm was single iv doses. Retro and partial stand. XOMA's release of 2009-06-06 (ADA) already reported whole-blood IL-6 reductions in these patients, so the pairing dates from the mouse paper, 2010.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Rule 6: XOMA's release of 2009-06-06 (read) reported lower whole-blood IL-6 in dosed iv patients, so the pairing dates from the mouse paper, in PubMed 2010-11-05. Retro, partial, year 2010."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 23401297 abstract; quote verbatim. Issue February 2013, PubMed 2013-02-13, online 2013-03-26. XOMA patents published 2008 and 2010 describe the 3T3-L1 assay only as a planned example, without results; no earlier congress report found.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim; 8-K exhibit re-read here, phase 2b sentence verbatim (2011-03-22). First public 2013, so a retrodiction that did not reproduce the failure: contra by rule. In-vitro insulin action against an HbA1c endpoint; see rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PMID 25488902 abstract; quote verbatim; online 2014-12-08. Full text refused (HTTP 403), so the antibody's identity, supplier and route are unread; product_in_model null stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim; 8-K phase 2b sentence re-read, verbatim. Public 2014, after the 2011 failure, and showed benefit: contra by the retrodiction rule. Rats dosed daily, patients monthly; antibody identity unread.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same abstract and quote as entry 8, verbatim. Opened on abdakibart by proxy; no LY2189102 use in this rat found. Full text unread.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Abstract quote verbatim. Sloan-Lancaster full text read (PMC3714510): patient_trials quote verbatim, HbA1c 0.25-0.38% below placebo. Rat public 2014, after that 2013 paper, same direction: retro, partial. Antibody identity unread.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lei full text read (PMC6549251); quote verbatim. RO7114667 from Roche, murine IgG1 cross-reactive to mouse IL-1β, 10 mg/kg weekly ip for 8 weeks, confirmed. Glucose is a phenotype readout of a kidney study.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; 8-K phase 2b sentence re-read, verbatim. Mouse null matches the phase 2b primary null: retro by rule. Paper cites Cavelti-Weder 2012 (ref 38) among studies showing better glucose control and reads its null as differing from humans.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same passage as entry 12, verbatim. Surrogate antibody, product_in_model false; opened on abdakibart by proxy. Year 2019 (online 2019-05-29).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lei quote verbatim in the discussion; Sloan-Lancaster quote verbatim. Mouse null against a modest patient HbA1c fall, public 2019 after 2013: contra by rule, a weak miss. The paper does not cite the LY2189102 trial, so `source_calls_it: miss` is the drafter's.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Osborn full text (PMC3063393) as confirmed by the first check; same passage as entry 1. Opener of the iv track, needed because phase 1 single iv doses were first public (2008-09-08) before the sc arms (2009-07-14).",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Release of 2008-09-08 read: median usCRP fell 26-47% at day 28 after one iv dose, 4% on placebo. Cavelti-Weder quote found in PMC3402269. Osborn online 2008-08-23, so prospective; canakinumab rule question applies as on entry 2.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Releases of 2011-01-06 and 2011-06-08 read; quote verbatim from the first. NCT01144975 is sc, primary endpoint safety, no posted results; no publication found. Exploratory trial, no significance test; strengthens the sc track.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "XOMA press release 2008-06-07 and ADA poster 2008-06-09: XOMA 052 (1 mg/kg twice weekly, 14 weeks) in diet-induced obese mice preserved insulin production and lowered glucose and cholesterol. Gevokizumab's own mouse data predate all patient data, so its efficacy and dose tracks open in 2008 and the 2010 retro entry falls. https://investors.xoma.com/news-events/press-releases/detail/217/xoma-052-demonstrates-anti-inflammatory-effects-in-diabetes",
+  "XOMA press release 2008-09-08 (EASD): interim single-dose iv phase 1 in 48 patients; median HbA1c lower in 4 of 5 dose levels versus placebo and usCRP lower versus placebo in all dose groups at 28 days. First patient result for the class; supports a gevokizumab iv engagement entry (same, 2008) on the Osborn track. https://investors.xoma.com/news-events/press-releases/detail/105/xoma-052-clinical-results-support-new-type-2-diabetes",
+  "XOMA press release 2009-06-06 (ADA): single iv dose, hsCRP and HbA1c lower to day 91; and 2009-07-14: first sc single- and multiple-dose results (HbA1c, hsCRP), the earliest sc engagement date. https://investors.xoma.com/news-events/press-releases/detail/54/xoma-052-clinical-results-support-novel-anti-inflammatory ; https://investors.xoma.com/news-events/press-releases/detail/68/xoma-announces-positive-results-from-u-s-phase-1-trial-of",
+  "XOMA press release 2010-06-22: the sponsor itself sets the mouse beside phase 1 ('what we've seen when we compare mouse data to the Phase 1 human data is very encouraging'), a stated comparison at tier 5 on secondary measures. https://investors.xoma.com/news-events/press-releases/detail/44/journal-article-in-endocrinology-highlights-preclinical",
+  "Gevokizumab phase 2a (NCT01144975, 76 patients): an interim three-month release exists ('Interim Three Month Data From Ongoing Six Month XOMA 052 Phase 2a Trial Support Safety and Biological Activity', seen only as a search hit, not opened); final outcome not found.",
+  "EASD 2011 poster 897 (Abu-Raddad, Sloan-Lancaster): PK/PD modelling of the LY2189102 phase 2 trial, first public showing of its glycaemic data. https://www.simulations-plus.com/assets/112_poster103_EASD_LY2189102_2011sept12.pdf",
+  "Model system with no track: 3T3-L1 adipocytes, XOMA 052 prevents IL-1β-mediated insulin resistance (PMID 23401297, 2013; title only seen). An in-vitro insulin-sensitivity system, published after the phase 2b failure; not compared with patients as far as found.",
+  "XOMA press release 2009-06-06 (ADA), cytokine results: whole-blood assays in the Swiss iv arm showed lower TNF-alpha, IL-6 and IL-1 alpha in dosed patients. This is the first public patient side of the human-il1b-challenge-mouse-il6 engagement comparison (Cavelti-Weder 2012 published it), so that pairing dates from the mouse paper (2010), not 2012. https://investors.xoma.com/news-events/press-releases/detail/54/xoma-052-clinical-results-support-novel-anti-inflammatory"
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Does a patient result with an IL-1 receptor antagonist count as 'the same target and action' for the retrodiction rule? Anakinra lowered HbA1c and CRP in type 2 diabetes in 2007 (Larsen, NEJM), before every IL-1β antibody mouse result here; Osborn and XOMA both cite it as the proof of concept. Read strictly (IL1B binder only), it does not, and the checks above assume that.",
+  "For engagement, does a patient result in another disease count? Canakinumab (ACZ885, not a tile member) had rheumatoid arthritis patient data published in June 2008 (PMID 18534016, not opened), before Osborn went online 2008-08-23. If CRP was reported there and other-disease results count, every engagement comparison on the Osborn track is a retrodiction.",
+  "Cavelti-Weder 2012 pools 55 iv, 16 single-dose sc and 10 multiple-dose sc patients. Is that one `mixed` track, or an iv track (first public 2008-09-08) and an sc track (first public 2009-07-14)? The draft places it on sc.",
+  "Can another indication's patient exposure (a cross_indication system) carry a dose margin at all when its only public statement is inside the trial paper it is compared with?",
+  "A congress poster that shows a trial's glycaemic data only as PK/PD model fits (EASD 2011, LY2189102): does it set the year of the efficacy comparison, or does the year wait for the primary analysis (2013)?",
+  "Is 'treated mice on a normal diet showed no significant changes' (XOMA release 2009-06-08) a safety prediction of the mouse model to be scored against the tolerated phase 1 and 2b results?",
+  "Models stage: does an in-vitro cell assay with no glycaemic readout (3T3-L1 adipocytes, insulin-stimulated Akt and glucose uptake; Handa 2013) make an efficacy prediction that a missed HbA1c primary endpoint contradicts? Scored contra as a retrodiction that did not reproduce the phase 2b failure; the nearest patient measure, phase 1 insulin sensitivity, did not change significantly.",
+  "Models stage: one db/db mouse null (Lei 2019, a kidney-disease study, surrogate antibody, fasting glucose) scores retro for gevokizumab (phase 2b primary null) and contra for abdakibart (HbA1c 0.25-0.38% below placebo), while the paper itself reads its null as differing from human studies. Do per-drug tracks stand for a class-level surrogate result whose opposite verdicts rest on a patient difference this small?",
+  "Models stage: Owyang 2011 (mAbs) has a PubMed entry date of 2010-11-05 and an electronic publication date of 2011-01-01. Which is the first public date? The challenge-mouse entries use 2010."
+ ],
+ "lint_after_models": {
+  "command": ".venv/bin/python analyses/model-system-atlas/drafts/lint.py analyses/model-system-atlas/drafts/type-2-diabetes-mellitus-anti-il1b-antibodies.json",
+  "output": [
+   "type-2-diabetes-mellitus-anti-il1b-antibodies | dose | entry 3: latest entry of its track is untested without untested_reason",
+   "1 findings"
+  ],
+  "findings": 1,
+  "note": "The one finding is on dose entry 3 (ly2189102-prior-human-ra), not on an added track; the added entries raise no lint finding."
+ },
+ "missing_adjudication": [
+  "XOMA release 2008-06-07 (read): applied as the 2008 year of dose 1 and efficacy 1 and as the ground for efficacy 2 no longer being a retrodiction; no new entry, the openers already exist and the release is named in their confidence_note.",
+  "XOMA release 2008-09-08 (read): appended as engagement 8 (iv opener) and engagement 9 (same, 2008, iv), source kept as Cavelti-Weder 2012.",
+  "XOMA releases 2009-06-06 and 2009-07-14 (both read): the first sets engagement 7's year (2010) and is named on engagement 9; the second confirms engagement 2's year (2009, sc). No further entry: each would repeat a status already on its track.",
+  "XOMA release 2010-06-22 (read): not appended. The sponsor's comparison is with phase 1 secondary measures, which score nothing in efficacy, and phase 1 is a published trial, so a tier 5 source cannot carry an entry; named in efficacy 2's confidence_note.",
+  "Gevokizumab phase 2a (NCT01144975): interim release 2011-01-06 and six-month release 2011-06-08 read. Appended as engagement 10 (same, strengthens, 2011, sc, tier 5). Its HbA1c result (no difference from placebo) is a secondary of a safety-primary trial and was added to efficacy 3's patient_trials.",
+  "EASD 2011 poster 897 (read as PDF text): applied as the 2011 year of efficacy 5; no new entry.",
+  "Found while reading, not acted on: XOMA's release of 2010-06-26 lists a published-only ADA 2010 abstract (2467-PO, 'The Role of Interleukin-1 beta in Insulin Resistance') on in-vitro models in which XOMA 052 prevents IL-1β's interference with insulin signalling. If that is the 3T3-L1 system, efficacy 6-7 (Handa 2013) were public in June 2010, before the phase 2b result, and entry 7 would be a prospective contra dated 2011 rather than a retrodiction. The abstract itself was not read, so both confirmed verdicts are left as they are."
+ ],
+ "rule_questions_adjudication": [
+  "1 (anakinra): decided by the brief. The retrodiction rule asks for the same target and action; anakinra antagonises the IL-1 receptor, another target, so its 2007 result does not make the mouse results retrodictions.",
+  "2 (canakinumab, rheumatoid arthritis): RULE QUESTION, not decided. Abstract of PMID 18534016 read: CRP fell within a week in dosed arthritis patients, online 2008-06-05, before Osborn (2008-08-23) and before XOMA's first mouse release (2008-06-07). The rule says 'a member drug or any other drug' and does not say whether another disease's patients count for engagement. Draft statuses kept (same).",
+  "3 (Cavelti-Weder routes): decided by the track rule (one model, one drug, one route): an iv track dated 2008 and an sc track dated 2009, not one mixed track.",
+  "4 (cross_indication margin): decided by checker step 3: a margin stated only in the trial paper it is compared with was not stated before the trial; dose 3 is untested.",
+  "5 (poster and efficacy year): decided by rule 6 for this poster, which shows observed HbA1c and glucose changes by dose against placebo, not fits alone. A poster with fits only would remain an open question.",
+  "6 (no significant changes in normal-diet mice): RULE QUESTION, not decided; safety 1 kept untested.",
+  "7 (3T3-L1 against HbA1c), 8 (one db/db null scoring retro and contra): not decided by the briefs; both sit on confirmed verdicts and the drafter's statuses stand.",
+  "9 (Owyang 2011 mAbs date): decided by rule 6, earliest public date. PubMed and Europe PMC both show the record created 2010-11-05, ahead of the 2011-01-01 electronic date, so 2010."
+ ]
+}

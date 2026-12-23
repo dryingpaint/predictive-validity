@@ -1,0 +1,462 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/non-small-cell-lung-carcinoma-alk-ros1-met-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zou 2007 PubMed abstract (PMID 17483355) carries the quote. No tumour phospho-MET in patients in Kwak 2010 full text or the FDA reviews; absence not exhaustively searched."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Koivunen 2008 PMC author manuscript (PMC3025451) read; quote matches bar comma spacing. TAE684 is a non-member, product_in_model false is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA NDA 202570 pharmacology review fetched fresh; quote found, H3122 PK/PD passage read. No patient tumour phospho-ALK found in Kwak 2010 or the FDA clinical pharmacology review."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zou 2007 abstract carries the quote; opener with no human PK public."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Koivunen 2008 full text read; no exposure target stated for H3122 with TAE684."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "rule": "Dose: a target scores on the track of the model system that stated it",
+   "note": "Kwak 2010 quote found (PMC3014291); it cites no model for 120 ng/ml. Yamazaki 2008 abstract gives EC90 167 ng/ml; the FDA pharmacology and clinical pharmacology reviews do not state 120. Track attribution untraced.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule: a target scores on the track of the model that stated it. 120 ng/ml stays untraced, but this track's own target (Yamazaki 2008, EC90 167 ng/ml) was exceeded: mean trough 292 ng/ml (ASCO 2010 abstract 3). Paired."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Yamazaki 2012 abstract (epub 2011-11-30) carries the quote and says clinical PK was an input, so retro holds. within_2x is the drafter's arithmetic; direction_only would be safer."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zou 2007 abstract carries the quote; opener."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Koivunen 2008 full text read; opener with sibling TAE684."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Soda 2008 abstract (epub 2008-12-08) carries the quote; inhibitor unnamed in abstract, PMC full text not served."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kwak 2010 quote found. ASCO 2009 abstract 3509 text read via Crossref: 10 EML4-ALK NSCLC patients, 1 PR, 2 unconfirmed PR, 4 SD, so 2009 holds. Kwak cites Koivunen."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Same Kwak quote and ASCO 2009 abstract text read; Kwak cites Soda. Sibling-drug model side is allowed."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Bergethon 2012 abstract (PMID 22215748) carries the quote; PMC full text not served."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Shaw 2014 full text read (PMC4264527): quote and response-rate primary found. ASCO 2012 abstract 7508 text read: ORR 54% (7/13), so 2012 holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2012,
+   "rule": "Dating (rule 6): year is the earliest public date, congress abstract included",
+   "note": "Shaw 2013 abstract carries the quote; status same holds. PROFILE 1007 was presented at ESMO 2012 (Ann Oncol Sept 2012, doi 10.1016/s0923-7534(20)34338-6; Crossref title and date only). Year 2012.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 dating: PROFILE 1007 was first public at ESMO 2012 (Ann Oncol Sept 2012 abstract; Crossref title and date only). Year 2012 applied; src stays Shaw 2013, the abstract is named in confidence_note."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Camidge 2021 abstract carries the quote and 8/21, 2/14 figures. ASCO 2014 abstract 8001 confirmed by Crossref title and date only; its text is not deposited."
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Drilon 2020 full text read (PMC8500676): quote and 'Objective response was the primary end point' found. ASCO 2016 abstract 108 confirmed by Crossref title and date only."
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lu 2023 full text read (PMC10310851); quote found, data 'not published'. ASCO 2020 abstract e21705 mentions unnamed preclinical studies, not H3122, so 2023 stays."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lu 2023 quote found. Trial reported earlier (ASCO 2020 e21705 text read: ORR 62.5%; ELCC 2022 8MO, title only); model side public 2023, so year and retro hold. Name both in confidence_note."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Zou 2007 abstract carries the quote."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Kwak 2010 quote found. ASCO 2009 abstract reported adverse events for 37 mixed-tumour dose-escalation patients, not this disease's cohort, so 2010 stands."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA pharmacology review quote found."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA pharmacology review quote found; retro follows from toxicology first public after Kwak 2010."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "FDA review reads 'in the rat or dog'; the draft quote has 'rat and dog'. Preceding sentence names visual disorder as a most common clinical event. Liu 2015 abstract confirms."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA pharmacology review quote found."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA pharmacology review quote found; Liu 2015 (epub 2014-10) abstract read."
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lu 2023 full text read; quote found, animal data 'not published'."
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2023,
+   "rule": "Retrodiction: for dose and safety the same drug's own earlier patient result makes a later-public model a retrodiction; a reproduction is retro, never same",
+   "note": "Lu 2023 quote found. Unecritinib patient safety was public before the animal data: ASCO 2020 abstract e21705 (text read; no ocular rate given) and ELCC 2022 8MO (title only). Model first public 2023, so retro, partial.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule (safety: the drug's own earlier patient result): unecritinib patient safety was public at ASCO 2020 (read; no ocular rate), animal ocular data first public in Lu 2023. Reproduced in part: retro, partial."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Kong-Beltran 2006 abstract (PMID 16397241) carries the quote; opener with a non-member MET antagonist, no patient treated. Cell line names in `model` not in the abstract.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Drilon 2020 full text (PMC8500676): quote and 'Objective response was the primary end point' found. Its 'preclinical sensitivity' sentence cites Ma 2005; Kong-Beltran is reference 1 of the sentence before. ASCO 2016 not re-read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "rule": "Efficacy: patients of the context only; a mixed population counts when the biomarker is at least 80% of it",
+   "note": "Moro-Sibilot 2019 abstract carries the quote, 10.7% at two cycles and 36% best response. Share of exon 14 among the 28 c-MET-mutated patients not readable (paywall), so the pairing with exon 14 cells is unconfirmed. WCLC 2018: Crossref title/date only.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: does a c-MET-mutated cohort with its exon 14 share unread (full text refused) score on the exon 14 cell track, and does a missed two-cycle bar outweigh a 36% best response? Drafter's contra kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Choi 2010 abstract (PMID 20979473, online 2010-10-28) carries the quote. Opener of a system built from the patient's own relapse; no_prediction fits.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Choi 2010 abstract carries the quote; cells were made after the patient's relapse mutations were found, so retro. Cell type and the two inhibitors not confirmed from full text.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 18,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Awad 2013 (PMC3878821): quote, 270-fold Ki and transfected 293T cells found. Retro holds. The ROS1 system (293T, NIH-3T3, enzyme) shares a model_id with Choi's ALK cells; see rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 19,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhang 2011 (PMC3265718, online 2011-10-31): quote found, 16 sites, ENU-treated Ba/F3 EML4-ALK cells. Opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 20,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Zhang 2011 quote found; L1196M and C1156Y were public in Choi 2010 before the screen, so retro despite the source's 'predicted'.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 21,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Doebele 2012 (PMC3311875, online 2012-01-10): quote found. It states the link itself: 'Mutations at position G1269 have previously been identified using an in vitro mutagenesis screen', citing Zhang 2011. Zhang lists G1269S, S1206R. Katayama 2012 not re-read.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 22,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Heuckmann 2012 abstract (PMID 22912387, online 2012-08-21) carries the quote. Variant ranking not read (paywalled). Opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 23,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2016,
+   "rule": "Dating (rule 6): year is the earliest public date, epub included",
+   "note": "Woo 2017 abstract carries the quote and the 76.0% vs 26.4% figures. Crossref deposit date is 2016-12-30 (advance access; PubMed entry 2017-01-01), so year 2016. Heuckmann's variant ranking unread; Woo also ran its own variant cells.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 dating: DOI registered 2016-12-30 (Crossref), PubMed entry 2017-01-01, so online in 2016. Year 2016 applied; status same unchanged. Journal page not served; Heuckmann's variant ranking still unread."
+  }
+ ],
+ "missing": [
+  "PROFILE 1007 first public at ESMO 2012 (Shaw et al., Ann Oncol 2012;23 suppl 9, doi 10.1016/s0923-7534(20)34338-6): sets efficacy entry 8 to 2012. Crossref title and date only; abstract text not read.",
+  "Unecritinib (TQ-B3101) earlier trial reports not named in the draft: ASCO 2020 abstract e21705 (doi 10.1200/jco.2020.38.15_suppl.e21705, text read: phase 1, 19 ALK+, 6 ROS1+, 2 MET-amplified, ORR 62.5%, 'Preclinical studies showed TQ-B3101 had a better inhibition activity and duration compared with equimolar crizotinib') and ELCC 2022 abstract 8MO (doi 10.1016/j.annonc.2022.02.017, title only). The phase 1 ALK-positive patients are the matched comparison for the H3122 (ALK) xenograft.",
+  "MET exon 14 models have no track: exon 14 patients (Drilon 2020) are scored on the MET-amplified/ligand-activated xenograft track. Leads, not read in this check: exon 14 skipping cell models and crizotinib (Paik 2015, doi 10.1158/2159-8290.CD-14-1467; Frampton 2015, doi 10.1158/2159-8290.CD-15-0285).",
+  "Lead, not read in this check: AcSe crizotinib phase 2 (Moro-Sibilot 2019, Ann Oncol, doi 10.1093/annonc/mdz407), MET-amplified and MET-mutated NSCLC cohorts with response rates at two cycles that may fall short of the trial's bar; and METROS (Landi 2019, doi 10.1158/1078-0432.CCR-19-0994) MET cohort. Either could change the c-Met xenograft efficacy track.",
+  "Lead, not read: CNS exposure. Crizotinib CSF penetration in a patient (Costa 2011, doi 10.1200/JCO.2010.34.1313) against animal tissue distribution; no track.",
+  "Lead, not read: Ba/F3 and cell models of crizotinib resistance mutations compared with relapsed patients (Choi 2010, doi 10.1056/NEJMoa1007478), a patient-level retrodiction with no track.",
+  "MODELS CHECK: eml4alk-variant-baf3 track has an earlier patient comparison by variant than Woo: Yoshida 2016 (JCO, doi 10.1200/JCO.2015.65.8732, online 2016-06-27; abstract read): crizotinib median PFS 11.0 months with variant 1 against 4.2 months with non-variant 1 (35 patients, retrospective; variant 3a/3b in four). The draft carries it only as a patient_trials quote on the Woo entry. Whether it is a 2016 entry of its own (same, contra or untested/unsettled) depends on Heuckmann 2012's variant ranking, which was not read.",
+  "MODELS CHECK: Paik 2015 (Cancer Discov, doi 10.1158/2159-8290.CD-14-1467; not read) is what Drilon 2020 calls 'the first cases of response to crizotinib in patients with MET exon 14-altered lung cancers in a small retrospective series' (full text read). It is a patient result a year before the 2016 PROFILE 1001 date on the met-exon14-cell-models track; the draft sets it aside as not a trial endpoint, while the patient-level tracks score case reports.",
+  "MODELS CHECK, lead not read: ASCO 2018 abstract 2504 (Vassal et al., doi 10.1200/jco.2018.36.15_suppl.2504, Crossref title and date only, May 2018) reported the AcSe crizotinib programme before WCLC 2018; same year, so the 2018 dating of efficacy 15 is unchanged if it carried the c-MET-mutation cohort.",
+  "MODELS CHECK, lead: Heuckmann 2011 (Clin Cancer Res, doi 10.1158/1078-0432.CCR-11-1648, online 2011-09-26; abstract read) is a second crizotinib-resistance mutagenesis screen in EML4-ALK cells, a month before Zhang 2011, naming G1269S, L1198P and D1203N. Doebele 2012 cites it as well. If it is the same system as eml4alk-baf3-mutagenesis-screen, the track's first use is September 2011 (year unchanged)."
+ ],
+ "overall": "accept_with_corrections",
+ "not_verified": [
+  "ASCO 2014 abstract 8001 and ASCO 2016 abstract 108: Crossref title and date only, no text",
+  "ESMO 2012 PROFILE 1007 abstract and ELCC 2022 abstract 8MO: Crossref title and date only",
+  "Full text of Zou 2007, Soda 2008, Bergethon 2012, Shaw 2013, Camidge 2021, Yamazaki 2008/2012/2013, Liu 2015: abstracts only (Europe PMC full-text endpoint returned HTTP 500; NCBI PMC did not serve Soda, Bergethon or Yamazaki 2013)",
+  "Source model of the 120 ng/ml predicted effective concentration (dose entry 3)",
+  "FDA ROS1 supplement review for crizotinib: not fetched",
+  "AcSe, METROS, Paik 2015, Frampton 2015, Costa 2011, Choi 2010: named in missing from recall, not read",
+  "MODELS CHECK: full text of Kong-Beltran 2006, Choi 2010, Moro-Sibilot 2019, Heuckmann 2012, Woo 2017, Landi 2019, Yoshida 2016: abstracts only (not in Europe PMC full text; annalsofoncology.org returned HTTP 403 twice)",
+  "MODELS CHECK: exon 14 share of the AcSe c-MET-mutation cohort; Heuckmann 2012's ranking of variants by crizotinib sensitivity; Choi 2010's cell type and inhibitors",
+  "MODELS CHECK: WCLC 2018 OA12.03 and ASCO 2018 abstract 2504: Crossref title and date only; ASCO 2016 abstract 108 not re-read; Katayama 2012 and Paik 2015 not read",
+  "MODELS CHECK: Woo 2017 online date rests on the Crossref deposit timestamp (2016-12-30) and the PubMed entry date (2017-01-01); the journal page was not served",
+  "MODELS CHECK: absence of a 2011 congress report of G1269A before the Zhang screen: one Crossref search only"
+ ],
+ "rule_questions": [
+  "Dose entry 3: Kwak 2010 states the match with 'the preclinically predicted effective concentration' (120 ng/ml) but names no model, and no source read gives 120 ng/ml. Does a source-stated preclinical target with an unidentified model score `same` on the sponsor's only published PK/PD track, or stay untested?",
+  "Safety entry 9: the same drug's patient safety data were public in 2020 and 2022 abstracts, but the one read (ASCO 2020) gives no ocular rate. Does any earlier patient safety report make the later-public ocular model a retrodiction, or only an earlier report of that harm?",
+  "Safety entries 4 and 5: toxicology run before the clinic but first public (2011 NDA review) after Kwak 2010 is scored retro and contra with retrodiction true. Confirmed as the rules read; the vision miss is then a retrodiction that failed rather than a prospective miss.",
+  "Efficacy entry 10: MET exon 14 patients scored `same` on a track whose xenografts were MET-amplified or ligand-activated. Same target and action, different alteration; the rules do not say whether the alteration must match.",
+  "Efficacy entry 12: an ALK-fusion xenograft (H3122) scored retro against ROS1-positive patients, on model data that are 'not published'.",
+  "Safety entry 2 year: the ASCO 2009 abstract reported tolerability in a mixed-tumour dose-escalation cohort. Kept at 2010 because that cohort was mostly not NSCLC; dose entry 3 uses the same patients' PK, which the dose rules allow.",
+  "MODELS, efficacy 15: AcSe's two-stage primary (response after two cycles, 10.7%) was called insufficient while best response (36%) matched PROFILE 1001 (32%). 'Scored as the authors call the trial' gives contra on a track that a single-arm cohort had scored same two years earlier; the two differ in endpoint timing, not in whether tumours respond. And does the exon 14 track take a 'c-MET-mutated' cohort whose exon 14 share is unread?",
+  "MODELS, efficacy 19-23 (patient-level tracks): the retrodiction rule for efficacy says a model first public after a patient result on the same target and action is a retrodiction, and class-level ALK responses date from 2009. Confirmed as prospective on the reading that the patient result in question is the one the model predicts (which mutation or variant relapses), with entry 21 as the screen's 'first prospective prediction afterwards'. A literal reading makes 21 and 23 retro.",
+  "MODELS, efficacy 17, 18, 21, 23: patient-level entries rest on one relapsed patient or a retrospective series with endpoint_role null; the efficacy rules speak only of a trial's primary endpoint. By the same token Paik 2015 (case series) would date the exon 14 track's first patient result to 2015, not 2016.",
+  "MODELS, efficacy 18: Awad's ROS1 G2032R work (293T transfection, NIH-3T3, enzyme assay) sits on one model_id with Choi's ALK-mutant cells. Same kind of system built from a relapsed patient's mutation, different kinase and cells; the existing tracks keep ALK and ROS1 cell models apart. Both are retro, so the status does not turn on it.",
+  "MODELS, efficacy 21: residue-level pairing with a different substitution (screen G1269S, patients G1269A), and most relapses had no ALK mutation while most screened residues never appeared in patients. Doebele states the G1269 link itself, so comparison_stated could be true; whether a hit on 1 to 2 of 16 screened residues is same/partial is not decided by the rules.",
+  "MODELS, efficacy 13-14: the track opens with a non-member antagonist (an HGF-competitive antibody fragment, another modality) and is scored same for crizotinib; product_in_model false covers a sibling drug, but the rules do not say whether a different modality on the same target counts as one.",
+  "ADJ, efficacy 10 and the AcSe c-MET ≥6 copies cohort (Moro-Sibilot 2019, abstract read: 16% response after two cycles, best 32%, called insufficient): does a ≥6-copy cohort that missed a pre-set two-cycle bar turn the MET-amplified xenograft track to contra? Left unscored, listed in patient_trials of efficacy 10.",
+  "ADJ, efficacy 14: Paik 2015 (full text read) reports partial responses in all three exon 14 patients given crizotinib, a year before PROFILE 1001. The efficacy rule scores a trial's primary endpoint, so a case series on a class-level track is listed in patient_trials and not scored; the patient-level tracks do score case reports."
+ ],
+ "lint_after_models": {
+  "run": "lint.py on the draft after the models merge, with this check file present (before the models verdicts were appended)",
+  "findings": [
+   "non-small-cell-lung-carcinoma-alk-ros1-met-inhibitors | safety | entry 8: latest entry of its track is untested without untested_reason"
+  ],
+  "count": 1,
+  "reading": "Not caused by the merge, which added only efficacy entries 13-23. Lint applies the verdicts in this file: the first check proposes retro for safety 9, which leaves safety 8 (the 2023 unecritinib ocular opener) as the latest prospective entry of its track, and it has no untested_reason. The first check's '0 findings' predates its own verdict file. It clears when the adjudicator either rejects retro for safety 9 or accepts it and gives safety 8 an untested_reason.",
+  "index_alignment": "The merge appended the eleven added entries to the end of the efficacy cell (13-23). Engagement 1-3, dose 1-4, efficacy 1-12 and safety 1-9 are in the order the first check saw, so every existing verdict index still points at its entry (spot-checked: dose 3 Kwak 2010, efficacy 8 Shaw 2013, safety 9 Lu 2023). No index changed."
+ },
+ "adjudication": {
+  "checked_by": "adjudicator",
+  "appended_entries": [],
+  "leads_left": [
+   "AcSe c-MET ≥6 copies cohort on the met-activated-xenografts track (rule question)",
+   "METROS MET cohort (Landi 2019), listed on efficacy 15",
+   "Paik 2015 as a 2015 entry on the exon 14 track (rule question)",
+   "Yoshida 2016 on the variant track (turns on Heuckmann 2012's variant ranking, unread)",
+   "CNS exposure, Costa 2011",
+   "ASCO 2018 abstract 2504 (same year as WCLC 2018)",
+   "Heuckmann 2011 second mutagenesis screen (same year as Zhang 2011)"
+  ],
+  "not_read": [
+   "Moro-Sibilot 2019 full text (annalsofoncology.org HTTP 403 twice; publisher API refused)",
+   "ESMO 2012 PROFILE 1007 abstract text, WCLC 2018 OA12.03, ASCO 2018 abstract 2504, ELCC 2022 abstract 8MO: Crossref title and date only",
+   "Heuckmann 2012 and Woo 2017 full text",
+   "Costa 2011 (no abstract)",
+   "Source model of the 120 ng/ml target"
+  ]
+ }
+}

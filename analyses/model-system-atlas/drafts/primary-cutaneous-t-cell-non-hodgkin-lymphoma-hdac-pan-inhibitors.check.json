@@ -1,0 +1,324 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/primary-cutaneous-t-cell-non-hodgkin-lymphoma-hdac-pan-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Arts 2009 (PMID 19861438, epub 2009-10-27) abstract holds the quote verbatim. Opener untested is right. Full text 403; an earlier congress date for the xenograft data was not established."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Model 2009 post-dates vorinostat PBMC histone acetylation (Kelly 2005 abstract re-read: 'consistent accumulation of acetylated histones post-therapy'). Retro is the rule's status."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Status same holds (quote verbatim in Venugopal abstract). Year is late: phase 1 target modulation was public at ECCO Sept 2011 (doi:10.1016/S0959-8049(11)70846-2, title read) and stated in AACR Apr 2010 abstract 5440.",
+   "proposed_status": "same",
+   "proposed_year": 2010,
+   "rule": "CHECKER 3: a year later than the earliest public date (congress abstract); DRAFTER evidence rule 6",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does an unattributed 2010 background sentence date the result, or the trial's own abstract? Same kept; year set to 2011 on ASCO abstract 3024 (read), the first naming acetylated H3 (rule 6, rule 3)."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "note": "Quote verbatim, but acetylated tubulin is not the model's readout (histone H3). ASH 2012 abstract lists AcH3 as a planned CTCL biomarker; no H3 result is public. Does not strengthen; 2013 same stands alone.",
+   "proposed_status": "untested",
+   "proposed_year": 2016,
+   "rule": "DRAFTER engagement: did the PD readout the model used move in dosed humans; rule 3 (no quote for the status means untested)",
+   "adjudicated_status": "drop",
+   "adjudication_note": "Engagement asks whether the readout the model used moved in patients. The mice measured histone H3; Child 2016 reports tubulin. Not this track's readout: dropped, the earlier same stands alone."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Méhul 2018 (PMID 30012418, epub 2018-07-18) abstract holds the quote verbatim. No earlier quisinostat CTCL-cell paper found in PubMed or Europe PMC."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in abstract. 2018 cell data post-date quisinostat patient PD and vorinostat 2005; retro is right. Abstract's 'support the understanding of ... clinical results' is not a stated comparison."
+  },
+  {
+   "cell": "engagement",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Brunetto full text (PMC3790647), cited to Investigator's Brochure 2010, data not shown. Untested opener is right; when the HeLa data were first public is not established (Mandl-Weber 2010 not read)."
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote and the H4 '4-5 fold' patient sentence both verbatim in full text. Retro either way: cell data public after vorinostat 2005 and alongside resminostat's own patient PD. Low confidence is apt."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Opener untested at 2009 is fine, but no_prediction may be wrong: AACR 2010 abstract 5440 says patients had 'plasma concentrations consistent with activity in preclinical models'. Arts and Venugopal full texts unreadable (403), so the model-stated target is unconfirmed.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Opener stays untested at 2009. The patient exposure comparison the checker points to is appended as dose 5 (same, 2011), so no untested_reason is needed here. Arts 2009 full text still unread (403)."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim (part of a sentence). Year proxy is late: the paper's own note says the first-in-man study was 'Presented in part at: AACR-NCI-EORTC 2008', so the animal data existed by 2008, not 2009.",
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "DRAFTER evidence rule 6: cell opens at model_first_use_year; CHECKER 3: year later than earliest public date",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 6: the track opens at first use. Brunetto 2013 names an AACR-NCI-EORTC 2008 presentation of the first-in-man study (poster in Eur J Cancer Suppl, October 2008): opener year 2008."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "note": "Quote verbatim. Animal side is one Introduction sentence ('tolerable oral doses') plus an unquantified NOAEL/MTD, IB-cited, first public in this paper; 100% HDAC inhibition is a patient measure. Not set side by side (comparison_stated should be false).",
+   "proposed_status": "untested",
+   "proposed_year": 2013,
+   "rule": "CHECKER 3: margin_stated where no model source stated the margin before the trial; same on a target the model system never stated",
+   "adjudicated_status": "untested",
+   "adjudication_note": "CHECKER 3: margin_stated needs a model source that stated the margin before the trial. The animal tolerability sentence first appeared in the 2013 trial paper, after the 2008–09 patient reports, with no value: untested."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "note": "Quote verbatim in Stadler abstract. Same defect as dose 3: no model-stated target or margin. RESMAIN also shows grade 3+ events 38% vs 15% and nausea 68%. The 2023-05-23 release was not found by me, so the year is unverified.",
+   "proposed_status": "untested",
+   "proposed_year": 2023,
+   "rule": "CHECKER 3: margin_stated where no model source stated the margin before the trial; same on a target the model system never stated",
+   "adjudicated_status": "untested",
+   "adjudication_note": "CHECKER 3, as dose 3: no model source stated a margin or exposure target before the trials. Untested, reason unpublished (animal NOAEL/MTD never public). Year 2023 holds: the 23 May 2023 release was read."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim; no quisinostat CTCL model before 2018 found (2008-10 models are leukaemia, myeloma, colon). Untested no_prediction stands. patient_trials: NCT01486277 first posted 2011-12-06; cutaneous response first public at ASH Nov 2012 (doi:10.1182/blood.v120.21.3676.3676)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in full text (PMC7951910). Opener year not settled: Streubel 2019 (Eur J Cancer 119:S38, doi:10.1016/S0959-8049(19)30616-1) reports resminostat in 'CTCL cells' two years earlier; only its title was read, lines unknown.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Opener stands at 2021. The 2018–19 abstracts (titles only; described in Karagianni 2021) give gene-expression and IL-31 readouts in unnamed CTCL cells, not this track's viability readout in MyLa/SeAx."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; the '25–30%' objective-response sentence is in the Introduction as background. Model 2021 post-dates vorinostat and romidepsin CTCL results; retro is right. Monotherapy data are in S1 Fig."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "PFS quote verbatim in Stadler abstract (PMID 41651641); PFS was the primary endpoint, so same follows. Only the year is unverified: I could not open 4SC's 2023-05-23 release. EU register lists primary completion 10 Mar 2023.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is maintenance PFS after disease control an admissible test of a cytotoxicity model? Drafter's same kept (primary endpoint met). Year 2023 verified: 4SC's 23 May 2023 release read; src stays Stadler 2026."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Karagianni 2022 (PMC8870185, epub 2022-02-20). Opener untested is right. Chick embryo as model_kind animal is a coding choice the brief does not settle."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; 'only in SeAx embryos was the reduction ... statistically significant' verbatim in results, so partial is apt. Retro is right (after vorinostat/romidepsin in CTCL)."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Same as efficacy 4: PFS quote verbatim, status follows the primary endpoint, CAM result (2022) precedes the trial result. Year 2023 rests on a press release I could not open.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is maintenance PFS after disease control an admissible test of a cytotoxicity model? Drafter's same kept (primary endpoint met). Year 2023 verified: 4SC's 23 May 2023 release read; src stays Stadler 2026."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Vadivel full text (PMC11033614); figure legend gives 2 μM resminostat, n=3 patients. Crossref record created 2024-01-03; no preprint in Europe PMC. Opener untested is right."
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. First public 2024, after vorinostat's CTCL results and after RESMAIN's primary completion (Mar 2023); retro whichever patient result is taken. The 2023 topline release itself was not re-read."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in Arts abstract. Whether Arts' full text states mouse tolerability (a scorable prediction against the cardiac DLTs, public Nov 2011 in doi:10.1158/1535-7163.TARG-11-A164) could not be read (403). Untested stands until then.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Untested (unpublished) stands: no animal safety statement could be read; Arts 2009 full text is still 403. Cardiac DLTs, first public May 2011, are now in the entry's notes."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Untested stands, year proxy 2008 as for dose 2. The paper ties the drug-free period to 'acute toxicities such as myelosuppression' on preclinical data plus other HDAC inhibitors, then reports no significant myelosuppression: see rule question.",
+   "proposed_status": "untested",
+   "proposed_year": 2008,
+   "rule": "DRAFTER evidence rule 6: cell opens at model_first_use_year; CHECKER 3: year later than earliest public date",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: is myelosuppression, attributed jointly to resminostat preclinical data and other HDAC inhibitors and then not seen in patients, an animal-named harm (contra) or no prediction? Untested kept; opener year 2008 (rule 6)."
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in Mandl-Weber abstract (PMID 20201941, epub 2010-03-01). ASH abstract 4928 (2009-11-20, Crossref abstract read) already says 'RAS2410 induces hyperacetylation of histone H4 in MM cells', so 2009 holds. Untested opener is right."
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Retro is right: ASCO 2009 abstract 3530 (2009-05-20, read) reports 'histone H4 acetylation accumulation after dosing' in resminostat patients, six months before the ASH cell abstract; vorinostat 2005 precedes both. Kelly 2005 not re-read."
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_year": 2014,
+   "checked_by": "CHECKER_BRIEF / models",
+   "rule": "CHECKER_BRIEF 3: a year later than the earliest public date (congress abstract); house rule: keep src as the published paper and name the earlier source in confidence_note.",
+   "note": "Quote verbatim in Kitazono abstract (PMID 25847480); same after the retro is a fresh prospective entry. Year late: same trial presented at JSMO, Ann Oncol 25 suppl 5:v50, Oct 2014 (doi:10.1093/annonc/mdu435.29; title only, PD content unread).",
+   "adjudicated_status": "same",
+   "adjudication_note": "Rule 6 dates by the earliest public report. The October 2014 congress abstract (read on the publisher page) reports acetylated H4 raised at every dose: year 2014, src stays Kitazono 2015."
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "Appended from missing. ASCO 2011 abstract 3024 (read): patient AUC 'consistent with the exposure required for activity in xenograft models'. Target reached is same; src Venugopal 2013 (abstract quote), dated 2011. Low confidence; mouse-side figure unread."
+  }
+ ],
+ "missing": [
+  "Quisinostat patient PD and exposure were public before 2013: AACR Apr 2010 abstract 5440 (doi:10.1158/1538-7445.AM10-5440, abstract read) says the drug 'has shown plasma concentrations consistent with activity in preclinical models and target inhibition in surrogate and tumour tissue'; ECCO Sept 2011 poster 1234 (doi:10.1016/S0959-8049(11)70846-2, title only) reports 'Evidence of Target Modulation'. Owed: re-date engagement 3, and consider a quisinostat dose entry (same, 2010, low confidence) if the model that set the active concentration can be named.",
+  "Quisinostat phase 1 cardiac toxicity first public Nov 2011: AACR-NCI-EORTC abstract A164 (doi:10.1158/1535-7163.TARG-11-A164, abstract read): non-sustained ventricular tachycardia as DLT in 3 of 39 on daily or 4-days-on dosing, none on Mon/Wed/Fri. Not in the draft's safety or dose notes.",
+  "Quisinostat CTCL phase 2 first public at ASH Nov 2012 (Blood 120(21):3676, doi:10.1182/blood.v120.21.3676.3676, abstract read): confirmed skin response 4 of 19 at 12 mg; AcH3 and ac-tubulin biomarkers 'will be presented'. EU register 2011-001076-18 results first published 13 Jul 2017 (12 mg response 26.3%); no PD results there. patient_trials dates should carry these.",
+  "Resminostat in CTCL cells before 2021: Streubel, Parnitzke, Borgmann, Hamm, 'HDACi resminostat causes a sustained reduction of the pruritus mediator IL-31 in CTCL cells', Eur J Cancer 2019;119:S38 (doi:10.1016/S0959-8049(19)30616-1; title only read). Probably Karagianni 2021's ref 30. A possible track (itch mediator vs RESMAIN's pruritus endpoint) and an earlier first-use year for resminostat in CTCL cells.",
+  "Karagianni et al. 2024, Cancers, 'Combination of JAKi and HDACi Exerts Antiangiogenic Potential in Cutaneous T-Cell Lymphoma' (PMID 39335148; not read): a further resminostat use of the CTCL cell/CAM systems after RESMAIN's topline.",
+  "Remetinostat: ClinicalTrials.gov NCT01433731 (phase 1b, first posted 2011-09-14) has results posted 2016-03-24: CAILS complete or partial response 27% on SHP-141 vs 0% on placebo. A Shape Pharmaceuticals release of 2013-03-04 (Business Wire, HTTP 403 for me; search snippet only) describes preclinical skin HDAC inhibition without systemic exposure. No tier 1-3 model source found, so no track is owed, but the tile note could cite the registry results rather than trade press.",
+  "Registry dates the draft left null: NCT01486277 first posted 2011-12-06; NCT02953301 first posted 2016-11-02; quisinostat phase 1 NCT00677105 first posted 2008-05-13; NCT02213861 first posted 2014-08-12. None has results on ClinicalTrials.gov.",
+  "Resminostat model_first_use_year: Brunetto 2013 names AACR-NCI-EORTC 2008 and a 2008 Cambridge Healthtech meeting as prior presentations of the first-in-man study, earlier than the 2009 ASCO/ECCO proxy; applies to every entry of resminostat-xenografts-5day-tox (dose 2-4, safety 2).",
+  "Kitazono's Japanese phase 1 was first public as an oral abstract, 'Phase I Study of Resminostat, an Oral HDAC Inhibitor, in Japanese Patients with Solid Tumors', Ann Oncol 2014;25(suppl 5):v50, Oct 2014 (doi:10.1093/annonc/mdu435.29; Crossref/OpenAlex/Semantic Scholar give title, authors and date only; OUP page HTTP 403). Owed: re-date engagement 11 (myeloma-cell-lines-h4-acetylation) to 2014 with src kept as Kitazono 2015; that the abstract carried the acetylated-H4 result is not verified.",
+  "Resminostat target engagement in later patient cohorts was public in May 2014: Baumgartner et al., 'Population PK/PD analysis of the pan-HDAC inhibitor resminostat', ASCO 2014 abstract e13527 (doi:10.1200/jco.2014.32.15_suppl.e13527, abstract read via OpenAlex): 'HDAC inhibition was also evaluated in Phase II studies in patients with Hodgkin's lymphoma or hepatocellular carcinoma. PD characteristics like onset, duration and intensity of response could be confirmed.' The readout is ex vivo HDAC enzyme inhibition in leukocytes, not histone H4 acetylation, and it is compared with resminostat-spiked leukocytes (KD 454 vs 570 nM), a model system with no track. Not paired with the myeloma-cell track; relevant to the HeLa/enzyme-assay resminostat track and to the first prospective year."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Dose: does a tolerability statement cited to an Investigator's Brochure and first made public in the trial paper itself ('antitumor activity ... at tolerable oral doses', an unquantified NOAEL/MTD) count as a model-stated margin under Decision 16, or is it untested (no_prediction) because no model source stated it before the trial? (dose 3, dose 4)",
+  "Efficacy: is a maintenance PFS trial in patients already in disease control an admissible test of a cell-line or CAM cytotoxicity result, or a condition the model never tested (untested)? (efficacy 4, efficacy 7)",
+  "Efficacy: quisinostat's colon xenografts (2009) post-date vorinostat's CTCL efficacy. Is a model of another tumour type a retrodiction of the class result in this disease, or, as drafted, no prediction for CTCL? (efficacy 1)",
+  "Engagement: when a second deacetylase readout (acetylated tubulin, HDAC6) moves in the tile's own disease but the model used histone H3, can it strengthen a same, or is it not the model's readout? (engagement 4)",
+  "Safety: Brunetto 2013 attributes the dosing break to 'preclinical data of resminostat and experience with other HDAC inhibitors' naming myelosuppression, then reports no clinically significant myelosuppression. Is that mixed attribution an animal-named harm that did not appear (contra, opposite) or no prediction? (safety 2)",
+  "Dating: a preclinical congress abstract that states a patient result in its background ('target inhibition in surrogate and tumour tissue', AACR 2010) versus the trial's own poster (ECCO 2011): which sets the year? (engagement 3)",
+  "Is a chick-embryo CAM xenograft model_kind animal or ex_vivo?"
+ ],
+ "lint_after_models": [
+  "engagement | entry 4: latest entry of its track is untested without untested_reason",
+  "dose | entry 4: latest entry of its track is untested without untested_reason"
+ ]
+}

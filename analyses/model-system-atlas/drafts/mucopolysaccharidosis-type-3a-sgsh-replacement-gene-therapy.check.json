@@ -38,7 +38,7 @@
    "rule": "Retrodiction rule (engagement: model first public after a patient result on the same target) and evidence rule 6",
    "note": "Jones 2016 quote verbatim; NCT01155778 results posted 2018-12-12. But the mouse brain-storage result was public Feb 2016 (Gelius abstract), before Jones went online 2016-05-10. Retro holds only if rhHNS CSF data were public earlier; not established. If retro, year is 2016.",
    "adjudicated_status": "drop",
-   "adjudication_note": "Retrodiction rule fails on dates: mouse result public Feb 2016 (abstract; patent 2015), before Jones (May 2016). A non-member's result scores nothing and changes no status, so drop. No earlier rhHNS result found; congress search incomplete."
+   "adjudication_note": "Re-adjudicated with rhHNS a member. Retrodiction rule still fails on dates (mouse Feb 2016, Jones May 2016). The patients got intrathecal rhHNS, so the comparison belongs to that track (engagement 9, same), not sobi-003 iv. Drop stands."
   },
   {
    "cell": "engagement",
@@ -188,6 +188,107 @@
    "rule": "Dose table row 1 (no stated target or margin: untested, no_prediction)",
    "note": "Janson 2019 full text (PMC6939024, epub 2019-12-27, print March 2020): quote verbatim. Single 30 mg/kg IV dose in rats; text searched, no human exposure target, regimen or margin stated. Not a retrodiction: no earlier sobi-003 patient result.",
    "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Untested opener stays untested at its own year; dating by first public date",
+   "note": "Hemsley 2007 abstract (PMID 17166757, epub 2006-12-12): quote verbatim. Opener for intra-CSF enzyme in the mouse, before any patient result. Entry's model_first_use_year 2011 is later than this 2006 use; draft-wide field, left.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Status table: same, direction only; retrodiction rule (model public 2006, before any patient result on the target)",
+   "note": "Jones 2016 abstract (epub 2016-05-10): quote verbatim; mouse quote verbatim in Hemsley 2007 abstract. Prospective, so same not retro. Mouse brain tissue vs patient CSF; drafter's pairing. No earlier patient abstract found (Crossref, Europe PMC).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Untested opener stays untested at its own year",
+   "note": "Hemsley 2009 abstract (PMID 19699666, epub 2009-07-28): quote verbatim; three adult dogs, cisternal dosing. Abstract also reports moderately severe meningitis and antibodies to the enzyme in these dogs, not carried by any safety track.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Status table: same, direction only; retrodiction rule (dog public 2009 and 2011, before patients)",
+   "note": "Jones 2016 abstract quote verbatim; model_src Crawley 2011 (PMID 21550404, epub 2011-04-29) abstract supports dose-dependent fall with near normalization at 15 mg. Prospective: same. Dog brain tissue vs patient CSF.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": false,
+   "rule": "Dose table row 1 (no stated target or margin: untested, no_prediction) holds only if the full text states no human dose or margin",
+   "note": "Pfeifer 2012 abstract: quote verbatim; Crossref online 2011-11-11. Springer refused full text again; not in PMC, no open copy (Unpaywall). Whether the paper scales the 8.3 mg NOAEL to human doses stays unread. Shire patent WO2011163647 not opened.", "adjudicated_status": "untested", "adjudication_note": "Dose table row 1, no_prediction. Pfeifer full text still unreadable (closed access). Shire patent WO2011163647 (published 2011-12-29) reports the same monkey study, read: NOAEL 8.3 mg/dose, no human-equivalent dose, exposure target or margin stated. Untested stands.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Untested opener stays untested at its own year",
+   "note": "Hemsley 2007 abstract: quote verbatim (epub 2006-12-12). Behavioural benefit of intra-CSF enzyme in mice, no patient treated. Which tests improved is not in the abstract.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "contra",
+   "proposed_year": 2016,
+   "rule": "Dating is by first public date: a press release or SEC filing sets the year of a published trial; src stays the paper, earlier source named in confidence_note",
+   "note": "Wijburg 2019 abstract quote verbatim; registry NCT02060526 responders 0, 2, 1 of 7, posted 2017-03-03. Shire 8-K exhibit 99.1, filed 2016-11-01, states the phase 2b missed its primary endpoint. Year 2016; contra stands.", "adjudicated_status": "contra", "adjudication_note": "Dating by first public date. Shire 8-K exhibit 99.1, filed 2016-11-01, re-read: phase 2b missed its primary endpoint. Year 2016 applied; src stays Wijburg 2019, 8-K named in confidence_note. Model public 2006, so contra, not retro.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Untested opener stays untested at its own year",
+   "note": "Pfeifer 2012 abstract: quote verbatim; Crossref online 2011-11-11, print June 2012. No HNS-related clinical signs; meningeal infiltrates and CSF eosinophils called non-adverse. Clinical trial began 2010, no patient safety result public before 2011.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "rule": "Status table: same, direction only; for safety only the same drug's own earlier patient result makes a retrodiction",
+   "note": "Jones 2016 abstract: quote verbatim; 'No SAEs were considered related to rhHNS'. Registry NCT01155778 results posted 2018-12-12, after the paper. Monkey paper 2011 precedes it: same. Patient CSF cell counts not in abstract.",
+   "checked_by": "CHECKER_BRIEF / models"
   }
  ],
  "missing": [
@@ -199,7 +300,9 @@
   "Same-mechanism drugs with patient data that are not in the member list: intrathecal rhHNS (Shire, NCT01155778, NCT02060526), LYS-SAF302 (intracerebral AAVrh10, successor of SAF-301), ABO-102/UX111 rebisufligene etisparvovec (IV AAV9-SGSH; Crossref lists a 2026 paper titled as its approval, 10.5582/ddt.2026.01082, not opened), OTL-201 (ex vivo HSC gene therapy, NCT04201405). See rule question 4.",
   "Not checked for want of search budget: any congress abstract or Sobi report of SOBI003 patient results earlier than 2021-04-22, and any congress abstract of rhHNS phase 1/2 CSF heparan sulfate earlier than Jones 2016.",
   "Sobi patent WO2015150490A1, 'Modified sulfamidase and production thereof', published 2015-10-08 (https://patents.google.com/patent/WO2015150490A1/en): reports clearance of heparan sulfate storage in the brain of MPS IIIA mice given modified sulfamidase, and endocytosis in mouse MEF-1 fibroblasts. If a patent counts as a public date, the sobi-003 mouse track opens in 2015 and its brain-storage result predates Jones 2016 (online 2016-05-10), which bears on engagement entry 3 (retro or not). First 100,000 characters of the page read; no patient-fibroblast or rat CSF example seen in that part. (CHECKER_BRIEF / models)",
-  "Not searched in the models check (session web-search budget exhausted): a congress abstract or Sobi report of SOBI003 patient heparan sulfate results earlier than the 2021-04-22 registry posting, which would move the year of engagement entries 4 and 7; and any further model system for this class beyond those the models pass considered. (CHECKER_BRIEF / models)"
+  "Not searched in the models check (session web-search budget exhausted): a congress abstract or Sobi report of SOBI003 patient heparan sulfate results earlier than the 2021-04-22 registry posting, which would move the year of engagement entries 4 and 7; and any further model system for this class beyond those the models pass considered. (CHECKER_BRIEF / models)",
+  "Shire plc Form 8-K, exhibit 99.1 (Q3 2016 results), filed 2016-11-01 (https://www.sec.gov/Archives/edgar/data/936402/000093640216000009/exhibit991.htm): 'The Phase 2b study of SHP610 in pediatric patients with early stage Sanfilippo A did not meet its primary endpoint of slowing the cognitive decline in patients. Shire intends to terminate all clinical trials of SHP610'. First public date of the rhHNS phase 2b failure; sets efficacy entry 5 to 2016. The 10-Q filed 2016-08-05 still lists the trial as ongoing. Read in full. (CHECKER_BRIEF / models, rhHNS tracks)",
+  "Not read in the rhHNS models check: full texts of Hemsley 2007, Hemsley 2009, Crawley 2011, Pfeifer 2012, Jones 2016 and Wijburg 2019 (none in PMC; Springer refused Pfeifer). Shire patent WO2011163647 / US2012014936 'Methods and compositions for CNS delivery of heparan N-sulfatase' (published 2011-12, listed by Europe PMC) may state the monkey-to-human dose scaling that dose entry 4 turns on; not opened. Hemsley 2009 reports meningitis and anti-enzyme antibodies in the MPS IIIA dogs given human enzyme into CSF; no safety track carries the dog. (CHECKER_BRIEF / models, rhHNS tracks)"
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -210,5 +313,5 @@
   "Engagement, patient-cell track (entry 7): the drafter paired an in-vitro potency assay (enzyme added to patient fibroblasts) with heparan sulfate falling in children's CSF, serum and urine. The trial paper credits the CSF fall to the drug crossing the blood-brain barrier, which cultured cells do not test, and its abstract names only the mouse as the basis. Is such a cell assay a system 'the class relied on' for engagement, scored same in direction, or untested (no_prediction) for the CSF readout? (CHECKER_BRIEF / models)",
   "Does a published patent application set a model result's earliest public date (evidence rule 6 lists registry, online publication, congress abstract, press release, label and print)? WO2015150490A1 (2015-10-08) would put the sobi-003 mouse brain-storage result before the first patient heparan sulfate result. (CHECKER_BRIEF / models)"
  ],
- "lint_after_models": "1 finding: safety entry 3 (mps3a-mouse-sgsh-spontaneous, sobi-003): latest entry of its track is untested without untested_reason. It arises from the earlier verdict on safety entry 3, whose proposed_status is untested while the draft entry (status same) carries no untested_reason; not one of the added entries. It clears when the adjudicator keeps same, or rules untested and the entry gains untested_reason no_prediction."
+ "lint_after_models": "1 finding: safety entry 3 (mps3a-mouse-sgsh-spontaneous, sobi-003): latest entry of its track is untested without untested_reason. It arises from the earlier verdict on safety entry 3, whose proposed_status is untested while the draft entry (status same) carries no untested_reason; not one of the added entries. It clears when the adjudicator keeps same, or rules untested and the entry gains untested_reason no_prediction. | After the rhHNS tracks (engagement 8-11, dose 4, efficacy 4-5, safety 4-5) were appended: lint prints 0 findings."
 }

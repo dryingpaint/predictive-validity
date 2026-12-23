@@ -1,0 +1,323 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/glioblastoma-met-blockers.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "lint": "0 findings",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Martens 2006 abstract (PMID 17062691) has the quote verbatim. No tumour pharmacodynamics in the glioblastoma trial abstracts (SNO 2014, ASCO 2015, JCO 2017). Untested, not_measured holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liu 2011 abstract (PMID 21918175) has the quote verbatim. FDA review ties S114 to Liu 2011; Bang 2020 cites Liu 2011 for a mouse phospho-MET EC90 of about 71 nmol/L. Opener untested holds."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2014,
+   "rule": "Checker 3: a year later than the earliest public date (congress abstract). DRAFTER evidence rule 6 (dating).",
+   "note": "FDA quote verbatim. But near-complete phospho-MET shutdown in the colorectal patient was public at ASCO 2014 (doi:10.1200/jco.2014.32.15_suppl.2520, text read), published in Bang 2020 (doi:10.1111/cas.14254). Year 2014; status same stands.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does other-disease tumour phospho-MET settle engagement on a glioblastoma tile, or is it not_measured? Drafter's same kept. Year 2014 accepted (rule 6, ASCO 2014 abstract); src now Bang 2020, tier 1."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Xiang 2013 abstract (PMID 23894056, epub 2013-07-26) has the quote verbatim. 2008 poster confirmed by Crossref title only; proxy opener, untested/unpublished is acceptable."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "proposed_status": "retro",
+   "proposed_year": 2011,
+   "rule": "Checker 3: a year later than the earliest public date (congress abstract of a published study). DRAFTER evidence rule 6.",
+   "note": "Xin 2013 quote verbatim (abstract). The same analysis at ASCO 2011 (doi:10.1200/jco.2011.29.15_suppl.2571, text read) already says over 90% of patients reached the 15 ug/mL target 'based on preclinical studies'. Year 2011; retro kept.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "RULE QUESTION: the target was first public in the same ASCO 2011 abstract as the patient PK that met it: retro or same? Drafter's retro kept. Year 2011 accepted (rule 6, congress abstract); src stays Xin 2013."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liu 2011 abstract quote verbatim. Bang 2020 attributes an EC90 of about 71 nmol/L for phospho-MET inhibition in mouse tumour models to Liu 2011, so the model stated a target and a tolerability margin in 2011."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_status": "same",
+   "proposed_year": 2019,
+   "rule": "Checker 3: a year later than the earliest public date (epub). DRAFTER evidence rule 6.",
+   "note": "FDA quote verbatim; IC95 132 ng/mL from S114 confirmed. But Bang 2020 (Cancer Sci, online 2019, full text read) already states the RP2D trough exceeds the animal-model EC90. Year 2019; status same stands.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: does plasma exposure in other-disease patients settle dose on a glioblastoma tile? Drafter's same kept. Year 2019 accepted (rule 6: Bang 2020 online 2019); src now Bang 2020, tier 1."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Martens 2006 abstract has the quote verbatim; intratumoral minipump delivery of OA-5D5 confirmed. Opener untested holds."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cloughesy 2017 abstract quotes verbatim (PFS HR 1.06). ASCO 2015 abstract text read: no ITT difference in PFS, OS or ORR, so 2015 holds; SNO November 2014 abstract gave safety only. MET-positive co-primary result not seen. Combination rule gives contra."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Martens quote verbatim. ASCO 2015: top-quartile HGF, PFS HR 0.37 (n=14 vs 16), ORR 35.7% vs 0%; lower 75% did worse. Exploratory and post hoc, so untested/unsettled is supportable; see rule question."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "unverified",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Quote verbatim in the abstract, but it names only 'c-MET-driven mouse tumor models'. A glioblastoma xenograft in Liu 2011 could not be confirmed (AACR 403); Bang 2020 cites Liu 2011 and Baltschukat 2019 jointly for GBM models. Status untested unaffected.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5 and the opener rule: untested at 2011 stands. Glioblastoma xenograft in Liu 2011 still unread; supported by PubMed MeSH (Glioblastoma/drug therapy, xenograft) and Bang 2020's joint citation. Draft note corrected."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "van den Bent 2020 full text (PMC6938467): quote verbatim, 6-month PFS rate not assessed. Registry results posted 2018-05-24 show 0 responses, 3 of 10 stable disease, PFS rate not analysed. Single-arm rule gives contra; Liu 2011 is reference 9."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Xiang quote verbatim but documents monkey PK only; a monkey toxicology package was not found public. Merchant 2013 confirms 5D5 does not recognise murine MET, so the mouse cannot show on-target harm. Untested/unpublished holds."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Liu 2011 abstract quote verbatim; 'well tolerated at doses that achieve complete tumor inhibition' is a scoreable prediction. Model name carries the same unconfirmed glioblastoma xenograft as efficacy 4."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text: quote verbatim (it concerns the combination); monotherapy treatment-related grade 3+ events in 2 of 10 confirmed. Registry posted adverse events 2018-05-24. Coarse prediction, same is supportable at low confidence."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "FDA review text has the sentence with the line-break hyphen ('Sprague- Dawley'). NCT01324479 first posted 2011-03-29, no results posted. Proxy opener, untested/unpublished holds."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "van den Bent quote verbatim; FDA passage on pancreas and liver findings 'consistent with clinical experience' and rat brain vacuolation with convulsions confirmed. Toxicology public 2020 after 2018 patient data: retro, partial."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Merchant 2013 full text (PMC3740879): quote verbatim; phospho-MET read in subcutaneous U-87 MG after 30 mg/kg i.p. No tumour pharmacodynamics in the glioblastoma trial abstracts. Untested, not_measured holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Mai 2014 abstract (PMID 24258345, epub 2013-11-20) has the quote verbatim. Opener untested at 2013 holds; glioblastoma trial abstracts give no on-treatment circulating HGF.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Penuel 2013 abstract (PMID 23536720, epub 2013-03-27) quote verbatim; animal result public eight months later and did not reproduce the rise, so retrodiction contra, year 2013. Patients were solid tumour and lung cancer: existing other-disease rule question applies.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Merchant 2013 full text: sentence verbatim apart from figure-callout spacing; intracranial U-87 MG, i.p. dosing, median survival 21, 37, 52, 53, 51 days confirmed. Opener untested 2013 holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cloughesy 2017 abstract (PMID 27918718): both quotes verbatim, PFS HR 1.06. Year 2015 rests on the ASCO 2015 abstract the first check read; I did not re-read it. Combination rule gives contra; model public 2013-07, see rule questions.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "van den Bent 2020 full text (PMC6938467): quote verbatim, 37 words; cell line unnamed, Supplemental Fig. 1 not read. Data first public 2019-11-27; 2013 is a registration-year proxy, allowed for an opener.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text: quote verbatim; abstract says the interaction 'may have resulted in lack of efficacy' and no RP2D was declared. Source attributes the result to under-exposure, so untested/unsettled is supportable; retrodiction contra is the other reading (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Baltschukat 2019 abstract (PMID 30674502, epub 2019-01-23) quote verbatim. Not in Europe PMC; a glioblastoma model in the panels not confirmed (Bang 2020 does not say). 2015 is a proxy; the 2013 registration may be the earlier first use, unverified.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full text: quote verbatim. Table 2: the two focally amplified tumours had stable disease (002) and progression (004); no responses in 10. Two patients cannot settle the marker claim; untested/unsettled supportable, retrodiction contra is the stricter reading (rule question).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Merchant 2013 full text: quote verbatim; 'There was no significant impact upon body weight' also verbatim, after one i.p. dose alone. Host MET is not bound, so no_prediction is supportable and matches safety 1; see rule question.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Lu 2012 author manuscript read in full (PMC4068350): quote verbatim; VEGF-deleted mouse glioblastoma with MET shRNA, intracranial, three-fold survival. No member drug, so a class track; opener untested at 2012."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "checked_by": "adjudicator",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "note": "Cloughesy 2017 abstract (PMID 27918718): quote verbatim, PFS HR 1.06 with onartuzumab added to bevacizumab. Combination rule gives contra against the 2012 knockdown model; year 2015 rests on the ASCO 2015 abstract read by the first check. Rilotumumab rule question applies."
+  }
+ ],
+ "missing": [
+  "Onartuzumab's own systemic glioblastoma model has no track: Merchant 2013 (PNAS, doi:10.1073/pnas.1302725110, online 2013-07-23, full text read on PMC3740879) dosed the clinical molecule i.p. in subcutaneous and intracranial U-87 MG xenografts (regression at 7.5 mg/kg and above; median survival 21 to 52 days at 30 mg/kg; tumour phospho-MET suppressed). Public before the 2015 patient result, so it is a prospective efficacy track (opener 2013, then the 2015 trial) and an engagement track (tumour phospho-MET, never measured in glioblastoma patients). It is closer to the trial than the 2006 intratumoral OA-5D5 model.",
+  "Onartuzumab engagement, circulating HGF: Mai 2014 (Mol Cancer Ther, doi:10.1158/1535-7163.MCT-13-0494, online 2013-11-20, abstract read) found 'no observed effect of onartuzumab on circulating HGF levels in xenograft tumor-bearing mice or endogenous HGF in cynomolgus monkeys', whereas Penuel 2013 (online 2013-03-27) reported an acute, sustained rise in patients with solid tumours. The draft says no model counterpart of this readout was found. Model public after the patient result and not reproducing it: a retrodiction scored contra (other-disease patients).",
+  "Capmatinib patient phospho-MET and exposure-target comparison were public before the 2020 FDA review: ASCO 2014 abstract 2520 (doi:10.1200/jco.2014.32.15_suppl.2520) and Bang 2020 (Cancer Sci, doi:10.1111/cas.14254, PMC7004521, accepted 2019-11-20, online 2019). Bang 2020 is the tier-1 source for engagement 3 and dose 4.",
+  "Onartuzumab population PK against the preclinical 15 ug/mL target was public at ASCO 2011 (doi:10.1200/jco.2011.29.15_suppl.2571), the congress version of Xin 2013.",
+  "Glioblastoma patient safety for onartuzumab was public in November 2014 (SNO abstract ET-12, doi:10.1093/neuonc/nou255.12, PMC4218107): peripheral oedema 44.6% vs 14.1%, hypoalbuminaemia 12.3% vs 1.6%, two fatal intestinal perforations with onartuzumab plus bevacizumab. The safety cell's confidence_note cites oedema only from the phase I study.",
+  "Tile spec says furthest_phase 3: the only onartuzumab glioblastoma trial in ClinicalTrials.gov is NCT01632228, phase II; capmatinib's are phase Ib/II (NCT01870726) and phase I (NCT02386826). No phase III found.",
+  "Naming: the capmatinib plus bevacizumab phase Ib paper (doi:10.1093/noajnl/vdae220) has Falchook as first author; the draft calls it Shih 2024. Its CSF, Cmax and 17.2% seizure figures match the full text.",
+  "Checked and not owed: Cruickshanks 2019 (doi:10.1158/1078-0432.CCR-18-0926, PMC6335175, full text read) used onartuzumab only in vitro; its orthotopic experiments dosed crizotinib. Leaving it out is right.",
+  "MODELS check: the first check's Merchant 2013 and Mai 2014 items are now tracks (u87-systemic-onartuzumab; xenograft-cyno-circulating-hgf).",
+  "MODELS check, candidate, abstract-level only: the model basis of the regimen actually tested (MET blockade added to VEGF blockade) has no track. Lu 2012 (Cancer Cell, doi:10.1016/j.ccr.2012.05.037, PMID 22789536): 'Inhibition of MET in GBM mouse models blocks mesenchymal transition and invasion provoked by VEGF ablation, resulting in substantial survival benefit.' Jahangiri 2013 (Clin Cancer Res, doi:10.1158/1078-0432.CCR-12-1281, epub 2013-01-10): bevacizumab-resistant glioblastoma xenografts, growth inhibited by a c-Met inhibitor, c-Met shRNA restored bevacizumab response. Both public before the 2015 result; the Cloughesy 2017 abstract gives MET-driven bevacizumab resistance as its rationale. Neither used a member drug as far as the abstracts show (a `class` or sibling-drug track, contra at 2015); which MET inhibitor was used, and whether Cloughesy 2017 cites them, not verified."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Onartuzumab efficacy 2: the 2006 model gave OA-5D5 alone by intratumoral minipump to an HGF-autocrine tumour; patients got IV onartuzumab with bevacizumab, biomarker-unselected. The combination rule gives contra, but does the 'model never run under the regimen' rule (written under safety) reach efficacy and make this track untested, leaving the contra to the systemic Merchant 2013 track?",
+  "Onartuzumab dose 2: at ASCO 2011 the preclinical target and the patient PK that met it were disclosed together, and the model was run before first-in-human dosing but published in 2013. Is a target first public in the same source as the patient result retro or same?",
+  "Capmatinib engagement 3 and dose 4 score same on colorectal and lung cancer patients; brain tumour phospho-MET and brain exposure were never measured (the planned surgical arm of NCT01870726 was not run; CSF 7.51-123 ng/mL in three patients). Does other-disease engagement and plasma exposure settle a glioblastoma tile, or is it untested/not_measured?",
+  "HGF-selection track (efficacy 3): an exploratory top-quartile HGF subgroup of a negative trial showed benefit (PFS HR 0.37, ORR 35.7% vs 0%) and the lower 75% did worse, as the mouse pair predicted. Untested/unsettled, or same with source_calls_it partial at 2015?",
+  "Retrodiction by other drugs: tumour phospho-MET inhibition in patients on non-member MET inhibitors (foretinib, tivantinib) and glioblastoma results for cabozantinib were public before Liu 2011. Do multi-kinase or disputed MET inhibitors count as 'the same target and action', making capmatinib's 2011 engagement and efficacy models retrodictions?",
+  "Capmatinib efficacy 5: single-arm phase II stopped at a pre-planned futility look, primary endpoint (6-month PFS rate) never analysed. Scored contra on zero responses under the single-arm rule; confirm that an unassessed primary does not make it untested/unsettled.",
+  "MODELS check, efficacy 9 and 11 (capmatinib plus buparlisib xenograft; MET-activation panels): both models were run before the trial but first public in 2019, after the registry results of 2018-05-24. The retrodiction rule ('post-dating alone') would score them contra with retrodiction true; the checker rule sends a result the trial source attributes to conditions the model never tested (under-exposure; an assay that did not select focal amplification) to untested. Which governs? Drafter's untested/unsettled kept.",
+  "MODELS check, efficacy 7 (Merchant 2013, public 2013-07): rilotumumab, an anti-HGF antibody, had a negative phase II in recurrent glioblastoma public in 2011 (Wen 2011, doi:10.1093/neuonc/noq198, abstract read: no central objective responses). Does ligand neutralisation count as 'the same target and action', making Merchant 2013 a retrodiction? If so its 2013 entry would be contra with retrodiction true (regression in mice against no activity in patients) and the 2015 entry a fresh prospective contra.",
+  "MODELS check, safety 6: the brief scores a 'no toxicity' statement made in an efficacy paper, and Merchant 2013 says body weight was unaffected, but the antibody does not bind mouse MET and mice got one dose alone while patients got it with bevacizumab. Untested/no_prediction (kept), or contra on oedema and hypoalbuminaemia?"
+ ],
+ "lint_after_models": "0 findings"
+}

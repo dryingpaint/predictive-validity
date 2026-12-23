@@ -14,7 +14,10 @@
   "PMC full text (efetch db=pmc), grepped for EC50/IC50, in vitro, resistance, susceptibility, simulation, prediction, enhancement, dose selection: Wollacott 2016 (PMC4816807), Hershberger 2019 (PMC6412085), Lim 2020 (PMC7318030), Lim 2022 (PMC8801227, incl. references 13, 17-25), Tharakaraman 2015 (PMC4568252), Ramakrishnan 2016 (PMC5526082)",
   "PMC full text not available through efetch (front matter only): Ali 2018 (PMC6201130), McBride 2017 (PMC5655070), Lim 2016 (PMC4997859); read at abstract level",
   "ClinicalTrials.gov API v2: results-first-posted dates for NCT02623322 (2019-01-08), NCT02989194 (2022-08-15), NCT02293863 (2018-06-18)",
-  "Not searched (budget): congress abstracts, sponsor press releases, EMA documents, patient-derived airway cultures or organoids by name"
+  "Not searched (budget): congress abstracts, sponsor press releases, EMA documents, patient-derived airway cultures or organoids by name",
+  "GAP (flufirvitide): PubMed esearch flufirvitide / flufirvitide-3 / FF-3 influenza (0 records); Europe PMC full-text search 'flufirvitide' (27 records, all reviews or unrelated; passages read in PMC5978628, PMC4632391, PMC8067422, PMC9229051, PMC7094693)",
+  "GAP (flufirvitide): ClinicalTrials.gov v2 by term and by sponsor Autoimmune Technologies: NCT01313962, NCT01990846 (phase 1, no results), NCT02423577 (phase 2 challenge, results read)",
+  "GAP (flufirvitide): Crossref 10.1016/j.bpj.2010.12.1392 (Badani 2011 meeting abstract, title only; publisher page refused); PubMed efetch 24780375 (Badani 2014 dates)"
  ],
  "added_models": [
   {
@@ -394,6 +397,102 @@
      }
     ]
    }
+  },
+  {
+   "model_id": "influenza-a-in-vitro-neutralization",
+   "model": "Neutralization of influenza A isolates in cell culture (in-vitro potency, EC50/IC50)",
+   "model_kind": "ex_vivo",
+   "model_first_use_year": 2011,
+   "prediction_level": "class",
+   "cells": {
+    "engagement": [
+     {
+      "status": "untested",
+      "drug": "flufirvitide",
+      "route": "intranasal",
+      "population_group": "unselected",
+      "combination_with": null,
+      "subjects": null,
+      "comparison_stated": false,
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "registry_date": null,
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": false,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "year": 2014,
+      "source_tier": 1,
+      "epub_year": 2014,
+      "print_year": 2014,
+      "confidence": "medium",
+      "confidence_note": "Full text read (PMC7094693, PubMed 24780375, epub 2014-04-26), a review by the peptide's developers that reports the plaque-assay result itself; its own citation for the data is a patent (US8222204). The sentence goes on 'inhibiting multiple strains of influenza A and B in vivo with IC50 values <= 1 uM', where 'in vivo' reads as a slip for in vitro. An earlier meeting abstract (Badani 2011, Biophys J 100:216a, doi 10.1016/j.bpj.2010.12.1392) names flufirvitide but its text could not be read. Ferret activity is reported only by reviews.",
+      "judgement": "Opening entry at the first readable publication of flufirvitide's cell-culture activity. Plaque inhibition by the peptide is scored on the tile's cell-culture system; its strains include influenza B. Stays untested: the peptide was never given to naturally infected patients.",
+      "population": "Influenza A and B strains in cell-culture plaque assays",
+      "untested_reason": "not_measured",
+      "note": "Flufirvitide-3 (FF-3), a 16-residue HA2 peptide, inhibited plaque formation by several influenza strains; no trial in naturally infected patients was run.",
+      "short": "Culture: plaques inhibited; no patient trial",
+      "src": "https://doi.org/10.1016/j.bbamem.2014.04.015",
+      "srcLabel": "Badani 2014",
+      "quote": "FF-3, from the H3 strain of influenza, (WWIHS = 5.2) showed the maximum inhibition in viral plaque assays",
+      "readout_tier": "proximal",
+      "reason": "No patient trial was run"
+     }
+    ]
+   }
+  },
+  {
+   "model_id": "human-influenza-challenge-volunteers",
+   "model": "Healthy volunteers inoculated with influenza A (human challenge model)",
+   "model_kind": "human_challenge",
+   "model_first_use_year": 2013,
+   "prediction_level": "class",
+   "cells": {
+    "efficacy": [
+     {
+      "status": "untested",
+      "drug": "flufirvitide",
+      "route": "intranasal",
+      "population_group": "unselected",
+      "combination_with": null,
+      "subjects": null,
+      "comparison_stated": false,
+      "model_src": null,
+      "model_src_tier": null,
+      "trial_unreported": false,
+      "patient_signal_reversed": false,
+      "registry_date": "2017-08-14",
+      "model_filed": null,
+      "product_in_model": true,
+      "retrodiction": false,
+      "magnitude": null,
+      "magnitude_basis": null,
+      "source_calls_it": null,
+      "year": 2015,
+      "source_tier": 3,
+      "epub_year": null,
+      "print_year": null,
+      "confidence": "medium",
+      "confidence_note": "Registry record only (NCT02423577, first posted 2015-04-22, run 2015-09 to 2016-06, results posted 2017-08-14); no publication found. Posted primary: viral shedding in 51 of 53 on FF-3 against 22 of 26 on placebo, risk ratio 1.14 (90% CI 0.98 to 1.31), p = 0.14. The other registered studies are healthy-volunteer phase 1 (NCT01313962, NCT01990846), without results.",
+      "judgement": "Single entry at the year the challenge study was registered and begun, as the draft dates the other members' registry-only challenge studies. The design was prophylactic. The challenge model itself showed no protection, and no trial in naturally infected patients followed, so there is nothing to compare it with.",
+      "population": "Healthy volunteers given FF-3 dry powder by nasal inhalation and inoculated with influenza A (prophylaxis)",
+      "untested_reason": "not_measured",
+      "note": "In the challenge study FF-3 did not reduce the share of volunteers shedding virus (96% against 85% on placebo); no trial in naturally infected patients was run.",
+      "short": "Challenge: no protection; no patient trial",
+      "src": "https://clinicaltrials.gov/study/NCT02423577",
+      "srcLabel": "NCT02423577",
+      "quote": "The purpose of this study are to determine the effect FF-3 in comparison to placebo in subjects who are experimentally inoculated with a live, challenge strain of influenza A virus.",
+      "endpoint_role": "primary",
+      "outcome_tested": null,
+      "patient_trials": [],
+      "reason": "No patient trial was run"
+     }
+    ]
+   }
   }
  ],
  "considered_not_added": [
@@ -407,6 +506,15 @@
   "Macaque aerosol H5N1 pre-exposure prophylaxis with MEDI8852 (Kanekiyo 2025): no prophylaxis or H5N1 patient data for any member.",
   "Mouse influenza plus bacterial superinfection model with MEDI8852 (Robinson 2019): no patient comparison found.",
   "Swine enhanced-disease and in-silico enhancement tracks for the other members (vis-410 on the swine model, gedivumab and medi-8852 on the in-silico model): Lim 2022 says the VIS410 and MEDI8852 trials showed no clinical evidence of enhancement; left as one track per system to avoid restating the same pairing.",
-  "Natural anti-stem antibody titres as a human correlate of protection, patient-derived airway cultures or organoids, and any PK/PD or QSP model used to choose a member's dose beyond the draft's Gupta 2016 projection: none found in the searches run; not searched by name."
+  "Natural anti-stem antibody titres as a human correlate of protection, patient-derived airway cultures or organoids, and any PK/PD or QSP model used to choose a member's dose beyond the draft's Gupta 2016 projection: none found in the searches run; not searched by name.",
+  "Flufirvitide in ferrets: reviews (e.g. PMC8067422) say the peptide was inhibitory 'in vitro and in ferrets', citing Badani 2011 (meeting abstract, unread) and Badani 2014, whose text reports plaque assays only; no tier 1-3 source for the ferret data was found, so no animal opener was written.",
+  "Flufirvitide dose (modality peptide): the phase 1 nasal-spray and dry-powder studies posted no results and no model stated a human dose or exposure target; no dose entry written."
+ ],
+ "gaps": [
+  {
+   "lead": "flufirvitide (flufirvitide-3, FF-3; Autoimmune Technologies; 16-residue HA2 fusion-initiation-region peptide)",
+   "outcome": "added",
+   "detail": "Not in the draft under any name. Opening untested tracks on two existing systems: influenza-a-in-vitro-neutralization (engagement, 2014, Badani 2014) and human-influenza-challenge-volunteers (efficacy, 2015, NCT02423577: no protection); never tested in naturally infected patients, so no comparison exists."
+  }
  ]
 }

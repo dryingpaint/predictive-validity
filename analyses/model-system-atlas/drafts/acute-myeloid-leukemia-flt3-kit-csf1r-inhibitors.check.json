@@ -1,0 +1,366 @@
+{
+ "draft": "analyses/model-system-atlas/drafts/acute-myeloid-leukemia-flt3-kit-csf1r-inhibitors.json",
+ "index_base": 1,
+ "checked_by": "CHECKER_BRIEF",
+ "entries": [
+  {
+   "cell": "engagement",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "ASH 2011 abstract 764 read in full at Crossref (abstract only exists). Quote verbatim; opener untested at 2011 stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 2,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "proposed_year": 2011,
+   "rule": "DRAFTER_BRIEF retrodiction: for engagement and efficacy a model result first public after a patient result for the same target and action, from any drug, is a retrodiction; one that reproduced it is retro, never same.",
+   "note": "Quote verbatim. But this cell assay first public Nov 2011, after patient plasma-inhibitory FLT3 data for other FLT3 inhibitors (Levis 2006, PMID 16857987, abstract read). Retrodiction that reproduced them: retro, as the draft does in efficacy.",
+   "adjudicated_status": "retro",
+   "adjudication_note": "Retrodiction rule: for engagement, a model first public after any drug's patient result on the same target is a retrodiction. Levis 2006 (abstract read) gave patient plasma FLT3 inhibition for CEP-701 and PKC412. Draft set to retro; year 2011 kept."
+  },
+  {
+   "cell": "engagement",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Smith 2015 full text (PMC4522415) read; quote verbatim, two patients, single experiment per Figure 5 legend. First prospective AML-patient test; same stands. If entry 2 becomes retro, strengthens here no longer applies."
+  },
+  {
+   "cell": "engagement",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Smith 2020 read through WebFetch of PMC7189289, which returned sentences cut at 125 characters; the quote's first clause and 29 patients match. Registry results list no plasma assay, so 2020 stands."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AACR 2019 abstract read in full; quote verbatim. Registry record has no CSF1 outcome. The exploratory CSF1 endpoint is stated in ASH 2019 abstract 10.1182/blood-2019-121954, which the draft does not cite; unsettled stands."
+  },
+  {
+   "cell": "dose",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim from the Figure 2 legend of Smith 2015. Only mg/kg doses given; untested, no_prediction stands. Year is a proxy."
+  },
+  {
+   "cell": "dose",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; the abstract itself cites 10-20 uM steady state in solid-tumour patients from ASCO 2011 abstract 3093, public before November 2011. That ASCO abstract could not be opened (no Crossref record)."
+  },
+  {
+   "cell": "dose",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "EC95 6530 ng/mL and >=95% inhibition at >=3000 mg confirmed; 15.6 uM conversion is right. Status rests on the assay result, but within_2x compares two assay thresholds, not an achieved concentration: direction_only fits better."
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AACR 2015 abstract read in full; quote verbatim. 2018 abstract repeats tolerability at efficacious exposures with no figures. No animal exposure public; untested, unpublished stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in Smith 2015. Registry start date 2011-11-21 confirmed for NCT01349049. Proxy opener year stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. Xenograft absent from the 2011 abstract, first public 2015 (epub 6 April). Quizartinib 43% remission is stated in the 2011 abstract and about 50% in Smith 2015; quizartinib trial reports not opened."
+  },
+  {
+   "cell": "efficacy",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "near",
+   "status_supported": true,
+   "note": "Registry results posted 2019-11-21 with the Part 2 response primary; paper gives CRc 10 of 90 and ORR 19 of 90. Quote matched as returned by WebFetch. No earlier abstract of the trial results found in PubMed or Crossref."
+  },
+  {
+   "cell": "efficacy",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim from the 2011 abstract, which also states cross-resistance of D835V/Y and Y842C/H. Opener stands."
+  },
+  {
+   "cell": "efficacy",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; six of nine relapse samples had kinase-domain mutations, mostly at screened residues, none F691L. Not a trial endpoint (endpoint_role null): see rule question 1.",
+   "adjudicated_status": "same",
+   "adjudication_note": "RULE QUESTION: is a patient-level cell panel scored on relapse genotypes, with no trial endpoint, an efficacy comparison, and does quizartinib's 2011 patient resistance data make pexidartinib's own F691L prediction a retrodiction? Drafter's same kept."
+  },
+  {
+   "cell": "efficacy",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AACR 2015 abstract read in full; quote verbatim. Identity chain holds: 2019 AACR abstract uses NMS-P088 and NMS-088, ASH 2019 and AACR 2023 use NMS-03592088 with the same monkey CSF1 statement and NMS-088."
+  },
+  {
+   "cell": "efficacy",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Registry v2 API record read: Phase II primary CRc 0 of 3 and 1 of 9, ORR 3 of 12, stopped for strategic reasons, posted 2026-03-18. ASH 2019 abstract names ORR as phase II primary. See rule question 2.",
+   "adjudicated_status": "same",
+   "adjudication_note": "Single-arm rule: a response where the model predicted one is same (1 of 12, primary endpoint). RULE QUESTION on year only: phase 1 responses were public in 2023; the phase 2 primary endpoint in 2026. Drafter's 2026 kept."
+  },
+  {
+   "cell": "safety",
+   "index": 1,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim in the bundle text of the FDA multidisciplinary review (line 1555). Opener at proxy year stands."
+  },
+  {
+   "cell": "safety",
+   "index": 2,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim; rat liver necrotizing inflammation with AST and ALT rises at >=20 mg/kg, dog section shows no liver finding. Table 106 AML column: AST 72%, bilirubin with transaminase 4.4%. Tap 2019 (epub June 2019) only partly read."
+  },
+  {
+   "cell": "safety",
+   "index": 3,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AACR 2015 abstract read in full; quote verbatim. Opener stands."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AACR 2023 abstract read in full; quote verbatim. Registry record lists myasthenic syndrome, myasthenia gravis, eyelid ptosis as serious events and QT prolonged in 4 of 61. No earlier report found. Toxicology unpublished: confidence low fits better.",
+   "adjudicated_status": "contra",
+   "adjudication_note": "RULE QUESTION: is an uncontrolled QT-prolonged rate of 4 of 61 scored against the telemetry's no-cardiac-effect prediction, on this track or its own? Contra on the myasthenic syndrome kept; tier 5 src stands, no paper exists. Confidence set low."
+  },
+  {
+   "cell": "efficacy",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Full author manuscript read (PMC8282743 via efetch); quote verbatim in the published abstract. Mutant MV4;11 lines built from trial non-responders' mutations, online 2021-06-08: retro stands. No earlier congress abstract found (Crossref search, not exhaustive).",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AACR 2015 abstract read in full at Crossref; quote verbatim. AM2018-805 repeats the F691L result. Opener stands at 2015. Tier 1 for a congress abstract is the first check's open rule question 4.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "AM2023-CT025 read in full; quote verbatim. NCT03922100 results (posted 2026-03-18) hold no F691L or gatekeeper data. Untested stands. Baseline typing reported is ITD/D835 only, so untested_reason not_measured fits before unsettled.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Rule 5, the reason that fits first: no source reports F691L genotypes in patients, so untested_reason changed from unsettled to not_measured in the draft. Status unchanged."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review bundle text read; quote verbatim (Study DRN-108-036, HEK293). Opener stands. 2011 is a proxy matching safety index 1; the study date is not public and may predate the AML trial.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. FDA's human side is the healthy-volunteer QT study and ENLIVEN at 800 mg. NCT01349049 lists QT prolonged in 6 of 90 AML patients, uncontrolled, at 800-5000 mg/day. Own-disease rule gives untested, unsettled. Smith 2020 not re-read.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: the regulator's comparison rests on healthy volunteers and another tumour; AML patients had uncontrolled QT-prolonged reports in 6 of 90. Is that this disease's result or unsettled? Drafter's untested, unsettled kept; non-AML data would give contra."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "FDA review bundle text read; quote verbatim (Study DRN-108-039, single doses to 1000 mg/kg). Opener stands; 2011 is a proxy. The same study showed 6-11 mmHg falls in pulse pressure, which the entry does not mention.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "safety",
+   "index": 8,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Quote verbatim. FDA's human side is healthy volunteers and ENLIVEN, not AML. NCT01349049 lists QT prolonged in 6 of 90 AML patients, uncontrolled. Own-disease rule gives untested, unsettled. population_group biomarker_selected does not fit the FDA comparison's subjects.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "RULE QUESTION: the regulator's comparison rests on healthy volunteers and another tumour; AML patients had uncontrolled QT-prolonged reports in 6 of 90. Is that this disease's result or unsettled? Drafter's untested, unsettled kept; non-AML data would give same."
+  },
+  {
+   "cell": "engagement",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended from missing item 1. AACR 2015 abstract read in full at Crossref; quote verbatim. NCT03922100 results (v2 API) and the 2019 and 2023 abstracts hold no patient FLT3 signalling readout: untested, not_measured.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 9,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended from missing item 6. FDA review bundle text read; quote verbatim (Study DRN-108-089). Opener at the proxy year used by the hERG and dog telemetry tracks.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 10,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended from missing item 6. Quote verbatim in the FDA review. NCT01349049 results read: QT prolonged in 6 of 90 AML patients, uncontrolled. Untested, unsettled as on the sibling QT tracks; RULE QUESTION carried in judgement.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 11,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended from missing item 7. FDA review bundle text read; quote verbatim (Study EXP-13-AC2037, IC50 0.2 uM). Opener at the proxy year used by the other safety-pharmacology tracks.",
+   "checked_by": "adjudicator"
+  },
+  {
+   "cell": "safety",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "note": "Appended from missing item 7. Quote verbatim. NCT01349049 results read: non-serious hypertension 13 of 90, hypotension 7 of 90, single arm. Untested, unsettled; RULE QUESTION carried in judgement.",
+   "checked_by": "adjudicator"
+  }
+ ],
+ "missing": [
+  "NMS-03592088 engagement, MOLM-13 tumours in mice: 'strong inhibition of FLT3 signaling is sustained for at least 48 h after a single treatment' (10.1158/1538-7445.AM2015-798). No track; no patient FLT3 signalling result is public (untested, not_measured).",
+  "NMS-03592088 patient-level model, Ba/F3 FLT3-ITD F691L cells and tumours in mice (85% inhibition against 14% for quizartinib; 10.1158/1538-7445.AM2015-798 and AM2018-805). No track; the 2023 abstract reports responders after midostaurin or gilteritinib but no F691L genotypes (untested).",
+  "ASH 2019 trial-design abstract for NMS-03592088 (10.1182/blood-2019-121954, read): source for the exploratory plasma CSF1 endpoint and for the NMS-03592088 name on the monkey CSF1 data; it names overall response rate as the phase II primary endpoint, where the registry gives composite remission.",
+  "Dog telemetry prediction of no QTc prolongation (title of 10.1158/1538-7445.AM2015-798) against 'Electrocardiogram QT prolonged' in 4 of 61 patients in the NCT03922100 results: unscored in the draft; see rule question 3.",
+  "Primary AML patient samples ex vivo under CSF1R inhibition (Edwards 2019, Blood 133:588, cited by the ASH 2019 abstract as the CSF1R rationale; not read by the checker): a model with no track, sibling drugs only.",
+  "Pexidartinib cardiac action potentials in isolated rabbit Purkinje fibres (Study DRN-108-089): 'Up to 3 μM of pexidartinib did not prolong action potential repolarization' (FDA multidisciplinary review NDA 211810, bundle text). A third QT model in the same package with no track; same patient side as the hERG and dog telemetry tracks.",
+  "Pexidartinib blood-pressure prediction: hCav1.2 calcium-channel assay in CHO cells (Study EXP-13-AC2037, IC50 0.2 μM) and the dog telemetry study's 6.0-11.0 mmHg falls in pulse pressure (FDA multidisciplinary review NDA 211810, bundle text). Unscored; the dog telemetry track covers QT only. AML patient blood-pressure data not looked up."
+ ],
+ "overall": "accept_with_corrections",
+ "rule_questions": [
+  "Efficacy index 5: a patient-level cell panel scored on which resistance mutations appear at relapse, with no trial endpoint. Is that an efficacy comparison, and does quizartinib's earlier patient resistance data (public 2011) make the drug-specific F691L prediction a retrodiction?",
+  "Efficacy index 7: phase 1 responses (2 CRi, 1 CRi/MLFS in 12) were public at AACR 2023 as a secondary endpoint; the phase 2 primary endpoint was posted in 2026. Does the earliest public response or the primary endpoint set the year? And is 1 remission in 12, in a trial stopped early, 'a response' (same) or unsettled?",
+  "Safety index 4: is an uncontrolled 4 of 61 QT-prolongation rate scored against a model's named 'no QTc prolongation' prediction, and on the same track as the myasthenic contra?",
+  "Tier of a congress abstract: this draft codes model-side and 2011 patient-side abstracts as tier 1 and the 2023 patient-side abstract as tier 5 with trial_unreported true, while a tier 3 registry record of the same trial (posted 2026) confirms the events. Which is src for the 2023 safety entry?",
+  "Engagement index 2: if earlier plasma-inhibitory data for other FLT3 inhibitors make the 2011 assay a retrodiction, are the 2015 and 2020 AML-patient entries then the 'first prospective prediction' scored same, as proposed here?"
+ ],
+ "lint_after_models": [],
+ "adjudication": {
+  "adjudicated_by": "adjudicator",
+  "missing_decisions": [
+   "1. MOLM-13 FLT3 signalling (NMS-03592088): appended as engagement index 6, untested, not_measured.",
+   "2. Ba/F3 FLT3-ITD F691L model (NMS-03592088): already a track (efficacy index 9-10); untested_reason on index 10 changed to not_measured.",
+   "3. ASH 2019 design abstract (10.1182/blood-2019-121954): read; now named in confidence_note of engagement index 5 (CSF1 endpoint) and efficacy index 7 (ORR against composite remission as phase 2 primary). No entry owed: it reports no patient result.",
+   "4. NMS-03592088 dog telemetry against QT prolonged in 4 of 61: no entry appended. The telemetry is part of track rat-dog-tox-nms088, whose opener quotes it and whose status is contra; an uncontrolled QT rate cannot change that track. Splitting it into its own track is left as a RULE QUESTION on safety index 4.",
+   "5. Edwards 2019 primary AML samples (PMID 30425048, abstract read): not owed. The abstract names GW-2580, a CSF1R-selective inhibitor outside the class; no member drug was run in it, and no patient readout in this FLT3-mutated context isolates CSF1R.",
+   "6. Rabbit Purkinje-fibre assay (pexidartinib): appended as safety index 9-10, untested, unsettled.",
+   "7. Pexidartinib blood pressure: hCav1.2 assay appended as safety index 11-12, untested, unsettled; the dog pulse-pressure falls added to the note of safety index 7."
+  ],
+  "rule_questions": [
+   "RULE QUESTION: efficacy index 5, patient-level cell panel scored on relapse genotypes with no trial endpoint; and whether quizartinib's 2011 resistance data make the F691L prediction a retrodiction.",
+   "RULE QUESTION: efficacy index 7, year 2023 (phase 1 responses, secondary) or 2026 (phase 2 primary endpoint).",
+   "RULE QUESTION: safety index 4, uncontrolled QT 4 of 61 against the NMS-03592088 telemetry prediction, and whether telemetry is its own track.",
+   "RULE QUESTION: congress abstracts are coded tier 1 on the model side and for the 2011 patient-side abstract, tier 5 for the 2023 patient-side abstract; which tier is a congress abstract with a DOI?",
+   "RULE QUESTION: safety index 6, 8, 10, 12, pexidartinib cardiac tracks: uncontrolled AML adverse-event rates against a regulator comparison made in healthy volunteers and another tumour.",
+   "Settled, not a rule question: engagement index 3 and 4 are the first prospective tests after the 2011 retrodiction and stay same (DRAFTER_BRIEF, retrodiction paragraph, last sentence)."
+  ],
+  "kept": [
+   "dose index 3: within_2x kept; its magnitude_basis states the two quantities compared (spiked-plasma threshold against the EC95 in patient plasma).",
+   "safety index 6 and 8: population_group biomarker_selected kept; the status rests on the tile's own FLT3-ITD AML patients, and population names the FDA's subjects."
+  ]
+ }
+}

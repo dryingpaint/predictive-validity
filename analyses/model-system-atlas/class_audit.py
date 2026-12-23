@@ -20,7 +20,7 @@ reviews.csv is the hand-curated input, one row per moiety (same_entity_as folds 
 moiety into the entity it repeats); a moiety absent from it falls back to the database's fields.
 
 Rule. The tile's unit is the mechanism, (verified target, verified action),
-counted across modalities; modality only splits the dose and platform-safety sub-strips inside a
+counted across modalities, and every action that blocks a target (BLOCKING) counts as one action; modality only splits the dose and platform-safety sub-strips inside a
 tile (`modality_groups` lists them). A non-selective or off-class member carries its own verified
 target (e.g. "JAK (pan)"), so it falls into its own mechanism (a dual member whose verified target is
 the mechanism's target, such as netarsudil, ROCK plus NET, stays in); a member with no molecular
@@ -70,13 +70,7 @@ def cohort() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     """Phase 2 entries in the window as lists.main() draws them, the diseases, and the programs frame."""
     snap = frame.snapshot()
     progs, trials = frame.programs(), frame.program_trials()
-    rows = section1.phase_rows(progs, trials, snap, window=lists.WINDOW)
-    ent = rows[(rows.phase == lists.PHASE) & ~rows.credited][
-        ["program_id", "moiety_id", "bio_area", "novel", "modality", "entry", "entry_year"]].copy()
-    ent["mondo_id"] = ent.program_id.map(progs.set_index("program_id").mondo_id)
-    ent = ent[ent.mondo_id.notna()]
-    ent["disease"] = ent.mondo_id.map(lambda m: lists.MERGE.get(m, m))
-    ent = ent[~ent.disease.isin(lists.DROP)]
+    ent = lists.entries(progs, trials, snap)
     named = pd.read_csv(os.path.join(HERE, "lists", "named_indications.csv"))
     return ent, named, progs
 
@@ -188,7 +182,38 @@ def reviewed(m: pd.DataFrame) -> pd.DataFrame:
     return m
 
 
-def class_label(target: str, action: str) -> str:
+# Actions that block one target's function. A mechanism tests whether acting on the target changes the disease, so
+# an antibody that neutralises a receptor and a small molecule that inhibits it are the same mechanism: within a
+# disease every blocking drug of a target is counted under one key (pooled_action).
+BLOCKING = {"inhibitor", "antagonist", "binder_neutralizer", "negative_modulator", "blocker", "inverse_agonist"}
+
+
+def drawn_keys() -> dict[tuple[str, str], int]:
+    """(disease, mechanism_key) of every tile that has a draft, with 0 for a three-program tile and 1 for a second-tier one."""
+    return {(t["mondo_id"], t["mechanism_key"]): rank for rank, path in ((1, TILES_SECOND), (0, TILES))
+            if os.path.exists(path) for t in json.load(open(path))
+            if os.path.exists(os.path.join(os.path.dirname(path), t["slug"] + ".json"))}
+
+
+def pooled_action(m: pd.DataFrame) -> pd.Series:
+    """Each member's action for counting: a blocking action (BLOCKING) becomes the one action its disease and target
+    are counted under. That is the action of a tile already drawn for the target (so its stored track record keeps
+    its key), a three-program tile before a second-tier one, then the action most of the target's blocking drugs
+    carry, then the first by name. Any other action is its own."""
+    drawn = drawn_keys()
+    b = m[m.excluded.isna() & m.c_action.isin(BLOCKING)]
+    chosen = {}
+    for (disease, target), g in b.groupby(["mondo_id_named", "c_target"]):
+        n = g.groupby("c_action").entity.nunique()
+        chosen[(disease, target)] = min(n.index, key=lambda a: (drawn.get((disease, f"{target}|{a}"), 2), -n[a], a))
+    pooled = [chosen.get((d, t), a) if a in BLOCKING else a for d, t, a in zip(m.mondo_id_named, m.c_target, m.c_action)]
+    return pd.Series(pooled, index=m.index)
+
+
+def class_label(target: str, action: str, pooled: bool = False) -> str:
+    """The mechanism's name; one that pools more than one blocking action is named for what they share."""
+    if pooled:
+        return f"{target} blockers"
     return ACTION_PHRASE.get(action, "{t} " + str(action)).format(t=target)
 
 def register(m: pd.DataFrame, named: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
@@ -206,6 +231,8 @@ def register(m: pd.DataFrame, named: pd.DataFrame) -> tuple[pd.DataFrame, pd.Dat
     m.loc[m.c_target.eq("unknown"), "excluded"] = "undisclosed"
     m.loc[m.selectivity.eq("no target"), "excluded"] = "no_target"
     m.loc[m.novel_verified.eq(False), "excluded"] = "not_novel"
+    m["own_action"] = m.c_action
+    m["c_action"] = pooled_action(m)
     m["mechanism_key"] = (m.c_target + "|" + m.c_action.fillna("")).where(m.excluded.isna())
     n_ind = named.set_index("mondo_id").n
     reg = (m[m.mechanism_key.notna()]
@@ -213,9 +240,10 @@ def register(m: pd.DataFrame, named: pd.DataFrame) -> tuple[pd.DataFrame, pd.Dat
            .agg(n=("entity", "nunique"), furthest=("furthest_phase_reached", "max"),
                 groups=("c_group", lambda x: ";".join(sorted(set(x.dropna())))),
                 ex=("drug", lambda d: "; ".join(sorted(set(d))[:6])),
-                sel=("selectivity", lambda x: "; ".join(sorted(set(x.dropna())))))
+                sel=("selectivity", lambda x: "; ".join(sorted(set(x.dropna())))),
+                actions=("own_action", "nunique"))
            .reset_index())
-    reg["mechanism"] = [class_label(t, a) for t, a in zip(reg.c_target, reg.c_action)]
+    reg["mechanism"] = [class_label(t, a, pooled=n > 1) for t, a, n in zip(reg.c_target, reg.c_action, reg.actions)]
     reg["share"] = (reg.n / reg.mondo_id_named.map(n_ind)).round(3)
     reg["tracked"] = reg.n >= MIN_PROGRAMS
     reg["share_unresolved"] = reg.mondo_id_named.map(unresolved).round(2)
@@ -233,11 +261,16 @@ def slug(text: str) -> str:
 
 def write_tiles(out: pd.DataFrame, m: pd.DataFrame, path: str, first_order: int) -> None:
     """The drafters' spec of the tiles in `out`, written to `path`: each tile's members and modality groups. A tile
-    keeps its order number across draws; a tile without one is numbered after the last, from `first_order` up."""
+    keeps its order number across draws; a tile without one is numbered after the last, from `first_order` up. A tile
+    that has a draft keeps its slug, which names the draft's files, when its mechanism's name changes."""
     old = json.load(open(path)) if os.path.exists(path) else []
     order = {t["slug"]: t["order"] for t in old if t.get("order")}
+    drafted = {(t["mondo_id"], t["mechanism_key"]): t["slug"]
+               for other in (TILES, TILES_SECOND) if os.path.exists(other) for t in json.load(open(other))
+               if os.path.exists(os.path.join(os.path.dirname(other), t["slug"] + ".json"))}
     members = m[m.mechanism_key.notna()].groupby(["mondo_id_named", "mechanism_key"]).drug.agg(lambda d: sorted(set(d)))
-    tiles = [{"slug": slug(f"{r['label']} {r['class']}"), "area": r["area"], "disease": r["label"], "mondo_id": r["mondo_id"],
+    tiles = [{"slug": drafted.get((r["mondo_id"], r["mechanism_key"]), slug(f"{r['label']} {r['class']}")),
+              "area": r["area"], "disease": r["label"], "mondo_id": r["mondo_id"],
               "mechanism_key": r["mechanism_key"], "mechanism": r["class"], "class_programs": int(r["class_programs"]),
               "class_share": float(r["class_share"]), "modality_groups": str(r["modality_groups"]).split(";"),
               "members": members[(r["mondo_id"], r["mechanism_key"])],

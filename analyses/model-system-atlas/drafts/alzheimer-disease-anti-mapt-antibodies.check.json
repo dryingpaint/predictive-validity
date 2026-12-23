@@ -385,6 +385,100 @@
    "rule": null,
    "note": "Fleisher 2024 quote verbatim; primary iADRS missed; dated to Lilly October 2021. Paired with Courade antibody F: same, partial.",
    "checked_by": "CHECKER_BRIEF / fields"
+  },
+  {
+   "cell": "engagement",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Melis 2015 full text (PMC4416029), quote verbatim; PubMed entry March 2015, print June. No tau PET in Gauthier 2016, Wilcock 2018 or Wischik 2026; CSF tau too few to analyse. Untested, not_measured holds.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 4,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Melis 2015 quote verbatim (L66 RotaRod, 4 mg MT/kg; brain MT 0.15-0.19 umol/l). A stated exposure threshold with no LMTM patient exposure public in 2015: untested opener holds. Year 2015 on entry and print dates.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "dose",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Schelter 2019 (PMC6918900) quote verbatim; ref 26 is Melis 2015 (9 mg MT/kg, Line 1 minimum). Phase 3 doses exceeded it: same. RULE QUESTION: the human equivalent is the sponsor's post-trial plasma scaling; Melis tied its threshold to 138 mg/day.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 20,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": false,
+   "proposed_status": "retro",
+   "rule": "CHECKER_BRIEF 3: for efficacy a model first public after a patient result on the same target (member or not) is a retrodiction; DRAFTER_BRIEF: reproduced human data is retro",
+   "note": "Quote verbatim. Melis (PubMed March 2015) follows the MTC phase 2 result (Wischik 2015, PMID 25550228, PubMed January 2015) and reads its mice against it. Retro under the retrodiction rule; MTC is no member, so RULE QUESTION for the adjudicator.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Retrodiction rule (member or any other drug) accepted: MTC phase 2 was public in 2008, LMTX mice in 2015. House rule: the opener stays untested; the retro is appended as efficacy 24."
+  },
+  {
+   "cell": "efficacy",
+   "index": 21,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Gauthier 2016 (PMC5164296) quote verbatim; online 2016-11-16. Mice showed dose-dependent rescue; 75/125 mg vs 4 mg twice daily showed none: contra. No drug-free arm. Add-on to cholinesterase inhibitors/memantine in most; combination_with could name them.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 22,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2016,
+   "rule": "DRAFTER_BRIEF dating: year is the earliest public date, congress abstract included",
+   "note": "Wilcock 2018 quote verbatim (introduction). The trial was presented at CTAD 8-10 December 2016 (Alzforum, 16 December 2016, read as a fetch summary): year 2016. Contra as randomised stands; RULE QUESTION on the revised non-randomised primary analysis.",
+   "checked_by": "CHECKER_BRIEF / models",
+   "adjudicated_status": "contra",
+   "adjudication_note": "Dating rule: year 2017 to 2016 accepted. TauRx's November 2017 release says top-line results were reported in 2016; Alzforum (16 December 2016) reports the CTAD presentation. Contra as randomised and strengthens hold after efficacy 21."
+  },
+  {
+   "cell": "efficacy",
+   "index": 23,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": null,
+   "note": "Wischik 2026 (PMC12861207) quote verbatim. 2022 holds on the TauRx release of 6 October 2022 (fetch summary), not CTAD abstract OC03, which prints no result. RULE QUESTION: authors blame the active control; track is contra already.",
+   "checked_by": "CHECKER_BRIEF / models"
+  },
+  {
+   "cell": "efficacy",
+   "index": 24,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "rule": "DRAFTER_BRIEF retrodiction: an efficacy model result first public after a patient result on the same target and action, from a member drug or any other drug, is retro when it reproduced it",
+   "note": "Appended by the adjudicator. Melis 2015 full text (PMC4416029), quote verbatim; Wischik 2015 abstract only. LMTX mouse rescue (2015) follows the MTC phase 2 benefit (2008 congress, January 2015 paper): retro. MTC is not a tile member.",
+   "checked_by": "adjudicator"
   }
  ],
  "missing": [

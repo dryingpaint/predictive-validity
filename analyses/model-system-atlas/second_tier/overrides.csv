@@ -1,5 +1,4 @@
 slug,model_id,family,note
-acute-lymphoblastic-leukemia-cd22-directed-depleters,all-blast-exposure-time-exvivo-ha22,patient_material_ex_vivo,trial patients' leukaemic blasts tested in culture
 acute-myeloid-leukemia-hdac-pan-inhibitors,ae9a-t821-mouse,gemm_tumour,oncogene-driven (AML1/ETO9a) mouse leukaemia
 alcohol-dependence-tacr1-antagonists,p-rat-tacr1-genotype-l822429,behaviour_cns_model,alcohol self-administration in a selectively bred drinking strain
 alcohol-dependence-tacr1-antagonists,wt-mouse-alcohol-intake-l703606,behaviour_cns_model,voluntary alcohol intake in wild-type mice
@@ -19,7 +18,6 @@ anterior-uveitis-anti-tnf-antibodies,rat-eau-tnf-blockade,inflammatory_disease_m
 asthma-anti-il17a-antibodies,mouse-oral-candidiasis-anti-il17a,infected_or_chimeric_liver,animal infected with the pathogen
 asthma-anti-il33-antibodies,anti-il33-mab-chronic-hdm-mouse,inflammatory_disease_model,chronic house-dust-mite allergen mice
 asthma-anti-il33-antibodies,il33-il4ra-dual-blockade-hdm-mouse,inflammatory_disease_model,house-dust-mite allergen mice
-asthma-chrm3-antagonists,umec-asthma-fev1-dose-response-nlme,poppk_exposure_response,dose-response model fitted to the phase 2 trials
 asthma-pde4-inhibitors,glenmark-unpublished-animal-models,inflammatory_disease_model,unpublished asthma animal models; the system is not named
 atrial-fibrillation-cacna1c-kcnh2-scn5a-multichannel-blockers,canine-perfused-atria-ach-af,organ_pharmacology_animal,isolated perfused dog atria with acetylcholine-evoked fibrillation
 atrial-fibrillation-cacna1c-kcnh2-scn5a-multichannel-blockers,canine-pulmonary-vein-sleeve,organ_pharmacology_animal,isolated dog pulmonary-vein sleeve electrophysiology
@@ -31,14 +29,10 @@ attention-deficit-hyperactivity-disorder-slc6a2-3-4-triple-inhibitors,rat-physic
 attention-deficit-hyperactivity-disorder-slc6a2-inhibitors,neonatal-6ohda-rat-hyperactivity,behaviour_cns_model,neonatal dopamine-lesion hyperactivity
 attention-deficit-hyperactivity-disorder-slc6a2-inhibitors,rat-impulsivity-attention-tasks,behaviour_cns_model,impulsivity and attention tasks in normal rats
 attention-deficit-hyperactivity-disorder-slc6a2-inhibitors,rat-pfc-microdialysis,pkpd_occupancy_animal,brain microdialysis of monoamines: a PD readout
-b-cell-non-hodgkin-lymphoma-cd19-directed-depleters,tricar-t-cd19-undisclosed-preclinical,xenograft_cell_line,undisclosed CAR-T package; the system is not named
-basal-cell-carcinoma-smo-antagonists,mouse-taste-bud-smo-inhibition,tox_repeat_dose,taste-bud loss in dosed mice: a mechanistic toxicity model
 benign-prostatic-hyperplasia-esr2-agonists,cd1-mouse-ventral-prostate,metabolic_disease_model,prostate weight in normal mice: an endocrine readout
-breast-cancer-anti-erbb2-antibodies,margetuximab-nonclinical-pd-trough-target,cell_line_assay,in-vitro PD activity range as the trough target
 breast-cancer-anti-igf1-igf2-antibodies,igf-driven-tumours-mouse,xenograft_cell_line,IGF-driven tumour grafts in mice
 breast-cancer-anti-igf1-igf2-antibodies,py230-orthotopic-paclitaxel,syngeneic_tumour,mouse Py230 mammary tumour line implanted orthotopically
 chronic-kidney-disease-nr3c2-antagonists,ly2623091-undisclosed-pharmacology,metabolic_disease_model,undisclosed kidney-disease pharmacology; the system is not named
-colorectal-cancer-anti-kdr-vegfr-antibodies,dc101-mouse-plasma-vegf,pkpd_occupancy_animal,circulating VEGF rise as a PD marker of receptor block
 congenital-adrenal-hyperplasia-crhr1-antagonists,rat-crf-stress-acth,metabolic_disease_model,evoked ACTH rise: a pituitary-adrenal endocrine readout
 constipation-disorder-gucy2c-agonists,rodent-gi-secretion-transit,organ_pharmacology_animal,gut fluid secretion and transit pharmacology
 constipation-disorder-htr4-agonists,guinea-pig-isolated-distal-colon,organ_pharmacology_animal,isolated colon in the organ bath
@@ -64,19 +58,11 @@ major-depressive-disorder-crhr1-antagonists,rat-crf-stress-acth,metabolic_diseas
 major-depressive-disorder-crhr1-antagonists,rat-forced-swim,behaviour_cns_model,forced swim test
 major-depressive-disorder-faah-inhibitors,rodent-brain-faa-elevation,pkpd_occupancy_animal,brain enzyme activity and substrate levels: a PD readout
 major-depressive-disorder-faah-inhibitors,rodent-despair-stress-faah-inhibitor,behaviour_cns_model,despair and stress tests
-major-depressive-disorder-grin-pan-positive-modulators,rat-rotarod,behaviour_cns_model,rotarod is a behavioural safety readout
-major-depressive-disorder-grin-pan-positive-modulators,rat-slice-ltp,behaviour_cns_model,brain-slice plasticity electrophysiology
-major-depressive-disorder-grin2b-antagonists,crs-mouse-despair,behaviour_cns_model,chronic restraint stress with despair tests
-major-depressive-disorder-grin2b-antagonists,rat-chronic-unpredictable-stress,behaviour_cns_model,chronic unpredictable stress
-major-depressive-disorder-grin2b-antagonists,rat-novelty-suppressed-feeding,behaviour_cns_model,novelty-suppressed feeding test
-major-depressive-disorder-grin2b-antagonists,rodent-forced-swim-test,behaviour_cns_model,forced swim test
 major-depressive-disorder-oprd1-agonists,prenatal-stress-rat,behaviour_cns_model,prenatal stress with despair and anxiety tests
 major-depressive-disorder-oprd1-agonists,rat-bdnf-brain-plasma,pkpd_occupancy_animal,brain and plasma BDNF after dosing: a PD readout
 major-depressive-disorder-oprd1-agonists,rat-learned-helplessness,behaviour_cns_model,learned helplessness and other antidepressant tests
 major-depressive-disorder-oprd1-agonists,rat-pfc-norepinephrine-microdialysis,pkpd_occupancy_animal,brain microdialysis of norepinephrine: a PD readout
-mucopolysaccharidosis-type-3a-sgsh-replacement-gene-therapy,mps3a-mouse-sgsh-spontaneous,genetic_disease_model,spontaneous Sgsh mutation: the mutation is the disease
 narcolepsy-hrh3-inverse-agonists,human-pk-pet-occupancy-simulation,poppk_exposure_response,occupancy simulation built on human PK and PET
-non-small-cell-lung-carcinoma-anti-kdr-vegfr-antibodies,dc101-mouse-plasma-vegf,pkpd_occupancy_animal,circulating VEGF rise as a PD marker of receptor block
 non-small-cell-lung-carcinoma-map2k1-2-inhibitors,mouse-cardiac-function-study,tox_cv_safety_pharm,echocardiography in dosed mice: a cardiac safety study
 non-small-cell-lung-carcinoma-mtor-inhibitors,krasla1-mouse-lung,gemm_tumour,K-ras(LA1) spontaneous lung tumour mouse
 non-small-cell-lung-carcinoma-top1-inhibitors,l1210-mouse-mtd-margin,syngeneic_tumour,mouse L1210 leukaemia in mice
@@ -105,7 +91,6 @@ psoriasis-vdr-agonists,col-121-undisclosed-preclinical,inflammatory_disease_mode
 psoriasis-vdr-agonists,rodent-systemic-calcemic-assay,tox_repeat_dose,serum calcium after systemic dosing: a safety readout
 renal-cell-carcinoma-top1-inhibitors,tlc388-preclinical-unpublished,xenograft_cell_line,unpublished tumour models; the system is not named
 rheumatoid-arthritis-anti-il17a-antibodies,mouse-oral-candidiasis-anti-il17a,infected_or_chimeric_liver,animal infected with the pathogen
-skin-disease-caused-by-bacterial-infection-bacterial-50s-ribosome-streptogramin-inhibitors,neutropenic-mouse-thigh-lung,infected_or_chimeric_liver,animal infected with the pathogen
 soft-tissue-sarcoma-top2a-inhibitors,doxo-emch-mouse-tumour-panel,xenograft_cell_line,"tumour panel in mice, mostly human xenografts beside the mouse RENCA line"
 soft-tissue-sarcoma-top2a-inhibitors,rat-chronic-anthracycline-cardiomyopathy,tox_cv_safety_pharm,chronic-dosing cardiotoxicity study in rats
 staphylococcus-aureus-infection-s-aureus-peptidoglycan-lysin,mouse-mrsa-systemic-infection-sal200,infected_or_chimeric_liver,animal infected with the pathogen
@@ -123,9 +108,32 @@ urinary-bladder-cancer-anti-tigit-antibodies,mbt2-orthotopic-bladder-anti-tigit-
 urinary-tract-infection-bacterial-pbp-beta-lactam-inhibitors,murine-uti-kidney-burden,infected_or_chimeric_liver,animal infected with the pathogen
 urinary-tract-infection-bacterial-pbp-beta-lactam-inhibitors,neutropenic-murine-thigh,infected_or_chimeric_liver,animal infected with the pathogen
 urothelial-carcinoma-anti-pdcd1-antibodies,pd1-blockade-cell-assays,cell_line_assay,PD-1-transfected cell blockade assays
-urothelial-carcinoma-fgfr1-fgfr2-fgfr3-inhibitors,mouse-serum-phosphate,pkpd_occupancy_animal,serum phosphate after one dose: a PD readout
 venous-thromboembolism-f10-inhibitors,mouse-exvivo-plasma-fxa-pt,pkpd_occupancy_animal,ex-vivo plasma FXa activity and clotting time after dosing: a PD readout
 venous-thromboembolism-f10-inhibitors,mouse-tail-transection-blood-loss,tox_cv_safety_pharm,bleeding-margin readout
 venous-thromboembolism-f10-inhibitors,tearx-nonclinical-pharmacology,organ_pharmacology_animal,unpublished antithrombotic pharmacology; the system is not named
 von-hippel-lindau-disease-epas1-inhibitors,pt2385-preclinical-cv-safety,tox_cv_safety_pharm,cardiovascular safety assessment; species not given
 staphylococcus-aureus-infection-s-aureus-peptidoglycan-lysin,sev-pkpd-model-mrsa-cf301,cell_line_assay,"in-vitro simulated endocardial vegetations seeded with MRSA strains: a culture system, no host"
+acute-myeloid-leukemia-flt3-kit-csf1r-inhibitors,molm13-flt3itd-mouse,xenograft_cell_line,MOLM-13 cell-line xenograft
+autoimmune-thrombocytopenic-purpura-fcgrt-blockers,abdeg-mouse-igg-autoimmunity,inflammatory_disease_model,induced IgG-mediated autoimmune disease in mice
+crohn-disease-s1pr1-agonists,rodent-blood-lymphocyte-count,pkpd_occupancy_animal,blood lymphocyte count as a PD marker of receptor engagement
+psoriasis-s1pr1-agonists,rat-blood-lymphocyte-count,pkpd_occupancy_animal,blood lymphocyte count as a PD marker of receptor engagement
+glioblastoma-met-blockers,vegf-ablated-gbm-met-knockdown,gemm_tumour,orthotopic glioblastoma with engineered VEGF deletion and MET knockdown
+lupus-nephritis-cd40-blockers,lupus-mouse-anti-cd40-201a3,genetic_disease_model,lupus-prone strains: the strain is the disease
+non-small-cell-lung-carcinoma-erbb2-directed-depleters,balbc-mouse-adc-ild,tox_repeat_dose,repeated high-dose lung toxicity model in tumour-free mice
+parkinson-disease-adora2a-blockers,6ohda-rat-unilateral,behaviour_cns_model,lesioned rat read by rotation and open field
+parkinson-disease-adora2a-blockers,rodent-a2a-indirect-pathway,behaviour_cns_model,basal ganglia output studies behind the motor tests
+peptic-esophagitis-atp4a-blockers,yh4808-sponsor-pharmacology,organ_pharmacology_animal,"acid-secretion pharmacology, not public"
+prostate-cancer-tubulin-inhibitors,mouse-schedule-toxicity,tox_repeat_dose,schedule-dependent toxicity in mice
+prostate-cancer-tubulin-inhibitors,pc3-orthotopic-mouse,xenograft_cell_line,PC-3 cell-line xenograft placed orthotopically
+sickle-cell-disease-hba1-hba2-positive-modulators,gbt1118-mouse-hypoxia-tolerance,organ_pharmacology_animal,evoked hypoxia tolerance in healthy mice
+sickle-cell-disease-hba1-hba2-positive-modulators,townes-ss-mouse,genetic_disease_model,Townes mice carry human sickle haemoglobin: the genotype is the disease
+acute-myeloid-leukemia-flt3-kit-csf1r-inhibitors,rabbit-purkinje-pexidartinib,tox_cv_safety_pharm,"isolated Purkinje fibre repolarisation safety readout, as rabbit-purkinje-repolarization-instability"
+breast-cancer-erbb2-directed-depleters,her2-cell-dna-damage-pd,cell_line_assay,DNA-damage markers in cancer cell lines
+breast-cancer-erbb2-directed-depleters,her2-cell-internalization-assay,cell_line_assay,internalisation and killing in cell lines
+prostate-cancer-bet-pan-inhibitors,gs5829-cell-ec50,cell_line_assay,cellular potency as the exposure target
+sickle-cell-disease-hba1-hba2-positive-modulators,mwc-oxygen-delivery-simulation,qsp_mechanistic,allosteric simulation of oxygen delivery
+digestive-system-infectious-disorder-bacterial-beta-lactamase-diazabicyclooctane-inhibitors,neutropenic-mouse-thigh-lung-infection,infected_or_chimeric_liver,animal infected with the pathogen
+digestive-system-infectious-disorder-bacterial-pbp-beta-lactam-inhibitors,murine-high-inoculum-peritonitis,infected_or_chimeric_liver,animal infected with the pathogen
+hepatocellular-carcinoma-met-vegfr-multikinase-inhibitors,hcc-hydrodynamic-oncogene-mice,gemm_tumour,"oncogene-driven liver tumours in the mouse's own liver, as a genetically engineered tumour model"
+reactive-cutaneous-fibrous-lesion-ccn2-antisense-sirna,mouse-tension-ring-hypertrophic-scar,organ_pharmacology_animal,scar induced in a healthy animal's skin
+reactive-cutaneous-fibrous-lesion-ccn2-antisense-sirna,rat-dermal-incision-sd-rxrna,organ_pharmacology_animal,wound made in a healthy animal's skin

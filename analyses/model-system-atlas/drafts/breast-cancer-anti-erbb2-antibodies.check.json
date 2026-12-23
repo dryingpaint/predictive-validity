@@ -231,13 +231,148 @@
    "status_supported": true,
    "checked_by": "CHECKER_BRIEF / models",
    "note": "Same abstract, quotes verbatim; registry primary pCR 56% vs 44%, p=0.188. Trial enrolled only F carriers, the assay's pick; primary not met, contra. Patient level, 2024, prospective stand. No V/V arm; F/F vs F/V unreported."
+  },
+  {
+   "cell": "efficacy",
+   "index": 12,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "SABCS 2009 abstract 5104 read in full (Crossref, Dec 2009); quote verbatim. Opener untested at tucatinib's first public use in this model; no patient efficacy data then. Earlier AACR 2009 abstract not found; same year."
+  },
+  {
+   "cell": "efficacy",
+   "index": 13,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in Lee 2009. Slamon 2001 opened (PubMed abstract): trastuzumab added to chemotherapy, not alone, lengthened time to progression. Model post-dates it, trastuzumab arm active: retro, partial. Comparison is the drafter's."
+  },
+  {
+   "cell": "efficacy",
+   "index": 14,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Murthy 2020 PubMed abstract only: quote verbatim, PFS primary HR 0.54, epub 11 Dec 2019. NCT02614794 results posted 2020-09-28. Combination scored on primary with partner named; model showed tucatinib adds to trastuzumab. Same, 2019."
+  },
+  {
+   "cell": "efficacy",
+   "index": 15,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "AACR 2012 abstract 852 read in full (Crossref, Apr 2012); quote verbatim. Opener untested; no patient brain efficacy for tucatinib public in 2012. No earlier report of the intracranial model found in Crossref."
+  },
+  {
+   "cell": "efficacy",
+   "index": 16,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim. Lin 2009 opened (abstract): CNS response 6% on lapatinib alone, 20% with capecitabine added. Mice had lapatinib alone, so no contradiction; retro, partial stands. Not contra: the model never tested the combination."
+  },
+  {
+   "cell": "efficacy",
+   "index": 17,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Murthy 2020 abstract: quote verbatim; brain-metastasis PFS listed as a secondary end point. Lin 2020 quote verbatim (abstract). Status same holds on the primary too (HR 0.54). Whether this secondary is a poc_gate is a rule question."
+  },
+  {
+   "cell": "engagement",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim in Dinkel 2012 (N87 intracranial arm). FDA review confirms lower phosphorylated ErbB2 in BT-474 brain homogenates (TRN-5455). PubMed search found no patient tumour phospho-HER2 study of tucatinib. Untested, not_measured."
+  },
+  {
+   "cell": "dose",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim. FDA review: 300 mg twice daily chosen as matching the Phase 1 MTD exposure, no xenograft target cited. Moulder 2017 and Kulukian 2020 are not open access; abstracts state no preclinical exposure target. Untested, no_prediction."
+  },
+  {
+   "cell": "dose",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Quote verbatim. FDA review: 'No systemic exposure data were submitted with this study' (TRN-5455); autoradiography found no tucatinib in brain slices. No human dose or brain exposure target stated. Untested, no_prediction."
+  },
+  {
+   "cell": "safety",
+   "index": 4,
+   "verdict": "corrected",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "proposed_year": 2007,
+   "rule": "Evidence rule 6: each cell opens at model_first_use_year (proxy allowed); the cited review dates the IND clearance to July 2007, earlier than the trial start used as proxy",
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "FDA review re-downloaded (same file, dated 18 May 2020); quote verbatim, tier 2. Its regulatory history gives 'Study May Proceed (IND 078304)' on 24-Jul-2007 for the first-in-human protocol, so the toxicology was in use by 2007, not 2008.",
+   "adjudicated_status": "untested",
+   "adjudication_note": "Evidence rule 6: the cell opens at model_first_use_year, proxy allowed. The cited review dates IND clearance for the first-in-human protocol to 24 Jul 2007, so year 2007 accepted and applied to both entries' first-use year; status stays untested (unpublished)."
+  },
+  {
+   "cell": "safety",
+   "index": 5,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "CHECKER_BRIEF / models",
+   "note": "Both sentences verbatim, one passage, 39 words. Review PDF dated 18 May 2020. Transaminase dose-limiting toxicities in patients were public in the SABCS 2010 abstract (read in full), so retro by dating; comparison stated by FDA. Small-molecule coding reasonable."
+  },
+  {
+   "cell": "safety",
+   "index": 6,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "verbatim",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "From the missing list. Lee 2009 read in full (Crossref); quote verbatim. A tolerability statement in an efficacy abstract is a scored safety prediction (safety rule). Opener untested: no patient had a tucatinib combination in 2009."
+  },
+  {
+   "cell": "safety",
+   "index": 7,
+   "verdict": "confirmed",
+   "source_resolves": true,
+   "quote_found": "abstract_only",
+   "status_supported": true,
+   "checked_by": "adjudicator",
+   "note": "Murthy 2018 quote verbatim (PubMed abstract). SABCS 2014 P4-15-19 read in full: no dose-limiting toxicity with trastuzumab or capecitabine, acceptable safety profile; sets year 2014. Same, partial: docetaxel untested. HER2CLIMB excess left as a rule question."
   }
  ],
  "missing": [
   "MARGOT/TBCRC052 (SABCS 2024 LB1-02, doi:10.1158/1557-3265.sabcs24-lb1-02): randomized Phase 2 in CD16A FF/FV carriers with stage II-III HER2+ breast cancer, margetuximab vs trastuzumab, each with pertuzumab and paclitaxel; primary pCR 56% vs 46%, p=0.25, not met. A prospective test of the donor-cell ADCC patient-level prediction and of the hCD16A-158F xenograft; it would add a 2024 efficacy entry (contra under the rules as I read them) on both margetuximab tracks and change the cell's latest status. Its infusion-reaction rates (27% vs 15%) also bear on safety.",
   "Dose track on jimt1-xenograft-hcd16a-158f-mouse: Nordstrom 2011 states 'the minimal effective human equivalent dose is approximately 0.1 mg/kg, estimated from a minimum effective dose of 1 mg/kg in xenograft models with human CD16A transgenic mice' and a monkey NOAEL of 150 mg/kg; ASCO 2013 abstract 3004 states escalation reached 6 mg/kg, 'well above the preclinically predicted minimally effective dose (0.1 mg/kg)'. A model-stated target, public before patient data, reached in 2013 with the comparison stated; the draft has no entry for it.",
   "AACR 2010 abstract 2581 (doi:10.1158/1538-7445.am10-2581) as the first public use of all three margetuximab model systems; model_first_use_year 2010 on those tracks.",
-  "patient_trials dates: Rugo 2023 (doi:10.1200/JCO.21.02937) was online 2022-11-04; KN026 Phase 1 (Zhang) online 2021-11-22, first shown at ASCO 2020; NCT04165993, NCT03619681, NCT05838066, NCT06747338 have no posted results. KN026 neoadjuvant Phase 2 with docetaxel (ESMO 2023 247P, doi:10.1016/j.annonc.2023.09.445) is not listed."
+  "patient_trials dates: Rugo 2023 (doi:10.1200/JCO.21.02937) was online 2022-11-04; KN026 Phase 1 (Zhang) online 2021-11-22, first shown at ASCO 2020; NCT04165993, NCT03619681, NCT05838066, NCT06747338 have no posted results. KN026 neoadjuvant Phase 2 with docetaxel (ESMO 2023 247P, doi:10.1016/j.annonc.2023.09.445) is not listed.",
+  "Tucatinib, bt474-sc-xenograft-scid-beige-mouse, safety: Lee 2009 (doi:10.1158/0008-5472.sabcs-09-5104) states 'ARRY-380 has shown additive activity and tolerability with trastuzumab, docetaxel and bevacizumab', a tolerability statement in an efficacy abstract, which the safety rules score; the draft has no safety track for the xenograft. HER2CLIMB (Murthy 2020) reports more grade 3 or higher diarrhoea and raised aminotransferases with tucatinib added. [Adjudicator: owed under the safety rule on tolerability statements; safety 6 (2009 untested) and safety 7 (2014 same) appended on bt474-sc-xenograft-scid-beige-mouse. HER2CLIMB not entered, see rule_questions.]"
  ],
  "overall": "accept_with_corrections",
  "rule_questions": [
@@ -248,7 +383,10 @@
   "Safety: the monkey showed no cardiac finding and patients had left ventricular dysfunction at a rate no higher than the trastuzumab arm, in patients pretreated with anti-HER2 drugs; contra as written, or a known class harm with no excess attributable to the drug?",
   "MARGOT entries (efficacy 10, 11): source_tier 1 is given to a congress abstract with a DOI (SABCS 2024 LB1-02); the tier list names no congress abstract. The tier 3 registry record (NCT04425018, posted 2025-10-22) reports the same primary result (pCR 65/116 vs 24/54, p=0.188; the abstract says 56% vs 46%, p=0.25) and could be the status source.",
   "MARGOT (efficacy 10, 11): a randomized Phase 2 primary endpoint that favoured the drug numerically (pCR +10 to 12 points) without significance, powered for +20, is scored contra as 'primary endpoint did not respond as predicted'. The rules do not say whether an underpowered, numerically favourable miss after the same drug's Phase 3 'same' is contra or untested (unsettled).",
-  "Efficacy 11: the assay's patient-level call is that F carriers gain most. MARGOT enrolled only F carriers, with no V/V comparator, so it tests whether the picked patients gain, not whether the assay picks between patients. Scored contra here; the rules do not decide this case."
+  "Efficacy 11: the assay's patient-level call is that F carriers gain most. MARGOT enrolled only F carriers, with no V/V comparator, so it tests whether the picked patients gain, not whether the assay picks between patients. Scored contra here; the rules do not decide this case.",
+  "Tucatinib efficacy 17 (intracranial xenograft vs HER2CLIMB): the entry is scored on PFS in patients with brain metastases, an alpha-controlled secondary of a trial whose primary (PFS in the first 480 patients) was also met, coded endpoint_role poc_gate. The brief reserves poc_gate for a secondary the sponsor pre-specified as the proof-of-concept gate. Status is 'same' either way; should the role be 'primary' with the subgroup result in the note?",
+  "Tucatinib efficacy 13 and 16: the retrodictions are scored on comparator arms of non-member drugs (trastuzumab; lapatinib) against those drugs' earlier patient results, because tucatinib itself had no patient efficacy result then. The rules allow any drug on the target for a retrodiction; they do not say which arm of the model study is the one compared.",
+  "Tucatinib safety 6-7 (BT-474 xenograft): the abstract says only that tucatinib showed 'tolerability' with trastuzumab and docetaxel, naming no harm or measure. Patients first given tucatinib with trastuzumab had no dose-limiting toxicity (scored same, 2014). HER2CLIMB (2019) then showed more grade 3 or higher diarrhoea and raised aminotransferases with tucatinib added, both labelled warnings, with few discontinuations. Does that excess turn the track to contra (silence contradicted on a harm a mouse could show), or does an unspecific tolerability statement stay same while patients could be dosed? No 2019 entry was added."
  ],
- "could_not_verify": "WebSearch budget ran out and Europe PMC returned 503 midway; fc.py not used. Not opened: ASCO 2015 abstract 523 text, the 6 Feb 2019 MacroGenics release, any Alphamab release before SABCS 2022, the FDA review's posting date, the abstracts behind the three anbenitamab patient_trials quotes (their DOIs resolve to the named papers in Crossref)."
+ "could_not_verify": "WebSearch budget ran out and Europe PMC returned 503 midway; fc.py not used. Not opened: ASCO 2015 abstract 523 text, the 6 Feb 2019 MacroGenics release, any Alphamab release before SABCS 2022, the FDA review's posting date, the abstracts behind the three anbenitamab patient_trials quotes (their DOIs resolve to the named papers in Crossref). Tucatinib entries (models check): full texts of Kulukian 2020, Moulder 2017 and Murthy 2020 are not open access (not in Europe PMC), so dose 6/7 'no_prediction' rests on abstracts and the FDA review; AACR 2009 abstract 1795 (Pheneger) and AACR-NCI-EORTC 2011 A143 not read (no Crossref record; Crossref rate-limited); the autumn 2019 HER2CLIMB topline release not looked up (same year); Slamon 2001 and Lin 2009 read as abstracts."
 }
