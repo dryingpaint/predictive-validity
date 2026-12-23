@@ -270,6 +270,14 @@ A second run of the screen on the redrawn register proposed no mechanism that th
 settle: its candidates fell from 68 to 37, and those both models named are T-cell engagers filed under their
 tumour target, off-class tubulin binders, and antibiotic binding-site subclasses kept apart.
 
+Drugs the recall pass named whose trial has an industry collaborator but another lead sponsor, or is a trial across
+several tumour types, or follows a Phase 3 entry in the same disease, are not added. The database's own cohort
+definition excludes each of them (lead sponsor class, a trial attached as a basket, a Phase 2 entry only where no
+Phase 3 came first), and an added entry is held to the same definition.
+
+Small cell lung carcinoma anti-PDCD1 antibodies is a two-program mechanism (camrelizumab, toripalimab). Its draft
+no longer carries nivolumab's tracks, since nivolumab is not a member.
+
 The paper's figures do not read this redraw. They read the atlas as the manuscript reports it, held fixed
 under `paper_freeze/`.
 
