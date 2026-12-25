@@ -190,7 +190,7 @@ FACTS = {f.key: f for f in [
     Fact("genetic_strength", "How strong the strongest inherited-variant evidence is", "target",
          (("strong", "Strong: a gene burden test, GWAS locus-to-gene at least 0.8, or a curated or multi-submitter "
                      "Mendelian record"), ("supported", "Supported, none of it strong"), ("none", "None")),
-         (("strong", "genetics_strong"),), counts=False),
+         (("strong", "genetics_strong"), ("supported", "genetics_weaker")), counts=False),
     Fact("loss_effect", "What losing the gene does to disease risk, by the labelled mechanism", "target",
          (("raises_risk", "Raises risk"), ("lowers_risk", "Lowers risk"), ("mixed", "Both, in different variants"),
           ("undirected", "Labelled, direction not given"), ("unlabelled", "No mechanism labelled"),

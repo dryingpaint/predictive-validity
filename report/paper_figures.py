@@ -433,77 +433,87 @@ def fig2():
 
 # Fig. 3 ------------------------------------------------------------------------------------------------------------
 
-# Evidence at clinical entry (report.evidence_analysis lines.csv column), grouped as the origins are in Fig. 2a
+# Evidence at clinical entry under the headings of Fig. 2a: (report.evidence_analysis lines.csv column, label, whether
+# the row is a part of the row above it and so indented)
 ENTRY_GROUPS = [
-    ("Tests causation in people", [("g3", "Human genetics, any"), ("tier_rare_only", "Rare variants only"),
-                                   ("tier_common_only", "Common variants only (GWAS)"), ("somatic", "Tumour driver gene (cancer)"),
-                                   ("clinical_observation", "Clinical observation, such as a side effect"),
-                                   ("validated_at_entry", "Drug approved for this or a close disease")]),
-    ("Shows association in patients", [("observational_biomarker", "Blood or imaging marker"),
-                                       ("tl_protein", "Protein changed in diseased tissue"),
-                                       ("expression", "RNA change in diseased tissue"),
-                                       ("expression_up", "RNA higher in disease"),
-                                       ("expression_down", "RNA lower in disease only")]),
-    ("Perturbs the target outside the patient", [("primary_cell_perturbation", "Primary human cells"),
-                                                 ("tl_cell_line", "Established cell lines"),
-                                                 ("cell_dependency", "Cancer cell lines depend on it (cancer)")]),
-    ("Tests it in another species", [("mouse_genetics", "Mouse genetics with the disease"),
-                                     ("tl_genetic_model", "Knockout or transgene alters a disease model"),
-                                     ("tl_pharmacology_other", "Another agent improved an animal model"),
-                                     ("lit_animal_disease", "Drug improved an animal model"),
-                                     ("lit_animal_healthy", "Exposure measured in healthy animals")]),
-    ("The drug itself", [("area_measured", "Binding measured before entry"),
-                         ("potent_100nm", "Binds its target at 100 nM or better"),
-                         ("potent_10nm", "Binds its target at 10 nM or better"),
-                         ("selective", "At least 10-fold selective (small molecules)"),
-                         ("drug_like", "Drug-like chemistry"),
-                         ("approved_unrelated_only", "Drug approved only for unrelated diseases")]),
-    ("Target safety risk", [("liability", "Any standard safety flag"),
-                            ("constrained", "Intolerant of loss of function (today)"),
-                            ("ko_lethal", "Knockout mouse dies before weaning (today)")]),
+    ("Tests causation in people", [("g3", "Human genetics", False), ("tier_rare_only", "Rare variants only", True),
+                                   ("tier_common_only", "Common variants only (GWAS)", True),
+                                   ("genetics_strong", "Strong support, any variant", True),
+                                   ("genetics_weaker", "Weaker support only, any variant", True),
+                                   ("somatic", "Tumour genetics (cancer programs)", False),
+                                   ("clinical_observation", "Clinical observation, such as a side effect", False),
+                                   ("validated_at_entry", "Drug approved for this or a close disease", False)]),
+    ("Shows association in patients", [("expression", "Diseased tissue, RNA differs", False),
+                                       ("expression_up", "Higher in disease", True),
+                                       ("expression_down", "Lower in disease only", True),
+                                       ("tl_protein", "Diseased tissue, protein differs", False),
+                                       ("observational_biomarker", "Blood or imaging marker", False)]),
+    ("Perturbs the target outside the patient", [("primary_cell_perturbation", "Primary human cells", False),
+                                                 ("tl_cell_line", "Cell lines, published experiment", False),
+                                                 ("cell_dependency", "Cell lines, cancer dependency screen", False)]),
+    ("Tests it in another species", [("mouse_genetics", "Mouse genetics", False),
+                                     ("animal_close", "Closely matches the disease", True),
+                                     ("tier_mouse_loose", "Loosely matches the disease", True),
+                                     ("tl_genetic_model", "Knockout or transgene alters a disease model", False),
+                                     ("lit_animal_disease", "Animal-model pharmacology, program’s drug", False),
+                                     ("tl_pharmacology_other", "Animal-model pharmacology, another agent", False)]),
+    ("Borrows a drug from another disease", [("approved_related", "Approved for a related disease", False),
+                                             ("approved_unrelated_only", "Approved for unrelated diseases only", False)]),
+    ("The drug itself", [("area_measured", "Binding to the target measured", False),
+                         ("potent_10nm", "10 nM or better", True), ("potency_10_100nm", "10 to 100 nM", True),
+                         ("tier_weaker", "Weaker than 100 nM", True),
+                         ("selective", "At least 10-fold selective (small molecules)", False),
+                         ("drug_like", "Drug-like chemistry", False),
+                         ("lit_animal_healthy", "Exposure or engagement in healthy animals", False),
+                         ("lit_human_engagement", "Drug shown to act on its target in people", False)]),
+    ("Target safety risk", [("liability", "Any standard safety flag", False),
+                            ("constrained", "Intolerant of loss of function (today)", True),
+                            ("ko_lethal", "Knockout mouse dies before weaning (today)", True)]),
 ]
-ENTRY_LIM = (0.4, 4)
+ENTRY_LIM = (0.25, 4)
 
 
 def entry_evidence_panel(ax) -> pd.DataFrame:
     """Relative likelihood of approval for programs with each kind of evidence in the year before entry against
     programs without it, with 95% intervals from resampling sets of primary targets (report.evidence_analysis
-    lines.csv rs_rs), in its group's colour (GROUP_COLORS; the drug's own properties neutral), filled where the
-    interval excludes 1 as in Fig. 2b. Evidence found by the literature screens is drawn as an open square at its
-    estimate corrected for the screens' recall and precision (rs_corr), the descriptive reading the text reports."""
+    lines.csv rs_rs). Colour gives the direction where the interval excludes 1 (blue above, vermilion below) and black
+    where it includes 1, open where it does. Evidence found by the literature screens is an open square at its
+    estimate corrected for the screens' recall and precision (rs_corr), the descriptive reading the text reports. An
+    interval that runs past the axis ends in an arrowhead. Programs with the evidence at right."""
     t = pd.read_csv(os.path.join(OUT, "evidence_analysis", "lines.csv")).drop_duplicates("column").set_index("column")
     lim = np.log2(ENTRY_LIM)
-    y, ticks, labels, bold, values = 0.0, [], [], [], []
+    left = ax.get_yaxis_transform()  # labels in axes fractions across, rows in data down
+    y, values = 0.0, []
+    ax.text(lim[1] + 0.12, 1, "Ratio (95% interval)", fontsize=journal.FLOOR, va="center")
+    ax.text(lim[1] + 1.75, 1, "Programs", fontsize=journal.FLOOR, va="center", ha="right")
     for title, rows in ENTRY_GROUPS:
-        if ticks:
-            ax.axhline(y + 0.65, color=journal.LIGHT, linewidth=0.5, zorder=0)
-        ticks.append(y)
-        labels.append(title)
-        bold.append(True)
+        if values:
+            ax.axhline(y + 0.7, color=journal.LIGHT, linewidth=0.5, zorder=0)
+        ax.text(-0.82, y, title, transform=left, va="center", fontweight="bold", fontsize=journal.BASE)
         y -= 1
-        for column, label in rows:
+        for column, label, part in rows:
             r = t.loc[column]
             desc = pd.notna(r.rs_corr)
             v, lo, hi = (r.rs_corr, r.rs_corr_lo, r.rs_corr_hi) if desc else (r.rs_rs, r.rs_rs_lo, r.rs_rs_hi)
             clear = lo > 1 or hi < 1
-            color = GROUP_COLORS.get(title, journal.MID)
-            ax.plot([np.log2(lo), np.log2(hi)], [y, y], color=color, linewidth=1.0)
+            color = journal.BLUE if lo > 1 else journal.VERMILION if hi < 1 else journal.INK
+            ax.plot([max(np.log2(lo), lim[0]), min(np.log2(hi), lim[1])], [y, y], color=color, linewidth=1.0)
+            for edge, past, mark in ((lim[0], np.log2(lo) < lim[0], "<"), (lim[1], np.log2(hi) > lim[1], ">")):
+                if past:
+                    ax.plot(edge, y, mark, color=color, markersize=3, clip_on=False)
             ax.plot(np.log2(v), y, "s" if desc else "o", markersize=3.5, color=color,
                     markerfacecolor="white" if desc or not clear else color, markeredgewidth=0.8)
-            ax.text(lim[1] + 0.1, y, f"{v:.2f} ({lo:.2f}–{hi:.2f})", va="center", fontsize=journal.FLOOR)
-            ticks.append(y)
-            labels.append(label)
-            bold.append(False)
+            ax.text(-0.78 + 0.04 * part, y, label, transform=left, va="center", fontsize=journal.BASE)
+            ax.text(lim[1] + 0.12, y, f"{v:.2f} ({lo:.2f}–{hi:.2f})", va="center", fontsize=journal.FLOOR)
+            ax.text(lim[1] + 1.75, y, f"{int(r.exposed):,}", va="center", ha="right", fontsize=journal.FLOOR)
             values.append({"column": column, "label": label, "rr": v, "lo": lo, "hi": hi,
                            "programs_with": int(r.exposed), "descriptive": desc})
             y -= 1
-        y -= 0.3
-    ax.set_yticks(ticks, labels)
-    for tick, b_ in zip(ax.get_yticklabels(), bold):
-        tick.set_fontweight("bold" if b_ else "normal")
-    bare_y(ax)
+        y -= 0.35
+    ax.set_yticks([])
+    ax.spines["left"].set_visible(False)
     ax.axvline(0, color=journal.INK, linewidth=0.5)
-    xt = [0.5, 1, 2, 4]
+    xt = [0.25, 0.5, 1, 2, 4]
     ax.set_xticks(np.log2(xt), [f"{x:g}×" for x in xt])
     ax.set_xlim(*lim)
     ax.set_ylim(y + 0.6, 0.6)
@@ -1201,7 +1211,8 @@ def extended_data_fig3():
 @styled
 def extended_data_fig4():
     """Every kind of evidence at clinical entry (entry_evidence_panel)."""
-    fig, ax = journal.figure("double", EXTENDED_DEPTH * journal.MM)
+    fig = main_figure(170)
+    ax = place(fig, 66, 6, 78, 150)
     save(fig, 4, {"a": entry_evidence_panel(ax)}, EXTENDED)
 
 
